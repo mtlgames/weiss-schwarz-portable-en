@@ -2,23 +2,28 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started (phases 1-6 done 2026-12-27). All 29,783 entries are in English and
-  reviewed by codex, all 26 chapters passed the story pass, and every surveyed picture and card is drawn in English.
+- **Phase:** 7. Insert, fit, check: not started (phases 1-6 done 2026-12-27). All 29,783 entries and 82 scene lines
+  (`script/scene_lines.json`) are in English, and every surveyed picture and card is drawn in English. After phase 6's
+  outside review failed, all five Important points were fixed and all 26 chapters were read again in full by codex, with
+  choices and shared lines marked. None of the 1,096 Critical and Important findings (`docs/findings.tsv`) is open.
   `python -X utf8 tools/check.py translated` proves it.
 - **Next, in phase 7:**
   1. Put the drawn pictures in (below).
-  2. Work through `docs/polish.md`: 1,200 Minor review notes, most with a ready wording. The reviews are older than some
+  2. Work through `docs/polish.md`: 1,600 Minor review notes, most with a ready wording. The reviews are older than some
      fixes, so read the current line first. A text change makes the card pictures (`cards.py draw`), the chapter files
      (`batches.py chapters`, then `qa_gate.py init`) and their verdicts stale: do all text first, then `review.py recheck`.
-  3. Look at the short names of D20: a wider box or scrolling text for deck, item and format names. The last section of
-     `docs/polish.md` lists the 67 lines where a reviewer wanted more than the box holds (rated Important).
+     It can also open a finding again: `findings.py check`, `settle`, then `review.py rulings`.
+  3. Run the skill's `rectcover.py` on the redrawn pictures. The outside review counted 125 rows in 45 textures where old
+     lettering may stick out (such as `gfx/battle_10280.tsv:26`); none has been looked at.
+- **Review coverage:** 114 short strings (89 traits, 22 search keys, 3 names) were read only in the story pass and by the
+  lint, not in a line-by-line batch review.
 - **Done:** recon, debug tool, byte-identical repack, extraction, engine work and marker build. Notes start at
   `docs/re/README.md`; the engine part is `docs/re/text.md` (fonts, boxes, name slots, glued texts).
 - **Insert side:** `tools/build.py` puts `script/` into the Lua constants, BIN tables and EBOOT of both editions
   (`insert.py`, `ebootw.py`), with a narrower Latin font (`gamefont.py`), line breaks at spaces, whole ability texts and
   a fixed name slot. Proven with every string replaced: both marker ISOs boot, 33/33 scenes load, and
-  `tests/test_insert.py` follows every reference in both EBOOTs to its new string. It does not insert pictures yet, and
-  the translated build has not been booted.
+  `tests/test_insert.py` follows every reference in both EBOOTs to its new string. It does not insert pictures yet. The
+  English build of both editions passes the smoke boot; four menus and five scenes were looked at on Weiss, not more.
 - **Pictures to insert:** `work/gfx/en/<key>.png`, made again by `gfx.py pngs`, `gfx.py draw <every group in gfx/>` and
   `cards.py draw` (40 s). Each goes to every copy of its GIM (`work/gim/index.tsv`); large cards are RGB565 without a
   palette, and `gim.py` can't encode 1,241 images of such formats yet. Keys `png_*` are the disc pictures and save icons
@@ -46,8 +51,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (captions on cream plates).
   - The data install with a changed archive; saving and loading with a deck name of 16 letters and more; the console
     keyboard's prompt.
-- **Text left for later:** ガビーン is "Shoooock!" in ev0226 and "Gaaah!" elsewhere. Speaker labels that look wrong in the
-  original too: ev0630-34, ev0677-42, ev0686-48.
+  - Deck and item names in narrow letters (D20) are stored as half-width katakana codes. In the menus they look right; the
+    console's own keyboard and save list may show katakana for a copied trial deck's name.
+- **Text left for later:** ガビーン is "Shoooock!" in ev0226 and "Gaaah!" elsewhere. Four name plates that are wrong in the
+  original are corrected (D29); in ev0328 the corrected "Serina" is blue, the hero's colour, instead of pink.
 - **Headless font:** PPSSPP's substitute system font draws only the console's own dialogs (save list, message box,
   keyboard) and lacks some glyphs; don't read that as a build bug.
 - **Boot route:** `tools/routes/boot.txt` (Start at frame 2400; cross does nothing on the title screen). Title menu:

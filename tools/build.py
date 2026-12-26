@@ -50,7 +50,7 @@ def main(argv):
     with ThreadPoolExecutor(4) as ex:
         dumps = ex.submit(check_rom.check)
         eboots = {n: ebootw.sign(insert.executable(n, texts).finish()) for n in names}  # pyeboot is not thread-safe
-        files = replacements(insert.archive(texts))
+        files = replacements(insert.archive(texts, [] if marked else extract.scene_lines()))
         dumps.result()
         outs = [EDITIONS[n]["out"].with_name(f"marker_{n}.iso") if marked else EDITIONS[n]["out"] for n in names]
         for out in ex.map(build, names, [{**files, EBOOT: eboots[n]} for n in names], outs):

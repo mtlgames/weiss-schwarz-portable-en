@@ -122,7 +122,7 @@
  {
   "id": "b:2381fee1.25.24",
   "jp": "タイトル限定：なのは",
-  "en": "Nanoha Only",
+  "en": "Magical Girl Lyrical Nanoha Only",
   "box": "messdatainfo"
  },
  {
@@ -134,13 +134,13 @@
  {
   "id": "b:2381fee1.25.26",
   "jp": "タイトル限定：禁書＆電磁",
-  "en": "Index & Railgun Only",
+  "en": "Magical Index & Railgun Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.27",
   "jp": "タイトル限定：AB&クド",
-  "en": "AB & Kud Wafter Only",
+  "en": "Angel Beats! & Kud Wafter Only",
   "box": "messdatainfo"
  },
  {
@@ -158,7 +158,7 @@
  {
   "id": "b:2381fee1.25.30",
   "jp": "タイトル限定：ミルキィ",
-  "en": "Milky Holmes Only",
+  "en": "Detective Opera Milky Holmes Only",
   "box": "messdatainfo"
  },
  {
@@ -290,7 +290,7 @@
  {
   "id": "b:2381fee1.25.52",
   "jp": "暗黒の破壊神",
-  "en": "God of Ruin",
+  "en": "Dark God of Ruin",
   "box": "messdatainfo"
  },
  {
@@ -476,7 +476,7 @@
  {
   "id": "b:2381fee1.25.84",
   "jp": "桜子",
-  "en": "Yoko",
+  "en": "Sakurako",
   "box": "messdatainfo"
  },
  {
@@ -1413,7 +1413,7 @@
  {
   "id": "b:d24d7f85.300.23",
   "jp": "とある魔術の禁書目録／とある科学の超電磁砲",
-  "en": "Magical Index / Scientific Railgun",
+  "en": "A Certain Magical Index / A Certain Scientific Railgun",
   "box": "messdatainfo"
  },
  {
@@ -1534,7 +1534,7 @@
  {
   "id": "b:d24d7f85.300.46",
   "jp": "仮",
-  "en": "Temp",
+  "en": "Test ",
   "box": "messdatainfo"
  },
  {
@@ -1978,7 +1978,7 @@
  {
   "id": "b:d24d7f85.301.77",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｓサイド限定／Ｂ：ハルヒ限定{br}デッキの準備をお忘れなく。",
-  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Schwarz Side Only, B: Haruhi Suzumiya Only{br}Don't forget to get your deck ready.",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Schwarz Side Only, B: The Melancholy of Haruhi Suzumiya Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
@@ -1996,7 +1996,7 @@
  {
   "id": "b:d24d7f85.301.80",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｓサイド限定／Ｂ：ミルキィ限定{br}デッキの準備をお忘れなく。",
-  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Schwarz Side Only, B: Milky Holmes Only{br}Don't forget to get your deck ready.",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Schwarz Side Only, B: Detective Opera Milky Holmes Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
@@ -2032,7 +2032,7 @@
  {
   "id": "b:d24d7f85.301.86",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｗサイド限定／Ｂ：ハルヒ限定{br}デッキの準備をお忘れなく。",
-  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Weiss Side Only, B: Haruhi Suzumiya Only{br}Don't forget to get your deck ready.",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Weiss Side Only, B: The Melancholy of Haruhi Suzumiya Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
@@ -2050,7 +2050,7 @@
  {
   "id": "b:d24d7f85.301.89",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｗサイド限定／Ｂ：ミルキィ限定{br}デッキの準備をお忘れなく。",
-  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Weiss Side Only, B: Milky Holmes Only{br}Don't forget to get your deck ready.",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Weiss Side Only, B: Detective Opera Milky Holmes Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
@@ -2333,7 +2333,7 @@
  {
   "id": "b:cb1c14a1.140.11",
   "jp": "天啓により主人公を運命の人と呼ぶ少女。{br}上がりやすいパラメータ：学力、幸運",
-  "en": "Revelation from heaven, she says: he's her destined one.{br}Parameters that rise easily: Academics, Luck",
+  "en": "She calls the hero her destined one after a revelation from heaven.{br}Parameters that rise easily: Academics, Luck",
   "box": "messdatainfo"
  },
  {
@@ -2357,7 +2357,7 @@
  {
   "id": "b:cb1c14a1.140.15",
   "jp": "群れるのを嫌う一匹狼だが音楽好きらしい。{br}上がりやすいパラメータ：体力、魅力",
-  "en": "A lone wolf who hates packs but seems to like music.{br}Parameters that rise easily: Stamina, Charm",
+  "en": "A lone wolf who hates running with a pack but seems to like music.{br}Parameters that rise easily: Stamina, Charm",
   "box": "messdatainfo"
  },
  {

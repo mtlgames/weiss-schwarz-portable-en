@@ -157,7 +157,7 @@ sheet	category	keys	japanese
 256x256_023.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; a few retro-game cards with English art text (448_0 ZAP) still carry Japanese effect text
 256x256_024.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 4676_*, effects 464_*, 4707_*
 256x256_025.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: effects 4756_C2CB0, 4872_4DD0C
-256x256_026.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: 507_* (ui rows), light 5128_41960, eye/mouth parts 5138_*; 5093_11DEC and 5093_18A8 are fans of shrunken tilted card images with unreadably small Japanese
+256x256_026.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: 507_* (ui rows), light 5128_41960, eye/mouth parts 5138_*; 5093_11DEC and 5093_18A8 are fans of shrunken tilted cards, drawn from the English cards (cards.py ASKEW)
 256x256_026.png	ui	507_27050	banner: チュートリアル開始！ (ル wraps to the next line in the atlas; white silhouette copy below)
 256x256_026.png	ui	507_3759C	banner: チュートリアル終了！ (same layout, white silhouette copy below)
 256x256_027.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 5138_*, 5142_*, 5297_*, and 5325_* (ui rows)

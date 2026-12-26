@@ -9,7 +9,9 @@ KW/W11-048's animation cuts the texts apart: its pieces are rows in gfx/cards.ts
 
   cards.py draw [CODE...]   work/gfx/en/<texture key>.png (default: every card), prints the texts that got too small
   cards.py sheet OUT CODE.. Japanese and English side by side, 2x; CODE:cx for the card's climax animation
-  cards.py check            every card text is English, every card picture belongs to a card
+  cards.py check            every card text is English with no unknown code, every card picture belongs to a card, and
+                            every other texture of a card's size has tilted cards (ASKEW) or a reason in
+                            gfx/not_cards.tsv (key or archive_* and the reason)
 """
 import functools
 import json
@@ -21,26 +23,46 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.append(str(ROOT / "tools"))
 import brp  # noqa: E402
 import eboot  # noqa: E402
 import textcodec  # noqa: E402
-from gfx import FONTS, SS, texture  # noqa: E402
+from gfx import FONTS, GFX, SS, gim, groups, labels, table, texture  # noqa: E402
 
 W, H = 182, 256
 OUT = ROOT / "work/gfx/en"
 ICONS = {"{i:ea40}": "AUTO", "{i:ea41}": "CONT", "{i:ea42}": "ACT", "{i:ea43}": "COUNTER", "{i:ea45}": "STAND",
          "{i:ea46}": "REST", "{i:ea47}": "REVERSE", "{i:ea49}": "RETURN", "{i:ea4a}": "POOL", "{i:ea4b}": "COMEBACK",
          "{i:ea4c}": "DRAW", "{i:ea4d}": "SHOT", "{i:ea4e}": "TREASURE"}
+SYMBOLS = {"{i:ea4f}": "♡", "{i:ea5e}": "♥", "{i:ea68}": "♥"}  # as the Japanese cards print them
 SUFFIXES = ("V1", "SP", "SR", "R", "S")  # picture files of the same card under a longer name
-SIGNS = "☆★♪→◇≦≧"  # not in the Latin fonts
+SIGNS = "☆★♪→◇≦≧♡♥"  # not in the Latin fonts
 # climax animations: scale, left edge and bottom edge of the card in the texture
 WHOLE, STRIP = (2, 0, 368), (2, 14, 116)
 OTHER = dict.fromkeys(("IM_S07_074", "IM_S07_074SP", "ID_W10_099"), (1.925, 1.5, 517))  # no flavor line in these
 BY_HAND = {"KW_W11_048"}
+# Pictures with cards lying askew in them (tutorial 1 and 610), the top card first: picture name and where the corners
+# (0, 0), (182, 0) and (0, 256) of its large picture lie. Found by matching features, then by least difference.
+ASKEW = {
+    "5093_11DEC": [("IM_S07_023", (138.67, 90.6), (138.69, 9.01), (253.28, 90.53)),
+                   ("IM_S07_047", (68.31, 51.96), (145.21, 51.93), (68.32, 159.98)),
+                   ("IM_S07_064", (2.35, 22.02), (79.12, 22.0), (2.39, 130.01))],
+    "5093_18A8": [("IM_S07_002", (4.25, 18.18), (84.44, 4.05), (24.13, 130.79)),
+                  ("IM_S07_064", (91.04, 18.72), (172.52, 18.78), (90.99, 133.11)),
+                  ("IM_S07_102", (174.67, 38.63), (254.82, 52.79), (154.76, 151.37))],
+    "7607_153D08": [("SI_WPR_001", (59.74, 10.41), (194.37, 8.06), (63.01, 198.88))],
+    "7607_164250": [("SI_WPR_002", (59.76, 10.54), (194.38, 8.23), (63.04, 199.05))],
+    "7607_422A0": [("ID_W10_014", (39.49, 11.7), (209.03, 5.77), (47.8, 249.05))],
+    "7607_174798": [("BN_WSP_011", (156.25, 22.92), (210.93, 117.54), (23.76, 99.45)),
+                    ("BN_WSP_025", (171.87, 96.39), (226.51, 191.0), (39.34, 172.86)),
+                    ("BN_WSP_039", (188.58, 169.7), (243.24, 264.36), (56.09, 246.2)),
+                    ("BN_WSP_040", (171.43, 244.03), (226.1, 338.65), (38.97, 320.52)),
+                    ("BN_WSP_054", (156.15, 316.79), (210.88, 411.43), (23.66, 393.31))]}
+# Sizes of card pictures; 32x32 stays (D21), and every texture of another size has its own row in graphics.tsv.
+CARD_SIZES = {(128, 128), (128, 512), (256, 256), (256, 512), (512, 512)}
 
 
 @functools.cache
@@ -131,10 +153,21 @@ def wrapped(text, f, width):
     return lines
 
 
+def spelled(text):
+    """A card text as it is lettered: the codes of the game's symbols become signs, any other code is an error."""
+    for code, sign in SYMBOLS.items():
+        text = text.replace(code, sign)
+    text = text.replace("{br}", " ")
+    if "{" in text or "}" in text:
+        raise ValueError(f"a code no card can show: {text}")
+    return text
+
+
 def plain(text):
+    """An ability as it is lettered: rule icons become words."""
     for code, word in ICONS.items():
         text = text.replace(code, f"[{word}]" if word in ("AUTO", "CONT", "ACT", "COUNTER") else word)
-    return re.sub(r"\{[^}]*\}", "", text.replace("{br}", " ")).replace("<<", "«").replace(">>", "»")
+    return spelled(text).replace("<<", "«").replace(">>", "»")
 
 
 def one_line(im, box, text, fontname, size, fill, stroke=None):
@@ -151,11 +184,12 @@ def one_line(im, box, text, fontname, size, fill, stroke=None):
     im.alpha_composite(layer, (x + (w - wide) // 2, y))
 
 
-def plate(im, box):
-    """Clears a plate: every row becomes its middle colour, the letters being the outliers."""
+def plate(im, box, percent=50):
+    """Clears a plate: every row becomes its middle colour, the letters being the outliers; dark kanji can fill more
+    than half a row of a small light plate, so those take a lighter one."""
     x, y, w, h = box
     a = np.asarray(im).copy()
-    a[y:y + h, x:x + w, :3] = np.median(a[y:y + h, x:x + w, :3], axis=1)[:, None, :]
+    a[y:y + h, x:x + w, :3] = np.percentile(a[y:y + h, x:x + w, :3], percent, axis=1)[:, None, :]
     im.paste(Image.fromarray(a, "RGBA"))
 
 
@@ -216,10 +250,10 @@ def letter(im, code, k=1, left=0, bottom=None, quote=True):
     if not quote:  # other parts of the animation lie right above
         ability = min(ability, 29)
     plate(im, box(*name))
-    one_line(im, box(*name), card["name"], "Grenze-wght.ttf", 11 * k, (255, 255, 255), (40, 24, 40))
+    one_line(im, box(*name), spelled(card["name"]), "Grenze-wght.ttf", 11 * k, (255, 255, 255), (40, 24, 40))
     for place, trait in zip([(86, 17, 37, 7), (128, 17, 37, 7)][2 - len(card["traits"]):], card["traits"]):
-        plate(im, box(*place))
-        one_line(im, box(*place), trait, "FiraSansCondensed-Bold.ttf", 7 * k, (24, 16, 0))
+        plate(im, box(*place), 80)
+        one_line(im, box(*place), spelled(trait),"FiraSansCondensed-Bold.ttf", 7 * k, (24, 16, 0))
     if ability:
         place = box(x, foot + ability, inside, ability)
         panel(im, place, 0.86)
@@ -227,7 +261,7 @@ def letter(im, code, k=1, left=0, bottom=None, quote=True):
         if size < 4.5 * k:
             notes.append(f"{code}: ability at {size / k:.2f} px")
     if quote and flavor and card["flavor"]:
-        text, look = card["flavor"].replace("{br}", " "), "FiraSansCondensed-Medium.ttf"
+        text, look = spelled(card["flavor"]),"FiraSansCondensed-Medium.ttf"
         x, inside, foot = (100, 148, 25) if kind == "CX" else (x, inside, foot + ability + (1 if ability else 0))
         flavor = max(flavor, round(6.5 * len(wrapped(text, font(look, round(6.5 * SS)), (inside - 4) * SS))) + 2)
         place = box(x, foot + flavor, inside, flavor)
@@ -266,6 +300,46 @@ def animation(base):
     return {key: im.rotate(-90, expand=True) if strip else im}
 
 
+def askew(key):
+    """The picture with its tilted cards in English: only what the English face changed is laid over the original."""
+    im, sharp = texture(key).copy(), 4
+    size = im.width * sharp, im.height * sharp
+    above = Image.new("L", size, 0)
+    for base, (x0, y0), (x1, y1), (x2, y2) in ASKEW[key]:
+        old = texture(files(base)["L"][0]).crop((0, 0, W, H))
+        new = face(base)[0].crop((0, 0, W, H))
+        changed = np.abs(np.asarray(old, np.int16) - np.asarray(new, np.int16))[..., :3].max(axis=2) > 6
+        mask = Image.fromarray((changed * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(3))
+        to_page = np.array([[(x1 - x0) / W, (x2 - x0) / H, x0], [(y1 - y0) / W, (y2 - y0) / H, y0], [0, 0, 1]])
+        from_page = np.linalg.inv(np.diag([sharp, sharp, 1]) @ to_page)[:2].ravel()
+        big = new.convert("RGB").transform(size, Image.AFFINE, tuple(from_page), Image.BICUBIC)
+        seen = mask.transform(size, Image.AFFINE, tuple(from_page), Image.BILINEAR)
+        big.putalpha(ImageChops.subtract(seen, above))
+        layer = big.resize(im.size, Image.BOX)
+        layer.putalpha(ImageChops.darker(layer.getchannel("A"), im.getchannel("A")))
+        im.alpha_composite(layer)
+        corners = [(x0, y0), (x1, y1), (x1 + x2 - x0, y1 + y2 - y0), (x2, y2)]
+        corners = [(x * sharp, y * sharp) for x, y in corners]
+        pen = ImageDraw.Draw(above)
+        pen.polygon(corners, fill=255)
+        pen.line([*corners, corners[0]], fill=255, width=4 * sharp)  # the light edge around the card
+    return im
+
+
+def loose():
+    """Textures as large as a card's that belong to no card: each must be drawn, in ASKEW or explained."""
+    own = {key for base in pictures() for found in files(base).values() for key in found}
+    named = {key for group in groups() for key, *_ in labels(group)} | {key for key, _ in table(GFX / "kept.tsv", 2)}
+    seen = {line.split("\t")[5] for line in (ROOT / "work/gim/index.tsv").read_text(encoding="utf-8").splitlines()[1:]}
+    out = []
+    for key in sorted(seen - own - named):
+        data = (ROOT / f"work/gim/{key}.gim").read_bytes()
+        im = gim.parse(data)[0]
+        if (im.w, im.h) in CARD_SIZES:
+            out.append(key)
+    return out
+
+
 def draw(base):
     """Writes every texture of a card; -> (number of textures, [notes])"""
     done, notes = {}, []
@@ -288,13 +362,25 @@ def check():
     for code, card in deck().items():
         texts = [card["name"], *card["traits"], *card["abilities"], *([card["flavor"]] if card["jp"][0] else [])]
         bad += [f"{code}: a text is empty or Japanese" for t in texts if not t or re.search("[ぁ-ヿ一-鿿]", t)][:1]
+        for look, some in ((plain, card["abilities"]), (spelled, [card["name"], card["flavor"], *card["traits"]])):
+            for t in some:
+                try:
+                    look(t)
+                except ValueError as error:
+                    bad.append(f"{code}: {error}")
     drawn = set(pictures().values())
     bad += [f"{code}: no picture" for code in deck() if code not in drawn]
     names = (line.split("\t")[1] for line in (ROOT / "work/names.tsv").read_text(encoding="utf-8").splitlines())
     known = {m[1] for n in names if (m := re.fullmatch(r"CARD/../(\w+)_L/\1_L\.GIM", n))}
     bad += [f"{base}: a picture of no card" for base in sorted(known - set(pictures()) - {"SY_W08_071"})]  # unused
+    reasons = {pattern: why for pattern, why in table(GFX / "not_cards.tsv", 2)}
+    other = loose()
+    bad += [f"{key}: as large as a card's picture, neither drawn nor in gfx/not_cards.tsv" for key in other
+            if key not in ASKEW and key not in reasons and key.split("_")[0] + "_*" not in reasons]
+    bad += [f"{key}: drawn askew, not among the textures" for key in ASKEW if key not in other]
     print(*bad, sep="\n", end="\n" * bool(bad))
-    print(f"{len(deck())} cards, {len(pictures())} pictures, {len(bad)} problems")
+    print(f"{len(deck())} cards, {len(pictures())} pictures, {len(ASKEW)} pictures with tilted cards, "
+          f"{len(other) - len(ASKEW)} without cards, {len(bad)} problems")
     return 1 if bad else 0
 
 
@@ -333,7 +419,10 @@ def main(argv):
             results = list(pool.map(draw, bases, chunksize=8))
         for _, notes in results:
             print(*notes, sep="\n", end="\n" * bool(notes))
-        print(f"{len(bases)} pictures, {sum(n for n, _ in results)} textures")
+        tilted = [key for key, lying in ASKEW.items() if {base for base, *_ in lying} & set(bases)]
+        for key in tilted:
+            askew(key).save(OUT / f"{key}.png")
+        print(f"{len(bases)} pictures, {sum(n for n, _ in results) + len(tilted)} textures")
         return 0
     if argv[0] == "sheet":
         sheet(argv[1], argv[2:])

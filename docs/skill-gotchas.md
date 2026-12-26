@@ -33,3 +33,15 @@
   number of entries without English with zero before calling the text done (two batches were missed for a while here).
 - graphics.md: the survey must list the disc pictures (ICON0, PIC0, PIC1, install icon) and save icons beside the game's
   textures; a check that reads only texture rows calls the graphics done without them.
+- translation.md: a story chapter exported line by line hides branches: reviewers read mutually exclusive replies as one
+  talk and "fixed" repeats. Export choices, conditions and rejoins from the scene script (weiss-schwarz-portable
+  `tools/scenes.py`).
+- translation.md: binding terms kept as prose bullets under the glossary's tables are never checked; `batches.py lint` reads
+  table rows only. Moving 450 of them into a table found 60 lines that disagreed.
+- translation.md: review fixes that don't fit get dropped silently. Keep a ledger of every Critical/Important finding with the
+  hash of the line it was settled with (weiss-schwarz-portable `tools/findings.py`).
+- graphics.md: a survey row "whole sheet: cards" hides odd pictures in the sheet. List every texture of that size that no known
+  path owns, with a reason each (weiss-schwarz-portable `gfx/not_cards.tsv`): it found two pictures the survey had missed.
+- translation.md: one entry per unique Japanese line makes short replies (ああ。, はい。, うん！) carry one scene's wording into
+  forty others. Show shared lines in every scene of the chapter export and let single scenes override them
+  (weiss-schwarz-portable `script/scene_lines.json`): the first story pass showed each line once and missed about 30.

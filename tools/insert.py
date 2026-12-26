@@ -1,7 +1,8 @@
 """script/*.json -> the changed game files, for build.py.
 
 The script holds one entry per Japanese string, so every table here is {Japanese: text}: whatever string of the game
-decodes to that Japanese takes the text, wherever it is. No English = the Japanese stays.
+decodes to that Japanese takes the text, wherever it is. No English = the Japanese stays. script/scene_lines.json is the
+exception: its lines hold in one event scene only ("ああ。" is "Yeah." or Minami's "Indeed.").
 
 marker(): the marker build. Every string becomes a short tag and filler; work/marker.tsv says which string a tag is.
 Command line: python -X utf8 tools/insert.py marker     writes work/marker.tsv only"""
@@ -139,20 +140,56 @@ def listings(files, names, changed):
     return out
 
 
-def scripts(files, find):
-    """{hash: new Lua chunk}"""
-    out = {}
+def rename_speaker(f, text, name):
+    """Gives the message window showing `text` the speaker `name`, which the function already uses elsewhere; -> how
+    many windows. A window is a table: messagename is set in the instruction before messagetext. The plate keeps its
+    colour, which comes from the window opened before (ASQ_OPENP: the hero's, blue; ASQ_OPENC: the others', pink)."""
+    const = {value: i for i, (t, value) in enumerate(f["const"]) if t == 4}
+    keys = [const.get(k) for k in (b"messagename", b"messagetext")]
+    if text not in const or None in keys or const.get(name, 256) > 255:
+        return 0
+    code, done = [w for w, in struct.iter_unpack("<I", f["code"])], 0
+    for at in range(1, len(code)):
+        # SETTABLE A B C: opcode 9 in bits 0-5, A 6-13, C 14-22, B 23-31; B and C count constants from 256
+        if all(w & 63 == 9 and w >> 23 == 256 + k for w, k in zip(code[at - 1:at + 1], keys)) \
+                and code[at] >> 14 & 511 == 256 + const[text]:
+            code[at - 1] = code[at - 1] & ~(511 << 14) | (256 + const[name]) << 14
+            done += 1
+    f["code"] = struct.pack(f"<{len(code)}I", *code)
+    return done
+
+
+def scripts(files, find, names, lines=()):
+    """{hash: new Lua chunk}; `lines` are extract.scene_lines()."""
+    out, by_scene, used, renamed = {}, {}, set(), set()
+    table = fit.budgets() if lines else {}
+    for e in lines:
+        by_scene.setdefault(e["scene"], []).append(e)
     for h, (data, kind) in files.items():
         if kind != "luac":
             continue
-        chunk, changed = luac.parse(data), False
+        chunk, changed, own = luac.parse(data), False, by_scene.get(extract.scene(names.get(h, "")), [])
+        here = Lookup({e["jp"]: fit.wrapped(e, table) for e in own})
         for f in luac.functions(chunk):
+            for e in own:
+                if "name" in e and rename_speaker(f, textcodec.encode(e["jp"]), textcodec.encode(e["name"])):
+                    renamed.add(e["id"])
             for i, (t, value) in enumerate(f["const"]):
-                if t == 4 and luatext.japanese(value) and (new := find(value)) is not None:
+                if t != 4 or not luatext.japanese(value):
+                    continue
+                if own and (jp := textcodec.decode(value)) in here.texts:
+                    used.update(e["id"] for e in own if e["jp"] == jp)
+                    new = here(value)
+                else:
+                    new = find(value)
+                if new is not None:
                     f["const"][i] = (t, new)
                     changed = True
         if changed:
             out[h] = luac.dump(chunk)
+    lost = [e["id"] for e in lines if e["id"] not in used or "name" in e and e["id"] not in renamed]
+    if lost:
+        raise ValueError(f"script/scene_lines.json: not in that scene: {lost}")
     return out
 
 
@@ -160,12 +197,13 @@ def fonts(files):
     return {h: gamefont.english(files[h][0]) for h in map(brp.name_hash, gamefont.FONTS)}
 
 
-def archive(texts):
-    """{name hash: new plain content} for the archive entries."""
+def archive(texts, lines=()):
+    """{name hash: new plain content} for the archive entries; `lines` are the lines one scene words differently."""
     files, names = extract.load()
     find = Lookup(texts)
     changed = tables(files, find)
-    return {**changed, **listings(files, names, changed), **scripts(files, find), **fonts(files)}
+    return {**changed, **listings(files, names, changed), **scripts(files, find, names, lines),
+            **fonts(files)}
 
 
 def executable(edition, texts):

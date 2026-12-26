@@ -299,8 +299,33 @@ def faults(text, group, table, menu=None):
     return out
 
 
+# Labels and short descriptions: these take the narrow alphabet when their text is too long for the normal one
+NARROW = {"caption", "card-name", "coffin-title", "confirm-choice", "deck-name", "item-name", "item-text", "match-format",
+          "name-plate", "profile-text", "request-goal", "request-line", "rival-name", "rival-title", "rule-line",
+          "title-limit", "trade-line", "trial-deck", "wish-line"}
+
+
+@functools.cache
+def _searched():
+    """Pieces of card names that card effects look for, byte by byte: a name with one keeps the normal letters."""
+    return tuple(e["en"] for es in extract.existing().values() for e in es if e["box"] == "key" and e.get("en"))
+
+
+def drawn(entry, text, table):
+    """The text in the letters the build draws it with: narrow only where the normal ones overflow a box."""
+    here = groups(entry)
+    if not here or not set(here) <= NARROW or "card-name" in here and any(piece in text for piece in _searched()):
+        return text
+    slim = gamefont.narrow(text)
+    return slim if _entry_faults(entry, text, table) and not _entry_faults(entry, slim, table) else text
+
+
 def entry_faults(entry, text, table):
-    """faults() of `text` in every box the entry is drawn in: [(group, fault)]."""
+    """faults() of `text`, as drawn(), in every box the entry is drawn in: [(group, fault)]."""
+    return _entry_faults(entry, drawn(entry, text, table), table)
+
+
+def _entry_faults(entry, text, table):
     return [(g, f) for g in groups(entry) if g in table for f in faults(text, g, table, menu_rows(entry))]
 
 
@@ -315,11 +340,10 @@ def _newline(entry):
 def wrapped(entry, table):
     """The entry's English as the build stores it: broken into rows for its narrowest box."""
     here = groups(entry)
-    if not here or set(here) & set(ENGINE_WRAPS) or not all(g in table for g in here):
+    if not here or set(here) & {*ENGINE_WRAPS, "deck-prefix"} or not all(g in table for g in here):  # it ends in a space
         return entry["en"]
-    limits = page_limits(here, table, entry["en"].count("{page}") + 1)
-    newline = _newline(entry)
-    return "{page}".join(newline.join(page) for page in layout(entry["en"], limits))
+    text, newline = drawn(entry, entry["en"], table), _newline(entry)
+    return "{page}".join(newline.join(page) for page in layout(text, page_limits(here, table, text.count("{page}") + 1)))
 
 
 def filled(start, limit):
@@ -357,10 +381,14 @@ FILLER = "The quick brown fox jumps over the lazy dog while seven wizards mix bi
 
 def strings(script=None):
     """Yield (entry, group) for every string and box."""
-    for es in (script or extract.existing()).values():
-        for e in es:
-            for group in groups(e):
-                yield e, group
+    for e in (e for es in script.values() for e in es) if script else shipped():
+        for group in groups(e):
+            yield e, group
+
+
+def shipped():
+    """Every entry of the script, the lines one scene words differently too."""
+    return [*(e for es in extract.existing().values() for e in es), *extract.scene_lines()]
 
 
 def export(path):
@@ -379,7 +407,7 @@ def check():
     gate = subprocess.run([sys.executable, "-X", "utf8", f"{SCRIPTS}/boxes.py", str(text), str(BOXES), "--root", str(ROOT)],
                           stdin=subprocess.DEVNULL).returncode
     table, bad = budgets(), 0
-    for e in (e for es in extract.existing().values() for e in es if e.get("en")):
+    for e in (e for e in shipped() if e.get("en")):
         for group, fault in entry_faults(e, e["en"], table):
             bad += 1
             print(f"{e['id']} ({group}): {fault}")

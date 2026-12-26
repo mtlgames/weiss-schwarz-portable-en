@@ -30,7 +30,9 @@ file index depends on that naming, so phase 4 must reproduce it exactly or re-ma
 
 All of it is drawn in English or listed with a reason in `gfx/kept.tsv`, except the movies (D22 in `docs/decisions.md`):
 UI, signs, disc pictures and save icons from the tables in `gfx/` (`tools/gfx.py`), the cards from their strings
-(`tools/cards.py`: large and medium pictures and the climax animations; 32x32 stays, nothing on it is readable).
+(`tools/cards.py`: large and medium pictures and the climax animations; 32x32 stays, nothing on it is readable). Six
+tutorial pictures show tilted cards (`ASKEW` in `cards.py`: which card lies where); every other texture of a card's size
+that belongs to no card is listed with a reason in `gfx/not_cards.tsv`, and `cards.py check` fails on one that is not.
 
 Possible placeholders (check in-game before redrawing): the kana grids `3644_1782F8`, `664_1B4BFC`, `671_15EAAC`,
 the card back `5956_8800` with a 仮データ overprint.

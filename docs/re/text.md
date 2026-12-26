@@ -15,6 +15,12 @@ three sources). Fonts, boxes and the build side are at the end of this file.
 (scanned for NUL-terminated kana sentences).
 
 ## The script - verified
+A line that needs other English in one event scene ("ああ。" is "Yeah.", but Minami says "Indeed.") has an entry in
+`script/scene_lines.json`: id `<shared id>.<scene number>`, `scene`, and `name` (a speaker the scene already uses, `麩` for
+the hero) where the original's name plate is wrong. Each event is its own Lua chunk, so the build (`insert.scripts`) can
+word it there only. Before changing a short reply, look at every scene that shows it: the `==` lines in
+`work/qa/story/chapters/`.
+
 `script/**/*.json`: one entry per unique Japanese string, `{id, jp, en, box, speaker?, card?, status?}`; the first
 source wins (speaker names, EBOOT, BIN, menus, events in number order) and the build looks English up by `jp`.
 `status: auto` marks punctuation-only lines the extractor converted itself. `python -X utf8 tools/extract.py` reruns
@@ -82,6 +88,13 @@ format). The console's own font draws only the system's dialogs: message box, sa
 the ASCII letters from Fira Sans Condensed (`docs/fonts.md`); all of 0x20-0x7E and double spaces draw correctly.
 The game reads `\` and `~` the JIS way and draws a star, so `insert.drawable` sends the full-width codes, whose glyphs
 get the ASCII shape. FONTDEFAULT and FONTSTORY1 have no backslash at all: the lint forbids it.
+
+**Narrow letters**: A-Z a-z 0-9 & exist a second time, about 3.8 px wide instead of 5.4 (Fira Sans Extra Condensed at
+78%), under the codes of the half-width katakana U+FF61-FF9F: one byte each in cp932, no glyph and no text used them. They
+take the places of 63 kanji the English text never shows, since a font must keep its number of glyphs. The script holds
+plain letters; `fit.drawn` turns a text into narrow ones at build time when it belongs to a list or label group
+(`fit.NARROW`), overflows in the normal letters and fits in the narrow ones. Names the game searches for (`card-name`
+pieces with a key) stay normal. Seen in the game's own dialogue box with `tools/debug/viewer.py --tsv`.
 
 ## Boxes - verified (`docs/boxes.tsv`, a shot of each in `docs/boxes/`)
 Scripts draw with `be.com("FONT","SET",box,text)`; a box is a `FONTINFO` record of a BIN table: font, canvas width and

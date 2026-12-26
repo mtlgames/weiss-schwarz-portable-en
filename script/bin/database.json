@@ -614,7 +614,7 @@
  {
   "id": "b:ef9ef69c.0.285",
   "jp": "とっておきのおねがいがあるのだ…",
-  "en": "I have saved this Request for just such an occasion...",
+  "en": "I have been saving this Request for just the right moment...",
   "box": "dbonegaispecbase"
  },
  {
@@ -974,7 +974,7 @@
  {
   "id": "b:ef9ef69c.2.50",
   "jp": "相手キャラを５回以上リバースさせる",
-  "en": "Reverse opposing characters 5+ times",
+  "en": "Reverse opposing characters 5 or more times",
   "box": "dbonegaispecachievement"
  },
  {
@@ -1010,7 +1010,7 @@
  {
   "id": "b:ef9ef69c.2.62",
   "jp": "相手キャラを７回以上リバースさせる",
-  "en": "Reverse opposing characters 7+ times",
+  "en": "Reverse opposing characters 7 or more times",
   "box": "dbonegaispecachievement"
  },
  {
@@ -1046,7 +1046,7 @@
  {
   "id": "b:ef9ef69c.2.74",
   "jp": "相手キャラを１０回以上リバースさせる",
-  "en": "Reverse opposing characters 10+ times",
+  "en": "Reverse opposing characters 10 or more times",
   "box": "dbonegaispecachievement"
  },
  {
@@ -1130,7 +1130,7 @@
  {
   "id": "b:4801729b.3.4",
   "jp": "ＡＢ＆クドトライアル",
-  "en": "AB & Kud Trial",
+  "en": "Angel Beats! & Kud Wafter Trial",
   "box": "deckinfo"
  },
  {
@@ -1280,7 +1280,7 @@
  {
   "id": "b:4801729b.28.4",
   "jp": "眼鏡っ娘は人類の宝",
-  "en": "Glasses Girls Are Treasures",
+  "en": "Girls in Glasses Are Humanity's Treasure",
   "box": "deckinfo"
  },
  {
@@ -1322,7 +1322,7 @@
  {
   "id": "b:4801729b.35.4",
   "jp": "ＴＤスペシャル",
-  "en": "TD Special",
+  "en": "Trial Deck Special",
   "box": "deckinfo"
  },
  {
@@ -1442,7 +1442,7 @@
  {
   "id": "b:4801729b.55.4",
   "jp": "超時空生徒会長　長門",
-  "en": "Spacetime President Nagato",
+  "en": "Super Dimension President Nagato",
   "box": "deckinfo"
  },
  {
@@ -1454,7 +1454,7 @@
  {
   "id": "b:4801729b.57.4",
   "jp": "ＴＤヴァイス",
-  "en": "TD Weiss",
+  "en": "Trial Deck Weiss",
   "box": "deckinfo"
  },
  {
@@ -1484,7 +1484,7 @@
  {
   "id": "b:4801729b.62.4",
   "jp": "リリカル禁書目録",
-  "en": "Lyrical Index",
+  "en": "Lyrical Magical Index",
   "box": "deckinfo"
  },
  {
@@ -1544,7 +1544,7 @@
  {
   "id": "b:4801729b.72.4",
   "jp": "ＴＤシュヴァルツ",
-  "en": "TD Schwarz",
+  "en": "Trial Deck Schwarz",
   "box": "deckinfo"
  },
  {
@@ -1646,7 +1646,7 @@
  {
   "id": "b:4801729b.89.4",
   "jp": "ＳＳＳオペレーション",
-  "en": "Afterlife Battlefront Op.",
+  "en": "Afterlife Battlefront Operation",
   "box": "deckinfo"
  },
  {
@@ -1706,7 +1706,7 @@
  {
   "id": "b:4801729b.99.4",
   "jp": "なのはA's　TD改",
-  "en": "Nanoha A's TD Custom",
+  "en": "Nanoha A's Trial Deck Custom",
   "box": "deckinfo"
  },
  {
@@ -1724,7 +1724,7 @@
  {
   "id": "b:4801729b.102.4",
   "jp": "ハルヒ　TD改",
-  "en": "Haruhi TD Custom",
+  "en": "Haruhi Trial Deck Custom",
   "box": "deckinfo"
  },
  {
@@ -1736,7 +1736,7 @@
  {
   "id": "b:4801729b.105.4",
   "jp": "超電磁砲　ＴＤ改",
-  "en": "Railgun TD Custom",
+  "en": "Railgun Trial Deck Custom",
   "box": "deckinfo"
  },
  {
@@ -1748,13 +1748,13 @@
  {
   "id": "b:4801729b.107.4",
   "jp": "学園都市最強と妹達",
-  "en": "City's Strongest & Sisters",
+  "en": "Academy City's Strongest & the Sisters",
   "box": "deckinfo"
  },
  {
   "id": "b:4801729b.108.4",
   "jp": "AB&クド　ＴＤ改",
-  "en": "AB & Kud TD Custom",
+  "en": "Angel Beats! & Kud Trial Deck Custom",
   "box": "deckinfo"
  },
  {
@@ -1772,7 +1772,7 @@
  {
   "id": "b:4801729b.111.4",
   "jp": "ｉＭ＠Ｓ　ＴＤ改",
-  "en": "THE IDOLM@STER Custom",
+  "en": "THE IDOLM@STER Trial Deck Custom",
   "box": "deckinfo"
  },
  {
@@ -1784,13 +1784,13 @@
  {
   "id": "b:4801729b.113.4",
   "jp": "ｉＭ＠Ｓ　最優秀歌手",
-  "en": "iM@S Best Singer",
+  "en": "THE IDOLM@STER Best Singer",
   "box": "deckinfo"
  },
  {
   "id": "b:4801729b.114.4",
   "jp": "Ｆａｔｅ　ＴＤ改",
-  "en": "Fate TD Custom",
+  "en": "Fate Trial Deck Custom",
   "box": "deckinfo"
  },
  {
@@ -1808,7 +1808,7 @@
  {
   "id": "b:4801729b.117.4",
   "jp": "ミルキィ　ＴＤ改",
-  "en": "Milky Holmes TD Custom",
+  "en": "Milky Holmes Trial Deck Custom",
   "box": "deckinfo"
  },
  {
@@ -1826,7 +1826,7 @@
  {
   "id": "b:4801729b.120.4",
   "jp": "マクロスＦ　ＴＤ改",
-  "en": "Macross Frontier TD Custom",
+  "en": "Macross Frontier Trial Deck Custom",
   "box": "deckinfo"
  },
  {
@@ -1892,7 +1892,7 @@
  {
   "id": "b:4801729b.131.4",
   "jp": "宝石魔術と錬鉄の英霊",
-  "en": "Jewels & Iron Heroic Spirit",
+  "en": "Jewel Magic & Heroic Spirit of Iron",
   "box": "deckinfo"
  },
  {
@@ -1982,7 +1982,7 @@
  {
   "id": "b:14ef4ee1.0.13",
   "jp": "なのはデッキホルダー黄",
-  "en": "Nanoha Deck Holder: Yellow",
+  "en": "Magical Girl Lyrical Nanoha Deck Holder: Yellow",
   "box": "dbfolderitem"
  },
  {
@@ -1994,7 +1994,7 @@
  {
   "id": "b:14ef4ee1.0.15",
   "jp": "なのはデッキホルダー緑",
-  "en": "Nanoha Deck Holder: Green",
+  "en": "Magical Girl Lyrical Nanoha Deck Holder: Green",
   "box": "dbfolderitem"
  },
  {
@@ -2006,7 +2006,7 @@
  {
   "id": "b:14ef4ee1.0.17",
   "jp": "なのはデッキホルダー赤",
-  "en": "Nanoha Deck Holder: Red",
+  "en": "Magical Girl Lyrical Nanoha Deck Holder: Red",
   "box": "dbfolderitem"
  },
  {
@@ -2018,7 +2018,7 @@
  {
   "id": "b:14ef4ee1.0.19",
   "jp": "なのはデッキホルダー青",
-  "en": "Nanoha Deck Holder: Blue",
+  "en": "Magical Girl Lyrical Nanoha Deck Holder: Blue",
   "box": "dbfolderitem"
  },
  {
@@ -2030,7 +2030,7 @@
  {
   "id": "b:14ef4ee1.0.21",
   "jp": "ハルヒデッキホルダー黄",
-  "en": "Haruhi Deck Holder: Yellow",
+  "en": "Haruhi Suzumiya Deck Holder: Yellow",
   "box": "dbfolderitem"
  },
  {
@@ -2042,7 +2042,7 @@
  {
   "id": "b:14ef4ee1.0.23",
   "jp": "ハルヒデッキホルダー緑",
-  "en": "Haruhi Deck Holder: Green",
+  "en": "Haruhi Suzumiya Deck Holder: Green",
   "box": "dbfolderitem"
  },
  {
@@ -2054,7 +2054,7 @@
  {
   "id": "b:14ef4ee1.0.25",
   "jp": "ハルヒデッキホルダー赤",
-  "en": "Haruhi Deck Holder: Red",
+  "en": "Haruhi Suzumiya Deck Holder: Red",
   "box": "dbfolderitem"
  },
  {
@@ -2066,7 +2066,7 @@
  {
   "id": "b:14ef4ee1.0.27",
   "jp": "ハルヒデッキホルダー青",
-  "en": "Haruhi Deck Holder: Blue",
+  "en": "Haruhi Suzumiya Deck Holder: Blue",
   "box": "dbfolderitem"
  },
  {
@@ -2078,7 +2078,7 @@
  {
   "id": "b:14ef4ee1.0.29",
   "jp": "禁書目録デッキホルダー黄",
-  "en": "Index Deck Holder: Yellow",
+  "en": "A Certain Magical Index Deck Holder: Yellow",
   "box": "dbfolderitem"
  },
  {
@@ -2090,7 +2090,7 @@
  {
   "id": "b:14ef4ee1.0.31",
   "jp": "禁書目録デッキホルダー青",
-  "en": "Index Deck Holder: Blue",
+  "en": "A Certain Magical Index Deck Holder: Blue",
   "box": "dbfolderitem"
  },
  {
@@ -2102,7 +2102,7 @@
  {
   "id": "b:14ef4ee1.0.33",
   "jp": "超電磁砲デッキホルダー緑",
-  "en": "Railgun Deck Holder: Green",
+  "en": "A Certain Scientific Railgun Deck Holder: Green",
   "box": "dbfolderitem"
  },
  {
@@ -2114,7 +2114,7 @@
  {
   "id": "b:14ef4ee1.0.35",
   "jp": "超電磁砲デッキホルダー赤",
-  "en": "Railgun Deck Holder: Red",
+  "en": "A Certain Scientific Railgun Deck Holder: Red",
   "box": "dbfolderitem"
  },
  {
@@ -2174,7 +2174,7 @@
  {
   "id": "b:14ef4ee1.0.45",
   "jp": "アイマスデッキホルダー黄",
-  "en": "THE IDOLM@STER Holder: Yellow",
+  "en": "THE IDOLM@STER Deck Holder: Yellow",
   "box": "dbfolderitem"
  },
  {
@@ -2186,7 +2186,7 @@
  {
   "id": "b:14ef4ee1.0.47",
   "jp": "アイマスデッキホルダー緑",
-  "en": "THE IDOLM@STER Holder: Green",
+  "en": "THE IDOLM@STER Deck Holder: Green",
   "box": "dbfolderitem"
  },
  {
@@ -2198,7 +2198,7 @@
  {
   "id": "b:14ef4ee1.0.49",
   "jp": "アイマスデッキホルダー赤",
-  "en": "THE IDOLM@STER Holder: Red",
+  "en": "THE IDOLM@STER Deck Holder: Red",
   "box": "dbfolderitem"
  },
  {
@@ -2210,7 +2210,7 @@
  {
   "id": "b:14ef4ee1.0.51",
   "jp": "アイマスデッキホルダー青",
-  "en": "THE IDOLM@STER Holder: Blue",
+  "en": "THE IDOLM@STER Deck Holder: Blue",
   "box": "dbfolderitem"
  },
  {
@@ -2318,7 +2318,7 @@
  {
   "id": "b:14ef4ee1.0.69",
   "jp": "マクロスＦデッキホルダー黄",
-  "en": "Macross Frontier Holder: Yellow",
+  "en": "Macross Frontier Deck Holder: Yellow",
   "box": "dbfolderitem"
  },
  {
@@ -2330,7 +2330,7 @@
  {
   "id": "b:14ef4ee1.0.71",
   "jp": "マクロスＦデッキホルダー緑",
-  "en": "Macross Frontier Holder: Green",
+  "en": "Macross Frontier Deck Holder: Green",
   "box": "dbfolderitem"
  },
  {
@@ -2342,7 +2342,7 @@
  {
   "id": "b:14ef4ee1.0.73",
   "jp": "マクロスＦデッキホルダー赤",
-  "en": "Macross Frontier Holder: Red",
+  "en": "Macross Frontier Deck Holder: Red",
   "box": "dbfolderitem"
  },
  {
@@ -2354,7 +2354,7 @@
  {
   "id": "b:14ef4ee1.0.75",
   "jp": "マクロスＦデッキホルダー青",
-  "en": "Macross Frontier Holder: Blue",
+  "en": "Macross Frontier Deck Holder: Blue",
   "box": "dbfolderitem"
  },
  {
@@ -2438,7 +2438,7 @@
  {
   "id": "b:14ef4ee1.1.13",
   "jp": "なのはプレイマット１",
-  "en": "Nanoha Play Mat 1",
+  "en": "Magical Girl Lyrical Nanoha Play Mat 1",
   "box": "dbsheetitem"
  },
  {
@@ -2450,7 +2450,7 @@
  {
   "id": "b:14ef4ee1.1.15",
   "jp": "なのはプレイマット２",
-  "en": "Nanoha Play Mat 2",
+  "en": "Magical Girl Lyrical Nanoha Play Mat 2",
   "box": "dbsheetitem"
  },
  {
@@ -2462,7 +2462,7 @@
  {
   "id": "b:14ef4ee1.1.17",
   "jp": "ハルヒプレイマット１",
-  "en": "Haruhi Play Mat 1",
+  "en": "The Melancholy of Haruhi Suzumiya Play Mat 1",
   "box": "dbsheetitem"
  },
  {
@@ -2474,7 +2474,7 @@
  {
   "id": "b:14ef4ee1.1.19",
   "jp": "ハルヒプレイマット２",
-  "en": "Haruhi Play Mat 2",
+  "en": "The Melancholy of Haruhi Suzumiya Play Mat 2",
   "box": "dbsheetitem"
  },
  {
@@ -2486,7 +2486,7 @@
  {
   "id": "b:14ef4ee1.1.21",
   "jp": "禁書目録プレイマット１",
-  "en": "Index Play Mat 1",
+  "en": "A Certain Magical Index Play Mat 1",
   "box": "dbsheetitem"
  },
  {
@@ -2498,7 +2498,7 @@
  {
   "id": "b:14ef4ee1.1.23",
   "jp": "禁書目録プレイマット２",
-  "en": "Index Play Mat 2",
+  "en": "A Certain Magical Index Play Mat 2",
   "box": "dbsheetitem"
  },
  {
@@ -2510,7 +2510,7 @@
  {
   "id": "b:14ef4ee1.1.25",
   "jp": "超電磁砲プレイマット１",
-  "en": "Railgun Play Mat 1",
+  "en": "A Certain Scientific Railgun Play Mat 1",
   "box": "dbsheetitem"
  },
  {
@@ -2522,7 +2522,7 @@
  {
   "id": "b:14ef4ee1.1.27",
   "jp": "超電磁砲プレイマット２",
-  "en": "Railgun Play Mat 2",
+  "en": "A Certain Scientific Railgun Play Mat 2",
   "box": "dbsheetitem"
  },
  {
@@ -2558,7 +2558,7 @@
  {
   "id": "b:14ef4ee1.1.33",
   "jp": "クドプレイマット１",
-  "en": "Kud Play Mat 1",
+  "en": "Kud Wafter Play Mat 1",
   "box": "dbsheetitem"
  },
  {
@@ -2570,7 +2570,7 @@
  {
   "id": "b:14ef4ee1.1.35",
   "jp": "クドプレイマット２",
-  "en": "Kud Play Mat 2",
+  "en": "Kud Wafter Play Mat 2",
   "box": "dbsheetitem"
  },
  {
@@ -2732,7 +2732,7 @@
  {
   "id": "b:14ef4ee1.2.14",
   "jp": "涼宮ハルヒの憂鬱スキン",
-  "en": "Haruhi Suzumiya Skin",
+  "en": "The Melancholy of Haruhi Suzumiya Skin",
   "box": "dbskinitem"
  },
  {
@@ -2876,7 +2876,7 @@
  {
   "id": "b:14ef4ee1.3.13",
   "jp": "なのはスリーブ１",
-  "en": "Nanoha Sleeves 1",
+  "en": "Magical Girl Lyrical Nanoha Sleeves 1",
   "box": "dbsleeveitem"
  },
  {
@@ -2888,7 +2888,7 @@
  {
   "id": "b:14ef4ee1.3.15",
   "jp": "なのはスリーブ２",
-  "en": "Nanoha Sleeves 2",
+  "en": "Magical Girl Lyrical Nanoha Sleeves 2",
   "box": "dbsleeveitem"
  },
  {
@@ -2900,7 +2900,7 @@
  {
   "id": "b:14ef4ee1.3.17",
   "jp": "なのはスリーブ３",
-  "en": "Nanoha Sleeves 3",
+  "en": "Magical Girl Lyrical Nanoha Sleeves 3",
   "box": "dbsleeveitem"
  },
  {
@@ -2912,7 +2912,7 @@
  {
   "id": "b:14ef4ee1.3.19",
   "jp": "ハルヒスリーブ１",
-  "en": "Haruhi Sleeves 1",
+  "en": "The Melancholy of Haruhi Suzumiya Sleeves 1",
   "box": "dbsleeveitem"
  },
  {
@@ -2924,7 +2924,7 @@
  {
   "id": "b:14ef4ee1.3.21",
   "jp": "ハルヒスリーブ２",
-  "en": "Haruhi Sleeves 2",
+  "en": "The Melancholy of Haruhi Suzumiya Sleeves 2",
   "box": "dbsleeveitem"
  },
  {
@@ -2936,7 +2936,7 @@
  {
   "id": "b:14ef4ee1.3.23",
   "jp": "ハルヒスリーブ３",
-  "en": "Haruhi Sleeves 3",
+  "en": "The Melancholy of Haruhi Suzumiya Sleeves 3",
   "box": "dbsleeveitem"
  },
  {
@@ -2972,7 +2972,7 @@
  {
   "id": "b:14ef4ee1.3.29",
   "jp": "超電磁砲スリーブ１",
-  "en": "Scientific Railgun Sleeves 1",
+  "en": "A Certain Scientific Railgun Sleeves 1",
   "box": "dbsleeveitem"
  },
  {
@@ -2984,7 +2984,7 @@
  {
   "id": "b:14ef4ee1.3.31",
   "jp": "超電磁砲スリーブ２",
-  "en": "Scientific Railgun Sleeves 2",
+  "en": "A Certain Scientific Railgun Sleeves 2",
   "box": "dbsleeveitem"
  },
  {
@@ -3338,7 +3338,7 @@
  {
   "id": "b:14ef4ee1.4.29",
   "jp": "涼宮ハルヒの憂鬱ボイス１",
-  "en": "Haruhi Suzumiya Voice 1",
+  "en": "The Melancholy of Haruhi Suzumiya Voice 1",
   "box": "dbvoicesetitem"
  },
  {
@@ -3350,7 +3350,7 @@
  {
   "id": "b:14ef4ee1.4.31",
   "jp": "涼宮ハルヒの憂鬱ボイス２",
-  "en": "Haruhi Suzumiya Voice 2",
+  "en": "The Melancholy of Haruhi Suzumiya Voice 2",
   "box": "dbvoicesetitem"
  },
  {
@@ -3362,7 +3362,7 @@
  {
   "id": "b:14ef4ee1.4.33",
   "jp": "涼宮ハルヒの憂鬱ボイス３",
-  "en": "Haruhi Suzumiya Voice 3",
+  "en": "The Melancholy of Haruhi Suzumiya Voice 3",
   "box": "dbvoicesetitem"
  },
  {
@@ -3374,7 +3374,7 @@
  {
   "id": "b:14ef4ee1.4.35",
   "jp": "涼宮ハルヒの憂鬱ボイス４",
-  "en": "Haruhi Suzumiya Voice 4",
+  "en": "The Melancholy of Haruhi Suzumiya Voice 4",
   "box": "dbvoicesetitem"
  },
  {
@@ -3386,7 +3386,7 @@
  {
   "id": "b:14ef4ee1.4.37",
   "jp": "涼宮ハルヒの憂鬱ボイス５",
-  "en": "Haruhi Suzumiya Voice 5",
+  "en": "The Melancholy of Haruhi Suzumiya Voice 5",
   "box": "dbvoicesetitem"
  },
  {
@@ -4016,7 +4016,7 @@
  {
   "id": "b:7c6d1018.0.33",
   "jp": "世界随一を誇る、白黒学園{br}研究棟の医学レベルを体感！{br}特別健診フルコース{br}【体？、学↑↑↑、他↑↑】",
-  "en": "World-class full checkup at the academy's Research Building!{br}[Stamina ?, Academics ↑↑↑,{br}Other ↑↑]",
+  "en": "Experience world-class care!{br}Full checkup at Shirokuro{br}Academy's Research Building!{br}[Stamina ?, Academics ↑↑↑, Other ↑↑]",
   "box": "dbuseitemlist"
  },
  {
@@ -4172,7 +4172,7 @@
  {
   "id": "b:7c6d1018.0.60",
   "jp": "白黒学園初等部の必修項目{br}５０音表、掛け算九九の次は{br}これを覚えよう！{br}【学↑】",
-  "en": "A must in the academy's elementary school division, right after your ABCs and times tables!{br}[Academics ↑]",
+  "en": "Required in Shirokuro Academy's{br}elementary school division! Learn it{br}after your ABCs and times tables!{br}[Academics ↑]",
   "box": "dbuseitemlist"
  },
  {
@@ -4580,7 +4580,7 @@
  {
   "id": "b:7c6d1018.0.128",
   "jp": "そのタッチや息づかいさえも{br}精密に再現！　ルノワールの{br}作品の数々を多数収録{br}【魅↑↑↑、学↑↑、他↑】",
-  "en": "A host of Renoir's works, alive to the last brushstroke!{br}[Charm ↑↑↑, Academics ↑↑,{br}Other ↑]",
+  "en": "Renoir's paintings, reproduced{br}in all their vitality, down to{br}the last brushstroke!{br}[Charm ↑↑↑, Academics ↑↑, Other ↑]",
   "box": "dbuseitemlist"
  },
  {
@@ -4724,7 +4724,7 @@
  {
   "id": "b:7c6d1018.0.153",
   "jp": "前触れもなく振り込まれた{br}異例の仕送り　実家で何か{br}臨時収入でもあったのか？{br}【所持金↑↑↑】",
-  "en": "An unusual sum from home, sent without warning. Did the family come into some extra cash?{br}[Funds ↑↑↑]",
+  "en": "An unusual sum from home,{br}sent without warning. Did the family{br}come into some extra cash?{br}[Funds ↑↑↑]",
   "box": "dbuseitemlist"
  },
  {
@@ -4784,7 +4784,7 @@
  {
   "id": "b:7c6d1018.0.163",
   "jp": "見た事もない色と形をした{br}結晶を含んだ原石{br}かすかな波動を感じる…{br}【所持金？、所持ＣＶＰ？】",
-  "en": "Raw stone with crystals of a color and shape you've never seen. You sense a faint pulse...{br}[Funds ?, CVP ?]",
+  "en": "Raw stone with crystals of a{br}color and shape you've never seen.{br}You sense a faint pulse...{br}[Funds ?, CVP ?]",
   "box": "dbuseitemlist"
  },
  {
@@ -4826,7 +4826,7 @@
  {
   "id": "b:7c6d1018.0.170",
   "jp": "白黒学園特別功労章",
-  "en": "Shirokuro Academy Merit Medal",
+  "en": "Shirokuro Academy Special Merit Medal",
   "box": "dbuseitemlist"
  },
  {
@@ -4874,7 +4874,7 @@
  {
   "id": "b:7c6d1018.0.178",
   "jp": "白黒学園特別栄誉章",
-  "en": "Shirokuro Academy Honor Medal",
+  "en": "Shirokuro Academy Special Honor Medal",
   "box": "dbuseitemlist"
  },
  {

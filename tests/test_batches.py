@@ -82,6 +82,8 @@ def test_honorifics_after_the_hero_stay(repo):
     line = {"jp": "ねえ、{given}くん。", "box": "message"}
     assert batches.game_problems(line, "Hey, {given}-kun.") == []
     assert batches.game_problems(line, "Hey, {given}.") == ["{given}くん needs {given}-kun"]
+    lord = {"jp": "かたじけない、{given}殿！", "box": "message"}
+    assert batches.game_problems(lord, "My thanks, {given}!") == ["{given}殿 needs {given}-dono"]
     full = {"jp": "{family}{given}君のことが", "box": "message"}
     assert batches.game_problems(full, "You, {given} {family}-kun, are the one.") == []
 

@@ -284,7 +284,7 @@
  {
   "id": "ev0263-94",
   "jp": "（私はスパイなんだよ！？\\n　そんなことしたら、{given}さんまで！）",
-  "en": "(I'm a spy, remember!? If you do that, then you'll be in trouble too, {given}-san!)",
+  "en": "(I'm a spy, remember!? If you do that, {given}-san, you could end up like me!)",
   "box": "message",
   "speaker": "瀬利奈"
  },

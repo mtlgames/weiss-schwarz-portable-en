@@ -756,7 +756,7 @@
  {
   "id": "a:110",
   "jp": "{i:ea40} [② このカードを思い出にする] あなたのクライマックス置場に「覚醒の時」が置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を見て「マスター はやて」を1枚まで選び、このカードがいた枠に置く。その山札をシャッフルする。",
-  "en": "{i:ea40} [(2) Put this card into your memory] When \"Time of Awakening\" is placed in your climax area, you may pay the cost. If you do, search your deck for up to 1 \"Master Hayate\", put it in the slot this card was in, and shuffle your deck.",
+  "en": "{i:ea40} [(2) Put this card into your memory] When \"Time of Awakening\" is placed in your climax area, you may pay the cost. If you do, search your deck for up to 1 \"Hayate, Master\", put it in the slot this card was in, and shuffle your deck.",
   "box": "ability",
   "card": "NA/W12-081"
  },
@@ -2337,7 +2337,7 @@
  {
   "id": "a:339",
   "jp": "{i:ea41} 他のあなたの、「守護騎士シャマル＆守護獣ザフィーラ」と「カリム・グラシア」がいるなら、 このカードのパワーを＋2000。",
-  "en": "{i:ea41} If you have another \"Guardian Knight Shamal & Beast Zafira\" and another \"Carim Gracia\", this card gets +2000 power.",
+  "en": "{i:ea41} If you have another \"Shamal, Guardian Knight & Zafira, Guardian Beast\" and another \"Carim Gracia\", this card gets +2000 power.",
   "box": "ability",
   "card": "NS/W04-081R"
  },
@@ -3504,7 +3504,7 @@
  {
   "id": "a:508",
   "jp": "{i:ea40} [④ 手札の「聖ジョージの聖域」を1枚控え室に置く] 相手のターンのカウンターステップの始めに、 あなたはコストを払ってよい。 そうしたら、あなたはこのカードとバトル中のレベル1以上のキャラを１枚選び、山札の下に置く。",
-  "en": "{i:ea40} [(4) Put a \"St. George's Sanctuary\" from your hand into the waiting room] At the beginning of the counter step of your opponent's turn, you may pay the cost. If you do, choose this card's level 1 or higher battle opponent, and put it on the bottom of the deck.",
+  "en": "{i:ea40} [(4) Put a \"Saint George's Sanctuary\" from your hand into the waiting room] At the beginning of the counter step of your opponent's turn, you may pay the cost. If you do, choose this card's level 1 or higher battle opponent, and put it on the bottom of the deck.",
   "box": "ability",
   "card": "ID/W10-086"
  },
@@ -3595,7 +3595,7 @@
  {
   "id": "a:521",
   "jp": "{i:ea40} [①] あなたがこのカードの『助太刀』を使った時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「明るい親子 愛＆舞」を1枚選び、思い出にする。",
-  "en": "{i:ea40} [(1)] When you use this card's \"Backup\", you may pay the cost. If you do, choose 1 \"Cheerful Mother & Daughter, Ai & Mai\" in your waiting room, and put it into your memory.",
+  "en": "{i:ea40} [(1)] When you use this card's \"Backup\", you may pay the cost. If you do, choose 1 \"Ai & Mai, Cheerful Mother & Daughter\" in your waiting room, and put it into your memory.",
   "box": "ability",
   "card": "IM/SE04-02"
  },
@@ -3769,7 +3769,7 @@
  {
   "id": "a:546",
   "jp": "{i:ea42} [あなたのキャラを1枚{i:ea46}し、あなたの思い出置場の「明るい親子 愛＆舞」を1枚控え室に置く] あなたは相手の控え室のカードを1枚選び、山札の上に置く。",
-  "en": "{i:ea42} [{i:ea46} 1 of your characters, and put a \"Cheerful Mother & Daughter, Ai & Mai\" from your memory into the waiting room] Choose 1 card in your opponent's waiting room, and put it on the top of the deck.",
+  "en": "{i:ea42} [{i:ea46} 1 of your characters, and put an \"Ai & Mai, Cheerful Mother & Daughter\" from your memory into the waiting room] Choose 1 card in your opponent's waiting room, and put it on the top of the deck.",
   "box": "ability",
   "card": "IM/SE04-24"
  },
@@ -3845,7 +3845,7 @@
  {
   "id": "a:558",
   "jp": "{i:ea40} 絆／「マルチアーティスト絵理」 [あなたの山札の上から1枚をクロック置場に置く] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「マルチアーティスト絵理」を1枚選び、手札に戻す）",
-  "en": "{i:ea40} Bond/\"Multi-Artist Eri\" [Put the top card of your deck into your clock] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Multi-Artist Eri\" in your waiting room, and return it to your hand)",
+  "en": "{i:ea40} Bond/\"Eri, Multitalented Artist\" [Put the top card of your deck into your clock] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Eri, Multitalented Artist\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "IM/SE04-34"
  },
@@ -3873,7 +3873,7 @@
  {
   "id": "a:562",
   "jp": "{i:ea40} チェンジ [① このカードをクロック置場に置く] あなたのアンコールステップの始めに、 このカードが{i:ea46}しているなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「トラブルガール ハルヒ」を1枚選び、このカードがいた枠に置く。",
-  "en": "{i:ea40} Change [(1) Put this card into your clock] At the beginning of your encore step, if this card is {i:ea46}, you may pay the cost. If you do, choose 1 \"Trouble Girl Haruhi\" in your waiting room, and put it in the slot this card was in.",
+  "en": "{i:ea40} Change [(1) Put this card into your clock] At the beginning of your encore step, if this card is {i:ea46}, you may pay the cost. If you do, choose 1 \"Haruhi, Trouble Girl\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "SY/W08-066"
  },
@@ -3983,7 +3983,7 @@
  {
   "id": "a:578",
   "jp": "{i:ea40} チェンジ [① このカードをクロック置場に置く] あなたのアンコールステップの始めに、 このカードが{i:ea46}しているなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「異時間同位体 みくる＆みくる（大）」を1枚選び、このカードがいた枠に置く。",
-  "en": "{i:ea40} Change [(1) Put this card into your clock] At the beginning of your encore step, if this card is {i:ea46}, you may pay the cost. If you do, choose 1 \"Temporal Variants, Mikuru & Mikuru (Adult)\" in your waiting room, and put it in the slot this card was in.",
+  "en": "{i:ea40} Change [(1) Put this card into your clock] At the beginning of your encore step, if this card is {i:ea46}, you may pay the cost. If you do, choose 1 \"Mikuru & Mikuru (Adult), Temporal Variants\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "SY/W08-031R"
  },
@@ -4344,7 +4344,7 @@
  {
   "id": "a:630",
   "jp": "{i:ea40} [①] このカードが舞台から控え室に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「ウェイトレスみくる」を1枚選び、このカードがいた枠に{i:ea46}して置く。",
-  "en": "{i:ea40} [(1)] When this card is put into the waiting room from the stage, you may pay the cost. If you do, choose 1 \"Waitress Mikuru\" in your waiting room, and put it {i:ea46} in the slot this card was in.",
+  "en": "{i:ea40} [(1)] When this card is put into the waiting room from the stage, you may pay the cost. If you do, choose 1 \"Mikuru, Waitress\" in your waiting room, and put it {i:ea46} in the slot this card was in.",
   "box": "ability",
   "card": "SY/W08-042"
  },

@@ -73,14 +73,14 @@
  {
   "id": "ev0755-38",
   "jp": "今話題のアニメのヒロインにするか\\n往年の偉大な特撮ヒーローにするか‥‥",
-  "en": "Should I go with the heroine of the anime everybody's talkin' about, or a great superhero of days gone by...?",
+  "en": "Should I go with the heroine of the anime everybody's talkin' about, or a legendary hero from an old superhero show...?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0755-39",
   "jp": "カッチョイイ巨大ロボにするか‥‥\\nはたまた歴史的な戦国武将の絵とか‥‥",
-  "en": "Or a super cool giant robot...? Or maybe even a picture of a historic warlord...?",
+  "en": "Or a super cool giant robot...? Or maybe even a picture of a historic Sengoku warlord...?",
   "box": "message",
   "speaker": "瀬利奈"
  },
@@ -100,14 +100,14 @@
  {
   "id": "ev0755-42",
   "jp": "おお！　その発想は失念していたのでゴザル！\\n御助言感謝しますぞ、{given}殿！",
-  "en": "Ooh! That idea had quite escaped me, good sir! I thank thee for thy counsel, my lord {given}!",
+  "en": "Ooh! That idea had quite escaped me, good sir! I thank thee for thy counsel, {given}-dono!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0755-43",
   "jp": "（殿‥‥？）",
-  "en": "(\"My lord\"...?)",
+  "en": "(\"-dono\"...?)",
   "box": "message"
  },
  {

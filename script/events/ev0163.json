@@ -291,7 +291,7 @@
  {
   "id": "ev0163-97",
   "jp": "そんなに！？",
-  "en": "That many!?",
+  "en": "Seriously!?",
   "box": "message"
  },
  {
@@ -348,7 +348,7 @@
  {
   "id": "ev0163-112",
   "jp": "‥‥‥‥{family}君からもらった羊だ。",
-  "en": "......The sheep you gave me, {family}-kun.",
+  "en": "......My stuffed sheep, {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },

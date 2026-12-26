@@ -18,6 +18,7 @@ import textcodec
 from editions import ROOT
 
 SCRIPT = ROOT / "script"
+SCENE_LINES = SCRIPT / "scene_lines.json"
 KEEP = ("en", "status", "note", "max", "dup")  # fields a rerun carries over
 
 # punctuation the English build draws as ASCII with no translator involved
@@ -48,6 +49,12 @@ def load():
 def _event(name):
     m = re.fullmatch(r"LUA/EVENT/EVENT(\d+)\.LUA", name)
     return m and int(m[1])
+
+
+def scene(name):
+    """The scene (ev0339) an event script plays, "" for other files."""
+    number = _event(name)
+    return "" if number is None else f"ev{number:04d}"
 
 
 def lua_sources(files, names):
@@ -188,9 +195,15 @@ def entries(found=None):
 
 
 def existing():
-    """-> {script file: [entry]} as committed."""
+    """-> {script file: [entry]} as committed, without the scene lines."""
     return {p.relative_to(SCRIPT).with_suffix("").as_posix(): json.loads(p.read_text(encoding="utf-8"))
-            for p in sorted(SCRIPT.rglob("*.json"))}
+            for p in sorted(SCRIPT.rglob("*.json")) if p != SCENE_LINES}
+
+
+def scene_lines():
+    """-> [entry with `scene`, and `name` where the scene names the wrong speaker]: the English a line of an event takes
+    in that scene only, instead of the one every scene with the same Japanese shares. Written by hand."""
+    return json.loads(SCENE_LINES.read_text(encoding="utf-8"))
 
 
 def merged(fresh, old):

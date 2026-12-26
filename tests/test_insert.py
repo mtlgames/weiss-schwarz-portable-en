@@ -1,4 +1,5 @@
 """Phase 5: a build with every string replaced (the marker build) reads the new text wherever the game read the old one."""
+import json
 import re
 import struct
 import sys
@@ -19,6 +20,7 @@ import gamefont
 import insert
 import luac
 import luatext
+import scenes
 import textcodec
 from editions import EDITIONS
 
@@ -136,6 +138,27 @@ def test_tables_and_scripts_hold_the_new_strings(archive, texts):
     assert replaced > 30000
 
 
+def test_a_scene_line_holds_in_its_scene_only_and_corrects_the_speaker():
+    """The hero's "ああ。" is "Yeah."; Minami's in ev0291 is not. ev0328 credits a line of Serina's to the hero."""
+    files, names = extract.load()
+    lines = extract.scene_lines()
+    shared = insert.english(extract.existing())
+    assert not {e["id"] for e in lines} & {e["id"] for es in extract.existing().values() for e in es}
+    assert all(e["en"] != shared[e["jp"]] or "name" in e for e in lines), "a scene line that says what every scene says"
+    changed = insert.scripts(files, insert.Lookup(shared), names, lines)
+    hashes = {extract.scene(name): h for h, name in names.items()}
+
+    def said(scene):
+        return [(rest[0], rest[1]) for _, kind, *rest in scenes.rows(scenes.flow(changed[hashes[scene]])) if kind == "line"]
+
+    assert "Indeed." in [textcodec.decode(text) for _, text in said("ev0291")]
+    assert "Yeah." in [textcodec.decode(text) for _, text in said("ev0218")]
+    speaker = {textcodec.decode(text)[:9]: textcodec.decode(who) for who, text in said("ev0328")}
+    assert speaker["Yup, it's"] == "Serina"
+    with pytest.raises(ValueError, match="not in that scene"):
+        insert.scripts(files, insert.Lookup(shared), names, [{**lines[0], "scene": "ev0012"}])
+
+
 def test_listings_give_the_new_lengths(archive):
     """X/Y.BXI names each table with its unpacked length; the loader reads that many bytes."""
     files, names, changed = archive
@@ -158,7 +181,9 @@ def test_fonts_only_change_the_latin_letters(archive):
         h = brp.name_hash(name)
         (height, old), (_, new) = gamefont.load(files[h][0]), gamefont.load(changed[h])
         assert len(files[h][0]) == len(changed[h])
-        assert {c for c in old if old[c] != new[c]} <= {*map(ord, gamefont.ASCII), *gamefont.ALIASES}
+        gone, narrow = set(old) - set(new), set(map(ord, gamefont.NARROW.values()))
+        assert set(new) - set(old) == narrow and len(gone) == len(narrow) and all(0x4E00 <= c <= 0x9FFF for c in gone)
+        assert {c for c in old if c in new and old[c] != new[c]} <= {*map(ord, gamefont.ASCII), *gamefont.ALIASES}
         assert all(len(pixels) == width * height for width, pixels in new.values())
         assert set(map(ord, gamefont.ASCII)) <= set(new)
 
@@ -183,6 +208,18 @@ def test_names_kept_in_ram_fit_their_slot():
     """FONT TEXTRAMSET copies a drawn name into 256 x 16 pixels without a check: a wider one overwrites the heap."""
     table = fit.budgets()
     assert all(table[g][0] <= 256 for g in ("deck-name", "trial-deck", "rival-label", "rival-name"))
+
+
+def test_narrow_letters_only_where_the_normal_ones_overflow():
+    deck = next(e for e in json.loads((ROOT / "script/bin/menu.json").read_text(encoding="utf-8")) + json.loads(
+        (ROOT / "script/bin/database.json").read_text(encoding="utf-8")) if e["id"] == "b:4801729b.111.4")
+    table = fit.budgets()
+    long = "THE IDOLM@STER Trial Deck Custom"
+    assert fit.drawn(deck, "Mono-Red", table) == "Mono-Red"
+    assert fit.drawn(deck, long, table) == fit.gamefont.narrow(long) != long
+    assert fit.entry_faults(deck, long, table) == []
+    talk = {"id": "ev1-1", "jp": "あ", "box": "message"}
+    assert fit.drawn(talk, "a long line of talk " * 20, table) == "a long line of talk " * 20
 
 
 def test_layout_breaks_at_spaces():

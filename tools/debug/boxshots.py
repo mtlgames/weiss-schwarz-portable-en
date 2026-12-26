@@ -1,7 +1,7 @@
 """Proof shots of every text box, for docs/boxes.tsv: plays the routes in boxshots.tsv on a marker build.
 
     python -X utf8 tools/build.py weiss --marker
-    python -X utf8 tools/debug/boxshots.py [ROUTE ...] [--iso ISO] [--jobs 6]
+    python -X utf8 tools/debug/boxshots.py [ROUTE ...] [--iso ISO] [--jobs 6] [--out DIR]
 
 Each route is a scene from scenes.tsv (its own route is played first), event:N or a script path, then words as in
 explore.py: a button presses it and waits, a number waits that many frames, "word*N" repeats it, and "@group" saves the
@@ -13,6 +13,7 @@ import re
 import sys
 import traceback
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 
 from PIL import Image
 
@@ -41,7 +42,7 @@ def routes():
     return out
 
 
-def play(name, iso):
+def play(name, iso, out=SHOTS):
     scene, variables, words = routes()[name]
     target, base_vars, route = warp.scenes().get(scene, (scene, "-", "900 -"))[:3]
     game, saved = None, []
@@ -53,7 +54,7 @@ def play(name, iso):
             if word.startswith("@"):
                 shot = game.shot(f"{word[1:]}.png")
                 with Image.open(shot) as image:
-                    image.convert("RGB").quantize(64).save(SHOTS / f"{word[1:]}.png", optimize=True)
+                    image.convert("RGB").quantize(64).save(out / f"{word[1:]}.png", optimize=True)
                 saved.append(word[1:])
             else:
                 frame = game.play(f"{word} -" if word.isdigit() else f"6 {word};{explore.WAIT} -", 0, frame)
@@ -71,14 +72,15 @@ def main():
     ap.add_argument("route", nargs="*")
     ap.add_argument("--iso", default=str(MARKER))
     ap.add_argument("--jobs", type=int, default=6)
+    ap.add_argument("--out", type=Path, default=SHOTS, help="another folder, for shots of the English build")
     a = ap.parse_args()
-    SHOTS.mkdir(exist_ok=True)
+    a.out.mkdir(parents=True, exist_ok=True)
     table = routes()
     names = a.route or list(table)
     bad = 0
     warp.title_state(a.iso)
     with ThreadPoolExecutor(a.jobs) as ex:
-        for name, (saved, fault) in zip(names, ex.map(lambda n: play(n, a.iso), names)):
+        for name, (saved, fault) in zip(names, ex.map(lambda n: play(n, a.iso, a.out), names)):
             bad += bool(fault)
             print(f"{name}: {', '.join(saved)}{'  FAILED ' + fault if fault else ''}")
     missing = set(fit.budgets()) - {w[1:] for _, _, words in table.values() for w in words if w.startswith("@")}

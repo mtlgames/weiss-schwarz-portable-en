@@ -1230,7 +1230,7 @@
  {
   "id": "e:10ee34",
   "jp": "“管制人格”闇の書の意志",
-  "en": "\"Overseer\" Will of the Book of Darkness",
+  "en": "\"Control Personality\" Will of the Book of Darkness",
   "box": "card-name",
   "card": "NA/W12-076S"
  },
@@ -1244,7 +1244,7 @@
  {
   "id": "e:10ee7c",
   "jp": "マスター はやて",
-  "en": "Master Hayate",
+  "en": "Hayate, Master",
   "box": "card-name",
   "card": "NA/W12-077"
  },
@@ -2357,7 +2357,7 @@
  {
   "id": "e:110ce8",
   "jp": "え～と、それは、あっちのゴミ箱です。{br}やっぱり、サイクリングは大切ですよね！",
-  "en": "Ummm, that one goes in the trash can over there. Cycling really is important, isn't it!",
+  "en": "Ummm, that goes in the bin for recyclables over there.{br}Cycling really is important, isn't it!",
   "box": "card-flavor",
   "card": "IM/S07-053"
  },
@@ -4304,7 +4304,7 @@
  {
   "id": "e:113e68",
   "jp": "家庭科部の部長 あーちゃん先輩",
-  "en": "A-chan-senpai, Home Ec Club President",
+  "en": "A-chan-senpai, Home Economics Club President",
   "box": "card-name",
   "card": "KW/W11-086"
  },
@@ -5859,7 +5859,7 @@
  {
   "id": "e:1163c0",
   "jp": "守護騎士シャマル＆守護獣ザフィーラ",
-  "en": "Guardian Knight Shamal & Beast Zafira",
+  "en": "Shamal, Guardian Knight & Zafira, Guardian Beast",
   "box": "card-name",
   "card": "NS/W04-080"
  },
@@ -6553,7 +6553,7 @@
  {
   "id": "e:11747c",
   "jp": "完全幼女な成人教師 小萌",
-  "en": "Komoe, the Totally Childlike Adult Teacher",
+  "en": "Komoe, Adult Teacher Who Looks Like a Little Girl",
   "box": "card-name",
   "card": "ID/W10-018"
  },
@@ -7113,7 +7113,7 @@
  {
   "id": "e:1181c4",
   "jp": "“最強無敵の電撃姫”美琴",
-  "en": "\"Invincible Electric Princess\" Mikoto",
+  "en": "\"Peerless, Invincible Electric Princess\" Mikoto",
   "box": "card-name",
   "card": "RG/W10-062"
  },
@@ -7575,7 +7575,7 @@
  {
   "id": "e:118cc4",
   "jp": "禁断の魔術師 アウレオルス＝イザード",
-  "en": "Forbidden Sorcerer Aureolus Izzard",
+  "en": "Aureolus Izzard, Forbidden Sorcerer",
   "box": "card-name",
   "card": "ID/W10-095"
  },
@@ -7631,7 +7631,7 @@
  {
   "id": "e:118df8",
   "jp": "聖ジョージの聖域",
-  "en": "St. George's Sanctuary",
+  "en": "Saint George's Sanctuary",
   "box": "card-name",
   "card": "ID/W10-099"
  },
@@ -7799,7 +7799,7 @@
  {
   "id": "e:1192c4",
   "jp": "売れっ子アイドル伊織",
-  "en": "Hit Idol Iori",
+  "en": "Iori, Hit Idol",
   "box": "card-name",
   "card": "IM/SE04-03"
  },
@@ -7834,7 +7834,7 @@
  {
   "id": "e:1193d4",
   "jp": "トロピカルガール響",
-  "en": "Tropical Girl Hibiki",
+  "en": "Hibiki, Tropical Girl",
   "box": "card-name",
   "card": "IM/SE04-05"
  },
@@ -7904,7 +7904,7 @@
  {
   "id": "e:119654",
   "jp": "ビューティフルガール貴音",
-  "en": "Beautiful Girl Takane",
+  "en": "Takane, Beautiful Girl",
   "box": "card-name",
   "card": "IM/SE04-11"
  },
@@ -7946,7 +7946,7 @@
  {
   "id": "e:1197d4",
   "jp": "スペシャルコーチ真",
-  "en": "Special Coach Makoto",
+  "en": "Makoto, Special Coach",
   "box": "card-name",
   "card": "IM/SE04-15"
  },
@@ -8009,7 +8009,7 @@
  {
   "id": "e:1199d8",
   "jp": "明るい親子 愛＆舞",
-  "en": "Cheerful Mother & Daughter, Ai & Mai",
+  "en": "Ai & Mai, Cheerful Mother & Daughter",
   "box": "card-name",
   "card": "IM/SE04-20"
  },
@@ -8051,7 +8051,7 @@
  {
   "id": "e:119b60",
   "jp": "特別審査員 春香",
-  "en": "Special Judge Haruka",
+  "en": "Haruka, Special Judge",
   "box": "card-name",
   "card": "IM/SE04-23"
  },
@@ -8156,7 +8156,7 @@
  {
   "id": "e:119ed4",
   "jp": "マルチアーティスト絵理",
-  "en": "Multi-Artist Eri",
+  "en": "Eri, Multitalented Artist",
   "box": "card-name",
   "card": "IM/SE04-32"
  },
@@ -8436,7 +8436,7 @@
  {
   "id": "e:11a614",
   "jp": "異時間同位体 みくる＆みくる（大）",
-  "en": "Temporal Variants, Mikuru & Mikuru (Adult)",
+  "en": "Mikuru & Mikuru (Adult), Temporal Variants",
   "box": "card-name",
   "card": "SY/W08-026R"
  },
@@ -8926,7 +8926,7 @@
  {
   "id": "e:11b164",
   "jp": "ドジっ娘みくる",
-  "en": "Clumsy Girl Mikuru",
+  "en": "Mikuru, Clumsy Girl",
   "box": "card-name",
   "card": "SY/W08-027"
  },
@@ -9066,7 +9066,7 @@
  {
   "id": "e:11b49c",
   "jp": "ウェイトレスみくる",
-  "en": "Waitress Mikuru",
+  "en": "Mikuru, Waitress",
   "box": "card-name",
   "card": "SY/W08-040"
  },
@@ -9108,7 +9108,7 @@
  {
   "id": "e:11b588",
   "jp": "Xmasパーティ 鶴屋さん＆みくる",
-  "en": "Tsuruya-san & Mikuru at the Xmas Party",
+  "en": "Tsuruya-san & Mikuru at the Christmas Party",
   "box": "card-name",
   "card": "SY/W08-043"
  },
@@ -9122,7 +9122,7 @@
  {
   "id": "e:11b5e4",
   "jp": "ミラクルガール みくる",
-  "en": "Miracle Girl Mikuru",
+  "en": "Mikuru, Miracle Girl",
   "box": "card-name",
   "card": "SY/W08-044"
  },
@@ -9227,7 +9227,7 @@
  {
   "id": "e:11b840",
   "jp": "SOS団団長ハルヒ",
-  "en": "SOS Brigade Chief Haruhi",
+  "en": "Haruhi, SOS Brigade Chief",
   "box": "card-name",
   "card": "SY/W08-052"
  },
@@ -9283,7 +9283,7 @@
  {
   "id": "e:11b980",
   "jp": "超編集長ハルヒ",
-  "en": "Super Editor-in-Chief Haruhi",
+  "en": "Haruhi, Super Editor-in-Chief",
   "box": "card-name",
   "card": "SY/W08-058"
  },
@@ -9374,7 +9374,7 @@
  {
   "id": "e:11bb70",
   "jp": "ボーカリスト ハルヒ",
-  "en": "Vocalist Haruhi",
+  "en": "Haruhi, Vocalist",
   "box": "card-name",
   "card": "SY/W08-065"
  },
@@ -9416,7 +9416,7 @@
  {
   "id": "e:11bc70",
   "jp": "クラッカー ハルヒ",
-  "en": "Party Popper Haruhi",
+  "en": "Haruhi, Party Popper",
   "box": "card-name",
   "card": "SY/W08-068"
  },
@@ -9430,7 +9430,7 @@
  {
   "id": "e:11bcb0",
   "jp": "トラブルガール ハルヒ",
-  "en": "Trouble Girl Haruhi",
+  "en": "Haruhi, Trouble Girl",
   "box": "card-name",
   "card": "SY/W08-069"
  },
@@ -9577,7 +9577,7 @@
  {
   "id": "e:11c038",
   "jp": "ギタリスト 長門",
-  "en": "Guitarist Nagato",
+  "en": "Nagato, Guitarist",
   "box": "card-name",
   "card": "SY/W08-086"
  },
@@ -9683,7 +9683,7 @@
  {
   "id": "e:11c254",
   "jp": "クールガール 長門",
-  "en": "Cool Girl Nagato",
+  "en": "Nagato, Cool Girl",
   "box": "card-name",
   "card": "SY/W08-094"
  },
@@ -10740,7 +10740,7 @@
  {
   "id": "e:11dcd0",
   "jp": "ラブスリンガー シェリル",
-  "en": "Love Slinger Sheryl",
+  "en": "Sheryl, Love Slinger",
   "box": "card-name",
   "card": "MF/S13-019"
  },
@@ -10999,7 +10999,7 @@
  {
   "id": "e:11e2f8",
   "jp": "スターライト納豆 ランカ",
-  "en": "Starlight Natto Ranka",
+  "en": "Ranka, Starlight Natto",
   "box": "card-name",
   "card": "MF/S13-041"
  },
@@ -13470,7 +13470,7 @@
  {
   "id": "e:121ef4",
   "jp": "―――そう、ユメみたモノはただ一つ。{br}この世の、全ての悪の廃絶の為",
-  "en": "--Yes, I dreamed of only one thing. The abolition of all the evils of this world.",
+  "en": "--Yes, I had but one dream.{br}To put an end to all the world's evils.",
   "box": "card-flavor",
   "card": "FS/S03-100"
  },
@@ -15661,7 +15661,7 @@
  {
   "id": "e:125190",
   "jp": "時空管理局提督リンディ",
-  "en": "Lindy, TSAB Admiral",
+  "en": "Lindy, Admiral of the Time-Space Administration Bureau",
   "box": "card-name",
   "card": "N1/WE06-17"
  },

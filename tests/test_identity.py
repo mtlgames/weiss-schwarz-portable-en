@@ -26,16 +26,11 @@ def archive():
     return brp.read_disc("weiss", build.BRP), brp.read_disc("weiss", build.BRH)
 
 
-@pytest.fixture(scope="module")
-def unpacked(archive):
-    data, header = archive
-    return {h: brp.unpacked(data[off:off + size])[0] for h, off, size, _ in brp.index(header)}
-
-
 @pytest.mark.slow
-def test_rebuilt_discs_are_identical(unpacked, tmp_path, monkeypatch):
+def test_rebuilt_discs_are_identical(archive, tmp_path, monkeypatch):
     """Every entry unpacked and handed back to the build: both ISOs equal the dumps."""
-    files = build.replacements(unpacked)
+    data, header = archive
+    files = build.replacements({h: brp.unpacked(data[off:off + size])[0] for h, off, size, _ in brp.index(header)})
     for name, e in EDITIONS.items():
         monkeypatch.setitem(e, "out", tmp_path / f"{name}.iso")
         assert sha1(build.build(name, files)) == sha1(e["rom"]), name
@@ -59,13 +54,15 @@ def test_block_macs_match_the_disc(archive):
     assert plain == archive[0].ljust(size, b"\0")
 
 
-def test_changed_entries_are_repacked(archive, unpacked):
+def test_changed_entries_are_repacked(archive):
     """One entry shrinks in place, one outgrows its slot and moves; every other one is untouched."""
     data, header = archive
     rows = brp.index(header)
+    where = {h: slice(off, off + size) for h, off, size, _ in rows}
     lua = next(h for h, off, _, _ in rows if data[off:off + 4] == b"\x1bLua")
     zipped, _, zipped_size, _ = next(r for r in rows if data[r[1]:r[1] + 2] == b"\x1f\x8b")
-    changed = {lua: unpacked[lua][:100], zipped: unpacked[zipped] + bytes(range(256)) * 4096}
+    changed = {lua: brp.unpacked(data[where[lua]])[0][:100],
+               zipped: brp.unpacked(data[where[zipped]])[0] + bytes(range(256)) * 4096}
     new_data, new_header = brp.pack(data, header, changed)
     after = {h: (off, size, word) for h, off, size, word in brp.index(new_header)}
     for h, off, size, word in rows:

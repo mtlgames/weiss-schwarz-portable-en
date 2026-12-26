@@ -128,13 +128,13 @@
  {
   "id": "e:10cbd0",
   "jp": "なにか起動能力を使う",
-  "en": "Use an ACT ability",
+  "en": "Use an activated ability",
   "box": "choice"
  },
  {
   "id": "e:10cbe8",
   "jp": "起動能力を使わない",
-  "en": "Don't use any ACT abilities",
+  "en": "Don't use activated abilities",
   "box": "choice"
  },
  {

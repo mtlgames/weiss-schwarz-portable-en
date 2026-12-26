@@ -35,6 +35,7 @@ from collections import Counter
 from pathlib import Path
 
 import fit as boxes
+import scenes
 import textcodec
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -52,7 +53,7 @@ FREE = {"{br}"}  # layout codes the English may place freely; one ending in ":" 
 VARIABLE = r"\{(?:given|family|p1|p2)\}"  # a name the game draws
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
 HONORIFICS = {"ちゃん": "-chan", "くん": "-kun", "君": "-kun", "さん": "-san", "先輩": "-senpai", "先生": "-sensei",
-              "様": "-sama"}  # after a glossary name; game_problems asks the same after {given} and {family}
+              "様": "-sama", "殿": "-dono"}  # after a glossary name; game_problems asks the same after {given} and {family}
 NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 LISTS = set()  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
@@ -283,6 +284,21 @@ def glossary():
     return rows
 
 
+_NEAR = []  # the last glossary() asked about, and its rows by first character
+
+
+def terms_near(jp, terms):
+    """The glossary rows that can matter for this line, in order: a Japanese form starts with one of its characters, or
+    the row has none (a rule for every line). 700 rows on each of 30,000 lines took a minute."""
+    if not _NEAR or _NEAR[0] is not terms:
+        by_char = {}
+        for n, (jps, _, _) in enumerate(terms):
+            for key in {j[0] for j in jps if j} or {""}:
+                by_char.setdefault(key, []).append(n)
+        _NEAR[:] = terms, by_char
+    return [terms[n] for n in sorted({n for c in {*jp, ""} for n in _NEAR[1].get(c, ())})]
+
+
 @functools.cache
 def exceptions():
     """{id: [start of a problem that is meant]} from script/exceptions.tsv (id, problem, reason)."""
@@ -330,7 +346,7 @@ def rule_problems(entry, en, terms):
         out.append('ordinal suffix after a variable (write "No. [var]")')
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
-    for jps, ens, avoid in terms:
+    for jps, ens, avoid in terms_near(jp_plain, terms):
         hit = any(has_term(jp_plain, j) for j in jps)
         if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
@@ -344,7 +360,8 @@ def rule_problems(entry, en, terms):
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
     names = [j for jps, _, _ in terms for j in jps]
     for jp_form, en_form in HONORIFICS.items():
-        if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
+        if (jp_form in jp_plain and en_form.lower() not in en.lower()
+                and any(n + jp_form in jp_plain and n + jp_form not in names for n in names)):
             out.append(f"honorific {jp_form} needs {en_form}")
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
@@ -569,15 +586,66 @@ def pairs(names, out, lang2=None):
     return 0
 
 
+def scene_rows(chunks, by_jp, shown):
+    """A scene as it plays (scenes.py), for chapters(): its lines, each choice's answers and what plays only after one
+    of them. `==` marks a line whose entry was shown before or belongs to another scene; `shown` collects the others."""
+    out = []
+
+    def line(who, jp):
+        e = by_jp.get(jp)
+        if not e:
+            return  # blank padding: no entry
+        mark = "==" if entry_key(e) in shown else ">>"
+        shown.add(entry_key(e))
+        out.append(f"{mark} {entry_key(e)} | {who} | {jp}\n   {e.get('en', '')}\n")
+
+    for depth, kind, *rest in (row for chunk in chunks for row in scenes.rows(scenes.flow(chunk))):
+        if kind == "line":
+            jp = textcodec.decode(rest[1])
+            who = by_jp.get(jp, {}).get("name") or textcodec.decode(rest[0])  # a scene line may correct the speaker
+            line("(hero)" if who == textcodec.decode(scenes.NO_NAME) else who, jp)
+        elif kind == "choice":
+            out.append(f"[{depth}] CHOICE, the player picks one of:\n")
+            for n, label in enumerate(rest[0], 1):
+                line(f"(answer {n})", textcodec.decode(label))
+        elif kind == "case":
+            out.append(f"[{depth}] ONLY IF {rest[0]}\n")
+        else:
+            out.append(f"[{depth}] REJOIN: everyone reads on here\n")
+    return out
+
+
 def chapters(synopsis, out):
-    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
+    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them), scenes
+    with their choices and branches as scene_rows() writes them."""
     out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
+    placed, written, code = set(), set(), scenes.events()
+    by_jp = {e["jp"]: e for _, _, es in docs() for e in es if "scene" not in e}
+    everything = {entry_key(e) for e in by_jp.values()}
+    lines = {}  # script/scene_lines.json: the entries that hold in one scene
+    for e in (e for _, _, es in docs() for e in es if "scene" in e):
+        lines.setdefault(e["scene"], {})[e["jp"]] = e
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
+        rows, own = [], {}
+        for e in entries:
+            if e.get("jp"):
+                own.setdefault(scene if (scene := e["id"].split("-")[0]) in code else "", []).append(e)
+        for scene, es in own.items():
+            if not scene:
+                rows += [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in es]
+                continue
+            special = lines.get(scene, {})
+            es = [e for e in es if e["jp"] not in special] + list(special.values())
+            mine = {entry_key(e) for e in es}
+            seen = everything - mine
+            rows += [f"## {scene}\n", *scene_rows(code[scene], {**by_jp, **special}, seen)]
+            placed |= mine
+            if lost := [k for k in mine if k not in seen]:
+                sys.exit(f"{scene}: lines the flow reader does not reach: {lost[:8]}")
+        total = sum(row.startswith(">> ") for row in rows)
+        path.write_text("".join(rows) + f"## END - {total} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
     lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
