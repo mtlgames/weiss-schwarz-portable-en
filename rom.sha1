@@ -1,2 +1,3 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+caa406a1ba50bc0430071aec40c14f02c67f7932  rom/Weiss Schwarz Portable - Boost Weiss.iso
+718c41e03b1b7188c135dd4a199ded9ddbcb8b0b  rom/Weiss Schwarz Portable - Boost Schwarz.iso

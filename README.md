@@ -1,7 +1,7 @@
-# <Game title> English translation
+# Weiss Schwarz Portable English translation
 
-Unofficial English fan translation of **<Game title>** (<platform>, <publisher>, <year>): the source text and tools
-that build the patch.
+Unofficial English fan translation of **Weiss Schwarz Portable: Boost Weiss** and **Boost Schwarz** (PSP, 2011): the
+source text and tools that build the patches.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
 no game data you can play; you need your own dump of the Japanese game.

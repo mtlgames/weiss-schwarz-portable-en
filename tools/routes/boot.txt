@@ -1,0 +1,4 @@
+# boot -> title -> Start -> title menu
+2400 -
+6 start
+394 -
