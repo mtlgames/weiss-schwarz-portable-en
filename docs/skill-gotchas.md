@@ -8,3 +8,6 @@
 - platform-psp.md: `psp.Run.wait_stop` never times out when the game spams bad-read log events; give each run a
   kill timer.
 - emulator-qa.md: `scene_states.py` doesn't cover PSP; the project needs its own regen runner.
+- platform-psp.md: a rewritten PGD (`INSTALL.BIN`) needs its per-block MAC table, table MAC and header MACs again;
+  PPSSPP doesn't check the block table, so prove the writer by recomputing the original's table byte for byte
+  (weiss-schwarz-portable `tools/pgd.py`).

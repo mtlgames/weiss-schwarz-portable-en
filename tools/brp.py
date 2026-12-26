@@ -8,6 +8,7 @@ import gzip
 import re
 import struct
 import sys
+import zlib
 
 import iso9660
 from editions import EDITIONS, ROOT
@@ -115,6 +116,46 @@ def unpacked(data):
     else:
         kind = {b"\x1bLua": "luac", b"BIN\0": "bin", b"RIFF": "riff"}.get(data[:4], kind)
     return data, "".join(c if c.isalnum() or c == "." else "_" for c in kind)
+
+
+def stored(original, plain):
+    """The bytes to store for new content of an entry: gzip (with the game's own header) where the original was."""
+    if original[:2] != b"\x1f\x8b":
+        return plain
+    deflate = zlib.compressobj(9, zlib.DEFLATED, -15)
+    return (original[:10] + deflate.compress(plain) + deflate.flush()
+            + struct.pack("<2I", zlib.crc32(plain), len(plain)))
+
+
+def pack(data, brh, changes):
+    """-> (BRP, BRH) bytes with {name hash: new plain content} replaced.
+
+    An entry whose content is unchanged keeps its offset, its stored bytes and its padding, so the install data and
+    the patch differ only where the text does. A changed entry stays if it fits its slot and else moves to the end;
+    the BRH's fourth word is kept (docs/re/archive.md)."""
+    rows = index(brh)
+    starts = sorted(off for _, off, _, _ in rows)
+    slot_end = dict(zip(starts, starts[1:] + [len(data)]))
+    unknown = set(changes) - {h for h, _, _, _ in rows}
+    if unknown:
+        raise ValueError(f"not in the archive: {sorted(f'{h:08x}' for h in unknown)}")
+    out = bytearray(data)
+    for i, (h, off, size, word) in enumerate(rows):
+        old = data[off:off + size]
+        if h not in changes or changes[h] == unpacked(old)[0]:
+            continue
+        new = stored(old, changes[h])
+        end = slot_end[off]
+        if len(new) <= end - off:
+            out[off:end] = new.ljust(end - off, b"\0")
+        else:
+            out[off:end] = bytes(end - off)
+            out += bytes(-len(out) % 2048)
+            off = len(out)
+            out += new.ljust(-(-len(new) // 2048) * 2048, b"\0")
+        rows[i] = (h, off, len(new), word)
+    head = struct.pack("<2I", len(rows), len(rows))
+    return bytes(out), head + b"".join(struct.pack(f"<{len(rows)}I", *column) for column in zip(*rows))
 
 
 def main(argv):

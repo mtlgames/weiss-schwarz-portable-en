@@ -76,6 +76,72 @@ def open_header(head):
             "key_index": key_index, "mac_type": mac_type}
 
 
+def macs(data, block, vkey):
+    """-> the 16-byte MAC of each `block`-sized piece of `data` (both multiples of 16), concatenated: the PGD's
+    block table. All pieces are chained side by side, one cipher call per 16-byte column."""
+    n = len(data) // block
+    if len(data) != n * block or block % 16:
+        raise ValueError("length must be whole blocks of a multiple of 16")
+    ecb = AES.new(KEY38, AES.MODE_ECB)
+    zero = int.from_bytes(ecb.encrypt(bytes(16)), "big")
+    subkey = ((zero << 1 ^ (0x87 if zero >> 127 else 0)) & (1 << 128) - 1).to_bytes(16, "big")  # CMAC K1
+    state = bytes(16 * n)
+    column = bytearray(16 * n)
+    for j in range(0, block, 16):
+        for k in range(16):
+            column[k::16] = data[j + k::block]
+        if j == block - 16:
+            column = strxor(bytes(column), subkey * n)
+        state = ecb.encrypt(strxor(state, column))
+    return ecb.encrypt(strxor(state, strxor(XOR_MAC, vkey) * n))
+
+
+def mac(data, vkey):
+    """The PGD MAC of one piece (sceDrmBBMacFinal, mac type 1)."""
+    return AES.new(KEY38, AES.MODE_ECB).encrypt(strxor(_mac(data), vkey))
+
+
+def seal(head, table, vkey):
+    """Sign the block table in the 0x90-byte header, then the header over it."""
+    head[0x60:0x70] = mac(table, vkey)
+    head[0x70:0x80] = mac(bytes(head[:0x70]), vkey)
+    head[0x80:0x90] = mac(bytes(head[:0x80]), FIXED_KEY)
+
+
+def rewrite(pgd_file, old, new):
+    """-> the PGD with its plain data changed from `old` to `new`, both followed by zeros to data_size.
+
+    Only the blocks that differ are encrypted and signed again."""
+    info = open_header(pgd_file[:0x90])
+    size, block, offset = info["data_size"], info["block_size"], info["data_offset"]
+    if info["mac_type"] != 1 or size % block or len(pgd_file) != offset + size + size // block * 16:
+        raise ValueError(f"unexpected PGD layout: {info}")
+    if max(len(old), len(new)) > size:
+        raise ValueError(f"data of {len(new)} bytes does not fit the PGD's {size}")
+    out = bytearray(pgd_file)
+    stream = Stream(info["dkey"], info["vkey"])
+    step = 1 << 20
+    changed = False
+    for start in range(0, max(len(old), len(new)), step):
+        was, now = old[start:start + step], new[start:start + step]
+        if was == now:
+            continue
+        was, now = was.ljust(step, b"\0"), now.ljust(step, b"\0")
+        for i in range(0, min(step, size - start), block):
+            if was[i:i + block] != now[i:i + block]:
+                pos = start + i
+                cipher = stream.xor(now[i:i + block], pos)
+                out[offset + pos:offset + pos + block] = cipher
+                entry = offset + size + pos // block * 16
+                out[entry:entry + 16] = mac(cipher, info["vkey"])
+                changed = True
+    if changed:
+        head = out[:0x90]
+        seal(head, bytes(out[offset + size:]), info["vkey"])
+        out[:0x90] = head
+    return out
+
+
 def decrypt(path, out=None, limit=None):
     """Plain data of the file (first `limit` bytes if given), written to `out` or returned."""
     with open(path, "rb") as f:

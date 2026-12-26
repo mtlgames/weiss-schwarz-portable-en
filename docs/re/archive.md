@@ -12,8 +12,13 @@ Both editions: every data file is identical (only EBOOT, PARAM.SFO, UMD_DATA, IC
 `BRH`: u32 n, u32 n, then four u32[n] arrays: name hash (sorted ascending), offset in the BRP (multiple of 2048),
 size, fourth word. FINAL has n = 11,396, and the files cover the whole BRP.
 - Fourth word: not a checksum of the content (67 groups of identical files all have different values; no
-  CRC/Adler/sum/MD5/SHA-1 match). Meaning unknown. **guess:** it need not change when a file does; prove it with a
-  corrupt-and-boot test in the identity/marker phases.
+  CRC/Adler/sum/MD5/SHA-1 match). Meaning unknown, but it **need not change** when a file does: verified by booting
+  a build with every gzip entry recompressed and event 535 rewritten and grown, all fourth words kept. The game read
+  the grown file from its new offset past the old end of the BRP (41,454 bytes, new text on screen).
+- Padding after each entry (to the next multiple of 2048, 15.6 MB in all) is random-looking filler, not zeros.
+- `brp.pack` keeps unchanged entries (offset, bytes, padding); a changed one stays if it fits its slot, else moves to
+  the end. Changed gzip entries are recompressed at level 9 with the game's header (no level reproduces the original
+  stream; the game loads ours).
 - Name hash: **verified** (read from the game's own table in RAM; matches the scripts it loads): CRC-32 of the
   upper-case path, polynomial 0x04C11DB7, MSB first, init 0, result inverted (`brp.name_hash`).
   `python -X utf8 tools/brp.py names` recovers 8,474 of the 11,396 paths into `work/names.tsv`.
@@ -36,6 +41,9 @@ version key comes from the header MAC at 0x70.
 The plain data is **`__FINAL.BRP` followed by zeros**. The BRH stays on the disc.
 - The data-install option copies it to the memory stick, so a player who installs data would read the Japanese
   archive unless the build rewrites INSTALL.BIN too (or the EBOOT stops using the install).
-- Rewriting it: the keystream depends only on position, so unchanged bytes at unchanged offsets give unchanged
-  ciphertext (small xdelta). Keep unchanged files where they are and append grown ones in the zero area (339 MB
-  free). The block MAC table after the data (at data_offset + data_size) must then be recomputed (not written yet).
+- Rewriting it (`pgd.rewrite`): the keystream depends only on position, so unchanged bytes at unchanged offsets give
+  unchanged ciphertext (small xdelta). Grown files go in the zero area (339 MB free).
+- MAC chain - **verified** (all 614,400 recomputed from the disc's bytes match): a 16-byte MAC per 1 KiB block of
+  ciphertext in the table at data_offset + data_size; the table's MAC at header 0x60; the header MACs at 0x70 (over
+  0..0x70) and 0x80 (over 0..0x80, fixed key). PPSSPP doesn't check the block MACs; a real PSP does.
+- **Not yet booted:** the data install itself with a changed archive (phase 8).
