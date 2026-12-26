@@ -2,43 +2,43 @@
  {
   "id": "ev0174-18",
   "jp": "（今日は、この夏最高の暑さ、らしい‥‥。\\n　朝からもう気温が‥‥ヤバい。）",
-  "en": "",
+  "en": "(They say today's going to be the hottest day of the summer... It's only morning, and the temperature's already... insane.)",
   "box": "message"
  },
  {
   "id": "ev0174-26",
   "jp": "声をかけやすい相手だと‥‥涼花かな。\\n久し振りに、一緒に海水浴へ行きたいし。",
-  "en": "",
+  "en": "Someone easy to ask would be... Suzuka, I guess. I'd love to go swimming in the sea with her again, after all this time.",
   "box": "message"
  },
  {
   "id": "ev0174-27",
   "jp": "あとは、クラスメイトの天珀さんとか柴さんか。\\nふたりとも、ちょっと気難しいけどね。",
-  "en": "",
+  "en": "Then there are my classmates, Ameku-san and Shiba-san. They're both kind of hard to please, though.",
   "box": "message"
  },
  {
   "id": "ev0174-28",
   "jp": "さてと、誰を誘おうか‥‥？",
-  "en": "",
+  "en": "Now then, who should I invite...?",
   "box": "message"
  },
  {
   "id": "ev0174-103",
   "jp": "涼花を海に誘おう",
-  "en": "",
+  "en": "Invite Suzuka to the beach",
   "box": "choice"
  },
  {
   "id": "ev0174-104",
   "jp": "天珀さんを海に誘おう",
-  "en": "",
+  "en": "Invite Ameku-san to the beach",
   "box": "choice"
  },
  {
   "id": "ev0174-105",
   "jp": "柴さんを海に誘おう",
-  "en": "",
+  "en": "Invite Shiba-san to the beach",
   "box": "choice"
  }
 ]

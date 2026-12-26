@@ -2,132 +2,132 @@
  {
   "id": "ev0228-39",
   "jp": "それは、やめた方がよいな。",
-  "en": "",
+  "en": "It would be wise to abandon that idea.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0228-41",
   "jp": "こ、この声は‥‥。",
-  "en": "",
+  "en": "Th-That voice...",
   "box": "message"
  },
  {
   "id": "ev0228-42",
   "jp": "アリアちゃん！？",
-  "en": "",
+  "en": "Aria-chan!?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0228-44",
   "jp": "なんで、海に行っちゃダメなの？",
-  "en": "",
+  "en": "Why shouldn't I go to the beach?",
   "box": "message"
  },
  {
   "id": "ev0228-46",
   "jp": "{given}には水難の相が出ておる。\\n行けば必ず大変な目に遭う。最悪の場合、死だ。",
-  "en": "",
+  "en": "{given}, your face bears the mark of peril by water. Go, and disaster will surely strike. At worst, death.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0228-48",
   "jp": "あらあら、大変ですわ！　どうしましょう‥‥！？",
-  "en": "",
+  "en": "Oh my, oh my, how terrible! Whatever shall we do...!?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0228-50",
   "jp": "菜々よ、全力で{given}の海行きを阻止せよ！",
-  "en": "",
+  "en": "Nana! Stop {given} from going to the sea with all your might!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0228-52",
   "jp": "うん！　説得してみます！",
-  "en": "",
+  "en": "Yes! I shall try to persuade him!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0228-54",
   "jp": "ええと‥‥。\\n（なんか、おかしな展開になってきたぞ‥‥。）",
-  "en": "",
+  "en": "Um... (This is starting to take a weird turn...)",
   "box": "message"
  },
  {
   "id": "ev0228-55",
   "jp": "どうしても海へ行く気なら、\\nこの私を倒してから行きなさい！",
-  "en": "",
+  "en": "If you insist on going to the sea, you will have to defeat me first!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0228-57",
   "jp": "ええっ！？\\nいや、あのですね、先輩‥‥。",
-  "en": "",
+  "en": "Whaaat!? No, um, look, Senpai...",
   "box": "message"
  },
  {
   "id": "ev0228-58",
   "jp": "おお、今の言葉でだいぶ精神が揺らいだようだ！\\nもうひと押しだぞ、菜々よ！",
-  "en": "",
+  "en": "Ooh, those words seem to have shaken his spirit considerably! One more push, Nana!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0228-60",
   "jp": "海に行ったら、{family}君のご両親が\\n泣くことになりますよ！",
-  "en": "",
+  "en": "If you go to the sea, {family}-kun, it will end with your parents in tears!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0228-62",
   "jp": "‥‥はあ。\\nわかりましたよ、海には行きません。",
-  "en": "",
+  "en": "...Haah. All right, all right, I won't go to the beach.",
   "box": "message"
  },
  {
   "id": "ev0228-63",
   "jp": "やったよ、アリアちゃん！\\n無事、任務を遂行しましたよ！",
-  "en": "",
+  "en": "We did it, Aria-chan! Mission safely accomplished!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0228-65",
   "jp": "うむ！　でかしたぞ、菜々！",
-  "en": "",
+  "en": "Mm! Splendidly done, Nana!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0228-67",
   "jp": "（‥‥やれやれ。）",
-  "en": "",
+  "en": "(...Good grief.)",
   "box": "message"
  },
  {
   "id": "ev0228-68",
   "jp": "（‥‥なんだよ、この結託は。\\n　誰ともつるまなそうなアリアが、珍しいな。）",
-  "en": "",
+  "en": "(...What's with this alliance? Aria doesn't seem like the type to team up with anyone. That's unusual.)",
   "box": "message"
  },
  {
   "id": "ev0228-69",
   "jp": "（結局、その日は海へ出掛ける気と共に、それ以外の\\n　やる気も全て喪失し、部屋でダラけて過ごした。）",
-  "en": "",
+  "en": "(In the end, I lost all desire to go to the beach, or do anything else, and lazed around in my room.)",
   "box": "message"
  },
  {
   "id": "ev0228-70",
   "jp": "（まあ、水の事故に巻き込まれるよかマシだけど、\\n　なんつーか‥‥冴えねえ１日だったな‥‥。）",
-  "en": "",
+  "en": "(Well, it beats getting caught in a water accident, but still... What a lame day that was...)",
   "box": "message"
  }
 ]

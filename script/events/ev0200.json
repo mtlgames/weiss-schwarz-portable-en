@@ -2,313 +2,313 @@
  {
   "id": "ev0200-23",
   "jp": "おはよう、{family}君。",
-  "en": "",
+  "en": "Good morning, {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-25",
   "jp": "あのさ、もしよかったら一緒にどうかな？",
-  "en": "",
+  "en": "Hey, if you're up for it, how about we go around together?",
   "box": "message"
  },
  {
   "id": "ev0200-26",
   "jp": "‥‥行きたい場所があるから、\\n今日はひとりで行動しようと思っていたのだが‥‥。",
-  "en": "",
+  "en": "...There is a place I wish to go, so I was intending to spend today on my own...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-28",
   "jp": "行きたい場所？　どこなの、そこって。",
-  "en": "",
+  "en": "A place you want to go? Where's that?",
   "box": "message"
  },
  {
   "id": "ev0200-29",
   "jp": "ガンガラーの谷という元始の森だ。",
-  "en": "",
+  "en": "A primeval forest called the Valley of Gangala.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-31",
   "jp": "元始の森？　うわあ、なんだか面白そうだね！\\n一緒しちゃダメかな？",
-  "en": "",
+  "en": "A primeval forest? Wow, that sounds kind of fun! Can I come along?",
   "box": "message"
  },
  {
   "id": "ev0200-32",
   "jp": "清い空気を吸いに行くだけだから、\\n退屈するかもしれないが‥‥それでもよければ。",
-  "en": "",
+  "en": "I am only going there to breathe the pure air, so you may find it dull... If you do not mind that.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-34",
   "jp": "ぜんぜんＯＫだよ。",
-  "en": "",
+  "en": "I don't mind at all.",
   "box": "message"
  },
  {
   "id": "ev0200-35",
   "jp": "‥‥では、行こうか。",
-  "en": "",
+  "en": "...Then let us be off.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-38",
   "jp": "へえ‥‥ここが元始の森かあ‥‥。",
-  "en": "",
+  "en": "Wow... So this is a primeval forest...",
   "box": "message"
  },
  {
   "id": "ev0200-39",
   "jp": "数十万年前までは鍾乳洞だった場所が\\n崩れてできたという話だ。",
-  "en": "",
+  "en": "They say this was a limestone cave until several hundred thousand years ago, and the valley was formed when it collapsed.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-41",
   "jp": "‥‥やはり、この辺りの気は涼やかだ。\\n生に充ち満ちた清浄な流れを感じる‥‥。",
-  "en": "",
+  "en": "...Just as I thought, the spirit of this place is cool and clear. I can feel a pure flow, brimming with life...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-43",
   "jp": "清浄な流れ？",
-  "en": "",
+  "en": "A pure flow?",
   "box": "message"
  },
  {
   "id": "ev0200-44",
   "jp": "言葉で説明するのは難しいのだが‥‥\\n正しいチカラ、みたいなものかな‥‥。",
-  "en": "",
+  "en": "It is difficult to explain in words... Something like a righteous power, perhaps...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-46",
   "jp": "はは‥‥ごめん、僕にはわからないや。",
-  "en": "",
+  "en": "Haha... Sorry, that's beyond me.",
   "box": "message"
  },
  {
   "id": "ev0200-47",
   "jp": "まあ、普通はそうだから気にする必要はないさ。\\nそれに、その方が幸せかもしれないしな‥‥。",
-  "en": "",
+  "en": "Well, that is how it is for most people, so do not let it trouble you. And you may be happier that way...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-49",
   "jp": "あ、でも、大自然のパワーみたいなものなら、\\nなんとなくわかる気がするよ。",
-  "en": "",
+  "en": "Oh, but if it's something like the power of Mother Nature, I think I sort of get it.",
   "box": "message"
  },
  {
   "id": "ev0200-50",
   "jp": "ふふ‥‥そうか。",
-  "en": "",
+  "en": "Fufu... I see.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-52",
   "jp": "ん～、いい風。\\nなんだか葉っぱが歌ってるようだね。",
-  "en": "",
+  "en": "Mmm, what a nice breeze. It's kind of like the leaves are singing.",
   "box": "message"
  },
  {
   "id": "ev0200-53",
   "jp": "ああ。『キジムナー』の言い伝えが生まれたのも\\nわかる気がするよ‥‥。",
-  "en": "",
+  "en": "Yes. I feel I can understand how the legend of the 'Kijimuna' came to be...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-55",
   "jp": "なんだい、そのキジムナーって？",
-  "en": "",
+  "en": "What's that? This Kijimuna thing?",
   "box": "message"
  },
  {
   "id": "ev0200-56",
   "jp": "ガジュマルの大木に住むと言われる\\n精霊のようなものらしい。",
-  "en": "",
+  "en": "It is said to be a kind of spirit that dwells in great banyan trees.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-58",
   "jp": "精霊だったら見てみたいな。\\n‥‥妖怪はカンベンだけどさ。",
-  "en": "",
+  "en": "If it's a spirit, I'd like to see one. ...I'll pass on any monsters, though.",
   "box": "message"
  },
  {
   "id": "ev0200-59",
   "jp": "くす‥‥ああ、そうだな。",
-  "en": "",
+  "en": "Heh... Yes, so would I.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-61",
   "jp": "な、なんか、ちょっと怖そうだね‥‥。",
-  "en": "",
+  "en": "S-Sounds kind of scary, actually...",
   "box": "message"
  },
  {
   "id": "ev0200-62",
   "jp": "人間と敵対することはほとんどないそうだが、\\n住みかの木を切ったりすると仕返しをするらしい。",
-  "en": "",
+  "en": "They are hardly ever hostile to humans, but if you cut down the tree they live in, they are said to take revenge.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-64",
   "jp": "できれば出会いたくない感じだよ、やっぱり。",
-  "en": "",
+  "en": "Yeah, I'd still rather not run into one, if I can help it.",
   "box": "message"
  },
  {
   "id": "ev0200-65",
   "jp": "そうか‥‥。\\n‥‥私は会ってみたいがな‥‥。",
-  "en": "",
+  "en": "I see... ...I should like to meet one, though...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-67",
   "jp": "えっ？　今、なんて？",
-  "en": "",
+  "en": "Huh? What did you just say?",
   "box": "message"
  },
  {
   "id": "ev0200-68",
   "jp": "い、いや‥‥なんでもない。",
-  "en": "",
+  "en": "N-No... It was nothing.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-70",
   "jp": "精霊かあ‥‥。僕にはムリそうだけど、\\n柴さんになら会ってくれそうだよ。",
-  "en": "",
+  "en": "A spirit, huh... I don't think I'd stand a chance, but I bet one would come out to meet you, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0200-71",
   "jp": "そ、そうかな‥‥？\\n‥‥会えるものなら会ってみたいものだが‥‥。",
-  "en": "",
+  "en": "D-Do you think so...? ...If it were possible, I would indeed like to meet one...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-73",
   "jp": "ははは、\\nキジムナーも会いたいって言ってるみたいだ。",
-  "en": "",
+  "en": "Hahaha, sounds like the Kijimuna's saying it wants to meet you, too.",
   "box": "message"
  },
  {
   "id": "ev0200-74",
   "jp": "くす‥‥私にもそう聞こえたよ。",
-  "en": "",
+  "en": "Heh... It sounded that way to me as well.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-76",
   "jp": "‥‥さて、そろそろ帰ろう。\\nここは人間が長居してはいけない気がするからな。",
-  "en": "",
+  "en": "...Now, we should be heading back. I feel this is not a place where humans ought to linger.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-79",
   "jp": "今日は１日楽しかったよ。",
-  "en": "",
+  "en": "I had a lot of fun today.",
   "box": "message"
  },
  {
   "id": "ev0200-80",
   "jp": "そうか。‥‥なら、よかった。",
-  "en": "",
+  "en": "Did you? ...Then I am glad.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-82",
   "jp": "それから今日撮った写真、\\n学園に帰ったらプリントして渡すから。",
-  "en": "",
+  "en": "Oh, and those photos I took today, I'll print them out and give them to you when we're back at the academy.",
   "box": "message"
  },
  {
   "id": "ev0200-83",
   "jp": "そ、そうか。ありがとう。\\n私はカメラを持っていないから助かる‥‥。",
-  "en": "",
+  "en": "Y-You will? Thank you. I do not own a camera, so that is a great help...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-85",
   "jp": "‥‥はっ！　カメラ！？",
-  "en": "",
+  "en": "...Hah! Camera!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-87",
   "jp": "ま、まさか、変な角度から\\nこっそり撮ったものとか、ないだろうな！？",
-  "en": "",
+  "en": "Y-You surely do not have any that you secretly took from some indecent angle, do you!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-89",
   "jp": "ないないない！　ありませんって！",
-  "en": "",
+  "en": "No, no, no! I swear I don't!",
   "box": "message"
  },
  {
   "id": "ev0200-90",
   "jp": "そ、そうか‥‥。それならいいんだ。\\n‥‥疑って悪かったな。",
-  "en": "",
+  "en": "I-I see... Then all is well. ...Forgive me for doubting you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0200-93",
   "jp": "（悪気はないんだろうけど、\\n　あの妄想癖、どうにかならないもんかな‥‥。）",
-  "en": "",
+  "en": "(I know she doesn't mean any harm, but can't something be done about that wild imagination of hers...?)",
   "box": "message"
  },
  {
   "id": "ev0200-96",
   "jp": "（これも柴さんのおかげかな‥‥。）",
-  "en": "",
+  "en": "(Maybe this is thanks to Shiba-san, too...)",
   "box": "message"
  },
  {
   "id": "ev0200-201",
   "jp": "見てみたいな",
-  "en": "",
+  "en": "I'd like to see one",
   "box": "choice"
  },
  {
   "id": "ev0200-202",
   "jp": "怖そうだね‥‥",
-  "en": "",
+  "en": "Sounds scary...",
   "box": "choice"
  },
  {
   "id": "ev0200-203",
   "jp": "柴さんなら会えそう",
-  "en": "",
+  "en": "I bet you could meet one, Shiba-san",
   "box": "choice"
  }
 ]

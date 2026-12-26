@@ -9,578 +9,578 @@
  {
   "id": "ev0165-22",
   "jp": "（‥‥はあ。）",
-  "en": "",
+  "en": "(...Sigh.)",
   "box": "message"
  },
  {
   "id": "ev0165-23",
   "jp": "（ついにこの日がやってきてしまった。）",
-  "en": "",
+  "en": "(The day has finally come.)",
   "box": "message"
  },
  {
   "id": "ev0165-24",
   "jp": "（‥‥夏休み最終日。）",
-  "en": "",
+  "en": "(...The last day of summer vacation.)",
   "box": "message"
  },
  {
   "id": "ev0165-25",
   "jp": "（来年の夏は忙しくなりそうだしな‥‥。\\n　よーし、高２最後の夏を思いっきり楽しんでやる！）",
-  "en": "",
+  "en": "(Next summer's probably going to be busy... All right, I'm going to enjoy the last of my second-year summer to the fullest!)",
   "box": "message"
  },
  {
   "id": "ev0165-26",
   "jp": "（‥‥と思った矢先に{kishi}から電話だ。\\n　どうしたんだろう？）",
-  "en": "",
+  "en": "(...And right as I was thinking that, I get a call from {kishi}. I wonder what's up?)",
   "box": "message"
  },
  {
   "id": "ev0165-27",
   "jp": "もしもし、{kishi}かい？",
-  "en": "",
+  "en": "Hello, {kishi}?",
   "box": "message"
  },
  {
   "id": "ev0165-29",
   "jp": "よお。{p2}！",
-  "en": "",
+  "en": "Yo, {p2}!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-30",
   "jp": "どうしたんだい？",
-  "en": "",
+  "en": "What's up?",
   "box": "message"
  },
  {
   "id": "ev0165-31",
   "jp": "高２の最後の夏だぜ！\\nわびしい気持ちになってるんじゃないかと思ってさ！",
-  "en": "",
+  "en": "It's the last of our second-year summer, man! I figured you might be feeling kinda lonely!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-32",
   "jp": "よくわかったなあ。\\nまさにその通りだよ。",
-  "en": "",
+  "en": "How'd you know? That's exactly how I'm feeling.",
   "box": "message"
  },
  {
   "id": "ev0165-33",
   "jp": "ははは！\\nやっぱりそうだったか！",
-  "en": "",
+  "en": "Hahaha! I knew it!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-34",
   "jp": "という訳で、夏休み最後の思い出を作りに\\n今から食堂に来いよ！　待ってるからな！",
-  "en": "",
+  "en": "So come to the cafeteria right now, and let's make one last summer vacation memory! I'll be waiting!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-35",
   "jp": "食堂？",
-  "en": "",
+  "en": "The cafeteria?",
   "box": "message"
  },
  {
   "id": "ev0165-36",
   "jp": "じゃあな！",
-  "en": "",
+  "en": "See you!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-37",
   "jp": "あっ！　おい！？",
-  "en": "",
+  "en": "Ah! Hey!?",
   "box": "message"
  },
  {
   "id": "ev0165-38",
   "jp": "‥‥切れちゃったよ。",
-  "en": "",
+  "en": "...He hung up.",
   "box": "message"
  },
  {
   "id": "ev0165-39",
   "jp": "（暇だし、気になるし、\\n　食堂に行ってみるかな‥‥）",
-  "en": "",
+  "en": "(I've got nothing to do, and now I'm curious. Maybe I'll go check out the cafeteria...)",
   "box": "message"
  },
  {
   "id": "ev0165-40",
   "jp": "（何だか結構賑わっているな‥‥。）",
-  "en": "",
+  "en": "(It's pretty lively in here for some reason...)",
   "box": "message"
  },
  {
   "id": "ev0165-41",
   "jp": "おっ！　来たな、{p2}！",
-  "en": "",
+  "en": "Oh! You made it, {p2}!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-43",
   "jp": "あっ、{kishi}！　どうしたんだよ？\\n突然、食堂に呼び出したりして。",
-  "en": "",
+  "en": "Ah, {kishi}! What's going on? Calling me out to the cafeteria all of a sudden.",
   "box": "message"
  },
  {
   "id": "ev0165-44",
   "jp": "いやあ、わざわざ来てくれてありがとな！",
-  "en": "",
+  "en": "Hey, thanks for coming all the way here!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-45",
   "jp": "暇だったから構わないよ。\\nなあ、食堂に人が多いけど、いったいどうしたんだ？",
-  "en": "",
+  "en": "I had nothing to do, so it's fine. Say, why are there so many people in the cafeteria?",
   "box": "message"
  },
  {
   "id": "ev0165-46",
   "jp": "実は、これからあるイベントが始まるんだ。\\nその参加者たちだな。",
-  "en": "",
+  "en": "The thing is, there's an event about to start. These are the people taking part.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-47",
   "jp": "イベント？\\nヴァイスシュヴァルツの大会でもあるのか？",
-  "en": "",
+  "en": "An event? Is there a Weiss Schwarz tournament or something?",
   "box": "message"
  },
  {
   "id": "ev0165-48",
   "jp": "いや、そうじゃない。\\nこれだ。",
-  "en": "",
+  "en": "Nah, not that. This.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-49",
   "jp": "なんだ、このチケットは？",
-  "en": "",
+  "en": "What's this ticket?",
   "box": "message"
  },
  {
   "id": "ev0165-50",
   "jp": "『白黒学園かき氷ファイト』の参加権だよ。\\n２枚ある。俺の言いたいことわかるよな？",
-  "en": "",
+  "en": "It gets you into the 'Shirokuro Academy Shaved Ice Fight'. I've got two. You know what I'm getting at, right?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-51",
   "jp": "‥‥えーと、僕にも参加しろと？",
-  "en": "",
+  "en": "...Uhh, you want me to enter, too?",
   "box": "message"
  },
  {
   "id": "ev0165-52",
   "jp": "そういうこと！",
-  "en": "",
+  "en": "Exactly!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-53",
   "jp": "うーん‥‥。",
-  "en": "",
+  "en": "Hmmm...",
   "box": "message"
  },
  {
   "id": "ev0165-54",
   "jp": "‥‥わかった！\\n楽しそうだし、出場するよ！",
-  "en": "",
+  "en": "...Okay! It sounds like fun, so I'm in!",
   "box": "message"
  },
  {
   "id": "ev0165-55",
   "jp": "夏休み最後の思い出としてピッタシだろ！？",
-  "en": "",
+  "en": "It's the perfect last memory for summer vacation, right!?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-56",
   "jp": "（‥‥こうして高２最後の夏休みの思い出は、\\n　優勝の栄誉と激しい腹痛となったのだった。）",
-  "en": "",
+  "en": "(...And so, my last memories of my second-year summer vacation were the glory of victory and a violent stomachache.)",
   "box": "message"
  },
  {
   "id": "ev0165-57",
   "jp": "（よし、{kishi}を誘ってみよう。\\n　携帯携帯っと‥‥。）",
-  "en": "",
+  "en": "(All right, I'll try inviting {kishi}. Phone, phone...)",
   "box": "message"
  },
  {
   "id": "ev0165-58",
   "jp": "あ、もしもし、{family}だけど。",
-  "en": "",
+  "en": "Oh, hello? It's {family}.",
   "box": "message"
  },
  {
   "id": "ev0165-59",
   "jp": "よお。今日はなんの用だ？",
-  "en": "",
+  "en": "Yo. What's up today?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-61",
   "jp": "うん。暑いからさ、海にでも行かないか？",
-  "en": "",
+  "en": "Yeah, it's so hot out. Want to go to the beach or something?",
   "box": "message"
  },
  {
   "id": "ev0165-62",
   "jp": "おっ、海か！　いいぜ！\\n特にこれといった予定も今日はないしな。",
-  "en": "",
+  "en": "Ooh, the beach! Sure! I don't have any real plans today, anyway.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-64",
   "jp": "じゃあ、今から準備してっと‥‥\\nそうだな、１０分後、そっちに行くわ。",
-  "en": "",
+  "en": "All right, let me get ready, and... let's see, I'll be over there in ten minutes.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-66",
   "jp": "ああ。じゃ、待ってるよ。",
-  "en": "",
+  "en": "Yeah. Okay, I'll be waiting.",
   "box": "message"
  },
  {
   "id": "ev0165-69",
   "jp": "（さて、僕も準備しないとな。）",
-  "en": "",
+  "en": "(Now, I'd better get ready, too.)",
   "box": "message"
  },
  {
   "id": "ev0165-70",
   "jp": "（よし、準備できたぞ。\\n　あとは{kishi}を待つだけだな。）",
-  "en": "",
+  "en": "(All right, I'm all set. Now I just have to wait for {kishi}.)",
   "box": "message"
  },
  {
   "id": "ev0165-71",
   "jp": "よっ、お待たせさん。\\nそっちは準備できてるか？",
-  "en": "",
+  "en": "Yo, sorry to keep you waiting. You all set over there?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-73",
   "jp": "ああ、こっちもＯＫだよ。",
-  "en": "",
+  "en": "Yeah, I'm good to go.",
   "box": "message"
  },
  {
   "id": "ev0165-74",
   "jp": "そんじゃ、外出届出して、出掛けようぜ。",
-  "en": "",
+  "en": "Then let's hand in our requests to leave campus and head out.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-78",
   "jp": "思ったより空いててよかったな。",
-  "en": "",
+  "en": "Good thing it's less crowded than I thought.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-80",
   "jp": "そうだね。\\n‥‥あ、ところで、なにして遊ぶ？",
-  "en": "",
+  "en": "Yeah. ...Oh, by the way, what do you want to do for fun?",
   "box": "message"
  },
  {
   "id": "ev0165-81",
   "jp": "うーん‥‥そうだなあ‥‥。\\n‥‥おっ、アレはどうだ？",
-  "en": "",
+  "en": "Hmm... let's see... ...Ooh, how about that?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-83",
   "jp": "アレって‥‥？　あのビーチバレー大会の看板か？",
-  "en": "",
+  "en": "By that, you mean...? That sign for the beach volleyball tournament?",
   "box": "message"
  },
  {
   "id": "ev0165-84",
   "jp": "優勝者には豪華賞品が出るみたいだぜ。",
-  "en": "",
+  "en": "Looks like the winners get a fabulous prize.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-86",
   "jp": "どーせ、たいしたモンじゃないだろうけど。\\n‥‥でもまっ、準備運動代わりに出てみよっか？",
-  "en": "",
+  "en": "I bet it's nothing special. ...But hey, want to enter, just as a warm-up?",
   "box": "message"
  },
  {
   "id": "ev0165-87",
   "jp": "ははっ、そうこなくっちゃな！",
-  "en": "",
+  "en": "Haha, now you're talking!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-89",
   "jp": "よし！　じゃあ、エントリーしに行こうぜ！",
-  "en": "",
+  "en": "All right! Let's go sign up!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-91",
   "jp": "あ、おい、待てって！",
-  "en": "",
+  "en": "Ah, hey, wait up!",
   "box": "message"
  },
  {
   "id": "ev0165-92",
   "jp": "（ま、泳ぎがメインイベントだし、\\n　バレーはテキトーにこなすか‥‥。）",
-  "en": "",
+  "en": "(Well, swimming's the main event, so I'll just coast through the volleyball...)",
   "box": "message"
  },
  {
   "id": "ev0165-93",
   "jp": "（かくして、ビーチバレー大会が始まった。）",
-  "en": "",
+  "en": "(And thus, the beach volleyball tournament began.)",
   "box": "message"
  },
  {
   "id": "ev0165-94",
   "jp": "（僕はテキトーに流すつもりだったけど、\\n　{kishi}の奴はガチだった。）",
-  "en": "",
+  "en": "(I was planning to just coast through it, but {kishi} was dead serious.)",
   "box": "message"
  },
  {
   "id": "ev0165-95",
   "jp": "（そんな{kishi}に負けるわけにはいかないと、\\n　ついつい僕もムキになる。）",
-  "en": "",
+  "en": "(And since I couldn't let {kishi} show me up, I ended up going all out, too.)",
   "box": "message"
  },
  {
   "id": "ev0165-96",
   "jp": "（あれよあれよと勝ち進み、 \\n　気がつけば、いつの間にやら決勝戦‥‥。）",
-  "en": "",
+  "en": "(We won and won before we knew what was happening, and suddenly, there we were in the final match...)",
   "box": "message"
  },
  {
   "id": "ev0165-97",
   "jp": "せりゃあああーーーっ！！！",
-  "en": "",
+  "en": "Seryaaaaah!!!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-100",
   "jp": "ゲームセット！",
-  "en": "",
+  "en": "Game, set, and match!",
   "box": "message",
   "speaker": "審判"
  },
  {
   "id": "ev0165-101",
   "jp": "おっしゃあーーーっ！！！",
-  "en": "",
+  "en": "Hell yeaaaaah!!!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-103",
   "jp": "やったな、{kishi}！",
-  "en": "",
+  "en": "We did it, {kishi}!",
   "box": "message"
  },
  {
   "id": "ev0165-104",
   "jp": "おうよ！　俺たちは無敵のペアだ！\\n誰の挑戦でも受けてやるぜ！　なっ、{p2}！",
-  "en": "",
+  "en": "You bet! We're an unbeatable pair! We'll take on any challenger! Right, {p2}!?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-106",
   "jp": "ははは！　おうともさ！",
-  "en": "",
+  "en": "Hahaha! You bet we will!",
   "box": "message"
  },
  {
   "id": "ev0165-107",
   "jp": "‥‥立てるか、{p2}？",
-  "en": "",
+  "en": "...Can you stand, {p2}?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-109",
   "jp": "はあ‥‥はあ‥‥。なんとか‥‥。",
-  "en": "",
+  "en": "Hah... hah... Just barely...",
   "box": "message"
  },
  {
   "id": "ev0165-110",
   "jp": "悪りぃ、調子に乗ってあんなこと言っちまって。\\nマジで挑戦者が現れるとは思ってなかったから‥‥。",
-  "en": "",
+  "en": "Sorry, man. I got carried away and said all that. I never thought we'd actually get challengers...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-112",
   "jp": "で、でもさ‥‥\\n１６組、すべて倒した僕たちって、すごくない？",
-  "en": "",
+  "en": "B-But still... We beat all sixteen teams. Isn't that kind of amazing?",
   "box": "message"
  },
  {
   "id": "ev0165-113",
   "jp": "まあな。",
-  "en": "",
+  "en": "I guess so.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-115",
   "jp": "じゃあ、優勝賞品、使いに行こうぜ。",
-  "en": "",
+  "en": "All right, let's go use our grand prize.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-117",
   "jp": "しっかし、たいしたモンじゃないとは思ってたけど、\\n予想を遙かに超える、なさっぷりだよな‥‥。",
-  "en": "",
+  "en": "Man, I figured it'd be nothing special, but it's nothing special on a level I never could've imagined...",
   "box": "message"
  },
  {
   "id": "ev0165-118",
   "jp": "ああ。まさか、この浜辺の海の家全店で使える\\n食べ放題チケット２人分とは、恐れ入ったぜ。",
-  "en": "",
+  "en": "Yeah. All-you-can-eat tickets for two, good at every beach shack on this shore. I've gotta hand it to them.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-120",
   "jp": "しかも、今日限りだし。\\n（ううう‥‥その言葉、庶民殺しだよな‥‥。）",
-  "en": "",
+  "en": "And they're only good for today, too. (Urrrgh... Those words are lethal to us common folk...)",
   "box": "message"
  },
  {
   "id": "ev0165-121",
   "jp": "とりあえず、\\nまずはあそこで、焼きそばでも食おうぜ。",
-  "en": "",
+  "en": "Anyway, let's start by grabbing some yakisoba or something over there.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-123",
   "jp": "それと、かき氷とラムネもな。",
-  "en": "",
+  "en": "And shaved ice and ramune, too.",
   "box": "message"
  },
  {
   "id": "ev0165-124",
   "jp": "いててて‥‥。足、つった！",
-  "en": "",
+  "en": "Ow, ow, ow... My leg's cramping up!",
   "box": "message"
  },
  {
   "id": "ev0165-125",
   "jp": "今日は泳ぐの、やめとくか‥‥。",
-  "en": "",
+  "en": "Maybe we should skip swimming today...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-127",
   "jp": "だな‥‥。\\n（なにやってんだろ、僕たち‥‥。）",
-  "en": "",
+  "en": "Yeah... (What are we even doing...?)",
   "box": "message"
  },
  {
   "id": "ev0165-128",
   "jp": "ふう～。やっと戻ってこれたな。",
-  "en": "",
+  "en": "Phew... We finally made it back.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-130",
   "jp": "うん‥‥。\\n筋肉痛と食べ過ぎでムチャクチャ苦しいよ‥‥。",
-  "en": "",
+  "en": "Yeah... Between the sore muscles and eating too much, I'm in agony...",
   "box": "message"
  },
  {
   "id": "ev0165-131",
   "jp": "ははは、{p2}、\\nいくら勿体ないからって、食い過ぎだろ、あれは。",
-  "en": "",
+  "en": "Hahaha. {p2}, I know you didn't want them to go to waste, but that was way too much food.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-133",
   "jp": "庶民の哀し過ぎるサガだと思ってくれ‥‥。",
-  "en": "",
+  "en": "Just think of it as the all-too-tragic nature of us common folk...",
   "box": "message"
  },
  {
   "id": "ev0165-134",
   "jp": "しょうがねえな。\\n部屋まで肩貸してやっから、もちっと頑張れ。",
-  "en": "",
+  "en": "What am I gonna do with you? I'll lend you a shoulder back to your room, so hang in there a bit longer.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-136",
   "jp": "サンキュー、{kishi}‥‥。",
-  "en": "",
+  "en": "Thanks, {kishi}...",
   "box": "message"
  },
  {
   "id": "ev0165-137",
   "jp": "（こうして、思いもしない展開を繰り広げた\\n　１日は終わっていった‥‥。）",
-  "en": "",
+  "en": "(And so, a day full of twists I never saw coming drew to a close...)",
   "box": "message"
  },
  {
   "id": "ev0165-138",
   "jp": "うっぷ‥‥。",
-  "en": "",
+  "en": "Urp...",
   "box": "message"
  },
  {
   "id": "ev0165-139",
   "jp": "‥‥吐くなよ？",
-  "en": "",
+  "en": "...Don't you puke, okay?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0165-141",
   "jp": "吐かねーよ。\\nそんな勿体ねーこと、庶民の胃袋は出来ないんだよ。",
-  "en": "",
+  "en": "I'm not gonna puke. A common man's stomach would never let good food go to waste like that.",
   "box": "message"
  },
  {
   "id": "ev0165-142",
   "jp": "‥‥すげーんだな。",
-  "en": "",
+  "en": "...That's kind of amazing.",
   "box": "message",
   "speaker": "岸"
  }

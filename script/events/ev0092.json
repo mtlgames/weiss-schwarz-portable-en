@@ -2,138 +2,138 @@
  {
   "id": "ev0092-25",
   "jp": "（それはそうと、ひとりで回るのもなんだし、\\n　柴さんでも誘ってみようかな。）",
-  "en": "",
+  "en": "(Anyway, it'd be kinda sad to go around all by myself. Maybe I'll ask Shiba-san to come along.)",
   "box": "message"
  },
  {
   "id": "ev0092-26",
   "jp": "おはよう、柴さん。",
-  "en": "",
+  "en": "Morning, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0092-28",
   "jp": "ああ、おはよう、{family}君。",
-  "en": "",
+  "en": "Ah, good morning, {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-30",
   "jp": "すごいね、ここの文化祭。\\n普通の学校のとは比べ物にならないよ！",
-  "en": "",
+  "en": "The culture festival here is amazing. The ones at normal schools don't even compare!",
   "box": "message"
  },
  {
   "id": "ev0092-31",
   "jp": "そのようだな。‥‥以前、友人に連れられて\\n他校の文化祭に行った時、私もそう感じたよ。",
-  "en": "",
+  "en": "So it seems. ...A friend once took me along to another school's culture festival, and I felt the same.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-33",
   "jp": "あ‥‥じゃあ、今日も友達と回るのかな？",
-  "en": "",
+  "en": "Oh... So are you going around with your friends today, too?",
   "box": "message"
  },
  {
   "id": "ev0092-34",
   "jp": "その予定だったのだが‥‥\\n少々ややこしいことになっているんだ‥‥。",
-  "en": "",
+  "en": "That was the plan, but... things have become somewhat complicated...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-36",
   "jp": "ややこしい？",
-  "en": "",
+  "en": "Complicated?",
   "box": "message"
  },
  {
   "id": "ev0092-37",
   "jp": "実は去年、私の親衛隊と名乗るグループと回った際の\\nことなのだが‥‥。",
-  "en": "",
+  "en": "The truth is, last year I went around with a group calling themselves my Elite Guard...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-39",
   "jp": "私のファンクラブと名乗るグループと衝突して、\\nえらい騒ぎになりかけたんだ‥‥。",
-  "en": "",
+  "en": "They clashed with a group calling themselves my Fan Club, and it very nearly became a terrible uproar...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-41",
   "jp": "なんとかその場は一緒に回ることで合意したのだが、\\n次第に人数が雪だるま式に増えて‥‥",
-  "en": "",
+  "en": "We managed to settle it by agreeing to all go around together, but then our numbers began to snowball...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-43",
   "jp": "３００人以上に膨れ上がった時点で\\n文化祭実行委員に厳重警告を受けてしまったんだ。",
-  "en": "",
+  "en": "By the time we had swelled to over 300 people, the festival committee gave us a stern warning.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-45",
   "jp": "だから今年は私の半径２０ｍ以内に侵入するべからず\\nという条約が各グループ間で決議されたらしい。",
-  "en": "",
+  "en": "So this year, it seems the groups have passed a treaty that none shall enter within a 20 m radius of me.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-47",
   "jp": "なるほど、それでひとりだったんだ。\\n（‥‥ということは、２０ｍ先には‥‥。）",
-  "en": "",
+  "en": "I see, so that's why you were alone. (...Which means that 20 m from here...)",
   "box": "message"
  },
  {
   "id": "ev0092-52",
   "jp": "（ううっ、無数の視線が突き刺さってくる‥‥。）",
-  "en": "",
+  "en": "(Ugh, I can feel countless eyes stabbing into me...)",
   "box": "message"
  },
  {
   "id": "ev0092-53",
   "jp": "‥‥{family}君もひとりなのか？",
-  "en": "",
+  "en": "...Are you alone as well, {family}-kun?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-55",
   "jp": "えっ？　あ‥‥うん。",
-  "en": "",
+  "en": "Huh? Oh... yeah.",
   "box": "message"
  },
  {
   "id": "ev0092-56",
   "jp": "‥‥な、なら、一緒に回らないか？\\nこういう場をひとりで歩くのはつまらないからな。",
-  "en": "",
+  "en": "...Th-Then, will you not go around with me? It is dull to walk through a place like this alone.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-58",
   "jp": "（こ、これって‥‥ＯＫしても断っても、\\n　２０ｍ先の包囲網を敵に回すことになるんじゃ？）",
-  "en": "",
+  "en": "(H-Hold on... Whether I say yes or no, won't I make an enemy of that blockade 20 m away?)",
   "box": "message"
  },
  {
   "id": "ev0092-59",
   "jp": "‥‥駄目か？",
-  "en": "",
+  "en": "...Is that a no?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-61",
   "jp": "も、もちろんＯＫだよ。\\n（どうせ恨まれるなら、一時の幸せを選んでやる！）",
-  "en": "",
+  "en": "O-Of course it's okay. (If they're gonna hate me either way, I'll take my moment of happiness!)",
   "box": "message"
  },
  {
@@ -155,522 +155,522 @@
  {
   "id": "ev0092-64",
   "jp": "‥‥で、では行こうか‥‥。",
-  "en": "",
+  "en": "...Th-Then, let us be off...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-66",
   "jp": "うん‥‥。\\n（女子の視線がこんなに痛いモノだとは‥‥。）",
-  "en": "",
+  "en": "Yeah... (I never knew girls' stares could hurt this much...)",
   "box": "message"
  },
  {
   "id": "ev0092-67",
   "jp": "（食べ物屋、射的、ヨーヨーすくいにお化け屋敷‥‥\\n　僕と柴さんはひと通り文化祭を回った。）",
-  "en": "",
+  "en": "(Food stalls, a shooting gallery, yo-yo fishing, a haunted house... Shiba-san and I did the whole culture festival.)",
   "box": "message"
  },
  {
   "id": "ev0092-68",
   "jp": "これで、大方は回ったみたいだな。",
-  "en": "",
+  "en": "It seems we have now seen most of it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-70",
   "jp": "だね。こんなに楽しい文化祭は初めてだよ。\\n（視線がなければ、もっと楽しめたのに‥‥。）",
-  "en": "",
+  "en": "Yeah. I've never had this much fun at a culture festival. (Would've been even more fun without the stares...)",
   "box": "message"
  },
  {
   "id": "ev0092-71",
   "jp": "そうか。それはよかった‥‥。",
-  "en": "",
+  "en": "Is that so? I am glad to hear it...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-74",
   "jp": "あははっ、いたいた！　美波せんぱ～い！",
-  "en": "",
+  "en": "Ahaha, there you are! Minami-senpaaai!",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0092-76",
   "jp": "（ん‥‥この声は‥‥。）",
-  "en": "",
+  "en": "(Hm...? That voice...)",
   "box": "message"
  },
  {
   "id": "ev0092-78",
   "jp": "やっと見つけたっすよ、美波先輩！",
-  "en": "",
+  "en": "Finally found ya, Minami-senpai!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-80",
   "jp": "（バリケードの中点じゃ、\\n　見つけにくいのは確かだよな‥‥。）",
-  "en": "",
+  "en": "(Well, yeah, she'd be hard to spot, right in the middle of a barricade...)",
   "box": "message"
  },
  {
   "id": "ev0092-81",
   "jp": "（そう考えると、よく見つけられたな、自分‥‥。）",
-  "en": "",
+  "en": "(Come to think of it, I'm impressed that I managed to find her...)",
   "box": "message"
  },
  {
   "id": "ev0092-82",
   "jp": "それで、私になにか用かな？",
-  "en": "",
+  "en": "So, do you have some business with me?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-84",
   "jp": "いっやあ、美波先輩に、\\n是非とも協力してもらいたいことがあって‥‥。",
-  "en": "",
+  "en": "Weeell, ya see, there's somethin' I just gotta get your help with, Minami-senpai...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-86",
   "jp": "協力？\\n‥‥力仕事か？",
-  "en": "",
+  "en": "My help? ...Is it heavy lifting?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-88",
   "jp": "やだなあ～。そういうボケは求めてませんって。",
-  "en": "",
+  "en": "Aw, c'mooon. I'm not lookin' for that kinda comedy bit.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-90",
   "jp": "え？　いや、ボケたつもりは‥‥。",
-  "en": "",
+  "en": "Hm? No, I did not intend it as a joke...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-92",
   "jp": "{eg}、それで、柴さんはなにをすればいいの？",
-  "en": "",
+  "en": "So, {eg}, what do you need Shiba-san to do?",
   "box": "message"
  },
  {
   "id": "ev0092-93",
   "jp": "おおっと、{given}さんもいたとは！？",
-  "en": "",
+  "en": "Whoooa, {given}-san, you were here too!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-95",
   "jp": "（気付いてなかったのかよ‥‥。）",
-  "en": "",
+  "en": "(She hadn't even noticed me...)",
   "box": "message"
  },
  {
   "id": "ev0092-96",
   "jp": "実は、１５時から体育館で、私プロデュースの\\nステージがあるんだけど、それに出てもらいたくて！",
-  "en": "",
+  "en": "So, there's this stage show I'm producin' in the gym from 3 PM, and I want ya to be in it!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-98",
   "jp": "ステージ？",
-  "en": "",
+  "en": "A stage show?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-100",
   "jp": "そ！　私が作った衣装を着てぇ、\\nこの台本通りに動いてもらえるだけでいいんすよ。",
-  "en": "",
+  "en": "Yup! Just put on the costume I made and move like it says in this script. That's all ya gotta do.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-102",
   "jp": "衣装というのは？",
-  "en": "",
+  "en": "What sort of costume?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-104",
   "jp": "ああ、このショ袋の中に一式入ってるから、\\n見たってつかーさい。",
-  "en": "",
+  "en": "Oh, the whole set's in this here paper bag, so take yourself a gander, pardner.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-108",
   "jp": "（{eg}どんな衣装を用意したんだろう？\\n　正直なところ‥‥不安と期待が半々‥‥かな。）",
-  "en": "",
+  "en": "(I wonder what kind of costume {eg} came up with. To be honest... I'm half worried, and half looking forward to it.)",
   "box": "message"
  },
  {
   "id": "ev0092-109",
   "jp": "なっ！？\\nわ、私にこれを着て、人前に立てと‥‥！？",
-  "en": "",
+  "en": "What!? Y-You want me to wear this, and stand before an audience...!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-111",
   "jp": "うん！　『神造忍者シンクウマル』のヒロインの\\n衣装が似合うのは美波先輩以外いないもの！",
-  "en": "",
+  "en": "Yeah! Nobody but you could pull off the heroine's costume from 'God-Forged Ninja Shinkumaru', Minami-senpai!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-113",
   "jp": "む、無理だよ。\\n‥‥こんな、身体のラインが出るのは‥‥。",
-  "en": "",
+  "en": "I-I could not possibly. ...Something like this, that shows the lines of my body...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-115",
   "jp": "そんなあ～！　それじゃ、ステージを楽しみにしてる\\nちびっ子たちが悲しむことになるじゃないっすかぁ。",
-  "en": "",
+  "en": "Aw, no waaay! But then all the li'l kiddies lookin' forward to the show are gonna be so sad!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-117",
   "jp": "そう言われても‥‥。\\n‥‥せ、せくしー過ぎはしないか、これは？",
-  "en": "",
+  "en": "Even so... ...Is this not a little too d-daring?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-119",
   "jp": "甘い！　こんなので参ってたら、\\n悪の女王の衣装なんか、とても着られないよ！",
-  "en": "",
+  "en": "Too soft! If this is enough to beat ya, you'll never be able to wear the evil queen's costume!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-121",
   "jp": "い、いや、べつに着る予定はないのだが‥‥。",
-  "en": "",
+  "en": "N-No, I have no plans to wear that one, either...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-123",
   "jp": "ねえ、{eg}。\\n誰か他の人に頼めないものなの？",
-  "en": "",
+  "en": "Hey, {eg}. Can't you ask somebody else to do it?",
   "box": "message"
  },
  {
   "id": "ev0092-124",
   "jp": "絶対にダメ！\\n私のイメージに合うのは美波先輩だけだもの！",
-  "en": "",
+  "en": "Absolutely not! Minami-senpai's the only one who fits my vision!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-126",
   "jp": "し、しかし‥‥。",
-  "en": "",
+  "en": "B-But...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-128",
   "jp": "みんなも美波先輩のかっこいいステージ、\\n見てみたいよねーーーーっ！？",
-  "en": "",
+  "en": "You all wanna see Minami-senpai lookin' cool up on stage too, riiiight!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-130",
   "jp": "見たい見たい！！",
-  "en": "",
+  "en": "We do, we do!!",
   "box": "message",
   "speaker": "美波の親衛隊"
  },
  {
   "id": "ev0092-131",
   "jp": "絶対に見たーい！！",
-  "en": "",
+  "en": "We absolutely dooo!!",
   "box": "message",
   "speaker": "美波のファンクラブ"
  },
  {
   "id": "ev0092-132",
   "jp": "（うわ‥‥今まで敵視していた子たちの心を\\n　一瞬で掌握しちまったよ‥‥。）",
-  "en": "",
+  "en": "(Whoa... In a split second, she won over the hearts of girls who were glaring daggers a moment ago...)",
   "box": "message"
  },
  {
   "id": "ev0092-133",
   "jp": "し、仕方がない‥‥。\\n‥‥今回だけは協力しよう。",
-  "en": "",
+  "en": "I-It cannot be helped... ...I will cooperate, but only this once.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-135",
   "jp": "ねえ、柴さん。\\n子どもたちの夢を壊しちゃいけないと思うよ？",
-  "en": "",
+  "en": "Hey, Shiba-san. We shouldn't crush the children's dreams, don't you think?",
   "box": "message"
  },
  {
   "id": "ev0092-136",
   "jp": "そ、それはそうなのだが‥‥。",
-  "en": "",
+  "en": "Th-That is true, but...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-138",
   "jp": "{family}君は‥‥\\n私のヒロイン姿‥‥見たいのか‥‥？",
-  "en": "",
+  "en": "{family}-kun... do you... want to see me as the heroine...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-140",
   "jp": "そりゃまあ‥‥見られるものなら‥‥。",
-  "en": "",
+  "en": "Well, sure... if I get the chance to...",
   "box": "message"
  },
  {
   "id": "ev0092-141",
   "jp": "そ、そうか‥‥。",
-  "en": "",
+  "en": "I-I see...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-143",
   "jp": "わ、わかった‥‥。\\n‥‥今回だけは協力しよう。",
-  "en": "",
+  "en": "V-Very well... ...I will cooperate, but only this once.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-145",
   "jp": "ねえ、{eg}。\\nそんなに言うなら、君が着たらどうだよ？",
-  "en": "",
+  "en": "Hey, {eg}. If you're that set on it, why don't you wear it yourself?",
   "box": "message"
  },
  {
   "id": "ev0092-146",
   "jp": "それができるなら、ここには来てないよ‥‥。\\n‥‥私じゃダメなんだ。イメージが崩れちゃう。",
-  "en": "",
+  "en": "If I could do that, I wouldn't be here... ...It can't be me. It'd ruin the image.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-148",
   "jp": "ふう‥‥君のやり方はいろいろと問題があるけど、\\n作品への愛には感心させられるよ、ほんと。",
-  "en": "",
+  "en": "Phew... There's a lot wrong with the way you do things, but I've got to admire your love for the show, really.",
   "box": "message"
  },
  {
   "id": "ev0092-149",
   "jp": "うん！　愛なら誰にも負けないよ！",
-  "en": "",
+  "en": "Yeah! When it comes to love, I won't lose to anybody!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-151",
   "jp": "‥‥で、どうだろ、柴さん。こんだけの情熱を注いだ\\nステージなら、子どもたちも喜ぶと思うんだけど。",
-  "en": "",
+  "en": "...So, what do you say, Shiba-san? With this much passion poured into the show, I think the kids will love it.",
   "box": "message"
  },
  {
   "id": "ev0092-153",
   "jp": "ふっ‥‥そこまで言われたら断れないな‥‥。",
-  "en": "",
+  "en": "Hmph... After hearing all that, I can hardly refuse...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-155",
   "jp": "ありがとう！\\n‥‥ああ、これが台本っと！",
-  "en": "",
+  "en": "Thank you! ...Oh, and here's the script!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-157",
   "jp": "（というわけで、ヒーローショーの幕は開けた。）",
-  "en": "",
+  "en": "(And so, the curtain rose on the hero show.)",
   "box": "message"
  },
  {
   "id": "ev0092-158",
   "jp": "（芝居慣れしてない柴さんの演技は\\n　最初はぎこちなかったけど‥‥）",
-  "en": "",
+  "en": "(Shiba-san wasn't used to acting, so at first her performance was pretty stiff...)",
   "box": "message"
  },
  {
   "id": "ev0092-159",
   "jp": "（変身して真空ブレードを抜いた途端、\\n　硬さが取れ、生き生きとしたものとなった。）",
-  "en": "",
+  "en": "(But the moment she transformed and drew the Vacuum Blade, the stiffness vanished and she came alive.)",
   "box": "message"
  },
  {
   "id": "ev0092-161",
   "jp": "ギョーッギョッギョッギョ！\\n行くぞ、シンクウマルゥゥッ！",
-  "en": "",
+  "en": "Gyooh-gyo-gyo-gyo! Here I come, Shinkumaruuu!",
   "box": "message",
   "speaker": "水棲昆虫怪人カタナガリー"
  },
  {
   "id": "ev0092-163",
   "jp": "フッ！　そのような剣技では私は倒せぬぞ！",
-  "en": "",
+  "en": "Hah! You shall not defeat me with swordsmanship like that!",
   "box": "message",
   "speaker": "シンクウマル"
  },
  {
   "id": "ev0092-165",
   "jp": "こしゃくな～っ！　これならどうだァァッ！",
-  "en": "",
+  "en": "Why, you impudent little...! Then how about THIIIS!?",
   "box": "message",
   "speaker": "水棲昆虫怪人カタナガリー"
  },
  {
   "id": "ev0092-166",
   "jp": "ぬるい！　ぬる過ぎる！　貴様のぬるさは世界一だ！",
-  "en": "",
+  "en": "Weak! Far too weak! You are the undisputed world champion of weakness!",
   "box": "message",
   "speaker": "シンクウマル"
  },
  {
   "id": "ev0092-168",
   "jp": "ぬ、ぬぁんだとォォッ！？",
-  "en": "",
+  "en": "Wh-Whaaaat did you saaay!?",
   "box": "message",
   "speaker": "水棲昆虫怪人カタナガリー"
  },
  {
   "id": "ev0092-169",
   "jp": "次は私の番だ！\\n‥‥必殺！　真空剣、木っ端微塵斬り！！",
-  "en": "",
+  "en": "Now it is my turn! ...Finishing move! Vacuum Sword, Smithereens Slash!!",
   "box": "message",
   "speaker": "シンクウマル"
  },
  {
   "id": "ev0092-171",
   "jp": "ウキャアアアアッ！！",
-  "en": "",
+  "en": "Ukyaaaaaah!!",
   "box": "message",
   "speaker": "水棲昆虫怪人カタナガリー"
  },
  {
   "id": "ev0092-173",
   "jp": "こうして地球の平和は護られた。\\nだが、それは侵略の芽をひとつ摘んだに過ぎない。",
-  "en": "",
+  "en": "Thus was the peace of Earth protected. Yet this was but a single bud of the invasion, nipped.",
   "box": "message",
   "speaker": "ナレーション"
  },
  {
   "id": "ev0092-174",
   "jp": "戦え、シンクウマル！\\n真の平和を迎えるその日まで！",
-  "en": "",
+  "en": "Fight on, Shinkumaru! Until the day true peace arrives!",
   "box": "message",
   "speaker": "ナレーション"
  },
  {
   "id": "ev0092-175",
   "jp": "緑の地球は私が護る！",
-  "en": "",
+  "en": "I will protect our green Earth!",
   "box": "message",
   "speaker": "シンクウマル"
  },
  {
   "id": "ev0092-177",
   "jp": "美波様ーーッ！　カッコイイーーーーッ！！",
-  "en": "",
+  "en": "Minami-samaaa! You're so coooool!!",
   "box": "message",
   "speaker": "美波の親衛隊"
  },
  {
   "id": "ev0092-178",
   "jp": "キャー！　美波さま、サイコーーーーっ！！",
-  "en": "",
+  "en": "Kyaaah! Minami-sama, you're the beeeest!!",
   "box": "message",
   "speaker": "美波のファンクラブ"
  },
  {
   "id": "ev0092-179",
   "jp": "ふたりともお疲れさん。\\nなかなかよかったよ、さっきのステージ。",
-  "en": "",
+  "en": "Nice work, you two. That was a pretty good show.",
   "box": "message"
  },
  {
   "id": "ev0092-180",
   "jp": "そ、そうか‥‥。それならよかった‥‥。\\n恥ずかしさに耐えた甲斐はあったな‥‥。",
-  "en": "",
+  "en": "I-Is that so...? Then I am glad... It was worth enduring the embarrassment...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-182",
   "jp": "ちびっ子から大きなお姉さんまで大好評だったし、\\nやっぱ、私の目に狂いはなかったわ、うん！",
-  "en": "",
+  "en": "It was a huge hit with everybody from li'l kiddies to big girls. Yup, my eye for talent never misses!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-184",
   "jp": "んで、相談なんだけど、ぜひ来年はこの続編を‥‥。",
-  "en": "",
+  "en": "So, there's somethin' I wanna run by ya. Next year, we just gotta do a sequel...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0092-186",
   "jp": "か、勘弁してくれーっ！",
-  "en": "",
+  "en": "H-Have mercy on meee!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0092-189",
   "jp": "（それにしても、柴さんのヒーロー、\\n　かっこよかったな。特に剣のアクションが！）",
-  "en": "",
+  "en": "(Still, Shiba-san made one cool hero. Especially the sword action!)",
   "box": "message"
  },
  {
   "id": "ev0092-190",
   "jp": "（‥‥って、アレは素だったような‥‥？）",
-  "en": "",
+  "en": "(...Wait, wasn't that part just her being herself...?)",
   "box": "message"
  },
  {
   "id": "ev0092-332",
   "jp": "代役は立てられない？",
-  "en": "",
+  "en": "Can't you find a stand-in?",
   "box": "choice"
  },
  {
   "id": "ev0092-333",
   "jp": "子どもの夢は守らないと",
-  "en": "",
+  "en": "We must protect kids' dreams",
   "box": "choice"
  },
  {
   "id": "ev0092-334",
   "jp": "{eg}が着れば？",
-  "en": "",
+  "en": "{eg}, why don't you wear it?",
   "box": "choice"
  }
 ]

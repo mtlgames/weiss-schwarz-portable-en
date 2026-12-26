@@ -2,287 +2,287 @@
  {
   "id": "ev0534-19",
   "jp": "{family}　{given}　殿",
-  "en": "",
+  "en": "To {given} {family}:",
   "box": "message"
  },
  {
   "id": "ev0534-22",
   "jp": "日頃から騎士たらんとするに相応しき、\\n貴君の数々の言動に敬意を表し、",
-  "en": "",
+  "en": "In recognition of your many words and deeds, worthy of one who strives daily to be a knight,",
   "box": "message"
  },
  {
   "id": "ev0534-23",
   "jp": "この度、白き姫と黒騎士の集う学び舎\\n聖櫃管理委員会の権限において、",
-  "en": "",
+  "en": "we, by the authority of the Ark Management Committee of the School Where White Princesses and Black Knights Gather,",
   "box": "message"
  },
  {
   "id": "ev0534-24",
   "jp": "聖櫃の間への立ち入り、\\n及び、その利用を許可する。",
-  "en": "",
+  "en": "hereby grant you permission to enter the Ark Chamber and to make use of it.",
   "box": "message"
  },
  {
   "id": "ev0534-25",
   "jp": "白き姫と黒騎士の集う学び舎\\n聖櫃管理委員会",
-  "en": "",
+  "en": "School Where White Princesses and Black Knights Gather{br}Ark Management Committee",
   "box": "message"
  },
  {
   "id": "ev0534-27",
   "jp": "ん、何だこれ？",
-  "en": "",
+  "en": "Hm, what's this?",
   "box": "message"
  },
  {
   "id": "ev0534-28",
   "jp": "（それは突然舞い込んだ一通の封筒だった。）",
-  "en": "",
+  "en": "(It was an envelope that had arrived out of the blue.)",
   "box": "message"
  },
  {
   "id": "ev0534-29",
   "jp": "（格式張った金の飾り罫をあしらった高級そうな\\n　封筒は文字通りロウで封印されていた。）",
-  "en": "",
+  "en": "(The expensive-looking envelope had a formal gold border, and it was sealed, quite literally, with wax.)",
   "box": "message"
  },
  {
   "id": "ev0534-30",
   "jp": "（ロウの上には白黒学園の印章が押されている。\\n　‥‥こんなの映画でしか見たことないや。）",
-  "en": "",
+  "en": "(Pressed into the wax was the crest of Shirokuro Academy. ...I've only ever seen this kind of thing in movies.)",
   "box": "message"
  },
  {
   "id": "ev0534-31",
   "jp": "（う～ん、経緯は良く分からないけど、\\n　とにかく聖櫃の間に行ってみようかな。）",
-  "en": "",
+  "en": "(Hmmm, I don't really get what this is about, but I guess I'll go to the Ark Chamber anyway.)",
   "box": "message"
  },
  {
   "id": "ev0534-32",
   "jp": "（やっぱ実際にこの目で見てみないと不安だな。 \\n　聖櫃の間に行ってみよう。）",
-  "en": "",
+  "en": "(I won't feel easy until I see it with my own eyes. Let's go to the Ark Chamber.)",
   "box": "message"
  },
  {
   "id": "ev0534-33",
   "jp": "さて、とりあえずやって来てはみたものの、\\n今までこの建物に入れた試しがないんだよなあ。",
-  "en": "",
+  "en": "Well, I came all the way here, but I've never once managed to get inside this building.",
   "box": "message"
  },
  {
   "id": "ev0534-34",
   "jp": "うわ！　扉が勝手に開いた。",
-  "en": "",
+  "en": "Whoa! The door opened by itself.",
   "box": "message"
  },
  {
   "id": "ev0534-35",
   "jp": "（これって、僕に入って来いって意味だよね。）",
-  "en": "",
+  "en": "(I guess this means I should come in.)",
   "box": "message"
  },
  {
   "id": "ev0534-36",
   "jp": "‥‥し、失礼しまーす。",
-  "en": "",
+  "en": "...E-Excuse meee.",
   "box": "message"
  },
  {
   "id": "ev0534-37",
   "jp": "こんにちは～、誰かいませんか～？",
-  "en": "",
+  "en": "Hellooo, is anybody theeere?",
   "box": "message"
  },
  {
   "id": "ev0534-38",
   "jp": "（うわー、雰囲気たっぷりな場所だなあ。\\n　今にも何か出そう‥‥。）",
-  "en": "",
+  "en": "(Whoa, this place has atmosphere to spare. It feels like something's about to jump out at me...)",
   "box": "message"
  },
  {
   "id": "ev0534-40",
   "jp": "ワッ！！！",
-  "en": "",
+  "en": "BOO!!!",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0534-41",
   "jp": "うわーっ！　出たーっ！",
-  "en": "",
+  "en": "Waaaah! It's a ghooost!",
   "box": "message"
  },
  {
   "id": "ev0534-42",
   "jp": "アハハハハハハ",
-  "en": "",
+  "en": "Ahahahahahaha",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0534-43",
   "jp": "えっ？　笑って、る？",
-  "en": "",
+  "en": "Huh? Are you... laughing?",
   "box": "message"
  },
  {
   "id": "ev0534-45",
   "jp": "ごめん、ごめーん。\\n君があんまり驚くもんだからおかしくって。",
-  "en": "",
+  "en": "Sorry, sorryyy. You were just so shocked, I couldn't help it.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-47",
   "jp": "何だ先生か、びっくりさせないでくださいよー。",
-  "en": "",
+  "en": "Oh, it's just you, Sensei. Don't scare me like thaaat.",
   "box": "message"
  },
  {
   "id": "ev0534-48",
   "jp": "だから謝ったでしょ。\\nつべこべ言ってると立派なナイトになれないわよ！",
-  "en": "",
+  "en": "I said I was sorry, didn't I? Keep whining and you'll never make a fine Knight, hon!",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-49",
   "jp": "あ、そうだ！\\n僕はここに肝試しに来たんじゃなかった。",
-  "en": "",
+  "en": "Oh, right! I didn't come here for a test of courage.",
   "box": "message"
  },
  {
   "id": "ev0534-50",
   "jp": "学園からこんな手紙をもらってここに来たんですけど、\\n先生、何かご存知ありませんか？",
-  "en": "",
+  "en": "I came here because I got this letter from the academy. Do you know anything about it, Sensei?",
   "box": "message"
  },
  {
   "id": "ev0534-51",
   "jp": "ご存知も何も、君がここに来るからよろしく頼むって\\n学園のお偉いさんに頼まれたから、",
-  "en": "",
+  "en": "Do I knooow? The academy bigwigs asked me to look after you because you'd be coming here.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-52",
   "jp": "わざわざこんな辛気臭い場所で待ってたんじゃないの。\\n少しくらい笑わせてくれたってバチは当たらないわよ。",
-  "en": "",
+  "en": "That's why I went to the trouble of waiting in this gloomy place. You could at least let me have a little laugh.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-53",
   "jp": "は、はあ。\\nところで、ここって何なんですか？",
-  "en": "",
+  "en": "U-Um, right. So, what is this place, anyway?",
   "box": "message"
  },
  {
   "id": "ev0534-54",
   "jp": "早速ストレートな質問ねえ。\\nここは「聖櫃の間」よ。",
-  "en": "",
+  "en": "Straight to the point, aren't youuu? This is the 'Ark Chamber.'",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-55",
   "jp": "せいひつ、ですか？",
-  "en": "",
+  "en": "The Ark, huh?",
   "box": "message"
  },
  {
   "id": "ev0534-56",
   "jp": "そう、簡単に言うと、\\n聖なる物品が封印されているハコね。",
-  "en": "",
+  "en": "That's right. Put simply, it's a box where holy objects are sealed away.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-58",
   "jp": "ハコ、ですか‥‥。\\nそれじゃあ、聖なる物品って？",
-  "en": "",
+  "en": "A box, huh... Then what are these holy objects?",
   "box": "message"
  },
  {
   "id": "ev0534-59",
   "jp": "まーまー、順を追って話すから、焦らない焦らない。\\nちょっと話は長くなるけど落ち着いて聞いてね。",
-  "en": "",
+  "en": "Now, now, I'll tell you in order, so don't rush me. It's a bit of a long story, so relax and listen, okaaay?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-60",
   "jp": "現在の「聖櫃」には、ヴァイスシュヴァルツの\\nカードが納められているわ。",
-  "en": "",
+  "en": "Right now, the 'Ark' holds Weiss Schwarz cards.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-61",
   "jp": "「現在の」と断ったのには理由があって、\\n聖櫃の中身はその時代時代によって違うの。",
-  "en": "",
+  "en": "There's a reason I said 'right now.' What's inside the Ark changes with each era.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-62",
   "jp": "その時代の高潔なナイトに相応しい形状をとるらしく\\n昔は聖なる食べ物や武器だったこともあるようね。",
-  "en": "",
+  "en": "It seems to take a form that suits the noble Knights of the age. Long ago, it was holy food, or a weapon.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-63",
   "jp": "現在はそれがヴァイスシュヴァルツのカードってわけ。",
-  "en": "",
+  "en": "And these days, that's Weiss Schwarz cards.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-64",
   "jp": "僕、自分で言うのもなんですが、まだ全然\\n高潔なナイトなんかじゃないと思うんですけど？",
-  "en": "",
+  "en": "I know it's weird to say this about myself, but I don't think I'm anywhere near a noble Knight yet.",
   "box": "message"
  },
  {
   "id": "ev0534-65",
   "jp": "そうね、今のままじゃまだまだね。",
-  "en": "",
+  "en": "True, you've still got a long way to go as you are now.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-67",
   "jp": "（自分で言っておいてなんだけど、\\n　他人に指摘されるとグサッとくるなあ）",
-  "en": "",
+  "en": "(I said it myself, but it really stings when somebody else points it out)",
   "box": "message"
  },
  {
   "id": "ev0534-68",
   "jp": "じゃあ、どうすれば聖櫃の中のカードを\\n手に入れられるんですか？",
-  "en": "",
+  "en": "Then what do I have to do to get the cards in the Ark?",
   "box": "message"
  },
  {
   "id": "ev0534-69",
   "jp": "お、前向きね！\\nその向上心、先生嫌いじゃないわよ♪",
-  "en": "",
+  "en": "Ooh, how positive! That drive to improve? I don't dislike it one bit♪",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-70",
   "jp": "で、さっき言った通り聖櫃は「封印」されているわ。\\nそれを開くにはナイト候補生の成長が必要なの。",
-  "en": "",
+  "en": "So, like I said, the Ark is 'sealed.' Opening it takes growth on the part of a Knight candidate.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-71",
   "jp": "具体的には君の体力や学力、幸運、魅力が\\n一定の値を超えると封印が解けるらしいわ。",
-  "en": "",
+  "en": "To be specific, the seal seems to come off once your Stamina, Academics, Luck and Charm pass certain values.",
   "box": "message",
   "speaker": "西田"
  },

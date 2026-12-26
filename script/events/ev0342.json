@@ -2,313 +2,313 @@
  {
   "id": "ev0342-21",
   "jp": "‥‥{p2}。起きろって。",
-  "en": "",
+  "en": "...{p2}. Hey, wake up.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0342-25",
   "jp": "‥‥ん‥‥んん～～‥‥。",
-  "en": "",
+  "en": "...Mm... Mmmmm...",
   "box": "message"
  },
  {
   "id": "ev0342-28",
   "jp": "おお、やっと起きてくれたか‥‥。\\nもう授業は終わったぜ。",
-  "en": "",
+  "en": "Oh, you're finally up... Class is already over, man.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0342-29",
   "jp": "あ、ああ‥‥。\\n（そっか、クラシック聞かされてたから‥‥。）",
-  "en": "",
+  "en": "O-Oh... (Right, they had us listening to classical music, so...)",
   "box": "message"
  },
  {
   "id": "ev0342-30",
   "jp": "んじゃ、悪いけど、俺は先に行くぞ。",
-  "en": "",
+  "en": "Well, sorry, but I'm going on ahead.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0342-31",
   "jp": "え？　なんだよ、冷たいな。",
-  "en": "",
+  "en": "Huh? What the heck, that's cold.",
   "box": "message"
  },
  {
   "id": "ev0342-32",
   "jp": "トイレを我慢して起こしてやっただけ、\\nありがたいと思ってくれ。‥‥じゃっ！",
-  "en": "",
+  "en": "I was holding it in just to wake you up, so be grateful for that much. ...Later!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0342-34",
   "jp": "（そんなに我慢してたんだ‥‥。\\n　すぐに起きてやれなくてゴメンよ。）",
-  "en": "",
+  "en": "(He needed the bathroom that badly, huh... Sorry I didn't wake up right away.)",
   "box": "message"
  },
  {
   "id": "ev0342-35",
   "jp": "（それじゃ、僕も教室に‥‥）",
-  "en": "",
+  "en": "(Well, I should get back to the classroom, too...)",
   "box": "message"
  },
  {
   "id": "ev0342-37",
   "jp": "美波先輩！　こ、これを受け取ってください！",
-  "en": "",
+  "en": "Minami-senpai! P-Please accept this!",
   "box": "message",
   "speaker": "女子生徒の声"
  },
  {
   "id": "ev0342-38",
   "jp": "（なんだ‥‥？）",
-  "en": "",
+  "en": "(What's going on...?)",
   "box": "message"
  },
  {
   "id": "ev0342-40",
   "jp": "これは？",
-  "en": "",
+  "en": "What is this?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0342-42",
   "jp": "えと‥‥美波先輩へのお手紙と、クッキーです。",
-  "en": "",
+  "en": "Um... It's a letter for you, Minami-senpai, and some cookies.",
   "box": "message",
   "speaker": "１年女子生徒"
  },
  {
   "id": "ev0342-43",
   "jp": "あ‥‥気持ちはありがたいんだが‥‥。",
-  "en": "",
+  "en": "Ah... I appreciate the thought, but...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0342-44",
   "jp": "そんなあ‥‥。\\n他の子のは受け取れて、私だけダメなんて‥‥。",
-  "en": "",
+  "en": "Oh, nooo... You'll take them from the other girls, but not from me...?",
   "box": "message",
   "speaker": "１年女子生徒"
  },
  {
   "id": "ev0342-45",
   "jp": "いや、そういうわけでは‥‥。",
-  "en": "",
+  "en": "No, it is not that...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0342-47",
   "jp": "なら、私のも受け取ってください！　お願いします！",
-  "en": "",
+  "en": "Then please accept mine, too! I'm begging you!",
   "box": "message",
   "speaker": "１年女子生徒"
  },
  {
   "id": "ev0342-48",
   "jp": "‥‥ああ、わかったよ。‥‥ありがとう。",
-  "en": "",
+  "en": "...Yes, very well. ...Thank you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0342-49",
   "jp": "そ、それでは失礼しますっ！",
-  "en": "",
+  "en": "W-Well, if you'll excuse me!",
   "box": "message",
   "speaker": "１年女子生徒"
  },
  {
   "id": "ev0342-52",
   "jp": "‥‥クッキーか。ふふっ‥‥。",
-  "en": "",
+  "en": "...Cookies, is it? Fufu...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0342-54",
   "jp": "すごい人気だね、柴さん。",
-  "en": "",
+  "en": "You're really popular, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0342-55",
   "jp": "立ち聞きとは趣味が悪いな。",
-  "en": "",
+  "en": "Eavesdropping is in poor taste.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0342-57",
   "jp": "ごめん‥‥。\\nでも、聞きたくて聞いてたわけじゃないんだよ。",
-  "en": "",
+  "en": "Sorry... But it's not like I was listening because I wanted to.",
   "box": "message"
  },
  {
   "id": "ev0342-58",
   "jp": "‥‥まあ、こんな所で受け取った私にも否はあるが。",
-  "en": "",
+  "en": "...Well, I am also at fault, for accepting them in a place like this.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0342-59",
   "jp": "あ、ところで柴さん。甘い物、好きなの？",
-  "en": "",
+  "en": "Oh, by the way, Shiba-san. Do you like sweets?",
   "box": "message"
  },
  {
   "id": "ev0342-60",
   "jp": "な‥‥！？　‥‥なんでだ？",
-  "en": "",
+  "en": "Wh...!? ...Why do you ask?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0342-62",
   "jp": "受け取ったクッキー、\\nすごく嬉しそうに見てたからさ。",
-  "en": "",
+  "en": "Because you looked so happy when you were gazing at those cookies.",
   "box": "message"
  },
  {
   "id": "ev0342-63",
   "jp": "そ、そんなことはない。\\n私はだな、どちらかと言うと甘い物は嫌いなんだ。",
-  "en": "",
+  "en": "Th-That is not so. You see, I, if anything, dislike sweets.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0342-64",
   "jp": "うっそだ～。\\nあの目は、甘い物、だーい好きって目だったけど？",
-  "en": "",
+  "en": "Yeah, riiight. Those were the eyes of someone who looooves sweets, if you ask me.",
   "box": "message"
  },
  {
   "id": "ev0342-65",
   "jp": "甘い物は嫌いだ。\\n本人が言うんだから間違いない。",
-  "en": "",
+  "en": "I dislike sweets. I say so myself, so there can be no mistake.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0342-67",
   "jp": "は、はい‥‥。\\n（鬼やっべ、殺される‥‥。）",
-  "en": "",
+  "en": "Y-Yes, ma'am... (Holy crap, she's gonna kill me...)",
   "box": "message"
  },
  {
   "id": "ev0342-68",
   "jp": "わかればいいんだ、わかればな。",
-  "en": "",
+  "en": "So long as you understand. So long as you understand.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0342-69",
   "jp": "えっ？　そうなんだ‥‥。",
-  "en": "",
+  "en": "Huh? Oh, really...?",
   "box": "message"
  },
  {
   "id": "ev0342-70",
   "jp": "なんだ？　まだ疑いは晴れないのか？",
-  "en": "",
+  "en": "What is it? Do you still have doubts about me?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0342-71",
   "jp": "いえいえ、そんなことは‥‥。\\n（やっべ、殺される‥‥。）",
-  "en": "",
+  "en": "No, no, not at all... (Crap, she's gonna kill me...)",
   "box": "message"
  },
  {
   "id": "ev0342-72",
   "jp": "それならいいんだ。",
-  "en": "",
+  "en": "Then all is well.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0342-73",
   "jp": "なーんだ、やっぱりそうだったんだ。",
-  "en": "",
+  "en": "Oh, so it's just like I thought.",
   "box": "message"
  },
  {
   "id": "ev0342-75",
   "jp": "柴さんって、クールなイメージだし、なんとなく\\n甘い物が苦手なんじゃないかって思ってたんだよね。",
-  "en": "",
+  "en": "You've got such a cool image, Shiba-san, so I kind of figured you might not be big on sweets.",
   "box": "message"
  },
  {
   "id": "ev0342-78",
   "jp": "でも、ちょっと残念。\\nギャップがあった方が面白いとも思ってたから。",
-  "en": "",
+  "en": "It's a bit of a shame, though. I also thought it'd be more fun if there was a gap between the image and the real you.",
   "box": "message"
  },
  {
   "id": "ev0342-79",
   "jp": "悪かったな、ご期待に添えず。",
-  "en": "",
+  "en": "Forgive me for not living up to your expectations.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0342-80",
   "jp": "い、いや‥‥イメージ通りでなによりだよ‥‥。\\n（やっべ、殺される‥‥。）",
-  "en": "",
+  "en": "N-No... I'm just glad you're exactly like your image... (Crap, she's gonna kill me...)",
   "box": "message"
  },
  {
   "id": "ev0342-81",
   "jp": "‥‥まあ、いい。",
-  "en": "",
+  "en": "...Well, never mind.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0342-82",
   "jp": "（ほっ‥‥助かった。）",
-  "en": "",
+  "en": "(Whew... I'm saved.)",
   "box": "message"
  },
  {
   "id": "ev0342-83",
   "jp": "（しっかし、柴さんの一瞥には参ったな‥‥。\\n　マジで死を覚悟したよ‥‥。）",
-  "en": "",
+  "en": "(Man, that look Shiba-san gave me was something else... I was seriously ready to die...)",
   "box": "message"
  },
  {
   "id": "ev0342-84",
   "jp": "（それはそうと、\\n　柴さんは甘い物が嫌いなのか‥‥。）",
-  "en": "",
+  "en": "(That aside, so Shiba-san hates sweets, huh...)",
   "box": "message"
  },
  {
   "id": "ev0342-85",
   "jp": "（‥‥だとしたら、クッキーに対してのあの微笑みは\\n　いったい、なんだったんだろ？　う～ん‥‥。）",
-  "en": "",
+  "en": "(...But then, what the heck was that smile she gave those cookies? Hmmm...)",
   "box": "message"
  },
  {
   "id": "ev0342-194",
   "jp": "うっそだ～",
-  "en": "",
+  "en": "Yeah, riiight",
   "box": "choice"
  },
  {
   "id": "ev0342-196",
   "jp": "イメージ通りだね",
-  "en": "",
+  "en": "Just like your image",
   "box": "choice"
  }
 ]

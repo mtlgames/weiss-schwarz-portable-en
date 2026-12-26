@@ -2,486 +2,486 @@
  {
   "id": "ev0269-27",
   "jp": "（それはそうと、ひとりで回るのもなんだし、\\n　アリアでも誘ってみようかな。）",
-  "en": "",
+  "en": "(Anyway, it'd be kinda sad to go around all by myself. Maybe I'll ask Aria to come along.)",
   "box": "message"
  },
  {
   "id": "ev0269-28",
   "jp": "おはよう、アリア。",
-  "en": "",
+  "en": "Good morning, Aria.",
   "box": "message"
  },
  {
   "id": "ev0269-30",
   "jp": "おお、おはようだ、{given}。\\n今朝もまた会えて嬉しいぞ！",
-  "en": "",
+  "en": "Oh, good morning to you, {given}. I am glad that I could meet you again this morning!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-32",
   "jp": "同じ学校にいるんだから、会えるだろ、フツー。",
-  "en": "",
+  "en": "We go to the same school, so of course we'd meet.",
   "box": "message"
  },
  {
   "id": "ev0269-33",
   "jp": "確かにこの学園におる間はな。‥‥だが、それは、\\n一生のうちのほんのひと握りの時間に過ぎぬのだぞ？",
-  "en": "",
+  "en": "True, as long as we are at this academy. ...But that is no more than a tiny handful of time out of a whole life, you know?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-35",
   "jp": "えーと‥‥今日は小難しいのは抜きにしよう。\\n頭を空っぽにして楽しもうよ。",
-  "en": "",
+  "en": "Um... Let's skip the complicated stuff today. Just empty your head and have fun.",
   "box": "message"
  },
  {
   "id": "ev0269-36",
   "jp": "うむ、わかった。\\nそなたがそう望むのなら、それに従うまでだ。",
-  "en": "",
+  "en": "Mm, understood. If that is what you wish, then I shall simply abide by it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-38",
   "jp": "しっかし、すごいね、ここの文化祭。\\n普通の学校のとは比べ物にならないよ！",
-  "en": "",
+  "en": "Man, the culture festival here is amazing. The ones at normal schools don't even compare!",
   "box": "message"
  },
  {
   "id": "ev0269-39",
   "jp": "そうなのか？",
-  "en": "",
+  "en": "Is that so?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-41",
   "jp": "あれ？　君は学園祭、見たことないの？",
-  "en": "",
+  "en": "Huh? You've never seen a school festival?",
   "box": "message"
  },
  {
   "id": "ev0269-42",
   "jp": "うむ、ない。‥‥なにか問題があるのか？",
-  "en": "",
+  "en": "Mm, I have not. ...Is there some problem with that?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-44",
   "jp": "いや、べつにないけど‥‥。\\n（通ってた中学にはなかったのかな‥‥？）",
-  "en": "",
+  "en": "No, not really... (Maybe her middle school didn't have one...?)",
   "box": "message"
  },
  {
   "id": "ev0269-45",
   "jp": "ああ、そうそう、よかったら一緒に回らない？",
-  "en": "",
+  "en": "Oh, that's right. If you want, why don't we go around together?",
   "box": "message"
  },
  {
   "id": "ev0269-46",
   "jp": "‥‥そうしたいのは山々なのだが、\\n占い研究会が催す、占いの館に行かねばならぬのだ。",
-  "en": "",
+  "en": "...I would like nothing better, but I must go to the House of Fortunes, held by the Fortune-Telling Club.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-48",
   "jp": "あれ？　アリアって、部活に入ってたんだ。",
-  "en": "",
+  "en": "Huh? You're in a club, Aria?",
   "box": "message"
  },
  {
   "id": "ev0269-49",
   "jp": "うむ！　つい昨日入ったのだ。天啓により！",
-  "en": "",
+  "en": "Mm! I joined only yesterday. By a revelation from heaven!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-51",
   "jp": "へえ、そうなんだ。\\nそれで、持ち時間はどれくらいなの？",
-  "en": "",
+  "en": "Huh, I see. So, how long is your shift?",
   "box": "message"
  },
  {
   "id": "ev0269-52",
   "jp": "１０時から１１時までだ。",
-  "en": "",
+  "en": "From 10 until 11 o'clock.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-54",
   "jp": "なんだ、１時間か。\\nじゃあ、１時間経ったら迎えにくるよ。",
-  "en": "",
+  "en": "Oh, just one hour? Then I'll come pick you up when the hour's over.",
   "box": "message"
  },
  {
   "id": "ev0269-57",
   "jp": "えっ‥‥？　僕と一緒じゃイヤなの？",
-  "en": "",
+  "en": "Huh...? You don't want to be with me?",
   "box": "message"
  },
  {
   "id": "ev0269-58",
   "jp": "違う違う、そうではない。\\n‥‥占いの館で、わたしの隣で待っててほしいのだ。",
-  "en": "",
+  "en": "No, no, it is not that. ...I want you to wait beside me, in the House of Fortunes.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-60",
   "jp": "うん、まあ、いいけど‥‥。",
-  "en": "",
+  "en": "Yeah, well, I don't mind...",
   "box": "message"
  },
  {
   "id": "ev0269-61",
   "jp": "そうか！\\nでは、占いの館へ急ぐぞ！",
-  "en": "",
+  "en": "I see! Then let us hurry to the House of Fortunes!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-66",
   "jp": "（アリアの占いは、\\n　ものすごく当たるということで評判となった。）",
-  "en": "",
+  "en": "(Aria's fortune-telling became the talk of the festival for being incredibly accurate.)",
   "box": "message"
  },
  {
   "id": "ev0269-67",
   "jp": "（ただし、そこに並ぶ者は多くない。\\n　なぜなら‥‥）",
-  "en": "",
+  "en": "(That said, there aren't many people lining up for it. And the reason is...)",
   "box": "message"
  },
  {
   "id": "ev0269-68",
   "jp": "‥‥その男とは別れた方が身のためだ。",
-  "en": "",
+  "en": "...You would do well to part ways with that man, for your own good.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-73",
   "jp": "俺のなにがダメなんだよ！？",
-  "en": "",
+  "en": "What the hell's wrong with me!?",
   "box": "message",
   "speaker": "カップルの男子生徒"
  },
  {
   "id": "ev0269-74",
   "jp": "そなた、この者以外に好いておる女子がおるだろう。\\nというより、むしろ、そちらが本命であるな。",
-  "en": "",
+  "en": "You have a girl you are fond of other than this one, do you not? Or rather, that other girl is the one you truly want.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-76",
   "jp": "うぐっ‥‥！？",
-  "en": "",
+  "en": "Urk...!?",
   "box": "message",
   "speaker": "カップルの男子生徒"
  },
  {
   "id": "ev0269-78",
   "jp": "ちょっと！　それ、本当なの！？",
-  "en": "",
+  "en": "Hey! Is that true!?",
   "box": "message",
   "speaker": "カップルの女子生徒"
  },
  {
   "id": "ev0269-79",
   "jp": "‥‥ンなワケねーだろ！\\n占いなんか、当たるもんか！",
-  "en": "",
+  "en": "...No freakin' way! It's just fortune-telling! Like that stuff's ever right!",
   "box": "message",
   "speaker": "カップルの男子生徒"
  },
  {
   "id": "ev0269-80",
   "jp": "占い『なんか』だと‥‥？",
-  "en": "",
+  "en": "'Just' fortune-telling, you say...?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-82",
   "jp": "（うっわ、言ってはならない禁断のセリフを‥‥！\\n　ご愁傷様です。）",
-  "en": "",
+  "en": "(Oh man, he went and said the forbidden words...! My condolences.)",
   "box": "message"
  },
  {
   "id": "ev0269-83",
   "jp": "そなた、過去に３人の女子と付き合い、\\nいずれも二股で破局しておるな。",
-  "en": "",
+  "en": "You have dated 3 girls in the past, and every one of them ended in ruin over your two-timing.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-85",
   "jp": "げっ、なぜそれを‥‥！？",
-  "en": "",
+  "en": "Geh! How do you know that...!?",
   "box": "message",
   "speaker": "カップルの男子生徒"
  },
  {
   "id": "ev0269-86",
   "jp": "認めたわね！　信じらんない！\\nあんたがそんな人だったなんて、サイテー！",
-  "en": "",
+  "en": "So you admit it! I can't believe this! I never knew you were that kind of guy. You're the worst!",
   "box": "message",
   "speaker": "カップルの女子生徒"
  },
  {
   "id": "ev0269-87",
   "jp": "お、おいっ、俺の話を‥‥！",
-  "en": "",
+  "en": "H-Hey, listen to me...!",
   "box": "message",
   "speaker": "カップルの男子生徒"
  },
  {
   "id": "ev0269-88",
   "jp": "もう、これっきりよ！\\nぐすっ‥‥うわああああん！！",
-  "en": "",
+  "en": "We're through, for good! Sniff... Waaaaaaah!!",
   "box": "message",
   "speaker": "カップルの女子生徒"
  },
  {
   "id": "ev0269-89",
   "jp": "やいやい、どうしてくれんだよ！？",
-  "en": "",
+  "en": "Hey, you! How're you gonna make up for this!?",
   "box": "message",
   "speaker": "カップルの男子生徒"
  },
  {
   "id": "ev0269-90",
   "jp": "話やったら、事務所の方で伺いまひょか。\\n（天啓通りのセリフだけど‥‥大丈夫か？）",
-  "en": "",
+  "en": "Ya got somethin' to say, pal, how's about we hear it down at the office? (That's the line from the revelation, but... will it work?)",
   "box": "message"
  },
  {
   "id": "ev0269-91",
   "jp": "うっ‥‥。\\nあ‥‥いや‥‥なんでもありません‥‥。",
-  "en": "",
+  "en": "Urk... Uh... no... It's nothing, sir...",
   "box": "message",
   "speaker": "カップルの男子生徒"
  },
  {
   "id": "ev0269-92",
   "jp": "ほっ‥‥。",
-  "en": "",
+  "en": "Phew...",
   "box": "message"
  },
  {
   "id": "ev0269-93",
   "jp": "隣にいてほしいって、こういうことだったのか。",
-  "en": "",
+  "en": "So this is why you wanted me beside you.",
   "box": "message"
  },
  {
   "id": "ev0269-94",
   "jp": "すまぬな、{given}。わたしでは舐められる故。",
-  "en": "",
+  "en": "Forgive me, {given}. On my own, I am not taken seriously.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-96",
   "jp": "べつに僕はいいけどさ‥‥\\nでも、少しはいいことも当てようよ。",
-  "en": "",
+  "en": "I don't really mind, but... you could try predicting some good things once in a while, too.",
   "box": "message"
  },
  {
   "id": "ev0269-97",
   "jp": "真実を言ってはいけないのか？",
-  "en": "",
+  "en": "Is it wrong to speak the truth?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-99",
   "jp": "基本的には言っていいんだけど、\\n中にはいけないこともあるんだよ。",
-  "en": "",
+  "en": "Basically, it's fine to say it, but there are some things you're better off not saying.",
   "box": "message"
  },
  {
   "id": "ev0269-100",
   "jp": "ふう‥‥人間とは面倒な生き物だな。",
-  "en": "",
+  "en": "Phew... What troublesome creatures humans are.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-102",
   "jp": "いや、言っていいんだけどさ、\\nもう少し人を傷つけない言い方を勉強しようよ。",
-  "en": "",
+  "en": "No, it's fine to say it, but let's work on ways to put it that don't hurt people quite so much.",
   "box": "message"
  },
  {
   "id": "ev0269-103",
   "jp": "ふう‥‥この程度で傷つくとは、\\n人間とは脆弱な生き物だな。",
-  "en": "",
+  "en": "Phew... To be hurt by a thing like this. What fragile creatures humans are.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-105",
   "jp": "いや、言っていいんだけどさ、\\n言い当てるだけじゃなくてアドバイスもしようよ。",
-  "en": "",
+  "en": "No, it's fine to say it, but don't just tell them what you see. Give them some advice, too.",
   "box": "message"
  },
  {
   "id": "ev0269-106",
   "jp": "どうすれば危機を回避できるかとか、\\nフォローも入れれば人を傷つけずに済むと思うよ。",
-  "en": "",
+  "en": "Like how they can avoid the danger. If you add a little follow-up like that, I think you can do it without hurting anyone.",
   "box": "message"
  },
  {
   "id": "ev0269-107",
   "jp": "‥‥なるほどな。\\nやはり、{given}は頼りになる。",
-  "en": "",
+  "en": "...I see. You are dependable as ever, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-109",
   "jp": "‥‥だが、フォローを入れねば傷つくとは、\\n人間とは脆弱且つ面倒な生き物であるな。",
-  "en": "",
+  "en": "...But to be hurt unless one adds a follow-up... What fragile and troublesome creatures humans are.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-111",
   "jp": "（自分だって人間だろうに‥‥。）",
-  "en": "",
+  "en": "(You're a human yourself, you know...)",
   "box": "message"
  },
  {
   "id": "ev0269-112",
   "jp": "（しかし、アリアの評判が周知の事実となった今、\\n　彼女の占いを望む猛者が現れることはなかった。）",
-  "en": "",
+  "en": "(But now that Aria's reputation was common knowledge, no one was brave enough to come and ask her for a reading.)",
   "box": "message"
  },
  {
   "id": "ev0269-113",
   "jp": "（占い研究会にこれ以上迷惑を掛ける訳にもいかず、\\n　持ち時間を待たずして切り上げることに‥‥。）",
-  "en": "",
+  "en": "(We couldn't cause the Fortune-Telling Club any more trouble, so we called it quits before her shift was even up...)",
   "box": "message"
  },
  {
   "id": "ev0269-114",
   "jp": "（もちろん平謝りだ。‥‥僕が。）",
-  "en": "",
+  "en": "(With a whole lot of groveling, of course. ...By me.)",
   "box": "message"
  },
  {
   "id": "ev0269-115",
   "jp": "‥‥さて、これからどこへ行こうか？",
-  "en": "",
+  "en": "...So, where should we go now?",
   "box": "message"
  },
  {
   "id": "ev0269-116",
   "jp": "ふむ‥‥では、天啓の指示を仰ぐとしよう。",
-  "en": "",
+  "en": "Hmm... Then let us seek the guidance of a revelation.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-118",
   "jp": "待った待った！\\n今日はもう占いはおしまいにしよう。",
-  "en": "",
+  "en": "Whoa, whoa! No more fortune-telling for today.",
   "box": "message"
  },
  {
   "id": "ev0269-119",
   "jp": "いや、しかしだな‥‥。",
-  "en": "",
+  "en": "Yes, but, you see...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-121",
   "jp": "アリアの好きな所へ行ってみよう。\\nどこでも付き合うからさ。",
-  "en": "",
+  "en": "Let's go wherever you like, Aria. I'll go anywhere with you.",
   "box": "message"
  },
  {
   "id": "ev0269-122",
   "jp": "好きな所‥‥？",
-  "en": "",
+  "en": "Wherever I like...?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-124",
   "jp": "では、いい匂いを漂わせておるあの店にしよう！",
-  "en": "",
+  "en": "Then let it be that stall over there, with the delicious smell drifting from it!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-126",
   "jp": "ああ、クレープ屋か。\\nうん、確かにいい匂いだね。じゃあ、行こうか。",
-  "en": "",
+  "en": "Oh, the crepe stand. Yeah, it does smell good. Okay, let's go.",
   "box": "message"
  },
  {
   "id": "ev0269-127",
   "jp": "うむ、楽しみだのう！\\nきゃははっ、ほら、早く早く！",
-  "en": "",
+  "en": "Mm, I can hardly wait! Kyahaha! Come on, hurry, hurry!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0269-129",
   "jp": "あっ、こら、そんな引っ張んなって‥‥！",
-  "en": "",
+  "en": "Ah, hey, don't pull me like that...!",
   "box": "message"
  },
  {
   "id": "ev0269-130",
   "jp": "（アリアが興味を示す場所をすべて回って、\\n　文化祭は終わっていった。）",
-  "en": "",
+  "en": "(We went around to every single place that caught Aria's interest, and the culture festival came to an end.)",
   "box": "message"
  },
  {
   "id": "ev0269-131",
   "jp": "（アリアは、すごく大人びた面を見せたかと思えば、\\n　外見相応の子どもっぽい面も見せる‥‥。）",
-  "en": "",
+  "en": "(Just when Aria shows a side that's incredibly grown-up, she'll show a childish side that matches how she looks...)",
   "box": "message"
  },
  {
   "id": "ev0269-132",
   "jp": "（まあ、それは彼女の個性だし、それでいいんだが、\\n　時々心配になる時がある‥‥。）",
-  "en": "",
+  "en": "(Well, that's just who she is, and I'm fine with that, but every now and then, I get worried about her...)",
   "box": "message"
  },
  {
   "id": "ev0269-133",
   "jp": "（‥‥って、完全に保護者だな、自分。）",
-  "en": "",
+  "en": "(...Wow, I've turned into a total guardian.)",
   "box": "message"
  },
  {
   "id": "ev0269-276",
   "jp": "いけないこともある",
-  "en": "",
+  "en": "Some things you shouldn't say",
   "box": "choice"
  },
  {
   "id": "ev0269-277",
   "jp": "言い方を勉強しよう",
-  "en": "",
+  "en": "Work on how you put it",
   "box": "choice"
  },
  {
   "id": "ev0269-278",
   "jp": "フォローを忘れずに",
-  "en": "",
+  "en": "Don't forget to follow up",
   "box": "choice"
  }
 ]

@@ -2,139 +2,139 @@
  {
   "id": "ev0201-31",
   "jp": "ええ。みんなの未来を私たちで守りましょう！",
-  "en": "",
+  "en": "Yes. Let's protect everyone's future together!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0201-33",
   "jp": "大丈夫！　僕たちならやれる！\\nだから、いつも通り頑張ろう！",
-  "en": "",
+  "en": "It'll be fine! We can do this! So let's just give it our all, same as always!",
   "box": "message"
  },
  {
   "id": "ev0201-36",
   "jp": "はあっ‥‥私もヤキが回ったみたいね‥‥。",
-  "en": "",
+  "en": "Sigh... I must be losing my edge...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0201-39",
   "jp": "{family}君の根拠のない水素より軽い発言が\\n頼もしく感じてしまうなんて。",
-  "en": "",
+  "en": "To think I'd find your baseless, lighter-than-hydrogen remarks reassuring, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0201-41",
   "jp": "い、いいだろ、ネガティブなこと言われるよりかは。",
-  "en": "",
+  "en": "H-Hey, it beats hearing something negative, doesn't it?",
   "box": "message"
  },
  {
   "id": "ev0201-42",
   "jp": "ふふっ、まあ、そうなんだけどね。\\n‥‥それに、なんだか緊張もほぐれたみたいだし。",
-  "en": "",
+  "en": "Hehe, well, that's true. ...And besides, I think it helped me relax a little.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0201-44",
   "jp": "そいつは何より。",
-  "en": "",
+  "en": "Glad to hear it.",
   "box": "message"
  },
  {
   "id": "ev0201-45",
   "jp": "んじゃ‥‥そろそろ時間だし、会場へ向かおうか。",
-  "en": "",
+  "en": "Well... it's just about time. Let's head for the arena.",
   "box": "message"
  },
  {
   "id": "ev0201-52",
   "jp": "安易な挑発に乗っちゃ駄目よ、{family}君！",
-  "en": "",
+  "en": "Don't let him provoke you so easily, {family}-kun!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0201-55",
   "jp": "ほう、お前を制御するクイーンは天珀翠子か。\\nマニアックな奴だ‥‥。",
-  "en": "",
+  "en": "Oh? So the Queen who controls you is Suiko Ameku. You have niche tastes...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0201-57",
   "jp": "マニアックゆーな！",
-  "en": "",
+  "en": "Don't call them niche!",
   "box": "message"
  },
  {
   "id": "ev0201-58",
   "jp": "そうよ！　人を侮辱するのも大概にしなさいよね！",
-  "en": "",
+  "en": "That's right! There's a limit to how much you can insult a person!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0201-60",
   "jp": "これは失敬。Ｍの間違いだったな。",
-  "en": "",
+  "en": "My apologies. I meant to say you're a glutton for punishment.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0201-62",
   "jp": "それもちげーよ！",
-  "en": "",
+  "en": "I'm not that, either!",
   "box": "message"
  },
  {
   "id": "ev0201-64",
   "jp": "って、なんで否定してくれないの、天珀さん！？",
-  "en": "",
+  "en": "Wait, why aren't you denying it for me, Ameku-san!?",
   "box": "message"
  },
  {
   "id": "ev0201-65",
   "jp": "‥‥あ、えと‥‥べつに。",
-  "en": "",
+  "en": "...Oh, um... No reason.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0201-67",
   "jp": "フッ、こんな場で夫婦漫才とは余裕だな。",
-  "en": "",
+  "en": "Hmph. Performing a married couple's comedy act, here of all places. How very relaxed of you.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0201-70",
   "jp": "夫婦漫才じゃないってば！",
-  "en": "",
+  "en": "We are not a married couple's comedy act!",
   "box": "message",
   "speaker": "ふたり"
  },
  {
   "id": "ev0201-72",
   "jp": "（揃った‥‥。）",
-  "en": "",
+  "en": "(In perfect unison...)",
   "box": "message",
   "speaker": "ふたり"
  },
  {
   "id": "ev0201-74",
   "jp": "そんなことより、お前にはクイーンはいないのか？\\nキングを制御すんのに必要なんだろ、確か。",
-  "en": "",
+  "en": "Never mind that. Don't you have a Queen? You need one to control a King, if I remember right.",
   "box": "message"
  },
  {
   "id": "ev0201-75",
   "jp": "ハッ、そっかそっか。卒業式をぶち壊した\\nお前につく生徒、いるわきゃないか。",
-  "en": "",
+  "en": "Hah, oh, right, I get it. You wrecked the graduation ceremony. No way any student would side with you.",
   "box": "message"
  }
 ]

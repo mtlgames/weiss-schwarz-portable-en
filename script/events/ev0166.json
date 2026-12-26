@@ -2,241 +2,241 @@
  {
   "id": "ev0166-20",
   "jp": "（‥‥もうすぐ学年末か。）",
-  "en": "",
+  "en": "(...It's almost the end of the school year, huh.)",
   "box": "message"
  },
  {
   "id": "ev0166-23",
   "jp": "（僕がこの白黒学園に転校してきて\\n　もうすぐ１年が経つんだよな。）",
-  "en": "",
+  "en": "(It's been almost a year since I transferred here to Shirokuro Academy.)",
   "box": "message"
  },
  {
   "id": "ev0166-24",
   "jp": "（長かったような、短かったような‥‥。）",
-  "en": "",
+  "en": "(It feels like it was long, and like it was short, too...)",
   "box": "message"
  },
  {
   "id": "ev0166-26",
   "jp": "よう、{p2}。放課後なのに\\n席についたままなんて‥‥居残りか？",
-  "en": "",
+  "en": "Yo, {p2}. Still sitting at your desk after school...? Did they make you stay behind?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-28",
   "jp": "あ、いや‥‥別にそういうわけじゃないよ。\\nちょっと考え事してて‥‥さ。",
-  "en": "",
+  "en": "Oh, no... It's nothing like that. I was just... thinking about something.",
   "box": "message"
  },
  {
   "id": "ev0166-29",
   "jp": "なんだあ？　２年生も終わりだからって\\nおセンチにひたってたってヤツかあ？",
-  "en": "",
+  "en": "What's thaaat? Don't tell me you were getting all sentimental because second year's almost over.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-31",
   "jp": "ち、ちげーよ！\\n（う、{kishi}の奴‥‥鋭い。）",
-  "en": "",
+  "en": "N-No way! (Urk. {kishi}... You're sharp.)",
   "box": "message"
  },
  {
   "id": "ev0166-32",
   "jp": "ははは。まあそれはいいや。",
-  "en": "",
+  "en": "Hahaha. Well, never mind that.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-34",
   "jp": "用がないなら、俺と一緒に帰ろうぜ。\\n寮までの短い道のりだけど、な。",
-  "en": "",
+  "en": "If you've got nothing to do, let's walk back together. It's only a short way to the dorm, but still.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-36",
   "jp": "ああ、いいよ。じゃあ帰りますか。",
-  "en": "",
+  "en": "Yeah, sure. Let's head back, then.",
   "box": "message"
  },
  {
   "id": "ev0166-37",
   "jp": "ところで、{p2}。\\nもうすぐカップ戦だけど、準備はバッチリか？",
-  "en": "",
+  "en": "By the way, {p2}. The Cup Tournament's coming up soon. Are you all set for it?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-39",
   "jp": "え？　カップ戦？",
-  "en": "",
+  "en": "Huh? The Cup Tournament?",
   "box": "message"
  },
  {
   "id": "ev0166-40",
   "jp": "おいおい、大丈夫か。\\n頼りない奴だな。",
-  "en": "",
+  "en": "Hey, hey, are you okay, man? You're not filling me with confidence here.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-42",
   "jp": "カップ戦と言ったら、白黒学園最大の行事だぜ？",
-  "en": "",
+  "en": "The Cup Tournament's the biggest event at Shirokuro Academy, you know?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-43",
   "jp": "あ、ああ、そういう話みたいだけど\\nどうもピンとこなくて‥‥。",
-  "en": "",
+  "en": "Y-Yeah, so I've heard, but it hasn't really sunk in for me...",
   "box": "message"
  },
  {
   "id": "ev0166-44",
   "jp": "ま、{p2}にとっては初のカップ戦だしな。\\n無理もないか。",
-  "en": "",
+  "en": "Well, it is your first Cup Tournament, {p2}. Can't really blame you.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-45",
   "jp": "じゃあちゃんと教えてやるよ。",
-  "en": "",
+  "en": "All right, I'll explain it to you properly.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-47",
   "jp": "この学園が、カードファイトの実力を\\n生徒の能力として評価しているのは、知ってるよな。",
-  "en": "",
+  "en": "You know that this academy treats Card Fight skill as a measure of a student's ability, right?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-49",
   "jp": "そのファイトでの成績を学園が見てくれるのが、\\n今度開かれるカップ戦ってわけだ。",
-  "en": "",
+  "en": "Well, the upcoming Cup Tournament is where the academy looks at your results in those fights.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-50",
   "jp": "え？　つまりそれって‥‥。",
-  "en": "",
+  "en": "Huh? Wait, so that means...",
   "box": "message"
  },
  {
   "id": "ev0166-51",
   "jp": "ああ、ファイトの成績をはかるのは１年に１回だけ！\\n学年末のカップ戦が唯一のチャンスなんだ。",
-  "en": "",
+  "en": "Yeah. They only grade your fights once a year! The Cup Tournament at the end of the school year is your one and only chance.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-53",
   "jp": "そ、そうだったのか‥‥。\\nそんなに重要なイベントだったとは。",
-  "en": "",
+  "en": "I-I had no idea... I didn't realize it was such an important event.",
   "box": "message"
  },
  {
   "id": "ev0166-54",
   "jp": "そうだぜ。だから皆、カップ戦に向けて\\n学練やらで１年間腕を磨き続けているんだ。",
-  "en": "",
+  "en": "It sure is. That's why everyone spends the whole year honing their skills for the Cup Tournament, at the Practice Meet and so on.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-55",
   "jp": "もし悪い戦績で終わったら、挽回しようにも\\nチャンスは１年後‥‥だからな。",
-  "en": "",
+  "en": "If you end up with a bad record, you won't get a chance to make up for it... until a year later.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-56",
   "jp": "う～ん、そう考えると、なんか緊張するな‥‥。\\n（僕なんかがどこまでいけるか‥‥不安だ。）",
-  "en": "",
+  "en": "Hmmm, when you put it like that, I'm getting kind of nervous... (How far can someone like me get...? I'm worried.)",
   "box": "message"
  },
  {
   "id": "ev0166-57",
   "jp": "なーに今から緊張してんだよ。らしくねーぞ。",
-  "en": "",
+  "en": "What are you getting nervous now for? That's not like you, man.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-59",
   "jp": "それにお前は、始めてからまだ日が浅いんだ。\\n当たって砕けろの精神でやるしかないだろ？",
-  "en": "",
+  "en": "Besides, it hasn't been that long since you started. All you can do is go for broke, right?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-60",
   "jp": "そっか‥‥そうだったよ。僕はまだ初心者だし、\\n逆に気負わずにやれる立場なんだよな。",
-  "en": "",
+  "en": "Oh yeah... That's right. I'm still a beginner, so if anything, I'm in a position to play without any pressure.",
   "box": "message"
  },
  {
   "id": "ev0166-61",
   "jp": "サンキュー、{kishi}。\\nおかげで気が楽になったよ。",
-  "en": "",
+  "en": "Thanks, {kishi}. You've made me feel a lot better.",
   "box": "message"
  },
  {
   "id": "ev0166-62",
   "jp": "ははは、いいってことよ。でもな、\\nもしカップ戦で当たっても手加減はできないぜ？",
-  "en": "",
+  "en": "Hahaha, don't mention it. But hey, if we get matched up in the Cup Tournament, I can't go easy on you, got it?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-63",
   "jp": "それはもちろん！\\nそうなったら、お互いに全力でぶつかろう！",
-  "en": "",
+  "en": "Of course not! If that happens, let's both go at it with everything we've got!",
   "box": "message"
  },
  {
   "id": "ev0166-64",
   "jp": "望むところだ！",
-  "en": "",
+  "en": "Bring it on!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0166-67",
   "jp": "（‥‥という感じで、\\n　今日は{kishi}と一緒に寮まで帰った。）",
-  "en": "",
+  "en": "(...And that's how I ended up walking back to the dorm with {kishi} today.)",
   "box": "message"
  },
  {
   "id": "ev0166-68",
   "jp": "（それにしてもカップ戦か‥‥。\\n　準備だけは、万全にしておかないと。）",
-  "en": "",
+  "en": "(Still, the Cup Tournament, huh... I need to make sure I'm fully prepared, at the very least.)",
   "box": "message"
  },
  {
   "id": "ev0166-69",
   "jp": "（失敗したら、あとで悔やんでも、\\n　悔やみきれないだろうし‥‥。）",
-  "en": "",
+  "en": "(If I blow it, I'll probably regret it for the rest of my life...)",
   "box": "message"
  },
  {
   "id": "ev0166-70",
   "jp": "（それに‥‥{kishi}の奴にあんなこと言った手前、\\n　簡単に負けるわけにはいかないって！）",
-  "en": "",
+  "en": "(Besides... after what I just said to {kishi}, there's no way I can lose that easily!)",
   "box": "message"
  },
  {
   "id": "ev0166-71",
   "jp": "（よーし！　夕食前に\\n　デッキの見直しでもしてみようか！）",
-  "en": "",
+  "en": "(All right! Maybe I'll go over my deck before dinner!)",
   "box": "message"
  }
 ]

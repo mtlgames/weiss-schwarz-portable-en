@@ -2,232 +2,232 @@
  {
   "id": "ev0049-21",
   "jp": "（このドローフェイズで\\n　山札の１番上のカードを‥‥。）",
-  "en": "",
+  "en": "(In this Draw Phase, I take the top card of my deck and...)",
   "box": "message"
  },
  {
   "id": "ev0049-24",
   "jp": "（で、クロックフェイズでカードを置いたから、\\n　山札からカードを‥‥。）",
-  "en": "",
+  "en": "(And I put down a card in the Clock Phase, so from my deck, I draw...)",
   "box": "message"
  },
  {
   "id": "ev0049-25",
   "jp": "（くっ‥‥！　必要なカードが出なかった！）",
-  "en": "",
+  "en": "(Argh...! I didn't get the card I need!)",
   "box": "message"
  },
  {
   "id": "ev0049-27",
   "jp": "ちょっと{given}くん！　しっかりして！",
-  "en": "",
+  "en": "Hey, {given}-kun! Snap out of it!",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0049-29",
   "jp": "ああ、涼花。どうしたんだ？",
-  "en": "",
+  "en": "Oh, Suzuka. What's the matter?",
   "box": "message"
  },
  {
   "id": "ev0049-31",
   "jp": "どうしたんだじゃないよ。{given}くん、\\n白目剥いてブツブツ言ってたから心配してたんだよ！",
-  "en": "",
+  "en": "Don't \"what's the matter\" me! Your eyes were rolled back and you were muttering, {given}-kun! I was worried!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0049-33",
   "jp": "え？\\n僕はイメトレしてただけなんだけど‥‥。",
-  "en": "",
+  "en": "Huh? I was just doing some image training...",
   "box": "message"
  },
  {
   "id": "ev0049-34",
   "jp": "イ、イメトレ！？",
-  "en": "",
+  "en": "I-Image training!?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0049-36",
   "jp": "や、やだ、私ったらてっきり‥‥。",
-  "en": "",
+  "en": "O-Oh, no, and here I was so sure that...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0049-37",
   "jp": "ああ、いや、こんな場所でブツブツ言ってたら、\\n誤解されてもしょうがないよ。",
-  "en": "",
+  "en": "Oh, no, if I'm muttering to myself in a place like this, I can't blame anyone for getting the wrong idea.",
   "box": "message"
  },
  {
   "id": "ev0049-38",
   "jp": "はあ～～‥‥。本当に驚いたんだよ。\\nどうかしちゃったんじゃないかって！",
-  "en": "",
+  "en": "Haaah... You really scared me. I thought something had happened to you!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0049-44",
   "jp": "涼花？",
-  "en": "",
+  "en": "Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0049-45",
   "jp": "でも‥‥よかった‥‥なんともなくて。\\n{given}くんに、もしなにかあったら‥‥。",
-  "en": "",
+  "en": "But... I'm so glad... that you're all right. If anything ever happened to you, {given}-kun...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0049-46",
   "jp": "私‥‥ううっ‥‥ぐすっ。",
-  "en": "",
+  "en": "I'd... Uuh... *sniff*.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0049-47",
   "jp": "え？　‥‥す、涼花‥‥！？\\n（な、泣いてる‥‥のか？）",
-  "en": "",
+  "en": "Huh? ...S-Suzuka...!? (I-Is she... crying?)",
   "box": "message"
  },
  {
   "id": "ev0049-48",
   "jp": "‥‥ぐすっ‥‥‥‥ううっ‥‥‥‥。",
-  "en": "",
+  "en": "...*Sniff*... Uuh...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0049-50",
   "jp": "ちょ‥‥えと、す、涼花！\\n大丈夫、ほら僕なら大丈夫だからさ！",
-  "en": "",
+  "en": "Wai... Um, S-Suzuka! It's okay! Look, I'm okay, see!?",
   "box": "message"
  },
  {
   "id": "ev0049-51",
   "jp": "ほ‥‥本当に‥‥？　‥‥ぐすっ。\\nもう‥‥いなくなったり‥‥しない？",
-  "en": "",
+  "en": "R-Really...? ...*Sniff*. You won't... disappear on me... again?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0049-52",
   "jp": "あ、ああ！　もちろんだとも。\\nいなくならない！　いなくならないから！",
-  "en": "",
+  "en": "Y-Yeah! Of course not! I won't disappear! I'm not going anywhere!",
   "box": "message"
  },
  {
   "id": "ev0049-53",
   "jp": "なら‥‥約束‥‥して？",
-  "en": "",
+  "en": "Then... will you... promise?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0049-54",
   "jp": "うんうん！　約束するよ！\\nなんだってきいてあげるって！",
-  "en": "",
+  "en": "Yeah, yeah! I promise! I'll do anything you ask!",
   "box": "message"
  },
  {
   "id": "ev0049-55",
   "jp": "じゃあ‥‥\\n食堂で‥‥特大パフェおごって？　ぼそぼそ‥‥。",
-  "en": "",
+  "en": "Then... will you buy me a jumbo parfait... at the cafeteria? *Mumble, mumble*...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0049-56",
   "jp": "ああ！　もちろん！\\n食堂で特大パフェを‥‥って、え？",
-  "en": "",
+  "en": "Yeah! Of course! I'll buy you a jumbo parfait at the cafeteria... Wait, huh?",
   "box": "message"
  },
  {
   "id": "ev0049-57",
   "jp": "‥‥‥‥ぷ。\\n‥‥ふふふ‥‥あはは。",
-  "en": "",
+  "en": "...Pfft. ...Hehehe... Ahaha.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0049-59",
   "jp": "涼花‥‥！？",
-  "en": "",
+  "en": "Suzuka...!?",
   "box": "message"
  },
  {
   "id": "ev0049-60",
   "jp": "あははは♪　たしかに聞いたよ、その言葉♪\\nじゃあ、今日の放課後パフェだからね♪",
-  "en": "",
+  "en": "Ahahaha! ♪ You said it, and I heard you loud and clear! ♪ So it's parfait time after school today! ♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0049-62",
   "jp": "って！　騙したな！\\nすぅずぅかぁ～～！！　待てーっ！",
-  "en": "",
+  "en": "Hey! You tricked me! Suuuzuuukaaa!! Get back heeere!",
   "box": "message"
  },
  {
   "id": "ev0049-63",
   "jp": "待たないよーだ。心配させたお返しだからね～。",
-  "en": "",
+  "en": "Nyah, nyah, I won't! That's what you get for making me worry!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0049-65",
   "jp": "あーたのしみだなー♪　特大パフェ～っ♪",
-  "en": "",
+  "en": "Ooh, I can't wait! ♪ Jumbo parfaaait! ♪",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0049-66",
   "jp": "（涼花め‥‥。\\n　本気で心配したじゃないか、まったく‥‥。）",
-  "en": "",
+  "en": "(That Suzuka... She had me seriously worried. Honestly...)",
   "box": "message"
  },
  {
   "id": "ev0049-67",
   "jp": "（でも‥‥。嘘泣きとはいえ、最初あんな辛そうな\\n　顔で涙を流してたんだよな‥‥。）",
-  "en": "",
+  "en": "(But... Even if she was faking it, she looked so sad at first, with the tears running down her face...)",
   "box": "message"
  },
  {
   "id": "ev0049-68",
   "jp": "（あれは、なんというか‥‥\\n　演技じゃなくて、本当に泣いてたような‥‥？）",
-  "en": "",
+  "en": "(It was like... I don't know, like it wasn't an act, and she was really crying...?)",
   "box": "message"
  },
  {
   "id": "ev0049-69",
   "jp": "（それはともかく！　特大はいかんぞ特大は！\\n　サイズも値段も超ド級の幻メニューだったはず！）",
-  "en": "",
+  "en": "(Never mind that! Not the jumbo! Isn't that the mythical menu item with the monster size and the monster price!?)",
   "box": "message"
  },
  {
   "id": "ev0049-70",
   "jp": "ま、待ってくれ、涼花！\\nせめて普通のサイズに変更させてくれ～～っ！！",
-  "en": "",
+  "en": "W-Wait, Suzuka! At least let me change it to a regular siiize!!",
   "box": "message"
  },
  {
   "id": "ev0049-72",
   "jp": "￥６００を出費した。",
-  "en": "",
+  "en": "You spent 600 yen.",
   "box": "message"
  },
  {
   "id": "ev0049-73",
   "jp": "体力が少し上がった\\n幸運が上がった",
-  "en": "",
+  "en": "Stamina rose a little{br}Luck rose",
   "box": "message"
  }
 ]

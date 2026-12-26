@@ -2,137 +2,137 @@
  {
   "id": "ev0309-19",
   "jp": "（ん？　柴さんと天珀さん‥‥？\\n　あのふたりが喋ってるのって珍しいよな。）",
-  "en": "",
+  "en": "(Hm? Shiba-san and Ameku-san...? You don't often see those two talking.)",
   "box": "message"
  },
  {
   "id": "ev0309-22",
   "jp": "（なに話してるんだろ‥‥？）",
-  "en": "",
+  "en": "(I wonder what they're talking about...)",
   "box": "message"
  },
  {
   "id": "ev0309-24",
   "jp": "柴さん、あなたにも知っておいてほしいんだけど、\\n昨日生徒会に、ある嘆願書が届いたの。",
-  "en": "",
+  "en": "Shiba-san, there is something I think you should know, too. Yesterday, the student council received a petition.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0309-27",
   "jp": "嘆願書？　で、その内容は？",
-  "en": "",
+  "en": "A petition? And what did it say?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0309-28",
   "jp": "柴さんのファンクラブを\\n正規の部活にしてほしいというものよ。",
-  "en": "",
+  "en": "It asked that your fan club be made an official school club, Shiba-san.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0309-29",
   "jp": "ええっ？",
-  "en": "",
+  "en": "Whaaat?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0309-31",
   "jp": "もちろん、却下となったけど、\\n実は、今回だけの話じゃないのよ‥‥。",
-  "en": "",
+  "en": "It was rejected, of course. But the truth is, this was not the first time...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0309-32",
   "jp": "‥‥というと？",
-  "en": "",
+  "en": "...Meaning?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0309-33",
   "jp": "今まで何十件も同様の嘆願書が提出されてきたの。\\n却下しても、すぐ別のものが出される‥‥。",
-  "en": "",
+  "en": "Dozens of petitions just like it have been submitted so far. We reject one, and another arrives right away...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0309-34",
   "jp": "生徒会の面々も、この件に関しては\\nあまりの無限ループさ加減に辟易していて‥‥。",
-  "en": "",
+  "en": "The members of the student council are quite fed up with this endless loop...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0309-35",
   "jp": "‥‥だろうな。心中察するよ。",
-  "en": "",
+  "en": "...I would imagine so. You have my sympathy.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0309-36",
   "jp": "だから、もし次に同様の嘆願書が提出された場合、\\n生徒会は業務を軽減するため、認容の方向も‥‥。",
-  "en": "",
+  "en": "So if another such petition is submitted, the council may consider approving it, to lighten its workload...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0309-38",
   "jp": "そこで、柴さんに意見を聞きたいんだけど、\\n正規の部活として認容しても構わないかしら？",
-  "en": "",
+  "en": "That is why I wanted your opinion, Shiba-san. Would you mind if it were approved as an official club?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0309-39",
   "jp": "‥‥すまないが、却下を続けてくれないか？\\nそんな部活、私には到底耐えられない‥‥。",
-  "en": "",
+  "en": "...I am sorry, but could you go on rejecting them? I could not possibly endure such a club...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0309-41",
   "jp": "‥‥でしょうね。ええ、わかったわ。\\n今まで通りの対応を続けてもらうわね。",
-  "en": "",
+  "en": "...I thought as much. Yes, I understand. I will have them go on handling it as they have been.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0309-43",
   "jp": "‥‥手間を掛けさせて、申し訳ない。",
-  "en": "",
+  "en": "...I apologize for putting you to such trouble.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0309-44",
   "jp": "いえ、あなたが気に病むことはないわ。こちらこそ、\\nこんなことで時間を取らせてしまって悪かったわね。",
-  "en": "",
+  "en": "No, you have no need to let it weigh on you. I am the one who should apologize, for taking up your time with this.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0309-45",
   "jp": "あ‥‥いや‥‥。",
-  "en": "",
+  "en": "Ah... No...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0309-46",
   "jp": "（いくらクラス委員とはいえ‥‥\\n　天珀さんもいろいろと大変だよな。）",
-  "en": "",
+  "en": "(She may be the class rep, but still... Ameku-san's got a lot on her plate, too.)",
   "box": "message"
  },
  {
   "id": "ev0309-47",
   "jp": "（‥‥にしても、\\n　すごい人気なんだな、柴さんって。）",
-  "en": "",
+  "en": "(...Even so, Shiba-san sure is incredibly popular.)",
   "box": "message"
  }
 ]

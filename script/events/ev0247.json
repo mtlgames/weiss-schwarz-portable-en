@@ -2,176 +2,176 @@
  {
   "id": "ev0247-25",
   "jp": "ここにおったか、{given}。",
-  "en": "",
+  "en": "So this is where you were, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0247-27",
   "jp": "えっ？　なにか用かな、アリア。",
-  "en": "",
+  "en": "Huh? Did you need me for something, Aria?",
   "box": "message"
  },
  {
   "id": "ev0247-28",
   "jp": "今日はバレンタインデーなる日なのだぞ。\\n故に、これをそなたにあげるのだ。受け取るがよい。",
-  "en": "",
+  "en": "Today is the day known as Valentine's Day. Therefore, I give this to you. You may accept it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0247-30",
   "jp": "ありがとう、アリア。\\nどんなチョコレートかな？",
-  "en": "",
+  "en": "Thanks, Aria. What kind of chocolate is it?",
   "box": "message"
  },
  {
   "id": "ev0247-31",
   "jp": "聞いて驚くがよい。\\n食せば１００日寿命を延ばすチョコレートだ。",
-  "en": "",
+  "en": "Prepare to be amazed. It is chocolate that extends your lifespan by 100 days when eaten.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0247-33",
   "jp": "えーと‥‥\\nなに、その恐怖で死神（デス）なチョコは？",
-  "en": "",
+  "en": "Um... What is this, some terrifying new twist on 'Death by Chocolate'?",
   "box": "message"
  },
  {
   "id": "ev0247-34",
   "jp": "死刑が確定しておる世界中の罪人から、\\n少しずつ寿命をもらい、注入したのだ。",
-  "en": "",
+  "en": "I took a little lifespan from each of the condemned criminals on death row around the world, and infused it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0247-36",
   "jp": "今回は１００日にしたが、研究がうまくいったら、\\nいずれ、１０年単位にはしたいところだ。",
-  "en": "",
+  "en": "I settled for 100 days this time, but if my research goes well, I hope to eventually offer it in units of ten years.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0247-38",
   "jp": "そんなの、もらえるわけないだろ！\\nすぐに元の人に返してあげなさい！",
-  "en": "",
+  "en": "There's no way I can take something like that! Give it back to those people right now!",
   "box": "message"
  },
  {
   "id": "ev0247-39",
   "jp": "何故だ！？　彼らは、本来生きられる分の\\n生体エネルギーを使い切らずに命を終えるのだぞ？",
-  "en": "",
+  "en": "But why!? They will end their lives without using up all of the bioenergy they were meant to live on, you know?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0247-41",
   "jp": "法律が改正されて、\\n死刑がなくなるかもしれないだろ？",
-  "en": "",
+  "en": "The law could change, and the death penalty might get abolished, right?",
   "box": "message"
  },
  {
   "id": "ev0247-42",
   "jp": "それに、僕は人の命を奪ってまで\\n長生きしようとは思わないし。",
-  "en": "",
+  "en": "Besides, I don't want to live longer if it means stealing it from other people's lives.",
   "box": "message"
  },
  {
   "id": "ev0247-43",
   "jp": "それは食物を摂取することと矛盾しておるぞ？",
-  "en": "",
+  "en": "That contradicts the very act of consuming food, you know.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0247-46",
   "jp": "食すという行為は、他者の命を取り込み、排泄し、\\n自らのエントロピーを下げる行為に他ならぬ。",
-  "en": "",
+  "en": "To eat is none other than to take in the life of another, excrete it, and thereby lower one's own entropy.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0247-48",
   "jp": "難しいことは、よくわからないけど、\\nとにかく受け取らないから！",
-  "en": "",
+  "en": "I don't really get the complicated stuff, but either way, I'm not taking it!",
   "box": "message"
  },
  {
   "id": "ev0247-49",
   "jp": "‥‥わかったのだ。チョコレートを渡すのだ。",
-  "en": "",
+  "en": "...I understand. Hand me the chocolate.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0247-51",
   "jp": "‥‥はい。",
-  "en": "",
+  "en": "...Here.",
   "box": "message"
  },
  {
   "id": "ev0247-52",
   "jp": "生体エネルギーは各ワームホールを通して\\n元の持ち主に返したぞ。これで受け取ってくれるな？",
-  "en": "",
+  "en": "I have returned the bioenergy to its original owners through their respective wormholes. Now will you accept it?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0247-54",
   "jp": "うん。ありがとう、アリア。",
-  "en": "",
+  "en": "Yeah. Thanks, Aria.",
   "box": "message"
  },
  {
   "id": "ev0247-55",
   "jp": "‥‥しかし、わたしの力作が、\\nただのチョコレートに変貌してしまうとはな‥‥。",
-  "en": "",
+  "en": "...Still, to think my masterpiece has been reduced to mere chocolate...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0247-57",
   "jp": "ただのチョコじゃないだろ？\\n君の想いが込められてんだからさ。",
-  "en": "",
+  "en": "It's not mere chocolate, is it? I mean, you put your feelings into it.",
   "box": "message"
  },
  {
   "id": "ev0247-60",
   "jp": "‥‥そうだな。\\n市販されてる物とは訳が違うのだ。‥‥いろいろと。",
-  "en": "",
+  "en": "...That is true. It is nothing like the ones sold in stores. ...In many ways.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0247-62",
   "jp": "ちゃんとぜんぶ食べるからね。\\n（‥‥いろいろと？）",
-  "en": "",
+  "en": "I promise I'll eat every last bite. (...In many ways?)",
   "box": "message"
  },
  {
   "id": "ev0247-63",
   "jp": "うむ。‥‥ではな。",
-  "en": "",
+  "en": "Mm. ...Farewell, then.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0247-65",
   "jp": "（寿命を延ばすチョコには驚かされたけど、\\n　とりあえず、言うことを聞いてくれてよかった。）",
-  "en": "",
+  "en": "(The life-extending chocolate threw me for a loop, but I'm just glad she listened to me.)",
   "box": "message"
  },
  {
   "id": "ev0247-66",
   "jp": "（部屋に戻ったら食べなきゃな‥‥。）",
-  "en": "",
+  "en": "(I'll have to eat it when I get back to my room...)",
   "box": "message"
  },
  {
   "id": "ev0247-67",
   "jp": "（分厚い取り扱いマニュアル付きの\\n　『ただのチョコレート』‥‥。）",
-  "en": "",
+  "en": "(This 'mere chocolate' that comes with a big, thick instruction manual...)",
   "box": "message"
  }
 ]

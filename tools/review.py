@@ -1,0 +1,110 @@
+"""Reviews of translated batches by the project's review agent (docs/decisions.md).
+
+  review.py batches b001-b003 b046-b048 ...   one review per argument, 3 at a time:
+      work/review/<name>.txt (pairs), <name>.md (report), fix_<name>.tsv (its Critical and Important fixes)
+  review.py story [CHAPTER...]                the story pass, for chapters without a current verdict
+  review.py minors                            files the Minor notes in docs/polish.md
+Then: batches.py fix work/review/fix_<name>.tsv --dry, read the rejected and doubtful ones, fix without --dry.
+"""
+import re
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.append(str(ROOT / "tools"))
+from skill import SKILL  # noqa: E402
+
+AGENT = "codex"
+REVIEW, STORY = ROOT / "work/review", ROOT / "work/qa/story"
+FIXES = """
+## Machine-readable fixes (this project)
+Everything you need is in this prompt; run no commands. After the Assessment, end the report with this block, one row for
+each Critical and Important issue, with a real tab and the complete new English line. Keep every {tag} of the Japanese,
+the glossary's words, {given}/{family} with their honorific, and stay under 135 letters for a dialogue line:
+```fixes
+id<TAB>English
+```
+If there are none, leave the block empty. List Minor issues as `- id - note` lines under Minor, at most 12.
+"""
+
+
+def names(spec):
+    first, _, last = spec.partition("-")
+    return [f"b{n:03d}" for n in range(int(first[1:]), int((last or first)[1:]) + 1)]
+
+
+def read(path):
+    return (ROOT / path).read_text(encoding="utf-8")
+
+
+def ask(prompt, out):
+    out.parent.mkdir(parents=True, exist_ok=True)
+    run = subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/review_agent.py"), AGENT, "--out", str(out)],
+                         input=prompt, encoding="utf-8", capture_output=True, cwd=ROOT)
+    if run.returncode or not out.exists():
+        return f"FAILED: {(run.stderr or run.stdout).strip()[-300:]}"
+    report = out.read_text(encoding="utf-8")
+    block = re.search(r"```fixes\n(.*?)```", report, re.S)
+    rows = [line for line in (block[1].splitlines() if block else []) if "\t" in line and not line.startswith("id\t")]
+    fixes = out.with_name(f"fix_{out.stem}.tsv")
+    fixes.write_text("".join(r + "\n" for r in rows), encoding="utf-8", newline="\n")
+    verdict = re.search(r"### Assessment\s*\n+(.*)", report)
+    return f"{len(rows)} fixes; {verdict[1][:160] if verdict else 'NO ASSESSMENT'}"
+
+
+def batch_review(spec):
+    pairs = REVIEW / f"{spec}.txt"
+    REVIEW.mkdir(parents=True, exist_ok=True)
+    made = subprocess.run([sys.executable, "-X", "utf8", "tools/batches.py", "pairs", *names(spec), "--out", str(pairs)],
+                          capture_output=True, encoding="utf-8", cwd=ROOT)
+    if made.returncode:
+        return spec, f"no pairs: {made.stderr[-200:]}"
+    parts = [read("docs/reviewer-brief.md"), FIXES, "# glossary.md\n" + read("glossary.md"),
+             "# docs/style-reference.md\n" + read("docs/style-reference.md"),
+             "# Pairs file\n" + pairs.read_text(encoding="utf-8")]
+    if any("ability" in row for n in names(spec) for row in read(f"work/tl/{n}.tsv").splitlines()):
+        parts.insert(3, "# docs/card-text.md\n" + read("docs/card-text.md"))
+    return spec, ask("\n\n".join(parts), REVIEW / f"{spec}.md")
+
+
+def story_review(name):
+    chapter = STORY / "chapters" / f"{name}.txt"
+    head = read("docs/synopsis.md").split("\n## Common scenes 1")[0]
+    parts = [read("docs/story-reviewer-brief.md"), FIXES, head, "# glossary.md\n" + read("glossary.md"),
+             "# docs/style-reference.md\n" + read("docs/style-reference.md"),
+             f"# Chapter file {name}\n" + chapter.read_text(encoding="utf-8")]
+    return name, ask("\n\n".join(parts), STORY / "reports" / f"{name}.md")
+
+
+def minors():
+    """Files the reports' Minor notes in docs/polish.md, each once."""
+    polish = ROOT / "docs/polish.md"
+    text = polish.read_text(encoding="utf-8") if polish.exists() else "# Polish: Minor review notes\n\n"
+    new = 0
+    for report in sorted([*REVIEW.glob("b*.md"), *(STORY / "reports").glob("*.md")]):
+        part = re.search(r"#### Minor.*?\n(.*?)(?=\n###? |\Z)", report.read_text(encoding="utf-8"), re.S)
+        for line in re.findall(r"^- (\S+ - .+)$", part[1] if part else "", re.M):
+            if line not in text:
+                text += f"- [ ] {line}\n"
+                new += 1
+    polish.write_text(text, encoding="utf-8", newline="\n")
+    print(f"{new} new notes in docs/polish.md")
+    return 0
+
+
+def main(argv):
+    if argv[0] == "minors":
+        return minors()
+    job = {"batches": batch_review, "story": story_review}[argv[0]]
+    with ThreadPoolExecutor(3) as pool:
+        bad = 0
+        for name, result in pool.map(job, argv[1:]):
+            print(f"{name}: {result}", flush=True)
+            bad |= result.startswith(("FAILED", "no pairs")) or "NO ASSESSMENT" in result
+    return int(bad)
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

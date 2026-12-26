@@ -2,245 +2,245 @@
  {
   "id": "ev0095-19",
   "jp": "（はあ‥‥スッキリ。前の時間、\\n　ずっとガマンしてたもんなあ、トイレ。）",
-  "en": "",
+  "en": "(Ahh... What a relief. I had to hold it in all through last period.)",
   "box": "message"
  },
  {
   "id": "ev0095-23",
   "jp": "へえー、やっぱりそうなんだあ。\\n私もあれ、カボスに似てると思ってたんだよねえ。",
-  "en": "",
+  "en": "Ohhh, so it really is! I always thought it was kinda like a kabosu lime, too.",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0095-25",
   "jp": "（今の声、涼花だよなあ。‥‥誰と喋ってんだろ？）",
-  "en": "",
+  "en": "(That was Suzuka's voice, right? ...Who's she talking to?)",
   "box": "message"
  },
  {
   "id": "ev0095-26",
   "jp": "（ああ、史緒ちゃんとか‥‥。\\n　そっか、このふたり、同じクラスなんだっけ。）",
-  "en": "",
+  "en": "(Ah, it's Shio-chan... Oh yeah, those two are in the same class.)",
   "box": "message"
  },
  {
   "id": "ev0095-27",
   "jp": "やあ、ふたりでなに話してたの？",
-  "en": "",
+  "en": "Hey, what are you two talking about?",
   "box": "message"
  },
  {
   "id": "ev0095-29",
   "jp": "あっ、{given}くん！　今ね、最近女子の間で\\n流行ってるシャンプーの話してたんだよ。",
-  "en": "",
+  "en": "Oh, {given}-kun! We were just talking about a shampoo that's popular with the girls lately.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0095-32",
   "jp": "あっ、そういえば、\\n涼花ちゃんたち、知り合いなんだっけ。",
-  "en": "",
+  "en": "Oh, that's right! You two know each other, don't you, Suzuka-chan!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0095-34",
   "jp": "うん。幼馴染みなんだよね、私たち。",
-  "en": "",
+  "en": "Yeah. We're childhood friends.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0095-36",
   "jp": "へえー、そうだったんだあ。",
-  "en": "",
+  "en": "Ohhh, so that's how it is!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0095-38",
   "jp": "じゃあさじゃあさ、もしかして、涼花ちゃんが\\n{given}君の初恋の相手だったりして？",
-  "en": "",
+  "en": "Then, then, does that maybe mean Suzuka-chan was your first love, {given}-kun?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0095-40",
   "jp": "ええっ‥‥！？",
-  "en": "",
+  "en": "Whaaat...!?",
   "box": "message"
  },
  {
   "id": "ev0095-41",
   "jp": "どうなのどうなの？　ねえねえ？",
-  "en": "",
+  "en": "Was she? Was she? Hey, hey, was she?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0095-43",
   "jp": "こ、子どもの時分の話だからなあ‥‥。\\n今となっちゃ、よくわからないよ‥‥。",
-  "en": "",
+  "en": "W-Well, we were just little kids back then... I couldn't really tell you now...",
   "box": "message"
  },
  {
   "id": "ev0095-44",
   "jp": "そ、そうだよねえ。１０年前だものねえ。",
-  "en": "",
+  "en": "Y-Yeah, that's right. It was ten years ago, after all.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0095-46",
   "jp": "‥‥なあんだ、つまんないの。\\nもっと盛り上がるかと思ったのに。",
-  "en": "",
+  "en": "...Aww, you're no fun! I thought this would get way more exciting!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0095-48",
   "jp": "（盛り上げのための\\n　生け贄はカンベンしてくれ‥‥。）",
-  "en": "",
+  "en": "(Please don't sacrifice me for the sake of excitement...)",
   "box": "message"
  },
  {
   "id": "ev0095-49",
   "jp": "そういう話はノーコメントで。",
-  "en": "",
+  "en": "No comment on that subject.",
   "box": "message"
  },
  {
   "id": "ev0095-50",
   "jp": "そうだよねえ。その方がいいよねえ。",
-  "en": "",
+  "en": "Yeah, good idea. That's probably for the best.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0095-52",
   "jp": "‥‥怪しい。じーっ。",
-  "en": "",
+  "en": "...Suspicious! Staaare.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0095-54",
   "jp": "あ、怪しくないって‥‥。\\n（そんなジト目で見つめないでくれ‥‥。）",
-  "en": "",
+  "en": "N-No, it's not... (Please don't squint at me like that...)",
   "box": "message"
  },
  {
   "id": "ev0095-55",
   "jp": "どうなんだろ‥‥。\\nあの頃はよく一緒に遊んでたけど‥‥。",
-  "en": "",
+  "en": "I wonder... We did play together a lot back then...",
   "box": "message"
  },
  {
   "id": "ev0095-56",
   "jp": "ほぼ毎日ってくらいね。",
-  "en": "",
+  "en": "Almost every day, even.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0095-58",
   "jp": "でも、嫌いだったら、そんなに遊ばないわけだし、\\n好きだったのは確かなんだろうけど‥‥。",
-  "en": "",
+  "en": "And I wouldn't have played with her that much if I didn't like her, so I'm sure I did like her, but...",
   "box": "message"
  },
  {
   "id": "ev0095-59",
   "jp": "それが、そうかって言われるとなあ‥‥。\\nなにしろ、１０年前の話だし‥‥。",
-  "en": "",
+  "en": "If you ask me whether it was that kind of like, well... It was ten years ago, after all...",
   "box": "message"
  },
  {
   "id": "ev0095-60",
   "jp": "はふ～ん‥‥。\\n聞いてるこっちが恥ずかしくなってきちゃったよ～。",
-  "en": "",
+  "en": "Hawawaaah... Now I'm getting embarrassed just listening to you!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0095-62",
   "jp": "曖昧な感じが、また萌え！\\nいい萌えをありがとう、{given}君！",
-  "en": "",
+  "en": "And the vagueness makes it even more moe! Thanks for the top-quality moe, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0095-64",
   "jp": "あ、いや‥‥。\\n（礼を言われるとは思わなかったよ‥‥。）",
-  "en": "",
+  "en": "Uh, sure... (I never expected to be thanked for it...)",
   "box": "message"
  },
  {
   "id": "ev0095-65",
   "jp": "それで、１０年ぶりに再会した感想は！？\\n焼けぼっくいに火は！？　どーなのどーなの？",
-  "en": "",
+  "en": "So how did it feel to meet again after ten years!? Did the old flame flare back up!? Did it? Did it?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0095-67",
   "jp": "おおっと、予鈴だ！　じゃっ、僕はこれで！\\n（ありがとう、予鈴！　恩に着るぜ。）",
-  "en": "",
+  "en": "Whoa, there's the bell! Well, I'm off! (Thank you, bell! I owe you one.)",
   "box": "message"
  },
  {
   "id": "ev0095-68",
   "jp": "あ‥‥逃げられちゃった‥‥。",
-  "en": "",
+  "en": "Aww... He got away...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0095-70",
   "jp": "（ふう～っ、まさか、あんなこと聞かれるとは\\n　思わなかったなあ‥‥。変な汗かいちゃったよ。）",
-  "en": "",
+  "en": "(Phew... I never thought she'd ask me something like that... I broke out in a weird sweat.)",
   "box": "message"
  },
  {
   "id": "ev0095-71",
   "jp": "（どうせなら、\\n　涼花の方に聞いてくれればいいのに‥‥。）",
-  "en": "",
+  "en": "(If she had to ask someone, she could've asked Suzuka instead...)",
   "box": "message"
  },
  {
   "id": "ev0095-72",
   "jp": "（‥‥って、いやいやいや、\\n　それはそれで変な汗かきそうだけど‥‥。）",
-  "en": "",
+  "en": "(...Wait, no, no, no. That would probably make me break out in a weird sweat, too...)",
   "box": "message"
  },
  {
   "id": "ev0095-74",
   "jp": "史緒の{given}への興味が上がった",
-  "en": "",
+  "en": "Shio's interest in {given} rose",
   "box": "message"
  },
  {
   "id": "ev0095-75",
   "jp": "史緒の{given}への興味が下がった",
-  "en": "",
+  "en": "Shio's interest in {given} dropped",
   "box": "message"
  },
  {
   "id": "ev0095-165",
   "jp": "よくわからない‥‥",
-  "en": "",
+  "en": "I couldn't really tell you...",
   "box": "choice"
  },
  {
   "id": "ev0095-166",
   "jp": "ノーコメントで‥‥",
-  "en": "",
+  "en": "No comment...",
   "box": "choice"
  },
  {
   "id": "ev0095-167",
   "jp": "好きだったけど‥‥",
-  "en": "",
+  "en": "I did like her, but...",
   "box": "choice"
  }
 ]

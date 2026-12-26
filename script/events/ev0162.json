@@ -2,192 +2,192 @@
  {
   "id": "ev0162-18",
   "jp": "天珀さん、なに描いてるの？",
-  "en": "",
+  "en": "What are you painting, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0162-22",
   "jp": "見ての通り油絵よ。",
-  "en": "",
+  "en": "An oil painting, as you can see.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0162-24",
   "jp": "ああ、いや、それはわかるけどさ‥‥。\\n僕にはモチーフらしきモノが見えないんだけど。",
-  "en": "",
+  "en": "Well, yeah, I can tell that much... It's just that I don't see anything around here that looks like a subject.",
   "box": "message"
  },
  {
   "id": "ev0162-25",
   "jp": "モチーフならあるわよ、頭の中に。\\n昨日、図書館でルノワールの画集見たから。",
-  "en": "",
+  "en": "I do have a subject. It's in my head. I looked through a book of Renoir's paintings in the library yesterday.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0162-27",
   "jp": "えーと‥‥\\nつまり、ルノワールの絵の覚え描きってこと？",
-  "en": "",
+  "en": "Umm... So you're painting a Renoir from memory?",
   "box": "message"
  },
  {
   "id": "ev0162-28",
   "jp": "なに？　問題でもあるわけ？",
-  "en": "",
+  "en": "What? Is there a problem with that?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0162-30",
   "jp": "いや、べつに問題はないけど‥‥。",
-  "en": "",
+  "en": "No, there's no problem, really...",
   "box": "message"
  },
  {
   "id": "ev0162-31",
   "jp": "だったら、いいでしょ。口出ししないでくれない？",
-  "en": "",
+  "en": "Then it's fine, isn't it? Would you kindly not interfere?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0162-34",
   "jp": "それ、もしかして課題とか？",
-  "en": "",
+  "en": "Is that an assignment, by any chance?",
   "box": "message"
  },
  {
   "id": "ev0162-35",
   "jp": "夏休みの自由制作よ。",
-  "en": "",
+  "en": "It's my summer art project. We're free to paint whatever we like.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0162-37",
   "jp": "へえ。\\n（どこまで自由に制作していいモンなんだろう？）",
-  "en": "",
+  "en": "Oh, really? (Just how much freedom does 'whatever we like' give you?)",
   "box": "message"
  },
  {
   "id": "ev0162-38",
   "jp": "それって、盗作にならない？",
-  "en": "",
+  "en": "Wouldn't that be plagiarism?",
   "box": "message"
  },
  {
   "id": "ev0162-39",
   "jp": "どのみち、そっくりにはならないわよ。\\nタッチを真似てるだけだし。",
-  "en": "",
+  "en": "It won't come out identical in any case. I'm only imitating his brushwork.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0162-42",
   "jp": "だったら、色味が少し薄い気がするんだけど‥‥。",
-  "en": "",
+  "en": "In that case, I think the colors might be a bit too pale...",
   "box": "message"
  },
  {
   "id": "ev0162-43",
   "jp": "‥‥言われてみれば、確かに‥‥。\\nルノワール、好きなの？",
-  "en": "",
+  "en": "...Now that you mention it, you're right... Do you like Renoir?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0162-45",
   "jp": "まあ、そこそこね。",
-  "en": "",
+  "en": "Yeah, well enough.",
   "box": "message"
  },
  {
   "id": "ev0162-46",
   "jp": "天珀さんは、\\nルノワールのどんなとこが気に入ったの？",
-  "en": "",
+  "en": "What do you like about Renoir, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0162-47",
   "jp": "親しみやすいタッチと暖かい色調ね。\\n特に１８９０年代のものは魅力的だわ。",
-  "en": "",
+  "en": "His approachable brushwork and warm colors. His works from the 1890s are especially charming.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0162-49",
   "jp": "本物は見たことある？",
-  "en": "",
+  "en": "Have you ever seen a real one?",
   "box": "message"
  },
  {
   "id": "ev0162-50",
   "jp": "‥‥まだ画集でしかないわね。",
-  "en": "",
+  "en": "...Only in books so far.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0162-52",
   "jp": "じゃあ、今、東京の美術館で展覧会やってるし、\\n行ってみたらどう？",
-  "en": "",
+  "en": "There's an exhibition on at an art museum in Tokyo right now. Why don't you go see it?",
   "box": "message"
  },
  {
   "id": "ev0162-53",
   "jp": "‥‥いえ、結構よ。\\n私はそういう所には行かない主義だから。",
-  "en": "",
+  "en": "...No, thank you. I don't go to places like that, on principle.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0162-55",
   "jp": "そうなんだ‥‥。\\n（どんな主義だよ‥‥？）",
-  "en": "",
+  "en": "Oh, okay... (What kind of principle is that...?)",
   "box": "message"
  },
  {
   "id": "ev0162-56",
   "jp": "ねえ‥‥作業効率が落ちるから、\\nもう行ってほしいんだけど？",
-  "en": "",
+  "en": "Listen... You're making me less efficient, so would you please go now?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0162-58",
   "jp": "ああ、ごめん！\\n‥‥じゃあ、もう行くね。",
-  "en": "",
+  "en": "Oh, sorry! ...I'll get going, then.",
   "box": "message"
  },
  {
   "id": "ev0162-59",
   "jp": "（あーあ、また怒らせちゃったよ。\\n　ほんと、逆鱗だらけだよな、天珀さんって。）",
-  "en": "",
+  "en": "(Oh, man, I made her mad again. There really is no safe place to step around Ameku-san.)",
   "box": "message"
  },
  {
   "id": "ev0162-60",
   "jp": "（ルノワールの絵の暖かみ、\\n　半分わけてもらいたいもんだよ、まったく。）",
-  "en": "",
+  "en": "(I wish she'd borrow half the warmth of those Renoir paintings. Honestly.)",
   "box": "message"
  },
  {
   "id": "ev0162-149",
   "jp": "いや、べつに‥‥",
-  "en": "",
+  "en": "No, not really...",
   "box": "choice"
  },
  {
   "id": "ev0162-150",
   "jp": "それ、課題？",
-  "en": "",
+  "en": "Is that an assignment?",
   "box": "choice"
  },
  {
   "id": "ev0162-151",
   "jp": "色味が少し薄い気が",
-  "en": "",
+  "en": "The colors might be a bit pale",
   "box": "choice"
  }
 ]

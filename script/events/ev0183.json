@@ -2,553 +2,553 @@
  {
   "id": "ev0183-20",
   "jp": "（よし、柴さんを誘ってみよう。\\n　そうと決まれば蒸し風呂からは緊急離脱だ！）",
-  "en": "",
+  "en": "(All right, I'll try asking Shiba-san. And now that that's settled, time for an emergency escape from this sauna!)",
   "box": "message"
  },
  {
   "id": "ev0183-23",
   "jp": "おはよう、柴さん。\\n朝から素振りなんて、頑張るね。",
-  "en": "",
+  "en": "Morning, Shiba-san. Practice swings first thing in the morning? You sure work hard.",
   "box": "message"
  },
  {
   "id": "ev0183-25",
   "jp": "日課だからな。\\nむしろ、やらないと体調が悪くなるんだよ。",
-  "en": "",
+  "en": "It is my daily routine. In fact, I start to feel unwell if I do not do it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-28",
   "jp": "‥‥ところで、私になにか用なのか？",
-  "en": "",
+  "en": "...By the way, did you need something from me?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-30",
   "jp": "もし、今日、特に予定がないんだったら、\\n一緒に海に行かないかなと思ってさ。",
-  "en": "",
+  "en": "If you don't have any plans today, I was wondering if you'd like to go to the beach with me.",
   "box": "message"
  },
  {
   "id": "ev0183-31",
   "jp": "海‥‥？　誰と‥‥？",
-  "en": "",
+  "en": "The beach...? With whom...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-33",
   "jp": "ええと‥‥僕とだけど。",
-  "en": "",
+  "en": "Um... Well, with me.",
   "box": "message"
  },
  {
   "id": "ev0183-34",
   "jp": "ふたりで‥‥？",
-  "en": "",
+  "en": "The two of us...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-43",
   "jp": "し、しっかりして、柴さん！！",
-  "en": "",
+  "en": "S-Snap out of it, Shiba-san!!",
   "box": "message"
  },
  {
   "id": "ev0183-44",
   "jp": "はっ！　‥‥す、すまない。\\nあまりのことに、思考回路がショートしてしまった。",
-  "en": "",
+  "en": "Hah! ...F-Forgive me. It was so overwhelming that my thought circuits shorted out.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-46",
   "jp": "（どんな妄想劇が頭の中で展開したんだ？）",
-  "en": "",
+  "en": "(Just what kind of drama was playing out in that head of hers?)",
   "box": "message"
  },
  {
   "id": "ev0183-47",
   "jp": "‥‥で、どうかな？",
-  "en": "",
+  "en": "...So, what do you say?",
   "box": "message"
  },
  {
   "id": "ev0183-48",
   "jp": "だ、男子とふたりきりで海へ行くなど言語道断だっ！\\nお断りするに決まっているだろう！",
-  "en": "",
+  "en": "G-Going to the beach alone with a boy is absolutely out of the question! Obviously, I must refuse!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-50",
   "jp": "例の選ばれし巫女のチカラが失せるって件？\\nでも、それって僕が触れなければいいんだろ？",
-  "en": "",
+  "en": "Is this about losing your power as a Chosen Shrine Maiden? But that's fine as long as I don't touch you, right?",
   "box": "message"
  },
  {
   "id": "ev0183-51",
   "jp": "む、無論それもある。\\nだ、だが‥‥男女ふたりで海というとアレだろ？",
-  "en": "",
+  "en": "O-Of course, there is that as well. B-But... when a boy and a girl go to the beach together, it means that, does it not?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-53",
   "jp": "アレって？",
-  "en": "",
+  "en": "What do you mean, 'that'?",
   "box": "message"
  },
  {
   "id": "ev0183-54",
   "jp": "浜辺で逃げる女子を男子が追いかけて、\\n『うふふ‥‥、あはは‥‥』ってヤツだろう？",
-  "en": "",
+  "en": "The girl runs away along the shore and the boy chases after her, going 'Ufufu... Ahaha...' That is how it goes, is it not?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-56",
   "jp": "そんな恥ずかしい真似、この私にやれと言うのか！？",
-  "en": "",
+  "en": "Are you telling me to do something so embarrassing!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-58",
   "jp": "いやいやいや、そんなバカップルいないから！",
-  "en": "",
+  "en": "No, no, no, there's no couple that sappy in real life!",
   "box": "message"
  },
  {
   "id": "ev0183-59",
   "jp": "と、とにかく！　男子と海などといった、\\n恥ずかしくて堪らない行為は断固拒絶する！",
-  "en": "",
+  "en": "I-In any case! Going to the beach with a boy is unbearably embarrassing, and I firmly refuse to do it!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-61",
   "jp": "‥‥でも、今日は暑いよ？\\n特にこの夏でも黒い制服で鍛錬なんて自殺行為だよ？",
-  "en": "",
+  "en": "...But it's hot today, you know? Training in that black uniform in the middle of summer is basically suicide.",
   "box": "message"
  },
  {
   "id": "ev0183-62",
   "jp": "うぐっ‥‥！　た、確かに‥‥。",
-  "en": "",
+  "en": "Urgh...! Th-That is certainly true...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-64",
   "jp": "決して君の身体には触れないよ。\\n現に君とした約束、ちゃんと守ってるだろ？",
-  "en": "",
+  "en": "I'll never touch you. I mean, I've been keeping the promise I made you, haven't I?",
   "box": "message"
  },
  {
   "id": "ev0183-66",
   "jp": "‥‥それでも僕が信用できないって言うんなら、\\nスパッと諦めるけどさ‥‥。",
-  "en": "",
+  "en": "...If you still can't trust me even so, I'll make a clean break and give up on it...",
   "box": "message"
  },
  {
   "id": "ev0183-69",
   "jp": "じゃあ、僕がふたり分の外出届を出してくるからさ、\\n柴さんは水着とか取ってきなよ。",
-  "en": "",
+  "en": "Okay, I'll go hand in the requests to leave campus for both of us. You go get your swimsuit and stuff, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0183-70",
   "jp": "‥‥う、うん。",
-  "en": "",
+  "en": "...A-All right.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-73",
   "jp": "思ったより空いててよかった。\\nそれより、柴さんはまだかな‥‥？",
-  "en": "",
+  "en": "Good thing it's less crowded than I expected. Anyway, is Shiba-san ready yet...?",
   "box": "message"
  },
  {
   "id": "ev0183-74",
   "jp": "‥‥ま、待たせて済まない‥‥。",
-  "en": "",
+  "en": "...F-Forgive me for keeping you waiting...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-76",
   "jp": "（柴さんの水着は\\n　スポーティーなセパレートかあ‥‥。）",
-  "en": "",
+  "en": "(So Shiba-san's swimsuit is a sporty two-piece, huh...)",
   "box": "message"
  },
  {
   "id": "ev0183-77",
   "jp": "セクシーなのじゃないんだね‥‥。",
-  "en": "",
+  "en": "So it's not a sexy one, huh...",
   "box": "message"
  },
  {
   "id": "ev0183-78",
   "jp": "そ、そんなもの、着られるわけがないだろう！",
-  "en": "",
+  "en": "A-As if I could ever wear such a thing!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-80",
   "jp": "あ‥‥いや、ごめん‥‥。\\n（似合うと思うんだけどなあ‥‥。）",
-  "en": "",
+  "en": "Oh... No, sorry... (I bet it'd look good on you, though...)",
   "box": "message"
  },
  {
   "id": "ev0183-81",
   "jp": "うん、よく似合ってるよ。",
-  "en": "",
+  "en": "Yeah, it looks great on you.",
   "box": "message"
  },
  {
   "id": "ev0183-82",
   "jp": "そ、そうか‥‥。あ、ありがとう‥‥。",
-  "en": "",
+  "en": "I-Is that so... Th-Thank you...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-84",
   "jp": "泳ぎやすそうな水着だね。\\nそれなら、どこまでも行けそうだ。",
-  "en": "",
+  "en": "That swimsuit looks easy to swim in. You could go any distance in that.",
   "box": "message"
  },
  {
   "id": "ev0183-85",
   "jp": "君もそう思うか。\\nふふ、私も機能美で選んだんだ。",
-  "en": "",
+  "en": "So you think so, too. Fufu, I also chose it for the beauty of its function.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-88",
   "jp": "柴さん、どうかした？",
-  "en": "",
+  "en": "Is something wrong, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0183-89",
   "jp": "‥‥い、いや‥‥なんでもない。",
-  "en": "",
+  "en": "...N-No... It is nothing.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-91",
   "jp": "‥‥もしかして、あまり楽しくない？",
-  "en": "",
+  "en": "...Could it be you're not having much fun?",
   "box": "message"
  },
  {
   "id": "ev0183-92",
   "jp": "‥‥そんなことはないが‥‥。",
-  "en": "",
+  "en": "...It is not that, but...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-94",
   "jp": "（さっきからずっと目を伏せたままだけど‥‥\\n　もしかして、周囲のカップルが気になるのかな？）",
-  "en": "",
+  "en": "(She's had her eyes on the ground this whole time... Maybe she's bothered by all the couples around us?)",
   "box": "message"
  },
  {
   "id": "ev0183-95",
   "jp": "（せっかくの海が満喫できないなんて、\\n　それは連れてきた僕の責任だよな‥‥。）",
-  "en": "",
+  "en": "(If she can't enjoy a day at the beach to the fullest, that's on me for bringing her here...)",
   "box": "message"
  },
  {
   "id": "ev0183-96",
   "jp": "あのさ、柴さん。\\nあそこに見える兜岩まで競争しない？",
-  "en": "",
+  "en": "Hey, Shiba-san. Want to race to Kabuto Rock, over there?",
   "box": "message"
  },
  {
   "id": "ev0183-99",
   "jp": "それじゃ、どっちが先に着くか‥‥よーい、ドン！",
-  "en": "",
+  "en": "Okay, let's see who gets there first... Ready, go!",
   "box": "message"
  },
  {
   "id": "ev0183-100",
   "jp": "あっ、ずるいぞ！　なら、私も‥‥！！",
-  "en": "",
+  "en": "Ah, that is not fair! In that case, I too shall...!!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-102",
   "jp": "ははは、さすが柴さんだね。泳ぎには結構自信が\\nあったんだけど、最後の最後で抜かれるとは。",
-  "en": "",
+  "en": "Hahaha, that's Shiba-san for you. I was pretty confident in my swimming, but you passed me at the very, very end.",
   "box": "message"
  },
  {
   "id": "ev0183-103",
   "jp": "いや、{family}君もなかなかだったよ。\\n私をここまで本気にさせるなんて。",
-  "en": "",
+  "en": "No, you were quite something yourself, {family}-kun. To think you made me go all out like this.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-105",
   "jp": "ははは、さすが柴さん、やっぱり敵わないや。",
-  "en": "",
+  "en": "Hahaha, that's Shiba-san for you. I really am no match for you.",
   "box": "message"
  },
  {
   "id": "ev0183-106",
   "jp": "当然だよ。普段からの鍛え方が違うからな。",
-  "en": "",
+  "en": "But of course. My everyday training is on another level.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-108",
   "jp": "‥‥それにしても、ここは静かだな。",
-  "en": "",
+  "en": "...Still, it is quiet here.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-110",
   "jp": "まあ、あまりここまで泳いでくる人はいないしね。",
-  "en": "",
+  "en": "Well, not many people swim out this far.",
   "box": "message"
  },
  {
   "id": "ev0183-111",
   "jp": "‥‥ふふ‥‥ありがとう。",
-  "en": "",
+  "en": "...Fufu... Thank you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-114",
   "jp": "‥‥私のために競争を提案したんだろう？",
-  "en": "",
+  "en": "...You suggested the race for my sake, did you not?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-116",
   "jp": "さ、さあ、どうかな‥‥？",
-  "en": "",
+  "en": "W-Well, who knows...?",
   "box": "message"
  },
  {
   "id": "ev0183-117",
   "jp": "‥‥違うのか？",
-  "en": "",
+  "en": "...Am I wrong?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-119",
   "jp": "あ、いや、違くはないけど‥‥。",
-  "en": "",
+  "en": "Oh, no, you're not wrong, but...",
   "box": "message"
  },
  {
   "id": "ev0183-120",
   "jp": "ふふっ、なんだ、やっぱり図星じゃないか。",
-  "en": "",
+  "en": "Fufu, so I did hit the mark after all.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-123",
   "jp": "純粋に君と勝負したかっただけだって。",
-  "en": "",
+  "en": "I just wanted a straight-up contest with you, that's all.",
   "box": "message"
  },
  {
   "id": "ev0183-124",
   "jp": "‥‥そうか。なら、そういうことにしておくよ。",
-  "en": "",
+  "en": "...I see. Then we shall leave it at that.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-126",
   "jp": "えーと‥‥そこはノーコメントってことで。",
-  "en": "",
+  "en": "Um... Let's just say no comment on that one.",
   "box": "message"
  },
  {
   "id": "ev0183-127",
   "jp": "ふふっ、まあ、そうしたいなら、それでいいけど。",
-  "en": "",
+  "en": "Fufu, well, if that is how you want it, I do not mind.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-129",
   "jp": "（柴さん、くつろげてるみたいだな。\\n　やっぱり来て正解だったよ、うん。）",
-  "en": "",
+  "en": "(Looks like Shiba-san's able to relax. Coming here was the right call after all. Yep.)",
   "box": "message"
  },
  {
   "id": "ev0183-130",
   "jp": "‥‥それにしても、ここはいい場所だな。\\n時間が経つのも忘れそうだ。",
-  "en": "",
+  "en": "...Still, this is a fine place. I could lose all track of time here.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-132",
   "jp": "うるさい海水浴客もいないからね。",
-  "en": "",
+  "en": "There aren't any noisy beachgoers here, after all.",
   "box": "message"
  },
  {
   "id": "ev0183-135",
   "jp": "‥‥ということは、ここにいるのは、ふたりきり！？\\nはっ！　ま、まさか、{family}君‥‥。",
-  "en": "",
+  "en": "...Which means that the two of us are all alone here!? Hah! Y-You cannot mean to, {family}-kun...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-137",
   "jp": "へっ？　えーと‥‥柴さん？",
-  "en": "",
+  "en": "Huh? Um... Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0183-138",
   "jp": "こんな所で私の‥‥私の‥‥\\n私の大切な何かを‥‥‥‥",
-  "en": "",
+  "en": "In a place like this, my... my... my precious something will be......",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-140",
   "jp": "あの‥‥もしもし‥‥？",
-  "en": "",
+  "en": "Um... Hello...?",
   "box": "message"
  },
  {
   "id": "ev0183-141",
   "jp": "も、もう戻ろうか、浜へ！",
-  "en": "",
+  "en": "L-Let us go back now! To the shore!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-143",
   "jp": "えっ‥‥！？　あ‥‥うん‥‥。",
-  "en": "",
+  "en": "Huh...!? Oh... Sure...",
   "box": "message"
  },
  {
   "id": "ev0183-144",
   "jp": "今日は泳ぎに泳いだね。全身がクタクタだよ。",
-  "en": "",
+  "en": "We swam and swam today. My whole body's worn out.",
   "box": "message"
  },
  {
   "id": "ev0183-145",
   "jp": "ああ、私も同感だ。\\n普段はあまり使わない筋肉も駆使したからな。",
-  "en": "",
+  "en": "Yes, I feel the same. We worked muscles that we do not normally use much, after all.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-147",
   "jp": "でも、心地よい疲れだよ。",
-  "en": "",
+  "en": "It's a good kind of tired, though.",
   "box": "message"
  },
  {
   "id": "ev0183-148",
   "jp": "そうだな。\\n‥‥楽しかったから、かな‥‥？",
-  "en": "",
+  "en": "Indeed. ...Perhaps because it was fun...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-150",
   "jp": "え‥‥？　今、なんて？",
-  "en": "",
+  "en": "Huh...? What did you just say?",
   "box": "message"
  },
  {
   "id": "ev0183-151",
   "jp": "あ、いや、なんでもない！",
-  "en": "",
+  "en": "Ah, no, it was nothing!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-153",
   "jp": "コホン‥‥。\\n今日は誘ってくれてありがとう。",
-  "en": "",
+  "en": "Ahem... Thank you for inviting me today.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0183-155",
   "jp": "こっちこそ、付き合ってくれてありがとうだよ。\\n‥‥それじゃ、またね、柴さん。",
-  "en": "",
+  "en": "I should be thanking you for coming along. ...Well, see you, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0183-158",
   "jp": "（こうして柴さんと過ごした海の１日は\\n　終わっていった。）",
-  "en": "",
+  "en": "(And so my day at the beach with Shiba-san came to an end.)",
   "box": "message"
  },
  {
   "id": "ev0183-159",
   "jp": "（柴さんの前では言わなかったけど、\\n　足つりそう‥‥。）",
-  "en": "",
+  "en": "(I didn't say it in front of Shiba-san, but I think my leg's about to cramp up...)",
   "box": "message"
  },
  {
   "id": "ev0183-160",
   "jp": "いちちち‥‥。\\n（うう‥‥明日は１日動けないかもな‥‥。）",
-  "en": "",
+  "en": "Ow-ow-ow... (Ugh... I might not be able to move at all tomorrow...)",
   "box": "message"
  },
  {
   "id": "ev0183-276",
   "jp": "セクシーなのじゃないのか‥‥",
-  "en": "",
+  "en": "So it's not a sexy one...",
   "box": "choice"
  },
  {
   "id": "ev0183-278",
   "jp": "泳ぎやすそうだね",
-  "en": "",
+  "en": "Looks easy to swim in",
   "box": "choice"
  },
  {
   "id": "ev0183-320",
   "jp": "違くはないけど‥‥",
-  "en": "",
+  "en": "You're not wrong, but...",
   "box": "choice"
  },
  {
   "id": "ev0183-321",
   "jp": "勝負したかっただけ",
-  "en": "",
+  "en": "I just wanted a contest",
   "box": "choice"
  },
  {
   "id": "ev0183-322",
   "jp": "ノーコメントってことで",
-  "en": "",
+  "en": "Let's say no comment",
   "box": "choice"
  }
 ]

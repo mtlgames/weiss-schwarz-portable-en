@@ -2,290 +2,290 @@
  {
   "id": "ev0100-20",
   "jp": "（お昼は焼きそばパンにしたけど、\\n　どこで食べるとすっかなあ‥‥？）",
-  "en": "",
+  "en": "(I went with yakisoba bread for lunch, but where should I eat it...?)",
   "box": "message"
  },
  {
   "id": "ev0100-23",
   "jp": "（‥‥夏休み前は、そんなに気にならなかったけど、\\n　結構カップルがいるんだな。‥‥肩身が狭いよ。）",
-  "en": "",
+  "en": "(...I didn't really notice before summer break, but there sure are a lot of couples here. ...I feel so out of place.)",
   "box": "message"
  },
  {
   "id": "ev0100-24",
   "jp": "（おっ、同志発見！　‥‥って、襟沢先輩じゃん。）",
-  "en": "",
+  "en": "(Oh, a fellow loner! ...Wait, it's Erizawa-senpai.)",
   "box": "message"
  },
  {
   "id": "ev0100-25",
   "jp": "襟沢先輩、なにしてるんですか？",
-  "en": "",
+  "en": "What are you up to, Erizawa-senpai?",
   "box": "message"
  },
  {
   "id": "ev0100-27",
   "jp": "ああ、{p1}か。\\nスコアを書き込んでんだよ。",
-  "en": "",
+  "en": "Oh, {p1}. I'm writin' down a score.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0100-29",
   "jp": "へえー、作曲ですか。\\n‥‥先輩はお昼、もう済ませたんですか？",
-  "en": "",
+  "en": "Ohh, you're composing? ...Did you already have lunch, senpai?",
   "box": "message"
  },
  {
   "id": "ev0100-30",
   "jp": "おう、２時間目休みにな。",
-  "en": "",
+  "en": "Yep, in the break after second period.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0100-32",
   "jp": "（今、しれっと、\\n　すごいこと言われた気がするんだけど‥‥。）",
-  "en": "",
+  "en": "(I feel like she just said something outrageous without batting an eye...)",
   "box": "message"
  },
  {
   "id": "ev0100-33",
   "jp": "あたしのことは気にしないで、食っていいぞ。",
-  "en": "",
+  "en": "Don't mind me. Go ahead and eat.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0100-35",
   "jp": "あ‥‥そりゃどーも‥‥。\\n‥‥よいしょっと。",
-  "en": "",
+  "en": "Ah... Thanks... ...Hup, there we go.",
   "box": "message"
  },
  {
   "id": "ev0100-36",
   "jp": "曲、いつも中庭で書いてるんですか？\\n‥‥むしゃむしゃ‥‥。",
-  "en": "",
+  "en": "Do you always write your songs in the courtyard? ...Munch, munch...",
   "box": "message"
  },
  {
   "id": "ev0100-37",
   "jp": "いんや、フレーズが降りてきたトコで書くから、\\nどこってモンは決まってねーな。",
-  "en": "",
+  "en": "Nah. I write wherever the phrase comes to me, so there ain't any set place.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0100-39",
   "jp": "だから、常に五線紙を持ち歩いてんだ、あたしは。",
-  "en": "",
+  "en": "That's why I always carry staff paper around with me.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0100-41",
   "jp": "なるほどねえ。\\n‥‥もぐもぐ‥‥。",
-  "en": "",
+  "en": "I see, I see. ...Chomp, chomp...",
   "box": "message"
  },
  {
   "id": "ev0100-42",
   "jp": "はあ、ごちそうさまでしたっと。",
-  "en": "",
+  "en": "Haah, that was good. Thanks for the meal.",
   "box": "message"
  },
  {
   "id": "ev0100-43",
   "jp": "お前、焼きそばパン、そんなに好きなのか？\\n３個とも、それなんて。",
-  "en": "",
+  "en": "Ya like yakisoba bread that much? All three of 'em were the same thing.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0100-45",
   "jp": "やだなあ、４個ですよ。\\nでも、マジで美味いっスよ、ここのは。",
-  "en": "",
+  "en": "Oh, come on, it was four. But seriously, the stuff they sell here is great.",
   "box": "message"
  },
  {
   "id": "ev0100-46",
   "jp": "ま、あたしも好きだけどさ‥‥。\\nでも４個はなあ‥‥。",
-  "en": "",
+  "en": "I mean, I like it too... But four of 'em, man...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0100-49",
   "jp": "やっと見つけましたよ、襟沢さん。",
-  "en": "",
+  "en": "I've finally found you, Erizawa-san.",
   "box": "message",
   "speaker": "女性教師"
  },
  {
   "id": "ev0100-50",
   "jp": "なんスか、浅井センセ？",
-  "en": "",
+  "en": "What's up, Asai-sensei?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0100-53",
   "jp": "今日のお昼休み前までに進路志望を提出しなさいって\\n言ってあるでしょう？　もうクラスであなただけよ。",
-  "en": "",
+  "en": "I told you to hand in your career plans before lunch break today, didn't I? You're the only one left in the class.",
   "box": "message",
   "speaker": "浅井"
  },
  {
   "id": "ev0100-54",
   "jp": "あー、そういや、そんなのもあったっけ。",
-  "en": "",
+  "en": "Ohh, right, there was somethin' like that, wasn't there.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0100-56",
   "jp": "まあ、なんです、その態度は？\\nあなたのお母様が見たら、嘆きますよ？",
-  "en": "",
+  "en": "My, what sort of attitude is that? Your mother would weep if she could see you, you know.",
   "box": "message",
   "speaker": "浅井"
  },
  {
   "id": "ev0100-57",
   "jp": "‥‥あン？",
-  "en": "",
+  "en": "...Hah?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0100-59",
   "jp": "クイーンであったお母様は、学業は元より、\\n全校生徒の厚い信望があったと伺っています。",
-  "en": "",
+  "en": "I'm told that when your mother was Queen, she excelled in her studies and had the deep trust of the entire student body.",
   "box": "message",
   "speaker": "浅井"
  },
  {
   "id": "ev0100-60",
   "jp": "なのに、あなたときたら‥‥。",
-  "en": "",
+  "en": "And yet here you are...",
   "box": "message",
   "speaker": "浅井"
  },
  {
   "id": "ev0100-61",
   "jp": "はあっ、いちいち、ウゼーんだよね、\\nクイーンクイーンって。",
-  "en": "",
+  "en": "Haah, you people are such a pain in the ass. Queen this, Queen that.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0100-63",
   "jp": "その不良みたいな口の利き方、直しなさい！\\nクイーンとして相応しい言葉遣いがあるでしょう！？",
-  "en": "",
+  "en": "Stop talking like some delinquent! There is a manner of speech befitting a Queen, you know!",
   "box": "message",
   "speaker": "浅井"
  },
  {
   "id": "ev0100-64",
   "jp": "ふーん。じゃあ聞くけど、\\nアンタの言うクイーンってなにさ？",
-  "en": "",
+  "en": "Hmm. Then lemme ask ya. This Queen you're talkin' about, what is it?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0100-66",
   "jp": "なにを今さら‥‥。文武両道、才色兼備の\\n学園一の才媛に与えられる称号で将来の指導者よ。",
-  "en": "",
+  "en": "At this late date...? It's the title given to the academy's finest young lady, gifted in mind, body and beauty: a future leader.",
   "box": "message",
   "speaker": "浅井"
  },
  {
   "id": "ev0100-67",
   "jp": "はい、初等部の１年生でもできる回答、\\nわざわざご苦労サマ。",
-  "en": "",
+  "en": "Yep, an answer any first-year in the elementary division could give. Thanks for goin' to the trouble.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0100-69",
   "jp": "なっ‥‥！？",
-  "en": "",
+  "en": "Wha...!?",
   "box": "message",
   "speaker": "浅井"
  },
  {
   "id": "ev0100-70",
   "jp": "あたしに指図すんじゃねーよ。\\nクイーンについて、なにも知らないクセに。",
-  "en": "",
+  "en": "Don't you tell me what to do. Not when ya don't know a damn thing about the Queen.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0100-72",
   "jp": "待ちなさい、襟沢さん！　‥‥っ、もう！",
-  "en": "",
+  "en": "Wait, Erizawa-san! ...Oh, for goodness' sake!",
   "box": "message",
   "speaker": "浅井"
  },
  {
   "id": "ev0100-73",
   "jp": "（‥‥さっきの先輩のセリフ、\\n　どういう意味なんだろう‥‥？）",
-  "en": "",
+  "en": "(...What she said just now... What did she mean by it...?)",
   "box": "message"
  },
  {
   "id": "ev0100-74",
   "jp": "（よし、追いかけなくっちゃ！）",
-  "en": "",
+  "en": "(All right, I've got to go after her!)",
   "box": "message"
  },
  {
   "id": "ev0100-75",
   "jp": "ちょっとあなた、どこへ行くつもりなの！？",
-  "en": "",
+  "en": "Just a moment, you! Where do you think you're going!?",
   "box": "message",
   "speaker": "浅井"
  },
  {
   "id": "ev0100-77",
   "jp": "襟沢せんぱーい、待ってくださーい！",
-  "en": "",
+  "en": "Erizawa-senpaaai, please waaait!",
   "box": "message"
  },
  {
   "id": "ev0100-78",
   "jp": "‥‥‥‥。\\n（振り向かずに行っちゃったよ‥‥。）",
-  "en": "",
+  "en": ".... (She left without even looking back...)",
   "box": "message"
  },
  {
   "id": "ev0100-79",
   "jp": "（追いかけられたりするの、先輩はキライだろうし、\\n　今は放っておくのがベストかも‥‥。）",
-  "en": "",
+  "en": "(She'd probably hate being chased after. Maybe it's best to leave her alone for now...)",
   "box": "message"
  },
  {
   "id": "ev0100-81",
   "jp": "もうすぐ午後の授業ですよ。\\nあなたは教室に戻りなさい。",
-  "en": "",
+  "en": "Afternoon classes are about to start. Go back to your classroom.",
   "box": "message",
   "speaker": "浅井"
  },
  {
   "id": "ev0100-83",
   "jp": "（襟沢先輩‥‥。）",
-  "en": "",
+  "en": "(Erizawa-senpai...)",
   "box": "message"
  },
  {
   "id": "ev0100-206",
   "jp": "呼び戻そう",
-  "en": "",
+  "en": "Call her back",
   "box": "choice"
  },
  {
   "id": "ev0100-207",
   "jp": "放っておこう",
-  "en": "",
+  "en": "Leave her alone",
   "box": "choice"
  }
 ]

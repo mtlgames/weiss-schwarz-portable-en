@@ -2,241 +2,241 @@
  {
   "id": "ev0330-24",
   "jp": "‥‥ん？\\n（あれ、いつの間にか眠っちゃってたのか‥‥。）",
-  "en": "",
+  "en": "...Hm? (Huh, did I fall asleep at some point...?)",
   "box": "message"
  },
  {
   "id": "ev0330-25",
   "jp": "（ああ、もうこんな時間かよ。\\n　課題に必要な本を借りて、とっとと‥‥）",
-  "en": "",
+  "en": "(Oh, man, is it this late already? I'd better borrow the book I need for my assignment and get out of--)",
   "box": "message"
  },
  {
   "id": "ev0330-27",
   "jp": "そこんところ、どーなんすか？",
-  "en": "",
+  "en": "So what's the deal with that, huh?",
   "box": "message",
   "speaker": "瀬利奈の声"
  },
  {
   "id": "ev0330-30",
   "jp": "‥‥それについては私も知りません。",
-  "en": "",
+  "en": "...I do not know anything about that, either.",
   "box": "message",
   "speaker": "翠子の声"
  },
  {
   "id": "ev0330-31",
   "jp": "（今の声、{eg}と天珀さん‥‥だよな？\\n　ふたりが一緒なんて珍しいし、覗いてみるかな。）",
-  "en": "",
+  "en": "(Those voices just now... {eg} and Ameku-san, right? You don't often see them together. Maybe I'll take a peek.)",
   "box": "message"
  },
  {
   "id": "ev0330-33",
   "jp": "知ってることなら、なんでもいいっすから、\\n教えてつかーさいよぉ。",
-  "en": "",
+  "en": "Anythin' ya know is fine, so please tell me, pretty please, ma'am!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0330-36",
   "jp": "もう、しつこいわね‥‥。\\n知らないって言っているじゃない！",
-  "en": "",
+  "en": "Honestly, you are so persistent... I told you, I do not know!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0330-38",
   "jp": "どうしたの、ふたりとも？",
-  "en": "",
+  "en": "What's going on, you two?",
   "box": "message"
  },
  {
   "id": "ev0330-39",
   "jp": "あ、{given}さん。今、翠子先輩に学園について\\nあれこれ親切に教えてもらってたんすけどね‥‥",
-  "en": "",
+  "en": "Oh, {given}-san. Suiko-senpai was just kindly teachin' me all sorts of stuff about the academy, but...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0330-41",
   "jp": "研究棟の質問に限っては、歯切れが悪いっていうか、\\nスルーしようとするっていうか‥‥。",
-  "en": "",
+  "en": "...when it comes to questions about the Research Building, she gets all evasive, or tries to skip right over 'em...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0330-42",
   "jp": "知らないものは答えようがないでしょう！？",
-  "en": "",
+  "en": "I cannot very well answer what I do not know, can I!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0330-43",
   "jp": "いーや、あなたはなにか知っとるはずじゃ！\\n研究棟の禁断のエリアに入った証言も得ているぜよ！",
-  "en": "",
+  "en": "Nay, ye must be knowin' somethin'! I've got testimony that ye entered the Research Building's forbidden area, arr!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0330-46",
   "jp": "禁断のエリアっていうと‥‥。",
-  "en": "",
+  "en": "By forbidden area, you mean...",
   "box": "message"
  },
  {
   "id": "ev0330-47",
   "jp": "一般生徒の立ち入りが禁止されてる区域っす。",
-  "en": "",
+  "en": "The section that's off-limits to regular students, ya know.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0330-48",
   "jp": "し、知らないわよ！\\n‥‥きっと誰かの見間違えでしょう？",
-  "en": "",
+  "en": "I-I know nothing about it! ...Surely someone was just seeing things?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0330-49",
   "jp": "はあ‥‥どこまでもシラを切るつもりっすか‥‥。\\n{given}さんからも、なんかゆーたって。",
-  "en": "",
+  "en": "Haah... So you're gonna play dumb to the bitter end... C'mon, {given}-san, you tell her somethin' too.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0330-50",
   "jp": "ええっ、僕！？\\n（すごいムチャ振りだよ‥‥。どうしよ‥‥？）",
-  "en": "",
+  "en": "Huh, me!? (Talk about putting me on the spot... What do I do...?)",
   "box": "message"
  },
  {
   "id": "ev0330-51",
   "jp": "天珀さん、誰にも言わないって約束させるからさ、\\nちょっとだけ教えてあげなよ。",
-  "en": "",
+  "en": "Ameku-san, I'll make her promise not to tell anyone, so how about telling her just a little?",
   "box": "message"
  },
  {
   "id": "ev0330-52",
   "jp": "だから！　教えることはなにもありません！",
-  "en": "",
+  "en": "I told you! I have nothing to tell!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0330-54",
   "jp": "なにか事情があるみたいだし、\\nこれ以上イジメないであげなよ、{eg}。",
-  "en": "",
+  "en": "It looks like she's got her reasons, so stop picking on her, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0330-55",
   "jp": "イジメてなんかいないっすよ！\\nただ私は真実を知りたいだけっす！",
-  "en": "",
+  "en": "I'm not pickin' on her! I just wanna know the truth, that's all!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0330-57",
   "jp": "あなたに語るべきことは、なにひとつありません！",
-  "en": "",
+  "en": "There is not one single thing I have to say to you!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0330-58",
   "jp": "まあまあ、ふたりとも落ち着いてよ。",
-  "en": "",
+  "en": "Come on, calm down, both of you.",
   "box": "message"
  },
  {
   "id": "ev0330-60",
   "jp": "落ち着いてるわよ！\\n落ち着いてるっす！",
-  "en": "",
+  "en": "I am perfectly calm!{br}I'm totally calm!",
   "box": "message",
   "speaker": "ふたり"
  },
  {
   "id": "ev0330-61",
   "jp": "おわっ！？\\n（揃った‥‥。）",
-  "en": "",
+  "en": "Whoa!? (In unison...)",
   "box": "message"
  },
  {
   "id": "ev0330-62",
   "jp": "とにかく！\\n研究棟について教えられることはありません！",
-  "en": "",
+  "en": "In any case! There is nothing I can tell you about the Research Building!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0330-65",
   "jp": "‥‥行っちゃったね。",
-  "en": "",
+  "en": "...And there she goes.",
   "box": "message"
  },
  {
   "id": "ev0330-66",
   "jp": "ちぇー。結局、なんの情報も得られなかったっす。",
-  "en": "",
+  "en": "Shoot. In the end, I didn't get a single scrap of info.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0330-67",
   "jp": "まっ、こういうこともあるよ。\\nお茶でもおごるから元気出して、{eg}。",
-  "en": "",
+  "en": "Well, it happens. I'll treat you to some tea, so cheer up, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0330-68",
   "jp": "わーい、お茶だ！　やったっすー♪\\nもち、ケーキも一緒っすよね♪",
-  "en": "",
+  "en": "Yaaay, tea! Woo-hoo♪ And 'course there's cake with it, right♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0330-70",
   "jp": "えっ‥‥？　あ‥‥うん‥‥。",
-  "en": "",
+  "en": "Huh...? Oh... Yeah...",
   "box": "message"
  },
  {
   "id": "ev0330-71",
   "jp": "（自販機でお茶を買うつもりだったのに、\\n　カフェテラスでケーキセットになるとは‥‥。）",
-  "en": "",
+  "en": "(I was going to buy her tea from a vending machine. How did it turn into a cake set at the cafe terrace...?)",
   "box": "message"
  },
  {
   "id": "ev0330-72",
   "jp": "（庶民にとってはとんだ出費だよ‥‥。\\n　トホホ‥‥。）",
-  "en": "",
+  "en": "(That's one heck of an expense for a commoner like me... Sob...)",
   "box": "message"
  },
  {
   "id": "ev0330-73",
   "jp": "（おいしそうにケーキをたいらげる{eg}が\\n　見れたのはよかったけど‥‥はあ。）",
-  "en": "",
+  "en": "(It was nice getting to see {eg} polish off her cake so happily, but... haah.)",
   "box": "message"
  },
  {
   "id": "ev0330-175",
   "jp": "誰にも言わないからさ",
-  "en": "",
+  "en": "She won't tell anyone",
   "box": "choice"
  },
  {
   "id": "ev0330-176",
   "jp": "イジメないであげなよ",
-  "en": "",
+  "en": "Stop picking on her",
   "box": "choice"
  },
  {
   "id": "ev0330-177",
   "jp": "ふたりとも落ち着いて",
-  "en": "",
+  "en": "Calm down, both of you",
   "box": "choice"
  }
 ]

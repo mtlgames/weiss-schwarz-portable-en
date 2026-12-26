@@ -2,277 +2,277 @@
  {
   "id": "ev0103-20",
   "jp": "（次の時間は音楽か。\\n　確か今日はレコード鑑賞だって言ってたっけ。）",
-  "en": "",
+  "en": "(Next period's music, huh. I think they said we'd be listening to records today.)",
   "box": "message"
  },
  {
   "id": "ev0103-23",
   "jp": "（ほんじゃ、\\n　まだ少し早いけど、音楽堂に行ってるかな。）",
-  "en": "",
+  "en": "(It's still a little early, but I guess I'll head on over to the concert hall.)",
   "box": "message"
  },
  {
   "id": "ev0103-25",
   "jp": "ったく、しつけーな！\\nダメなモンは、ダメなんだよ！",
-  "en": "",
+  "en": "Man, you just don't quit! I said no, and no means no!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0103-28",
   "jp": "少しくらい、よいではないか！",
-  "en": "",
+  "en": "Surely a little would do no harm!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0103-30",
   "jp": "あの‥‥襟沢先輩、どうしたんですか？",
-  "en": "",
+  "en": "Um... Erizawa-senpai, what's going on?",
   "box": "message"
  },
  {
   "id": "ev0103-31",
   "jp": "どーもこーもねーよ。\\nコイツがあたしのギターを貸せ貸せうるせーんだ。",
-  "en": "",
+  "en": "What's going on is this kid won't shaddup about lendin' her my guitar.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0103-33",
   "jp": "それくらい、触らせてくれてもよかろう！？",
-  "en": "",
+  "en": "Surely you could at least let me touch it!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0103-35",
   "jp": "アリア、ワガママ言うんじゃないの。\\nあのギターは、襟沢先輩の大事な物なんだからね？",
-  "en": "",
+  "en": "Aria, don't be selfish. That guitar's really important to Erizawa-senpai, you know?",
   "box": "message"
  },
  {
   "id": "ev0103-36",
   "jp": "ぶう～っ。",
-  "en": "",
+  "en": "Boooo!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0103-38",
   "jp": "ふくれたってダメ。",
-  "en": "",
+  "en": "Pouting won't get you anywhere.",
   "box": "message"
  },
  {
   "id": "ev0103-39",
   "jp": "‥‥わかったのだ。\\n今回は、{given}の顔を立ててやろう。",
-  "en": "",
+  "en": "...Very well. This once, I shall back down for your sake, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0103-41",
   "jp": "ということなんで、アリアを許してあげてください。",
-  "en": "",
+  "en": "So there you have it. Please forgive Aria.",
   "box": "message"
  },
  {
   "id": "ev0103-42",
   "jp": "まっ、いいけどよ。\\nあたしも、いつまでも怒ってるほどヒマじゃねーし。",
-  "en": "",
+  "en": "Eh, fine by me. I ain't got the time to stay mad forever, either.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0103-44",
   "jp": "あの、襟沢先輩。\\n少しくらいなら触らせてあげてもいいんじゃ‥‥？",
-  "en": "",
+  "en": "Um, Erizawa-senpai. Couldn't you let her touch it, just a little...?",
   "box": "message"
  },
  {
   "id": "ev0103-45",
   "jp": "ああっ？　{p1}まで、ンなコト言うのか？",
-  "en": "",
+  "en": "Huuuh? Now you're sayin' it too, {p1}?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0103-47",
   "jp": "とにかく、ダメっつったらダメなんだよ。\\nコイツはあたしの魂なんだからさ。",
-  "en": "",
+  "en": "Look, when I say no, I mean no. This thing's my soul, ya know.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0103-49",
   "jp": "そうですか‥‥。\\n‥‥ごめんよ、アリア。やっぱりダメだって。",
-  "en": "",
+  "en": "I see... ...Sorry, Aria. She says it's a no after all.",
   "box": "message"
  },
  {
   "id": "ev0103-50",
   "jp": "‥‥いや、もうよい。\\nそなたが頼んでくれただけで、わたしは満足だ。",
-  "en": "",
+  "en": "...No, it is enough. That you asked for my sake is all I need.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0103-52",
   "jp": "ふたりの言い分は、よーくわかりました。\\nここはひとつ、ジャンケンで決めたらどうです？",
-  "en": "",
+  "en": "I fully understand both sides of the argument. So how about settling it with rock-paper-scissors?",
   "box": "message"
  },
  {
   "id": "ev0103-53",
   "jp": "はあっ？　ジャンケンだあ？",
-  "en": "",
+  "en": "Huh? Rock-paper-scissors?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0103-55",
   "jp": "ふっふっふ‥‥。さすがは{given}だ。\\nわたしの得意中の得意を持ってくるとは。",
-  "en": "",
+  "en": "Heh heh heh... That is my {given}. You have picked the very thing I excel at above all else.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0103-57",
   "jp": "ただし、天啓はナシだよ、アリア。",
-  "en": "",
+  "en": "No revelations from heaven allowed, though, Aria.",
   "box": "message"
  },
  {
   "id": "ev0103-58",
   "jp": "なんと！？",
-  "en": "",
+  "en": "What!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0103-60",
   "jp": "めんどくせーけど、\\n確かにそれなら恨みっこナシか。わーったよ。",
-  "en": "",
+  "en": "Sounds like a pain, but I guess that way there's no hard feelings. Yeah, all right.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0103-62",
   "jp": "天啓に頼らなくとも、わたしは負けぬ。",
-  "en": "",
+  "en": "Even without relying on revelations from heaven, I shall not lose.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0103-64",
   "jp": "じゃあ、行くよ？　‥‥最初はグー。",
-  "en": "",
+  "en": "Okay, ready? ...Rock, paper...",
   "box": "message"
  },
  {
   "id": "ev0103-65",
   "jp": "ジャンケン、ポン！",
-  "en": "",
+  "en": "Scissors, shoot!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0103-67",
   "jp": "おっし！　あたしの勝ちぃっ！",
-  "en": "",
+  "en": "Hell yeah! I win!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0103-69",
   "jp": "はうう‥‥このわたしが負けようとは‥‥。",
-  "en": "",
+  "en": "Awuu... To think that I, of all people, would lose...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0103-71",
   "jp": "（なんだ、この盛り上がりは‥‥？）",
-  "en": "",
+  "en": "(Why are they so fired up over this...?)",
   "box": "message"
  },
  {
   "id": "ev0103-72",
   "jp": "でもアリア、どうして襟沢先輩のギターを？\\n音楽準備室に行けば、山ほどあるだろ？",
-  "en": "",
+  "en": "But why Erizawa-senpai's guitar, Aria? There are tons of them in the music prep room, right?",
   "box": "message"
  },
  {
   "id": "ev0103-73",
   "jp": "もっと神秘的な音が出せるように、\\nギルガメッシュを作り直してあげたかったのだ。",
-  "en": "",
+  "en": "I wished to rebuild Gilgamesh for her, so that it could make a more mystical sound.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0103-75",
   "jp": "改造する気だったのかよ！？\\nつーか、人のギターに勝手に名前を付けるな！",
-  "en": "",
+  "en": "You were gonna mod it!? And don't go namin' other people's guitars!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0103-77",
   "jp": "大切な物には名前を付けるのが当然であろうが！？",
-  "en": "",
+  "en": "It is only natural to give a name to that which one treasures!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0103-79",
   "jp": "余計なお世話だっつーの！\\nそれに、なんだよ、そのだっせーネーミングは？",
-  "en": "",
+  "en": "Mind your own damn business! And what's with that lame-ass name, anyway?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0103-81",
   "jp": "なにをーっ！？",
-  "en": "",
+  "en": "What did you say!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0103-83",
   "jp": "あ、あの、ふたりとも、そのくらいで‥‥。",
-  "en": "",
+  "en": "U-Um, you two, maybe that's enough...",
   "box": "message"
  },
  {
   "id": "ev0103-85",
   "jp": "やかましい！！",
-  "en": "",
+  "en": "Shut up!!",
   "box": "message",
   "speaker": "ふたり"
  },
  {
   "id": "ev0103-88",
   "jp": "（ああ‥‥早く予鈴が鳴ってくんないかな‥‥。）",
-  "en": "",
+  "en": "(Ahh... I wish that bell would hurry up and ring...)",
   "box": "message"
  },
  {
   "id": "ev0103-184",
   "jp": "ワガママ言わないの！",
-  "en": "",
+  "en": "Don't be selfish!",
   "box": "choice"
  },
  {
   "id": "ev0103-185",
   "jp": "少しくらいなら‥‥",
-  "en": "",
+  "en": "Just a little...",
   "box": "choice"
  },
  {
   "id": "ev0103-186",
   "jp": "ジャンケンで決めたら？",
-  "en": "",
+  "en": "How about rock-paper-scissors?",
   "box": "choice"
  }
 ]

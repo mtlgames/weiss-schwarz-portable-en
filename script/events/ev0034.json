@@ -2,575 +2,575 @@
  {
   "id": "ev0034-19",
   "jp": "（学園内合同のクリスマスパーティーか‥‥。\\n　思ってたよりもずっと盛大だなあ。）",
-  "en": "",
+  "en": "(So this is the academy-wide Christmas party... It's a lot grander than I expected.)",
   "box": "message"
  },
  {
   "id": "ev0034-22",
   "jp": "（飾り付けも料理も豪勢だし、みんな楽しそうだ。）",
-  "en": "",
+  "en": "(The decorations and the food are both lavish, and everyone looks like they're having fun.)",
   "box": "message"
  },
  {
   "id": "ev0034-23",
   "jp": "（‥‥でも、呉尾先輩の姿、見当たらないなあ。\\n　まだ来てないのかな‥‥？）",
-  "en": "",
+  "en": "(...But I don't see Kureo-senpai anywhere. Maybe she isn't here yet...?)",
   "box": "message"
  },
  {
   "id": "ev0034-24",
   "jp": "（もしかして、またみんなに気を遣って‥‥。\\n　‥‥あの人なら、あり得る。）",
-  "en": "",
+  "en": "(Don't tell me she's staying away for everyone's sake again... ...Knowing her, it's possible.)",
   "box": "message"
  },
  {
   "id": "ev0034-25",
   "jp": "（よし、迎えに行くか‥‥。）",
-  "en": "",
+  "en": "(All right, I'll go get her...)",
   "box": "message"
  },
  {
   "id": "ev0034-26",
   "jp": "（ここだったか‥‥。）",
-  "en": "",
+  "en": "(So this is where she was...)",
   "box": "message"
  },
  {
   "id": "ev0034-27",
   "jp": "探しましたよ、呉尾先輩。",
-  "en": "",
+  "en": "I was looking for you, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0034-28",
   "jp": "こんなところでどうしたんですか？\\nクリスマスパーティー、もう始まってますよ？",
-  "en": "",
+  "en": "What are you doing in a place like this? The Christmas party's already started, you know?",
   "box": "message"
  },
  {
   "id": "ev0034-30",
   "jp": "そんな幸せな場に、\\n私はふさわしくないですから‥‥。",
-  "en": "",
+  "en": "I don't belong in such a happy place...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-32",
   "jp": "また、そんな‥‥。\\n（やっぱり、そう来たか‥‥。）",
-  "en": "",
+  "en": "There you go again... (I knew she'd say that...)",
   "box": "message"
  },
  {
   "id": "ev0034-33",
   "jp": "べつにクリスマスが\\nキライってわけじゃないんでしょ？",
-  "en": "",
+  "en": "It's not like you hate Christmas, right?",
   "box": "message"
  },
  {
   "id": "ev0034-34",
   "jp": "大好きです。\\nだからこそ、みんなのことを考えてしまうんです。",
-  "en": "",
+  "en": "I love it. That is exactly why I can't help thinking of everyone else.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-36",
   "jp": "これでも、中等部最後の年に出席したんです。\\nしかし、エアコンが故障してしまって‥‥。",
-  "en": "",
+  "en": "I did attend once, you know, in my last year of middle school. But then the air conditioning broke down...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-38",
   "jp": "‥‥‥‥。\\n（それは、かなりご愁傷様なイベントだな‥‥。）",
-  "en": "",
+  "en": "... (Okay, that does sound like a pretty tragic event...)",
   "box": "message"
  },
  {
   "id": "ev0034-39",
   "jp": "わかりました。じゃあ、こうしましょう。\\n僕とふたりだけでクリスマスしましょう。",
-  "en": "",
+  "en": "Got it. Then here's what we'll do. Let's have Christmas, just the two of us.",
   "box": "message"
  },
  {
   "id": "ev0034-40",
   "jp": "嬉しいです。\\n‥‥でも、また{family}君を‥‥。",
-  "en": "",
+  "en": "That makes me so happy. ...But I would be making you, {family}-kun, once again...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-42",
   "jp": "今さらなにを言ってるんですか。\\nそれに、先輩が楽しければ僕はそれで充分‥‥。",
-  "en": "",
+  "en": "It's a bit late to be saying that. Besides, as long as you're having fun, senpai, that's enough for me...",
   "box": "message"
  },
  {
   "id": "ev0034-43",
   "jp": "‥‥って、ちょっとキザだったかな、今のは。\\nははは‥‥。",
-  "en": "",
+  "en": "...Okay, maybe that was a little corny. Hahaha...",
   "box": "message"
  },
  {
   "id": "ev0034-44",
   "jp": "ありがとうございます。\\n‥‥お言葉に甘えてもいいですか‥‥？",
-  "en": "",
+  "en": "Thank you very much. ...May I take you up on your kind offer...?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-46",
   "jp": "もちろんですよ。\\nじゃあ、外でケーキとかパパッと買ってきますね。",
-  "en": "",
+  "en": "Of course. Okay, I'll go out and grab us a cake and stuff real quick.",
   "box": "message"
  },
  {
   "id": "ev0034-47",
   "jp": "あの！",
-  "en": "",
+  "en": "Um!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-49",
   "jp": "はい？",
-  "en": "",
+  "en": "Yes?",
   "box": "message"
  },
  {
   "id": "ev0034-50",
   "jp": "外出届、２枚頼めますか‥‥。",
-  "en": "",
+  "en": "Could I ask you for two requests to leave campus...?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-52",
   "jp": "はい、了解です！",
-  "en": "",
+  "en": "Yes, ma'am, roger that!",
   "box": "message"
  },
  {
   "id": "ev0034-53",
   "jp": "（しかし、天は時に試練を課すものだということを\\n　改めて思い知らされる。）",
-  "en": "",
+  "en": "(But I was about to be reminded all over again that heaven sometimes sends us trials.)",
   "box": "message"
  },
  {
   "id": "ev0034-54",
   "jp": "（行く先々でケーキもチキンも売り切れ状態‥‥。）",
-  "en": "",
+  "en": "(Everywhere we went, the cake and the chicken were both sold out...)",
   "box": "message"
  },
  {
   "id": "ev0034-55",
   "jp": "（それでも、７件目のコンビニで\\n　やっとショートケーキをゲットするものの‥‥）",
-  "en": "",
+  "en": "(Even so, at the seventh convenience store, we finally got our hands on some strawberry shortcake...)",
   "box": "message"
  },
  {
   "id": "ev0034-56",
   "jp": "（ムチャな運転をする自転車便をよける際に\\n　落としてしまう。）",
-  "en": "",
+  "en": "(Only for me to drop it while dodging a bike courier who was riding like a maniac.)",
   "box": "message"
  },
  {
   "id": "ev0034-57",
   "jp": "（唯一の収穫を失い、失意のまま学園へ戻ろうとする\\n　僕らに、突然の激しい雪が追い打ちを掛ける。）",
-  "en": "",
+  "en": "(With our only prize lost, we headed back to the academy in despair, and then a sudden heavy snow hit us as the final blow.)",
   "box": "message"
  },
  {
   "id": "ev0034-58",
   "jp": "（視界を失い、やむを得ず近くにあった公園の\\n　テントウムシっぽい遊具の中に避難した。）",
-  "en": "",
+  "en": "(We couldn't see a thing, so we had no choice but to take shelter in a ladybug-shaped climbing dome in a nearby park.)",
   "box": "message"
  },
  {
   "id": "ev0034-59",
   "jp": "あと少しで学園なのに、\\nこんな所で足止めくらうとは‥‥。",
-  "en": "",
+  "en": "We're so close to the academy, and now we're stuck in a place like this...",
   "box": "message"
  },
  {
   "id": "ev0034-60",
   "jp": "どういうわけか携帯も繋がりません‥‥。\\nこれでは、無断で門限を破ったことになりますね。",
-  "en": "",
+  "en": "For some reason, my cell phone has no signal, either... At this rate, we will have broken curfew without permission.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-62",
   "jp": "かと言って、この状況で飛び出すのも自殺行為以外の\\n何物でもないですしね‥‥。",
-  "en": "",
+  "en": "But then again, running out there in this would be nothing short of suicide...",
   "box": "message"
  },
  {
   "id": "ev0034-63",
   "jp": "（しかし、プトレマイオスたちを置いてきたのは\\n　正解だったな。不幸中の幸いってところか‥‥。）",
-  "en": "",
+  "en": "(Still, it's a good thing we left Ptolemaios and Alexandros behind. A silver lining, I guess...)",
   "box": "message"
  },
  {
   "id": "ev0034-64",
   "jp": "このまま雪がやまなかったら、どうしましょう？",
-  "en": "",
+  "en": "What shall we do if the snow never stops?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-66",
   "jp": "いや、東北とか北陸じゃないですから、\\n大丈夫ですよ。‥‥たぶん。",
-  "en": "",
+  "en": "Come on, this isn't Tohoku or Hokuriku. We'll be fine. ...Probably.",
   "box": "message"
  },
  {
   "id": "ev0034-67",
   "jp": "（こんなことになるなら、クリスマスにこだわらず、\\n　なにか食料を買っとくんだった‥‥。）",
-  "en": "",
+  "en": "(If I'd known this would happen, I'd have forgotten about Christmas and bought some kind of food...)",
   "box": "message"
  },
  {
   "id": "ev0034-68",
   "jp": "（手元にあるのは、ケーキから回収したローソクと、\\n　それに火をつけるために買ったライターだけか。）",
-  "en": "",
+  "en": "(All I've got on me are the candles I saved from the cake, and the lighter I bought to light them with.)",
   "box": "message"
  },
  {
   "id": "ev0034-69",
   "jp": "ごめんなさい‥‥。\\n大切なクリスマスをこんなにしてしまって‥‥。",
-  "en": "",
+  "en": "I'm sorry... I have turned your precious Christmas into this...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-71",
   "jp": "だーかーらー、先輩のせいじゃないですって。\\nそれに、こーゆークリスマスもいいじゃないですか。",
-  "en": "",
+  "en": "Like I keep saying, it's not your fault, senpai. Besides, isn't a Christmas like this kind of nice, too?",
   "box": "message"
  },
  {
   "id": "ev0034-74",
   "jp": "（さすがにムリがあったか‥‥。\\n　‥‥ん？　あっ、そうだ‥‥。）",
-  "en": "",
+  "en": "(I guess that was a stretch... ...Hm? Oh, I know...)",
   "box": "message"
  },
  {
   "id": "ev0034-75",
   "jp": "呉尾先輩、ここでクリスマスしませんか？",
-  "en": "",
+  "en": "Kureo-senpai, why don't we have our Christmas right here?",
   "box": "message"
  },
  {
   "id": "ev0034-78",
   "jp": "よいしょっと‥‥。",
-  "en": "",
+  "en": "Heave-ho...",
   "box": "message"
  },
  {
   "id": "ev0034-79",
   "jp": "ほら、スノーケーキの出来上がり！\\n‥‥さすがに食べられませんけどね。",
-  "en": "",
+  "en": "There, one snow cake, all done! ...I wouldn't recommend eating it, though.",
   "box": "message"
  },
  {
   "id": "ev0034-80",
   "jp": "うふふ、ロマンチックですね‥‥。",
-  "en": "",
+  "en": "Ufufu, how romantic...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-82",
   "jp": "あ、せっかくですし、\\nここでプレゼントを渡しますね。",
-  "en": "",
+  "en": "Oh, since we're at it, I'll give you your present now.",
   "box": "message"
  },
  {
   "id": "ev0034-83",
   "jp": "うふふ、まあ、かわいい。\\nうちのマアトによく似てますわ。",
-  "en": "",
+  "en": "Ufufu, oh my, how cute. It looks just like our Maat.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-85",
   "jp": "気に入ってもらえてよかったです。\\n（ダチョウも飼ってるんだ‥‥。）",
-  "en": "",
+  "en": "I'm glad you like it. (So they keep an ostrich, too...)",
   "box": "message"
  },
  {
   "id": "ev0034-86",
   "jp": "これは暖かそうですね。\\n色も私の好きなカナリヤイエローで、素敵です。",
-  "en": "",
+  "en": "This looks so warm. And it's canary yellow, my favorite color. It's lovely.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-88",
   "jp": "喜んでもらえてよかったです。\\n（それなりに喜んでもらえたかな‥‥。）",
-  "en": "",
+  "en": "I'm glad you're happy with it. (I guess she's reasonably happy with it...)",
   "box": "message"
  },
  {
   "id": "ev0034-89",
   "jp": "まあ、銀のロケットですか！\\nこんな高価なものを頂いて、恐縮です。",
-  "en": "",
+  "en": "Oh my, a silver locket! I hardly know what to say, receiving something so expensive.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-91",
   "jp": "魔除けにもなるみたいですからね。",
-  "en": "",
+  "en": "It's supposed to ward off evil, too.",
   "box": "message"
  },
  {
   "id": "ev0034-92",
   "jp": "ありがとうございます。\\n名前をつけて、大切にしますね。",
-  "en": "",
+  "en": "Thank you very much. I shall give it a name and treasure it.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-94",
   "jp": "いや、名前はつけなくても‥‥。\\n（奮発した甲斐があったな。）",
-  "en": "",
+  "en": "No, you don't have to name it... (It was worth splurging on.)",
   "box": "message"
  },
  {
   "id": "ev0034-95",
   "jp": "あっ、風で火が‥‥。",
-  "en": "",
+  "en": "Oh, the wind blew out the flame...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-97",
   "jp": "じゃあ、もう１回つけますね。",
-  "en": "",
+  "en": "Okay, I'll light it again.",
   "box": "message"
  },
  {
   "id": "ev0034-98",
   "jp": "うふふ、小さかった頃、家族みんなでした\\nクリスマスパーティーを思い出します。",
-  "en": "",
+  "en": "Ufufu, this reminds me of the Christmas parties I had with my whole family when I was little.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-100",
   "jp": "その時は、大お婆様がまだいらして‥‥。\\n‥‥あの頃が１番幸せでした。",
-  "en": "",
+  "en": "Great-Grandmother was still with us then... ...Those were the happiest days of my life.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-102",
   "jp": "あっ、もちろん今も幸せですよ。\\n特に今日は‥‥。",
-  "en": "",
+  "en": "Oh, of course, I am happy now, too. Especially today...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-105",
   "jp": "い、いえ‥‥そのっ‥‥。",
-  "en": "",
+  "en": "N-No... I mean...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-107",
   "jp": "また、風ですね‥‥。\\n（くっそ、風のヤツ、いいところで‥‥。）",
-  "en": "",
+  "en": "The wind again... (Damn that wind, just when it was getting good...)",
   "box": "message"
  },
  {
   "id": "ev0034-108",
   "jp": "あっ、そうだ。\\nいい機会ですから、メアドを交換しませんか？",
-  "en": "",
+  "en": "Oh, I know. Since we have the chance, shall we exchange e-mail addresses?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-110",
   "jp": "あ、はい。いいですよ。",
-  "en": "",
+  "en": "Ah, yes. Sure.",
   "box": "message"
  },
  {
   "id": "ev0034-111",
   "jp": "ええっと‥‥あれ？　どうすればいいのかしら‥‥？\\nすみません、この機能、使い慣れてなくて‥‥。",
-  "en": "",
+  "en": "Um... Oh? What am I supposed to do...? I'm sorry, I am not used to this function...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-113",
   "jp": "ああ、僕がやりますよ。\\nちょっと携帯、貸してください。",
-  "en": "",
+  "en": "Oh, I'll do it. Let me borrow your phone for a second.",
   "box": "message"
  },
  {
   "id": "ev0034-114",
   "jp": "えーと‥‥。\\n‥‥はい、これでできましたよ。",
-  "en": "",
+  "en": "Let's see... ...There, all done.",
   "box": "message"
  },
  {
   "id": "ev0034-115",
   "jp": "なにからなにまで、ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much, for this and for everything else.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-117",
   "jp": "うふふ、ようやくこの携帯に\\n家族以外のアドレスが入りました。",
-  "en": "",
+  "en": "Ufufu, at last this phone has an address in it that isn't a family member's.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-119",
   "jp": "ってことは、僕が初めてなんですか！？",
-  "en": "",
+  "en": "Wait, so I'm your first!?",
   "box": "message"
  },
  {
   "id": "ev0034-120",
   "jp": "‥‥はい。\\nこんなに親しくして頂いた方は初めてです。",
-  "en": "",
+  "en": "...Yes. I have never had anyone be such a close friend to me before.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-122",
   "jp": "もしかしたら、私にとって‥‥",
-  "en": "",
+  "en": "Perhaps, to me, you are...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-124",
   "jp": "（風ーーっ！！）",
-  "en": "",
+  "en": "(WIIIND!!)",
   "box": "message"
  },
  {
   "id": "ev0034-125",
   "jp": "ありっ？",
-  "en": "",
+  "en": "Huh?",
   "box": "message"
  },
  {
   "id": "ev0034-126",
   "jp": "‥‥なんか、壊れちゃったみたいです。",
-  "en": "",
+  "en": "...I think it's broken.",
   "box": "message"
  },
  {
   "id": "ev0034-127",
   "jp": "でも、ほら。ちょうど雪がやんだみたいですよ。",
-  "en": "",
+  "en": "But look. The snow seems to have stopped just now.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-129",
   "jp": "ほんとだ。",
-  "en": "",
+  "en": "Oh, you're right.",
   "box": "message"
  },
  {
   "id": "ev0034-130",
   "jp": "これで帰れますね。\\nうふふ、私たち、今日はついてます。",
-  "en": "",
+  "en": "Now we can go home. Ufufu, we are in luck today.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-132",
   "jp": "ええ、まあ‥‥。\\n（雪の根性なしめ‥‥。）",
-  "en": "",
+  "en": "Yeah, I guess... (That snow's got no guts...)",
   "box": "message"
  },
  {
   "id": "ev0034-133",
   "jp": "（雪がやんだせいか、電話も学園につながった。）",
-  "en": "",
+  "en": "(Maybe because the snow had stopped, my call to the academy went through, too.)",
   "box": "message"
  },
  {
   "id": "ev0034-134",
   "jp": "（西田先生に事情を説明したところ、\\n　なんとか門限破りの罰から免れることができた。）",
-  "en": "",
+  "en": "(I explained the situation to Nishida-sensei, and somehow we got out of being punished for breaking curfew.)",
   "box": "message"
  },
  {
   "id": "ev0034-135",
   "jp": "（しかも、食事は残ってないから、\\n　外で済ませてきなさいとの恩情付き。）",
-  "en": "",
+  "en": "(She even took pity on us and said there was no food left, so we should eat out before coming back.)",
   "box": "message"
  },
  {
   "id": "ev0034-136",
   "jp": "（思っていたクリスマスとはかなり違うけど、\\n　これはこれでアリかもしれない。）",
-  "en": "",
+  "en": "(It was nothing like the Christmas I had in mind, but maybe it wasn't so bad in its own way.)",
   "box": "message"
  },
  {
   "id": "ev0034-137",
   "jp": "（マッチ売りの少女・現代版は、\\n　無事ハッピーエンドって感じかな。）",
-  "en": "",
+  "en": "(I guess you could say the modern-day Little Match Girl got her happy ending.)",
   "box": "message"
  },
  {
   "id": "ev0034-139",
   "jp": "ダチョウのぬいぐるみの購入費用\\n￥３０００を出費した",
-  "en": "",
+  "en": "You spent 3000 yen to buy the ostrich plushie.",
   "box": "message"
  },
  {
   "id": "ev0034-140",
   "jp": "毛糸の手袋の購入費用\\n￥１０００を出費した",
-  "en": "",
+  "en": "You spent 1000 yen to buy the wool gloves.",
   "box": "message"
  },
  {
   "id": "ev0034-142",
   "jp": "銀のロケットの購入費用\\n￥１００００を出費した",
-  "en": "",
+  "en": "You spent 10000 yen to buy the silver locket.",
   "box": "message"
  },
  {
   "id": "ev0034-143",
   "jp": "菜々の{given}への興味が最高になった",
-  "en": "",
+  "en": "Nana's interest in {given} reached its peak",
   "box": "message"
  },
  {
   "id": "ev0034-144",
   "jp": "日頃の魅力向上の努力を認められ、 \\n学園からＣＶＰを授与された。",
-  "en": "",
+  "en": "In recognition of your daily efforts to raise your Charm, the academy awarded you CVP.",
   "box": "message"
  },
  {
   "id": "ev0034-275",
   "jp": "ダチョウのぬいぐるみ　（￥３０００）",
-  "en": "",
+  "en": "Ostrich plushie (3000 yen)",
   "box": "choice"
  },
  {
   "id": "ev0034-276",
   "jp": "毛糸の手袋　（￥１０００）",
-  "en": "",
+  "en": "Wool gloves (1000 yen)",
   "box": "choice"
  },
  {
   "id": "ev0034-277",
   "jp": "銀のロケット　（￥１００００）",
-  "en": "",
+  "en": "Silver locket (10000 yen)",
   "box": "choice"
  }
 ]

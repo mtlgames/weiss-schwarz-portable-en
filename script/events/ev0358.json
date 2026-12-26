@@ -2,370 +2,370 @@
  {
   "id": "ev0358-20",
   "jp": "（次の時間は化学の実験か‥‥。\\n　でも、少し早く来すぎたかな‥‥。）",
-  "en": "",
+  "en": "(Next period's a chemistry experiment, huh... I might've come a little too early, though...)",
   "box": "message"
  },
  {
   "id": "ev0358-24",
   "jp": "待つのだーっ！",
-  "en": "",
+  "en": "Halt this instaaant!",
   "box": "message",
   "speaker": "アリアの声"
  },
  {
   "id": "ev0358-27",
   "jp": "やだやだやだよーっ！",
-  "en": "",
+  "en": "No, no, no, nooo way!",
   "box": "message",
   "speaker": "史緒の声"
  },
  {
   "id": "ev0358-29",
   "jp": "（な、なんだ！？）",
-  "en": "",
+  "en": "(Wh-What the!?)",
   "box": "message"
  },
  {
   "id": "ev0358-31",
   "jp": "きゃーーっ！",
-  "en": "",
+  "en": "Eeeeek!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0358-32",
   "jp": "いててて‥‥。\\nちょっと、気をつけて‥‥って、史緒ちゃん？",
-  "en": "",
+  "en": "Ow, ow, ow... Hey, watch where you're... Wait, Shio-chan?",
   "box": "message"
  },
  {
   "id": "ev0358-33",
   "jp": "ああっ、ごめんなさい、{given}君！",
-  "en": "",
+  "en": "Aaah, I'm sorry, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0358-35",
   "jp": "そんなに慌ててどうしたの、いったい？",
-  "en": "",
+  "en": "What in the world are you in such a rush for?",
   "box": "message"
  },
  {
   "id": "ev0358-36",
   "jp": "ちょっと、これにはワケがあって‥‥。",
-  "en": "",
+  "en": "Um, well, there's a good reason for this...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0358-38",
   "jp": "観念せよ、河遠史緒。",
-  "en": "",
+  "en": "Give yourself up, Shio Kawato.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-39",
   "jp": "ひい～っ！",
-  "en": "",
+  "en": "Eeeek!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0358-40",
   "jp": "{given}よ、\\nしばしの間、その女を捕まえておれ。",
-  "en": "",
+  "en": "{given}, hold on to that woman for a moment.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-42",
   "jp": "おい、アリア。史緒ちゃんが怯えてるじゃないか。\\n彼女がなにをしたっていうんだ？",
-  "en": "",
+  "en": "Hey, Aria. You're scaring Shio-chan. What did she ever do to you?",
   "box": "message"
  },
  {
   "id": "ev0358-43",
   "jp": "ヴァイスシュヴァルツで勝負して勝ったのだ。\\nさあ、約束を果たしてもらうぞ。",
-  "en": "",
+  "en": "We had a match of Weiss Schwarz, and I won. Now, you shall make good on your promise.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-44",
   "jp": "やっぱり、あれはナシ！　他のにしよ！　ねっ？",
-  "en": "",
+  "en": "Let's just forget about that one! Let's do something else! Okay?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0358-47",
   "jp": "史緒ちゃん、アリアとどんな約束したんだよ？",
-  "en": "",
+  "en": "Shio-chan, what did you promise Aria?",
   "box": "message"
  },
  {
   "id": "ev0358-48",
   "jp": "私に勝ったら、血を採取させてあげるって‥‥。",
-  "en": "",
+  "en": "That if she beat me, I'd let her take some of my blood...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0358-49",
   "jp": "血？　なんで、そんなモノを？",
-  "en": "",
+  "en": "Blood? What does she want that for?",
   "box": "message"
  },
  {
   "id": "ev0358-50",
   "jp": "貴重なＢ１種であるからな、その女は。",
-  "en": "",
+  "en": "Because that woman is a rare Type B1.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-51",
   "jp": "Ｂ１種？　なに、それ？",
-  "en": "",
+  "en": "Type B1? What's that?",
   "box": "message"
  },
  {
   "id": "ev0358-52",
   "jp": "通常、異能のチカラは母親のミトコンドリアから\\n継承されるのだ。",
-  "en": "",
+  "en": "Normally, the power of a Gift is inherited through the mother's mitochondria.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-53",
   "jp": "だが、ごく希に、突然変異的に、\\nそれとは無関係にチカラを持つ者が生まれてくる。",
-  "en": "",
+  "en": "Yet on very rare occasions, by a sort of mutation, one is born with a power that has nothing to do with that.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-54",
   "jp": "しかし、多くの場合、幼少期にチカラが消失する。\\nこうして高等部まで残っておるのは、かなり貴重だ。",
-  "en": "",
+  "en": "In most cases, however, the power vanishes in early childhood. To still have it in high school is quite rare.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-55",
   "jp": "なんで彼女がそうだって言えるんだよ？",
-  "en": "",
+  "en": "How can you tell she's one of them?",
   "box": "message"
  },
  {
   "id": "ev0358-56",
   "jp": "そなたは知らぬのか？　この学園ではＢ１種は\\n専用の制服を着用しておるのだぞ？",
-  "en": "",
+  "en": "Do you not know? At this academy, a Type B1 wears a special uniform of their own.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-57",
   "jp": "えっ、そうなの？\\nああ、それでひとりだけ制服が‥‥。",
-  "en": "",
+  "en": "Huh, really? Oh, so that's why she's the only one with a different uniform...",
   "box": "message"
  },
  {
   "id": "ev0358-58",
   "jp": "ちなみにＢ１とは、ベシュレンクング・アインス‥‥\\n１代限りのチカラという意味があるのだ。",
-  "en": "",
+  "en": "Incidentally, B1 stands for 'Beschraenkung Eins'... It means a power limited to a single generation.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-59",
   "jp": "つまり、遺伝しないってことか‥‥。\\n（なんか、ハイブリッド・コーンみたいだな。）",
-  "en": "",
+  "en": "So it can't be passed down, huh... (Kind of like hybrid corn.)",
   "box": "message"
  },
  {
   "id": "ev0358-60",
   "jp": "説明はそのくらいにして、と‥‥。",
-  "en": "",
+  "en": "But enough explanation...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-61",
   "jp": "さあ、腕を出すがよい。\\n最初はチクっとするが、さほど痛みはないぞ。",
-  "en": "",
+  "en": "Now, hold out your arm. It will prick a little at first, but it does not hurt all that much.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-63",
   "jp": "ひええ～～っ、助けて、{given}君！",
-  "en": "",
+  "en": "Eeeeek! Help me, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0358-64",
   "jp": "約束は約束なんだし、ガマンしなくちゃ。ね？",
-  "en": "",
+  "en": "A promise is a promise, so you'll have to grin and bear it. Okay?",
   "box": "message"
  },
  {
   "id": "ev0358-67",
   "jp": "ほら、献血でもしたと思ってさ。",
-  "en": "",
+  "en": "Come on, just pretend you're donating blood.",
   "box": "message"
  },
  {
   "id": "ev0358-68",
   "jp": "はうう‥‥わかりました。",
-  "en": "",
+  "en": "Awww... Okaaay.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0358-70",
   "jp": "こら、アリア。いくら約束したって言ったって、\\n人が嫌がることしたらダメだろ。",
-  "en": "",
+  "en": "Hey, Aria. I don't care what she promised, you shouldn't do things to people that they hate.",
   "box": "message"
  },
  {
   "id": "ev0358-71",
   "jp": "そなたは、わたしに非があると申すか？",
-  "en": "",
+  "en": "Do you mean to say that I am the one at fault?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-73",
   "jp": "いや、そうは言ってないよ。\\nただ、可哀想じゃないか、こんなに嫌がってるのに。",
-  "en": "",
+  "en": "No, I'm not saying that. I just feel sorry for her. Look how much she hates it.",
   "box": "message"
  },
  {
   "id": "ev0358-74",
   "jp": "可哀想であれば、なんでも許されるのか？\\nならば、陪審員制度は同情させた者勝ちだな。",
-  "en": "",
+  "en": "So anything is forgiven, so long as one is pitiful? Then a jury trial goes to whoever wins the most sympathy.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-76",
   "jp": "史緒ちゃん、やっぱり約束は守ろう。",
-  "en": "",
+  "en": "Shio-chan, I think you should keep your promise after all.",
   "box": "message"
  },
  {
   "id": "ev0358-77",
   "jp": "論破されてるし！",
-  "en": "",
+  "en": "She totally out-argued you!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0358-78",
   "jp": "どうしても採血じゃなきゃダメなのか？",
-  "en": "",
+  "en": "Does it absolutely have to be a blood sample?",
   "box": "message"
  },
  {
   "id": "ev0358-79",
   "jp": "‥‥いや、そういうわけでもないが‥‥。",
-  "en": "",
+  "en": "...No, not necessarily, but...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-81",
   "jp": "じゃあ、それで手を打たない？",
-  "en": "",
+  "en": "Then could you settle for something else?",
   "box": "message"
  },
  {
   "id": "ev0358-82",
   "jp": "うんうん、そうしよ！",
-  "en": "",
+  "en": "Yeah, yeah, let's do that!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0358-83",
   "jp": "うむ。そこまで言うのであれば、わかった。\\n骨髄液の採取で手を打とうではないか！",
-  "en": "",
+  "en": "Mm. If you insist, then very well. I shall settle for a sample of your bone marrow!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-85",
   "jp": "採血でいいよ‥‥。",
-  "en": "",
+  "en": "Blood is fine...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0358-86",
   "jp": "‥‥それで、どれくらい採るの？",
-  "en": "",
+  "en": "...So, how much are you gonna take?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0358-87",
   "jp": "５０００ｃｃは欲しいのう。",
-  "en": "",
+  "en": "I should like 5000 cc.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-88",
   "jp": "ちょっと待てい！　採りすぎだろ、どう考えても！",
-  "en": "",
+  "en": "Hold it right there! That's way too much, no matter how you look at it!",
   "box": "message"
  },
  {
   "id": "ev0358-89",
   "jp": "大丈夫だ。\\n超常グッズＮｏ．４０７、『血液増える錠』がある！",
-  "en": "",
+  "en": "Fear not. I have Paranormal Gadget No. 407, 'More-Blood Tablets'!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-90",
   "jp": "これを飲めば‥‥",
-  "en": "",
+  "en": "Take these, and...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-91",
   "jp": "ああっ、こらっ、待たぬかーっ！！",
-  "en": "",
+  "en": "Aah! Hey! Will you not waaait!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0358-92",
   "jp": "（史緒ちゃんの無事を祈るか‥‥。\\n　ナンマイダブ、ナンマイダブ‥‥。）",
-  "en": "",
+  "en": "(I guess I'll pray for Shio-chan's safety... Namu Amida Butsu, Namu Amida Butsu...)",
   "box": "message"
  },
  {
   "id": "ev0358-201",
   "jp": "ガマンしなよ",
-  "en": "",
+  "en": "Grin and bear it",
   "box": "choice"
  },
  {
   "id": "ev0358-202",
   "jp": "嫌がることをするなよ",
-  "en": "",
+  "en": "Don't do things she hates",
   "box": "choice"
  },
  {
   "id": "ev0358-203",
   "jp": "採血以外で手を打たない？",
-  "en": "",
+  "en": "Settle for something besides blood?",
   "box": "choice"
  }
 ]

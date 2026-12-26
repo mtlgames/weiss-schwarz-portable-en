@@ -2,322 +2,322 @@
  {
   "id": "ev0039-19",
   "jp": "（よし、今日は図書館で課題の山を削ろう。\\n　なんとか前半で終わらせて後半は遊び倒すぞ！）",
-  "en": "",
+  "en": "(All right, today I'm going to chip away at my mountain of homework in the library. First half work, second half play!)",
   "box": "message"
  },
  {
   "id": "ev0039-22",
   "jp": "（名付けて、『アリとキリギリス』のアリ作戦！）",
-  "en": "",
+  "en": "(I call it Operation Ant, straight out of \"The Ant and the Grasshopper\"!)",
   "box": "message"
  },
  {
   "id": "ev0039-23",
   "jp": "（あれ、誰かいるみたいだ。\\n　僕と同じ作戦を考えた奴がいたのか‥‥。）",
-  "en": "",
+  "en": "(Huh, looks like somebody's here. Did someone else come up with the same plan as me...?)",
   "box": "message"
  },
  {
   "id": "ev0039-25",
   "jp": "あれ、{given}くん？",
-  "en": "",
+  "en": "Oh, {given}-kun?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-27",
   "jp": "なんだ、涼花だったのか。",
-  "en": "",
+  "en": "Oh, it's just you, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0039-28",
   "jp": "なんだとはご挨拶ね。",
-  "en": "",
+  "en": "\"Just\" me? Well, hello to you, too.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-30",
   "jp": "あ、ごめん‥‥。",
-  "en": "",
+  "en": "Oh, sorry...",
   "box": "message"
  },
  {
   "id": "ev0039-31",
   "jp": "もしかして、課題？",
-  "en": "",
+  "en": "Are you here for your homework, by any chance?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-33",
   "jp": "まあ、そんなとこ。涼花も？",
-  "en": "",
+  "en": "Yeah, pretty much. You too, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0039-34",
   "jp": "うん。なんとか夏休み前半で終わらせたいなって。",
-  "en": "",
+  "en": "Yep. I want to get it all done in the first half of summer vacation, if I can.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-36",
   "jp": "で、後半遊び倒すってか？",
-  "en": "",
+  "en": "And then play your heart out for the second half?",
   "box": "message"
  },
  {
   "id": "ev0039-37",
   "jp": "そ、そこまでは言ってないでしょ！\\n‥‥まとまった趣味の時間を作るだけだよ。",
-  "en": "",
+  "en": "I-I never went that far! ...I'm just setting aside a good chunk of time for my hobbies.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-39",
   "jp": "ははは、その辺が僕とは違うんだな。",
-  "en": "",
+  "en": "Hahaha, I guess that's where you and I are different.",
   "box": "message"
  },
  {
   "id": "ev0039-40",
   "jp": "え？",
-  "en": "",
+  "en": "Huh?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-42",
   "jp": "いーや、なんでもない。",
-  "en": "",
+  "en": "Nah, it's nothing.",
   "box": "message"
  },
  {
   "id": "ev0039-43",
   "jp": "時に{given}くん、ひとつ提案があるんだけど。",
-  "en": "",
+  "en": "By the way, {given}-kun, I have a proposal for you.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-45",
   "jp": "ん？　なに、提案って？",
-  "en": "",
+  "en": "Hm? What kind of proposal?",
   "box": "message"
  },
  {
   "id": "ev0039-46",
   "jp": "共同戦線を張らない？\\nふたりでわからないとこを教え合うの！",
-  "en": "",
+  "en": "Why don't we join forces? We can teach each other the parts we don't understand!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-48",
   "jp": "そりゃあ、こっちとしては願ったり叶ったりだけど、\\n涼花にわからないところ、わかるかなあ？",
-  "en": "",
+  "en": "Well, that'd be a dream come true for me, but would I even understand something you don't, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0039-49",
   "jp": "やってみる前にあれこれ悩むのは\\n君の悪いクセだよ？",
-  "en": "",
+  "en": "Worrying about this and that before you've even tried is a bad habit of yours, you know?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-51",
   "jp": "うん、そうだね‥‥。\\nわかった、その作戦、乗ったよ！",
-  "en": "",
+  "en": "Yeah, you're right... Okay, I'm in on this plan!",
   "box": "message"
  },
  {
   "id": "ev0039-52",
   "jp": "そうこなくっちゃね！",
-  "en": "",
+  "en": "Now you're talking!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-54",
   "jp": "だいぶ暗くなってきたし、\\n今日のところは、このくらいにしとかない？",
-  "en": "",
+  "en": "It's gotten pretty dark out, so why don't we call it a day?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-56",
   "jp": "そうだね。\\n今日１日で思ってたよりだいぶ進んだしね。",
-  "en": "",
+  "en": "Good idea. We got a lot further today than I thought we would, anyway.",
   "box": "message"
  },
  {
   "id": "ev0039-57",
   "jp": "やっぱり、ふたりでやると効率が違うねえ。",
-  "en": "",
+  "en": "It really is more efficient when there are two of us.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-59",
   "jp": "うん！　涼花のおかげで苦手科目の課題も\\nなんとかなったしね。",
-  "en": "",
+  "en": "Yeah! Thanks to you, Suzuka, I managed to get through the homework for my worst subject, too.",
   "box": "message"
  },
  {
   "id": "ev0039-60",
   "jp": "あはは、お互い様だよ。\\n私だって苦手な数学、なんとかなったんだから。",
-  "en": "",
+  "en": "Ahaha, same here. I got through math, and I'm terrible at it.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-62",
   "jp": "それにしても、涼花に苦手科目があったなんて、\\n思わなかったなあ。",
-  "en": "",
+  "en": "Still, I never would've thought you had a subject you were bad at, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0039-63",
   "jp": "私だって人間なんだから、あって当然でしょ？",
-  "en": "",
+  "en": "I'm only human, so of course I do.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-65",
   "jp": "だって、小さい時、文字の読み書きや簡単な計算は\\nみんな涼花から教えてもらったんだよ、僕。",
-  "en": "",
+  "en": "I mean, when we were little, you're the one who taught me how to read, write, and do simple math, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0039-66",
   "jp": "完璧超人だって刷り込まれない方がおかしいって。",
-  "en": "",
+  "en": "It'd be weird if that didn't imprint you on my brain as some kind of flawless superhuman.",
   "box": "message"
  },
  {
   "id": "ev0039-67",
   "jp": "それもそっかあ、ははは。",
-  "en": "",
+  "en": "Oh, I guess that's true, hahaha.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-69",
   "jp": "あの程度なら楽勝だよ。\\nでもまさか涼花があれくらいで手こずるとはなあ。",
-  "en": "",
+  "en": "That stuff was a piece of cake. I sure never expected you to get stuck on something like that, though, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0039-70",
   "jp": "その言い方、なんかカチンときちゃったなあ！",
-  "en": "",
+  "en": "Okay, the way you said that kind of ticks me off!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-72",
   "jp": "{given}くんだって、私には超楽勝の問題に\\n手こずってたじゃない！",
-  "en": "",
+  "en": "You got stuck on problems that were a total piece of cake for me, too, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-74",
   "jp": "うぐっ‥‥！　それを言われると面目ない。",
-  "en": "",
+  "en": "Urk...! When you put it like that, I've got no excuse.",
   "box": "message"
  },
  {
   "id": "ev0039-75",
   "jp": "はい！　だから、この辺で手打ちってことで。",
-  "en": "",
+  "en": "See? So let's just call it even and leave it there.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-77",
   "jp": "ははは、了解！",
-  "en": "",
+  "en": "Hahaha, roger that!",
   "box": "message"
  },
  {
   "id": "ev0039-78",
   "jp": "でも、わかる範囲でよかったよ。答えられなかったら\\nどうしようってドキドキしてたんだよね。",
-  "en": "",
+  "en": "But I'm glad it was stuff I knew. My heart was pounding, wondering what I'd do if I couldn't answer.",
   "box": "message"
  },
  {
   "id": "ev0039-79",
   "jp": "わからなくたって、べつに怒らないって。",
-  "en": "",
+  "en": "I wouldn't get mad at you just for not knowing.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-81",
   "jp": "そうじゃなくてさ‥‥\\nなんていうか男のメンツってヤツだよ。",
-  "en": "",
+  "en": "That's not it... How do I put it? It's a guy's pride thing.",
   "box": "message"
  },
  {
   "id": "ev0039-82",
   "jp": "あはは、そんなの気にしたって今さらだよ。\\n恥ずかしい秘密、いっぱい知ってる身なんだから。",
-  "en": "",
+  "en": "Ahaha, it's a little late to worry about that. I already know a whole bunch of your embarrassing secrets.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-84",
   "jp": "それはそうなんだけどさ‥‥。",
-  "en": "",
+  "en": "Well, yeah, that's true, but...",
   "box": "message"
  },
  {
   "id": "ev0039-85",
   "jp": "あっ、そろそろ図書館が閉まる時間だよ。\\n急いで荷物をまとめよ！",
-  "en": "",
+  "en": "Oh, the library's about to close. Let's hurry and pack up our things!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0039-87",
   "jp": "うん、わかった！",
-  "en": "",
+  "en": "Okay, got it!",
   "box": "message"
  },
  {
   "id": "ev0039-88",
   "jp": "（こうして、例年にはない好スタートを切って\\n　高２の夏休みの幕が開けた。）",
-  "en": "",
+  "en": "(And so the curtain rose on summer vacation of my second year, with a better start than I've ever had before.)",
   "box": "message"
  },
  {
   "id": "ev0039-89",
   "jp": "（それにしても、涼花と一緒に勉強だなんて、\\n　昔を思い出すよなあ‥‥。）",
-  "en": "",
+  "en": "(Still, studying together with Suzuka really takes me back...)",
   "box": "message"
  },
  {
   "id": "ev0039-193",
   "jp": "苦手科目あったんだね",
-  "en": "",
+  "en": "So you do have a bad subject",
   "box": "choice"
  },
  {
   "id": "ev0039-194",
   "jp": "あの程度なら楽勝だよ",
-  "en": "",
+  "en": "That was a piece of cake",
   "box": "choice"
  },
  {
   "id": "ev0039-195",
   "jp": "わかる範囲でよかったよ",
-  "en": "",
+  "en": "Glad it was stuff I knew",
   "box": "choice"
  }
 ]

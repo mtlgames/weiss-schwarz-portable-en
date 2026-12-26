@@ -2,526 +2,526 @@
  {
   "id": "ev0229-22",
   "jp": "（はあ‥‥今年も余すところ、あと３０分か‥‥。）",
-  "en": "",
+  "en": "(Sigh... Just 30 minutes left in the year...)",
   "box": "message"
  },
  {
   "id": "ev0229-25",
   "jp": "（しっかし、ウチの親も薄情だよな。\\n　息子抜きで家族旅行と洒落込むとは‥‥。）",
-  "en": "",
+  "en": "(Man, my parents are heartless, treating themselves to a family trip without their own son...)",
   "box": "message"
  },
  {
   "id": "ev0229-26",
   "jp": "（おかげで唯一家に帰れる正月休みを\\n　寮で過ごす羽目になっちまったじゃないか。）",
-  "en": "",
+  "en": "(Thanks to them, I'm stuck spending New Year's in the dorm, and it's the only break when I can go home.)",
   "box": "message"
  },
  {
   "id": "ev0229-27",
   "jp": "（庶民なら庶民チックな正月を迎えろっての！）",
-  "en": "",
+  "en": "(If you're commoners, then have a commoner-style New Year's!)",
   "box": "message"
  },
  {
   "id": "ev0229-28",
   "jp": "（ああもう、こたつのコーちゃんだけが\\n　僕の味方だよ。はあ、ぬくぬく‥‥。）",
-  "en": "",
+  "en": "(Aah, my kotatsu, Ko-chan, is the only one on my side. Haah, so toasty...)",
   "box": "message"
  },
  {
   "id": "ev0229-29",
   "jp": "あ、はーい！\\n（誰だろ、こんな時間に？　警備員さんかな‥‥？）",
-  "en": "",
+  "en": "Oh, coming! (Who could it be at this hour? The security guard, maybe...?)",
   "box": "message"
  },
  {
   "id": "ev0229-31",
   "jp": "こんばんは、{family}君。",
-  "en": "",
+  "en": "Good evening, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-33",
   "jp": "あれ、天珀さん。こんな時間にどうしたの？",
-  "en": "",
+  "en": "Oh, Ameku-san. What brings you here at this hour?",
   "box": "message"
  },
  {
   "id": "ev0229-34",
   "jp": "{family}君の部屋だけ灯りが点いてたから\\n念のため見に来たのよ。",
-  "en": "",
+  "en": "Yours was the only room with a light on, {family}-kun, so I came to check, just in case.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-36",
   "jp": "えっ！？　‥‥ってことは寮に残ってるのは\\n僕と天珀さんだけなの？",
-  "en": "",
+  "en": "Huh!? ...You mean you and I are the only ones left in the dorms, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0229-37",
   "jp": "生徒ではね。警備員さんや研究棟の人たちは\\n有事に備えて何人か残ってるけど。",
-  "en": "",
+  "en": "The only students. Some of the security guards and Research Building staff have stayed on, in case of emergency.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-39",
   "jp": "そこじゃ寒いし、中に入ってよ。",
-  "en": "",
+  "en": "It's cold out there. Come on in.",
   "box": "message"
  },
  {
   "id": "ev0229-40",
   "jp": "‥‥じゃあ、せっかくだし、\\n上がらせてもらおうかな。",
-  "en": "",
+  "en": "...Well, since you're offering, perhaps I will.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-42",
   "jp": "へえ、わりと片付いてるじゃない。",
-  "en": "",
+  "en": "Oh? It's tidier than I expected.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-44",
   "jp": "まあ、あまり荷物ないからね。\\n‥‥ああ、その辺に座って。",
-  "en": "",
+  "en": "Well, I don't have much stuff. ...Oh, sit down anywhere you like.",
   "box": "message"
  },
  {
   "id": "ev0229-45",
   "jp": "ああっ、なにこれ！？　もしかして、炬燵！？",
-  "en": "",
+  "en": "Aah, what is this!? Could it possibly be a kotatsu!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-47",
   "jp": "もしかしなくてもそうだよ。\\nてゆーか、こたつ以外のなにに見えるの？",
-  "en": "",
+  "en": "There's no 'possibly' about it. I mean, what else could it look like?",
   "box": "message"
  },
  {
   "id": "ev0229-48",
   "jp": "炬燵って見たの初めて！\\nへえ‥‥これが‥‥。",
-  "en": "",
+  "en": "I've never seen a kotatsu before! Wow... So this is one...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-50",
   "jp": "まあ、エアコンが完備してあることを知ってたら\\n送らなかったと思うけど。とりあえず入ってみたら？",
-  "en": "",
+  "en": "If I'd known the rooms had air conditioning, I don't think I'd have had it sent here. Anyway, why not get in and try it?",
   "box": "message"
  },
  {
   "id": "ev0229-51",
   "jp": "ええ、それじゃ‥‥。",
-  "en": "",
+  "en": "Yes, well then...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-53",
   "jp": "温か～い。",
-  "en": "",
+  "en": "It's so waaarm.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-55",
   "jp": "じゃあ、そこで待ってて。ああ、そうそう、\\n天珀さんも年越しそば食べる？　レトルトだけど。",
-  "en": "",
+  "en": "Okay, wait right there. Oh, that's right, want some New Year's Eve soba, too, Ameku-san? It's just the instant kind.",
   "box": "message"
  },
  {
   "id": "ev0229-56",
   "jp": "‥‥って、年越しそばはわかるよね？",
-  "en": "",
+  "en": "...Wait, you do know what New Year's Eve soba is, right?",
   "box": "message"
  },
  {
   "id": "ev0229-57",
   "jp": "それくらい当然知ってるわよ！\\n由来から各地の風習まで。‥‥食べた事はないけど。",
-  "en": "",
+  "en": "Of course I know that much! From its origins to the customs of every region. ...I've never eaten it, though.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-59",
   "jp": "なら、食べることに決定ね。",
-  "en": "",
+  "en": "Then it's decided. You're having some.",
   "box": "message"
  },
  {
   "id": "ev0229-60",
   "jp": "ちょっ、勝手に決めないでよ！",
-  "en": "",
+  "en": "H-Hey, don't just decide that for me!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-62",
   "jp": "ははっ、ごめんごめん。\\n食べたくない人にムリに勧めちゃダメだよね。",
-  "en": "",
+  "en": "Haha, sorry, sorry. I shouldn't push it on somebody who doesn't want any.",
   "box": "message"
  },
  {
   "id": "ev0229-63",
   "jp": "だから、まだなんにも言ってないでしょう！\\n食べます、頂きます、ご馳走になります。",
-  "en": "",
+  "en": "I'm telling you, I haven't said anything yet! I'll eat it, I'll have some, I gratefully accept.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-65",
   "jp": "うん、わかった。\\n（気難しいのにも、だいぶ慣れてきたな。）",
-  "en": "",
+  "en": "Okay, got it. (I've gotten pretty used to how hard to please she is.)",
   "box": "message"
  },
  {
   "id": "ev0229-66",
   "jp": "（こうして僕と天珀さんは、一緒に年越しそばを\\n　食べながら年明けを待つことになった。）",
-  "en": "",
+  "en": "(And so Ameku-san and I ended up waiting for the new year together over New Year's Eve soba.)",
   "box": "message"
  },
  {
   "id": "ev0229-67",
   "jp": "どう、お味は？",
-  "en": "",
+  "en": "So, how does it taste?",
   "box": "message"
  },
  {
   "id": "ev0229-68",
   "jp": "そうね。‥‥３０点ってところかしらね。",
-  "en": "",
+  "en": "Let me see. ...I'd say it's about a 30 out of 100.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-70",
   "jp": "さすがに厳しいな‥‥。せめて５０点はないと‥‥。",
-  "en": "",
+  "en": "Harsh, as expected... I was hoping for at least a 50...",
   "box": "message"
  },
  {
   "id": "ev0229-71",
   "jp": "なんで目指す点が５０なのよ？",
-  "en": "",
+  "en": "Why on earth would you aim for a 50?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-73",
   "jp": "天珀クオリティは高いからね。\\nとりあえず５０点あれば世界基準ってことで。",
-  "en": "",
+  "en": "Because Ameku quality is a high bar. If I can get a 50, I figure that's world standard.",
   "box": "message"
  },
  {
   "id": "ev0229-74",
   "jp": "わ、私って‥‥そんなに厳しい？",
-  "en": "",
+  "en": "A-Am I... really that strict?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-76",
   "jp": "ま、まあね‥‥。\\n（自覚ないんだ‥‥。）",
-  "en": "",
+  "en": "W-Well, yeah... (She has no idea...)",
   "box": "message"
  },
  {
   "id": "ev0229-77",
   "jp": "（あ、‥‥除夜の鐘が聞こえる‥‥。）",
-  "en": "",
+  "en": "(Ah... I can hear the temple bell ringing out the old year...)",
   "box": "message"
  },
  {
   "id": "ev0229-80",
   "jp": "ふふっ‥‥。",
-  "en": "",
+  "en": "Hehe...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-82",
   "jp": "どうしたの？　思い出し笑いなんかして。",
-  "en": "",
+  "en": "What is it? Did you remember something funny?",
   "box": "message"
  },
  {
   "id": "ev0229-83",
   "jp": "こたつの中で除夜の鐘を聞きながら年越しそばを\\n食べてるだなんて、想像もしなかったわ。",
-  "en": "",
+  "en": "Eating New Year's Eve soba in a kotatsu while listening to the temple bell... I never even imagined it.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-85",
   "jp": "そりゃあ、そうだよ。\\n未来のことなんて誰にもわからないし。",
-  "en": "",
+  "en": "Well, of course not. Nobody knows what the future holds.",
   "box": "message"
  },
  {
   "id": "ev0229-86",
   "jp": "ねえ、アカシック・ライブラリーって知ってる？",
-  "en": "",
+  "en": "Say, have you heard of the Akashic Library?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-88",
   "jp": "なにそれ？",
-  "en": "",
+  "en": "What's that?",
   "box": "message"
  },
  {
   "id": "ev0229-89",
   "jp": "宇宙のどこかにある巨大な図書館みたいな場所よ。",
-  "en": "",
+  "en": "It's a place like a gigantic library, somewhere in outer space.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-91",
   "jp": "そこにはあらゆる人間の意志、思考、感情、行動が\\n未来に渡って霊的記録体に記録されてるんですって。",
-  "en": "",
+  "en": "They say every human will, thought, emotion and action, even future ones, is recorded there in a spiritual medium.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-93",
   "jp": "アカシック・レコードねえ‥‥。\\nそれを見れば今日のこともわかってたかもね。",
-  "en": "",
+  "en": "The Akashic Records, huh...? If we'd looked at those, maybe we'd have known about today, too.",
   "box": "message"
  },
  {
   "id": "ev0229-94",
   "jp": "まあ、現状ではオカルトの範疇だけどね。",
-  "en": "",
+  "en": "Well, for the present, it belongs to the realm of the occult.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-96",
   "jp": "そうであってほしいよ。\\nんなモンが悪用されたら世界征服されちゃうからね。",
-  "en": "",
+  "en": "I hope it stays there. If somebody misused a thing like that, they'd conquer the world.",
   "box": "message"
  },
  {
   "id": "ev0229-97",
   "jp": "確かにね。",
-  "en": "",
+  "en": "That's certainly true.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-99",
   "jp": "あっ、新年のカウントダウン開始だよ。\\n１０、９、８、７、６、５、４、３、２、１‥‥。",
-  "en": "",
+  "en": "Oh, the New Year's countdown's starting. 10, 9, 8, 7, 6, 5, 4, 3, 2, 1...",
   "box": "message"
  },
  {
   "id": "ev0229-100",
   "jp": "あけましておめでとう、{family}君。",
-  "en": "",
+  "en": "Happy New Year, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-102",
   "jp": "あけましておめでとう、天珀さん。",
-  "en": "",
+  "en": "Happy New Year, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0229-103",
   "jp": "はい、年賀状。",
-  "en": "",
+  "en": "Here, a New Year's card.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-105",
   "jp": "あ、どうも。手渡しでもらう年賀状は初めてだよ。",
-  "en": "",
+  "en": "Oh, thanks. It's the first time anybody's handed me a New Year's card in person.",
   "box": "message"
  },
  {
   "id": "ev0229-106",
   "jp": "‥‥校内のポストに入れようか入れまいか、\\n迷ってるうちに今日になったのよ。",
-  "en": "",
+  "en": "...I couldn't decide whether to put it in the campus mailbox or not, and before I knew it, it was today.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-108",
   "jp": "書いたんなら迷うことはないのに‥‥。",
-  "en": "",
+  "en": "If you'd already written it, there was no need to hesitate...",
   "box": "message"
  },
  {
   "id": "ev0229-109",
   "jp": "迷ったんだから仕方ないでしょう！\\n文句があるなら返してもらって結構なんだから！",
-  "en": "",
+  "en": "Well, I did hesitate, so it can't be helped! If you have a complaint, you're quite welcome to give it back!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-111",
   "jp": "イヤだよ。せっかくもらったんだもの。",
-  "en": "",
+  "en": "No way. You went to the trouble of giving it to me.",
   "box": "message"
  },
  {
   "id": "ev0229-112",
   "jp": "な、なら大事にしなさいよね！　要保管なんだから。",
-  "en": "",
+  "en": "Th-Then you had better take good care of it! Preserve it safely!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-114",
   "jp": "へいへい、家宝にさせてもらいます。",
-  "en": "",
+  "en": "Yes, ma'am. I'll make it a family heirloom.",
   "box": "message"
  },
  {
   "id": "ev0229-115",
   "jp": "すっかり長居しちゃったわね。",
-  "en": "",
+  "en": "My, I've stayed far too long.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-117",
   "jp": "ほんとにひとりで大丈夫？\\nやっぱり部屋まで送ってこうか？",
-  "en": "",
+  "en": "Will you really be okay on your own? Maybe I should walk you to your room after all?",
   "box": "message"
  },
  {
   "id": "ev0229-118",
   "jp": "なあに？　そんなに女子の部屋を覗きたいわけ？\\nヨコシマな心があるとナイト失格よ。",
-  "en": "",
+  "en": "What's this? Do you want to peek into a girl's room that badly? With impure motives, you're disqualified as a Knight.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-120",
   "jp": "誓って、そんなんじゃないよ。",
-  "en": "",
+  "en": "I swear, it's nothing like that.",
   "box": "message"
  },
  {
   "id": "ev0229-121",
   "jp": "そ。\\n‥‥じゃあ、女子寮の手前までお願いしようかな。",
-  "en": "",
+  "en": "Really? ...Then maybe I'll have you walk me as far as the girls' dorm.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-123",
   "jp": "ははは、りょーかい！",
-  "en": "",
+  "en": "Ahaha, roger that!",
   "box": "message"
  },
  {
   "id": "ev0229-124",
   "jp": "（こんな感じで、ゆく年とくる年を迎えた。）",
-  "en": "",
+  "en": "(And that's how we saw the old year out and the new year in.)",
   "box": "message"
  },
  {
   "id": "ev0229-125",
   "jp": "（それにしても、天珀さんと一緒に年を越すなんて、\\n　転校した日には思ってもみなかったよな‥‥。）",
-  "en": "",
+  "en": "(Still, seeing in the new year with Ameku-san... I'd never have imagined it the day I transferred here...)",
   "box": "message"
  },
  {
   "id": "ev0229-126",
   "jp": "（なにはともあれ、\\n　今年もいい年でありますように！）",
-  "en": "",
+  "en": "(Anyway, here's hoping this year's a good one, too!)",
   "box": "message"
  },
  {
   "id": "ev0229-127",
   "jp": "わざわざ悪かったね。\\n‥‥ああ、部屋まで送ってくよ。",
-  "en": "",
+  "en": "Sorry you had to come all this way. ...Oh, I'll walk you to your room.",
   "box": "message"
  },
  {
   "id": "ev0229-128",
   "jp": "ご心配なく、ひとりで大丈夫だから。",
-  "en": "",
+  "en": "Don't trouble yourself. I'll be fine on my own.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-130",
   "jp": "でもさ‥‥。",
-  "en": "",
+  "en": "But still...",
   "box": "message"
  },
  {
   "id": "ev0229-131",
   "jp": "なに？　そんなに女子の部屋を覗きたいわけ？\\nだとしたら、ナイト失格ね。",
-  "en": "",
+  "en": "What? Do you want to peek into a girl's room that badly? If so, you're disqualified as a Knight.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-133",
   "jp": "はいはい、わかりました。\\n指示に従わせて頂きますです、はい。",
-  "en": "",
+  "en": "Okay, okay, I get it. I shall follow your instructions, ma'am, yes, ma'am.",
   "box": "message"
  },
  {
   "id": "ev0229-134",
   "jp": "よろしい。\\n‥‥じゃあ、来年もよろしくね。",
-  "en": "",
+  "en": "Very good. ...Well then, I look forward to another year with you.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0229-136",
   "jp": "こちらこそ、よろしく。",
-  "en": "",
+  "en": "Same here. I'm counting on you.",
   "box": "message"
  },
  {
   "id": "ev0229-137",
   "jp": "（部屋に上げてあげればよかったかな‥‥？）",
-  "en": "",
+  "en": "(Maybe I should've invited her into my room...?)",
   "box": "message"
  },
  {
   "id": "ev0229-138",
   "jp": "（‥‥って、いやいやいや、こんな夜中に\\n　男子の部屋にあげるのは、やっぱりマズイよな。）",
-  "en": "",
+  "en": "(...No, no, no. Inviting her into a boy's room in the middle of the night would definitely be bad.)",
   "box": "message"
  },
  {
   "id": "ev0229-139",
   "jp": "（はあ‥‥グダグタ考えててもしょうがない。\\n　コーちゃんトコに戻るか。）",
-  "en": "",
+  "en": "(Sigh... No use brooding over it. Back to Ko-chan I go.)",
   "box": "message"
  },
  {
   "id": "ev0229-232",
   "jp": "部屋に入ってよ",
-  "en": "",
+  "en": "Come on in",
   "box": "choice"
  },
  {
   "id": "ev0229-233",
   "jp": "部屋まで送ってくよ",
-  "en": "",
+  "en": "I'll walk you to your room",
   "box": "choice"
  }
 ]

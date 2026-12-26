@@ -2,31 +2,31 @@
  {
   "id": "ev0171-27",
   "jp": "（そういえば、{eg}やアリアたちは\\n　なにしてるんだろう‥‥。）",
-  "en": "",
+  "en": "(Come to think of it, I wonder what {eg} and Aria are up to...)",
   "box": "message"
  },
  {
   "id": "ev0171-28",
   "jp": "（{eg}のことが、気になる‥‥。\\n　あとで連絡でもしてみようかな。）",
-  "en": "",
+  "en": "(I can't stop thinking about {eg}... Maybe I'll get in touch with her later.)",
   "box": "message"
  },
  {
   "id": "ev0171-30",
   "jp": "（アリアのことが、気になる‥‥。\\n　あとで連絡でもしてみようかな。）",
-  "en": "",
+  "en": "(I can't stop thinking about Aria... Maybe I'll get in touch with her later.)",
   "box": "message"
  },
  {
   "id": "ev0171-106",
   "jp": "江賀さんが気になる",
-  "en": "",
+  "en": "Think about Ega-san",
   "box": "choice"
  },
  {
   "id": "ev0171-107",
   "jp": "アリアが気になる",
-  "en": "",
+  "en": "Think about Aria",
   "box": "choice"
  }
 ]

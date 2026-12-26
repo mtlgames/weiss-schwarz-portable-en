@@ -2,463 +2,463 @@
  {
   "id": "ev0235-23",
   "jp": "（４時限目の授業は西田先生の数学か。\\n　この休み時間のうちに予習しとこっかな‥‥。）",
-  "en": "",
+  "en": "(Fourth period is math with Nishida-sensei, huh? Maybe I should use this break to look over the material...)",
   "box": "message"
  },
  {
   "id": "ev0235-26",
   "jp": "（あれ？　なんか騒がしいけど‥‥？）",
-  "en": "",
+  "en": "(Huh? It's gotten kind of noisy over there...)",
   "box": "message"
  },
  {
   "id": "ev0235-27",
   "jp": "（‥‥ん？　なんだ、この子？\\n　でっかい水晶玉なんか持ってるけど‥‥？）",
-  "en": "",
+  "en": "(...Hm? Who's this girl? She's carrying a huge crystal ball or something...)",
   "box": "message"
  },
  {
   "id": "ev0235-29",
   "jp": "つかぬことを伺うが、このクラスに\\n{family}{given}という名の人物はおるか？",
-  "en": "",
+  "en": "Pardon the sudden inquiry, but does this class have a person by the name of {given} {family}?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0235-31",
   "jp": "えっ？　ああ、それなら僕だけど？",
-  "en": "",
+  "en": "Huh? Oh, yeah, that'd be me.",
   "box": "message"
  },
  {
   "id": "ev0235-32",
   "jp": "なんと、そなたが{given}か‥‥。",
-  "en": "",
+  "en": "Well, well. So you are {given}...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0235-34",
   "jp": "えーと‥‥君は‥‥？",
-  "en": "",
+  "en": "Um... And you are...?",
   "box": "message"
  },
  {
   "id": "ev0235-35",
   "jp": "そなたに用がある。わたしについて来るがよい。",
-  "en": "",
+  "en": "I have business with you. You may follow me.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0235-37",
   "jp": "え‥‥？　あ、うん‥‥。",
-  "en": "",
+  "en": "Huh...? Uh, okay...",
   "box": "message"
  },
  {
   "id": "ev0235-38",
   "jp": "それで、用ってなにかな？",
-  "en": "",
+  "en": "So, what did you need me for?",
   "box": "message"
  },
  {
   "id": "ev0235-39",
   "jp": "きゃはっ、やっと会えたのだ{i:ea4f}",
-  "en": "",
+  "en": "Kyaha! At last, we finally meet!{i:ea4f}",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0235-41",
   "jp": "うわっ！？　ちょ、ちょっ、君！？\\nえっと、どこかで会ったっけ‥‥！？",
-  "en": "",
+  "en": "Whoa!? H-Hey, hold on there! Um, have we met somewhere before...!?",
   "box": "message"
  },
  {
   "id": "ev0235-42",
   "jp": "いいや、初対面だ。",
-  "en": "",
+  "en": "No, this is our first meeting.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0235-44",
   "jp": "はいっ！？\\nなのに、やっと会えたってどーゆーこと？",
-  "en": "",
+  "en": "Excuse me!? Then what do you mean, \"at last, we finally meet\"?",
   "box": "message"
  },
  {
   "id": "ev0235-45",
   "jp": "てゆーか、君はどこの誰！？\\n（高等部の制服は着てるけど‥‥？）",
-  "en": "",
+  "en": "I mean, who are you, and where'd you come from!? (She's wearing the high school uniform, but...?)",
   "box": "message"
  },
  {
   "id": "ev0235-47",
   "jp": "ああ、これは申し遅れてすまぬ。\\nわたしは『高等部』１年１組の夜月アリア‥‥",
-  "en": "",
+  "en": "Ah, forgive me for not introducing myself sooner. I am Aria Yozuki, Class 1-1 of the 'HIGH SCHOOL' division...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-49",
   "jp": "将来、そなたと夫婦になる者だ。",
-  "en": "",
+  "en": "And the one who shall someday be your wife.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-51",
   "jp": "へえ、そうなんだ。\\n‥‥って、夫婦！？",
-  "en": "",
+  "en": "Oh, I see. ...Wait, my wife!?",
   "box": "message"
  },
  {
   "id": "ev0235-52",
   "jp": "えっ、あ‥‥ちょっと待ってくれよ。\\n僕に許嫁がいたなんて聞いてないんだけど？",
-  "en": "",
+  "en": "Huh? Uh... Hang on a second. Nobody ever told me I had a fiancee!",
   "box": "message"
  },
  {
   "id": "ev0235-53",
   "jp": "当たり前だ。\\nこのことは、わたししか知らぬことだからな。",
-  "en": "",
+  "en": "Naturally. I am the only one who knows of it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-56",
   "jp": "天啓を受けたのだ。{given}と本日出会うことが\\n叶えば、必ずや強い縁が結ばれるであろうとな。",
-  "en": "",
+  "en": "I received a revelation from heaven. If I met {given} this very day, a powerful bond would surely form between us.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-58",
   "jp": "‥‥あの、天啓って‥‥？",
-  "en": "",
+  "en": "...Um, what's a revelation from heaven...?",
   "box": "message"
  },
  {
   "id": "ev0235-59",
   "jp": "うむ。天からの啓示だ。\\nこの水晶玉を介して、いろいろ伝えてもらっておる。",
-  "en": "",
+  "en": "Mm. A message from the heavens. They tell me all manner of things by way of this crystal ball.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-61",
   "jp": "じゃあ、さっきの夫婦の件も？",
-  "en": "",
+  "en": "So that husband and wife thing came from there, too?",
   "box": "message"
  },
  {
   "id": "ev0235-62",
   "jp": "‥‥いや、夫婦とまでは聞いておらぬが‥‥\\n強い縁というからには、そうに違いない、うん。",
-  "en": "",
+  "en": "...Well, they did not go so far as to say husband and wife... But a powerful bond could mean nothing else. Mm-hm.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-64",
   "jp": "いや、そうとは限らないんじゃないかな？\\n親友かもしれないし、ライバルかも‥‥。",
-  "en": "",
+  "en": "I don't know, does it have to mean that? We could end up best friends, or maybe rivals...",
   "box": "message"
  },
  {
   "id": "ev0235-65",
   "jp": "ふむぅ‥‥\\n確かにその線も、無きにしも非ずではあるな‥‥。",
-  "en": "",
+  "en": "Hmmm... I suppose that possibility is not entirely out of the question...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-67",
   "jp": "だが、いずれにせよ、\\n『運命の人』であることに間違いはないのだ。",
-  "en": "",
+  "en": "But be that as it may, there is no mistaking that you are my 'destined one'.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-69",
   "jp": "そ、そうなのかな‥‥？　でも、お互いのこと、\\nあまり知らないうちから、そういうのって‥‥。",
-  "en": "",
+  "en": "Y-You think so...? But we barely know each other yet, so that kind of thing's a little...",
   "box": "message"
  },
  {
   "id": "ev0235-70",
   "jp": "ふむぅ‥‥確かに、\\n重荷となってしまっては逆効果であるな‥‥。",
-  "en": "",
+  "en": "Hmmm... True, it would defeat the purpose if it became a burden to you...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-72",
   "jp": "ならば、『運命の人』ということではどうだ？\\nこれならばプレッシャーにはなるまい。",
-  "en": "",
+  "en": "Then what say you to 'destined one'? Surely that puts no pressure on you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-74",
   "jp": "‥‥はあ。\\n（まあ、『将来の夫婦』よりはマシか‥‥。）",
-  "en": "",
+  "en": "...Right. (Well, I guess it beats 'future husband and wife'...)",
   "box": "message"
  },
  {
   "id": "ev0235-75",
   "jp": "占いなんて、絶対じゃないよ？\\n所詮、統計学から来た確率論なんだからさ。",
-  "en": "",
+  "en": "Fortune-telling's never a sure thing, you know. In the end, it's just probability based on statistics.",
   "box": "message"
  },
  {
   "id": "ev0235-76",
   "jp": "ほほう‥‥。\\n天啓を笑う者は天啓に泣くことになるぞ？",
-  "en": "",
+  "en": "Oho... He who laughs at revelations from heaven shall live to weep over them.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-78",
   "jp": "て、天啓に泣く？",
-  "en": "",
+  "en": "W-Weep over revelations from heaven?",
   "box": "message"
  },
  {
   "id": "ev0235-79",
   "jp": "天はなんでも知っておる。\\n{given}の秘密も例外ではない。",
-  "en": "",
+  "en": "The heavens know everything. The secrets of {given} are no exception.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-81",
   "jp": "僕の‥‥？",
-  "en": "",
+  "en": "My secrets...?",
   "box": "message"
  },
  {
   "id": "ev0235-82",
   "jp": "{given}の秘密、その１。\\n９歳の時の家族旅行で寝小‥‥",
-  "en": "",
+  "en": "Secret of {given}, number one. On a family trip at the age of nine, he wet the b--",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-84",
   "jp": "ストップストップ！！\\n信じます信じます、信じさせてください！！",
-  "en": "",
+  "en": "Stop, stop!! I believe you, I believe you! Please, let me believe you!!",
   "box": "message"
  },
  {
   "id": "ev0235-85",
   "jp": "きゃはっ、やっと素直になってくれたか。",
-  "en": "",
+  "en": "Kyaha! At last, you have learned to be honest.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-87",
   "jp": "‥‥でも、『将来のナントカ』ってのは、\\nやっぱり恥ずかしいというか‥‥。",
-  "en": "",
+  "en": "...Still, that 'future whatever' stuff really is kind of embarrassing...",
   "box": "message"
  },
  {
   "id": "ev0235-88",
   "jp": "仕方がないのう。\\nでは、『運命の人』ということで折れてやろう。",
-  "en": "",
+  "en": "You leave me no choice. Very well, I shall compromise and settle for 'destined one'.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-90",
   "jp": "えっ？　今、水晶玉から‥‥？",
-  "en": "",
+  "en": "Huh? Just now, did the crystal ball...?",
   "box": "message"
  },
  {
   "id": "ev0235-91",
   "jp": "名残惜しいが、\\n天啓により、わたしはクラスへ戻らねばならぬ。",
-  "en": "",
+  "en": "It pains me to part, but a revelation from heaven bids me return to my class.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-93",
   "jp": "あ、そうなの？\\n（ほっ‥‥。）",
-  "en": "",
+  "en": "Oh, it does? (Phew...)",
   "box": "message"
  },
  {
   "id": "ev0235-94",
   "jp": "最後にひとつ。",
-  "en": "",
+  "en": "One last thing.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-96",
   "jp": "ん？　なあに？",
-  "en": "",
+  "en": "Hm? What is it?",
   "box": "message"
  },
  {
   "id": "ev0235-97",
   "jp": "わたしのことは『アリア』と呼ぶように。",
-  "en": "",
+  "en": "You are to call me 'Aria'.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-99",
   "jp": "えっ？　いや、それは‥‥。",
-  "en": "",
+  "en": "Huh? No, I couldn't...",
   "box": "message"
  },
  {
   "id": "ev0235-100",
   "jp": "天罰が下っても知らぬぞ？",
-  "en": "",
+  "en": "Do not blame me if divine punishment strikes you down.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-102",
   "jp": "アリア。‥‥これでいいかな？\\n（反論したら面倒なことになりそうだし‥‥。）",
-  "en": "",
+  "en": "Aria. ...There, is that okay? (Arguing would probably just make this a bigger pain...)",
   "box": "message"
  },
  {
   "id": "ev0235-103",
   "jp": "うむ！\\nでは、また会おう、{given}。",
-  "en": "",
+  "en": "Mm! Then until we meet again, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0235-106",
   "jp": "だあーっ、疲れたあ～‥‥。",
-  "en": "",
+  "en": "Gaaah, I'm beat...",
   "box": "message"
  },
  {
   "id": "ev0235-108",
   "jp": "よっ、とんだ災難だったな、{p2}。",
-  "en": "",
+  "en": "Yo. That was some disaster you ran into, {p2}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0235-110",
   "jp": "まったくだよ。なんなんだよ、あの子？",
-  "en": "",
+  "en": "You can say that again. What is with that girl?",
   "box": "message"
  },
  {
   "id": "ev0235-111",
   "jp": "なんだお前、彼女のこと、知らなかったのか？",
-  "en": "",
+  "en": "What, you mean you didn't know about her?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0235-113",
   "jp": "なに？　有名人なのか？",
-  "en": "",
+  "en": "Why? Is she famous or something?",
   "box": "message"
  },
  {
   "id": "ev0235-114",
   "jp": "ああ、今年高等部に入学してきた、\\n超天才少女って話だぜ。",
-  "en": "",
+  "en": "Yeah. Word is she's some super-genius child prodigy who just started in the high school division this year.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0235-116",
   "jp": "天才？　‥‥天災の間違いじゃないのか？",
-  "en": "",
+  "en": "Prodigy? ...You sure you don't mean 'tragedy'?",
   "box": "message"
  },
  {
   "id": "ev0235-117",
   "jp": "まあ、ちょっと変わり者みたいだけどな。",
-  "en": "",
+  "en": "Well, she does seem to be a bit of an oddball.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0235-119",
   "jp": "うん、普通じゃないって感じだったよ。\\n天啓がどーのこーの、なんて言ってたしさ。",
-  "en": "",
+  "en": "Yeah, she's definitely an odd one. She kept going on about revelations from heaven and stuff.",
   "box": "message"
  },
  {
   "id": "ev0235-120",
   "jp": "おっと、俺にも天啓ってヤツが聞こえちまったぜ。\\nじゃっ、またあとでな。",
-  "en": "",
+  "en": "Whoa, looks like I just heard one of those revelations from heaven myself. Catch you later, man.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0235-123",
   "jp": "（夜月アリアか‥‥。）",
-  "en": "",
+  "en": "(Aria Yozuki, huh...)",
   "box": "message"
  },
  {
   "id": "ev0235-124",
   "jp": "（なんか、不思議な感じの子だったよな‥‥。）",
-  "en": "",
+  "en": "(There was something kind of mysterious about her...)",
   "box": "message"
  },
  {
   "id": "ev0235-125",
   "jp": "（アリアとの一件は、\\n　瞬く間にいろんな尾ヒレが付いていった。）",
-  "en": "",
+  "en": "(In the blink of an eye, my run-in with Aria got exaggerated in all sorts of ways.)",
   "box": "message"
  },
  {
   "id": "ev0235-126",
   "jp": "（昼休みには、\\n　天才少女と知り合いらしい程度だった噂話が‥‥）",
-  "en": "",
+  "en": "(At lunch, the rumor was only that I seemed to know the girl genius...)",
   "box": "message"
  },
  {
   "id": "ev0235-127",
   "jp": "（放課後には、僕が彼女の実験で改造されたという\\n　トンデモ設定にまで膨らんでいた。）",
-  "en": "",
+  "en": "(By the end of the day, the rumor had ballooned into some crazy story about Aria modifying my body in an experiment.)",
   "box": "message"
  },
  {
   "id": "ev0235-128",
   "jp": "（てゆーか、\\n　高校生にもなって信じんなよ、そんな話。）",
-  "en": "",
+  "en": "(I mean, come on, people. You're in high school. Don't believe stuff like that.)",
   "box": "message"
  },
  {
   "id": "ev0235-130",
   "jp": "夜月　アリア　をカードファイトの\\nパートナーに選択できるようになった。",
-  "en": "",
+  "en": "You can now choose Aria Yozuki as your Card Fight partner.",
   "box": "message"
  },
  {
   "id": "ev0235-234",
   "jp": "そうとは限らないんじゃ？",
-  "en": "",
+  "en": "Does it have to mean that?",
   "box": "choice"
  },
  {
   "id": "ev0235-235",
   "jp": "そうなのかな‥‥？",
-  "en": "",
+  "en": "You think so...?",
   "box": "choice"
  },
  {
   "id": "ev0235-236",
   "jp": "占いなんて‥‥",
-  "en": "",
+  "en": "Fortune-telling's just...",
   "box": "choice"
  }
 ]

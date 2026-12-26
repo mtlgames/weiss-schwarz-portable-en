@@ -2,64 +2,64 @@
  {
   "id": "ev0189-19",
   "jp": "ちょっ、ちょっと待ってください！\\n僕はここへ来て、まだ半年も経ってないですが？",
-  "en": "",
+  "en": "H-Hold on a second, please! I haven't even been here half a year yet!",
   "box": "message"
  },
  {
   "id": "ev0189-23",
   "jp": "{family}君、レベルアップしたいと思わないの？\\n自己を磨き続けていかないと落伍者になっちゃうよ？",
-  "en": "",
+  "en": "{family}-kun, don't you want to level uuup? If you don't keep improving yourself, you'll get left behind, you know?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0189-25",
   "jp": "は、はあ‥‥。\\n（今の発言はなかなか教育者っぽかったぞ！？）",
-  "en": "",
+  "en": "Uh, right... (She actually sounded like a proper educator just now!?)",
   "box": "message"
  },
  {
   "id": "ev0189-26",
   "jp": "新米を急成長させるには、高レベルのパーティーに\\n入れて、危険なダンジョンに叩き込むのが一番よ！",
-  "en": "",
+  "en": "The best way to make a newbie grow fast is to stick him in a high-level party and throw him into a dangerous dungeon!",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0189-28",
   "jp": "例え話がロールプレイング・ゲームですか！？\\n‥‥っていうか、危険なのは決定！？",
-  "en": "",
+  "en": "You're comparing this to a role-playing game!? ...And wait, the danger's a given!?",
   "box": "message"
  },
  {
   "id": "ev0189-29",
   "jp": "と、とにかく！　この件はお受けしません。\\nすみませんが、そういうことで。",
-  "en": "",
+  "en": "A-Anyway! I'm not taking the job. Sorry, but that's my answer.",
   "box": "message"
  },
  {
   "id": "ev0189-31",
   "jp": "わかりました。無理強いはできませんし、\\n２学期も私『ひとり』で勤めあげます！",
-  "en": "",
+  "en": "Understood. I can't force you, so I shall carry out my duties in second term 'alone' as well!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0189-33",
   "jp": "うっ‥‥。\\n（怒ってるよ‥‥こっち睨んでるよ‥‥。）",
-  "en": "",
+  "en": "Urk... (She's mad... She's glaring right at me...)",
   "box": "message"
  },
  {
   "id": "ev0189-34",
   "jp": "（なんとか副委員は引き受けずに済んだけど‥‥\\n　ちょっとだけ良心が傷んでたりする。）",
-  "en": "",
+  "en": "(I managed to get out of being vice rep, but... my conscience is hurting, just a little.)",
   "box": "message"
  },
  {
   "id": "ev0189-35",
   "jp": "（こんな後味の悪さを味わうんだったら、\\n　引き受けておけばよかったかもな‥‥。）",
-  "en": "",
+  "en": "(If it was going to leave such a bad taste in my mouth, maybe I should've just accepted...)",
   "box": "message"
  }
 ]

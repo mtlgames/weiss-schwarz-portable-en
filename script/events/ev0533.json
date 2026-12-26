@@ -2,206 +2,206 @@
  {
   "id": "ev0533-18",
   "jp": "え、メール！？　誰からだろ？",
-  "en": "",
+  "en": "Huh, a text!? Who's it from?",
   "box": "message"
  },
  {
   "id": "ev0533-21",
   "jp": "なになに‥‥。",
-  "en": "",
+  "en": "Let's see here...",
   "box": "message"
  },
  {
   "id": "ev0533-23",
   "jp": "{given}、お母さんです。\\n白黒学園への転校おめでとう！",
-  "en": "",
+  "en": "{given}, it's your mother. Congratulations on transferring to Shirokuro Academy!",
   "box": "message",
   "speaker": "母"
  },
  {
   "id": "ev0533-24",
   "jp": "寮生活には慣れたかしら？\\nちゃんとご飯食べてる？",
-  "en": "",
+  "en": "Have you gotten used to dorm life? Are you eating properly?",
   "box": "message",
   "speaker": "母"
  },
  {
   "id": "ev0533-25",
   "jp": "‥‥とまあ、定番の質問はこれくらいにして。",
-  "en": "",
+  "en": "...Well, that's enough of the usual questions.",
   "box": "message",
   "speaker": "母"
  },
  {
   "id": "ev0533-26",
   "jp": "じゃじゃーん！",
-  "en": "",
+  "en": "Ta-daaah!",
   "box": "message",
   "speaker": "母"
  },
  {
   "id": "ev0533-27",
   "jp": "ハラハラドキドキ、ハッピー！ラッキー？\\nマネーチャレンジのコーナーで～す！",
-  "en": "",
+  "en": "Heart-pounding, nail-biting, happy! Lucky? It's time for the Money Challenge!",
   "box": "message",
   "speaker": "母"
  },
  {
   "id": "ev0533-28",
   "jp": "あなたの１カ月の生活がウハウハになるか、\\nサバイバルなものになるか、",
-  "en": "",
+  "en": "Will you be living it up this month, or will it be a fight for survival?",
   "box": "message",
   "speaker": "母"
  },
  {
   "id": "ev0533-29",
   "jp": "このチャレンジの結果次第！\\nさあ、あなたの運命の金額は‥‥？",
-  "en": "",
+  "en": "It all depends on how this challenge turns out! Now, your fated amount is...?",
   "box": "message",
   "speaker": "母"
  },
  {
   "id": "ev0533-30",
   "jp": "チャレンジする？",
-  "en": "",
+  "en": "Will you take the challenge?",
   "box": "message",
   "speaker": "母"
  },
  {
   "id": "ev0533-31",
   "jp": "「はい」と「ＹＥＳ」って、\\n選択の余地なしっすか‥‥。　はい、っと。",
-  "en": "",
+  "en": "'Yes' and 'YES'? So I don't get a choice at all... Yes, there.",
   "box": "message"
  },
  {
   "id": "ev0533-32",
   "jp": "うーん、迷うけど‥‥。\\nここはあえてＹＥＳで！",
-  "en": "",
+  "en": "Hmm, tough call... I'll be bold and go with YES!",
   "box": "message"
  },
  {
   "id": "ev0533-35",
   "jp": "ドン！　おめでとうございま～す♪\\n￥８０００　が入金されました。",
-  "en": "",
+  "en": "Ta-dah! Congratulationsss♪ 8000 yen has been deposited.",
   "box": "message",
   "speaker": "母"
  },
  {
   "id": "ev0533-36",
   "jp": "ではでは、毎月だいたいこの時期に\\nチャレンジできるから、次回をお楽しみに～♪",
-  "en": "",
+  "en": "Well then, you can take the challenge around this time every month, so look forward to the next one♪",
   "box": "message",
   "speaker": "母"
  },
  {
   "id": "ev0533-37",
   "jp": "か、母さん‥‥。",
-  "en": "",
+  "en": "M-Mom...",
   "box": "message"
  },
  {
   "id": "ev0533-38",
   "jp": "それって、月に一度ごく普通に行われている\\n「仕送り」という心温まるシステムだと思うよ。",
-  "en": "",
+  "en": "I think that's the heartwarming system known as an 'allowance,' which perfectly normal families do once a month.",
   "box": "message"
  },
  {
   "id": "ev0533-39",
   "jp": "そこにギャンブル性は\\n必要ないんじゃないかなあ？",
-  "en": "",
+  "en": "Does it really need to involve gambling?",
   "box": "message"
  },
  {
   "id": "ev0533-40",
   "jp": "え、またメール！？\\n知らないアドレスだけど、誰からだろ？",
-  "en": "",
+  "en": "Huh, another text!? I don't know this address. Who's it from?",
   "box": "message"
  },
  {
   "id": "ev0533-42",
   "jp": "こんにちは！　白黒学園購買部メルマガ事務局です。\\n白黒学園へのご入学、おめでとうございます！",
-  "en": "",
+  "en": "Hello! This is the Shirokuro Academy School Store Newsletter. Congratulations on entering Shirokuro Academy!",
   "box": "message",
   "speaker": "購買部メルマガ"
  },
  {
   "id": "ev0533-43",
   "jp": "白黒学園購買部が、期待に胸ふくらむ皆さん方の\\n新生活をサポートします。",
-  "en": "",
+  "en": "The Shirokuro Academy School Store is here to support you all as you begin your new lives, hearts full of hope.",
   "box": "message",
   "speaker": "購買部メルマガ"
  },
  {
   "id": "ev0533-44",
   "jp": "今回お送りする内容は、\\n題して「購買部通信　新人歓迎特大号」",
-  "en": "",
+  "en": "Today's message is titled: 'School Store News: Newcomer Welcome Extra-Large Issue'",
   "box": "message",
   "speaker": "購買部メルマガ"
  },
  {
   "id": "ev0533-45",
   "jp": "購買部では、皆さんの学力や体力アップの必需品\\n日常生活のお役に立つ「消費アイテム」や、",
-  "en": "",
+  "en": "At the School Store, we carry 'consumable items,' everyday must-haves for raising your Academics and Stamina,",
   "box": "message",
   "speaker": "購買部メルマガ"
  },
  {
   "id": "ev0533-46",
   "jp": "白黒学園ならでは！\\nヴァイスシュヴァルツの「カードパック」、",
-  "en": "",
+  "en": "and, only at Shirokuro Academy, 'card packs' for Weiss Schwarz,",
   "box": "message",
   "speaker": "購買部メルマガ"
  },
  {
   "id": "ev0533-47",
   "jp": "カードスリーブやプレイマットなどの、\\n「カードファイト用アイテム」などなど、",
-  "en": "",
+  "en": "as well as 'Card Fight items' like card sleeves and play mats, and much more.",
   "box": "message",
   "speaker": "購買部メルマガ"
  },
  {
   "id": "ev0533-48",
   "jp": "様々の商品を取りそろえて、\\n皆さんのご来店をお待ちしております。",
-  "en": "",
+  "en": "With our wide selection of products, we look forward to your visit.",
   "box": "message",
   "speaker": "購買部メルマガ"
  },
  {
   "id": "ev0533-49",
   "jp": "また、購買部に併設された掲示板を利用すれば、\\n学園内の誰かさんとカードの交換ができちゃうかも。",
-  "en": "",
+  "en": "And if you use the bulletin board next to the School Store, you might even get to trade cards with someone at school!",
   "box": "message",
   "speaker": "購買部メルマガ"
  },
  {
   "id": "ev0533-50",
   "jp": "なにかと忙しい新生活準備を、\\n白黒学園購買部がしっかりお手伝いします。",
-  "en": "",
+  "en": "The Shirokuro Academy School Store is here to help you through the busy preparations for your new life.",
   "box": "message",
   "speaker": "購買部メルマガ"
  },
  {
   "id": "ev0533-51",
   "jp": "僕、新入生じゃないんだけどな‥‥。",
-  "en": "",
+  "en": "I'm not a new student, though...",
   "box": "message"
  },
  {
   "id": "ev0533-52",
   "jp": "つーか、なぜ仕送りがあった直後の\\n絶妙なタイミングでこのメールが！？",
-  "en": "",
+  "en": "And why did this text come at the perfect moment, right after I got my allowance!?",
   "box": "message"
  },
  {
   "id": "ev0533-53",
   "jp": "恐るべし！　白黒学園購買部。",
-  "en": "",
+  "en": "The Shirokuro Academy School Store is a force to be reckoned with!",
   "box": "message"
  },
  {
   "id": "ev0533-54",
   "jp": "ま、いっか！　何かとお世話になるだろうし。\\n購買部に掲示板、のぞいてみよっかな？",
-  "en": "",
+  "en": "Oh, well! I'm sure I'll be needing it for all kinds of things. Maybe I'll check out the School Store and its board?",
   "box": "message"
  },
  {

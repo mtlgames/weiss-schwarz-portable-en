@@ -2,49 +2,49 @@
  {
   "id": "ev0170-27",
   "jp": "（そういえば、呉尾先輩や襟沢先輩たちは\\n　なにしてるんだろう‥‥。）",
-  "en": "",
+  "en": "(Come to think of it, I wonder what Kureo-senpai and Erizawa-senpai are up to...)",
   "box": "message"
  },
  {
   "id": "ev0170-28",
   "jp": "（でも、勉強の遅れも\\n　気になっちゃうんだよなあ‥‥。）",
-  "en": "",
+  "en": "(But I can't help thinking about how far behind I am in my studies, too...)",
   "box": "message"
  },
  {
   "id": "ev0170-29",
   "jp": "（呉尾先輩のことが、気になる‥‥。\\n　あとで連絡でもしてみようかな。）",
-  "en": "",
+  "en": "(I can't stop thinking about Kureo-senpai... Maybe I'll get in touch with her later.)",
   "box": "message"
  },
  {
   "id": "ev0170-31",
   "jp": "（襟沢先輩のことが、やっぱり気になる‥‥。\\n　あとで連絡でもしてみようかな。）",
-  "en": "",
+  "en": "(I really can't stop thinking about Erizawa-senpai... Maybe I'll get in touch with her later.)",
   "box": "message"
  },
  {
   "id": "ev0170-32",
   "jp": "（ああ！　なんか勉強の遅れが気になって\\n　仕方なくなってきたぞ！　う～ん‥‥。）",
-  "en": "",
+  "en": "(Argh! Now I can't get it out of my head how far behind I am in my studies! Hmmm...)",
   "box": "message"
  },
  {
   "id": "ev0170-108",
   "jp": "呉尾先輩が気になる",
-  "en": "",
+  "en": "Think about Kureo-senpai",
   "box": "choice"
  },
  {
   "id": "ev0170-109",
   "jp": "襟沢先輩が気になる",
-  "en": "",
+  "en": "Think about Erizawa-senpai",
   "box": "choice"
  },
  {
   "id": "ev0170-110",
   "jp": "やっぱり勉強が気になる",
-  "en": "",
+  "en": "Think about studying after all",
   "box": "choice"
  }
 ]

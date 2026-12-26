@@ -2,304 +2,304 @@
  {
   "id": "ev0242-23",
   "jp": "（うっわ、出遅れたかあ‥‥。\\n　昼はＢランチにしようって決めてたのにな‥‥。）",
-  "en": "",
+  "en": "(Aw man, I got here too late... And I'd already decided on the B lunch today...)",
   "box": "message"
  },
  {
   "id": "ev0242-26",
   "jp": "（どこかに席はないかなっと‥‥。う～ん‥‥。）",
-  "en": "",
+  "en": "(Let's see, any seats around here...? Hmmm...)",
   "box": "message"
  },
  {
   "id": "ev0242-27",
   "jp": "（おっ、ラッキー！　あそこが空いてるみたいだ！）",
-  "en": "",
+  "en": "(Ooh, lucky! Looks like there's one open over there!)",
   "box": "message"
  },
  {
   "id": "ev0242-28",
   "jp": "やあ、アリア。隣の席なんだけど、空いてる？",
-  "en": "",
+  "en": "Hey, Aria. Is the seat next to you free?",
   "box": "message"
  },
  {
   "id": "ev0242-30",
   "jp": "おお、空いておる。\\nたとえ空いていなくとも座っていいぞ。",
-  "en": "",
+  "en": "Oh, it is free. Even if it were not, you would be welcome to sit in it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-32",
   "jp": "いや、さすがにそれは‥‥。",
-  "en": "",
+  "en": "No, I couldn't go that far...",
   "box": "message"
  },
  {
   "id": "ev0242-33",
   "jp": "あれ？　アリアのお昼って、それだけ？",
-  "en": "",
+  "en": "Huh? Is that all you're having for lunch, Aria?",
   "box": "message"
  },
  {
   "id": "ev0242-34",
   "jp": "そうだ。トースト１枚にサラダだ。\\nなにか問題あるのか？",
-  "en": "",
+  "en": "It is. One slice of toast, and a salad. Is there some problem?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-36",
   "jp": "あるよ。もう少し食べないと倒れちゃうぞ。",
-  "en": "",
+  "en": "Yeah, there is. You'll pass out if you don't eat a little more than that.",
   "box": "message"
  },
  {
   "id": "ev0242-37",
   "jp": "倒れなどせん。\\nわたしはこれ以上、食べられないのだ。",
-  "en": "",
+  "en": "I shall do no such thing. I am simply unable to eat any more than this.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-39",
   "jp": "胃袋も小さいんだ。",
-  "en": "",
+  "en": "So even your stomach's tiny, huh.",
   "box": "message"
  },
  {
   "id": "ev0242-40",
   "jp": "『も』とはなんだ？",
-  "en": "",
+  "en": "And what do you mean by 'even'?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-42",
   "jp": "あ‥‥ごめん。そんなつもりじゃなかったんだけど。",
-  "en": "",
+  "en": "Ah... Sorry. I didn't mean it like that.",
   "box": "message"
  },
  {
   "id": "ev0242-43",
   "jp": "‥‥まあ、よい。\\nその程度の暴言、受け流す度量は持っておる。",
-  "en": "",
+  "en": "...Very well. I am broad-minded enough to let an insult of that degree pass.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-45",
   "jp": "そりゃどうも‥‥。\\n（外見のことはタブーなんだな‥‥。）",
-  "en": "",
+  "en": "Uh, thanks... (I guess her looks are a taboo subject...)",
   "box": "message"
  },
  {
   "id": "ev0242-48",
   "jp": "‥‥ときに、\\n{given}は、大きな女性が好みなのか？",
-  "en": "",
+  "en": "...Incidentally, {given}, do you prefer tall girls?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-50",
   "jp": "うーん‥‥どちらかと言えばそうかな。\\n大き過ぎるのは、ちょっと引くけど‥‥。",
-  "en": "",
+  "en": "Hmm... If I had to pick, I guess so. Really tall girls kind of intimidate me, though...",
   "box": "message"
  },
  {
   "id": "ev0242-53",
   "jp": "あ‥‥でも、小さくてもべつに‥‥。",
-  "en": "",
+  "en": "Ah... But, I mean, short girls are nice, too...",
   "box": "message"
  },
  {
   "id": "ev0242-54",
   "jp": "その辺でやめておくがよい‥‥。\\nそなたのフォローは傷口を拡げかねん。",
-  "en": "",
+  "en": "You had best stop there... Your efforts to smooth things over may only widen the wound.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-57",
   "jp": "べつに大きさには、こだわらないかなあ‥‥。",
-  "en": "",
+  "en": "I don't really care how tall a girl is...",
   "box": "message"
  },
  {
   "id": "ev0242-58",
   "jp": "そうか！　さすがはわたしの『運命の人』だ。\\nご褒美にベビーキャロットをあげよう{i:ea4f}",
-  "en": "",
+  "en": "I see! That is my 'destined one' for you. As a reward, I shall give you my baby carrots{i:ea4f}",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-60",
   "jp": "好き嫌いは認めません。",
-  "en": "",
+  "en": "No being a picky eater.",
   "box": "message"
  },
  {
   "id": "ev0242-61",
   "jp": "ちっ。",
-  "en": "",
+  "en": "Tch.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-63",
   "jp": "うーん‥‥べつに身長にはこだわりはないけど‥‥。",
-  "en": "",
+  "en": "Hmm... I don't really care how tall a girl is, but...",
   "box": "message"
  },
  {
   "id": "ev0242-64",
   "jp": "けど、なんだ？",
-  "en": "",
+  "en": "But what?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-66",
   "jp": "胸だけは、それなりには欲しいかな、と。",
-  "en": "",
+  "en": "I guess I'd like her to have a little muscle, though.",
   "box": "message"
  },
  {
   "id": "ev0242-67",
   "jp": "む、胸か‥‥。\\nそれなら、あの薬を注入すればなんとかなるか‥‥。",
-  "en": "",
+  "en": "M-Muscle, you say...? In that case, perhaps an injection of that serum would do the trick...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-69",
   "jp": "あーっ、嘘です嘘です、胸にもこだわりありません！\\n（この子なら、不穏なことをやりかねん！）",
-  "en": "",
+  "en": "Aaah, I'm kidding, I'm kidding! I don't care about muscles either! (She might actually do something scary!)",
   "box": "message"
  },
  {
   "id": "ev0242-70",
   "jp": "だが、安心するがよい。あと１０年もすれば、\\nそなたと釣り合いの取れたレディになれるはずだ。",
-  "en": "",
+  "en": "But you may rest easy. In another ten years or so, I should be a lady who makes a fitting match for you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-72",
   "jp": "えっ？　あっ、はあ‥‥。\\n（どうツッコんだらいいんだろうか、この場合。）",
-  "en": "",
+  "en": "Huh? Oh, uh, right... (How am I even supposed to respond to that?)",
   "box": "message"
  },
  {
   "id": "ev0242-74",
   "jp": "ちょっといいかしら、夜月さん。",
-  "en": "",
+  "en": "Got a minute, Yozuki-san?",
   "box": "message",
   "speaker": "西田の声"
  },
  {
   "id": "ev0242-76",
   "jp": "なにか、わたしに用事か？\\n今、食事中なのだが？",
-  "en": "",
+  "en": "Have you some business with me? I am in the middle of a meal.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-79",
   "jp": "折り入ってあなたに頼みたいことがあって\\n来たんだけど、聞いてもらえるかしら？",
-  "en": "",
+  "en": "I came because there's a special favor I'd like to ask you. Think you could hear me out?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0242-83",
   "jp": "（聞く前に一刀両断かよ、すげーな。\\n　‥‥僕にはとてもムリ。）",
-  "en": "",
+  "en": "(Wow, she cut her down before even hearing it. ...I could never pull that off.)",
   "box": "message"
  },
  {
   "id": "ev0242-84",
   "jp": "とても強いパワースポットに連れて行ってあげる、\\nと言っても？",
-  "en": "",
+  "en": "Even if I said I'd take you to a very strong power spot?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0242-86",
   "jp": "パワースポットとな！？　話を聞くぞ！",
-  "en": "",
+  "en": "A power spot, you say!? I shall hear you out!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-88",
   "jp": "じゃあ、食事が終わったら職員室まで来てくれる？",
-  "en": "",
+  "en": "Then could you come by the faculty room when you're done eating?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0242-90",
   "jp": "食事などどうでもよい！　今すぐ行こう！",
-  "en": "",
+  "en": "Who cares about eating! Let us go at once!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-92",
   "jp": "え？　あ、そう？　じゃあ、付いてきて。",
-  "en": "",
+  "en": "Huh? Oh, really? Well then, follow me.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0242-94",
   "jp": "はーい♪",
-  "en": "",
+  "en": "Okaaay♪",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0242-96",
   "jp": "（‥‥なんで、西田先生が\\n　アリアをパワースポットに‥‥？）",
-  "en": "",
+  "en": "(...Why would Nishida-sensei take Aria to a power spot...?)",
   "box": "message"
  },
  {
   "id": "ev0242-98",
   "jp": "（‥‥あっ、ニンジン残してる‥‥。）",
-  "en": "",
+  "en": "(...Ah, she left her carrots...)",
   "box": "message"
  },
  {
   "id": "ev0242-99",
   "jp": "（‥‥とまあ、こんな感じに、\\n　アリアと楽しくランチを食べた昼休みだった。）",
-  "en": "",
+  "en": "(...And that's more or less how I spent lunch break, enjoying a meal with Aria.)",
   "box": "message"
  },
  {
   "id": "ev0242-103",
   "jp": "体力が少し上がった\\n学力がすごく上がった",
-  "en": "",
+  "en": "Stamina rose a little{br}Academics rose a lot",
   "box": "message"
  },
  {
   "id": "ev0242-194",
   "jp": "大きな子がいい",
-  "en": "",
+  "en": "I like tall girls",
   "box": "choice"
  },
  {
   "id": "ev0242-195",
   "jp": "大きさはこだわらない",
-  "en": "",
+  "en": "Height doesn't matter to me",
   "box": "choice"
  },
  {
   "id": "ev0242-196",
   "jp": "胸だけは‥‥",
-  "en": "",
+  "en": "A little muscle, though...",
   "box": "choice"
  }
 ]

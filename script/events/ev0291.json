@@ -2,100 +2,100 @@
  {
   "id": "ev0291-33",
   "jp": "‥‥なんか、嬉しそうに見えるのは気のせい？",
-  "en": "",
+  "en": "...Is it just me, or do you look kind of happy?",
   "box": "message"
  },
  {
   "id": "ev0291-34",
   "jp": "‥‥やっと使命を果たす時が来たんだ。\\nこれ程、嬉しいことはない。",
-  "en": "",
+  "en": "...The time has finally come to fulfill my mission. Nothing could make me happier.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0291-36",
   "jp": "ははっ、すごいね、柴さんは。\\n僕なんか、緊張して手が震えてるってのに。",
-  "en": "",
+  "en": "Haha, you're amazing, Shiba-san. Me, I'm so nervous that my hands are shaking.",
   "box": "message"
  },
  {
   "id": "ev0291-37",
   "jp": "‥‥幼き日より、恐怖心を乗り越える術は\\n叩き込まれてきているからな。",
-  "en": "",
+  "en": "...Since my earliest days, the art of overcoming fear has been drilled into me.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0291-39",
   "jp": "‥‥だが、私だって怖くないわけではない。\\nもし、ひとりだったら逃げ出しているかもしれない。",
-  "en": "",
+  "en": "...But it is not as though I am unafraid. Were I alone, I might well have run away.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0291-41",
   "jp": "はっ！　‥‥い、今のは、ヴァイスに於いて\\n良きパートナーがいるという意味であってだな‥‥。",
-  "en": "",
+  "en": "Hah! ...Th-That is to say, I meant that I have a good partner where Weiss is concerned, and...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0291-43",
   "jp": "そうだね。\\n‥‥僕たちなら、きっとやれるよ。",
-  "en": "",
+  "en": "Yeah. ...I'm sure the two of us can do it.",
   "box": "message"
  },
  {
   "id": "ev0291-44",
   "jp": "あ、ああ‥‥。\\n‥‥では、行こうか。",
-  "en": "",
+  "en": "Y-Yes... ...Then let us go.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0291-50",
   "jp": "私たちに退路はない。\\n悪しき野望、必ず砕いてみせる！",
-  "en": "",
+  "en": "There is no retreat for us. We will crush your wicked ambition without fail!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0291-52",
   "jp": "ほう、クイーンとしてのチカラを失ったお前が\\nパートナーに付くとはな‥‥。",
-  "en": "",
+  "en": "Oh? So you, who lost your power as a Queen, stand as his partner...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0291-54",
   "jp": "まさか、キングの制御を\\nハナから諦めているわけではないだろうな？",
-  "en": "",
+  "en": "Don't tell me you've given up on controlling the King from the very start.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0291-56",
   "jp": "諦めという言葉など、私の辞書から抹消した！",
-  "en": "",
+  "en": "I have struck the words 'give up' from my dictionary!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0291-58",
   "jp": "おい、{kishi}。そういうお前こそ、\\nクイーンを付けていないじゃないか。",
-  "en": "",
+  "en": "Hey, {kishi}. Look who's talking. You don't have a Queen with you, either.",
   "box": "message"
  },
  {
   "id": "ev0291-59",
   "jp": "‥‥って、卒業式をぶち壊したお前に味方する子、\\nいるわきゃないか。",
-  "en": "",
+  "en": "...Well, you wrecked the graduation ceremony. No way any girl would side with you.",
   "box": "message"
  },
  {
   "id": "ev0291-68",
   "jp": "そういうことだ。\\n不戦勝にならなくて残念だったな、{family}。",
-  "en": "",
+  "en": "So you see. A shame for you that it won't be a win by default, {family}.",
   "box": "message",
   "speaker": "岸"
  }

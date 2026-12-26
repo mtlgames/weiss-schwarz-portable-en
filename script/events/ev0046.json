@@ -2,122 +2,122 @@
  {
   "id": "ev0046-19",
   "jp": "（うう‥‥なんだよ、ボルツマンの原理ってのは？\\n　こんなの前の学校じゃ触りもしなかったぞ。）",
-  "en": "",
+  "en": "(Ugh... What the heck is Boltzmann's principle? My old school never even touched on this stuff.)",
   "box": "message"
  },
  {
   "id": "ev0046-23",
   "jp": "難しそうな顔して、教科書とにらめっこしながら\\nなにを悩んでるのかな？　似合わないよ？",
-  "en": "",
+  "en": "What's troubling you so much that you're having a staring contest with your textbook? It doesn't suit you, you know.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0046-25",
   "jp": "次の時間の予習しようと思ったんだけど、\\nチンプンカンプンもいいとこでさ‥‥。",
-  "en": "",
+  "en": "I was trying to study ahead for next period, but it's all complete gibberish to me...",
   "box": "message"
  },
  {
   "id": "ev0046-26",
   "jp": "てゆーか、涼花こそなにか用？",
-  "en": "",
+  "en": "Anyway, did you need something, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0046-27",
   "jp": "友達の用事につきあって来たんだけど、\\n{given}くんが懊悩してるの見えたから。",
-  "en": "",
+  "en": "I came along to help a friend with an errand, but then I saw you in agony, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0046-29",
   "jp": "実はさ‥‥。",
-  "en": "",
+  "en": "Well, you see...",
   "box": "message"
  },
  {
   "id": "ev0046-30",
   "jp": "‥‥だから、こうなるわけ。",
-  "en": "",
+  "en": "...So that's why it turns out like this.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0046-32",
   "jp": "へえ、なるほどね‥‥。\\nありがとう。なんとなくだけど、わかったよ。",
-  "en": "",
+  "en": "Ohh, I see... Thanks. I kind of get it now, more or less.",
   "box": "message"
  },
  {
   "id": "ev0046-33",
   "jp": "一発でだいたい理解しちゃうなんて、\\n{given}くんって、やっぱりすごいよ。",
-  "en": "",
+  "en": "You pretty much understood it all in one go. You really are amazing, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0046-35",
   "jp": "いや、涼花の教え方がうまいんだって。",
-  "en": "",
+  "en": "Nah, you're just good at teaching, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0046-36",
   "jp": "そ、そんなことないよ‥‥。\\n私、物理ってそれほど得意じゃないし‥‥。",
-  "en": "",
+  "en": "N-No, I'm not... I'm not even all that good at physics...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0046-37",
   "jp": "（得意じゃなくてもこのレベル‥‥。\\n　おそるべし、超進学高。）",
-  "en": "",
+  "en": "(She's at this level, and she's not even good at it... Elite prep schools are terrifying.)",
   "box": "message"
  },
  {
   "id": "ev0046-38",
   "jp": "あっ、私、教室戻らなきゃ‥‥。\\nじゃあ、またね！",
-  "en": "",
+  "en": "Oh, I have to get back to my classroom... See you later!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0046-42",
   "jp": "大丈夫！？",
-  "en": "",
+  "en": "Are you okay!?",
   "box": "message"
  },
  {
   "id": "ev0046-43",
   "jp": "たはは‥‥だいじょぶだいじょぶ。\\nじゃっ！",
-  "en": "",
+  "en": "Ahaha... I'm fine, I'm fine. Bye!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0046-45",
   "jp": "（そんなに慌てて帰らなくても‥‥。）",
-  "en": "",
+  "en": "(She didn't have to rush off like that...)",
   "box": "message"
  },
  {
   "id": "ev0046-46",
   "jp": "（でも、涼花のおかげで、ここの授業に\\n　ついていける自信が少しついた気がするな。）",
-  "en": "",
+  "en": "(But thanks to Suzuka, I feel a little more confident that I can keep up with the classes here.)",
   "box": "message"
  },
  {
   "id": "ev0046-47",
   "jp": "（サンキュー、涼花。）",
-  "en": "",
+  "en": "(Thanks, Suzuka.)",
   "box": "message"
  },
  {
   "id": "ev0046-49",
   "jp": "学力が少し上がった\\n魅力が上がった",
-  "en": "",
+  "en": "Academics rose a little{br}Charm rose",
   "box": "message"
  }
 ]

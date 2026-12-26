@@ -2,529 +2,529 @@
  {
   "id": "ev0214-22",
   "jp": "（よし、天珀さんを誘ってみよう。\\n　そうと決まれば蒸し風呂からは緊急離脱だ！）",
-  "en": "",
+  "en": "(All right, I'll try inviting Ameku-san. And now that that's settled, it's an emergency escape from this steam bath!)",
   "box": "message"
  },
  {
   "id": "ev0214-25",
   "jp": "おはよう、天珀さん。\\n今日も朝っぱらから暑いね。",
-  "en": "",
+  "en": "Morning, Ameku-san. Hot again today, and it's still this early.",
   "box": "message"
  },
  {
   "id": "ev0214-27",
   "jp": "夏休み中に、こんな所で会うなんて、\\n珍しいこともあったものですね。",
-  "en": "",
+  "en": "Running into you in a place like this during summer vacation... Will wonders never cease.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-29",
   "jp": "天珀さん、よくここにいるからね。",
-  "en": "",
+  "en": "Well, you're here a lot, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0214-30",
   "jp": "え‥‥私に、なにかご用でも？",
-  "en": "",
+  "en": "Huh...? Did you need something from me?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-32",
   "jp": "あ‥‥いや、用っていうか、\\nこんな暑いし、海にでも一緒にどうかなって。",
-  "en": "",
+  "en": "Oh... No, I wouldn't say need. It's just so hot, I was wondering if you'd like to go to the beach together.",
   "box": "message"
  },
  {
   "id": "ev0214-33",
   "jp": "海‥‥？",
-  "en": "",
+  "en": "The beach...?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-35",
   "jp": "気晴らしにもなると思うんだよね。",
-  "en": "",
+  "en": "I think it'd be a nice change of pace, too.",
   "box": "message"
  },
  {
   "id": "ev0214-36",
   "jp": "私には気晴らしなど不要です。",
-  "en": "",
+  "en": "I have no need for a change of pace.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-38",
   "jp": "カッという日差しの中、海で泳ぐのって、\\n最高に気持ちいいと思うんだけど。",
-  "en": "",
+  "en": "But swimming in the sea under the blazing sun has got to be the best feeling there is.",
   "box": "message"
  },
  {
   "id": "ev0214-39",
   "jp": "あなた、ＵＶをなめていますね？",
-  "en": "",
+  "en": "You're underestimating UV, aren't you?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-41",
   "jp": "ＵＶ？　ああ、紫外線のこと。\\nべつにナメちゃいないけど‥‥。",
-  "en": "",
+  "en": "UV? Oh, you mean ultraviolet rays. I wouldn't say I'm underestimating them...",
   "box": "message"
  },
  {
   "id": "ev0214-42",
   "jp": "ＵＶＡ、ＵＶＢ、ＵＶＣは皮膚を形成するコラーゲン\\n繊維にダメージを与え、その加齢を加速するんです。",
-  "en": "",
+  "en": "UVA, UVB and UVC damage the collagen fibers that make up the skin, and accelerate its aging.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-44",
   "jp": "さらに、ＤＮＡへのダメージ、皮膚がんの可能性等に\\n影響を及ぼす他、目や免疫系へ急性もしくは‥‥",
-  "en": "",
+  "en": "They also damage your DNA and can lead to skin cancer, among other effects. In addition, the eyes and immune system suffer acute or...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-46",
   "jp": "はいはい、ストップストップ！\\n紫外線の有害っぷりは充分伝わったって。",
-  "en": "",
+  "en": "Okay, okay, stop, stop! I fully understand how harmful ultraviolet rays are.",
   "box": "message"
  },
  {
   "id": "ev0214-47",
   "jp": "だったら、学校の室内プールなら問題ないよね？\\nガラスには紫外線カットのコーティングされてるし。",
-  "en": "",
+  "en": "Then the school's indoor pool should be no problem, right? The glass has a coating that blocks UV rays.",
   "box": "message"
  },
  {
   "id": "ev0214-48",
   "jp": "う‥‥。",
-  "en": "",
+  "en": "Ugh...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-50",
   "jp": "まだ、なにか問題があるの？\\n‥‥あ‥‥そっか。",
-  "en": "",
+  "en": "Is there still some problem? ...Oh... I get it.",
   "box": "message"
  },
  {
   "id": "ev0214-51",
   "jp": "な、なんですか‥‥？",
-  "en": "",
+  "en": "Wh-What is it...?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-53",
   "jp": "体型なんて気にすることないって。\\nそれに、プールに入っちゃえば誰にも‥‥",
-  "en": "",
+  "en": "You don't have to worry about your figure. Besides, once you're in the pool, nobody can...",
   "box": "message"
  },
  {
   "id": "ev0214-54",
   "jp": "ち、違うわよ！　失礼なこと言わないでくださる！\\nぬ、脱いだって、すごいんだから、私は！",
-  "en": "",
+  "en": "Th-That's not it! Kindly refrain from being so rude! I-I'll have you know I'm quite amazing undressed!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-56",
   "jp": "‥‥なら、なんで行きたがらないんだよ？\\n（‥‥すごいって、なにがだよ？）",
-  "en": "",
+  "en": "...Then why don't you want to go? (...Amazing how, exactly?)",
   "box": "message"
  },
  {
   "id": "ev0214-57",
   "jp": "べつに行きたくないなんて言ってないわよ！\\nいいわ、行きましょう！",
-  "en": "",
+  "en": "I never said I didn't want to go! Fine, let's go!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-59",
   "jp": "よし、決まり！\\nじゃあ１５分後、プールに集合ってことで。",
-  "en": "",
+  "en": "Great, it's settled! Let's meet at the pool in 15 minutes, then.",
   "box": "message"
  },
  {
   "id": "ev0214-60",
   "jp": "‥‥あのさ、天珀さん‥‥。",
-  "en": "",
+  "en": "...Um, Ameku-san...",
   "box": "message"
  },
  {
   "id": "ev0214-61",
   "jp": "なによ？",
-  "en": "",
+  "en": "What is it?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-63",
   "jp": "プールに入ろうよ。せっかくここまで来たんだし。",
-  "en": "",
+  "en": "Let's get in the pool. We came all this way, after all.",
   "box": "message"
  },
  {
   "id": "ev0214-64",
   "jp": "私はプールサイドが好きなのよ。\\n泳ぎたいなら、どうぞご自由に。",
-  "en": "",
+  "en": "I happen to like the poolside. If you want to swim, please feel free.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-66",
   "jp": "（‥‥怪しい。\\n　これは、もしかして‥‥。）",
-  "en": "",
+  "en": "(...Suspicious. Could this mean...?)",
   "box": "message"
  },
  {
   "id": "ev0214-67",
   "jp": "天珀さん‥‥ひょっとしてカナヅチ？",
-  "en": "",
+  "en": "Ameku-san... do you sink like a stone, by any chance?",
   "box": "message"
  },
  {
   "id": "ev0214-68",
   "jp": "そ、そんなことはないわよ！",
-  "en": "",
+  "en": "Th-That is not true!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-70",
   "jp": "僕でよかったら、泳ぎ方、教えよっか？",
-  "en": "",
+  "en": "If you're okay with me, want me to teach you how to swim?",
   "box": "message"
  },
  {
   "id": "ev0214-71",
   "jp": "泳ぎ方くらい、知ってます！",
-  "en": "",
+  "en": "I know perfectly well how to swim!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-73",
   "jp": "天珀さん‥‥ムリしなくってもいいんだよ。\\n誘っちゃって悪かったね。",
-  "en": "",
+  "en": "Ameku-san... You don't have to force yourself, you know. Sorry for dragging you out here.",
   "box": "message"
  },
  {
   "id": "ev0214-74",
   "jp": "えっ？　あなた、なに言ってるのよ？",
-  "en": "",
+  "en": "Huh? What are you talking about?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-76",
   "jp": "いや、だから、その‥‥アレなんだろ？",
-  "en": "",
+  "en": "No, I mean, you know... It's that, isn't it?",
   "box": "message"
  },
  {
   "id": "ev0214-77",
   "jp": "アレ？　‥‥‥‥！？",
-  "en": "",
+  "en": "That? .........!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-79",
   "jp": "なに勘違いしてるのよ、おバカ！\\nちゃんと入れます！！",
-  "en": "",
+  "en": "What on earth are you imagining, you idiot! I can go in the water just fine!!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-81",
   "jp": "だったら、一緒に泳ごうよ。",
-  "en": "",
+  "en": "Then come swim with me.",
   "box": "message"
  },
  {
   "id": "ev0214-84",
   "jp": "しょうがない。こうなったら最後の手段、\\n強引にプールん中に連れてくしかないか‥‥。",
-  "en": "",
+  "en": "No choice, then. It's time for the last resort. I'll just have to drag you into the pool by force...",
   "box": "message"
  },
  {
   "id": "ev0214-85",
   "jp": "なっ‥‥！？　やめなさい！\\nそんなことしたら、タダじゃ済まないわよ！",
-  "en": "",
+  "en": "What...!? Stop that! Do that, and you will not get away with it!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-87",
   "jp": "だったらワケを教えてよ、１０秒以内に。\\n１０、９、８、７、６、５‥‥",
-  "en": "",
+  "en": "Then tell me the reason. You've got 10 seconds. 10, 9, 8, 7, 6, 5...",
   "box": "message"
  },
  {
   "id": "ev0214-88",
   "jp": "こ、怖いのよ、水が！",
-  "en": "",
+  "en": "I-I'm scared, okay!? Of the water!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-91",
   "jp": "水泳の理論はすべて理解しているから、\\n理屈の上では泳げるはず‥‥。でも‥‥。",
-  "en": "",
+  "en": "I understand all the theory behind swimming, so logically, I ought to be able to swim... But...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-93",
   "jp": "水に入れなきゃ泳げないのと一緒だよ。\\n体育の時間はどうしてるの？",
-  "en": "",
+  "en": "If you can't get in the water, that's the same as not being able to swim. What do you do during P.E.?",
   "box": "message"
  },
  {
   "id": "ev0214-94",
   "jp": "体調不良を理由に休んでいたのよ、\\n初等部の頃からずっと‥‥。",
-  "en": "",
+  "en": "I've been sitting it out, claiming to feel unwell. Ever since the elementary school division...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-96",
   "jp": "‥‥よくそこまで騙し通せたもんだ。\\nある意味スゲーよ。",
-  "en": "",
+  "en": "...I can't believe you've kept everyone fooled for that long. In a way, that's amazing.",
   "box": "message"
  },
  {
   "id": "ev0214-97",
   "jp": "‥‥でも、聞いちまった以上、\\n看過するなんてできないな。",
-  "en": "",
+  "en": "...But now that I've heard about it, I can't just let it slide.",
   "box": "message"
  },
  {
   "id": "ev0214-98",
   "jp": "なにをする気ですかっ！？",
-  "en": "",
+  "en": "What do you intend to do!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-100",
   "jp": "天珀さんに水の楽しさを知ってもらう。\\n奇跡的にも、今ならプールは貸切状態だしさ。",
-  "en": "",
+  "en": "I'm going to show you how fun the water is, Ameku-san. By some miracle, we've got the whole pool to ourselves right now.",
   "box": "message"
  },
  {
   "id": "ev0214-103",
   "jp": "‥‥わかった。この弱点、克服する気で頑張るから。",
-  "en": "",
+  "en": "...All right. I'll do my best, and I'll do it with the intention of conquering this weakness.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-105",
   "jp": "そんなに真面目に考えないでよ。\\n楽しさ、伝えにくいじゃん‥‥。",
-  "en": "",
+  "en": "Don't take it so seriously. That makes it hard to show you the fun part...",
   "box": "message"
  },
  {
   "id": "ev0214-106",
   "jp": "そ、そうかもしれないわね‥‥。",
-  "en": "",
+  "en": "Y-You may have a point...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-108",
   "jp": "キャーーッ、やっぱりダメ！　怖い怖い！\\nもう上がる～～っ！！",
-  "en": "",
+  "en": "Eeeek, I can't do it after all! I'm scared, I'm scared! I'm getting ouuut!!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-110",
   "jp": "ちょ、ちょっと天珀さん、落ち着いて！\\nそんなにキツくしがみ付かなくても大丈夫だからさ！",
-  "en": "",
+  "en": "H-Hey, Ameku-san, calm down! You don't have to cling to me that tightly, you'll be fine!",
   "box": "message"
  },
  {
   "id": "ev0214-111",
   "jp": "いやぁ～～っ、死ぬ死ぬ、助けて～～っ！！",
-  "en": "",
+  "en": "Nooooo, I'm dying, I'm dying! Help meeee!!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-113",
   "jp": "そんなに暴れないでったら！\\nとりあえず、その足を止めて！",
-  "en": "",
+  "en": "I said stop thrashing around! For starters, quit kicking your legs!",
   "box": "message"
  },
  {
   "id": "ev0214-114",
   "jp": "止めたら沈むじゃない！！\\nこのプールの水深、２ｍ５ｃｍもあるのよ！？",
-  "en": "",
+  "en": "If I stop, I'll sink!! Are you aware that this pool is 2 meters and 5 centimeters deep!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-116",
   "jp": "意外と冷静じゃん‥‥。\\nだったら、人の身体が水に浮く理論もわかるよね？",
-  "en": "",
+  "en": "You're surprisingly calm... In that case, you know the theory of why the human body floats, right?",
   "box": "message"
  },
  {
   "id": "ev0214-117",
   "jp": "比重が水より小さければ浮くのよ！\\n息を吸った状態なら水より比重が小さくなるわ！",
-  "en": "",
+  "en": "A thing floats if its specific gravity is lower than water's! And with air in my lungs, mine is lower than water's!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-119",
   "jp": "なら、実践してみなよ。\\n僕の身体につかまったままでいいからさ。",
-  "en": "",
+  "en": "Then try putting that into practice. You can keep holding on to me while you do it.",
   "box": "message"
  },
  {
   "id": "ev0214-120",
   "jp": "わ、わかった‥‥やってみる！",
-  "en": "",
+  "en": "A-All right... I'll try!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-122",
   "jp": "（冷静さを取り戻した天珀さんは、\\n　みるみる泳げるようになっていった。）",
-  "en": "",
+  "en": "(Once Ameku-san got her composure back, she learned to swim in no time at all.)",
   "box": "message"
  },
  {
   "id": "ev0214-123",
   "jp": "（頭に理論が入ってるだけでこうなら、\\n　通信教育で黒帯もメダルも獲れるかもしれない。）",
-  "en": "",
+  "en": "(If just knowing the theory gets you this far, you could probably earn a black belt or a medal by correspondence course.)",
   "box": "message"
  },
  {
   "id": "ev0214-124",
   "jp": "すごいね、天珀さん。\\nたった１日であれだけ泳げるようになれるなんて。",
-  "en": "",
+  "en": "That's amazing, Ameku-san. I can't believe you learned to swim that well in just one day.",
   "box": "message"
  },
  {
   "id": "ev0214-125",
   "jp": "だから、理屈の上では泳げるって言ったでしょう？\\n弱点さえなんとかなれば‥‥。",
-  "en": "",
+  "en": "I told you that logically, I could swim, didn't I? As long as I could do something about my weakness...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-127",
   "jp": "で、どうだった？　少しは楽しめた？",
-  "en": "",
+  "en": "So, how was it? Did you have a little fun?",
   "box": "message"
  },
  {
   "id": "ev0214-128",
   "jp": "ま、まあ、それなりには。",
-  "en": "",
+  "en": "W-Well, a fair amount, I suppose.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-130",
   "jp": "なら、よかった。\\nそーゆーのって理屈じゃないからね。",
-  "en": "",
+  "en": "Then I'm glad. That kind of thing isn't about logic, you know.",
   "box": "message"
  },
  {
   "id": "ev0214-131",
   "jp": "‥‥{family}君も変な人ですね。\\n私なんかに、あんなに一生懸命になるなんて。",
-  "en": "",
+  "en": "...You're a strange person too, {family}-kun. Going to such lengths for someone like me.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-133",
   "jp": "そういや、そうだね。なんでだろ？\\n‥‥ははっ、僕にもわかんないや。",
-  "en": "",
+  "en": "Now that you mention it, yeah. I wonder why? ...Haha, I don't know, either.",
   "box": "message"
  },
  {
   "id": "ev0214-134",
   "jp": "はあ‥‥。\\nまったく、あなたの存在自体が理屈外です。",
-  "en": "",
+  "en": "Sigh... Honestly, your very existence defies logic.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-137",
   "jp": "なんでもありません。",
-  "en": "",
+  "en": "It's nothing.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-139",
   "jp": "それより！　今日あった諸々のことは要箝口令！\\n‥‥いいわね？",
-  "en": "",
+  "en": "More importantly! Regarding everything that happened today, observe a gag order! ...Understood?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0214-141",
   "jp": "へいへい。",
-  "en": "",
+  "en": "Yes, ma'am.",
   "box": "message"
  },
  {
   "id": "ev0214-142",
   "jp": "（こうして夏の日の１日は終わっていった。）",
-  "en": "",
+  "en": "(And so that summer day came to an end.)",
   "box": "message"
  },
  {
   "id": "ev0214-143",
   "jp": "（あんな大声出して必死な天珀さん、初めて見た。\\n　普段とは違った、女の子っぽい一面だったなあ。）",
-  "en": "",
+  "en": "(I'd never seen Ameku-san so desperate, yelling her head off like that. It was a girlish side I don't usually get to see.)",
   "box": "message"
  },
  {
   "id": "ev0214-144",
   "jp": "（おっと、箝口令、箝口令っと。）",
-  "en": "",
+  "en": "(Oops. Gag order, gag order.)",
   "box": "message"
  },
  {
   "id": "ev0214-145",
   "jp": "（‥‥余談だが、この日から数日、\\n　天珀さんにしがみ付かれた場所がアザになった。）",
-  "en": "",
+  "en": "(...As a side note, the spots where Ameku-san clung to me were black and blue for several days afterward.)",
   "box": "message"
  },
  {
   "id": "ev0214-253",
   "jp": "カナヅチなのでは？",
-  "en": "",
+  "en": "Do you sink like a stone?",
   "box": "choice"
  },
  {
   "id": "ev0214-254",
   "jp": "泳ぎ方、知らないんじゃ？",
-  "en": "",
+  "en": "Maybe you don't know how to swim?",
   "box": "choice"
  },
  {
   "id": "ev0214-255",
   "jp": "‥‥入れない日とか？",
-  "en": "",
+  "en": "...Is it one of those days?",
   "box": "choice"
  }
 ]

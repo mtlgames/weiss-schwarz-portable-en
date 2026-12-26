@@ -2,240 +2,240 @@
  {
   "id": "ev0014-22",
   "jp": "あー、ホームルームを始める前に、今日から\\nこのクラスの一員となる子を紹介するわよ。",
-  "en": "",
+  "en": "Okaaay, before we start homeroom, I'm going to introduce the newest member of this class.",
   "box": "message",
   "speaker": "担任教師"
  },
  {
   "id": "ev0014-25",
   "jp": "{family}君、入ってきて。",
-  "en": "",
+  "en": "{family}-kun, come on in.",
   "box": "message",
   "speaker": "担任教師"
  },
  {
   "id": "ev0014-30",
   "jp": "それじゃあ、自己紹介よろしくね。",
-  "en": "",
+  "en": "Now then, introduce yourself, hon.",
   "box": "message",
   "speaker": "担任教師"
  },
  {
   "id": "ev0014-32",
   "jp": "はい。",
-  "en": "",
+  "en": "Yes, ma'am.",
   "box": "message"
  },
  {
   "id": "ev0014-33",
   "jp": "今日転校してきました、\\n{family}{given}といいます。",
-  "en": "",
+  "en": "I'm {given} {family}, and I'm transferring in as of today.",
   "box": "message"
  },
  {
   "id": "ev0014-34",
   "jp": "ヴァイスシュヴァルツは初心者ですが、\\n頑張りますのでよろしくお願いします！",
-  "en": "",
+  "en": "I'm a beginner at Weiss Schwarz, but I'll do my best. Nice to meet you all!",
   "box": "message"
  },
  {
   "id": "ev0014-36",
   "jp": "こちらこそ、よろしく！\\n（パチパチパチパチ）",
-  "en": "",
+  "en": "Nice to meet you, too! (Clap clap clap clap)",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0014-38",
   "jp": "ようこそ、白黒学園へ！\\n（パチパチパチパチ）",
-  "en": "",
+  "en": "Welcome to Shirokuro Academy! (Clap clap clap clap)",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0014-39",
   "jp": "（よかった。雰囲気よさそうなクラスで。\\n　ちょっとほっとした‥‥かな。）",
-  "en": "",
+  "en": "(Whew. The class seems friendly enough. I guess I can relax... a little.)",
   "box": "message"
  },
  {
   "id": "ev0014-40",
   "jp": "えっ、それだけェ？　ちょっと淡泊すぎない？\\n他になんかアピールするもんとかないわけ？",
-  "en": "",
+  "en": "Huh, that's iiit? Isn't that a bit bland? Don't you have anything else to wow us with?",
   "box": "message",
   "speaker": "担任教師"
  },
  {
   "id": "ev0014-42",
   "jp": "アピール‥‥ですか？",
-  "en": "",
+  "en": "To wow you with...?",
   "box": "message"
  },
  {
   "id": "ev0014-43",
   "jp": "この学園には全国各地から\\n異能を持つ子ばかりが集められてるのよねェ。",
-  "en": "",
+  "en": "This academy only takes kids with Gifts, you seeee. We gather them from all over the country.",
   "box": "message",
   "speaker": "担任教師"
  },
  {
   "id": "ev0014-45",
   "jp": "人の心が読めるとかぁ、\\n一撃でゴリラを倒せるーとか、そんなのない？",
-  "en": "",
+  "en": "Like, you can read miiinds, or you can take down a gorilla in one hiiit. Nothing like that?",
   "box": "message",
   "speaker": "担任教師"
  },
  {
   "id": "ev0014-47",
   "jp": "あ‥‥いえ、特にそういう面白設定は‥‥。",
-  "en": "",
+  "en": "Uh... no, I don't come with any fun character quirks like that...",
   "box": "message"
  },
  {
   "id": "ev0014-48",
   "jp": "そうなの？　んー、まあ、いいわ。",
-  "en": "",
+  "en": "No? Hmm, well, fine.",
   "box": "message",
   "speaker": "担任教師"
  },
  {
   "id": "ev0014-51",
   "jp": "ああ、私はこの２年２組の担任をしてる西田韋子。\\nよろしくね。",
-  "en": "",
+  "en": "Oh, and I'm Iko Nishida, the homeroom teacher here in Class 2-2. Nice to have you.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0014-53",
   "jp": "よろしくお願いします。",
-  "en": "",
+  "en": "Nice to meet you, ma'am.",
   "box": "message"
  },
  {
   "id": "ev0014-54",
   "jp": "それから、このクラスの委員長を紹介しておくわ。\\n天珀さん、自己紹介して。",
-  "en": "",
+  "en": "Next, let me introduce our class rep. Ameku-san, tell him who you are.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0014-59",
   "jp": "クラス委員をしている天珀翠子です。\\n何かわからない事があったら私に聞いてください。",
-  "en": "",
+  "en": "I am Suiko Ameku, the class rep. If there is anything you don't understand, please ask me.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0014-61",
   "jp": "うん、ありがとう。そうさせてもらうよ。",
-  "en": "",
+  "en": "Okay, thanks. I'll take you up on that.",
   "box": "message"
  },
  {
   "id": "ev0014-64",
   "jp": "あの‥‥どうかした？",
-  "en": "",
+  "en": "Um... is something wrong?",
   "box": "message"
  },
  {
   "id": "ev0014-65",
   "jp": "いえ、べつに。‥‥ただ、初対面なのに、\\nずいぶん砕けた物言いをするなと思っただけです。",
-  "en": "",
+  "en": "No, not at all. ...I was merely thinking that you speak very casually to someone you have only just met.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0014-67",
   "jp": "え‥‥あ、いや、ごめん。",
-  "en": "",
+  "en": "Huh...? Oh, uh, sorry.",
   "box": "message"
  },
  {
   "id": "ev0014-68",
   "jp": "なんで謝るんですか？\\n謝罪を受ける謂われなどないんですが。",
-  "en": "",
+  "en": "Why are you apologizing? I see no reason why you should owe me an apology.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0014-70",
   "jp": "謂われって‥‥。\\n（とてもわからないこと聞ける相手じゃないぞ。）",
-  "en": "",
+  "en": "No reason, she says... (There's no way I can ask her about stuff I don't understand!)",
   "box": "message"
  },
  {
   "id": "ev0014-71",
   "jp": "はいはい、そこまで。",
-  "en": "",
+  "en": "All right, all right, that's enough, you two.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0014-73",
   "jp": "{family}君の席だけど、一番後ろの\\n柴さんの隣が空いてるから、そこに座って。",
-  "en": "",
+  "en": "Now, {family}-kun, your seat. The one next to Shiba-san, all the way in the back, is free, so sit there.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0014-76",
   "jp": "先生、その指示には従いかねます。",
-  "en": "",
+  "en": "Sensei, I cannot comply with that instruction.",
   "box": "message",
   "speaker": "柴"
  },
  {
   "id": "ev0014-78",
   "jp": "なっ‥‥！？\\n（転校初日にして、いきなり拒絶！？）",
-  "en": "",
+  "en": "Wha...!? (It's my very first day here, and I'm already being rejected!?)",
   "box": "message"
  },
  {
   "id": "ev0014-79",
   "jp": "ん～、でも、そこしか空いてないのよねェ。",
-  "en": "",
+  "en": "Hmmm, but that's the only seat we've got leeeft.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0014-81",
   "jp": "だったら誰か女子にしてもらえませんか？\\n隣の席が男子など‥‥。",
-  "en": "",
+  "en": "In that case, could you not have one of the girls sit here? To have a boy in the next seat is...",
   "box": "message",
   "speaker": "柴"
  },
  {
   "id": "ev0014-83",
   "jp": "あなただけ特別扱いするわけにはいかないっしょ。\\n高校生にもなってワガママ言わないの。",
-  "en": "",
+  "en": "I can't go giving you special treatment, now can I? You're in high school, hon. Don't be selfish.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0014-85",
   "jp": "いや、しかし‥‥！",
-  "en": "",
+  "en": "No, but...!",
   "box": "message",
   "speaker": "柴"
  },
  {
   "id": "ev0014-87",
   "jp": "はいはい、何度も聞いたわ。『選ばれた巫女ゆえ、\\n男子と接触すると穢れ、チカラが落ちる』、でしょ？",
-  "en": "",
+  "en": "Yes, yes, I've heard it many times. 'As a chosen shrine maiden, contact with a boy would defile me and weaken my power.' Right?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0014-89",
   "jp": "わかっているなら、なぜ‥‥？",
-  "en": "",
+  "en": "If you understand that, then why...?",
   "box": "message",
   "speaker": "柴"
  },
  {
   "id": "ev0014-91",
   "jp": "もう充分あなたの意向は聞いてきたっしょ？\\nそろそろ大人になってくれないかしら。",
-  "en": "",
+  "en": "I've gone along with your wishes long enough, haven't I? How about you start acting like a grown-up?",
   "box": "message",
   "speaker": "西田"
  },
@@ -250,84 +250,84 @@
  {
   "id": "ev0014-95",
   "jp": "あのさ‥‥触れなければいいんだよね？",
-  "en": "",
+  "en": "Um... it's fine as long as I don't touch you, right?",
   "box": "message"
  },
  {
   "id": "ev0014-98",
   "jp": "事情はよくわかんないけど、\\nとにかく君に触れなければいいんだよね？",
-  "en": "",
+  "en": "I don't really get what's going on, but I just have to not touch you, right?",
   "box": "message"
  },
  {
   "id": "ev0014-99",
   "jp": "あ‥‥え、と‥‥。",
-  "en": "",
+  "en": "Ah... w-well...",
   "box": "message",
   "speaker": "柴"
  },
  {
   "id": "ev0014-101",
   "jp": "大丈夫、柴さんには絶対に触れないから。",
-  "en": "",
+  "en": "Don't worry. I promise I'll never touch you, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0014-103",
   "jp": "こう言ってる以上、座らせない理由はないわよね、\\n柴美波さん？",
-  "en": "",
+  "en": "If he's willing to go that far, you have no reason not to let him sit there. Do you, Minami Shiba-san?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0014-107",
   "jp": "‥‥わかりました。",
-  "en": "",
+  "en": "...Understood.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0014-109",
   "jp": "じゃあ、席について、{family}君。",
-  "en": "",
+  "en": "Okay, take your seat, {family}-kun.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0014-111",
   "jp": "よろしくね、柴さん。",
-  "en": "",
+  "en": "Nice to meet you, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0014-112",
   "jp": "‥‥あ、ああ。",
-  "en": "",
+  "en": "...Y-yes. Likewise.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0014-114",
   "jp": "（さっきは驚いたけど、べつに悪気があったって\\n　わけじゃなさそうだな‥‥。）",
-  "en": "",
+  "en": "(She caught me off guard back there, but it doesn't seem like she meant any harm by it...)",
   "box": "message"
  },
  {
   "id": "ev0014-115",
   "jp": "（涼花とは違うクラスだけど、\\n　まあ楽しくやっていけそう‥‥かな。）",
-  "en": "",
+  "en": "(I'm not in the same class as Suzuka, but it looks like I'll have a good time here... I think.)",
   "box": "message"
  },
  {
   "id": "ev0014-117",
   "jp": "天珀　翠子　をカードファイトの\\nパートナーに選択できるようになった。",
-  "en": "",
+  "en": "You can now choose Suiko Ameku as your Card Fight partner.",
   "box": "message"
  },
  {
   "id": "ev0014-118",
   "jp": "柴　美波　をカードファイトの\\nパートナーに選択できるようになった。",
-  "en": "",
+  "en": "You can now choose Minami Shiba as your Card Fight partner.",
   "box": "message"
  }
 ]

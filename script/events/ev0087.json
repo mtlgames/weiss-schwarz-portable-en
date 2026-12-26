@@ -2,279 +2,279 @@
  {
   "id": "ev0087-22",
   "jp": "（学校のプールって言っても、さすが夏休み。\\n　自由に泳げて、なかなかいい感じかも。）",
-  "en": "",
+  "en": "(It's only the school pool, but hey, it's summer break. I can swim all I want. This is actually pretty nice.)",
   "box": "message"
  },
  {
   "id": "ev0087-26",
   "jp": "美波ちゃん、私の泳ぎ、どうだった？",
-  "en": "",
+  "en": "Minami-chan, how was my swimming?",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0087-28",
   "jp": "うん。悪くはないと思うが、\\nもう少し膝は真っ直ぐに伸ばした方がいい。",
-  "en": "",
+  "en": "Mm. It was not bad, but you should keep your knees a little straighter.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0087-30",
   "jp": "そうすれば、水しぶきの上がりが抑えられ、\\n効率的に前へ速く進めるはずだ。",
-  "en": "",
+  "en": "That will keep the splashing down, and you should move forward faster and more efficiently.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0087-33",
   "jp": "今度は私の泳ぎを指南してよ、美波ちゃん。",
-  "en": "",
+  "en": "Coach me on my swimming next, Minami-chan!",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0087-34",
   "jp": "ああ、わかった。",
-  "en": "",
+  "en": "Yes, very well.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0087-36",
   "jp": "（ははっ、すごい人気だな、柴さん。）",
-  "en": "",
+  "en": "(Haha, Shiba-san sure is popular.)",
   "box": "message"
  },
  {
   "id": "ev0087-38",
   "jp": "おい、{p2}。",
-  "en": "",
+  "en": "Hey, {p2}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0087-40",
   "jp": "ああ、なんだい、{kishi}？",
-  "en": "",
+  "en": "Yeah, what is it, {kishi}?",
   "box": "message"
  },
  {
   "id": "ev0087-41",
   "jp": "さてさて、今、誰を見てたのかな？",
-  "en": "",
+  "en": "Well, well. And who were you looking at just now?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0087-43",
   "jp": "べ、べつに誰も見てないって‥‥。",
-  "en": "",
+  "en": "I-I wasn't looking at anybody...",
   "box": "message"
  },
  {
   "id": "ev0087-44",
   "jp": "ほほう、トボけなすったか。",
-  "en": "",
+  "en": "Oho, playing dumb, are we?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0087-46",
   "jp": "トボけてねえよ‥‥。",
-  "en": "",
+  "en": "I'm not playing dumb...",
   "box": "message"
  },
  {
   "id": "ev0087-47",
   "jp": "それじゃ、俺の目を見て言ってみな。",
-  "en": "",
+  "en": "Then look me in the eye and say that.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0087-49",
   "jp": "べ、べつに誰だっていいだろ？",
-  "en": "",
+  "en": "Wh-What does it matter who it was?",
   "box": "message"
  },
  {
   "id": "ev0087-50",
   "jp": "‥‥ってことは、\\nやっぱ、あん中に意中の子がいるってワケか。",
-  "en": "",
+  "en": "...Which means the girl you've got your eye on really is over there, huh?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0087-52",
   "jp": "なっ‥‥！？　なに勝手に決めつけてんだよ！？",
-  "en": "",
+  "en": "Wha...!? Don't just go deciding that on your own!",
   "box": "message"
  },
  {
   "id": "ev0087-53",
   "jp": "怒るな怒るな。素直に教えたら、\\n仲を取り持ってやらんこともないぜ？",
-  "en": "",
+  "en": "Easy, easy. Be honest with me, and I might just play matchmaker for you, you know?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0087-55",
   "jp": "だ、だからあーー！",
-  "en": "",
+  "en": "I-I keep telling yoooou!",
   "box": "message"
  },
  {
   "id": "ev0087-56",
   "jp": "視線の方から察するに‥‥柴美波ってところか？",
-  "en": "",
+  "en": "Judging by where you were looking... it's Minami Shiba, isn't it?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0087-59",
   "jp": "おっ、どうやら図星か！？",
-  "en": "",
+  "en": "Ooh, looks like I hit the bull's-eye!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0087-61",
   "jp": "なにって‥‥柴さんのコーチっぷりだよ。\\nすごく面倒見がいいよね、彼女って。",
-  "en": "",
+  "en": "What was I looking at...? Shiba-san's coaching. She's really good at looking after people, isn't she?",
   "box": "message"
  },
  {
   "id": "ev0087-62",
   "jp": "ほほう、{p2}は彼女にご執心か‥‥。",
-  "en": "",
+  "en": "Oho, so {p2} is smitten with her...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0087-64",
   "jp": "な、なんだよ、ご執心って！？\\nそんなんじゃないって！",
-  "en": "",
+  "en": "Wh-What do you mean, smitten!? It's not like that!",
   "box": "message"
  },
  {
   "id": "ev0087-65",
   "jp": "照れんな照れんな。俺と{p2}、\\nふたりだけのヒミツにしといてやっから。",
-  "en": "",
+  "en": "Don't be shy, don't be shy. I'll keep it a secret, just between you and me, {p2}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0087-67",
   "jp": "うぐ‥‥。",
-  "en": "",
+  "en": "Urgh...",
   "box": "message"
  },
  {
   "id": "ev0087-69",
   "jp": "見て見て、男子の方。\\n岸君と{family}君、あんなにくっついてる！",
-  "en": "",
+  "en": "Look, look, over on the boys' side! Kishi-kun and {family}-kun are practically glued together!",
   "box": "message",
   "speaker": "女子生徒Ｃ"
  },
  {
   "id": "ev0087-71",
   "jp": "うっそ！？　まさか、あのふたりって、\\nそーゆーカンケイだったの！？",
-  "en": "",
+  "en": "No way!? Don't tell me those two have THAT kind of relationship!?",
   "box": "message",
   "speaker": "女子生徒Ｄ"
  },
  {
   "id": "ev0087-73",
   "jp": "キャーーッ{i:ea4f}",
-  "en": "",
+  "en": "Kyaaah{i:ea4f}",
   "box": "message",
   "speaker": "女子生徒たち"
  },
  {
   "id": "ev0087-74",
   "jp": "なんだか女子の方が騒がしいけど、\\nどうしたんだろ？",
-  "en": "",
+  "en": "The girls are getting kinda noisy over there. Wonder what's up?",
   "box": "message"
  },
  {
   "id": "ev0087-75",
   "jp": "さあな？\\n‥‥それより、さっきの続きなんだが‥‥。",
-  "en": "",
+  "en": "Who knows? ...More importantly, about what we were saying...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0087-77",
   "jp": "もう、カンベンしてくれよ！",
-  "en": "",
+  "en": "Come on, give me a break already!",
   "box": "message"
  },
  {
   "id": "ev0087-78",
   "jp": "どうやら{family}君が受けみたい！",
-  "en": "",
+  "en": "Looks like {family}-kun's the one getting asked out!",
   "box": "message",
   "speaker": "女子生徒Ｃ"
  },
  {
   "id": "ev0087-79",
   "jp": "（なんか今‥‥\\n　背中に寒いモノが走ったような‥‥。）",
-  "en": "",
+  "en": "(Why did I just... feel a chill run down my spine...?)",
   "box": "message"
  },
  {
   "id": "ev0087-84",
   "jp": "（なんで柴さん、赤くなってんだ‥‥？\\n　また変な妄想、膨らましてなきゃいいけど‥‥。）",
-  "en": "",
+  "en": "(Why is Shiba-san blushing...? I just hope she's not letting some weird fantasy run wild again...)",
   "box": "message"
  },
  {
   "id": "ev0087-85",
   "jp": "（翌日、偶然会った赤い顔の柴さんから\\n　事の顛末を聞き、僕の顔は青ざめた。）",
-  "en": "",
+  "en": "(The next day, I ran into a red-faced Shiba-san. She told me the whole story, and my face went pale blue.)",
   "box": "message"
  },
  {
   "id": "ev0087-86",
   "jp": "（更に、予想の遥か斜め上を行く妄想を聞かされ、\\n　心まで群青色に染められる。）",
-  "en": "",
+  "en": "(Then I had to hear her fantasies, which went way beyond my wildest expectations, and even my heart was dyed navy blue.)",
   "box": "message"
  },
  {
   "id": "ev0087-87",
   "jp": "（必死に誤解は解いたものの、なぜか戦国武将の話を\\n　聞かされ、自身の寛容さをアピールされた‥‥。）",
-  "en": "",
+  "en": "(I desperately cleared things up, but for some reason she told me about Warring States warlords, to show how tolerant she was...)",
   "box": "message"
  },
  {
   "id": "ev0087-90",
   "jp": "（なんで柴さん、赤くなってんだ‥‥？）",
-  "en": "",
+  "en": "(Why is Shiba-san blushing...?)",
   "box": "message"
  },
  {
   "id": "ev0087-91",
   "jp": "（更に、彼女の妄想で付け加わった尾ヒレによって、\\n　心まで群青色に染められる。）",
-  "en": "",
+  "en": "(Then came all the embellishments her imagination had tacked on, and even my heart was dyed navy blue.)",
   "box": "message"
  },
  {
   "id": "ev0087-178",
   "jp": "べつに誰も‥‥",
-  "en": "",
+  "en": "I wasn't looking...",
   "box": "choice"
  },
  {
   "id": "ev0087-179",
   "jp": "誰だっていいだろ",
-  "en": "",
+  "en": "What does it matter who?",
   "box": "choice"
  },
  {
   "id": "ev0087-180",
   "jp": "柴さんのコーチっぷり",
-  "en": "",
+  "en": "Shiba-san's coaching",
   "box": "choice"
  }
 ]

@@ -2,286 +2,286 @@
  {
   "id": "ev0218-24",
   "jp": "メリークリスマース{i:ea4f}　いちゃいちゃ‥‥",
-  "en": "",
+  "en": "Merry Christmaaas{i:ea4f} Flirt, flirt...",
   "box": "message",
   "speaker": "男子生徒"
  },
  {
   "id": "ev0218-26",
   "jp": "はい、プレゼントだよ{i:ea4f}　いちゃいちゃ‥‥",
-  "en": "",
+  "en": "Here, it's a present{i:ea4f} Flirt, flirt...",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0218-27",
   "jp": "（‥‥つーか、楽しそうな人たちの毒気に当てられて\\n　早くも、おなかいっぱいって感じなんだけど。）",
-  "en": "",
+  "en": "(...Man, all this lovey-dovey stuff is making me sick. I feel like I've had my fill already.)",
   "box": "message"
  },
  {
   "id": "ev0218-29",
   "jp": "なに、ショボくれてるんだ、{p2}？",
-  "en": "",
+  "en": "What are you moping around for, {p2}?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0218-32",
   "jp": "ああ、{kishi}か。\\n‥‥べつに、なんでもねーよ。",
-  "en": "",
+  "en": "Oh, {kishi}. ...It's nothing, really.",
   "box": "message"
  },
  {
   "id": "ev0218-34",
   "jp": "ウソつけ。どーせ、\\n空しさでおなかいっぱいとか、思ってたんだろ？",
-  "en": "",
+  "en": "Liar. I bet you were just thinking how full you are of emptiness, huh?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-36",
   "jp": "そ、そんなことは‥‥。\\n（むむ‥‥顔に出てたかな‥‥？）",
-  "en": "",
+  "en": "N-No, I wasn't... (Hmm... Did it show on my face...?)",
   "box": "message"
  },
  {
   "id": "ev0218-37",
   "jp": "そんな超寂しいあなたに、\\n麻雄サンタから、ささやかなプレゼントだぜ♪",
-  "en": "",
+  "en": "For you, the super-lonely one, here's a little present from Santa Asao♪",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-39",
   "jp": "あ、ありがとう、{kishi}。\\n（やべ、{kishi}用のプレゼント、用意してねーよ。）",
-  "en": "",
+  "en": "Th-Thanks, {kishi}. (Oh, crap. I didn't get a present for {kishi}.)",
   "box": "message"
  },
  {
   "id": "ev0218-40",
   "jp": "（‥‥仕方ない、誰か女の子に渡そうと思ってた\\n　プレゼントをアイツに渡すか‥‥。）",
-  "en": "",
+  "en": "(...No choice. I'll have to give him the present I was going to give to some girl...)",
   "box": "message"
  },
  {
   "id": "ev0218-41",
   "jp": "じゃあ、これは僕からのプレゼントだよ。",
-  "en": "",
+  "en": "Then here's a present from me.",
   "box": "message"
  },
  {
   "id": "ev0218-42",
   "jp": "これは‥‥ぬいぐるみか？",
-  "en": "",
+  "en": "Is this... a stuffed animal?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-44",
   "jp": "ほら、百獣の王だし、なんか縁起が良さそうだろ？\\n（苦しいのはわかってるさ、わかってるとも。）",
-  "en": "",
+  "en": "You know, he's the king of beasts, so he's got to be good luck, right? (I know it's a stretch. Believe me, I know.)",
   "box": "message"
  },
  {
   "id": "ev0218-45",
   "jp": "なるほど！　確かにそうだな！\\nサンキューな、{p2}！",
-  "en": "",
+  "en": "I see! Yeah, you're right! Thanks, {p2}!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-47",
   "jp": "へえ‥‥アロマオイルか。",
-  "en": "",
+  "en": "Huh... Aroma oil?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-49",
   "jp": "この手のモノって、手を出したくても出せない、\\n独特のオーラがあるよな。",
-  "en": "",
+  "en": "This kind of thing has a weird aura about it, right? Like, you want to try it, but you just can't.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-51",
   "jp": "う、うん。そうだね‥‥。\\n（確かに、ちょっと買いにくかったよな‥‥。）",
-  "en": "",
+  "en": "Y-Yeah. It does... (It really was kind of awkward to buy...)",
   "box": "message"
  },
  {
   "id": "ev0218-52",
   "jp": "いいモノ、サンキューな、{p2}！",
-  "en": "",
+  "en": "Thanks for the great present, {p2}!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-54",
   "jp": "これはマフラーだな‥‥。",
-  "en": "",
+  "en": "This is a scarf, right...?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-56",
   "jp": "あ、ああ、そうだけど‥‥。\\n（マフラーなら男女兼用だと思ったんだけど‥‥。）",
-  "en": "",
+  "en": "Y-Yeah, it is... (I figured a scarf would work for a guy or a girl...)",
   "box": "message"
  },
  {
   "id": "ev0218-57",
   "jp": "ちょっと俺には派手すぎねーか？\\nワンポイントならともかく、赤１色ってのは‥‥。",
-  "en": "",
+  "en": "Isn't it a little too flashy for me? A touch of red would be one thing, but red from end to end...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-59",
   "jp": "えっ‥‥？\\n‥‥いやいやいや、なかなかイケると思うぞ、うん。",
-  "en": "",
+  "en": "Huh...? ...No, no, no, I think it really works on you. Yep.",
   "box": "message"
  },
  {
   "id": "ev0218-60",
   "jp": "そうかあ？　まあ、キライな色じゃないが‥‥。",
-  "en": "",
+  "en": "You think? Well, I don't dislike the color, but...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-62",
   "jp": "ほら、戦隊のリーダーもボクシングのチャンピオンも\\nバーンと身につけてるだろ？　赤は強さの象徴だよ！",
-  "en": "",
+  "en": "Look, sentai leaders and boxing champions wear it loud and proud, right? Red's the symbol of strength!",
   "box": "message"
  },
  {
   "id": "ev0218-63",
   "jp": "確かにな‥‥。",
-  "en": "",
+  "en": "That's true...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-65",
   "jp": "なんか、自分の中の壁を壊せそうな気がしてきたぜ。\\nサンキューな、{p2}！",
-  "en": "",
+  "en": "I'm starting to feel like I could break down some wall inside me. Thanks, {p2}!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-67",
   "jp": "お、おう。\\n（ほっ‥‥なんとか凌いだぞ。）",
-  "en": "",
+  "en": "S-Sure thing. (Whew... I managed to get through that somehow.)",
   "box": "message"
  },
  {
   "id": "ev0218-68",
   "jp": "さて、プレゼント交換も終わったし、\\nなにか料理でも‥‥",
-  "en": "",
+  "en": "Well, now that we've exchanged presents, how about some food or...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-70",
   "jp": "き、岸君‥‥ちょっといいかしら？",
-  "en": "",
+  "en": "K-Kishi-kun... Do you have a minute?",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0218-71",
   "jp": "ん？　俺になにか用？",
-  "en": "",
+  "en": "Hm? You need something from me?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-73",
   "jp": "用っていうか‥‥ちょっとお話があるのよ。\\n来てくれると嬉しいんだけど‥‥？",
-  "en": "",
+  "en": "Not exactly... I just want to talk to you about something. I'd be happy if you came with me...?",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0218-74",
   "jp": "話？\\nよく、わからんが‥‥おい、{p2}も来るか？",
-  "en": "",
+  "en": "Talk? I don't really get it, but... Hey, {p2}, want to come, too?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-76",
   "jp": "い、いや、僕はいいから。行ってきなよ‥‥。\\n（すっごい形相で睨まれてんだけど、今‥‥。）",
-  "en": "",
+  "en": "N-No, I'm good. You go ahead... (She just shot me a terrifying glare...)",
   "box": "message"
  },
  {
   "id": "ev0218-77",
   "jp": "そうか。\\n‥‥じゃあ、またあとでな。",
-  "en": "",
+  "en": "Yeah? ...All right, see you later, then.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0218-80",
   "jp": "（{kishi}って、相当なボクネンジンなんじゃ‥‥。）",
-  "en": "",
+  "en": "(Is {kishi} maybe seriously dense...?)",
   "box": "message"
  },
  {
   "id": "ev0218-82",
   "jp": "（なんか、シラケたし、部屋に帰るか。）",
-  "en": "",
+  "en": "(Well, that killed the mood. I'm going back to my room.)",
   "box": "message"
  },
  {
   "id": "ev0218-83",
   "jp": "（こうして、クリスマスイブは終わっていった。）",
-  "en": "",
+  "en": "(And that was how my Christmas Eve came to an end.)",
   "box": "message"
  },
  {
   "id": "ev0218-84",
   "jp": "（‥‥寒いな。）",
-  "en": "",
+  "en": "(...It's cold.)",
   "box": "message"
  },
  {
   "id": "ev0218-86",
   "jp": "ライオンのぬいぐるみの購入費用\\n￥３０００を出費した。",
-  "en": "",
+  "en": "You spent 3000 yen to buy the lion plushie.",
   "box": "message"
  },
  {
   "id": "ev0218-87",
   "jp": "アロマオイルの購入費用\\n￥１０００を出費した。",
-  "en": "",
+  "en": "You spent 1000 yen to buy the aroma oil.",
   "box": "message"
  },
  {
   "id": "ev0218-88",
   "jp": "赤いマフラーの購入費用\\n￥２０００を出費した。",
-  "en": "",
+  "en": "You spent 2000 yen to buy the red scarf.",
   "box": "message"
  },
  {
   "id": "ev0218-172",
   "jp": "ライオンのぬいぐるみ　（￥３０００）",
-  "en": "",
+  "en": "Lion plushie (3000 yen)",
   "box": "choice"
  },
  {
   "id": "ev0218-173",
   "jp": "アロマオイル　（￥１０００）",
-  "en": "",
+  "en": "Aroma oil (1000 yen)",
   "box": "choice"
  },
  {
   "id": "ev0218-174",
   "jp": "赤いマフラー　（￥２０００）",
-  "en": "",
+  "en": "Red scarf (2000 yen)",
   "box": "choice"
  }
 ]

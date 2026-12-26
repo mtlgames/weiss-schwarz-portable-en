@@ -2,265 +2,265 @@
  {
   "id": "ev0083-19",
   "jp": "（さて、今日はなにを借りてこうかなっと‥‥。\\n　‥‥ん？）",
-  "en": "",
+  "en": "(Now then, what should I borrow today... Hm?)",
   "box": "message"
  },
  {
   "id": "ev0083-23",
   "jp": "‥‥はあ‥‥。",
-  "en": "",
+  "en": "...Haah...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0083-25",
   "jp": "（えーと‥‥いつもとイメージ違う気がするけど‥‥\\n　柴さんだよな？）",
-  "en": "",
+  "en": "(Umm... She doesn't seem like her usual self, but... that's Shiba-san, right?)",
   "box": "message"
  },
  {
   "id": "ev0083-26",
   "jp": "‥‥ふう‥‥。",
-  "en": "",
+  "en": "...Phew...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0083-28",
   "jp": "（‥‥赤い顔してるけど、\\n　もしかして、具合が悪いのかな？）",
-  "en": "",
+  "en": "(...Her face is all red. Maybe she's not feeling well?)",
   "box": "message"
  },
  {
   "id": "ev0083-29",
   "jp": "柴さん‥‥。",
-  "en": "",
+  "en": "Shiba-san...",
   "box": "message"
  },
  {
   "id": "ev0083-30",
   "jp": "うわっ！？",
-  "en": "",
+  "en": "Uwah!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0083-32",
   "jp": "ご、ごめん、驚かすつもりはなかったんだ。",
-  "en": "",
+  "en": "S-Sorry, I didn't mean to startle you.",
   "box": "message"
  },
  {
   "id": "ev0083-33",
   "jp": "‥‥私になにか用かな？",
-  "en": "",
+  "en": "...Do you have some business with me?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0083-35",
   "jp": "いや、どこか具合が悪いのかと思って‥‥。",
-  "en": "",
+  "en": "No, I just thought you might be feeling sick...",
   "box": "message"
  },
  {
   "id": "ev0083-36",
   "jp": "‥‥具合など悪くはないが？",
-  "en": "",
+  "en": "...Sick? I am in perfect health.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0083-38",
   "jp": "そ？　なら、いいんだけど。",
-  "en": "",
+  "en": "Yeah? Well, that's good, then.",
   "box": "message"
  },
  {
   "id": "ev0083-39",
   "jp": "ところで、なんの本、読んでるの？",
-  "en": "",
+  "en": "By the way, what book are you reading?",
   "box": "message"
  },
  {
   "id": "ev0083-40",
   "jp": "‥‥な、なんだっていいだろう‥‥。",
-  "en": "",
+  "en": "...Wh-What does it matter...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0083-42",
   "jp": "（あっ、隠した。）",
-  "en": "",
+  "en": "(Ah, she hid it.)",
   "box": "message"
  },
  {
   "id": "ev0083-43",
   "jp": "べつにいいけどさ‥‥。\\nま、確かに人に言いたくない本ってあるよね。",
-  "en": "",
+  "en": "I don't really mind... I mean, sure, there are books you don't want to tell people about.",
   "box": "message"
  },
  {
   "id": "ev0083-44",
   "jp": "待て待て！\\nそんな如何わしい本など読んではいない！",
-  "en": "",
+  "en": "Wait, wait! I am not reading that sort of indecent book!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0083-46",
   "jp": "いや、誰もそんなことは‥‥。",
-  "en": "",
+  "en": "Uh, nobody said you were...",
   "box": "message"
  },
  {
   "id": "ev0083-47",
   "jp": "教えてくれたってバチはあたらないと思うけど？",
-  "en": "",
+  "en": "It's not like the heavens would punish you for telling me, you know?",
   "box": "message"
  },
  {
   "id": "ev0083-48",
   "jp": "‥‥それはそうだが‥‥。",
-  "en": "",
+  "en": "...That may be so, but...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0083-50",
   "jp": "えーと‥‥そんなに言うのが抵抗ある本なの？\\nなら、べつに‥‥",
-  "en": "",
+  "en": "Umm... is it a book you're that reluctant to talk about? Then never mind...",
   "box": "message"
  },
  {
   "id": "ev0083-51",
   "jp": "ご、誤解をしないでほしい！\\nそんなおかしな本など読んではいない！",
-  "en": "",
+  "en": "D-Do not misunderstand! I am not reading any such peculiar book!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0083-53",
   "jp": "んじゃ、当ててあげるね。\\nえーと‥‥本のサイズはＢ５で、表紙の色は‥‥",
-  "en": "",
+  "en": "Okay, then I'll guess it. Let's see... The book is B5 size, and the cover color is...",
   "box": "message"
  },
  {
   "id": "ev0083-54",
   "jp": "わ、わかった！\\n教えるから、変な詮索はやめてくれ。",
-  "en": "",
+  "en": "A-All right! I will tell you, so please, no more of this strange prying.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0083-56",
   "jp": "（変な詮索って‥‥。）",
-  "en": "",
+  "en": "(Strange prying, she says...)",
   "box": "message"
  },
  {
   "id": "ev0083-57",
   "jp": "私が借りたのは、剣術の指南書だ‥‥。\\n人の深層心理について、よく書かれている‥‥。",
-  "en": "",
+  "en": "What I borrowed is a manual of swordsmanship... It has much to say about the depths of the human mind...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0083-59",
   "jp": "へえ、そうなんだ‥‥。\\n（詩集コーナーに、ンな本あるとは思えないけど。）",
-  "en": "",
+  "en": "Huh, is that right... (I kinda doubt they'd keep a book like that in the poetry section, though.)",
   "box": "message"
  },
  {
   "id": "ev0083-60",
   "jp": "で、では、私は教室に戻っているから‥‥。",
-  "en": "",
+  "en": "W-Well then, I shall be returning to the classroom...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0083-62",
   "jp": "（‥‥そういえば、\\n　詩集って１度も読んだことないよな。）",
-  "en": "",
+  "en": "(...Come to think of it, I've never read a single book of poetry.)",
   "box": "message"
  },
  {
   "id": "ev0083-63",
   "jp": "（この際だし、ちょっと見てみるかな。\\n　この辺りのを適当にっと‥‥。）",
-  "en": "",
+  "en": "(Might as well take a look while I'm here. I'll just grab one from around here...)",
   "box": "message"
  },
  {
   "id": "ev0083-64",
   "jp": "（だあーーーっ！！　むず痒っ！！\\n　こりゃあダメだ、体質に合わねーよ！！）",
-  "en": "",
+  "en": "(Gaaaah!! It's making me itch all over!! Nope, no good, I'm just not built for this stuff!!)",
   "box": "message"
  },
  {
   "id": "ev0083-65",
   "jp": "（『愛の詩集』？　こんなん、誰が借りてくんだよ？\\n　図書カード見てやれ。）",
-  "en": "",
+  "en": "('Poems of Love'? Who the heck would borrow this? Let's have a look at the library card.)",
   "box": "message"
  },
  {
   "id": "ev0083-66",
   "jp": "（柴美波‥‥？）",
-  "en": "",
+  "en": "(Minami Shiba...?)",
   "box": "message"
  },
  {
   "id": "ev0083-67",
   "jp": "（その他の詩集も、\\n　ことごとくその名が刻まれていた。）",
-  "en": "",
+  "en": "(Every last one of the other poetry books had that same name written in it, too.)",
   "box": "message"
  },
  {
   "id": "ev0083-68",
   "jp": "（なにか、いけないモノを見た気がする一方、\\n　誰かにブチまけたい衝動にも駆られる‥‥。）",
-  "en": "",
+  "en": "(I feel like I've seen something I shouldn't have, but I've also got this urge to blab it to someone...)",
   "box": "message"
  },
  {
   "id": "ev0083-69",
   "jp": "（きっと王様の秘密を知った理髪師も\\n　こんな気持ちだったんだろうな‥‥。）",
-  "en": "",
+  "en": "(I bet this is just how the barber felt when he found out the king's secret...)",
   "box": "message"
  },
  {
   "id": "ev0083-71",
   "jp": "美波の信頼度が少し上がった",
-  "en": "",
+  "en": "Minami's Trust rose a little",
   "box": "message"
  },
  {
   "id": "ev0083-72",
   "jp": "美波の信頼度が上がった",
-  "en": "",
+  "en": "Minami's Trust rose",
   "box": "message"
  },
  {
   "id": "ev0083-73",
   "jp": "美波の信頼度がすごく上がった",
-  "en": "",
+  "en": "Minami's Trust rose a lot",
   "box": "message"
  },
  {
   "id": "ev0083-159",
   "jp": "べつにいいけど‥‥",
-  "en": "",
+  "en": "I don't really mind...",
   "box": "choice"
  },
  {
   "id": "ev0083-160",
   "jp": "教えてよ",
-  "en": "",
+  "en": "Come on, tell me",
   "box": "choice"
  },
  {
   "id": "ev0083-161",
   "jp": "当ててあげるね",
-  "en": "",
+  "en": "I'll guess it",
   "box": "choice"
  }
 ]

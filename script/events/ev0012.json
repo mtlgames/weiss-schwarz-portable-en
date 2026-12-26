@@ -2,745 +2,745 @@
  {
   "id": "ev0012-19",
   "jp": "ここが今日から通う、白き姫と黒騎士の集う学び舎、\\n通称、白黒学園か‥‥。",
-  "en": "",
+  "en": "So this is my new school, the School Where White Princesses and Black Knights Gather, better known as Shirokuro Academy...",
   "box": "message"
  },
  {
   "id": "ev0012-22",
   "jp": "良家の子女が通う小中高一貫の超名門進学校って\\n聞いてたけど、想像以上の広さだなあ。",
-  "en": "",
+  "en": "I heard it was an elite prep school for kids from good families, grades 1 through 12, but it's even bigger than I imagined.",
   "box": "message"
  },
  {
   "id": "ev0012-23",
   "jp": "しっかし、寮に持ち込む荷物の検査が、\\nこんなにかかるとは思わなかったよ。",
-  "en": "",
+  "en": "Still, I never thought it'd take this long just to inspect the stuff I'm bringing to the dorm.",
   "box": "message"
  },
  {
   "id": "ev0012-24",
   "jp": "まあ、選りすぐりのエリートが集まってる場所だし、\\n仕方ないと言えばそれまでなんだけどさ‥‥。",
-  "en": "",
+  "en": "Well, it is a place for the cream of the crop, so I guess that's just how it goes...",
   "box": "message"
  },
  {
   "id": "ev0012-25",
   "jp": "でも殺菌シャワーってのは、やりすぎだっての。\\nどんだけセキュリティ厳しいんだよ。",
-  "en": "",
+  "en": "But a sterilizing shower? That's going way too far. How tight does security need to be?",
   "box": "message"
  },
  {
   "id": "ev0012-26",
   "jp": "‥‥って、こんなとこでボヤいててもしょうがない。\\n職員室に行かないとな。",
-  "en": "",
+  "en": "...Well, no use standing around here griping. I need to get to the faculty room.",
   "box": "message"
  },
  {
   "id": "ev0012-27",
   "jp": "えーと、職員室は、と‥‥。\\nここがグラウンドだから‥‥。",
-  "en": "",
+  "en": "Let's see, the faculty room is... This is the sports field, so...",
   "box": "message"
  },
  {
   "id": "ev0012-28",
   "jp": "う～ん‥‥。",
-  "en": "",
+  "en": "Hmm...",
   "box": "message"
  },
  {
   "id": "ev0012-30",
   "jp": "ねえ、どうかしたの？",
-  "en": "",
+  "en": "Hey, is something wrong?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0012-32",
   "jp": "えっ？",
-  "en": "",
+  "en": "Huh?",
   "box": "message"
  },
  {
   "id": "ev0012-33",
   "jp": "なにか探し物とか？\\nこの辺りはさっき掃除したけど特には‥‥。",
-  "en": "",
+  "en": "Did you lose something? I just finished sweeping around here, but I didn't really see anything...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0012-35",
   "jp": "あ、そうじゃなくて‥‥\\n職員室を探していたんだよ。",
-  "en": "",
+  "en": "Oh, no, it's not that... I was looking for the faculty room.",
   "box": "message"
  },
  {
   "id": "ev0012-36",
   "jp": "職員室？\\nもしかして、君、転校生とか？",
-  "en": "",
+  "en": "The faculty room? Are you a transfer student, by any chance?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0012-38",
   "jp": "うん、今日からここに通うことになったんだ。\\nクラスは２年２組だって聞いてるんだけど。",
-  "en": "",
+  "en": "Yeah, I'm starting here today. They told me I'm in Class 2-2.",
   "box": "message"
  },
  {
   "id": "ev0012-39",
   "jp": "へえ、私の隣のクラスなんだ。\\nよろしくね、えーと‥‥。",
-  "en": "",
+  "en": "Oh, that's right next door to my class! Nice to meet you, um...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0012-41",
   "jp": "僕は{family}{given}。\\nこっちこそ、よろしくね。",
-  "en": "",
+  "en": "I'm {given} {family}. Nice to meet you, too.",
   "box": "message"
  },
  {
   "id": "ev0012-42",
   "jp": "え‥‥{family}？",
-  "en": "",
+  "en": "Huh...? {family}?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0012-44",
   "jp": "ん？　どうかした？",
-  "en": "",
+  "en": "Hm? What is it?",
   "box": "message"
  },
  {
   "id": "ev0012-45",
   "jp": "ああっ、やっぱり{given}くん！",
-  "en": "",
+  "en": "Aah, it is you, {given}-kun!",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0012-47",
   "jp": "へっ‥‥？　えーと‥‥。",
-  "en": "",
+  "en": "Huh...? Umm...",
   "box": "message"
  },
  {
   "id": "ev0012-49",
   "jp": "やだなあ、忘れちゃったの？\\n私だよ、私！　昔よく遊んだ雪乃涼花！",
-  "en": "",
+  "en": "Aw, come on, did you forget? It's me, me! Suzuka Yukino! We used to play together all the time!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-51",
   "jp": "雪乃って‥‥ええーーっ、涼花！？",
-  "en": "",
+  "en": "Yukino...? Whaaat, Suzuka!?",
   "box": "message"
  },
  {
   "id": "ev0012-52",
   "jp": "久しぶりだね、{given}くん。",
-  "en": "",
+  "en": "It's been a long time, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-54",
   "jp": "僕が小学校入る前にこの町を出てって以来だから、\\nざっと１０年ぶりってとこかな。",
-  "en": "",
+  "en": "I left this town before I started elementary school, so it's been about ten years, I guess.",
   "box": "message"
  },
  {
   "id": "ev0012-55",
   "jp": "またこの町に戻ってきたの？",
-  "en": "",
+  "en": "Did you move back here?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-57",
   "jp": "ううん、住んでるところは引っ越し先のままだよ。\\nここに来ることになった僕だけ戻ってきたって訳。",
-  "en": "",
+  "en": "Nah, my family still lives where we moved to. I'm the only one who came back, since I got into this school.",
   "box": "message"
  },
  {
   "id": "ev0012-58",
   "jp": "そうなんだ。でも、どうせなら新学期初日から来れば\\nよかったのにね。",
-  "en": "",
+  "en": "I see. But if you were coming anyway, it's a shame you couldn't be here for the first day of the term.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-60",
   "jp": "いろんな手続きやら何やらが予想より多かった上に、\\nとにかくチェックが厳しくて‥‥。",
-  "en": "",
+  "en": "There was more paperwork and stuff than I expected, and on top of that, the checks were crazy strict...",
   "box": "message"
  },
  {
   "id": "ev0012-61",
   "jp": "ああ、おじさんやおばさんは、みんな元気？",
-  "en": "",
+  "en": "Oh yeah, how are your mom and dad? Is everyone doing well?",
   "box": "message"
  },
  {
   "id": "ev0012-62",
   "jp": "うん、元気だよ。",
-  "en": "",
+  "en": "Yep, they're doing great.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-64",
   "jp": "おばさんには、よくカボチャのマドレーヌ、\\nごちそうになったっけ。",
-  "en": "",
+  "en": "Your mom used to treat me to her pumpkin madeleines all the time.",
   "box": "message"
  },
  {
   "id": "ev0012-65",
   "jp": "今はあまり作らなくなっちゃったけどね。\\nほら、私も寮生活だし。",
-  "en": "",
+  "en": "She doesn't make them much these days, though. I live in the dorm now, after all.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-67",
   "jp": "この学校って、全員寮生活なんだよね。\\n涼花の家、近いんだから通いでもいいのに。",
-  "en": "",
+  "en": "Everyone at this school lives in the dorms, right? But your house is so close, Suzuka. You could just commute.",
   "box": "message"
  },
  {
   "id": "ev0012-68",
   "jp": "私もそう思うけど、決まりだから。",
-  "en": "",
+  "en": "I think so too, but rules are rules.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-70",
   "jp": "特別な事情とかがない限り、\\n年末年始にしか帰れないんだよね、ここって。",
-  "en": "",
+  "en": "Unless there are special circumstances, we only get to go home over New Year's here.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-72",
   "jp": "パンフに書いてあったけど、校門を出るだけでも\\n許可がいるって、ずいぶん校則厳しいんだね。",
-  "en": "",
+  "en": "The pamphlet said you need permission just to go out the school gate. The rules here are pretty strict, huh?",
   "box": "message"
  },
  {
   "id": "ev0012-73",
   "jp": "仕方ないよ。クイーンやナイトを目指すんだから、\\nそれくらい耐えなくちゃ。",
-  "en": "",
+  "en": "It can't be helped. We're all aiming to be a Queen or a Knight, so we have to put up with at least that much.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-75",
   "jp": "クイーン？　ナイト？　‥‥なに、それ？",
-  "en": "",
+  "en": "A Queen? A Knight? ...What's that?",
   "box": "message"
  },
  {
   "id": "ev0012-76",
   "jp": "簡単に言えば、あらゆる部門における将来の指導者、\\nみたいなものなんだけど‥‥聞かされてないの？",
-  "en": "",
+  "en": "Simply put, they're sort of like the future leaders of every field there is... Didn't anyone tell you?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-78",
   "jp": "う、うん‥‥。\\n実はこの学園のこと、あまり知らないんだ。",
-  "en": "",
+  "en": "N-No... To be honest, I don't know much about this academy.",
   "box": "message"
  },
  {
   "id": "ev0012-79",
   "jp": "今年の頭に前の学校の先生に言われて、\\nいろんなテストさせられてさ‥‥。",
-  "en": "",
+  "en": "At the start of the year, a teacher at my old school told me to take all these different tests...",
   "box": "message"
  },
  {
   "id": "ev0012-80",
   "jp": "気がつけば自分の知らない間に転校が決まってて‥‥\\nそんなこんなで、今ここにいるって具合なんだ。",
-  "en": "",
+  "en": "Next thing I knew, my transfer had been decided without me... One thing led to another, and now here I am.",
   "box": "message"
  },
  {
   "id": "ev0012-81",
   "jp": "あはは、そういう呑気なとこ、変わってないね。",
-  "en": "",
+  "en": "Ahaha, you're as happy-go-lucky as ever. That hasn't changed.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-83",
   "jp": "そういう涼花は‥‥",
-  "en": "",
+  "en": "And you, Suzuka...",
   "box": "message"
  },
  {
   "id": "ev0012-84",
   "jp": "ずいぶんきれいになったね。\\n話しかけられた時、気づかなかったよ。",
-  "en": "",
+  "en": "You've gotten really pretty. I didn't even recognize you when you talked to me.",
   "box": "message"
  },
  {
   "id": "ev0012-85",
   "jp": "へえ、そういうお世辞が言えるようになったんだね。\\n感心、感心。",
-  "en": "",
+  "en": "Ooh, so you've learned how to pay a girl a compliment. I'm impressed, I'm impressed.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-87",
   "jp": "ちゃ、茶化すなよ。\\n言ってる僕だって恥ずかしいんだからさ‥‥。",
-  "en": "",
+  "en": "D-Don't tease me. It's embarrassing enough just saying it...",
   "box": "message"
  },
  {
   "id": "ev0012-88",
   "jp": "あはは、ごめんごめん。",
-  "en": "",
+  "en": "Ahaha, sorry, sorry.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-90",
   "jp": "笑った顔があの頃のままだね。\\n‥‥なんていうか、見ていてほっとする。",
-  "en": "",
+  "en": "Your smile is just like it was back then. ...How do I put it? It puts me at ease.",
   "box": "message"
  },
  {
   "id": "ev0012-91",
   "jp": "え‥‥そ、そうかな。\\n自分じゃ、よくわからないけど‥‥。",
-  "en": "",
+  "en": "Huh...? Y-You think so? I can't really tell, myself...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-93",
   "jp": "いろいろと成長したみたいだね。",
-  "en": "",
+  "en": "Looks like you've grown in all sorts of ways.",
   "box": "message"
  },
  {
   "id": "ev0012-94",
   "jp": "いろいろ？",
-  "en": "",
+  "en": "All sorts?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-96",
   "jp": "うん。",
-  "en": "",
+  "en": "Yeah.",
   "box": "message"
  },
  {
   "id": "ev0012-99",
   "jp": "‥‥エッチ。",
-  "en": "",
+  "en": "...You flirt.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-101",
   "jp": "えっ、いや、違う！　言いたかったのは\\n背とか、髪とか、雰囲気とかであって‥‥！",
-  "en": "",
+  "en": "Huh? No, that's not it! I meant your height, and your hair, and the way you come across...!",
   "box": "message"
  },
  {
   "id": "ev0012-102",
   "jp": "そ、そうなんだ‥‥。\\nえーと、誤解しちゃってごめんね。",
-  "en": "",
+  "en": "O-Oh, I see... Um, sorry for getting the wrong idea.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-104",
   "jp": "そうだよね‥‥{given}くんが\\nそんなこと言うわけないよね‥‥あはは‥‥。",
-  "en": "",
+  "en": "Yeah, of course... You'd never say something like that, {given}-kun... Ahaha...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-106",
   "jp": "（ほっ、誤解が解けてよかった。\\n　でも、よく見ると胸とかもたしかに‥‥。）",
-  "en": "",
+  "en": "(Phew, glad we cleared that up. But now that I take a good look at her, she really is pretty...)",
   "box": "message"
  },
  {
   "id": "ev0012-107",
   "jp": "（‥‥って、いやいやいやいや。\\n　何をけしからんことを考えてるんだ、僕は！）",
-  "en": "",
+  "en": "(...Wait, no, no, no, no! What am I thinking!?)",
   "box": "message"
  },
  {
   "id": "ev0012-108",
   "jp": "ゴホン！",
-  "en": "",
+  "en": "Ahem!",
   "box": "message"
  },
  {
   "id": "ev0012-109",
   "jp": "それにしても広いね、ここ。",
-  "en": "",
+  "en": "Anyway, this place sure is huge.",
   "box": "message"
  },
  {
   "id": "ev0012-110",
   "jp": "初等部から高等部の生徒が生活する上で必要な設備が\\nすべて揃ってるからね。",
-  "en": "",
+  "en": "We've got everything students in the elementary, middle and high school divisions need to live here.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-112",
   "jp": "勉強にスポーツ、余暇にヴァイスシュヴァルツ、\\nｅｔｃ、ｅｔｃ‥‥。",
-  "en": "",
+  "en": "Places to study, play sports, hang out, play Weiss Schwarz... The list goes on!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-114",
   "jp": "ヴァイスシュヴァルツ？",
-  "en": "",
+  "en": "Weiss Schwarz?",
   "box": "message"
  },
  {
   "id": "ev0012-115",
   "jp": "この学園はね、ヴァイスシュヴァルツっていう\\nカードゲームの実力がものをいう世界なんだよ。",
-  "en": "",
+  "en": "You see, this academy is a world where what counts is how good you are at a card game called Weiss Schwarz.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-117",
   "jp": "‥‥え、えーと‥‥からかってない？",
-  "en": "",
+  "en": "...U-Um... Are you pulling my leg?",
   "box": "message"
  },
  {
   "id": "ev0012-118",
   "jp": "ううん、大まじめ。",
-  "en": "",
+  "en": "Nope, I'm dead serious.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-120",
   "jp": "（落ち着け、自分。よく考えてみろ、\\n　そんな非常識な世界があるわけないじゃないか。）",
-  "en": "",
+  "en": "(Calm down, me. Think it through. There's no way a world that absurd could exist.)",
   "box": "message"
  },
  {
   "id": "ev0012-121",
   "jp": "（きっと涼花は僕をからかってるんだ。\\n　うん、そうだ。絶対そうに決まってる！）",
-  "en": "",
+  "en": "(Suzuka has to be teasing me. Yeah, that's it. That's definitely it!)",
   "box": "message"
  },
  {
   "id": "ev0012-122",
   "jp": "どうしたの？",
-  "en": "",
+  "en": "What's wrong?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-124",
   "jp": "（って、何だよ、あのツッコミようのない真っ直ぐな\\n　眼差しは！？　‥‥もしかしてマジなのか！？）",
-  "en": "",
+  "en": "(And what's with that perfectly straight face? I can't even make a joke! ...Wait, is she serious!?)",
   "box": "message"
  },
  {
   "id": "ev0012-125",
   "jp": "（そういえばテストの中に『好きなゲーム・アニメ』\\n　というものもあった気が‥‥。）",
-  "en": "",
+  "en": "(Come to think of it, I'm pretty sure one of those tests was on \"favorite games and anime\"...)",
   "box": "message"
  },
  {
   "id": "ev0012-126",
   "jp": "（ぬおおおーーーっ、気付けよ、自分！！\\n　進む道を間違えたかーー！？）",
-  "en": "",
+  "en": "(Nwooooh, I should've noticed!! Did I take a wrong turn in life!?)",
   "box": "message"
  },
  {
   "id": "ev0012-127",
   "jp": "もしかして、ヴァイスシュヴァルツ初めて？",
-  "en": "",
+  "en": "Is this your first time with Weiss Schwarz, by any chance?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-129",
   "jp": "へっ‥‥あ、うん、まあ‥‥。",
-  "en": "",
+  "en": "Huh...? Oh, yeah, pretty much...",
   "box": "message"
  },
  {
   "id": "ev0012-130",
   "jp": "うん、わかった。\\nじゃあ、説明してあげるね。",
-  "en": "",
+  "en": "Okay, got it. Then I'll explain it to you.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-132",
   "jp": "こういうカードなんだけど‥‥もらってない？",
-  "en": "",
+  "en": "It uses cards like these... Didn't they give you any?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-134",
   "jp": "あっ、それならたしか入学案内なんかと一緒に\\n送られてきたはず‥‥。えーと‥‥。",
-  "en": "",
+  "en": "Oh, I think some came in the mail along with the admission guide and stuff... Let's see...",
   "box": "message"
  },
  {
   "id": "ev0012-135",
   "jp": "たしか‥‥このへんに‥‥。",
-  "en": "",
+  "en": "It should be... somewhere around here...",
   "box": "message"
  },
  {
   "id": "ev0012-136",
   "jp": "あった！　これだね？",
-  "en": "",
+  "en": "Found it! This is it, right?",
   "box": "message"
  },
  {
   "id": "ev0012-137",
   "jp": "うん、それそれ！　それが『初期デッキ』だよ！",
-  "en": "",
+  "en": "Yep, that's it! That's a \"Starter Deck\"!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-139",
   "jp": "あのさ‥‥『デッキ』って何かな？",
-  "en": "",
+  "en": "So, uh... what's a \"deck\"?",
   "box": "message"
  },
  {
   "id": "ev0012-140",
   "jp": "あっ、初めてなら知らなくて当然だよね。\\nじゃあ、簡単に説明してあげるね。",
-  "en": "",
+  "en": "Oh, of course you wouldn't know if it's your first time. I'll give you a quick explanation, then.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-142",
   "jp": "『デッキ』っていうのはね、\\nヴァイスシュヴァルツで使うカードの束の事だよ。",
-  "en": "",
+  "en": "A \"deck\" is the stack of cards you use to play Weiss Schwarz.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-144",
   "jp": "カードの組み合わせによって、いろんな戦略が\\n立てられるから、これはとても大事なものなの。",
-  "en": "",
+  "en": "You can come up with all sorts of strategies depending on how you combine your cards, so it's really important.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-146",
   "jp": "ちなみに、自分の戦略に合ったデッキを作ることを\\n『デッキを構築する』というから覚えておいてね。",
-  "en": "",
+  "en": "By the way, making a deck that suits your strategy is called \"building a deck,\" so remember that, okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-148",
   "jp": "とりあえず『初期デッキ』の中には必要なカードが\\nひと通り揃ってるから、それで対戦できるよ。",
-  "en": "",
+  "en": "For now, the \"Starter Deck\" has all the cards you need, so you can play matches with that.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-150",
   "jp": "『デッキ』についての説明は以上なんだけど、\\nわかったかな？",
-  "en": "",
+  "en": "And that's all there is to know about \"decks.\" Did you get all that?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-152",
   "jp": "うん、わかったから大丈夫。",
-  "en": "",
+  "en": "Yeah, I got it. No problem.",
   "box": "message"
  },
  {
   "id": "ev0012-153",
   "jp": "それなら、さっそくやってみよう！\\nここでの生活はデッキありきだからね。",
-  "en": "",
+  "en": "Then let's try it out right away! Life here is all about your deck, after all.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-155",
   "jp": "そ、そうだね‥‥。\\n（デッキありきの生活っていったい‥‥。）",
-  "en": "",
+  "en": "R-Right... (What kind of life is \"all about your deck\"...?)",
   "box": "message"
  },
  {
   "id": "ev0012-156",
   "jp": "へえ、そうなんだ‥‥。\\n（バッグに入れといてよかった‥‥。）",
-  "en": "",
+  "en": "Huh, is that right... (Good thing I put it in my bag...)",
   "box": "message"
  },
  {
   "id": "ev0012-157",
   "jp": "ルールとかデッキの組み方なんかはマスターするのに\\nちょっと時間がかかるから、追い追い、ね。",
-  "en": "",
+  "en": "Mastering the rules and how to build a deck takes a bit of time, so you can pick those up as you go, okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-159",
   "jp": "うん、わかった。当面はこれでやっていくよ。",
-  "en": "",
+  "en": "Okay, got it. I'll make do with this one for now.",
   "box": "message"
  },
  {
   "id": "ev0012-160",
   "jp": "そうだね。まあ、慣れてきたら、\\n徐々にカードを増やしていけばいいと思うよ。",
-  "en": "",
+  "en": "Good idea. Once you get used to it, you can add more cards little by little.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-162",
   "jp": "『カードを増やす』って？",
-  "en": "",
+  "en": "\"Add more cards\"?",
   "box": "message"
  },
  {
   "id": "ev0012-163",
   "jp": "購買部でも買えるしヴァイスシュヴァルツの\\n対戦に勝ってももらえるよ。",
-  "en": "",
+  "en": "You can buy them at the school store, and you can also get them by winning Weiss Schwarz matches.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-165",
   "jp": "なるほど‥‥。\\n入手ルートはいろいろあるみたいだね。",
-  "en": "",
+  "en": "I see... So there are lots of ways to get them.",
   "box": "message"
  },
  {
   "id": "ev0012-166",
   "jp": "‥‥って、いっけね、もうこんな時間だ！",
-  "en": "",
+  "en": "...Oh, crap, look at the time!",
   "box": "message"
  },
  {
   "id": "ev0012-167",
   "jp": "ああ、そうそう職員室だっけ？",
-  "en": "",
+  "en": "Oh, right, right, you wanted the faculty room, didn't you?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-169",
   "jp": "ここから真っ直ぐ前にある建物があるでしょ？\\nほら、あのミルクココア色の校舎。",
-  "en": "",
+  "en": "See the building straight ahead of us? Look, the school building that's the color of milk cocoa.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-171",
   "jp": "ああ、あれだね。",
-  "en": "",
+  "en": "Oh, that one.",
   "box": "message"
  },
  {
   "id": "ev0012-172",
   "jp": "その奥にある校舎の１階にあるんだけど‥‥。",
-  "en": "",
+  "en": "It's on the first floor of the building behind that one, but...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-174",
   "jp": "そうなんだ。\\nうん、ありがとう。だいたいわかったよ。",
-  "en": "",
+  "en": "Is it? Okay, thanks. I think I know where to go.",
   "box": "message"
  },
  {
   "id": "ev0012-175",
   "jp": "本当は案内してあげたいんだけどね、\\nまだ朝の清掃が残っているから‥‥。",
-  "en": "",
+  "en": "I'd really like to show you the way, but I still have some morning cleaning left to do...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-177",
   "jp": "いいよいいよ、ひとりで行けるから。",
-  "en": "",
+  "en": "It's fine, it's fine. I can get there by myself.",
   "box": "message"
  },
  {
   "id": "ev0012-178",
   "jp": "そう？\\nじゃあ、また後でね、{given}くん。",
-  "en": "",
+  "en": "You sure? Then I'll see you later, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-180",
   "jp": "（涼花か‥‥。\\n　朝から思いがけない相手と出会ったなあ。）",
-  "en": "",
+  "en": "(Suzuka, huh... I sure didn't expect to run into her first thing in the morning.)",
   "box": "message"
  },
  {
   "id": "ev0012-181",
   "jp": "（それにしても憶えていてくれたなんて‥‥。\\n　この学園に来てよかったかも。）",
-  "en": "",
+  "en": "(And to think she remembered me... Maybe it's a good thing I came to this academy.)",
   "box": "message"
  },
  {
   "id": "ev0012-182",
   "jp": "（‥‥おっと、余韻に浸ってる場合じゃないよな。\\n　とっとと行かないと‥‥！）",
-  "en": "",
+  "en": "(...Whoops, this is no time to bask in the moment. I'd better get going...!)",
   "box": "message"
  },
  {
   "id": "ev0012-184",
   "jp": "雪乃　涼花　をカードファイトの\\nパートナーに選択できるようになった。",
-  "en": "",
+  "en": "You can now choose Suzuka Yukino as your Card Fight partner.",
   "box": "message"
  },
  {
   "id": "ev0012-304",
   "jp": "きれいになったね",
-  "en": "",
+  "en": "You've gotten pretty",
   "box": "choice"
  },
  {
   "id": "ev0012-305",
   "jp": "笑顔が昔のままだね",
-  "en": "",
+  "en": "Your smile hasn't changed",
   "box": "choice"
  },
  {
   "id": "ev0012-306",
   "jp": "いろいろ成長したね",
-  "en": "",
+  "en": "You've grown in all sorts of ways",
   "box": "choice"
  },
  {
   "id": "ev0012-349",
   "jp": "デッキってなに？",
-  "en": "",
+  "en": "What's a deck?",
   "box": "choice"
  },
  {
   "id": "ev0012-350",
   "jp": "へえ、そうなんだ",
-  "en": "",
+  "en": "Huh, is that right",
   "box": "choice"
  }
 ]

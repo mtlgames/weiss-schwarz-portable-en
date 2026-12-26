@@ -2,127 +2,127 @@
  {
   "id": "ev0310-19",
   "jp": "（今日も蒸し蒸しして不快指数が高いけど、\\n　ここは緑がある分、過ごしやすい気がするな。）",
-  "en": "",
+  "en": "(It's muggy and miserable again today, but with all the greenery here, it feels easier to bear.)",
   "box": "message"
  },
  {
   "id": "ev0310-22",
   "jp": "（ん？　あれは、柴さん‥‥？）",
-  "en": "",
+  "en": "(Hm? Is that Shiba-san...?)",
   "box": "message"
  },
  {
   "id": "ev0310-23",
   "jp": "やあ、柴さん。なに見てるの？",
-  "en": "",
+  "en": "Hey, Shiba-san. What are you looking at?",
   "box": "message"
  },
  {
   "id": "ev0310-25",
   "jp": "白い雲だ。",
-  "en": "",
+  "en": "The white clouds.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0310-27",
   "jp": "雲？　‥‥好きなの？",
-  "en": "",
+  "en": "Clouds? ...Do you like them?",
   "box": "message"
  },
  {
   "id": "ev0310-28",
   "jp": "まあな‥‥。\\n‥‥白い雲っていいよな。マシュマロみたいでさ。",
-  "en": "",
+  "en": "I suppose I do... ...White clouds are so nice, aren't they? They're just like marshmallows.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0310-29",
   "jp": "マ、マシュマロ？",
-  "en": "",
+  "en": "M-Marshmallows?",
   "box": "message"
  },
  {
   "id": "ev0310-30",
   "jp": "い、いや、なんでもない‥‥。",
-  "en": "",
+  "en": "N-No, it is nothing...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0310-32",
   "jp": "くすっ‥‥。\\n（涼花みたいなこと、言ってるよ。）",
-  "en": "",
+  "en": "Heh... (That sounds like something Suzuka would say.)",
   "box": "message"
  },
  {
   "id": "ev0310-33",
   "jp": "どうかしたか？",
-  "en": "",
+  "en": "Is something the matter?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0310-35",
   "jp": "ううん、べつに。",
-  "en": "",
+  "en": "Nope, nothing.",
   "box": "message"
  },
  {
   "id": "ev0310-36",
   "jp": "‥‥確かに似てるけど、あのムクムク感は、\\nどっちかって言うと仔犬っぽくない？",
-  "en": "",
+  "en": "...They do look alike, but with all that fluffiness, aren't they more like puppies?",
   "box": "message"
  },
  {
   "id": "ev0310-37",
   "jp": "あっ‥‥確かにな。‥‥仔犬はいいよな。",
-  "en": "",
+  "en": "Ah... They are indeed. ...Puppies are so nice, aren't they?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0310-39",
   "jp": "え？　あ、うん。\\n（こんなに喜ぶとは思わなかったな‥‥。）",
-  "en": "",
+  "en": "Huh? Oh, yeah. (I didn't think she'd be this happy about it...)",
   "box": "message"
  },
  {
   "id": "ev0310-40",
   "jp": "休み時間も終わりか‥‥。",
-  "en": "",
+  "en": "So our break is already over...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0310-41",
   "jp": "じゃあ、教室に戻らないとね。",
-  "en": "",
+  "en": "Then we'd better get back to the classroom.",
   "box": "message"
  },
  {
   "id": "ev0310-44",
   "jp": "（白い雲をマシュマロと言う柴さんかあ‥‥。\\n　意外なモノを見た気がするな。）",
-  "en": "",
+  "en": "(Shiba-san calling white clouds marshmallows, huh... I feel like I just saw something unexpected.)",
   "box": "message"
  },
  {
   "id": "ev0310-131",
   "jp": "マシュマロ？",
-  "en": "",
+  "en": "Marshmallows?",
   "box": "choice"
  },
  {
   "id": "ev0310-132",
   "jp": "（涼花降臨？）",
-  "en": "",
+  "en": "(Suzuka, is that you?)",
   "box": "choice"
  },
  {
   "id": "ev0310-133",
   "jp": "仔犬の方が‥‥",
-  "en": "",
+  "en": "More like puppies...",
   "box": "choice"
  }
 ]

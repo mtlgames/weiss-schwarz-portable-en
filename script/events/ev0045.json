@@ -2,167 +2,167 @@
  {
   "id": "ev0045-19",
   "jp": "おはよう、{given}くん。",
-  "en": "",
+  "en": "Good morning, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0045-23",
   "jp": "ああ、おはよう、涼花。\\nふわああ～‥‥。",
-  "en": "",
+  "en": "Oh, morning, Suzuka. *Yaaawn*...",
   "box": "message"
  },
  {
   "id": "ev0045-26",
   "jp": "どうしたの？　なんか眠そうだね。",
-  "en": "",
+  "en": "What's wrong? You look kind of sleepy.",
   "box": "message",
   "speaker": "涼花 "
  },
  {
   "id": "ev0045-27",
   "jp": "出された宿題がなかなか終わらなくてさ‥‥。\\n白黒学園のレベルの高さを実感したよ、昨日は。",
-  "en": "",
+  "en": "It took me forever to finish our homework... Yesterday really showed me how high the level is at Shirokuro Academy.",
   "box": "message"
  },
  {
   "id": "ev0045-28",
   "jp": "ふわああ～～‥‥。",
-  "en": "",
+  "en": "*Yaaaaawn*...",
   "box": "message"
  },
  {
   "id": "ev0045-29",
   "jp": "じゃあ、眠気覚ましに頭の体操ね！\\n白黒学園の正式名称はなんだったでしょうか？",
-  "en": "",
+  "en": "Then let's wake you up with some mental gymnastics! What is the official name of Shirokuro Academy?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0045-31",
   "jp": "『白き姫と黒騎手の集う学び舎』だっけ？",
-  "en": "",
+  "en": "The 'School Where White Princesses and Black Kites Gather,' right?",
   "box": "message"
  },
  {
   "id": "ev0045-32",
   "jp": "ブッブー！　惜しい！\\n正解は『白き姫と黒騎士の集う学び舎』でした！",
-  "en": "",
+  "en": "Bzzzt! So close! The answer is the \"School Where White Princesses and Black Knights Gather\"!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0045-34",
   "jp": "にしても長い名前だよね。\\nそもそもフルで呼んでる人、見たことないし。",
-  "en": "",
+  "en": "It sure is a long name, though. I've never seen anyone actually call it by the full thing.",
   "box": "message"
  },
  {
   "id": "ev0045-35",
   "jp": "まあ、先生方もほとんどの人が\\n白黒学園って言ってるからねえ。",
-  "en": "",
+  "en": "Well, even the teachers almost all say Shirokuro Academy.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0045-37",
   "jp": "でもまあ、自分の通う学校名くらい言えないと\\n恥ずかしいよね‥‥。",
-  "en": "",
+  "en": "But still, it'd be pretty embarrassing not to be able to say the name of your own school...",
   "box": "message"
  },
  {
   "id": "ev0045-38",
   "jp": "そうそう。\\n初等部の子に笑われちゃうかもしれないし！",
-  "en": "",
+  "en": "Exactly. The kids in the elementary school division might laugh at you!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0045-40",
   "jp": "ううっ、それはヤダなあ‥‥。",
-  "en": "",
+  "en": "Ugh, I'd hate that...",
   "box": "message"
  },
  {
   "id": "ev0045-41",
   "jp": "（‥‥というような話を涼花として、\\n　僕の眠気は吹き飛んだ‥‥と思う。）",
-  "en": "",
+  "en": "(...And after talking with Suzuka about stuff like that, my sleepiness was blown away... I think.)",
   "box": "message"
  },
  {
   "id": "ev0045-42",
   "jp": "『白き百合と黒薔薇の集う学園』‥‥だっけ？",
-  "en": "",
+  "en": "The \"Academy Where White Lilies and Black Roses Gather\"... right?",
   "box": "message"
  },
  {
   "id": "ev0045-43",
   "jp": "ブッブー！　残念！\\n正解は『白き姫と黒騎士の集う学び舎』でした！",
-  "en": "",
+  "en": "Bzzzt! Too bad! The answer is the \"School Where White Princesses and Black Knights Gather\"!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0045-44",
   "jp": "『白き姫と黒騎士の集う学び舎』だっけ？",
-  "en": "",
+  "en": "The \"School Where White Princesses and Black Knights Gather,\" right?",
   "box": "message"
  },
  {
   "id": "ev0045-45",
   "jp": "ピンポンピンポン！　正解でーす！\\nあなたには景品のティッシュを贈呈しま～す♪",
-  "en": "",
+  "en": "Ding ding ding! That's correct! You win this pack of tissues as your priiize! ♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0045-47",
   "jp": "うん、ありがとう。\\n（景品ってより、参加賞っぽいけどね‥‥。）",
-  "en": "",
+  "en": "Yeah, thanks. (That's less of a prize and more of a participation award...)",
   "box": "message"
  },
  {
   "id": "ev0045-48",
   "jp": "まあ、私も滅多に呼ばないかな。あはは。",
-  "en": "",
+  "en": "Well, I guess I hardly ever call it that myself. Ahaha.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0045-50",
   "jp": "『白黒学園』のほうが断然呼びやすいし。",
-  "en": "",
+  "en": "\"Shirokuro Academy\" is way easier to say.",
   "box": "message"
  },
  {
   "id": "ev0045-51",
   "jp": "そうそう！　そうなんだよね～。",
-  "en": "",
+  "en": "I know, I know! It really is.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0045-53",
   "jp": "学力が少し上がった \\n幸運が上がった",
-  "en": "",
+  "en": "Academics rose a little{br}Luck rose",
   "box": "message"
  },
  {
   "id": "ev0045-141",
   "jp": "白き姫と黒騎手の集う学び舎",
-  "en": "",
+  "en": "School Where White Princesses and Black Kites Gather",
   "box": "choice"
  },
  {
   "id": "ev0045-142",
   "jp": "白き百合と黒薔薇の集う学園",
-  "en": "",
+  "en": "Academy Where White Lilies and Black Roses Gather",
   "box": "choice"
  },
  {
   "id": "ev0045-143",
   "jp": "白き姫と黒騎士の集う学び舎",
-  "en": "",
+  "en": "School Where White Princesses and Black Knights Gather",
   "box": "choice"
  }
 ]

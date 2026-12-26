@@ -2,37 +2,37 @@
  {
   "id": "ev0157-25",
   "jp": "（{eg}は出かける予定あるのかな？\\n　この近所なら僕が案内できそうなんだけど‥‥。）",
-  "en": "",
+  "en": "(I wonder if {eg} has any plans to go out? I could probably show her around the neighborhood...)",
   "box": "message"
  },
  {
   "id": "ev0157-26",
   "jp": "（アリアか‥‥。不可解な部分が多いけど\\n　悪い子じゃないとは思うし、気になるよな。）",
-  "en": "",
+  "en": "(Aria, huh... There's a lot about her I don't get, but I don't think she's a bad kid, and I am curious.)",
   "box": "message"
  },
  {
   "id": "ev0157-27",
   "jp": "（呉尾先輩と出かけられたらいいよな‥‥。\\n　あの動物たちは難敵だけど。）",
-  "en": "",
+  "en": "(It'd be nice if I could go out with Kureo-senpai... Those animals are tough customers, though.)",
   "box": "message"
  },
  {
   "id": "ev0157-103",
   "jp": "江賀さんを誘おう",
-  "en": "",
+  "en": "Invite Ega-san",
   "box": "choice"
  },
  {
   "id": "ev0157-104",
   "jp": "アリアを誘おう",
-  "en": "",
+  "en": "Invite Aria",
   "box": "choice"
  },
  {
   "id": "ev0157-105",
   "jp": "呉尾先輩を誘おう",
-  "en": "",
+  "en": "Invite Kureo-senpai",
   "box": "choice"
  }
 ]

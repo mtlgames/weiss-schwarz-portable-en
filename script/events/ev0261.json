@@ -2,668 +2,668 @@
  {
   "id": "ev0261-22",
   "jp": "（あれから数日が過ぎた‥‥。）",
-  "en": "",
+  "en": "(Several days have passed since then...)",
   "box": "message"
  },
  {
   "id": "ev0261-25",
   "jp": "（僕は未だにカップ戦でのパートナーを\\n　決められずにいる。）",
-  "en": "",
+  "en": "(I still haven't been able to decide on a partner for the Cup Tournament.)",
   "box": "message"
  },
  {
   "id": "ev0261-26",
   "jp": "（何人かの人からは、パートナーへの立候補を\\n　申し出られたりもしたけれど‥‥）",
-  "en": "",
+  "en": "(A few people have even volunteered to be my partner, but...)",
   "box": "message"
  },
  {
   "id": "ev0261-27",
   "jp": "（その時に、どうしても頭の中にアリアの姿が\\n　浮かんでしまい、返事の言葉が出なかった。）",
-  "en": "",
+  "en": "(Every time, Aria would come to mind no matter what I did, and the words to answer them wouldn't come out.)",
   "box": "message"
  },
  {
   "id": "ev0261-28",
   "jp": "（アリア‥‥君はどうしてあんな事を‥‥\\n　僕は‥‥僕はきっと‥‥！）",
-  "en": "",
+  "en": "(Aria... Why did you do something like that...? I... I'm sure I...!)",
   "box": "message"
  },
  {
   "id": "ev0261-29",
   "jp": "うわ！？　なんだ一体‥‥\\nえ、猫？　どこから出てきたんだ？",
-  "en": "",
+  "en": "Whoa!? What the...? Huh, a cat? Where'd you come from?",
   "box": "message"
  },
  {
   "id": "ev0261-31",
   "jp": "ヨヅキアリア　カラノ　デンレイ　ダ。",
-  "en": "",
+  "en": "MESSAGE. FROM. ARIA. YOZUKI.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0261-32",
   "jp": "（しゃ、喋った！？\\n　‥‥って、アリアだって！？）",
-  "en": "",
+  "en": "(I-It talked!? ...Wait, did it say Aria!?)",
   "box": "message"
  },
  {
   "id": "ev0261-33",
   "jp": "ホンジツ　ジュウロクジ　ニ\\nセイヒツノマ　ニテ　マツ　イジョウ。",
-  "en": "",
+  "en": "WILL. AWAIT. YOU. TODAY. AT. 1600. IN. ARK. CHAMBER. END. OF. MESSAGE.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0261-34",
   "jp": "え、それってどういう‥‥。",
-  "en": "",
+  "en": "Huh? What's that supposed to mean...?",
   "box": "message"
  },
  {
   "id": "ev0261-35",
   "jp": "消えた‥‥。今のはさしずめ‥‥\\nアリアの使い魔‥‥ってところだろうな。",
-  "en": "",
+  "en": "It vanished... I guess that must've been... something like Aria's familiar...",
   "box": "message"
  },
  {
   "id": "ev0261-36",
   "jp": "（でも、どうして今更アリアが僕に‥‥。）",
-  "en": "",
+  "en": "(But why would Aria want me now, after all this...?)",
   "box": "message"
  },
  {
   "id": "ev0261-38",
   "jp": "（いいや、むしろ丁度いい！\\n　僕の気持ちをはっきりさせるためにも‥‥！）",
-  "en": "",
+  "en": "(No, this is actually perfect! I need to get my own feelings straight, too...!)",
   "box": "message"
  },
  {
   "id": "ev0261-39",
   "jp": "（もうすぐ約束の１６時か‥‥。急がないと‥‥。）",
-  "en": "",
+  "en": "(It's almost 1600, the time she gave me... I've gotta hurry...)",
   "box": "message"
  },
  {
   "id": "ev0261-40",
   "jp": "ごめん、アリア、待たせちゃったかな？\\n掃除のやり直しを命じられちゃって‥‥。",
-  "en": "",
+  "en": "Sorry, Aria, did I keep you waiting? They made me do my cleaning duty all over again...",
   "box": "message"
  },
  {
   "id": "ev0261-41",
   "jp": "‥‥って、あれ？　‥‥アリア？",
-  "en": "",
+  "en": "...Wait, huh? ...Aria?",
   "box": "message"
  },
  {
   "id": "ev0261-43",
   "jp": "ここだ、{given}。",
-  "en": "",
+  "en": "I am here, {given}.",
   "box": "message",
   "speaker": "アリアの声"
  },
  {
   "id": "ev0261-45",
   "jp": "ああ、そこにいたのか。気付かなかったよ。\\n‥‥それで、君の使い魔が言ってた用事ってのは？",
-  "en": "",
+  "en": "Oh, there you are. I didn't notice you. ...So, what was that business your familiar mentioned?",
   "box": "message"
  },
  {
   "id": "ev0261-47",
   "jp": "{given}に聞きたいことがあってな‥‥。",
-  "en": "",
+  "en": "There is something I wish to ask you, {given}...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-49",
   "jp": "‥‥なにかな？",
-  "en": "",
+  "en": "...What is it?",
   "box": "message"
  },
  {
   "id": "ev0261-50",
   "jp": "‥‥次のカップ戦のパートナーは見つかったのか？",
-  "en": "",
+  "en": "...Have you found a partner for the coming Cup Tournament?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-52",
   "jp": "‥‥そのことか。",
-  "en": "",
+  "en": "...So that's what this is about.",
   "box": "message"
  },
  {
   "id": "ev0261-54",
   "jp": "どうした？　わたしの質問に答えよ！",
-  "en": "",
+  "en": "What is the matter? Answer my question!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-56",
   "jp": "‥‥見つけてなんか、ないよ。",
-  "en": "",
+  "en": "...No, I haven't found anyone.",
   "box": "message"
  },
  {
   "id": "ev0261-57",
   "jp": "なんと‥‥。まさかと思って呼び出したのだが、\\n天啓は真であったか‥‥。",
-  "en": "",
+  "en": "What...? I summoned you thinking it could not be so, yet the revelation from heaven was true...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-59",
   "jp": "‥‥アリア。\\n僕は君以外の子と組む気なんてないんだ‥‥。",
-  "en": "",
+  "en": "...Aria. I don't want to team up with any girl but you...",
   "box": "message"
  },
  {
   "id": "ev0261-60",
   "jp": "ヘルト・ゼーレンを自分のモノにするなんて、\\n危険すぎるよ。頼むから考え直してくれないか？",
-  "en": "",
+  "en": "Trying to make Held Seelen your own is way too dangerous. Please, won't you think it over again?",
   "box": "message"
  },
  {
   "id": "ev0261-61",
   "jp": "やだ！",
-  "en": "",
+  "en": "Don't wanna!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-63",
   "jp": "ヘルト・ゼーレンのチカラが手に入るチャンスを\\n棒に振るなど、わたしにはできぬ！",
-  "en": "",
+  "en": "I could never throw away a chance to gain the power of Held Seelen!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-65",
   "jp": "アリア‥‥。\\nどうして、そこまでチカラを求めるんだよ？",
-  "en": "",
+  "en": "Aria... Why do you want power that badly?",
   "box": "message"
  },
  {
   "id": "ev0261-66",
   "jp": "君には優秀な頭脳がある。\\nその気になれば、世界経済を牛耳ることだって‥‥。",
-  "en": "",
+  "en": "You've got a brilliant mind. If you felt like it, you could even have the whole world's economy under your thumb...",
   "box": "message"
  },
  {
   "id": "ev0261-67",
   "jp": "なのに、なんで！？\\n世界を滅ぼすチカラなんて、必要ないじゃないか！？",
-  "en": "",
+  "en": "So why!? You don't need the power to destroy the world!",
   "box": "message"
  },
  {
   "id": "ev0261-68",
   "jp": "わたしは、このセカイを１から作り直したいのだ。\\n‥‥気に入らぬ。なにもかもが気に入らぬ。",
-  "en": "",
+  "en": "I wish to remake this world from scratch. ...I do not like it. I do not like any of it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-70",
   "jp": "くだらぬ法律、くだらぬ戦争、くだらぬ宗教‥‥\\nそんなモノに取り憑かれたくだらぬ人間‥‥。",
-  "en": "",
+  "en": "Worthless laws, worthless wars, worthless religions... And the worthless humans possessed by such things...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-72",
   "jp": "それらをすべて消去してやりたいのだ、わたしは。",
-  "en": "",
+  "en": "I want to erase every last bit of it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-74",
   "jp": "消してどうなるの？",
-  "en": "",
+  "en": "And what happens after you erase it?",
   "box": "message"
  },
  {
   "id": "ev0261-77",
   "jp": "‥‥そりゃあ、僕にだっていろいろ不満はあるよ。\\n正直、いなくなればいいと思った人もいるよ。",
-  "en": "",
+  "en": "...I mean, sure, there's plenty I'm not happy with, too. Honestly, there've been people I wished would just disappear.",
   "box": "message"
  },
  {
   "id": "ev0261-78",
   "jp": "でもね、アリア。気に入らない人をみんな消しても、\\n幸せになんてなれないんだよ。",
-  "en": "",
+  "en": "But you know, Aria, even if you erased everyone you don't like, that would never make you happy.",
   "box": "message"
  },
  {
   "id": "ev0261-79",
   "jp": "幸せだと‥‥？",
-  "en": "",
+  "en": "Happy, you say...?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-81",
   "jp": "わたしの求めておるモノがなんなのか、\\nそなたは知っておるのか？",
-  "en": "",
+  "en": "Do you even know what it is that I am seeking?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-84",
   "jp": "‥‥チカラさえあれば時間さえ支配できる。\\n時間が支配できれば宇宙の終末だって防げる。",
-  "en": "",
+  "en": "...With enough power, one can rule even time. And if one can rule time, one can prevent even the end of the universe.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-86",
   "jp": "わたしの好きな{given}と菜々を\\n永遠に生かすことだって出来るのだ！",
-  "en": "",
+  "en": "I could even let the ones I love, you and Nana, live forever, {given}!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-88",
   "jp": "これこそが、わたしの求める幸せであることを\\nなぜわからぬのだ、{given}は！？",
-  "en": "",
+  "en": "That is the very happiness I seek! Why can you not understand that, {given}!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-91",
   "jp": "君の気持ちはありがたいけど、\\nもっと違うやり方があるはずだよ。",
-  "en": "",
+  "en": "I'm grateful that you feel that way, but there has to be another way to do it.",
   "box": "message"
  },
  {
   "id": "ev0261-92",
   "jp": "君の頭なら、ヘルト・ゼーレンに頼らなくても、\\nきっと見つけ出せるはずだよ！",
-  "en": "",
+  "en": "With a mind like yours, I'm sure you can find one, even without relying on Held Seelen!",
   "box": "message"
  },
  {
   "id": "ev0261-93",
   "jp": "‥‥確かに、そうかも知れぬ。\\nあの人に造られた、この『人型』ならばな‥‥。",
-  "en": "",
+  "en": "...Perhaps that is so. For this 'human shape' which that person created, it may well be...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-95",
   "jp": "人型‥‥？\\nアリア、君はなにを言って‥‥？",
-  "en": "",
+  "en": "Human shape...? Aria, what are you talking about...?",
   "box": "message"
  },
  {
   "id": "ev0261-96",
   "jp": "わたしは人のカタチをした、べつの生物‥‥。\\n夜月マリに造られたピノッキオなのだ。",
-  "en": "",
+  "en": "I am a different creature, in the shape of a human... I am a Pinocchio, made by Mari Yozuki.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-98",
   "jp": "そんなバカな‥‥。\\nどう見ても人間じゃないか、君は！？",
-  "en": "",
+  "en": "That's crazy... Anyone can see that you're human!",
   "box": "message"
  },
  {
   "id": "ev0261-99",
   "jp": "よい機会だから真実を話しておこう。\\nわたしは遺伝子の組替えで誕生したバイオロイドだ。",
-  "en": "",
+  "en": "This is a good opportunity, so let me tell you the truth. I am a bioroid, born of genetic recombination.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-101",
   "jp": "開発ナンバー、Ｇ－１０００。\\n『Ｇ線』とも読めるゆえ、アリアと名付けられた。",
-  "en": "",
+  "en": "My development number is G-1000. In Japanese, 'sen' means both 'thousand' and 'string.' Hence, Aria on the G String.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-103",
   "jp": "まさか‥‥。",
-  "en": "",
+  "en": "It can't be...",
   "box": "message"
  },
  {
   "id": "ev0261-104",
   "jp": "クイーンとなり得る優秀な人間を人工的に造る。\\nそれが学園側が夜月マリに与えたミッションだ。",
-  "en": "",
+  "en": "To artificially create a superior human who could become Queen. That was the mission the academy gave to Mari Yozuki.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-106",
   "jp": "{given}も見たであろう、\\nこの学園に通う、里子に出された姉妹たちを。",
-  "en": "",
+  "en": "You have seen them too, {given}. The sisters who were sent out to foster homes, and who now attend this academy.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-108",
   "jp": "あのアリアによく似た子たちのことか‥‥。",
-  "en": "",
+  "en": "You mean those girls who look so much like you, Aria...",
   "box": "message"
  },
  {
   "id": "ev0261-109",
   "jp": "わたしは失敗作呼ばわりしたが、\\n彼女たちのいずれもが学園側の要望は満たしておる。",
-  "en": "",
+  "en": "I called them failures, but every one of them meets what the academy asked for.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-111",
   "jp": "だが、夜月マリの狙いは、その遥か先にあった。\\n‥‥記憶の遺伝だ。",
-  "en": "",
+  "en": "But Mari Yozuki had set her sights far beyond that. ...On the inheritance of memory.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-113",
   "jp": "記憶の遺伝‥‥？",
-  "en": "",
+  "en": "The inheritance of memory...?",
   "box": "message"
  },
  {
   "id": "ev0261-114",
   "jp": "いかに優秀な資質を受け継いだとしても、\\n１から物事を学習していくのではロスが生じる。",
-  "en": "",
+  "en": "However superior the traits one inherits, there is loss if one must learn everything from the very beginning.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-116",
   "jp": "だからあの人は、自分の学習してきたことのすべてを\\n新たな命にそっくり持たせようとしたのだ。",
-  "en": "",
+  "en": "And so that person sought to endow a new life with the whole of everything she herself had ever learned.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-118",
   "jp": "そして、２７万８０００の候補の中から、最も\\n有効と思われる１４通りがプロジェクト化された。",
-  "en": "",
+  "en": "Then, out of 278,000 candidates, the 14 deemed most viable were made into projects.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-120",
   "jp": "しかし、その中で成功したのは、\\nＧ－１０００、わたしだけだった‥‥。",
-  "en": "",
+  "en": "But of those, the only success was G-1000. Only me...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-122",
   "jp": "更にわたしは、\\n老化の遅延の試験も兼ねさせられておる。",
-  "en": "",
+  "en": "What is more, I am made to double as a test of delayed aging.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-124",
   "jp": "老化の‥‥遅延？",
-  "en": "",
+  "en": "Delayed... aging?",
   "box": "message"
  },
  {
   "id": "ev0261-125",
   "jp": "宇宙も生物もエントロピーの低下は免れぬ。",
-  "en": "",
+  "en": "Neither the universe nor any living thing can escape a decrease in entropy.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-127",
   "jp": "えーと‥‥？",
-  "en": "",
+  "en": "Um...?",
   "box": "message"
  },
  {
   "id": "ev0261-128",
   "jp": "‥‥平たく言うと、\\n万物は必ず老い、やがて死を迎えるということだ。",
-  "en": "",
+  "en": "...Put plainly, all things must grow old, and in time, meet their death.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-130",
   "jp": "であるなら、ひとつの個体の寿命を\\n単に延ばすのは、まったくもって得策ではない。",
-  "en": "",
+  "en": "That being so, merely extending the lifespan of a single individual is by no means the best plan.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-132",
   "jp": "クイーンを長期に渡り第一線で活躍させるためには、\\n個体の老化を遅らせるのが、最も有効な手段なのだ。",
-  "en": "",
+  "en": "For a Queen to remain active on the front line over the long term, the most effective means is to slow her aging.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-134",
   "jp": "‥‥わたしの肉体は通常の６６％の速度で老化する。\\n初等部中学年相応の身体なのは、そのためだ。",
-  "en": "",
+  "en": "...My flesh ages at 66% of the normal speed. That is why I have the body of a child midway through elementary school.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-137",
   "jp": "一方的に義務と使命を押し付けた夜月マリは\\n決して許せる存在ではない‥‥。",
-  "en": "",
+  "en": "Mari Yozuki, who forced duty and mission upon me without a word of my consent, is someone I can never forgive...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-139",
   "jp": "わたしは人間ではないがロボットでもない。命令に\\n盲目的に従う機械などと一緒にはされたくないのだ！",
-  "en": "",
+  "en": "I am not human, but neither am I a robot. I will not be lumped in with machines that blindly follow orders!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-141",
   "jp": "（アリアの機械嫌いは、このためだったのか‥‥。）",
-  "en": "",
+  "en": "(So this is the reason Aria hates machines...)",
   "box": "message"
  },
  {
   "id": "ev0261-142",
   "jp": "だが、その一方で、素晴らしいチカラを与えてくれた\\n偉大なる科学者として尊敬しておるのも事実だ。",
-  "en": "",
+  "en": "Yet at the same time, it is also true that I respect her as the great scientist who gave me such wonderful power.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-144",
   "jp": "優秀な頭脳、運動能力、甚大なる知識、裕福な環境、\\nすべてを与えてくれた偉大なる恩人だ。",
-  "en": "",
+  "en": "A superior mind, athletic ability, immense knowledge, a life of wealth. I owe a great debt to her for giving me all of it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-146",
   "jp": "‥‥だから、あの人は殺しはせぬ。",
-  "en": "",
+  "en": "...And that is why I will not kill that person.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-148",
   "jp": "まさか、君が夜月博士を‥‥？",
-  "en": "",
+  "en": "Don't tell me you're the one who... did that to Dr. Yozuki...?",
   "box": "message"
  },
  {
   "id": "ev0261-149",
   "jp": "そうだ。原子レベルに分解し、\\nこの水晶玉の中の疑似ブラックホールに閉じ込めた。",
-  "en": "",
+  "en": "I am. I broke her down to the atomic level, and locked her in the simulated black hole inside this crystal ball.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-151",
   "jp": "分解！？\\nそれって、要するに殺したってことじゃ‥‥？",
-  "en": "",
+  "en": "Broke her down!? But doesn't that basically mean you killed her...?",
   "box": "message"
  },
  {
   "id": "ev0261-152",
   "jp": "分解した物は再構築すれば元通りになる。\\nだから、殺しておらぬ。だから、わたしは悪くない！",
-  "en": "",
+  "en": "What is broken down can be rebuilt just as it was. So I did not kill her. So I did nothing wrong!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-154",
   "jp": "いや、むしろ、感謝してもらわねばのう‥‥。\\nある意味、永遠の若さを与えてやったのだから。",
-  "en": "",
+  "en": "No, if anything, she ought to be thanking me... In a sense, I have given her eternal youth.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-156",
   "jp": "夜月マリよ、ブラックホールの中から見ておれ。\\n科学とオカルトが融合した超科学時代の幕開けを！",
-  "en": "",
+  "en": "Watch from inside your black hole, Mari Yozuki! Watch the dawn of the age of superscience, where science and occult are one!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-158",
   "jp": "アリア‥‥君は夜月博士を超えるために、\\nオカルトにハマっていったんだね‥‥。",
-  "en": "",
+  "en": "Aria... You got so deep into the occult because you wanted to surpass Dr. Yozuki, didn't you...?",
   "box": "message"
  },
  {
   "id": "ev0261-159",
   "jp": "ほーう‥‥よくぞ見抜いたな。\\nさすがは、わたしの運命の人だ。",
-  "en": "",
+  "en": "Oho... You did well to see through me. That is my destined one for you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-161",
   "jp": "なっ‥‥！？　なにを泣いておるのだ！？",
-  "en": "",
+  "en": "Wha...!? What are you crying for!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-163",
   "jp": "君はすべてを与えられたって言ったけど‥‥\\nなにも与えられてなんか、いないんだ‥‥。",
-  "en": "",
+  "en": "You said you were given everything... But you haven't been given anything at all...",
   "box": "message"
  },
  {
   "id": "ev0261-165",
   "jp": "たわけたことを申すな！\\nわたしは生まれながらの天才であるのだぞ！？",
-  "en": "",
+  "en": "Do not talk such nonsense! I am a born genius, I will have you know!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-167",
   "jp": "確かに君なら神にも悪魔にもなれるだろう。\\nでもね、今のままじゃ決して人間になれない‥‥。",
-  "en": "",
+  "en": "Sure, you could probably become a god or a devil. But the way you are now, you'll never be able to become human...",
   "box": "message"
  },
  {
   "id": "ev0261-168",
   "jp": "本当は僕らと同じ\\n人間になりたかったんじゃないのか‥‥？",
-  "en": "",
+  "en": "Isn't the truth that you wanted to be human, just like the rest of us...?",
   "box": "message"
  },
  {
   "id": "ev0261-171",
   "jp": "（アリア‥‥今の僕には、君を抱きしめること\\n　くらいしかできない‥‥でも‥‥でも‥‥！）",
-  "en": "",
+  "en": "(Aria... Right now, all I can do is hold you in my arms... But... But still...!)",
   "box": "message"
  },
  {
   "id": "ev0261-172",
   "jp": "僕が必ず人間にしてあげるから‥‥。\\nすべての呪縛から解放してあげるから‥‥。",
-  "en": "",
+  "en": "I'll make you human, I promise... I'll set you free from everything that binds you...",
   "box": "message"
  },
  {
   "id": "ev0261-173",
   "jp": "だから、ヘルト・ゼーレンを封じよう！\\n君と一緒に未来を歩むために‥‥！",
-  "en": "",
+  "en": "So let's seal Held Seelen away! So that I can walk into the future together with you...!",
   "box": "message"
  },
  {
   "id": "ev0261-174",
   "jp": "{given}‥‥\\n本当にわたしを人間にできるのか？",
-  "en": "",
+  "en": "{given}... Can you truly make me human?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-176",
   "jp": "ああ、できるさ！",
-  "en": "",
+  "en": "Yeah, I can!",
   "box": "message"
  },
  {
   "id": "ev0261-177",
   "jp": "人ってのはね、生まれてなってるものじゃなく、\\n生まれてから、なっていくものなんだ。",
-  "en": "",
+  "en": "See, a human isn't something you are because you were born. It's something you become, after you're born.",
   "box": "message"
  },
  {
   "id": "ev0261-178",
   "jp": "君が夜月博士から与えられなかったもの、\\n僕が与えていってあげるよ‥‥。",
-  "en": "",
+  "en": "All the things Dr. Yozuki never gave you, I'll give them to you, one by one...",
   "box": "message"
  },
  {
   "id": "ev0261-179",
   "jp": "‥‥その言葉、偽りであったら承知せぬからな。",
-  "en": "",
+  "en": "...If those words turn out to be a lie, I shall not forgive you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0261-181",
   "jp": "うん。約束する。",
-  "en": "",
+  "en": "Yeah. I promise.",
   "box": "message"
  },
  {
   "id": "ev0261-182",
   "jp": "（こうして、アリアは自分の野望を封印し、\\n　僕と一緒に戦うことを約束してくれた。）",
-  "en": "",
+  "en": "(And so Aria sealed away her ambition, and promised to fight by my side.)",
   "box": "message"
  },
  {
   "id": "ev0261-183",
   "jp": "（ひとまずはパートナーなしで戦うことは\\n　避けられたが、事態は決して好転していない。）",
-  "en": "",
+  "en": "(For now, I've avoided having to fight without a partner, but the situation hasn't gotten any better.)",
   "box": "message"
  },
  {
   "id": "ev0261-184",
   "jp": "（オカルト好きのアリアの知識を以てしても、\\n　ヘルト・ゼーレンは謎の存在なのだという。）",
-  "en": "",
+  "en": "(Even with everything Aria knows from her love of the occult, she says Held Seelen is a mystery to her.)",
   "box": "message"
  },
  {
   "id": "ev0261-185",
   "jp": "（未知の相手じゃ対策も立てられないけど、\\n　とにかく、なんとかするしかない‥‥。）",
-  "en": "",
+  "en": "(We can't plan for an opponent we know nothing about, but we'll just have to manage somehow...)",
   "box": "message"
  },
  {
   "id": "ev0261-186",
   "jp": "（アリアとの約束を果たすためにも、\\n　絶対に負けられないのだから‥‥！）",
-  "en": "",
+  "en": "(Because if I'm going to keep my promise to Aria, there's no way I can lose...!)",
   "box": "message"
  }
 ]

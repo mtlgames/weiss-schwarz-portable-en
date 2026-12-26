@@ -2,255 +2,255 @@
  {
   "id": "ev0184-19",
   "jp": "（うわあ、食堂、メチャ込みじゃん。\\n　ランチを頼む前に確認しとくんだった‥‥。）",
-  "en": "",
+  "en": "(Whoa, the cafeteria's totally packed. I should've checked before I ordered lunch...)",
   "box": "message"
  },
  {
   "id": "ev0184-22",
   "jp": "（しょうがない、空いてる席をさがすか‥‥。\\n　えーと‥‥。）",
-  "en": "",
+  "en": "(Oh, well. Guess I'll look for a free seat... Let's see...)",
   "box": "message"
  },
  {
   "id": "ev0184-23",
   "jp": "（‥‥空いてる席、発見！\\n　っと、あそこにいるのは‥‥。）",
-  "en": "",
+  "en": "(...Free seat spotted! And hey, isn't that...?)",
   "box": "message"
  },
  {
   "id": "ev0184-24",
   "jp": "天珀さん、隣、いいかな？",
-  "en": "",
+  "en": "Ameku-san, mind if I sit next to you?",
   "box": "message"
  },
  {
   "id": "ev0184-26",
   "jp": "ええ、どうぞ。",
-  "en": "",
+  "en": "Not at all. Go ahead.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0184-28",
   "jp": "あれ‥‥？　天珀さんの食べてるの、なに？",
-  "en": "",
+  "en": "Huh...? What's that you're eating, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0184-29",
   "jp": "ああ、これのこと？　名前は特にないわ。\\n私専用の特別メニューだから。",
-  "en": "",
+  "en": "Oh, this? It doesn't really have a name. It's a special menu, just for me.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0184-31",
   "jp": "オーダーメイド・ランチってわけ？",
-  "en": "",
+  "en": "So it's like a made-to-order lunch?",
   "box": "message"
  },
  {
   "id": "ev0184-32",
   "jp": "そんなにいいモノじゃないわよ。\\n主治医の指示で作られたメニューですもの。",
-  "en": "",
+  "en": "It's nothing so grand. The menu was drawn up on my doctor's instructions, after all.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0184-34",
   "jp": "（主治医？\\n　あの噂‥‥やっぱり、ほんとなのかな‥‥？）",
-  "en": "",
+  "en": "(Her doctor? So maybe that rumor... really is true...?)",
   "box": "message"
  },
  {
   "id": "ev0184-35",
   "jp": "（主治医‥‥か。）",
-  "en": "",
+  "en": "(Her doctor... huh?)",
   "box": "message"
  },
  {
   "id": "ev0184-36",
   "jp": "しかも、同じものを毎日。",
-  "en": "",
+  "en": "And it's the same thing every single day.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0184-38",
   "jp": "‥‥なんか、修業僧みたいだね。\\n天珀さんのイメージには合ってるけど。",
-  "en": "",
+  "en": "...You're kind of like a monk in training. It does fit your image, though, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0184-39",
   "jp": "あなた、ケンカ売りにここに座ったわけ？",
-  "en": "",
+  "en": "Did you sit down here just to pick a fight with me?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0184-42",
   "jp": "うへえ‥‥僕なら３日でギブアップだよ。\\nよく続けられるね、君は。",
-  "en": "",
+  "en": "Ugh... I'd give up in three days. I'm amazed you can keep it up.",
   "box": "message"
  },
  {
   "id": "ev0184-43",
   "jp": "薬と同じ感覚と割り切っているから。\\n‥‥それに、夜は割と自由だから。",
-  "en": "",
+  "en": "I simply tell myself it's the same as taking medicine. ...Besides, I'm fairly free to choose at night.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0184-45",
   "jp": "それで味の方は？　‥‥美味しい？",
-  "en": "",
+  "en": "So, how's the taste? ...Is it any good?",
   "box": "message"
  },
  {
   "id": "ev0184-46",
   "jp": "１５点ってところかしら‥‥。一口食べてみる？",
-  "en": "",
+  "en": "I'd give it about 15 points out of 100... Would you like to try a bite?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0184-48",
   "jp": "いえ、結構です。",
-  "en": "",
+  "en": "No, thank you.",
   "box": "message"
  },
  {
   "id": "ev0184-49",
   "jp": "でもね、栄養価が高い点は評価できるのよ。\\n主治医にもっと味のセンスがあればよかったのに。",
-  "en": "",
+  "en": "I do give it credit for being highly nutritious, though. If only my doctor had a better sense of taste.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0184-51",
   "jp": "天珀さんは料理とかしないの？",
-  "en": "",
+  "en": "Don't you ever cook, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0184-54",
   "jp": "ああ、いや‥‥お医者さんから必要な栄養を聞いて、\\n自分好みの味を作ればどうかなって思ったんだよ。",
-  "en": "",
+  "en": "Oh, no, I just meant... you could ask your doctor what nutrients you need, then make something that suits your taste.",
   "box": "message"
  },
  {
   "id": "ev0184-55",
   "jp": "でも、料理ができないんなら、しょうがないよね。",
-  "en": "",
+  "en": "But if you can't cook, then I guess that's that.",
   "box": "message"
  },
  {
   "id": "ev0184-56",
   "jp": "ちょっと待ちなさいよ！\\n誰がいつどこで料理ができないって言ったのよ！？",
-  "en": "",
+  "en": "Now wait just a minute! Who said I can't cook!? When!? Where!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0184-58",
   "jp": "‥‥できるの？",
-  "en": "",
+  "en": "...You can?",
   "box": "message"
  },
  {
   "id": "ev0184-59",
   "jp": "と、当然でしょ！　作ろうと思えば作れるわよ！",
-  "en": "",
+  "en": "O-Of course I can! If I felt like cooking, I could cook!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0184-61",
   "jp": "つまり、作れないんじゃなくて、作らないと？",
-  "en": "",
+  "en": "So it's not that you can't cook, it's that you don't?",
   "box": "message"
  },
  {
   "id": "ev0184-62",
   "jp": "ま、まあ、そんなとこかしら。　専門の職業の人が\\nいるのに、敢えて自分が作る必要を感じないのよ。",
-  "en": "",
+  "en": "W-Well, something like that. There are professionals for it, so I see no need to go out of my way to do it myself.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0184-64",
   "jp": "ふうーん‥‥。\\n（怪しいモンだけどな‥‥。）",
-  "en": "",
+  "en": "Hmmm... (Sounds pretty fishy to me...)",
   "box": "message"
  },
  {
   "id": "ev0184-65",
   "jp": "あっ‥‥なに、その疑惑の眼差しは！？\\nまさか、あなた、疑ってるの！？",
-  "en": "",
+  "en": "Ah... What is that skeptical look for!? Don't tell me you doubt me!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0184-67",
   "jp": "いんや、べっつにぃ‥‥。\\n（意外と鋭いな‥‥。）",
-  "en": "",
+  "en": "Nah, not at aaall... (She's sharper than I thought...)",
   "box": "message"
  },
  {
   "id": "ev0184-68",
   "jp": "なら、いいけど‥‥。\\nほんとに料理はできるんだからね！",
-  "en": "",
+  "en": "Well, all right, then... But I really can cook, you know!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0184-70",
   "jp": "はいはい‥‥。\\n（きっと理論の上では、なんだろうな。）",
-  "en": "",
+  "en": "Okay, okay... (In theory, I bet.)",
   "box": "message"
  },
  {
   "id": "ev0184-71",
   "jp": "それよか、温かいうちに食べた方が\\nダメージは少ないと思うけど？",
-  "en": "",
+  "en": "Anyway, I think you'd take less damage if you ate that while it's still warm.",
   "box": "message"
  },
  {
   "id": "ev0184-72",
   "jp": "当然わかってるわよ、そんなことくらい。",
-  "en": "",
+  "en": "Naturally, I'm well aware of that.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0184-74",
   "jp": "（天珀さん、毎日同じ昼メシだなんて、\\n　さすがに同情するよ‥‥。）",
-  "en": "",
+  "en": "(The same lunch every single day... I've got to feel sorry for Ameku-san there...)",
   "box": "message"
  },
  {
   "id": "ev0184-75",
   "jp": "（いったい、どんな病気なんだろう？）",
-  "en": "",
+  "en": "(What kind of illness does she have, anyway?)",
   "box": "message"
  },
  {
   "id": "ev0184-178",
   "jp": "修業僧みたいだね",
-  "en": "",
+  "en": "You're like a monk in training",
   "box": "choice"
  },
  {
   "id": "ev0184-179",
   "jp": "３日で飽きそう‥‥",
-  "en": "",
+  "en": "I'd be sick of it in three days...",
   "box": "choice"
  },
  {
   "id": "ev0184-180",
   "jp": "美味しいの‥‥？",
-  "en": "",
+  "en": "Is it any good...?",
   "box": "choice"
  }
 ]

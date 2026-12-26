@@ -2,108 +2,108 @@
  {
   "id": "ev0139-19",
   "jp": "（今日は、学年末におこなわれる、\\n　全生徒参加必須のファイト大会、カップ戦だ。）",
-  "en": "",
+  "en": "(Today's the Cup Tournament, the fighting tournament at the end of the school year. Every student has to enter.)",
   "box": "message"
  },
  {
   "id": "ev0139-22",
   "jp": "（学園側の生徒に対するＷＳでの正式な評価が、\\n　この１日で確定されるという運命の日‥‥）",
-  "en": "",
+  "en": "(The fateful day when the academy decides, once and for all, how we officially rank in Weiss Schwarz...)",
   "box": "message"
  },
  {
   "id": "ev0139-23",
   "jp": "（ヴァイスシュヴァルツの腕を一年間磨いてきたのは\\n　この日の為だと言っても過言ではない、そうだ。）",
-  "en": "",
+  "en": "(It's no exaggeration to say we've spent the whole year honing our Weiss Schwarz skills for this day. Or so they say.)",
   "box": "message"
  },
  {
   "id": "ev0139-24",
   "jp": "（とにかく、この一年でどれだけ力がついたのか\\n　試してみるには絶好の機会だ！）",
-  "en": "",
+  "en": "(Anyway, it's the perfect chance to test how much stronger I've gotten this year!)",
   "box": "message"
  },
  {
   "id": "ev0139-25",
   "jp": "（当たって砕けろの精神で、全力で挑むのみ！\\n　よーし、気合入れていくぞ！！）",
-  "en": "",
+  "en": "(Go for broke, and give it everything I've got! All right, time to get fired up!!)",
   "box": "message"
  },
  {
   "id": "ev0139-26",
   "jp": "（次はいよいよ決勝戦か‥‥。）",
-  "en": "",
+  "en": "(Next up is the final match, at last...)",
   "box": "message"
  },
  {
   "id": "ev0139-27",
   "jp": "（なんとかここまで勝ち残ってこれたんだ。\\n　なら！　優勝目指すっきゃないよな、男なら！）",
-  "en": "",
+  "en": "(I managed to make it this far. In that case, any real man would have to go for the win!)",
   "box": "message"
  },
  {
   "id": "ev0139-28",
   "jp": "（で、誰なんだ、僕の決勝戦の相手は‥‥？）",
-  "en": "",
+  "en": "(So, who's my opponent in the final...?)",
   "box": "message"
  },
  {
   "id": "ev0139-30",
   "jp": "どうやら、俺とみたいだぜ、{p2}。",
-  "en": "",
+  "en": "Looks like it's me, {p2}.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0139-33",
   "jp": "{kishi}‥‥。\\nお前が決勝の相手なのか‥‥。",
-  "en": "",
+  "en": "{kishi}... So you're my opponent in the final...",
   "box": "message"
  },
  {
   "id": "ev0139-35",
   "jp": "俺たち、まだ１度も対戦したことがなかったよな。\\n２年ラストの試合がお前とは、最高のサプライズだ。",
-  "en": "",
+  "en": "You and me have never played each other, have we? Getting you for my last match of second year is the best surprise ever.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0139-37",
   "jp": "本当に最高だよ。\\n僕も{kishi}‥‥お前と戦ってみたかったんだ。",
-  "en": "",
+  "en": "It really is the best. I've been wanting to fight you, too... {kishi}.",
   "box": "message"
  },
  {
   "id": "ev0139-38",
   "jp": "ははっ、とことん気が合うな、俺たちは。",
-  "en": "",
+  "en": "Haha, we really do think alike, you and me.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0139-40",
   "jp": "だが、手抜きはしないぜ？",
-  "en": "",
+  "en": "But I'm not going easy on you, got it?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0139-42",
   "jp": "ああ、まったく気が合うよ。",
-  "en": "",
+  "en": "Yeah, we sure do think alike.",
   "box": "message"
  },
  {
   "id": "ev0139-43",
   "jp": "んじゃ‥‥行くぜ、{p2}！！",
-  "en": "",
+  "en": "All right... Here I come, {p2}!!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0139-45",
   "jp": "来い、{kishi}！！",
-  "en": "",
+  "en": "Bring it on, {kishi}!!",
   "box": "message"
  }
 ]

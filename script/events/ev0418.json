@@ -2,61 +2,61 @@
  {
   "id": "ev0418-20",
   "jp": "やっぱり、今１番面白い芸人だよな、あのコンビ！",
-  "en": "",
+  "en": "Those two really are the funniest comedy duo around right now!",
   "box": "message"
  },
  {
   "id": "ev0418-24",
   "jp": "ああ、同感だよ。\\nあのギャグのセンスはハンパねーしな！",
-  "en": "",
+  "en": "Yeah, I'm with you. Their sense for gags is out of this world!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0418-27",
   "jp": "お取り込み中のところ、割り込ませてもらうわよ。",
-  "en": "",
+  "en": "Sorry to butt in while you boys are busy.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0418-29",
   "jp": "岸君、今日の放課後、\\n職員室に来てほしいんだけど、いいかしら？",
-  "en": "",
+  "en": "Kishi-kun, I'd like you to come to the faculty room after school today. Is that all right, hon?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0418-30",
   "jp": "ええ、べつに予定はありませんし、構いませんが。",
-  "en": "",
+  "en": "Sure, I don't have any plans, so that's fine.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0418-31",
   "jp": "じゃっ、よろしくねェ。",
-  "en": "",
+  "en": "Okaaay, see you then.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0418-34",
   "jp": "{kishi}‥‥お前、なんか悪いことでもしたのか？",
-  "en": "",
+  "en": "{kishi}... Did you do something bad?",
   "box": "message"
  },
  {
   "id": "ev0418-35",
   "jp": "うんにゃ、身に覚えはねーぜ。\\n‥‥いや、待てよ、アレか？　‥‥それともアレか？",
-  "en": "",
+  "en": "Nope, can't think of a thing. ...No, wait, was it that? ...Or maybe that?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0418-36",
   "jp": "‥‥覚えありまくりじゃん。",
-  "en": "",
+  "en": "...You can think of plenty.",
   "box": "message"
  }
 ]

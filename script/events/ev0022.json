@@ -2,259 +2,259 @@
  {
   "id": "ev0022-19",
   "jp": "ねえ、{given}くん。",
-  "en": "",
+  "en": "Hey, {given}-kun?",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0022-23",
   "jp": "ん？　どうしたの、涼‥‥雪乃さん。\\nわざわざ教室まで。",
-  "en": "",
+  "en": "Hm? What's up, Suzu... Yukino-san? Coming all the way to our classroom...",
   "box": "message"
  },
  {
   "id": "ev0022-26",
   "jp": "家庭科でケーキ作ったんだけど作りすぎちゃってね。\\nよかったら食べてくれないかなあ？",
-  "en": "",
+  "en": "I made way too much cake in home economics today. Would you like to help me eat it?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0022-29",
   "jp": "おおっ、あれが伝説の雪乃ケーキかあ！",
-  "en": "",
+  "en": "Whoa, so that's the legendary Yukino Cake!",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0022-31",
   "jp": "食べた者が極上ヘブンな気分に浸れるというアレか！\\nそんな物を差し出されるとは‥‥羨ましい奴め！",
-  "en": "",
+  "en": "The one that sends anyone who eats it straight to seventh heaven! And she's offering it to him... Lucky dog!",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0022-33",
   "jp": "ひゅーひゅー！　やるねえ、転校生くん！",
-  "en": "",
+  "en": "Woo-woo! Smooth moves, transfer student-kun!",
   "box": "message",
   "speaker": "男子生徒Ｃ"
  },
  {
   "id": "ev0022-34",
   "jp": "（うわ‥‥男子の視線が痛い‥‥。）",
-  "en": "",
+  "en": "(Yikes... The guys are staring daggers at me...)",
   "box": "message"
  },
  {
   "id": "ev0022-35",
   "jp": "ごめん、甘い物はちょっと‥‥。\\n（これ以上、冷やかされたら堪らないしな‥‥。）",
-  "en": "",
+  "en": "Sorry, I'm not big on sweets... (I can't take any more of this teasing...)",
   "box": "message"
  },
  {
   "id": "ev0022-36",
   "jp": "えっ、いつから？　昔は好きだったじゃない。",
-  "en": "",
+  "en": "Huh, since when? You used to love them.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0022-38",
   "jp": "ははーん、さてはダイエットですなあ？\\nわかったわかった、皆まで言うな。",
-  "en": "",
+  "en": "Ahaaa, so we're on a diet, are we? I get it, I get it. Say no more.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0022-40",
   "jp": "でも、ちょっとだけでも食べてほしいから‥‥\\nひと口だけ、置いてくね？　いいかな？",
-  "en": "",
+  "en": "But I'd like you to have at least a little, so... I'll just leave you one bite, okay? Is that all right?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0022-42",
   "jp": "あ、ああ‥‥ありがとう。",
-  "en": "",
+  "en": "Y-Yeah... Thanks.",
   "box": "message"
  },
  {
   "id": "ev0022-43",
   "jp": "じゃあまたね、{given}くん。",
-  "en": "",
+  "en": "See you later, then, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0022-45",
   "jp": "おい、{family}‥‥。\\n今、下の名前で呼ばれてなかったか？",
-  "en": "",
+  "en": "Hey, {family}... Did she just call you by your first name?",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0022-46",
   "jp": "えっ‥‥あ、いや、その‥‥。",
-  "en": "",
+  "en": "Huh...? Oh, no, that was, uh...",
   "box": "message"
  },
  {
   "id": "ev0022-47",
   "jp": "（ふたりの関係に興味津々なクラスのみんなによって\\n　貴重な休み時間が質問タイムと化してしまった。）",
-  "en": "",
+  "en": "(The whole class was dying to know what was going on between us, so I spent my precious break fielding questions.)",
   "box": "message"
  },
  {
   "id": "ev0022-48",
   "jp": "（涼花に悪気はないんだろうけど、\\n　少しは空気読んでくれよなあ‥‥。）",
-  "en": "",
+  "en": "(I know Suzuka doesn't mean any harm, but I wish she'd read the room a little...)",
   "box": "message"
  },
  {
   "id": "ev0022-49",
   "jp": "（あと、ひと口分だけもらったケーキ。おいしくて、\\n　あっという間に口の中で消えていってしまった。）",
-  "en": "",
+  "en": "(And that single bite of cake she gave me... It was so good, it melted away in my mouth in no time.)",
   "box": "message"
  },
  {
   "id": "ev0022-50",
   "jp": "（これなら、素直にもらっとけばよかったかな、\\n　‥‥後悔。）",
-  "en": "",
+  "en": "(I should've just been honest and taken the whole slice... Regrets.)",
   "box": "message"
  },
  {
   "id": "ev0022-52",
   "jp": "体力が少し上がった\\n学力が少し上がった",
-  "en": "",
+  "en": "Stamina rose a little{br}Academics rose a little",
   "box": "message"
  },
  {
   "id": "ev0022-53",
   "jp": "魅力が少し上がった",
-  "en": "",
+  "en": "Charm rose a little",
   "box": "message"
  },
  {
   "id": "ev0022-54",
   "jp": "えーと‥‥気持ちだけ受け取っておくよ。\\n（これ以上、冷やかされたら堪らないしな‥‥。）",
-  "en": "",
+  "en": "Umm... Thanks for thinking of me, but I'll pass. (I can't take any more of this teasing...)",
   "box": "message"
  },
  {
   "id": "ev0022-55",
   "jp": "そ、そう‥‥？　味なら自信あるのになあ‥‥。",
-  "en": "",
+  "en": "O-Oh...? But I'm really confident in how it tastes...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0022-57",
   "jp": "おおっ、あいつ、雪乃さんを悲しませたぞ！",
-  "en": "",
+  "en": "Hey, he just made Yukino-san sad!",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0022-58",
   "jp": "なんてことすんだよ！　ったく、ひどい奴め！",
-  "en": "",
+  "en": "How could you do that!? Man, what a jerk!",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0022-59",
   "jp": "（あっちゃあ‥‥逆効果かよ！？）",
-  "en": "",
+  "en": "(Oh, crap... That totally backfired!?)",
   "box": "message"
  },
  {
   "id": "ev0022-60",
   "jp": "あ、あのさ‥‥やっぱりもらっとこうかな。",
-  "en": "",
+  "en": "Uh, you know... Maybe I'll have some after all.",
   "box": "message"
  },
  {
   "id": "ev0022-61",
   "jp": "うん、そうこなくっちゃね！　はい。",
-  "en": "",
+  "en": "Yeah, now you're talking! Here.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0022-63",
   "jp": "じゃあね、{given}くん！",
-  "en": "",
+  "en": "See you, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0022-64",
   "jp": "おまけに雪乃ケーキを独り占めとは‥‥\\n羨ましい奴め！　あとで俺にも味の感想聞かせろ！",
-  "en": "",
+  "en": "And now he gets the Yukino Cake all to himself... Lucky dog! You'd better tell me how it tastes later!",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0022-65",
   "jp": "え、えーと‥‥あははは。",
-  "en": "",
+  "en": "U-Umm... Ahahaha.",
   "box": "message"
  },
  {
   "id": "ev0022-66",
   "jp": "（涼花のケーキは、とろけそうなほどおいしかった。\\n　料理がこんなに上手くなってるとは、驚いたよ。）",
-  "en": "",
+  "en": "(Suzuka's cake was so good, I thought I'd melt. I had no idea she'd gotten this good at cooking.)",
   "box": "message"
  },
  {
   "id": "ev0022-67",
   "jp": "（でも、クラスのみんなのひやかしと質問攻めが\\n　なければ、もっとおいしかったんだろうな‥‥。）",
-  "en": "",
+  "en": "(But I bet it would've tasted even better without the whole class teasing and grilling me...)",
   "box": "message"
  },
  {
   "id": "ev0022-68",
   "jp": "えーと、それじゃ、ありがたく頂くよ。",
-  "en": "",
+  "en": "Umm, okay then. I'll gladly have some.",
   "box": "message"
  },
  {
   "id": "ev0022-69",
   "jp": "食べたら感想聞かせてね！　はい。",
-  "en": "",
+  "en": "Tell me what you think once you've eaten it! Here.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0022-70",
   "jp": "うん、わかった。",
-  "en": "",
+  "en": "Okay, will do.",
   "box": "message"
  },
  {
   "id": "ev0022-71",
   "jp": "期待してるからね。えへへ‥‥。",
-  "en": "",
+  "en": "I'm looking forward to it, okay? Ehehe...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0022-158",
   "jp": "甘い物はちょっと‥‥",
-  "en": "",
+  "en": "I'm not big on sweets...",
   "box": "choice"
  },
  {
   "id": "ev0022-159",
   "jp": "気持ちだけもらうよ",
-  "en": "",
+  "en": "Thanks, but I'll pass",
   "box": "choice"
  },
  {
   "id": "ev0022-160",
   "jp": "ありがたく頂くよ",
-  "en": "",
+  "en": "I'll gladly have some",
   "box": "choice"
  }
 ]

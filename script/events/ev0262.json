@@ -2,481 +2,481 @@
  {
   "id": "ev0262-21",
   "jp": "（よし、アリアを誘ってみよう。）",
-  "en": "",
+  "en": "(All right, I'll go invite Aria.)",
   "box": "message"
  },
  {
   "id": "ev0262-25",
   "jp": "（ん？　なんだ、この音。）",
-  "en": "",
+  "en": "(Hm? What's that sound?)",
   "box": "message"
  },
  {
   "id": "ev0262-26",
   "jp": "ちょっ‥‥なにしてんの、こんな所に穴掘って！？",
-  "en": "",
+  "en": "Wha... What are you doing, digging a hole in a place like this!?",
   "box": "message"
  },
  {
   "id": "ev0262-28",
   "jp": "おお、{given}か。\\n『まいぞうきん』を探しておる。",
-  "en": "",
+  "en": "Oh, it is you, {given}. I am searching for 'buried riches'.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-30",
   "jp": "ま、埋蔵金！？　それも天啓ってヤツ！？",
-  "en": "",
+  "en": "B-Buried riches!? Is this another one of those revelations from heaven!?",
   "box": "message"
  },
  {
   "id": "ev0262-31",
   "jp": "いや、今日はこっくりさんだ。\\nこの辺りを掘ると現れると教えてくれたのだ♪",
-  "en": "",
+  "en": "No, today it was Kokkuri-san. I was told that if I dig around here, they shall appear♪",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-33",
   "jp": "そんなの当たらないって。",
-  "en": "",
+  "en": "That stuff never comes true.",
   "box": "message"
  },
  {
   "id": "ev0262-34",
   "jp": "それに、こっくりさんって‥‥\\nなんだか取り憑かれそうでヤバくない？",
-  "en": "",
+  "en": "Besides, Kokkuri-san...? Isn't that kind of dangerous? Like, you could get possessed or something.",
   "box": "message"
  },
  {
   "id": "ev0262-35",
   "jp": "まあ、そう思うのならばそれでよい。",
-  "en": "",
+  "en": "Well, if that is what you think, then so be it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-37",
   "jp": "だが、リスクを恐れている臆病者に\\n大金が転がり込む程、この世は甘くないぞ？",
-  "en": "",
+  "en": "But this world is not so kind that a fortune comes rolling in to cowards who fear a little risk, you know.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-39",
   "jp": "臆病物とはずいぶんな物言いじゃないか。\\n人の心配を無下にするならもう知らないぞ！？",
-  "en": "",
+  "en": "Cowards? That's a pretty harsh way to put it. If you're just gonna brush off my concern, then you're on your own!",
   "box": "message"
  },
  {
   "id": "ev0262-40",
   "jp": "そう思うのならば去るがよい。\\nその代わり分け前はやらぬぞ。",
-  "en": "",
+  "en": "If that is how you feel, then begone. But you shall not get a share of it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-42",
   "jp": "（う～ん、この分じゃずっと掘り続けてそうだ。\\n　さすがに心配だよな‥‥。）",
-  "en": "",
+  "en": "(Hmmm, at this rate she'll probably just keep on digging. I can't help but worry...)",
   "box": "message"
  },
  {
   "id": "ev0262-43",
   "jp": "（それに、男としてのメンツもあるし‥‥\\n　ここで引き下がるのはなあ‥‥‥‥なら！）",
-  "en": "",
+  "en": "(And I've got my pride as a man to think of, too... I can't just back down here... In that case!)",
   "box": "message"
  },
  {
   "id": "ev0262-44",
   "jp": "‥‥アリア、僕も手伝うよ。\\nやっぱり力仕事は男の方が向いてるしね。",
-  "en": "",
+  "en": "...Aria, I'll help you, too. Heavy labor's more of a guy's job, after all.",
   "box": "message"
  },
  {
   "id": "ev0262-45",
   "jp": "そうか。それは頼もしい。\\nさすが、わたしの運命の人だけはある。",
-  "en": "",
+  "en": "Is that so? How reassuring. That is my destined one for you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-47",
   "jp": "そうなんだ。でも、そんな調子じゃ\\nいつまで掛かるかわからないし、僕も手伝うよ。",
-  "en": "",
+  "en": "Oh, okay. But at that pace, who knows how long it'll take, so I'll help you, too.",
   "box": "message"
  },
  {
   "id": "ev0262-48",
   "jp": "そうか。それはありがたい。\\nさすがは、わたしの運命の人だ。",
-  "en": "",
+  "en": "Is that so? I am much obliged. That is my destined one for you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-50",
   "jp": "まあ、確かにこっくりさんは動物霊だから、\\n探し物とかは得意ジャンルだけどね。",
-  "en": "",
+  "en": "Well, I guess Kokkuri-san is an animal spirit, so finding things would be right up its alley.",
   "box": "message"
  },
  {
   "id": "ev0262-51",
   "jp": "ほう、よく知っておるな。\\nさすがは、わたしの運命の人だ。",
-  "en": "",
+  "en": "Oho, you are well-informed. That is my destined one for you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-53",
   "jp": "‥‥それはともかく、僕も手伝うよ。\\n今のペースじゃ、いつまで掛かるかわからないしね。",
-  "en": "",
+  "en": "...Anyway, I'll help you, too. At your current pace, who knows how long it'll take.",
   "box": "message"
  },
  {
   "id": "ev0262-54",
   "jp": "それは助かる。\\n{given}が手伝ってくれれば百人力だ！",
-  "en": "",
+  "en": "That is a great help. With you beside me, {given}, I have the strength of a hundred!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-57",
   "jp": "ふう‥‥。\\nだいぶ掘ったとは思うんだけど‥‥。",
-  "en": "",
+  "en": "Phew... I think we've dug down pretty far, but...",
   "box": "message"
  },
  {
   "id": "ev0262-60",
   "jp": "そろそろ陽も落ちてきたし、もう諦めない？",
-  "en": "",
+  "en": "The sun's starting to go down. Why don't we call it quits?",
   "box": "message"
  },
  {
   "id": "ev0262-61",
   "jp": "仕方がない。\\nこうなれば、もはやアレを使うしかあるまい。",
-  "en": "",
+  "en": "It cannot be helped. At this point, there is nothing for it but to use THAT.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-63",
   "jp": "‥‥アレ？",
-  "en": "",
+  "en": "...THAT?",
   "box": "message"
  },
  {
   "id": "ev0262-64",
   "jp": "私の発明品、超常グッズだ。",
-  "en": "",
+  "en": "An invention of mine. A Paranormal Gadget.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-66",
   "jp": "超常グッズ？\\n‥‥えっ、でも、それらしき物はどこにも‥‥。",
-  "en": "",
+  "en": "A Paranormal Gadget? ...Huh, but I don't see anything like that around here...",
   "box": "message"
  },
  {
   "id": "ev0262-67",
   "jp": "普段は、とある空間にしまってある。",
-  "en": "",
+  "en": "I ordinarily keep them stored away in a certain space.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-69",
   "jp": "超常グッズＮｏ．００３、\\n出でよ、『スーパーモールくん１號・２號』！！",
-  "en": "",
+  "en": "Paranormal Gadget No. 003! Come forth, 'Super Mole-kun No. 1 and No. 2'!!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-72",
   "jp": "ドリドリーッ！！",
-  "en": "",
+  "en": "Drill-driiill!!",
   "box": "message",
   "speaker": "スーパーモールくん１號"
  },
  {
   "id": "ev0262-74",
   "jp": "テリテリーッ！！",
-  "en": "",
+  "en": "Trill-triiill!!",
   "box": "message",
   "speaker": "スーパーモールくん２號"
  },
  {
   "id": "ev0262-75",
   "jp": "なっ！？\\n（変なの来たーーーっ！！）",
-  "en": "",
+  "en": "Wha--!? (Something weird just showed uuup!!)",
   "box": "message"
  },
  {
   "id": "ev0262-76",
   "jp": "掘って掘って、掘り尽くせよ！！",
-  "en": "",
+  "en": "Dig, dig, and leave nothing undug!!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-78",
   "jp": "ドリリーッス！！",
-  "en": "",
+  "en": "Driiill, yessir!!",
   "box": "message",
   "speaker": "スーパーモールくん１號"
  },
  {
   "id": "ev0262-79",
   "jp": "テリリーッス！！",
-  "en": "",
+  "en": "Triiill, yessir!!",
   "box": "message",
   "speaker": "スーパーモールくん２號"
  },
  {
   "id": "ev0262-80",
   "jp": "（むう、超常グッズというより、\\n　とんでもグッズって方が正しい気がする‥‥。）",
-  "en": "",
+  "en": "(Hmm, I feel like Preposterous Gadget would be a more accurate name than Paranormal Gadget...)",
   "box": "message"
  },
  {
   "id": "ev0262-81",
   "jp": "おお、この調子でいけば、\\n今日中に掘り当てられるぞ、{given}！",
-  "en": "",
+  "en": "Ohh, at this rate, we shall strike it before the day is out, {given}!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-83",
   "jp": "えーと‥‥僕が手伝う意味、なかったんじゃ？",
-  "en": "",
+  "en": "Um... So was there any point in me helping?",
   "box": "message"
  },
  {
   "id": "ev0262-84",
   "jp": "ドリリー！！　ドリリー！！",
-  "en": "",
+  "en": "Drilly!! Drilly!!",
   "box": "message",
   "speaker": "スーパーモールくん１號"
  },
  {
   "id": "ev0262-85",
   "jp": "テリリリリリーーッ！！",
-  "en": "",
+  "en": "Trilly-lilly-lillyyy!!",
   "box": "message",
   "speaker": "スーパーモールくん２號"
  },
  {
   "id": "ev0262-86",
   "jp": "どうやら、なにか見つけたみたいだね。",
-  "en": "",
+  "en": "Looks like they found something.",
   "box": "message"
  },
  {
   "id": "ev0262-87",
   "jp": "よーっし、一気に貫くのだー！！",
-  "en": "",
+  "en": "All riiight, punch straight through it!!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-90",
   "jp": "ドリリン！！　テリリン！！",
-  "en": "",
+  "en": "Ka-drill!! Ka-trill!!",
   "box": "message",
   "speaker": "スーパーモールくん１號＆２號"
  },
  {
   "id": "ev0262-91",
   "jp": "うわっ、今の、水道管だったんだ！",
-  "en": "",
+  "en": "Whoa, that was a water pipe just now!",
   "box": "message"
  },
  {
   "id": "ev0262-93",
   "jp": "キャーッ、冷たい！",
-  "en": "",
+  "en": "Eeeek, that's cold!",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0262-95",
   "jp": "なんだなんだ、局地的豪雨か！？",
-  "en": "",
+  "en": "What the, what the!? Is it a localized downpour!?",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0262-97",
   "jp": "いや、よく見ろ！　中庭から水柱が上ってんだよ！",
-  "en": "",
+  "en": "No, look! There's a pillar of water shooting up from the courtyard!",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0262-99",
   "jp": "なにがどーなってるのよ、もうっ！",
-  "en": "",
+  "en": "What in the world is going on, jeez!",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0262-100",
   "jp": "何と‥‥これはどうしたことか‥‥。",
-  "en": "",
+  "en": "What...? How could this have happened...?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-103",
   "jp": "ちょっと、あなたたち！",
-  "en": "",
+  "en": "Hey, you two!",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0262-105",
   "jp": "んげっ、この声は‥‥！？",
-  "en": "",
+  "en": "Urk, that voice...!?",
   "box": "message"
  },
  {
   "id": "ev0262-106",
   "jp": "天珀さん！　こ、これは‥‥ですね。",
-  "en": "",
+  "en": "Ameku-san! Th-This is, uh... you see...",
   "box": "message"
  },
  {
   "id": "ev0262-108",
   "jp": "言い訳は結構！　{family}君は先生に報告！",
-  "en": "",
+  "en": "I don't want excuses! {family}-kun, go and report this to a teacher!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0262-111",
   "jp": "夜月さんは、あの変なモノの撤去！",
-  "en": "",
+  "en": "Yozuki-san, you get rid of those weird things!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0262-113",
   "jp": "変なモノとはなんだ！？　あれは私の‥‥！",
-  "en": "",
+  "en": "What do you mean, weird things!? Those are my...!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-115",
   "jp": "ふぅーん、やはり、あなたの私物なのね。",
-  "en": "",
+  "en": "Hmmm. So they are your personal belongings, just as I thought.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0262-117",
   "jp": "うぐ‥‥！",
-  "en": "",
+  "en": "Urk...!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-119",
   "jp": "自分の不始末、ちゃんと責任を取りなさい！",
-  "en": "",
+  "en": "This is your own mess, so take proper responsibility for it!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0262-121",
   "jp": "くうっ‥‥悔しいが正論だ‥‥。\\nまさか、このわたしが反論できぬとは‥‥。",
-  "en": "",
+  "en": "Kuh... It is vexing, but she is right... To think that I, of all people, could have no answer to that...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-123",
   "jp": "ほら、とっとと行く！　要ダッシュ！",
-  "en": "",
+  "en": "Come on, get moving! On the double!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0262-125",
   "jp": "ふぁいっ！",
-  "en": "",
+  "en": "Yeth, ma'am!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0262-127",
   "jp": "ほら、みんなも協力して！\\nありったけの布を集めてきてくれる！？",
-  "en": "",
+  "en": "Come on, everyone, lend a hand! Could you gather up every bit of cloth you can find!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0262-129",
   "jp": "とりあえず、俺の雑巾を使ってくれ！",
-  "en": "",
+  "en": "For now, here, use my cleaning rag!",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0262-130",
   "jp": "これ、私のよ！",
-  "en": "",
+  "en": "Here's mine!",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0262-131",
   "jp": "みんなの雑巾、集めてきたぜ！",
-  "en": "",
+  "en": "I went and got everybody's rags!",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0262-132",
   "jp": "（天珀さんの指示のおかげで、応急処置が施され、\\n　周囲へのダメージは最小限に食い止められた。）",
-  "en": "",
+  "en": "(Thanks to Ameku-san's instructions, emergency repairs were made, and the damage to the area was kept to a minimum.)",
   "box": "message"
  },
  {
   "id": "ev0262-133",
   "jp": "（そして‥‥僕らが掘った穴には、みんなが\\n　持ち寄ってくれた『マイ雑巾』が詰められてる。）",
-  "en": "",
+  "en": "(And so... the hole we dug looking for buried riches is now stuffed full of the rags that everybody brought.)",
   "box": "message"
  },
  {
   "id": "ev0262-134",
   "jp": "（‥‥って、ダジャレかよ！？）",
-  "en": "",
+  "en": "(...Riches to rags? Is that a pun!?)",
   "box": "message"
  },
  {
   "id": "ev0262-135",
   "jp": "（このあと、僕とアリアが生活指導の先生に\\n　こってり絞られたことは言うまでもない‥‥。）",
-  "en": "",
+  "en": "(It goes without saying that afterward, Aria and I got thoroughly chewed out by the guidance teacher...)",
   "box": "message"
  },
  {
   "id": "ev0262-225",
   "jp": "そんなの当たらない",
-  "en": "",
+  "en": "That stuff never comes true",
   "box": "choice"
  },
  {
   "id": "ev0262-226",
   "jp": "よし、手伝うよ！",
-  "en": "",
+  "en": "All right, I'll help!",
   "box": "choice"
  },
  {
   "id": "ev0262-227",
   "jp": "動物霊だから",
-  "en": "",
+  "en": "It's an animal spirit, so...",
   "box": "choice"
  }
 ]

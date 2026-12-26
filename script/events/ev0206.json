@@ -2,112 +2,112 @@
  {
   "id": "ev0206-24",
   "jp": "な、なあ‥‥{family}君。",
-  "en": "",
+  "en": "S-Say... {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0206-26",
   "jp": "えっ？　なにかな、柴さん。",
-  "en": "",
+  "en": "Huh? What is it, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0206-27",
   "jp": "よ、よく知らないのだが、\\n今日は男性にチョコレートをあげる日らしい。",
-  "en": "",
+  "en": "I-I do not know much about it, but it seems that today is a day for giving chocolate to men.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0206-29",
   "jp": "まあ、バレンタインだからね。",
-  "en": "",
+  "en": "Well, yeah, it's Valentine's Day.",
   "box": "message"
  },
  {
   "id": "ev0206-30",
   "jp": "それで‥‥これだ！　受け取ってほしいのだが‥‥。",
-  "en": "",
+  "en": "And so... here! I would like you to accept this...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0206-32",
   "jp": "えっ、柴さんから？　あ、ありがとう！\\nまさか、君からもらえるなんて‥‥。",
-  "en": "",
+  "en": "Huh, from you, Shiba-san? Th-Thank you! I never thought I'd get some from you...",
   "box": "message"
  },
  {
   "id": "ev0206-33",
   "jp": "べ、べつに深い意味などないからな‥‥。\\nへ、変な感情は抱くなよ？",
-  "en": "",
+  "en": "I-It has no deeper meaning whatsoever... D-Do not go getting any strange feelings, understood?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0206-35",
   "jp": "うん、わかったよ。\\n（変な感情って‥‥。）",
-  "en": "",
+  "en": "Yeah, got it. (Strange feelings, she says...)",
   "box": "message"
  },
  {
   "id": "ev0206-36",
   "jp": "で、では、またな‥‥！",
-  "en": "",
+  "en": "W-Well then, until next time...!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0206-38",
   "jp": "（にしても、大きいな‥‥。もしかして、本命とか？\\n　‥‥って、まさかな。）",
-  "en": "",
+  "en": "(Man, this thing's big, though... Could it be the real deal, from the heart? ...Nah, no way.)",
   "box": "message"
  },
  {
   "id": "ev0206-40",
   "jp": "（嫉嫉嫉嫉嫉嫉嫉嫉嫉嫉嫉嫉嫉嫉）",
-  "en": "",
+  "en": "(Envy envy envy envy envy envy envy envy envy envy envy envy)",
   "box": "message",
   "speaker": "美波の親衛隊"
  },
  {
   "id": "ev0206-42",
   "jp": "（妬妬妬妬妬妬妬妬妬妬妬妬妬妬妬妬）",
-  "en": "",
+  "en": "(Jealous jealous jealous jealous jealous jealous jealous jealous)",
   "box": "message",
   "speaker": "美波のファンクラブ"
  },
  {
   "id": "ev0206-43",
   "jp": "（はっ！？　なんだ、今の殺気‥‥。）",
-  "en": "",
+  "en": "(Hah!? What was that murderous aura just now...?)",
   "box": "message"
  },
  {
   "id": "ev0206-44",
   "jp": "（殺殺殺殺殺殺殺殺殺殺殺殺殺殺）",
-  "en": "",
+  "en": "(Kill kill kill kill kill kill kill kill kill kill kill kill kill kill)",
   "box": "message",
   "speaker": "美波の親衛隊"
  },
  {
   "id": "ev0206-45",
   "jp": "（呪呪呪呪呪呪呪呪呪呪呪呪呪呪呪呪）",
-  "en": "",
+  "en": "(Curse curse curse curse curse curse curse curse curse curse curse curse)",
   "box": "message",
   "speaker": "美波のファンクラブ"
  },
  {
   "id": "ev0206-46",
   "jp": "（‥‥囲まれてる！？）",
-  "en": "",
+  "en": "(...I'm surrounded!?)",
   "box": "message"
  },
  {
   "id": "ev0206-50",
   "jp": "体力が上がった",
-  "en": "",
+  "en": "Stamina rose",
   "box": "message"
  }
 ]

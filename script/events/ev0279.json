@@ -2,40 +2,40 @@
  {
   "id": "ev0279-39",
   "jp": "行くな！　行ってはならぬ！\\n行けば必ず、海底の蟹についばまれることになるぞ！",
-  "en": "",
+  "en": "Do not go! You must not go! If you do, you are certain to be pecked at by the crabs on the ocean floor!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0279-41",
   "jp": "{given}が死んだら、わたしはどうすれば‥‥。",
-  "en": "",
+  "en": "If you die, {given}, what am I to do...?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0279-43",
   "jp": "‥‥大丈夫、海になんて行かないからさ。",
-  "en": "",
+  "en": "...It's okay, I'm not going to the beach or anything.",
   "box": "message"
  },
  {
   "id": "ev0279-44",
   "jp": "まことか？",
-  "en": "",
+  "en": "Truly?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0279-47",
   "jp": "（この日は丸１日、\\n　アリアのヒント探しに付き合うこととなった。）",
-  "en": "",
+  "en": "(And so I spent that whole day helping Aria with her search for hints.)",
   "box": "message"
  },
  {
   "id": "ev0279-48",
   "jp": "（蟹についばまれるのはイヤだしさ‥‥。）",
-  "en": "",
+  "en": "(I mean, I don't want to get pecked at by crabs...)",
   "box": "message"
  }
 ]

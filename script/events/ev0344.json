@@ -2,224 +2,224 @@
  {
   "id": "ev0344-20",
   "jp": "（次の時間は音楽だから移動してきたけど、\\n　ちょっと早すぎたかな‥‥。まだ誰も来て‥‥）",
-  "en": "",
+  "en": "(We've got music next, so I came on over, but maybe I'm a bit too early... There's nobody here y...)",
   "box": "message"
  },
  {
   "id": "ev0344-25",
   "jp": "（いや、ひとりいたか‥‥。）",
-  "en": "",
+  "en": "(No, wait, there's one person...)",
   "box": "message"
  },
  {
   "id": "ev0344-26",
   "jp": "やあ、柴さん。君が１番乗りだね。\\n音楽、好きなの？",
-  "en": "",
+  "en": "Hey, Shiba-san. You're the first one here. Do you like music?",
   "box": "message"
  },
  {
   "id": "ev0344-27",
   "jp": "聴くのはな。\\n‥‥だが、人前で歌うのは‥‥。",
-  "en": "",
+  "en": "Listening to it, yes. ...But singing in front of others is...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-28",
   "jp": "なるほどね。\\n‥‥じゃあ、どんな音楽が好きなの？",
-  "en": "",
+  "en": "I get it. ...So, what kind of music do you like?",
   "box": "message"
  },
  {
   "id": "ev0344-29",
   "jp": "そうだな‥‥。\\nクラシックでも邦楽でも静かな曲が好きだな。",
-  "en": "",
+  "en": "Let me see... Classical or Japanese, I like quiet pieces.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-30",
   "jp": "静かな曲っていうと、イージーリスニング系とかも？",
-  "en": "",
+  "en": "When you say quiet pieces, does that include stuff like easy listening?",
   "box": "message"
  },
  {
   "id": "ev0344-31",
   "jp": "ああ、割と聴くな。\\n‥‥そのジャンル、{family}君も聴くのか？",
-  "en": "",
+  "en": "Yes, I listen to it fairly often. ...Do you listen to that genre as well, {family}-kun?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-33",
   "jp": "ははは、僕はあまり‥‥。\\n聴くとすぐ寝ちゃうし‥‥。",
-  "en": "",
+  "en": "Hahaha, not so much... I fall asleep as soon as I hear it...",
   "box": "message"
  },
  {
   "id": "ev0344-34",
   "jp": "なるほどな‥‥。\\nだが、それだけリラックス効果があるということだ。",
-  "en": "",
+  "en": "I see... But that only shows how relaxing it is.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-35",
   "jp": "眠れない時用に、何枚か持ってるといいかもね。\\nお勧めがあったら教えてよ。",
-  "en": "",
+  "en": "Might be good to have a few CDs for when I can't sleep. If you've got any recommendations, let me know.",
   "box": "message"
  },
  {
   "id": "ev0344-36",
   "jp": "‥‥わかった。あとでリストにしておくよ。",
-  "en": "",
+  "en": "...Very well. I will make you a list later.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-38",
   "jp": "よく聴くって程じゃないけど、それなりに好きだよ。\\n曲名は知らないけど、好きな曲も割とあるし。",
-  "en": "",
+  "en": "I wouldn't say I listen to it a lot, but I like it well enough. There are quite a few tunes I like, even if I don't know their names.",
   "box": "message"
  },
  {
   "id": "ev0344-39",
   "jp": "‥‥まあ、気合を入れて聴くものでもないし、\\nそれはそれでいいのかもしれないな。",
-  "en": "",
+  "en": "...Well, it is not something to be listened to with great zeal, so perhaps that is fine in its own way.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-40",
   "jp": "もし、お勧めがあったら教えてよ。",
-  "en": "",
+  "en": "If you've got any recommendations, let me know.",
   "box": "message"
  },
  {
   "id": "ev0344-41",
   "jp": "僕も好きだよ。頭を休めたい時とかによく聴くし。",
-  "en": "",
+  "en": "I like it, too. I often listen to it when I want to rest my head.",
   "box": "message"
  },
  {
   "id": "ev0344-42",
   "jp": "確かにリラックスできるな。",
-  "en": "",
+  "en": "It is indeed relaxing.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-43",
   "jp": "‥‥あ、では、お互いのお勧めを教え合わないか？",
-  "en": "",
+  "en": "...Ah, then shall we tell each other our recommendations?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-44",
   "jp": "いいね！　じゃあ、あとでリストを交換しよう。",
-  "en": "",
+  "en": "Sounds good! Okay, let's swap lists later.",
   "box": "message"
  },
  {
   "id": "ev0344-47",
   "jp": "おお、やはりここにおったか、{given}よ。\\n天啓通りだな、うむ。",
-  "en": "",
+  "en": "Ooh, so here you are, {given}. Just as the revelation from heaven foretold. Mm.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0344-49",
   "jp": "ア、アリア？　えーと‥‥僕になにか用かな？",
-  "en": "",
+  "en": "A-Aria? Um... Did you need me for something?",
   "box": "message"
  },
  {
   "id": "ev0344-50",
   "jp": "無性に{given}を占いとうなってな。\\n‥‥なんでもよい、悩みを申してみよ。",
-  "en": "",
+  "en": "I was seized by an irresistible urge to tell your fortune, {given}. ...Anything will do. Speak to me of your troubles.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0344-51",
   "jp": "いや、特に今、悩み事は‥‥。",
-  "en": "",
+  "en": "No, I don't really have any troubles right now...",
   "box": "message"
  },
  {
   "id": "ev0344-52",
   "jp": "悩みのない人間などおらぬことくらい、知っておる。\\nさあ、{given}の悩みを教えよ。",
-  "en": "",
+  "en": "Even I know that there is no such thing as a human without troubles. Now, tell me yours, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0344-53",
   "jp": "だから、悩みなんて‥‥。",
-  "en": "",
+  "en": "Like I said, I don't have any...",
   "box": "message"
  },
  {
   "id": "ev0344-54",
   "jp": "いい加減にしないか！\\n{family}君が困っているだろう！",
-  "en": "",
+  "en": "That is quite enough! Can you not see that you are bothering {family}-kun!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-56",
   "jp": "困っておるのは、チョンマゲ女の方ではないのか？",
-  "en": "",
+  "en": "Is it not you who is bothered, topknot woman?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0344-59",
   "jp": "よい機会だ。わたしとそなた、\\nどちらが{given}にふさわしいか占のうてやる。",
-  "en": "",
+  "en": "This is a fine opportunity. I shall divine which of us is worthy of {given}, you or I.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0344-60",
   "jp": "なにっ‥‥！？",
-  "en": "",
+  "en": "What...!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-61",
   "jp": "天使アナエルよ、我が祈りに応えて未来を見せよ。\\n夜月アリアと柴美波‥‥双方の真の未来を‥‥",
-  "en": "",
+  "en": "O angel Anael, answer my prayer and show me the future. The true futures of both Aria Yozuki and Minami Shiba...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0344-62",
   "jp": "やめろっ！！",
-  "en": "",
+  "en": "Stop it!!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-63",
   "jp": "なぜ邪魔をする！？",
-  "en": "",
+  "en": "Why do you interfere!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0344-65",
   "jp": "未来なんて、もう知っているから！",
-  "en": "",
+  "en": "Because I already know my future!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-66",
   "jp": "あっ、待ってよ、柴さん！",
-  "en": "",
+  "en": "Ah, wait, Shiba-san!",
   "box": "message"
  },
  {
@@ -233,170 +233,170 @@
  {
   "id": "ev0344-68",
   "jp": "はあ、はあ‥‥ちょ‥‥止まってよ、柴さん！",
-  "en": "",
+  "en": "Haah, haah... Hey... stop, Shiba-san!",
   "box": "message"
  },
  {
   "id": "ev0344-70",
   "jp": "さっきの‥‥どういう意味‥‥？",
-  "en": "",
+  "en": "What you said back there... What did you mean...?",
   "box": "message"
  },
  {
   "id": "ev0344-71",
   "jp": "‥‥言葉通りの意味だ‥‥。",
-  "en": "",
+  "en": "...I meant just what I said...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-72",
   "jp": "それも、選ばれし巫女と関係があるの？",
-  "en": "",
+  "en": "Does that have to do with being a Chosen Shrine Maiden, too?",
   "box": "message"
  },
  {
   "id": "ev0344-73",
   "jp": "大丈夫だよ。\\n未来なんか、いっくらでも変えられるって。",
-  "en": "",
+  "en": "It'll be okay. You can change the future as much as you want.",
   "box": "message"
  },
  {
   "id": "ev0344-74",
   "jp": "なぜ、そう言い切れる？",
-  "en": "",
+  "en": "How can you be so sure of that?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-75",
   "jp": "‥‥柴さん‥‥。",
-  "en": "",
+  "en": "...Shiba-san...",
   "box": "message"
  },
  {
   "id": "ev0344-76",
   "jp": "‥‥宿命とか運命に、盲目的に従うのって、\\nなんかイヤなんだよね、僕は。",
-  "en": "",
+  "en": "...I just don't like the idea of blindly going along with fate or destiny or whatever.",
   "box": "message"
  },
  {
   "id": "ev0344-78",
   "jp": "‥‥うまく言えないけど、不可能って言われてた事を\\n可能にしたら、すっごくかっこいいじゃん！",
-  "en": "",
+  "en": "...I can't put it very well, but if you did something everyone said was impossible, wouldn't that be super cool!?",
   "box": "message"
  },
  {
   "id": "ev0344-79",
   "jp": "それって、めげないで頑張り続けた人だけがもらえる\\n勲章みたいなモンだと思うんだよね。",
-  "en": "",
+  "en": "I think that's kind of like a medal that only goes to people who keep on trying and never lose heart.",
   "box": "message"
  },
  {
   "id": "ev0344-80",
   "jp": "君が決められた未来に不満があるんだったらさ、\\n戦い続けなよ。",
-  "en": "",
+  "en": "If you're not happy with the future that's been decided for you, then keep on fighting it.",
   "box": "message"
  },
  {
   "id": "ev0344-81",
   "jp": "‥‥戦い続ければ‥‥本当に未来が‥‥？",
-  "en": "",
+  "en": "...If I keep fighting... the future will truly...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-82",
   "jp": "保証はないけど‥‥\\nごめん、他に方法が思いつかないんだよね‥‥。",
-  "en": "",
+  "en": "I can't guarantee it, but... Sorry, I just can't think of any other way...",
   "box": "message"
  },
  {
   "id": "ev0344-83",
   "jp": "‥‥確かに、それ以外にできることはないな。",
-  "en": "",
+  "en": "...Indeed, there is nothing else that I can do.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-84",
   "jp": "ありがとう、{family}君。\\n君のおかげで、気持ちが楽になったよ。",
-  "en": "",
+  "en": "Thank you, {family}-kun. Thanks to you, my heart feels lighter.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-86",
   "jp": "それはよかった。\\n‥‥んじゃあ、音楽堂へ戻ろう。",
-  "en": "",
+  "en": "Glad to hear it. ...Well, let's get back to the Concert Hall.",
   "box": "message"
  },
  {
   "id": "ev0344-87",
   "jp": "ああ。\\n‥‥あの子、まだ残っているといいが‥‥。",
-  "en": "",
+  "en": "Yes. ...I hope that girl is still there...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-88",
   "jp": "あの子？　アリアのこと？",
-  "en": "",
+  "en": "That girl? You mean Aria?",
   "box": "message"
  },
  {
   "id": "ev0344-89",
   "jp": "先程は、つい声を荒げてしまったからな‥‥。\\nちゃんと詫びておかないと‥‥。",
-  "en": "",
+  "en": "I ended up raising my voice at her earlier... I must apologize to her properly...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0344-90",
   "jp": "うん‥‥。\\n（律儀だなあ、ほんと。）",
-  "en": "",
+  "en": "Yeah... (She really does have a strong sense of duty.)",
   "box": "message"
  },
  {
   "id": "ev0344-91",
   "jp": "（僕たちが音楽堂に戻った時には、\\n　アリアの姿はもうなかった‥‥。）",
-  "en": "",
+  "en": "(By the time we got back to the Concert Hall, Aria was already gone...)",
   "box": "message"
  },
  {
   "id": "ev0344-92",
   "jp": "（もしかしたら、\\n　あの子を傷つけたのは僕の方かも‥‥。）",
-  "en": "",
+  "en": "(Maybe I'm actually the one who hurt that girl's feelings...)",
   "box": "message"
  },
  {
   "id": "ev0344-93",
   "jp": "（こんなことになるんだったら、\\n　適当なことを占ってもらえばよかった‥‥。）",
-  "en": "",
+  "en": "(If I'd known it'd turn out like this, I should've just had her tell my fortune about any old thing...)",
   "box": "message"
  },
  {
   "id": "ev0344-94",
   "jp": "（あとで謝っておくかな‥‥。お菓子を付けて。）",
-  "en": "",
+  "en": "(Maybe I'll apologize to her later... With some sweets.)",
   "box": "message"
  },
  {
   "id": "ev0344-183",
   "jp": "僕はあまり‥‥",
-  "en": "",
+  "en": "Not so much...",
   "box": "choice"
  },
  {
   "id": "ev0344-184",
   "jp": "それなりかな",
-  "en": "",
+  "en": "Well enough, I guess",
   "box": "choice"
  },
  {
   "id": "ev0344-185",
   "jp": "僕も好きかな",
-  "en": "",
+  "en": "I like it, too",
   "box": "choice"
  }
 ]

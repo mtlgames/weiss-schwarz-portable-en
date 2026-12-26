@@ -2,351 +2,351 @@
  {
   "id": "ev0040-19",
   "jp": "（わざわざ教室まで出向いたかいがあったな。\\n　このペースなら課題がもうすぐ終わりそうだぞ。）",
-  "en": "",
+  "en": "(Coming all the way to the classroom paid off. At this pace, I'll be done with my homework soon.)",
   "box": "message"
  },
  {
   "id": "ev0040-22",
   "jp": "（部屋だと、なんだかんだで\\n　ついだらけちゃうからな‥‥。）",
-  "en": "",
+  "en": "(If I stay in my room, I always end up slacking off, one way or another...)",
   "box": "message"
  },
  {
   "id": "ev0040-23",
   "jp": "（よし、今日の分の課題は完了っと！\\n　さーて、これからどうしよっかなあ？）",
-  "en": "",
+  "en": "(All right, that's today's share of homework done! Now, what should I do next?)",
   "box": "message"
  },
  {
   "id": "ev0040-24",
   "jp": "（ん、メールだ、誰からだろう？\\n　{kishi}の奴かな。‥‥あれ、涼花だ。）",
-  "en": "",
+  "en": "(Hm? A text. Who's it from? Probably {kishi}. ...Oh, it's Suzuka.)",
   "box": "message"
  },
  {
   "id": "ev0040-25",
   "jp": "（なになに‥‥？　『お届け物でーす。\\n　今から部屋に行っても大丈夫かな？』）",
-  "en": "",
+  "en": "(Let's see...? \"Special delivery! Is it okay if I come by your room now?\")",
   "box": "message"
  },
  {
   "id": "ev0040-26",
   "jp": "（届け物‥‥ってなんだろ？\\n　とにかく、ＯＫって返事しないと‥‥。）",
-  "en": "",
+  "en": "(A delivery...? What could it be? Anyway, I'd better write back that it's okay...)",
   "box": "message"
  },
  {
   "id": "ev0040-27",
   "jp": "（‥‥これでよし、と。\\n　じゃあ、急いで寮に帰るぞ！）",
-  "en": "",
+  "en": "(...There, that's done. Okay, I've got to hurry back to the dorm!)",
   "box": "message"
  },
  {
   "id": "ev0040-28",
   "jp": "（ふう、なんとか涼花に伝えた約束の時間までに\\n　戻ってこれたな。あとは待つだけ‥‥。）",
-  "en": "",
+  "en": "(Phew, I managed to get back by the time I told Suzuka. Now I just have to wait...)",
   "box": "message"
  },
  {
   "id": "ev0040-29",
   "jp": "はーい、今、出まーす！\\n（涼花かな？　時間ピッタリだ。）",
-  "en": "",
+  "en": "Yes, I'm coming! (Is it Suzuka? She's right on time.)",
   "box": "message"
  },
  {
   "id": "ev0040-31",
   "jp": "こんにちはー！",
-  "en": "",
+  "en": "Hello!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-33",
   "jp": "ああ、涼花。いらっしゃい。\\n僕に届け物って、なにかな？",
-  "en": "",
+  "en": "Oh, Suzuka. Come on in. So what's this delivery for me?",
   "box": "message"
  },
  {
   "id": "ev0040-34",
   "jp": "さっきね、親戚から西瓜が届いたから\\n{given}くんにもお裾分けしようと思って。",
-  "en": "",
+  "en": "Some relatives just sent me a watermelon, so I thought I'd share some with you, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-36",
   "jp": "へえ、そうだったんだ。\\nとにかく、外は暑いから入ってよ。",
-  "en": "",
+  "en": "Oh, so that's what it was. Anyway, it's hot out there, so come inside.",
   "box": "message"
  },
  {
   "id": "ev0040-37",
   "jp": "じゃあ、お言葉に甘えて。",
-  "en": "",
+  "en": "I'll take you up on that, then.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-39",
   "jp": "親戚って、もしかして山形の？",
-  "en": "",
+  "en": "By relatives, do you mean the ones in Yamagata?",
   "box": "message"
  },
  {
   "id": "ev0040-40",
   "jp": "うん、そうだよ。覚えてるかな、加賀巳おじさん。",
-  "en": "",
+  "en": "Yep, that's right. Do you remember Uncle Kagami?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-42",
   "jp": "ああ、もちろんだよ。へえ、懐かしいなあ。",
-  "en": "",
+  "en": "Oh, of course I do. Wow, that takes me back.",
   "box": "message"
  },
  {
   "id": "ev0040-43",
   "jp": "昔、あのおじさんが涼花の家に来た時、\\n親に内緒ってことでお小遣いもらったよね。",
-  "en": "",
+  "en": "Once, when he was visiting your house, Suzuka, he gave us some pocket money and told us not to tell our parents.",
   "box": "message"
  },
  {
   "id": "ev0040-44",
   "jp": "あ‥‥うん。そう、だったよねえ‥‥。",
-  "en": "",
+  "en": "Oh... yeah. He did... didn't he...?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-46",
   "jp": "証拠隠滅じゃないけど、ふたりでコンビニ行ってさ、\\nそのお金で‥‥あれっ、なに買ったんだっけ？",
-  "en": "",
+  "en": "Not to destroy the evidence or anything, but we went to the convenience store and used it to... Huh, what did we buy again?",
   "box": "message"
  },
  {
   "id": "ev0040-49",
   "jp": "えへへ、私も忘れちゃった。",
-  "en": "",
+  "en": "Ehehe, I forgot, too.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-51",
   "jp": "なあんだ。\\nでもまあ、しょうがないよ、４歳くらいだったし。",
-  "en": "",
+  "en": "Aw, man. Well, I guess that's no surprise. We were only about four.",
   "box": "message"
  },
  {
   "id": "ev0040-52",
   "jp": "‥‥うん。",
-  "en": "",
+  "en": "...Yeah.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-54",
   "jp": "さてと。用も済んだし、私はおいとまするね。",
-  "en": "",
+  "en": "Well then. I've made my delivery, so I'll be on my way.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-56",
   "jp": "せっかく来たんだし、もう少し涼んでけば？\\nスイカはまだ冷えてないけど、麦茶ならあるよ。",
-  "en": "",
+  "en": "You came all this way. Why not stay and cool off a little longer? The watermelon's not cold yet, but I've got barley tea.",
   "box": "message"
  },
  {
   "id": "ev0040-57",
   "jp": "ありがとう。\\n‥‥でも、男子の部屋に長居はちょっと、ね。",
-  "en": "",
+  "en": "Thanks. ...But staying too long in a boy's room is a little, you know.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-59",
   "jp": "ははは、べつに襲いやしないって。",
-  "en": "",
+  "en": "Hahaha, relax. It's not like I'm going to start flirting with you.",
   "box": "message"
  },
  {
   "id": "ev0040-60",
   "jp": "ほっほ～う、その発言。\\n私に魅力がないってことですかな？",
-  "en": "",
+  "en": "Oho? And by that remark, do you mean to say I have no charm?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-62",
   "jp": "ち、違うよ！　充分、涼花は魅力的だって！\\n（なっ、なに言ってんだよ、自分！？）",
-  "en": "",
+  "en": "N-No! You've got plenty of charm, Suzuka! (Wh-What the heck am I saying!?)",
   "box": "message"
  },
  {
   "id": "ev0040-63",
   "jp": "あわわ‥‥え‥‥と‥‥。",
-  "en": "",
+  "en": "Awawa... Uh... um...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-65",
   "jp": "そ、そうじゃなくて‥‥いや、そーなんだけど‥‥。\\n（あーっ、落ち着け！　支離滅裂になってんぞ！）",
-  "en": "",
+  "en": "I-I didn't mean it like that... I mean, I did, but... (Aaah, calm down! I'm not making any sense!)",
   "box": "message"
  },
  {
   "id": "ev0040-66",
   "jp": "は、ははっ‥‥きょ、今日はなんだか暑いねー。\\n一瞬でボイル・トマトができ上がりそうだよ。",
-  "en": "",
+  "en": "H-Haha... I-It sure is hot today, huh? You could make a boiled tomato in a second flat.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-68",
   "jp": "と、とりあえず麦茶を持ってくるから‥‥！",
-  "en": "",
+  "en": "A-Anyway, I'll go get the barley tea...!",
   "box": "message"
  },
  {
   "id": "ev0040-69",
   "jp": "だ、大丈夫！？",
-  "en": "",
+  "en": "A-Are you okay!?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-71",
   "jp": "う、うん‥‥大丈夫大丈夫、たはは‥‥。\\n（うわ‥‥だっせ。）",
-  "en": "",
+  "en": "Y-Yeah... I'm okay, I'm okay, ahaha... (Ugh... How uncool.)",
   "box": "message"
  },
  {
   "id": "ev0040-72",
   "jp": "えーと‥‥その‥‥なんつーか‥‥\\n涼花は大事な妹みたいなもんだから‥‥。",
-  "en": "",
+  "en": "Umm... It's just... How do I put it...? You're like a precious little sister to me, Suzuka, so...",
   "box": "message"
  },
  {
   "id": "ev0040-73",
   "jp": "ふうーん、妹ねえ。‥‥まっ、いいや。",
-  "en": "",
+  "en": "Hmmm, a little sister, huh? ...Well, fine.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-75",
   "jp": "じゃあ、麦茶ごちそうになろーかなー、お兄ちゃん。\\n‥‥なんてね、ふふっ。",
-  "en": "",
+  "en": "In that case, maybe I'll have some of that barley tea, big brother. ...Just kidding, hehe.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-77",
   "jp": "（これはこれでアリ‥‥みたいな。）",
-  "en": "",
+  "en": "(You know, this... kind of works for me, too.)",
   "box": "message"
  },
  {
   "id": "ev0040-78",
   "jp": "ぼ、僕は草食系なんだよ。\\nだから涼花の魅力がないってことは‥‥。",
-  "en": "",
+  "en": "I-I'm a herbivore! I don't make the first move, okay? It's not that you aren't attractive, Suzuka...",
   "box": "message"
  },
  {
   "id": "ev0040-79",
   "jp": "ふうーん、草食系ねえ‥‥。\\nじゃあ、ベッドの下のそれはなにかなあ？",
-  "en": "",
+  "en": "Hmmm, a herbivore, huh... Then what's that under your bed, I wonder?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-81",
   "jp": "ええっ！？　そんなっ！？\\n（荷物検査をくぐり抜けたお宝がバレた！？）",
-  "en": "",
+  "en": "Whaaat!? No way!? (Did she find the treasures I snuck past the luggage inspection!?)",
   "box": "message"
  },
  {
   "id": "ev0040-82",
   "jp": "ふふっ、なあんてね。ちょっとカマ掛けちゃった。",
-  "en": "",
+  "en": "Hehe, just kidding. I was only bluffing to see what you'd say.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-84",
   "jp": "す～ずぅ～かぁ～っ！",
-  "en": "",
+  "en": "Suuu-zuuu-kaaa!",
   "box": "message"
  },
  {
   "id": "ev0040-85",
   "jp": "きゃっ、ごめんなさーい。あはは‥‥。",
-  "en": "",
+  "en": "Eek, I'm sorryyy! Ahaha...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-87",
   "jp": "それじゃ、そろそろ行くね。",
-  "en": "",
+  "en": "Well, I'd better get going.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-89",
   "jp": "スイカ、ありがとな。\\nおじさんにもお礼言っといて。",
-  "en": "",
+  "en": "Thanks for the watermelon. Say thanks to your uncle for me, too.",
   "box": "message"
  },
  {
   "id": "ev0040-90",
   "jp": "うん、わかった。じゃあね、{given}くん。",
-  "en": "",
+  "en": "Okay, I will. See you, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0040-93",
   "jp": "（こうして涼花の訪問は終わった。）",
-  "en": "",
+  "en": "(And so Suzuka's visit came to an end.)",
   "box": "message"
  },
  {
   "id": "ev0040-94",
   "jp": "（どこかギクシャクしたのは、\\n　お互いがもう子どもじゃないからなんだろうな。）",
-  "en": "",
+  "en": "(I guess things got a little awkward because neither of us is a kid anymore.)",
   "box": "message"
  },
  {
   "id": "ev0040-96",
   "jp": "さあて、スイカ、冷えたかな‥‥？",
-  "en": "",
+  "en": "Now then, I wonder if the watermelon's cold yet...?",
   "box": "message"
  },
  {
   "id": "ev0040-99",
   "jp": "学力が上がった\\n魅力がすごく上がった",
-  "en": "",
+  "en": "Academics rose{br}Charm rose a lot",
   "box": "message"
  },
  {
   "id": "ev0040-208",
   "jp": "涼花は魅力的だって",
-  "en": "",
+  "en": "You've got charm, Suzuka",
   "box": "choice"
  },
  {
   "id": "ev0040-209",
   "jp": "涼花は妹みたいなもの",
-  "en": "",
+  "en": "You're like a sister to me, Suzuka",
   "box": "choice"
  },
  {
   "id": "ev0040-210",
   "jp": "僕は草食系なんだよ",
-  "en": "",
+  "en": "I don't make the first move",
   "box": "choice"
  }
 ]

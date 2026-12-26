@@ -2,364 +2,364 @@
  {
   "id": "ev0217-24",
   "jp": "（それはそうと、ひとりで回るのもなんだし、\\n　{kishi}でも誘ってみようかな。）",
-  "en": "",
+  "en": "(Anyway, it'd be a shame to go around alone, so maybe I'll invite {kishi} or someone.)",
   "box": "message"
  },
  {
   "id": "ev0217-27",
   "jp": "ああ、{p2}か、おはよう。",
-  "en": "",
+  "en": "Oh, {p2}. Morning.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-29",
   "jp": "どうだ、ここの文化祭は？\\nあまりにド派手でビックリしたんじゃないか？",
-  "en": "",
+  "en": "So, what do you think of our Culture Festival? It's so over the top, I bet it blew you away.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-31",
   "jp": "そりゃあね。\\n普通の学校のとは比べ物にならないよ！",
-  "en": "",
+  "en": "It sure did. A normal school's doesn't even compare!",
   "box": "message"
  },
  {
   "id": "ev0217-32",
   "jp": "ああ、そうだ、{kishi}。\\n文化祭、一緒に回らないか？",
-  "en": "",
+  "en": "Oh, hey, {kishi}. Want to go around the Culture Festival together?",
   "box": "message"
  },
  {
   "id": "ev0217-33",
   "jp": "そうだな。べつにいいぜ。\\n特に誰とも約束してねえしな。",
-  "en": "",
+  "en": "Yeah, sure, why not? I haven't made plans with anyone, anyway.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-35",
   "jp": "よし、じゃあ、さっそく模擬店巡りといこうぜ！\\nはははっ！",
-  "en": "",
+  "en": "All right, then let's go hit the food stalls right now! Hahaha!",
   "box": "message"
  },
  {
   "id": "ev0217-36",
   "jp": "フフッ‥‥。",
-  "en": "",
+  "en": "Heheh...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-38",
   "jp": "ん？　‥‥どうかしたか？",
-  "en": "",
+  "en": "Hm? ...What is it?",
   "box": "message"
  },
  {
   "id": "ev0217-39",
   "jp": "いや、{p2}を見てたら、\\n初等部に入って初めての文化祭を思い出してな‥‥。",
-  "en": "",
+  "en": "Nah, watching you just reminded me of my first Culture Festival, {p2}, back in the elementary school division...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-41",
   "jp": "俺もあん時は、興奮して、はしゃぎまくってたっけ。",
-  "en": "",
+  "en": "I was all worked up and running wild back then, too.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-43",
   "jp": "そんなに浮かれてたかな、僕‥‥。",
-  "en": "",
+  "en": "Was I really that giddy...?",
   "box": "message"
  },
  {
   "id": "ev0217-44",
   "jp": "浮かれてもいーんじゃねえか、今日ぐらいは。\\n文化祭って、そういうモンだしよ。",
-  "en": "",
+  "en": "Why not be giddy, at least for today? That's what a Culture Festival's all about.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-46",
   "jp": "だよな！　ほら、行こうぜ！",
-  "en": "",
+  "en": "Right!? Come on, let's go!",
   "box": "message"
  },
  {
   "id": "ev0217-49",
   "jp": "（食べ物屋、射的、ヨーヨーすくいにお化け屋敷‥‥\\n　僕と{kishi}はひと通り文化祭を回った。）",
-  "en": "",
+  "en": "(Food stalls, a shooting gallery, yo-yo fishing, a haunted house... {kishi} and I did the whole Culture Festival.)",
   "box": "message"
  },
  {
   "id": "ev0217-50",
   "jp": "これで、大方は回ったか。",
-  "en": "",
+  "en": "I guess that's most of it covered.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-52",
   "jp": "だね。こんなに楽しい文化祭は初めてだよ。",
-  "en": "",
+  "en": "Yeah. I've never had this much fun at a Culture Festival.",
   "box": "message"
  },
  {
   "id": "ev0217-53",
   "jp": "そうか。そいつはよかった。",
-  "en": "",
+  "en": "Yeah? Glad to hear it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-55",
   "jp": "（‥‥それはそうとして‥‥。）",
-  "en": "",
+  "en": "(...That aside, though...)",
   "box": "message"
  },
  {
   "id": "ev0217-57",
   "jp": "あっ、射的やろうぜ、射的！　いちゃいちゃ‥‥",
-  "en": "",
+  "en": "Oh, let's do the shooting gallery! The shooting gallery! Flirt, flirt...",
   "box": "message",
   "speaker": "男子高校生"
  },
  {
   "id": "ev0217-59",
   "jp": "えー、私、やり方わかんな～い。\\nいちゃいちゃ‥‥",
-  "en": "",
+  "en": "Awww, but I don't know hooow. Flirt, flirt...",
   "box": "message",
   "speaker": "女子高校生"
  },
  {
   "id": "ev0217-62",
   "jp": "あっ、ほら、鼻にクリームついてるぞ。\\n取ってあげるから、ジッとしてて。いちゃいちゃ‥‥",
-  "en": "",
+  "en": "Hey, look, you've got cream on your nose. Hold still and I'll get it for you. Flirt, flirt...",
   "box": "message",
   "speaker": "女子中学生"
  },
  {
   "id": "ev0217-64",
   "jp": "えっ？　あ、うん‥‥。　いちゃいちゃ‥‥",
-  "en": "",
+  "en": "Huh? Oh, o-okay... Flirt, flirt...",
   "box": "message",
   "speaker": "男子中学生"
  },
  {
   "id": "ev0217-65",
   "jp": "（改めて見てみると、カップル多いよな‥‥。\\n　少し、空しいかも‥‥。）",
-  "en": "",
+  "en": "(Now that I take a good look, there sure are a lot of couples... This might be a little depressing...)",
   "box": "message"
  },
  {
   "id": "ev0217-67",
   "jp": "んん？　どうしたよ、溜め息なんか吐いて。",
-  "en": "",
+  "en": "Hmm? What's with the big sigh?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-69",
   "jp": "あ、いや、べつになんでも‥‥。",
-  "en": "",
+  "en": "Oh, no, it's nothing...",
   "box": "message"
  },
  {
   "id": "ev0217-70",
   "jp": "それなら、いいが‥‥。\\nもし、気分とか悪いんだったら正直に言えよ？",
-  "en": "",
+  "en": "If you say so... But if you're feeling sick or something, be honest and tell me, okay?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-72",
   "jp": "サンキュー。\\nでも、ほんと、大丈夫だからさ。",
-  "en": "",
+  "en": "Thanks. But really, I'm fine.",
   "box": "message"
  },
  {
   "id": "ev0217-73",
   "jp": "そうか。\\n‥‥なら、次はアレに行こうぜ。",
-  "en": "",
+  "en": "Yeah? ...Then let's go to that one next.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-76",
   "jp": "いや、カップルが多いなと思っただけだよ。",
-  "en": "",
+  "en": "No, I was just thinking there are a lot of couples.",
   "box": "message"
  },
  {
   "id": "ev0217-77",
   "jp": "ま、確かに目につくな。",
-  "en": "",
+  "en": "Well, they do kinda stand out.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-79",
   "jp": "お前なら、女子と一緒に回ることだってできただろ？\\nよかったのか、僕とで？",
-  "en": "",
+  "en": "You could've gone around with a girl if you wanted, right? Are you sure you're okay with me?",
   "box": "message"
  },
  {
   "id": "ev0217-80",
   "jp": "いーんだよ。俺はお前を選んだんだ。",
-  "en": "",
+  "en": "It's fine. You're the one I picked.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-83",
   "jp": "それに、お前だって、\\nその気になりゃあ、女子と回れてたと思うぜ？",
-  "en": "",
+  "en": "Besides, I bet you could've gone around with a girl, too, if you'd put your mind to it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-85",
   "jp": "そ、そうかな？",
-  "en": "",
+  "en": "Y-You think so?",
   "box": "message"
  },
  {
   "id": "ev0217-86",
   "jp": "ああ。俺の目に狂いがなけりゃな。",
-  "en": "",
+  "en": "Yeah. Unless I've read things all wrong.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-88",
   "jp": "‥‥さて、こんな所で時間潰してんのも勿体ない。\\nってことで、次はアレに行こうぜ。",
-  "en": "",
+  "en": "...Well, it'd be a waste to kill any more time here. So let's go to that one next.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-90",
   "jp": "いや、ちょっとカップルが多くてさ‥‥。\\n当てられちゃったみたいだよ。",
-  "en": "",
+  "en": "No, it's just, there are so many couples... I think all that lovey-doveyness got to me.",
   "box": "message"
  },
  {
   "id": "ev0217-91",
   "jp": "そうだな。確かに目の毒、耳の毒、心の毒だな。",
-  "en": "",
+  "en": "Yeah. It's definitely bad for the eyes, bad for the ears, and bad for the heart.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-93",
   "jp": "よし、じゃあ、俺に任せろ！",
-  "en": "",
+  "en": "All right, then leave it to me!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-95",
   "jp": "任せろって‥‥どーするんだよ？",
-  "en": "",
+  "en": "Leave it to you...? What are you going to do?",
   "box": "message"
  },
  {
   "id": "ev0217-96",
   "jp": "いいから、黙って俺についてこいよ。",
-  "en": "",
+  "en": "Never mind that. Just shut up and follow me.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-98",
   "jp": "あ‥‥うん。",
-  "en": "",
+  "en": "Oh... okay.",
   "box": "message"
  },
  {
   "id": "ev0217-99",
   "jp": "（{kishi}に連れられて来た場所は、\\n　特設的に作られたカラオケＢＯＸだった。）",
-  "en": "",
+  "en": "(The place {kishi} took me to was a karaoke box, set up specially for the festival.)",
   "box": "message"
  },
  {
   "id": "ev0217-100",
   "jp": "（そこで、寂しい男子たちと合流、\\n　男だらけのカラオケ大会となった。）",
-  "en": "",
+  "en": "(There we joined up with some other lonely guys, and it turned into an all-male karaoke party.)",
   "box": "message"
  },
  {
   "id": "ev0217-101",
   "jp": "（‥‥まあ、大いに盛り上がったし、\\n　これはこれでアリかも。）",
-  "en": "",
+  "en": "(...Well, we had a total blast, so maybe this isn't so bad in its own way.)",
   "box": "message"
  },
  {
   "id": "ev0217-102",
   "jp": "はあ‥‥ノド、ガラガラだよ‥‥。\\nちょっと、はしゃぎ過ぎたかも‥‥。",
-  "en": "",
+  "en": "Hah... My throat's killing me... Maybe we partied a little too hard...",
   "box": "message"
  },
  {
   "id": "ev0217-103",
   "jp": "そうだな‥‥。\\n俺も燃え尽きたって感じだよ‥‥けほっけほっ‥‥。",
-  "en": "",
+  "en": "Yeah... I feel totally burned out, too... Cough, cough...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-105",
   "jp": "‥‥で、{p2}、後夜祭はどーする？",
-  "en": "",
+  "en": "...So, {p2}, what do you want to do about the After-Party?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-107",
   "jp": "僕はパス。そんな元気、使い果たしたよ。\\n（さすがに男同士の後夜祭はなあ‥‥。）",
-  "en": "",
+  "en": "I'll pass. I've used up all my energy. (An After-Party with just us two guys is a bit much...)",
   "box": "message"
  },
  {
   "id": "ev0217-108",
   "jp": "んじゃ、パス２ってことで。お疲れー。",
-  "en": "",
+  "en": "Make that two. Take it easy, man.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0217-110",
   "jp": "ああ、お疲れー。",
-  "en": "",
+  "en": "Yeah, you too.",
   "box": "message"
  },
  {
   "id": "ev0217-112",
   "jp": "（男同士ってのも、思ったより悪くなかったな。\\n　結構楽しかったし。）",
-  "en": "",
+  "en": "(Hanging out with just the guys wasn't as bad as I thought. It was actually pretty fun.)",
   "box": "message"
  },
  {
   "id": "ev0217-113",
   "jp": "（でも、２年連続はちょっと‥‥。）",
-  "en": "",
+  "en": "(But two years in a row might be a bit much...)",
   "box": "message"
  },
  {
   "id": "ev0217-221",
   "jp": "僕とでよかったのか？",
-  "en": "",
+  "en": "Are you okay with me?",
   "box": "choice"
  },
  {
   "id": "ev0217-222",
   "jp": "カップルに当てられて‥‥",
-  "en": "",
+  "en": "The couples got to me...",
   "box": "choice"
  }
 ]

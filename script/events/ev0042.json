@@ -2,443 +2,443 @@
  {
   "id": "ev0042-21",
   "jp": "（よし、涼花を誘ってみよう。\\n　そうと決まれば蒸し風呂からは緊急離脱だ！）",
-  "en": "",
+  "en": "(All right, I'll ask Suzuka out. And now that that's settled, it's an emergency escape from this steam bath!)",
   "box": "message"
  },
  {
   "id": "ev0042-24",
   "jp": "やあ、涼花。",
-  "en": "",
+  "en": "Hey, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0042-26",
   "jp": "あっ、{given}くん。\\n今日も午前中だっていうのに暑いねえ。",
-  "en": "",
+  "en": "Oh, {given}-kun. It's still morning, but it's already so hot again today.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-28",
   "jp": "うん、まったくだよ。\\n外の方が風がある分、まだマシだよ。",
-  "en": "",
+  "en": "Yeah, no kidding. At least there's a breeze outside, so it's a little better out here.",
   "box": "message"
  },
  {
   "id": "ev0042-29",
   "jp": "実は私も部屋からの脱出組なんだ、えへへ。",
-  "en": "",
+  "en": "Actually, I just escaped from my room, too, ehehe.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-31",
   "jp": "そうなんだ。\\nじゃあさ、これから海にでも行かない？",
-  "en": "",
+  "en": "Oh, yeah? Then do you want to go to the beach or something?",
   "box": "message"
  },
  {
   "id": "ev0042-32",
   "jp": "いいね！　行こっか！",
-  "en": "",
+  "en": "Sounds good! Let's go!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-34",
   "jp": "なら、僕がふたり分の外出届を出してくるからさ、\\n涼花は水着とか取ってきなよ。",
-  "en": "",
+  "en": "Then I'll turn in requests to leave campus for both of us, so go grab your swimsuit and stuff, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0042-35",
   "jp": "うん。じゃあ１０分後、ここに集合ってことで！",
-  "en": "",
+  "en": "Okay. Then let's meet back here in 10 minutes!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-37",
   "jp": "わかった。",
-  "en": "",
+  "en": "Got it.",
   "box": "message"
  },
  {
   "id": "ev0042-38",
   "jp": "お待たせー！",
-  "en": "",
+  "en": "Sorry to keep you waiting!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-40",
   "jp": "よーし、それじゃあ出掛けようか。",
-  "en": "",
+  "en": "All right, let's head out.",
   "box": "message"
  },
  {
   "id": "ev0042-43",
   "jp": "（こうして僕たちふたりはバスに乗り、\\n　近くの海水浴場へやってきた。）",
-  "en": "",
+  "en": "(And so the two of us got on a bus and came to a nearby beach.)",
   "box": "message"
  },
  {
   "id": "ev0042-44",
   "jp": "思ったより空いててよかった。\\nさて、涼花は、と‥‥。",
-  "en": "",
+  "en": "I'm glad it's less crowded than I expected. Now, where's Suzuka...?",
   "box": "message"
  },
  {
   "id": "ev0042-45",
   "jp": "わっ！",
-  "en": "",
+  "en": "Boo!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-47",
   "jp": "うわああ！",
-  "en": "",
+  "en": "Uwaaah!",
   "box": "message"
  },
  {
   "id": "ev0042-48",
   "jp": "なんだよ、もう～。脅かさないでくれよ。",
-  "en": "",
+  "en": "Aw, come on. Don't scare me like that.",
   "box": "message"
  },
  {
   "id": "ev0042-49",
   "jp": "あはは、作戦成功ーっ！　ブイ！",
-  "en": "",
+  "en": "Ahaha, mission accomplished! V for victory!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-51",
   "jp": "‥‥ったく、ブイじゃないっての！\\n（うわ、セリフと表情が合ってねーぞ、自分。）",
-  "en": "",
+  "en": "...Jeez, don't you \"V for victory\" me! (Yikes, my face doesn't match what I'm saying at all.)",
   "box": "message"
  },
  {
   "id": "ev0042-52",
   "jp": "（絶対いま、顔ニヤけてるし！）",
-  "en": "",
+  "en": "(I'm totally grinning right now!)",
   "box": "message"
  },
  {
   "id": "ev0042-53",
   "jp": "それにしてもいい感じの海だよね。さすがに\\nかき氷のブルーハワイとまではいかないけど。",
-  "en": "",
+  "en": "Look how blue the water is! Of course, it's still got nothing on Blue Hawaii shaved ice.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-55",
   "jp": "はは、なんだよ、地元民なのに初めて来たみたいに。\\n子どもの頃だって何回も一緒に来たろ？",
-  "en": "",
+  "en": "Haha, you're a local, but you sound like it's your first time here. We came here together lots of times as kids, right?",
   "box": "message"
  },
  {
   "id": "ev0042-56",
   "jp": "あ‥‥うん。まあ、そうなんだけどね‥‥。",
-  "en": "",
+  "en": "Oh... yeah. Well, I guess we did, but...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-58",
   "jp": "ああ、それはそうと、この水着どうかな？",
-  "en": "",
+  "en": "Oh, more importantly, what do you think of this swimsuit?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-60",
   "jp": "かわいい感じの水着だね。\\nうん、よく似合ってるよ。",
-  "en": "",
+  "en": "It's a cute swimsuit. Yeah, it looks great on you.",
   "box": "message"
  },
  {
   "id": "ev0042-61",
   "jp": "えへへ、そう？　新しくしてよかった！",
-  "en": "",
+  "en": "Ehehe, really? I'm glad I got a new one!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-63",
   "jp": "（それにしても大きくなったもんだよなあ。\\n　まあ１０年経ったんだから当たり前だけどさ。）",
-  "en": "",
+  "en": "(Still, she sure has gotten big. Well, it's been ten years, so of course she has.)",
   "box": "message"
  },
  {
   "id": "ev0042-64",
   "jp": "（昔もそうだったと思うけど、\\n　ホント可愛くなったよなあ‥‥涼花。）",
-  "en": "",
+  "en": "(I'm pretty sure she was cute back then, too, but Suzuka's gotten really, really cute...)",
   "box": "message"
  },
  {
   "id": "ev0042-65",
   "jp": "かわいい感じの水着だね。\\n涼花らしくていいんじゃない。",
-  "en": "",
+  "en": "It's a cute swimsuit. Isn't it just like you, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0042-66",
   "jp": "私らしい？　そっかあ‥‥なるほどね。",
-  "en": "",
+  "en": "Just like me? Oh... I see.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-68",
   "jp": "（あれ？　褒めたつもりだったんだけど、\\n　うっすい反応だなあ‥‥。）",
-  "en": "",
+  "en": "(Huh? I meant that as a compliment, but that was a pretty bland reaction...)",
   "box": "message"
  },
  {
   "id": "ev0042-69",
   "jp": "かわいい感じの水着だとは思うけど‥‥。\\nうーん、今ひとつ涼花には似合ってないなあ。",
-  "en": "",
+  "en": "I think it's a cute swimsuit, but... Hmm, it doesn't quite suit you, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0042-70",
   "jp": "そう？　貴重なご意見、ありがとね！",
-  "en": "",
+  "en": "Oh? Thank you ever so much for your valuable opinion!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-72",
   "jp": "（やっべ、怒らせちゃったかな‥‥。）",
-  "en": "",
+  "en": "(Uh-oh, did I make her mad...?)",
   "box": "message"
  },
  {
   "id": "ev0042-73",
   "jp": "ねえ、そろそろ海に入らない？",
-  "en": "",
+  "en": "Hey, shouldn't we get in the water soon?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-75",
   "jp": "そうだね。行こう行こう。",
-  "en": "",
+  "en": "Yeah. Let's go, let's go.",
   "box": "message"
  },
  {
   "id": "ev0042-76",
   "jp": "ふふ、浮き輪なしで泳げるようになったんだね。",
-  "en": "",
+  "en": "Hehe, so you can swim without a float ring now.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-78",
   "jp": "お互い様だろ、それって。",
-  "en": "",
+  "en": "Same goes for you, right?",
   "box": "message"
  },
  {
   "id": "ev0042-79",
   "jp": "それもそっかあ。",
-  "en": "",
+  "en": "I guess that's true.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-81",
   "jp": "なあ、涼花、覚えてるかな？　昔、涼花のお父さんに\\n海で高い高いしてもらった時のこと。",
-  "en": "",
+  "en": "Hey, Suzuka, do you remember? When your dad used to lift us up high in the sea, back when we were little?",
   "box": "message"
  },
  {
   "id": "ev0042-82",
   "jp": "うん‥‥覚えてるよ。",
-  "en": "",
+  "en": "Yeah... I remember.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-84",
   "jp": "水面から急上昇で空に昇っていく感じが\\nイルカになれたみたいで楽しかったなあ。",
-  "en": "",
+  "en": "It was so much fun, shooting up from the water into the sky. It felt like I'd turned into a dolphin.",
   "box": "message"
  },
  {
   "id": "ev0042-85",
   "jp": "うん‥‥。",
-  "en": "",
+  "en": "Yeah...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-87",
   "jp": "（‥‥涼花？）",
-  "en": "",
+  "en": "(...Suzuka?)",
   "box": "message"
  },
  {
   "id": "ev0042-90",
   "jp": "‥‥ねえ、高い高いしてくれる？",
-  "en": "",
+  "en": "...Hey, will you lift me up high?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-92",
   "jp": "は？",
-  "en": "",
+  "en": "Huh?",
   "box": "message"
  },
  {
   "id": "ev0042-93",
   "jp": "‥‥またあの時みたいな楽しさ、\\n味わいたくなっちゃった。",
-  "en": "",
+  "en": "...I just want to feel that kind of fun again, like back then.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-95",
   "jp": "えーと‥‥。ま、いっか。\\n（恥ずかしい気もするけど涼花の頼みだしな。）",
-  "en": "",
+  "en": "Umm... Oh, why not? (It's a little embarrassing, but it's Suzuka asking.)",
   "box": "message"
  },
  {
   "id": "ev0042-96",
   "jp": "やったあ！！",
-  "en": "",
+  "en": "Yaaay!!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-98",
   "jp": "んじゃ、いっくぞ！",
-  "en": "",
+  "en": "Okay, here we go!",
   "box": "message"
  },
  {
   "id": "ev0042-100",
   "jp": "（うわ‥‥柔らかい。これが女の子か‥‥。）",
-  "en": "",
+  "en": "(Wow... She's so soft. So this is what a girl feels like...)",
   "box": "message"
  },
  {
   "id": "ev0042-101",
   "jp": "ほーら、イルカのジャーンプ！",
-  "en": "",
+  "en": "Heeere comes the Dolphin Jump!",
   "box": "message"
  },
  {
   "id": "ev0042-102",
   "jp": "ひゃあっ‥‥ははは！",
-  "en": "",
+  "en": "Eeek... Hahaha!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-104",
   "jp": "どう？　思い出した？",
-  "en": "",
+  "en": "How's that? Does it bring it all back?",
   "box": "message"
  },
  {
   "id": "ev0042-105",
   "jp": "もっと高くだよ！\\nこんなもんじゃないでしょ？",
-  "en": "",
+  "en": "Higher, higher! That can't be all you've got!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-107",
   "jp": "よ、よーし、言ったなあ。\\nそれなら今度はもっと高く上げてやる！",
-  "en": "",
+  "en": "A-All right, you asked for it. This time I'll lift you even higher!",
   "box": "message"
  },
  {
   "id": "ev0042-108",
   "jp": "イルカのハイジャーンプ！！",
-  "en": "",
+  "en": "Dolphin High Jump!!",
   "box": "message"
  },
  {
   "id": "ev0042-109",
   "jp": "すごいすごい！　あははは‥‥！",
-  "en": "",
+  "en": "Wow, wow! Ahahaha...!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-111",
   "jp": "まだまだいくぞ！\\nお次はローーリングジャンプだ！！",
-  "en": "",
+  "en": "I'm not done yet! Next up is the Rooolling Jump!!",
   "box": "message"
  },
  {
   "id": "ev0042-112",
   "jp": "楽しい！　楽しいよ、{given}くん！！",
-  "en": "",
+  "en": "This is fun! This is so much fun, {given}-kun!!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-114",
   "jp": "（すごいはしゃぎっぷりだな、涼花の奴。\\n　ははっ、あの頃のまんまじゃないか。）",
-  "en": "",
+  "en": "(Wow, Suzuka's really having a blast. Haha, she's exactly the same as she was back then.)",
   "box": "message"
  },
  {
   "id": "ev0042-115",
   "jp": "（とにかく、涼花が笑顔になってくれて\\n　本当によかった‥‥。）",
-  "en": "",
+  "en": "(Anyway, I'm really glad I got Suzuka smiling...)",
   "box": "message"
  },
  {
   "id": "ev0042-117",
   "jp": "お兄ちゃん、今度はボクにして！",
-  "en": "",
+  "en": "Mister, do me next!",
   "box": "message",
   "speaker": "見知らぬ男の子"
  },
  {
   "id": "ev0042-118",
   "jp": "へっ？",
-  "en": "",
+  "en": "Huh?",
   "box": "message"
  },
  {
   "id": "ev0042-119",
   "jp": "って、なんだよ、この行列は！？",
-  "en": "",
+  "en": "Wait, what's with this line!?",
   "box": "message"
  },
  {
   "id": "ev0042-120",
   "jp": "イルカのジャンプ、大ウケだったみたいだね。",
-  "en": "",
+  "en": "Looks like the Dolphin Jump was a big hit.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0042-122",
   "jp": "‥‥だね。",
-  "en": "",
+  "en": "...Looks like it.",
   "box": "message"
  },
  {
   "id": "ev0042-123",
   "jp": "お兄ちゃん、早くーっ！",
-  "en": "",
+  "en": "Mister, hurryyy!",
   "box": "message",
   "speaker": "見知らぬ男の子"
  },
  {
   "id": "ev0042-125",
   "jp": "わたしも、わたしもーっ！",
-  "en": "",
+  "en": "Me too, me toooo!",
   "box": "message",
   "speaker": "見知らぬ女の子"
  },
@@ -452,37 +452,37 @@
  {
   "id": "ev0042-127",
   "jp": "だあーーっ、わかったよ、やりますやります！",
-  "en": "",
+  "en": "Gaaah, okay, I'll do it, I'll do it!",
   "box": "message"
  },
  {
   "id": "ev0042-128",
   "jp": "（こうして涼花と過ごした海の１日は\\n　終わっていった。）",
-  "en": "",
+  "en": "(And so my day at the beach with Suzuka came to an end.)",
   "box": "message"
  },
  {
   "id": "ev0042-129",
   "jp": "（余談だが、この日から数日、\\n　僕は筋肉痛に悩まされることになった。）",
-  "en": "",
+  "en": "(By the way, for the next few days after that, I was plagued by sore muscles.)",
   "box": "message"
  },
  {
   "id": "ev0042-233",
   "jp": "よく似合ってるよ",
-  "en": "",
+  "en": "It looks great on you",
   "box": "choice"
  },
  {
   "id": "ev0042-234",
   "jp": "涼花らしいよ",
-  "en": "",
+  "en": "It's just like you, Suzuka",
   "box": "choice"
  },
  {
   "id": "ev0042-235",
   "jp": "うーん、今イチ",
-  "en": "",
+  "en": "Hmm, not quite",
   "box": "choice"
  }
 ]

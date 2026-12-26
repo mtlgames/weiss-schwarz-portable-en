@@ -2,243 +2,243 @@
  {
   "id": "ev0057-26",
   "jp": "（あれ‥‥あそこにいるのって呉尾先輩だよな？\\n　なんだか、いつもと雰囲気が違うけど‥‥。）",
-  "en": "",
+  "en": "(Huh...? That's Kureo-senpai over there, isn't it? Something seems different about her today...)",
   "box": "message"
  },
  {
   "id": "ev0057-30",
   "jp": "（ああ、プトレマイオスがいないんだ‥‥。\\n　どうしたんだろ？　ちょっと聞いてみるか。）",
-  "en": "",
+  "en": "(Oh, Ptolemaios isn't with her... I wonder what happened? I'll go and ask.)",
   "box": "message"
  },
  {
   "id": "ev0057-31",
   "jp": "呉尾先輩、\\n今日はプトレマイオスは一緒じゃないんですか？",
-  "en": "",
+  "en": "Kureo-senpai, isn't Ptolemaios with you today?",
   "box": "message"
  },
  {
   "id": "ev0057-32",
   "jp": "実は、彼が突然いなくなってしまって‥‥。\\nそれで学園のあちこちを探してたところなんです。",
-  "en": "",
+  "en": "The truth is, he suddenly disappeared... So I have been searching for him all over the academy.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0057-34",
   "jp": "もしかして、カラスとかに捕食されたのかも‥‥。",
-  "en": "",
+  "en": "Maybe he got eaten by a crow or something...",
   "box": "message"
  },
  {
   "id": "ev0057-35",
   "jp": "そうなんでしょうか‥‥？\\nカラスたちとも仲良くやってたつもりだったのに。",
-  "en": "",
+  "en": "Do you think so...? And here I thought I was getting along so well with the crows, too.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0057-37",
   "jp": "あ‥‥いや、今のはテキトーに言っただけですから。\\nごめんなさい、先輩。",
-  "en": "",
+  "en": "Ah... No, I was just talking off the top of my head. I'm sorry, senpai.",
   "box": "message"
  },
  {
   "id": "ev0057-38",
   "jp": "僕も校内を探してみますから！\\n元気出してください！",
-  "en": "",
+  "en": "I'll search the school, too! Please cheer up!",
   "box": "message"
  },
  {
   "id": "ev0057-39",
   "jp": "お願いします‥‥。",
-  "en": "",
+  "en": "Please do...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0057-41",
   "jp": "もしかして、保護色で見えないだけで、\\n実は先輩の背中にしがみついてるとか‥‥。",
-  "en": "",
+  "en": "Maybe we just can't see him because of his camouflage, and he's actually clinging to your back...",
   "box": "message"
  },
  {
   "id": "ev0057-43",
   "jp": "アアッ！？",
-  "en": "",
+  "en": "Eeek!?",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0057-44",
   "jp": "アレクサンドロスの言う通りですわ！\\nプトレマイオスは背後霊ではありませんよ！",
-  "en": "",
+  "en": "Alexandros is quite right! Ptolemaios is not some ghost that haunts people from behind!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0057-46",
   "jp": "ごめんなさい、先輩。\\n（元気が出ると思ったのに、逆効果だったか。）",
-  "en": "",
+  "en": "I'm sorry, senpai. (I thought it'd cheer her up, but it backfired.)",
   "box": "message"
  },
  {
   "id": "ev0057-48",
   "jp": "しっかりしてください、先輩。\\n僕が必ずプトレマイオスを見つけ出しますから。",
-  "en": "",
+  "en": "Hang in there, senpai. I'll find Ptolemaios for you, no matter what.",
   "box": "message"
  },
  {
   "id": "ev0057-49",
   "jp": "ありがとうございます‥‥。",
-  "en": "",
+  "en": "Thank you very much...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0057-51",
   "jp": "（こうして、僕たちは手分けして学園内を\\n　休み時間のたびに探すことになった。）",
-  "en": "",
+  "en": "(And so we split up and spent every break between classes searching the academy.)",
   "box": "message"
  },
  {
   "id": "ev0057-52",
   "jp": "（そして、３時間目休み‥‥。）",
-  "en": "",
+  "en": "(Then, during the break after third period...)",
   "box": "message"
  },
  {
   "id": "ev0057-53",
   "jp": "よーし、そこを動くなよ、プトレマイオス。\\n今、呉尾先輩のところへ連れてってやるからな。",
-  "en": "",
+  "en": "Okaaay, don't move, Ptolemaios. I'm going to take you back to Kureo-senpai now.",
   "box": "message"
  },
  {
   "id": "ev0057-55",
   "jp": "しっかし、よじ登った所が定期メンテで動かされて、\\n降りられなくなるとは、お前もついてねーよな。",
-  "en": "",
+  "en": "Man, the thing you climbed got moved for routine maintenance, and now you can't get down? You've got no luck, either.",
   "box": "message"
  },
  {
   "id": "ev0057-56",
   "jp": "よし、あと少しの辛抱だ。\\n‥‥って、なんだお前、脱皮してたのか？",
-  "en": "",
+  "en": "All right, hang on just a little longer. ...Wait, what's this? You were shedding your skin?",
   "box": "message"
  },
  {
   "id": "ev0057-57",
   "jp": "取り込み中、悪いがこっちへ移れ。そこだったら、\\nメンテの影響はないし、好きな時に降りられるだろ。",
-  "en": "",
+  "en": "Sorry to bother you while you're busy, but move over here. Maintenance won't affect you there, and you can get down any time.",
   "box": "message"
  },
  {
   "id": "ev0057-58",
   "jp": "よしよし。そんじゃ、そこで続きをやってくれ。\\n脱皮し終わった頃に迎えにくっからさ。",
-  "en": "",
+  "en": "Good boy. Okay, carry on with it there. I'll come and get you around the time you're done shedding.",
   "box": "message"
  },
  {
   "id": "ev0057-59",
   "jp": "さすがにここまで登ると高いな。",
-  "en": "",
+  "en": "It sure is high once you've climbed up this far.",
   "box": "message"
  },
  {
   "id": "ev0057-60",
   "jp": "うわっ！？\\n（やばい！なんだこの風！）",
-  "en": "",
+  "en": "Whoa!? (Crap! What's with this wind!?)",
   "box": "message"
  },
  {
   "id": "ev0057-61",
   "jp": "（こんなバランスの悪い時に！！\\n　やべっ、握力がもたない‥‥！！）",
-  "en": "",
+  "en": "(And right when my balance is this bad!! Oh, crap, my grip won't hold...!!)",
   "box": "message"
  },
  {
   "id": "ev0057-62",
   "jp": "うわああああっ！？",
-  "en": "",
+  "en": "Uwaaaaaah!?",
   "box": "message"
  },
  {
   "id": "ev0057-63",
   "jp": "ぐうっ‥‥！！！",
-  "en": "",
+  "en": "Guh...!!!",
   "box": "message"
  },
  {
   "id": "ev0057-64",
   "jp": "（なんつー衝撃だよ‥‥。\\n　全身が‥‥バラバラになったような‥‥。）",
-  "en": "",
+  "en": "(What an impact... It feels like my whole body's... been smashed to pieces...)",
   "box": "message"
  },
  {
   "id": "ev0057-65",
   "jp": "（プトレマイオスは‥‥大丈夫かな‥‥？）",
-  "en": "",
+  "en": "(Is Ptolemaios... all right...?)",
   "box": "message"
  },
  {
   "id": "ev0057-67",
   "jp": "（プールを覆うガラスをぶち破り、３階の高さから\\n　地面に叩き付けられたダメージは強力だった。）",
-  "en": "",
+  "en": "(I'd smashed through the glass over the pool and slammed into the ground from three floors up. The damage was massive.)",
   "box": "message"
  },
  {
   "id": "ev0057-68",
   "jp": "（身体に刺さったガラスを抜き、大きく切った傷は\\n　縫合され、輸血さえもされたらしい。）",
-  "en": "",
+  "en": "(I'm told they pulled out the glass stuck in my body, stitched up the big gashes, and even gave me a blood transfusion.)",
   "box": "message"
  },
  {
   "id": "ev0057-69",
   "jp": "（研究棟内の集中治療室で意識が戻った時には、\\n　自分がミイラになったのかと思ったくらいだ。）",
-  "en": "",
+  "en": "(When I came to in the intensive care unit in the Research Building, I almost thought I'd turned into a mummy.)",
   "box": "message"
  },
  {
   "id": "ev0057-70",
   "jp": "（しかし、骨には異常はなく、制服から見える部分に\\n　一切外傷がなかったのはラッキーだった。）",
-  "en": "",
+  "en": "(But I was lucky. No broken bones, and not a single wound anywhere my uniform didn't cover.)",
   "box": "message"
  },
  {
   "id": "ev0057-71",
   "jp": "（そして、事故から３日後、\\n　なんとか、ベッドから解放されることになる。）",
-  "en": "",
+  "en": "(And so, three days after the accident, I was finally set free from my bed.)",
   "box": "message"
  },
  {
   "id": "ev0057-72",
   "jp": "あっ‥‥{family}君‥‥。",
-  "en": "",
+  "en": "Ah... {family}-kun...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0057-74",
   "jp": "呉尾先輩！　ただいま帰還したであります！\\nなーんて。",
-  "en": "",
+  "en": "Kureo-senpai! Reporting back for duty, ma'am! ...Just kidding.",
   "box": "message"
  },
  {
   "id": "ev0057-75",
   "jp": "ごめんなさい‥‥。\\n{family}君をこんな目に遭わせてしまって‥‥。",
-  "en": "",
+  "en": "I'm sorry... I am the reason you had to go through this, {family}-kun...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0057-77",
   "jp": "先輩のせいじゃありませんって！　たまたまプールの\\n鉄柱によじ登ってた時に突風に煽られちゃって‥‥。",
-  "en": "",
+  "en": "It's not your fault, senpai! I just happened to be climbing a steel pillar at the pool when a gust of wind caught me...",
   "box": "message"
  },
  {
   "id": "ev0057-78",
   "jp": "‥‥って、そうそうプトレマイオスは‥‥\\nああ、無事みたいですね。‥‥よかった。",
-  "en": "",
+  "en": "...Oh, right, how's Ptolemaios...? Ah, he looks fine. ...Thank goodness.",
   "box": "message"
  },
  {

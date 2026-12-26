@@ -2,201 +2,201 @@
  {
   "id": "ev0283-28",
   "jp": "ねえ、今日、時間はあるかな？\\nもし、あるなら‥‥",
-  "en": "",
+  "en": "Hey, do you have some time today? If you do...",
   "box": "message"
  },
  {
   "id": "ev0283-29",
   "jp": "すまない。\\n今日はこれから体育館に行かなくてはならないんだ。",
-  "en": "",
+  "en": "I am sorry. I have to go to the gym now.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0283-31",
   "jp": "体育館？",
-  "en": "",
+  "en": "The gym?",
   "box": "message"
  },
  {
   "id": "ev0283-32",
   "jp": "剣道部の助っ人として、他校との練習試合に\\n出ることになってしまってな‥‥。はあ‥‥。",
-  "en": "",
+  "en": "It has come about that I am to appear in a practice match against another school, as a stand-in for the kendo club... Haah...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0283-34",
   "jp": "なんか、あまり乗り気じゃないみたいだね。",
-  "en": "",
+  "en": "You don't seem too thrilled about it.",
   "box": "message"
  },
  {
   "id": "ev0283-35",
   "jp": "私の剣はスポーツではない。\\nましてや人前で見せるものでは‥‥。",
-  "en": "",
+  "en": "My sword is not a sport. Still less is it something to be shown before a crowd...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0283-37",
   "jp": "じゃあ、なんで引き受けたの？",
-  "en": "",
+  "en": "Then why did you agree to it?",
   "box": "message"
  },
  {
   "id": "ev0283-38",
   "jp": "‥‥断りきれなかったんだ。",
-  "en": "",
+  "en": "...I could not refuse them to the end.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0283-40",
   "jp": "相手は去年のインターハイ決勝を争った浜倉大附属。\\n今回は絶対に負けられないと言われて‥‥。",
-  "en": "",
+  "en": "We face Hamakura University High School, our foe in last year's Inter-High final. I was told we absolutely cannot lose...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0283-42",
   "jp": "なるほど、リベンジマッチってわけか。",
-  "en": "",
+  "en": "I see, so it's a revenge match.",
   "box": "message"
  },
  {
   "id": "ev0283-43",
   "jp": "‥‥それでも１度はお断りしたんだ。\\nしかし、後輩に泣きつかれてはな‥‥。",
-  "en": "",
+  "en": "...Even so, I did refuse them once. But when a junior came to me in tears...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0283-45",
   "jp": "結局、出ずに済むかもしれない、\\n勝ち抜き戦の大将という条件で折れたというわけだ。",
-  "en": "",
+  "en": "In the end I gave in, on the condition that I be the captain in a winner-stays-on match, as I might not have to fight at all.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0283-47",
   "jp": "（そんなに出たくなかったんだ‥‥。）",
-  "en": "",
+  "en": "(She really didn't want to do it, huh...)",
   "box": "message"
  },
  {
   "id": "ev0283-48",
   "jp": "ああ、すまないが、そろそろ向かわないと‥‥。",
-  "en": "",
+  "en": "Ah, I am sorry, but I must be on my way soon...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0283-50",
   "jp": "あのさ、僕も行っていいかな？\\n剣道部の応援に。",
-  "en": "",
+  "en": "Hey, is it okay if I come, too? To cheer on the kendo club.",
   "box": "message"
  },
  {
   "id": "ev0283-51",
   "jp": "べ、べつに構わないが‥‥。",
-  "en": "",
+  "en": "I-I do not particularly mind...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0283-53",
   "jp": "はっ！　まさか、いやらしい写真を撮り、\\n如何わしい雑誌に投稿する気ではないだろうな！？",
-  "en": "",
+  "en": "Hah! Surely you do not mean to take indecent photographs and submit them to some disreputable magazine!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0283-55",
   "jp": "いやらしい写真って、ひどいなあ‥‥。\\nそんなやましい気持ち、ぜんぜんないって。",
-  "en": "",
+  "en": "Indecent photographs? That's harsh... I don't have any dirty thoughts like that, honest.",
   "box": "message"
  },
  {
   "id": "ev0283-56",
   "jp": "そ、そうか‥‥。疑ってすまなかった。",
-  "en": "",
+  "en": "I-I see... Forgive me for doubting you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0283-58",
   "jp": "だが、もし品性を疑われるような応援をしたら、\\n即刻退場願うからな？",
-  "en": "",
+  "en": "However, should you cheer in any way that calls your decency into question, I will have you removed at once. Understood?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0283-60",
   "jp": "ははは、しないって。\\n（どんな応援を想像してんだよ？）",
-  "en": "",
+  "en": "Hahaha, I won't. (Just what kind of cheering is she picturing?)",
   "box": "message"
  },
  {
   "id": "ev0283-61",
   "jp": "気乗りしなくても、\\n引き受けたからには頑張りなよ。",
-  "en": "",
+  "en": "Even if you're not in the mood, you said you'd do it, so give it your best.",
   "box": "message"
  },
  {
   "id": "ev0283-62",
   "jp": "わかっている。手を抜くのは主義に反するからな。\\nなにより相手に対して失礼極まりない。",
-  "en": "",
+  "en": "I know. Holding back goes against my principles. Above all, it would be the height of rudeness to my opponent.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0283-64",
   "jp": "そっか。‥‥では、ご武運を！",
-  "en": "",
+  "en": "Okay. ...Then may fortune favor you in battle!",
   "box": "message"
  },
  {
   "id": "ev0283-65",
   "jp": "ああ、行ってくる。",
-  "en": "",
+  "en": "Yes. I am off.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0283-67",
   "jp": "（なんか当てが外れちゃったな‥‥。\\n　柴さんにあんな予定があったなんて。）",
-  "en": "",
+  "en": "(Well, there go my plans... I had no idea Shiba-san had something like that on today.)",
   "box": "message"
  },
  {
   "id": "ev0283-68",
   "jp": "（さて、このあと、どうしよう‥‥？）",
-  "en": "",
+  "en": "(Now then, what should I do with myself...?)",
   "box": "message"
  },
  {
   "id": "ev0283-69",
   "jp": "（結局、この日は\\n　ダラダラ過ごして終わってしまった‥‥。）",
-  "en": "",
+  "en": "(In the end, I just lazed around until the day was over...)",
   "box": "message"
  },
  {
   "id": "ev0283-70",
   "jp": "（こんなことなら剣道部の応援にでも\\n　行ってりゃよかった‥‥。）",
-  "en": "",
+  "en": "(If I'd known it'd turn out like this, I should've gone to cheer on the kendo club or something...)",
   "box": "message"
  },
  {
   "id": "ev0283-164",
   "jp": "応援に行く",
-  "en": "",
+  "en": "Go and cheer",
   "box": "choice"
  },
  {
   "id": "ev0283-165",
   "jp": "応援に行かない",
-  "en": "",
+  "en": "Don't go and cheer",
   "box": "choice"
  }
 ]

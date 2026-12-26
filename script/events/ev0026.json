@@ -2,67 +2,67 @@
  {
   "id": "ev0026-18",
   "jp": "（今日はゴールデンウィーク。\\n　黄金週間なんて呼ばれる夢の連休期間だ。）",
-  "en": "",
+  "en": "(It's Golden Week. A dream string of holidays, every bit as golden as its name.)",
   "box": "message"
  },
  {
   "id": "ev0026-21",
   "jp": "（転校からずっと忙しかったけれど、\\n　この休みでようやく一息つけるって感じだな。）",
-  "en": "",
+  "en": "(I've been busy ever since I transferred, but with these days off, I can finally catch my breath.)",
   "box": "message"
  },
  {
   "id": "ev0026-22",
   "jp": "（外出届は出したものの、\\n　特になにをするっていう予定もないんだよな。）",
-  "en": "",
+  "en": "(I did hand in a request to leave campus, but I don't actually have any plans.)",
   "box": "message"
  },
  {
   "id": "ev0026-23",
   "jp": "（せっかくのゴールデンウィークなんだし、\\n　誰か誘って出掛けようかなあ‥‥。）",
-  "en": "",
+  "en": "(It's Golden Week, after all. Maybe I should ask someone to go out somewhere...)",
   "box": "message"
  },
  {
   "id": "ev0026-24",
   "jp": "（声をかけやすいのは涼花とかクラスメイト‥‥\\n　天珀さんとか柴さんあたりかな。）",
-  "en": "",
+  "en": "(The easiest ones to ask would be Suzuka or my classmates... Ameku-san or Shiba-san, I guess.)",
   "box": "message"
  },
  {
   "id": "ev0026-25",
   "jp": "（最近会った女の子と親交を深めるのも‥‥\\n　{eg}やアリア、呉尾先輩か‥‥。）",
-  "en": "",
+  "en": "(Or I could get to know one of the girls I met recently... {eg}, Aria, or Kureo-senpai...)",
   "box": "message"
  },
  {
   "id": "ev0026-26",
   "jp": "（まあ、気安いって意味では\\n　{kishi}あたりを誘うのも手だけど。）",
-  "en": "",
+  "en": "(Then again, if I want someone I can ask without feeling awkward, there's always {kishi}.)",
   "box": "message"
  },
  {
   "id": "ev0026-27",
   "jp": "（さて、どうしよう‥‥。）",
-  "en": "",
+  "en": "(Now, what to do...)",
   "box": "message"
  },
  {
   "id": "ev0026-102",
   "jp": "涼花、天珀さん、柴さん　の誰かを選ぶ",
-  "en": "",
+  "en": "Choose from Suzuka, Ameku-san, and Shiba-san",
   "box": "choice"
  },
  {
   "id": "ev0026-103",
   "jp": "江賀さん、アリア、呉尾先輩　の誰かを選ぶ",
-  "en": "",
+  "en": "Choose from Ega-san, Aria, and Kureo-senpai",
   "box": "choice"
  },
  {
   "id": "ev0026-104",
   "jp": "岸　を誘う",
-  "en": "",
+  "en": "Invite Kishi",
   "box": "choice"
  }
 ]

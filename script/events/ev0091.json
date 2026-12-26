@@ -2,155 +2,155 @@
  {
   "id": "ev0091-22",
   "jp": "（僕や柴さんは元より、{kishi}たちも\\n　今ではすっかり体調も元通りに回復していた。）",
-  "en": "",
+  "en": "(Shiba-san and I had made a full recovery, of course, and by now so had {kishi} and the others.)",
   "box": "message"
  },
  {
   "id": "ev0091-23",
   "jp": "（『巫女』の使命を果たした柴さんは、先の活躍が\\n　認められ、今は普通の子として学園に通ってる。）",
-  "en": "",
+  "en": "(Shiba-san fulfilled her mission as a 'shrine maiden'. In recognition of what she did, she now attends as an ordinary girl.)",
   "box": "message"
  },
  {
   "id": "ev0091-25",
   "jp": "待たせてしまって済まない。",
-  "en": "",
+  "en": "Forgive me for keeping you waiting.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0091-27",
   "jp": "いや、僕もさっき来たばかりだから。\\nそれに、待ち合わせの時間より、まだ少し早いし。",
-  "en": "",
+  "en": "No, I only just got here myself. Besides, it's still a little before the time we agreed on.",
   "box": "message"
  },
  {
   "id": "ev0091-28",
   "jp": "そうか。それならよかった‥‥。",
-  "en": "",
+  "en": "Is it? Then I am glad...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0091-30",
   "jp": "それじゃ、予定より早いけど、もう行こうか。\\nうまくすれば１つ前のバスに乗れるかもしれないし。",
-  "en": "",
+  "en": "Well, it's earlier than planned, but shall we go? If we're lucky, we might catch the bus before ours.",
   "box": "message"
  },
  {
   "id": "ev0091-31",
   "jp": "ああ‥‥。",
-  "en": "",
+  "en": "Yes...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0091-33",
   "jp": "いやあ、遊んだ遊んだ。\\nこれで大体の乗り物は制覇したかな。",
-  "en": "",
+  "en": "Man, that was so much fun. I think we've conquered just about every ride now.",
   "box": "message"
  },
  {
   "id": "ev0091-34",
   "jp": "‥‥{family}君とふたりで遊園地に来るなんて、\\n去年のゴールデンウィークには思いもしなかったな。",
-  "en": "",
+  "en": "...Last Golden Week, I never imagined I would come to an amusement park alone with you, {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0091-36",
   "jp": "それは僕だっておんなじだよ。",
-  "en": "",
+  "en": "I could say the exact same thing.",
   "box": "message"
  },
  {
   "id": "ev0091-37",
   "jp": "こうして柴さんとデートしてるなんてさ。",
-  "en": "",
+  "en": "I mean, being on a date with you like this, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0091-38",
   "jp": "‥‥デ、デデデデ、デート‥‥。\\nそ、そうか‥‥これがデート、なんだな‥‥。",
-  "en": "",
+  "en": "...A d-d-d-d-date... I-I see... So this is what they call... a date...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0091-40",
   "jp": "それで、次はなにに乗ろっか？\\n希望があったら言ってみてよ。",
-  "en": "",
+  "en": "So, what should we ride next? If there's something you want, just say so.",
   "box": "message"
  },
  {
   "id": "ev0091-41",
   "jp": "今まで君が我慢してきたこと、\\nもっと体験させてあげたいんだ。",
-  "en": "",
+  "en": "I want to let you experience more of all the things you've had to hold back from until now.",
   "box": "message"
  },
  {
   "id": "ev0091-42",
   "jp": "‥‥こんなに夢みたいな幸せを味わってしまうと、\\nなんだかバチがあたりそうだな‥‥。",
-  "en": "",
+  "en": "...Tasting such dreamlike happiness, I feel as though the heavens might punish me...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0091-44",
   "jp": "してきた苦労にくらべれば、\\nもっともっと幸せにならなくちゃ割に合わないよ。",
-  "en": "",
+  "en": "After everything you've been through, it wouldn't be fair unless you got a whole lot happier than this.",
   "box": "message"
  },
  {
   "id": "ev0091-45",
   "jp": "‥‥私は‥‥あまり多くは望まない。\\n必要な時に必要な物が最低限あればそれでいい‥‥。",
-  "en": "",
+  "en": "...I... do not wish for very much. The bare minimum I need, when I need it, is enough for me...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0091-47",
   "jp": "欲がないなあ‥‥。他になにかないの？",
-  "en": "",
+  "en": "You really don't ask for much... Isn't there anything else?",
   "box": "message"
  },
  {
   "id": "ev0091-48",
   "jp": "‥‥他に、か。",
-  "en": "",
+  "en": "...Anything else, hm?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0091-50",
   "jp": "あとは{family}君がいてくれたら‥‥。",
-  "en": "",
+  "en": "Beyond that, if only I had you by my side, {family}-kun...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0091-53",
   "jp": "あ、いや、なんでもない‥‥。",
-  "en": "",
+  "en": "Ah, no, it is nothing...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0091-56",
   "jp": "（柴さんと両思いになったとは言え、\\n　彼女は相変わらず照れ屋さんで恋愛ごとに疎い。）",
-  "en": "",
+  "en": "(Shiba-san and I may both feel the same way now, but she's as shy as ever, and clueless when it comes to romance.)",
   "box": "message"
  },
  {
   "id": "ev0091-57",
   "jp": "（だから、初等部の段階から、\\n　徐々に大人の階段を登らせて行ってあげたい。）",
-  "en": "",
+  "en": "(So I want to start her off at the elementary level and help her climb the stairway to adulthood, one step at a time.)",
   "box": "message"
  },
  {
   "id": "ev0091-58",
   "jp": "（‥‥という思惑をよそに、明日は龍峯神社まで\\n　挨拶に行かなきゃならないんだけど‥‥。）",
-  "en": "",
+  "en": "(...At least, that's my plan. But first, tomorrow I have to go to Tatsumine Shrine to pay my respects to her family...)",
   "box": "message"
  }
 ]

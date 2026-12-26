@@ -2,226 +2,226 @@
  {
   "id": "ev0179-19",
   "jp": "職員室への荷物、ぜんぶ運び終わったよ。",
-  "en": "",
+  "en": "I've finished carrying all the stuff to the faculty room.",
   "box": "message"
  },
  {
   "id": "ev0179-23",
   "jp": "ご苦労様。\\n‥‥副委員の仕事、だいぶ板についてきたじゃない。",
-  "en": "",
+  "en": "Good work. ...You're getting to be quite a decent vice rep.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0179-25",
   "jp": "えっ‥‥？\\n（天珀さんが褒めた‥‥？　なんの前触れだ？）",
-  "en": "",
+  "en": "Huh...? (Ameku-san just praised me...? What disaster is this an omen of?)",
   "box": "message"
  },
  {
   "id": "ev0179-26",
   "jp": "どうしたのよ、急に窓の外なんか見て。",
-  "en": "",
+  "en": "What's the matter? Why are you suddenly looking out the window?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0179-28",
   "jp": "あ‥‥いや、なんでも。",
-  "en": "",
+  "en": "Uh... No, it's nothing.",
   "box": "message"
  },
  {
   "id": "ev0179-29",
   "jp": "そ。\\n‥‥‥‥‥‥。",
-  "en": "",
+  "en": "I see. .........",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0179-31",
   "jp": "あ、あのさ‥‥ひとつ聞いておきたいんだけど。",
-  "en": "",
+  "en": "U-Um... There's one thing I'd like to ask you.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0179-33",
   "jp": "うん？　なにかな？",
-  "en": "",
+  "en": "Hm? What is it?",
   "box": "message"
  },
  {
   "id": "ev0179-34",
   "jp": "ムリヤリ引きずりこんでしまったこと‥‥\\nもしかして怒ってる？",
-  "en": "",
+  "en": "About the way I dragged you into this by force... Are you angry with me, by any chance?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0179-36",
   "jp": "そりゃまあ、副委員にされた日は、\\nコノヤローって思ったけど、今はもう怒ってないよ。",
-  "en": "",
+  "en": "Well, sure, the day you made me vice rep, I was thinking, 'Why, you little...!' But I'm not mad anymore.",
   "box": "message"
  },
  {
   "id": "ev0179-37",
   "jp": "‥‥なら、いいんだけど。",
-  "en": "",
+  "en": "...That's good, then.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0179-39",
   "jp": "べつに、もう怒ってないけど‥‥。\\n‥‥あれ？　もしかして反省してんの？",
-  "en": "",
+  "en": "I'm not really mad anymore, but... Huh? Wait, are you actually sorry about it?",
   "box": "message"
  },
  {
   "id": "ev0179-40",
   "jp": "そ、それは、少しは‥‥ね。",
-  "en": "",
+  "en": "W-Well, yes... a little.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0179-42",
   "jp": "当たり前だろ？\\nあんな拒否権ナシ！　なやり方、されたんだから。",
-  "en": "",
+  "en": "Of course I am! You did it like I had no right of refusal whatsoever!",
   "box": "message"
  },
  {
   "id": "ev0179-43",
   "jp": "ほんっと、小さい男よね、{family}君って。\\nいつまでもネチネチと。",
-  "en": "",
+  "en": "You really are a petty man, {family}-kun. Harping on it forever and ever.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0179-45",
   "jp": "なんだよ、それ！？\\nそこは天珀さんが詫びのひとつも入れるとこだろ！？",
-  "en": "",
+  "en": "What's that supposed to mean!? This is the part where you say you're sorry, Ameku-san!",
   "box": "message"
  },
  {
   "id": "ev0179-46",
   "jp": "わ、わかったわよ、言ってあげるわよ！\\n『私が悪うございました』‥‥これでいいでしょ！？",
-  "en": "",
+  "en": "A-All right, I'll say it! 'I was in the wrong, and I am sorry.' ...There, is that good enough!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0179-48",
   "jp": "‥‥まあ、いいけど。",
-  "en": "",
+  "en": "...I guess that'll do.",
   "box": "message"
  },
  {
   "id": "ev0179-49",
   "jp": "じゃあ、僕からもひとつ質問だけど、\\nなんで僕を選んだの？",
-  "en": "",
+  "en": "Then let me ask you something, too. Why did you pick me?",
   "box": "message"
  },
  {
   "id": "ev0179-52",
   "jp": "だって、僕よりも{kishi}とか柴さんの方が、\\n力仕事も得意だし、頭も切れるし‥‥。",
-  "en": "",
+  "en": "I mean, {kishi} or Shiba-san would be better at the heavy lifting than me, and they're sharper, too...",
   "box": "message"
  },
  {
   "id": "ev0179-53",
   "jp": "確かにそうよね‥‥。なんでかしら‥‥？",
-  "en": "",
+  "en": "That's certainly true... I wonder why...?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0179-55",
   "jp": "おーい、もしもーし？",
-  "en": "",
+  "en": "Hey, hello? Anybody home?",
   "box": "message"
  },
  {
   "id": "ev0179-56",
   "jp": "ぶっちゃけるとね、本当はひとりでもやれるのよ、\\nクラス委員の仕事くらい。",
-  "en": "",
+  "en": "To be perfectly frank, I could do it all by myself. The class rep's job, I mean.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0179-58",
   "jp": "なのに、副委員だなんて‥‥。\\nクラス全員の前で弱音吐いたみたいじゃない‥‥。",
-  "en": "",
+  "en": "And yet I went and named a vice rep... It's as if I'd whined about my troubles in front of the whole class...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0179-60",
   "jp": "しかも、よりによって‥‥。",
-  "en": "",
+  "en": "And of all people...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0179-62",
   "jp": "よりによって、なんだよ？",
-  "en": "",
+  "en": "Of all people, what?",
   "box": "message"
  },
  {
   "id": "ev0179-63",
   "jp": "今のは独り言よ。気にしないで。",
-  "en": "",
+  "en": "I was talking to myself. Don't let it bother you.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0179-65",
   "jp": "いや、気になるって！\\nつーか、気にするように言っただろ！？",
-  "en": "",
+  "en": "Of course it bothers me! Actually, you said it so that it would bother me, didn't you!?",
   "box": "message"
  },
  {
   "id": "ev0179-66",
   "jp": "べっつにぃ。",
-  "en": "",
+  "en": "Ohhh, not at all.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0179-69",
   "jp": "（どうやら、僕を選んだのは、\\n　天珀さんの気の迷いだったらしい。）",
-  "en": "",
+  "en": "(Apparently, Ameku-san only picked me in a moment of weakness.)",
   "box": "message"
  },
  {
   "id": "ev0179-70",
   "jp": "（聡明な彼女が衝動的な行動に出たことについては\\n　天珀さん自身も驚いてたけど‥‥）",
-  "en": "",
+  "en": "(Someone as bright as her, acting on impulse... Ameku-san was surprised at that herself, but...)",
   "box": "message"
  },
  {
   "id": "ev0179-71",
   "jp": "（なんか残念な気がしてる自分がいるのには\\n　僕自身も驚いている‥‥。）",
-  "en": "",
+  "en": "(I'm surprised at myself, too, for feeling a little let down about it...)",
   "box": "message"
  },
  {
   "id": "ev0179-163",
   "jp": "もう怒ってないよ",
-  "en": "",
+  "en": "I'm not mad anymore",
   "box": "choice"
  },
  {
   "id": "ev0179-164",
   "jp": "あれ？　反省してんの？",
-  "en": "",
+  "en": "Huh? Are you sorry about it?",
   "box": "choice"
  },
  {
   "id": "ev0179-165",
   "jp": "当たり前だろ？",
-  "en": "",
+  "en": "Of course I am!",
   "box": "choice"
  }
 ]

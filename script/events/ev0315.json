@@ -2,20 +2,20 @@
  {
   "id": "ev0315-23",
   "jp": "{given}よ！　しっかりするのだ！",
-  "en": "",
+  "en": "{given}! Hold on!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0315-25",
   "jp": "はあ‥‥はあ‥‥ごめん、アリア‥‥。\\n約束を‥‥守れなく‥‥て‥‥。",
-  "en": "",
+  "en": "Haah... haah... Sorry, Aria... I couldn't... keep... my promise...",
   "box": "message"
  },
  {
   "id": "ev0315-26",
   "jp": "なにを弱音を吐いておる！\\nとっとと目を開けぬか‥‥ううっ‥‥。",
-  "en": "",
+  "en": "What is this whimpering!? Open your eyes this instant... Uuh...",
   "box": "message",
   "speaker": "アリア"
  }

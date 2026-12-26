@@ -2,37 +2,37 @@
  {
   "id": "ev0131-19",
   "jp": "（そうだなあ‥‥。）",
-  "en": "",
+  "en": "(Let's see...)",
   "box": "message"
  },
  {
   "id": "ev0131-22",
   "jp": "（涼花はヒマかな。昔みたいにどっかに遊びに\\n　行けたら楽しいだろうなあ‥‥。）",
-  "en": "",
+  "en": "(I wonder if Suzuka's free. It'd be fun to go out somewhere together, just like the old days...)",
   "box": "message"
  },
  {
   "id": "ev0131-23",
   "jp": "（天珀さんに声をかけるのも悪くはないな。\\n　クラスメイトだし。）",
-  "en": "",
+  "en": "(Asking Ameku-san wouldn't be a bad idea, either. We are classmates, after all.)",
   "box": "message"
  },
  {
   "id": "ev0131-24",
   "jp": "（柴さんは‥‥どうだろう。\\n　男子と遊びになんて行ってくれるかな？）",
-  "en": "",
+  "en": "(As for Shiba-san... Hmm. Would she even agree to go out somewhere with a boy?)",
   "box": "message"
  },
  {
   "id": "ev0131-25",
   "jp": "（じゃあ、誰を誘おうか？）",
-  "en": "",
+  "en": "(So, who should I invite?)",
   "box": "message"
  },
  {
   "id": "ev0131-104",
   "jp": "天珀さんを誘おう",
-  "en": "",
+  "en": "Invite Ameku-san",
   "box": "choice"
  }
 ]

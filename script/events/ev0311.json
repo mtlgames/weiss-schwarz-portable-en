@@ -2,20 +2,20 @@
  {
   "id": "ev0311-23",
   "jp": "ああっ、{family}君‥‥！　‥‥そんな‥‥。",
-  "en": "",
+  "en": "Aah, {family}-kun...! ...It cannot be...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0311-25",
   "jp": "はあ‥‥はあ‥‥ごめん、柴さん‥‥。\\n君の使命‥‥果たさせて‥‥あげられ‥‥。",
-  "en": "",
+  "en": "Haah... haah... Sorry, Shiba-san... Your mission... I couldn't... help you... fulfill...",
   "box": "message"
  },
  {
   "id": "ev0311-26",
   "jp": "こんなの‥‥こんなのは嫌だ‥‥。\\nまだ‥‥返事だって‥‥ううっ‥‥。",
-  "en": "",
+  "en": "Not this... I do not want it to end like this... You have not even... given me your answer... Uuh...",
   "box": "message",
   "speaker": "美波"
  }

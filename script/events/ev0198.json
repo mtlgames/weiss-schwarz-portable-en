@@ -2,246 +2,246 @@
  {
   "id": "ev0198-19",
   "jp": "はい、今日のリハーサルはこれまで！",
-  "en": "",
+  "en": "All right, that's all for today's rehearsal!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0198-23",
   "jp": "お疲れ様でしたーっ！",
-  "en": "",
+  "en": "Good work, everyone!",
   "box": "message",
   "speaker": "卒業式実行委員たち"
  },
  {
   "id": "ev0198-26",
   "jp": "やあ、ずいぶん熱が入ってたね。",
-  "en": "",
+  "en": "Hey, you were really putting your heart into it.",
   "box": "message"
  },
  {
   "id": "ev0198-27",
   "jp": "当然でしょう、卒業式は来週だもの。\\n３年生を最高の気分で送り出してあげたいし。",
-  "en": "",
+  "en": "Naturally. The graduation ceremony is next week, after all. I want to give the third-years the best send-off possible.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0198-30",
   "jp": "ああ、いたいた。",
-  "en": "",
+  "en": "Ahh, there you are.",
   "box": "message",
   "speaker": "西田の声"
  },
  {
   "id": "ev0198-33",
   "jp": "天珀さん、お話かあるんだけど、\\nちょっといいかしら？",
-  "en": "",
+  "en": "Ameku-san, there's something I need to talk to you about. Have you got a minuuute?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0198-35",
   "jp": "はい、構いません。",
-  "en": "",
+  "en": "Yes, I don't mind.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0198-37",
   "jp": "ああ、僕は席を外しましょうか？",
-  "en": "",
+  "en": "Oh, should I leave you two alone?",
   "box": "message"
  },
  {
   "id": "ev0198-38",
   "jp": "んー、べつに隠す程のことじゃないから、\\n{family}君も聞いてていいわよ。",
-  "en": "",
+  "en": "Mmm, it's not really anything to hide, so you can listen in too, {family}-kun.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0198-40",
   "jp": "それで、お話というのは？",
-  "en": "",
+  "en": "So, what did you want to discuss?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0198-42",
   "jp": "‥‥在校生代表の送辞のことなんだけど、\\n学園側からの意向で岸君に決まっちゃったのよ。",
-  "en": "",
+  "en": "...It's about the farewell speech on behalf of the student body. The academy decided to go with Kishi-kun.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0198-44",
   "jp": "そんな！？　代々、その役割はクイーン候補の中でも\\n上位者に与えられるはずでは‥‥？",
-  "en": "",
+  "en": "What!? But isn't that role always given to one of the highest-ranked Queen candidates...?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0198-46",
   "jp": "九分九厘、決定していたあなたにしてみれば\\n納得いかなくて当然よね。",
-  "en": "",
+  "en": "It was ninety-nine percent settled that it'd be you, so of course you can't accept it.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0198-48",
   "jp": "しかも、こんな土壇場になって‥‥。\\n納得いく説明をお願いします！",
-  "en": "",
+  "en": "And at the last minute like this... Please give me an explanation I can accept!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0198-50",
   "jp": "説明っていわれても、学園の意思である以上のことは\\n言えないのよねェ。",
-  "en": "",
+  "en": "An explanation, hmm? All I can tell you is that it's the academy's wiiill.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0198-52",
   "jp": "そうですか‥‥。",
-  "en": "",
+  "en": "I see...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0198-54",
   "jp": "埋め合わせってわけじゃないけど、\\n他の役割やらせてもらうよう掛け合ってみるから。",
-  "en": "",
+  "en": "I can't say it'll make up for it, but I'll try and talk them into giving you some other role.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0198-56",
   "jp": "んじゃあ、さっそく行ってくるから。\\n‥‥元気出しなさいよ。いい？",
-  "en": "",
+  "en": "Welp, I'll go and do that right now. ...Cheer up, hon. Okaaay?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0198-62",
   "jp": "決まっちゃったモンはしょうがないよ。\\n頭を切り換えよう。",
-  "en": "",
+  "en": "What's done is done. Let's shift gears.",
   "box": "message"
  },
  {
   "id": "ev0198-63",
   "jp": "ええ‥‥それはわかってる。\\nわかってるんだけど、どうしても納得いかないのよ。",
-  "en": "",
+  "en": "Yes... I know that. I do know that, but I simply can't accept it.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0198-65",
   "jp": "残念だったね‥‥。\\nせっかくの晴れ舞台だったのに‥‥。",
-  "en": "",
+  "en": "That's too bad... It was going to be your big moment on stage, too...",
   "box": "message"
  },
  {
   "id": "ev0198-66",
   "jp": "引きずってても仕方ないのは自分でもわかってる。\\nだけど、どうしても納得いかないのよ。",
-  "en": "",
+  "en": "I know there's no use dwelling on it. But I simply can't accept it.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0198-68",
   "jp": "送辞の役から外れたそうじゃ。‥‥なんちて。",
-  "en": "",
+  "en": "So they took away your farewell speech. Guess that leaves you... speechless. ...Just kidding.",
   "box": "message"
  },
  {
   "id": "ev0198-69",
   "jp": "はあ‥‥最低ね。",
-  "en": "",
+  "en": "Honestly... You're the worst.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0198-71",
   "jp": "ごめん‥‥。\\n（やるんじゃなかった。）",
-  "en": "",
+  "en": "Sorry... (I shouldn't have done that.)",
   "box": "message"
  },
  {
   "id": "ev0198-72",
   "jp": "‥‥どうして岸君なのかしら？",
-  "en": "",
+  "en": "...Why Kishi-kun, I wonder?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0198-74",
   "jp": "確かに‥‥。あいつ、男だし。",
-  "en": "",
+  "en": "Good point... I mean, he's a guy.",
   "box": "message"
  },
  {
   "id": "ev0198-75",
   "jp": "‥‥クイーン‥‥今年は該当者なしなのかしら？",
-  "en": "",
+  "en": "...Does that mean... nobody qualifies as Queen this year?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0198-77",
   "jp": "今年ほど頑張った年はないのに‥‥。\\n‥‥だとしたら、私ではクイーンに‥‥。",
-  "en": "",
+  "en": "I've never worked as hard as I did this year... ...If that's how it is, then I'll never be Queen...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0198-79",
   "jp": "そんなことないよ！\\nこれには、なにかべつの目的とかがあるんだよ！",
-  "en": "",
+  "en": "That's not true! There must be some other purpose behind this!",
   "box": "message"
  },
  {
   "id": "ev0198-80",
   "jp": "だといいけど‥‥。",
-  "en": "",
+  "en": "I hope you're right...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0198-82",
   "jp": "（はあ‥‥天珀さん、相当落ち込んでたな‥‥。）",
-  "en": "",
+  "en": "(Sigh... Ameku-san was really down...)",
   "box": "message"
  },
  {
   "id": "ev0198-83",
   "jp": "（クイーンになれなかったら、\\n　天珀さん、どうなっちゃうんだろ‥‥？）",
-  "en": "",
+  "en": "(If she can't become Queen, what's going to happen to Ameku-san...?)",
   "box": "message"
  },
  {
   "id": "ev0198-84",
   "jp": "（‥‥って、僕が弱気になってどうするよ！\\n　要ポジティブ思考！）",
-  "en": "",
+  "en": "(...Wait, what good is it if I lose heart, too!? Positive thinking required!)",
   "box": "message"
  },
  {
   "id": "ev0198-182",
   "jp": "頭を切り換えよう",
-  "en": "",
+  "en": "Let's shift gears",
   "box": "choice"
  },
  {
   "id": "ev0198-183",
   "jp": "残念だったね‥‥",
-  "en": "",
+  "en": "That's too bad...",
   "box": "choice"
  },
  {
   "id": "ev0198-184",
   "jp": "一発ギャグで‥‥",
-  "en": "",
+  "en": "Crack a joke...",
   "box": "choice"
  }
 ]

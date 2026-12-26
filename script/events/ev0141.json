@@ -2,100 +2,100 @@
  {
   "id": "ev0141-20",
   "jp": "（‥‥負けた。今日という日ほど\\n　ヴァイスの厳しさを教えられた日はないな‥‥。）",
-  "en": "",
+  "en": "(...I lost. I've never felt just how unforgiving Weiss can be until today...)",
   "box": "message"
  },
  {
   "id": "ev0141-23",
   "jp": "（でも、この敗北からは学ぶべき点も多かった。\\n　‥‥一手一手から感じた知性と情熱と信念。）",
-  "en": "",
+  "en": "(But there was a lot to learn from this defeat, too. ...The intellect, passion, and conviction I felt in every single move.)",
   "box": "message"
  },
  {
   "id": "ev0141-24",
   "jp": "（まだまだ駆け出しの僕にとって、\\n　それは尊敬に値するといっていい姿だったよ。）",
-  "en": "",
+  "en": "(To someone like me, who's still just starting out, it was a sight worthy of respect.)",
   "box": "message"
  },
  {
   "id": "ev0141-25",
   "jp": "（神聖なヴァイスシュヴァルツを通じて\\n　僕の新たな目標となった相手、それは‥‥）",
-  "en": "",
+  "en": "(The one who became my new goal through the sacred game of Weiss Schwarz... was...)",
   "box": "message"
  },
  {
   "id": "ev0141-27",
   "jp": "たった１年でここまで成長するとはな‥‥。\\n{p2}の努力には敬服させられるぜ。",
-  "en": "",
+  "en": "To think you'd grow this much in just one year... I've gotta take my hat off to how hard you've worked, {p2}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0141-29",
   "jp": "実際、勝負は紙一重だった。\\nほんの少しだけ、俺に運が傾いただけだ。",
-  "en": "",
+  "en": "Honestly, it was a razor-thin win. Luck just leaned my way a tiny bit.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0141-31",
   "jp": "いや、僕はまだまだ弱いよ。\\n詰めの甘さをなくさない限り、お前には‥‥。",
-  "en": "",
+  "en": "No, I'm still weak. Until I stop getting sloppy at the finish, I'll never be able to...",
   "box": "message"
  },
  {
   "id": "ev0141-32",
   "jp": "だけど、いつか必ず、お前の所まで昇ってみせる！\\nだから、それまで誰にも負けんじゃないぞ？",
-  "en": "",
+  "en": "But someday, I swear I'll climb up to where you are! So don't you go losing to anyone until then, okay?",
   "box": "message"
  },
  {
   "id": "ev0141-33",
   "jp": "ああ！　男と男の約束だ！\\n次に戦う時は、お互いの成長を見せ合おうぜ！",
-  "en": "",
+  "en": "Yeah! That's a promise, man to man! Next time we fight, let's show each other how much we've grown!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0141-36",
   "jp": "これからも、よろしく頼む。\\nいいライバルとして‥‥。",
-  "en": "",
+  "en": "I'm counting on you from here on, too. As a good rival...",
   "box": "message"
  },
  {
   "id": "ev0141-42",
   "jp": "（{kishi}との友情を深めた今日のことは、\\n　一生忘れないだろう。）",
-  "en": "",
+  "en": "(My friendship with {kishi} grew deeper today. I'll never forget this day as long as I live.)",
   "box": "message"
  },
  {
   "id": "ev0141-43",
   "jp": "（しかし‥‥。）",
-  "en": "",
+  "en": "(But...)",
   "box": "message"
  },
  {
   "id": "ev0141-44",
   "jp": "（僕は‥‥３年生への進級を目の前にして、\\n　学園を去ることとなった。）",
-  "en": "",
+  "en": "(With my third year right in front of me... I ended up leaving the academy.)",
   "box": "message"
  },
  {
   "id": "ev0141-45",
   "jp": "（僕が特別にこの学園に転校を許された条件として、\\n　ナイトになることというものがあったためだ。）",
-  "en": "",
+  "en": "(That's because I was given special permission to transfer here on one condition: that I become a Knight.)",
   "box": "message"
  },
  {
   "id": "ev0141-46",
   "jp": "（そう、あのカップ戦での敗北で、僕は学園から\\n　ナイト失格と判断されてしまった‥‥。）",
-  "en": "",
+  "en": "(Yes. Because of that loss in the Cup Tournament, the academy judged me unfit to be a Knight...)",
   "box": "message"
  },
  {
   "id": "ev0141-47",
   "jp": "（‥‥あの時僕は‥‥勝負の厳しさやナイトの精神を\\n　忘れていたのかもしれない‥‥。）",
-  "en": "",
+  "en": "(...Maybe back then... I'd forgotten how harsh a real match is, and what the spirit of a Knight means...)",
   "box": "message"
  }
 ]

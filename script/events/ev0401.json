@@ -2,228 +2,228 @@
  {
   "id": "ev0401-20",
   "jp": "（おや？　あれ、{kishi}だよな‥‥。\\n　あいつ、なに読んでんだろ？）",
-  "en": "",
+  "en": "(Oh? That's {kishi}, isn't it...? I wonder what he's reading.)",
   "box": "message"
  },
  {
   "id": "ev0401-23",
   "jp": "（ちょっと興味あるし、聞いてみるか。）",
-  "en": "",
+  "en": "(I'm kind of curious, so I'll go ask.)",
   "box": "message"
  },
  {
   "id": "ev0401-24",
   "jp": "やあ、{kishi}。読書か？",
-  "en": "",
+  "en": "Hey, {kishi}. Doing some reading?",
   "box": "message"
  },
  {
   "id": "ev0401-26",
   "jp": "まあ、そんなとこだ。",
-  "en": "",
+  "en": "Yeah, something like that.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0401-28",
   "jp": "{p2}も読んでみるか？\\nいいぞ、『走れメロス』は。",
-  "en": "",
+  "en": "You want to read it too, {p2}? It's great, 'Run, Melos!'",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0401-29",
   "jp": "へえ、お前、太宰作品とか読むんだ。",
-  "en": "",
+  "en": "Wow, so you read Dazai and stuff.",
   "box": "message"
  },
  {
   "id": "ev0401-30",
   "jp": "いや、俺は作家じゃなくて、\\nジャンルとかテーマで読むことにしてるんだ。",
-  "en": "",
+  "en": "Nah, I don't go by author. I pick my books by genre or theme.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0401-32",
   "jp": "今日は友情をテーマに図書データを検索してみたら、\\nコイツに当たったというわけだ。",
-  "en": "",
+  "en": "Today I searched the library's catalog with friendship as the theme, and this is what I hit on.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0401-33",
   "jp": "そうなんだ。\\n‥‥で、どうだった？",
-  "en": "",
+  "en": "I see. ...So, how was it?",
   "box": "message"
  },
  {
   "id": "ev0401-34",
   "jp": "実は、この作品、初等部に入りたての頃にも\\n１度ばかり読んだことがあるんだが‥‥",
-  "en": "",
+  "en": "Actually, I read this one once before, back when I'd just started elementary school, but...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0401-35",
   "jp": "読み返してみると、新たな発見があって面白いな。\\nあの時には感じられなかったこととかもあるしさ。",
-  "en": "",
+  "en": "Reading it again, I'm discovering new things, and it's great. There's stuff I couldn't feel back then, too.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0401-36",
   "jp": "感じられなかったことって？",
-  "en": "",
+  "en": "What kind of stuff couldn't you feel?",
   "box": "message"
  },
  {
   "id": "ev0401-37",
   "jp": "なんつーか、男同士の固い友情に、\\n思わず目頭が熱くなっちまったよ。",
-  "en": "",
+  "en": "How do I put it... That solid friendship between men brought tears to my eyes before I knew it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0401-38",
   "jp": "ははは、大げさな奴だなあ。",
-  "en": "",
+  "en": "Hahaha, you're such a drama queen.",
   "box": "message"
  },
  {
   "id": "ev0401-39",
   "jp": "いや、それが大げさじゃないんだって！\\nウソだと思うなら、{p2}も読んでみろって。",
-  "en": "",
+  "en": "No, I'm telling you, I'm not exaggerating! If you think I'm lying, read it yourself, {p2}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0401-41",
   "jp": "‥‥じゃあ、お前が読み終わったあとにな。\\n（‥‥つーか、顔、近けーよ‥‥。）",
-  "en": "",
+  "en": "...Okay, once you're done with it. (...And your face is too close, man...)",
   "box": "message"
  },
  {
   "id": "ev0401-42",
   "jp": "おっし！　なら、とっとと続きを読まないとな！",
-  "en": "",
+  "en": "All right! Then I'd better hurry up and read the rest!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0401-44",
   "jp": "ちょっと、今の見た？\\nあのふたり、なにしてたのかしら？　ひそひそ‥‥。",
-  "en": "",
+  "en": "Hey, did you see that just now? What were those two doing? Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0401-46",
   "jp": "ここからじゃ、よくわからなかったけど‥‥。\\nまさか、男同士で‥‥？　ひそひそ‥‥。",
-  "en": "",
+  "en": "I couldn't really tell from here, but... You don't think, two guys...? Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0401-47",
   "jp": "ああ、わかるよ、それ。\\n僕も小学校５年の時、教科書で読んだから。",
-  "en": "",
+  "en": "Yeah, I know what you mean. I read it in my textbook in fifth grade.",
   "box": "message"
  },
  {
   "id": "ev0401-48",
   "jp": "だろっ！　いいよな、メロス！",
-  "en": "",
+  "en": "Right!? Melos is the best!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0401-50",
   "jp": "まあね。",
-  "en": "",
+  "en": "I guess so.",
   "box": "message"
  },
  {
   "id": "ev0401-51",
   "jp": "いやあ、気持ちを共有できて嬉しいぜ！",
-  "en": "",
+  "en": "Man, I'm so glad I can share this feeling with you!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0401-52",
   "jp": "ははは‥‥。\\n（顔、近けーよ‥‥。）",
-  "en": "",
+  "en": "Hahaha... (Your face is too close, man...)",
   "box": "message"
  },
  {
   "id": "ev0401-53",
   "jp": "ちょっと、アレ見てよ。\\nあのふたり、なにしてるのかしら？　ひそひそ‥‥。",
-  "en": "",
+  "en": "Hey, look at that. What are those two doing? Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0401-54",
   "jp": "ここからじゃ、よくわからないけど‥‥。\\nまさか、男同士で‥‥？　ひそひそ‥‥。",
-  "en": "",
+  "en": "I can't really tell from here, but... You don't think, two guys...? Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0401-55",
   "jp": "目頭がねえ‥‥。ふーん、なるほどな‥‥。",
-  "en": "",
+  "en": "Tears to your eyes, huh... Hmm, I see...",
   "box": "message"
  },
  {
   "id": "ev0401-56",
   "jp": "ずいぶん、うっすい反応だな、おい。",
-  "en": "",
+  "en": "Whoa, that's one seriously lukewarm reaction.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0401-58",
   "jp": "あ‥‥いや、なんつーか、ほら、\\nああいうのって、どうも照れくさくて‥‥。",
-  "en": "",
+  "en": "Oh... No, it's just, you know, that kind of thing's kind of embarrassing...",
   "box": "message"
  },
  {
   "id": "ev0401-59",
   "jp": "わかってないな！　そこがいいんだって！\\nとにかく、{p2}も読んでみろって！",
-  "en": "",
+  "en": "You just don't get it! That's what's so good about it! Anyway, you've got to read it too, {p2}!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0401-60",
   "jp": "‥‥あ、ああ。じゃ、お前が読み終わったあとにな。\\n（‥‥つーか、顔、近けーよ‥‥。）",
-  "en": "",
+  "en": "...Y-Yeah. Okay, once you're done with it. (...And your face is too close, man...)",
   "box": "message"
  },
  {
   "id": "ev0401-61",
   "jp": "（な、なんか、今、\\n　妙な悪寒が脊椎を駆け上っていった気が‥‥。）",
-  "en": "",
+  "en": "(I-I feel like a weird chill just ran up my spine...)",
   "box": "message"
  },
  {
   "id": "ev0401-147",
   "jp": "大げさだなあ",
-  "en": "",
+  "en": "You're such a drama queen",
   "box": "choice"
  },
  {
   "id": "ev0401-148",
   "jp": "わかるよ、それ",
-  "en": "",
+  "en": "I know what you mean",
   "box": "choice"
  },
  {
   "id": "ev0401-149",
   "jp": "なるほどな‥‥",
-  "en": "",
+  "en": "Hmm, I see...",
   "box": "choice"
  }
 ]

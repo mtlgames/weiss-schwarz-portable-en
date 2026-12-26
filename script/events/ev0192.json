@@ -2,265 +2,265 @@
  {
   "id": "ev0192-19",
   "jp": "‥‥てなわけで、クラスの備品を誰かに買いに行って\\nもらいたいんだけど‥‥本多君、放課後空いてる？",
-  "en": "",
+  "en": "...So, I'd like someone to go out and buy some supplies for the class... Honda-kun, are you free after schooool?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0192-23",
   "jp": "先生、俺、部活っス。",
-  "en": "",
+  "en": "Sensei, I got club practice.",
   "box": "message",
   "speaker": "本多"
  },
  {
   "id": "ev0192-25",
   "jp": "んじゃあ、上杉君は？",
-  "en": "",
+  "en": "Then how about you, Uesugi-kun?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0192-28",
   "jp": "すいません、今日は下級生の指導があって‥‥。",
-  "en": "",
+  "en": "Sorry, I have to coach the younger students today...",
   "box": "message",
   "speaker": "上杉"
  },
  {
   "id": "ev0192-29",
   "jp": "それじゃあ、誰か立候補はいる？　力仕事だから、\\nできれば男子がいいけど、この際女子でもいいわ。",
-  "en": "",
+  "en": "Any volunteers, thennn? There's some heavy lifting, so I'd prefer a boy, but at this point a girl's fine, too.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0192-34",
   "jp": "（視線を合わせたら負けな気がする。\\n　下向いていよう‥‥。）",
-  "en": "",
+  "en": "(I get the feeling that if I meet her eyes, I lose. I'll keep my head down...)",
   "box": "message"
  },
  {
   "id": "ev0192-35",
   "jp": "（残念なことに、こういう時頼りになってくれそうな\\n　柴さんは、さっきの授業中‥‥）",
-  "en": "",
+  "en": "(Shiba-san's the kind of person you could count on at a time like this, but unfortunately, during the last class...)",
   "box": "message"
  },
  {
   "id": "ev0192-36",
   "jp": "（別の先生に仕事を\\n　頼まれちゃってるんだよな‥‥。）",
-  "en": "",
+  "en": "(...another teacher already asked her to do a job for them...)",
   "box": "message"
  },
  {
   "id": "ev0192-37",
   "jp": "‥‥仕方ないわねェ。\\nじゃあ、悪いんだけど、天珀さん、行ってもらえる？",
-  "en": "",
+  "en": "...Oh, wellll. Sorry to ask, but could you go, Ameku-san?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0192-40",
   "jp": "先生、なんで私なんですか？\\n私は力仕事が得意な方ではないんですが‥‥。",
-  "en": "",
+  "en": "Why me, Sensei? Heavy lifting is not exactly my strong suit...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0192-42",
   "jp": "そこは‥‥まあ、クラス委員の使命ってことで。",
-  "en": "",
+  "en": "That's, wellll... Let's call it your mission as class rep.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0192-44",
   "jp": "委員は雑用係ではないはずです！\\nこの前の雑務も私がしました。ですから今度は‥‥。",
-  "en": "",
+  "en": "A class rep is not an errand girl! I handled the odd jobs last time as well. So this time, someone else should...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0192-46",
   "jp": "ああ、私、これから職員会議だから、\\nあとはヨロシクぅ♪",
-  "en": "",
+  "en": "Oh, I've got a staff meeting now, so I'll leave the rest to youuu♪",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0192-48",
   "jp": "あ‥‥！",
-  "en": "",
+  "en": "Ah...!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0192-50",
   "jp": "（ご愁傷様。）",
-  "en": "",
+  "en": "(My condolences.)",
   "box": "message"
  },
  {
   "id": "ev0192-51",
   "jp": "（さて‥‥帰ったら、なにしよっかな‥‥？）",
-  "en": "",
+  "en": "(So... what should I do when I get back...?)",
   "box": "message"
  },
  {
   "id": "ev0192-52",
   "jp": "（あれ‥‥あそこにいるのって、天珀さんだよな。）",
-  "en": "",
+  "en": "(Huh...? That's Ameku-san over there, isn't it?)",
   "box": "message"
  },
  {
   "id": "ev0192-53",
   "jp": "こんな所でなにしてんの？",
-  "en": "",
+  "en": "What are you doing in a place like this?",
   "box": "message"
  },
  {
   "id": "ev0192-54",
   "jp": "べつに。{family}君には関係ないことです。",
-  "en": "",
+  "en": "Nothing. It has nothing to do with you, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0192-56",
   "jp": "いや、関係なくはないだろ？\\n備品がないとクラス全員が困るわけだし。",
-  "en": "",
+  "en": "I wouldn't say nothing. If we don't get those supplies, the whole class is in trouble.",
   "box": "message"
  },
  {
   "id": "ev0192-59",
   "jp": "なんか、行きたくない理由でもあるわけ？",
-  "en": "",
+  "en": "Is there some reason you don't want to go?",
   "box": "message"
  },
  {
   "id": "ev0192-60",
   "jp": "‥‥べつに。",
-  "en": "",
+  "en": "...Not really.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0192-62",
   "jp": "（うーん‥‥どうしたもんかな？\\n　明らかに困ってる感じに見えるんだけど‥‥。）",
-  "en": "",
+  "en": "(Hmm... What should I do? She sure looks like she's in a bind...)",
   "box": "message"
  },
  {
   "id": "ev0192-63",
   "jp": "‥‥どこで何を買ってくればいいの？",
-  "en": "",
+  "en": "...So where do I have to go, and what do I have to buy?",
   "box": "message"
  },
  {
   "id": "ev0192-66",
   "jp": "代わりに行ってきてあげるから。\\nこの町ならある程度、土地勘あるしね。",
-  "en": "",
+  "en": "I'll go for you. I know my way around this town, more or less.",
   "box": "message"
  },
  {
   "id": "ev0192-67",
   "jp": "そ、そう？　あなたがそれ程までに行きたいのなら、\\n私に止める権限はないわね。行かせてあげる。",
-  "en": "",
+  "en": "O-Oh? If you want to go as badly as that, I have no authority to stop you. I shall let you go.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0192-69",
   "jp": "はあっ？　なんだよ、それ！？\\nそれが人にモノを頼む態度なワケ！？",
-  "en": "",
+  "en": "Excuse me? What's that supposed to mean!? Is that how you ask somebody for a favor!?",
   "box": "message"
  },
  {
   "id": "ev0192-70",
   "jp": "なにか外せない用事とかあるの？",
-  "en": "",
+  "en": "Do you have something you can't get out of?",
   "box": "message"
  },
  {
   "id": "ev0192-71",
   "jp": "え‥‥？　‥‥ええ、まあ、そんなとこ。",
-  "en": "",
+  "en": "Huh...? ...Yes, well, something like that.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0192-73",
   "jp": "だったら、代わりに行くけど？\\nこの町ならある程度、土地勘あるし。",
-  "en": "",
+  "en": "Then want me to go instead? I know my way around this town, more or less.",
   "box": "message"
  },
  {
   "id": "ev0192-75",
   "jp": "理由言わなきゃわかんないだろ！？\\nもういい、僕は帰るから！　じゃあね！",
-  "en": "",
+  "en": "How am I supposed to understand if you won't tell me why!? Forget it, I'm going home! See you!",
   "box": "message"
  },
  {
   "id": "ev0192-76",
   "jp": "ま‥‥待ちなさいよ！",
-  "en": "",
+  "en": "W... Wait right there!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0192-79",
   "jp": "クラス委員として命令するわ。\\nあなたが買ってきなさい！",
-  "en": "",
+  "en": "I'm giving you an order as class rep. You go and buy them!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0192-81",
   "jp": "ちょっ‥‥なんだよ、横暴すぎるだろ、それって！",
-  "en": "",
+  "en": "What the...? Come on, that's just plain tyranny!",
   "box": "message"
  },
  {
   "id": "ev0192-82",
   "jp": "はい、これがメモ！　じゃあ、あとは頼んだから！",
-  "en": "",
+  "en": "Here's the list! Now, I'm leaving the rest to you!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0192-84",
   "jp": "あっ、おい、天珀さん‥‥！！\\n（振り向く素振りもなく行っちゃったよ‥‥。）",
-  "en": "",
+  "en": "Ah, hey, Ameku-san...!! (She walked off without even a glance back...)",
   "box": "message"
  },
  {
   "id": "ev0192-85",
   "jp": "（声なんて掛けるんじゃなかった、ったく‥‥。\\n　‥‥なんだよ、あの堅物ツンツン女は！）",
-  "en": "",
+  "en": "(I never should've said anything to her. Sheesh... ...What is with that stiff, prickly woman!?)",
   "box": "message"
  },
  {
   "id": "ev0192-86",
   "jp": "（‥‥なんて愚痴ってても仕方ないか。\\n　とっとと行ってこよう‥‥トホホ‥‥。）",
-  "en": "",
+  "en": "(...Well, no use standing here grumbling. Let's just get this over with... Sob...)",
   "box": "message"
  },
  {
   "id": "ev0192-190",
   "jp": "代わりに行ってあげるよ",
-  "en": "",
+  "en": "I'll go for you",
   "box": "choice"
  },
  {
   "id": "ev0192-191",
   "jp": "なにか用事とかあるの？",
-  "en": "",
+  "en": "Do you have something to do?",
   "box": "choice"
  },
  {
   "id": "ev0192-192",
   "jp": "じゃあね！",
-  "en": "",
+  "en": "See you!",
   "box": "choice"
  }
 ]

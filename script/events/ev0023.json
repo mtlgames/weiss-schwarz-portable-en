@@ -2,153 +2,153 @@
  {
   "id": "ev0023-19",
   "jp": "（月末の学練か‥‥。）",
-  "en": "",
+  "en": "(The month-end Practice Meet, huh...)",
   "box": "message"
  },
  {
   "id": "ev0023-22",
   "jp": "（会場は活気であふれてるな‥‥。）",
-  "en": "",
+  "en": "(This place is bursting with energy...)",
   "box": "message"
  },
  {
   "id": "ev0023-23",
   "jp": "（たしか今日は『練習試合』の他に、\\n　『ミニトーナメント』ってのもあるんだっけ。）",
-  "en": "",
+  "en": "(If I remember right, besides the 'Practice Match', there's also a 'Mini Tournament' today.)",
   "box": "message"
  },
  {
   "id": "ev0023-25",
   "jp": "よっ、{family}。",
-  "en": "",
+  "en": "Yo, {family}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0023-27",
   "jp": "ああ、おはよう、{kishi}。\\nお前はどうするんだ、今日。",
-  "en": "",
+  "en": "Oh, morning, {kishi}. What are you doing today?",
   "box": "message"
  },
  {
   "id": "ev0023-28",
   "jp": "俺はミニトーナメントにエントリーする予定だ。",
-  "en": "",
+  "en": "I'm planning to enter the Mini Tournament.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0023-29",
   "jp": "そうなんだ。\\n‥‥ところで、それってどんなルールなんだ？",
-  "en": "",
+  "en": "Oh yeah? ...By the way, what are the rules for that?",
   "box": "message"
  },
  {
   "id": "ev0023-30",
   "jp": "文字通り、小さなブロックに別れて行われる\\n１デイ・トーナメントだよ。",
-  "en": "",
+  "en": "Just what it sounds like: a one-day tournament, split up into small blocks.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0023-31",
   "jp": "ただし、ひとつ注意点だ。\\n『練習試合』とは違って、出場するには条件がある。",
-  "en": "",
+  "en": "One thing to watch out for, though. Unlike the 'Practice Match', there's a condition for entering.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0023-32",
   "jp": "条件って‥‥前の学練でお前が言ってた、\\n『一定レギュレーションに沿って』ってヤツ？",
-  "en": "",
+  "en": "A condition... You mean that 'set regulation' you mentioned at the last Practice Meet?",
   "box": "message"
  },
  {
   "id": "ev0023-33",
   "jp": "ああ。毎回変わるお題に対応したデッキがないと\\n参加できないんだ。",
-  "en": "",
+  "en": "Yeah. The theme changes every time, and you can't take part without a deck that fits it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0023-35",
   "jp": "（カードが揃ってないうちは、\\n　毎回参加ってわけにはいかなそうだな‥‥。）",
-  "en": "",
+  "en": "(So until I've got enough cards, I probably won't be able to join in every time...)",
   "box": "message"
  },
  {
   "id": "ev0023-36",
   "jp": "レギュレーションはスケジュール表に書いてある。\\n前もって知ることができるから絶対に見逃すなよ？",
-  "en": "",
+  "en": "The regulation's written on the schedule. You can find out ahead of time, so don't you dare miss it, okay?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0023-38",
   "jp": "‥‥おっと、もうこんな時間か。\\nじゃあ、俺は行くな。",
-  "en": "",
+  "en": "...Whoa, is that the time? All right, I'm off.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0023-40",
   "jp": "ああ、頑張れよ、{kishi}。",
-  "en": "",
+  "en": "Yeah, good luck, {kishi}.",
   "box": "message"
  },
  {
   "id": "ev0023-41",
   "jp": "{family}もな。",
-  "en": "",
+  "en": "You too, {family}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0023-42",
   "jp": "（さて、と‥‥。）",
-  "en": "",
+  "en": "(Now, then...)",
   "box": "message"
  },
  {
   "id": "ev0023-43",
   "jp": "（会場に来てから悩むのもどうかと思うけど、\\n　エントリーはどうしようかな‥‥？）",
-  "en": "",
+  "en": "(It's a bit late to be agonizing over this when I'm already at the venue, but what should I enter...?)",
   "box": "message"
  },
  {
   "id": "ev0023-44",
   "jp": "（よし、練習試合のほうに出場するぞ！）",
-  "en": "",
+  "en": "(All right, I'm entering the Practice Match!)",
   "box": "message"
  },
  {
   "id": "ev0023-45",
   "jp": "（せっかくだし、\\n　ミニトーナメントのほうに出場だ！）",
-  "en": "",
+  "en": "(Since I'm here anyway, I'm entering the Mini Tournament!)",
   "box": "message"
  },
  {
   "id": "ev0023-46",
   "jp": "（今日は気乗りしないから休むか‥‥。\\n　ムリして出たっていい戦績は残せないもんな。）",
-  "en": "",
+  "en": "(I'm not feeling it today, so I'll take the day off... I won't get good results if I force myself.)",
   "box": "message"
  },
  {
   "id": "ev0023-47",
   "jp": "（‥‥というわけで、この日の学練は辞退した。）",
-  "en": "",
+  "en": "(...And so, I withdrew from that day's Practice Meet.)",
   "box": "message"
  },
  {
   "id": "ev0023-140",
   "jp": "ミニトーナメントに出場する",
-  "en": "",
+  "en": "Enter the Mini Tournament",
   "box": "choice"
  },
  {
   "id": "ev0023-141",
   "jp": "出場しない",
-  "en": "",
+  "en": "Don't enter",
   "box": "choice"
  }
 ]

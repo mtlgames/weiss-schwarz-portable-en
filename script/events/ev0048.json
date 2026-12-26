@@ -2,116 +2,116 @@
  {
   "id": "ev0048-19",
   "jp": "（ふう、西田先生の仕事を手伝わされて、\\n　すっかり遅くなっちゃったなあ‥‥。）",
-  "en": "",
+  "en": "(Phew, Nishida-sensei made me help out with her work, and now it's gotten really late...)",
   "box": "message"
  },
  {
   "id": "ev0048-22",
   "jp": "（ほんっと、人使いが荒いってゆーか‥‥。\\n　まあ、部活してないから頼み易いんだろうけど。）",
-  "en": "",
+  "en": "(Man, she really works people hard... I guess I'm easy to ask, since I'm not in any clubs.)",
   "box": "message"
  },
  {
   "id": "ev0048-24",
   "jp": "あっ、{given}くんも今帰り？",
-  "en": "",
+  "en": "Oh, {given}-kun, are you heading home now, too?",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0048-26",
   "jp": "うん。今日は先生の手伝いだよ。\\n断れない雰囲気に追い込まれちゃってさ。",
-  "en": "",
+  "en": "Yeah. I was helping a teacher today. I got cornered, and there was no way I could say no.",
   "box": "message"
  },
  {
   "id": "ev0048-28",
   "jp": "あはは、そういう要領悪いとこ、\\n子どもの頃と変わらないねえ。",
-  "en": "",
+  "en": "Ahaha, you're just as bad at wriggling out of things as you were when we were kids.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0048-30",
   "jp": "要領悪いゆーな！\\n‥‥ただちょっと間が悪かっただけだって。",
-  "en": "",
+  "en": "Who's bad at it!? ...My timing was a little off, that's all.",
   "box": "message"
  },
  {
   "id": "ev0048-31",
   "jp": "はいはい、じゃあ、そういうことで。",
-  "en": "",
+  "en": "Sure, sure. We'll leave it at that, then.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0048-33",
   "jp": "（むう‥‥口じゃ勝てる気がしない。\\n　‥‥昔っからだけど。）",
-  "en": "",
+  "en": "(Hmph... I'll never beat her in an argument. ...Not that I ever could.)",
   "box": "message"
  },
  {
   "id": "ev0048-34",
   "jp": "あ、そうだ。ここで会ったのも何かの縁ってことで、\\n寮まで一緒に帰らない？",
-  "en": "",
+  "en": "Oh, I know. It must be fate that we ran into each other here, so why don't we walk back to the dorms together?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0048-36",
   "jp": "あ、うん、いいよ。",
-  "en": "",
+  "en": "Oh, yeah, sure.",
   "box": "message"
  },
  {
   "id": "ev0048-37",
   "jp": "あ、そういえば２組はどう？\\nもう慣れたかなあ。",
-  "en": "",
+  "en": "Oh, that reminds me, how's Class 2? Are you used to it yet?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0048-39",
   "jp": "ん、まあね。\\n（何名かの特徴的な方々には驚かされてるけど。）",
-  "en": "",
+  "en": "Mm, pretty much. (Although a few of the more distinctive characters keep surprising me.)",
   "box": "message"
  },
  {
   "id": "ev0048-40",
   "jp": "ふぅん、ならいいけど。\\nもしかして、強がってたりしてない？",
-  "en": "",
+  "en": "Hmmm, that's good, then. You're not just putting on a brave face, are you?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0048-42",
   "jp": "そ、そんなことないよ。考えすぎだって。\\n（まあすこしずつ、馴染んでる最中、かな？）",
-  "en": "",
+  "en": "N-No, of course not. You're overthinking it. (I guess I'm still in the middle of settling in, bit by bit?)",
   "box": "message"
  },
  {
   "id": "ev0048-43",
   "jp": "ふふっ、なら安心だね。でも、なにか困ったことが\\nあったら、相談に乗るよ？　私でよければ。",
-  "en": "",
+  "en": "Hehe, then I can relax. But if anything's ever bothering you, I'll listen, okay? If you don't mind it being me.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0048-44",
   "jp": "ああ、ありがとう涼花。",
-  "en": "",
+  "en": "Yeah, thanks, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0048-45",
   "jp": "（というわけで、この日は涼花と一緒に帰った。）",
-  "en": "",
+  "en": "(And so, that day, I walked home with Suzuka.)",
   "box": "message"
  },
  {
   "id": "ev0048-47",
   "jp": "幸運が少し上がった\\n魅力が上がった",
-  "en": "",
+  "en": "Luck rose a little{br}Charm rose",
   "box": "message"
  }
 ]

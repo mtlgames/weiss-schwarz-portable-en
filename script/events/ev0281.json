@@ -2,223 +2,223 @@
  {
   "id": "ev0281-22",
   "jp": "アリアだよ‥‥。",
-  "en": "",
+  "en": "For Aria...",
   "box": "message"
  },
  {
   "id": "ev0281-26",
   "jp": "えっ、お前、天啓とやらに従うつもりなのか？",
-  "en": "",
+  "en": "Huh? You're actually gonna do what that revelation thing says?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0281-28",
   "jp": "いや、そうじゃないけどさ‥‥。\\nただ、空手で帰ってスネられてもアレだし。",
-  "en": "",
+  "en": "No, it's not that... It's just, if I go back empty-handed and she starts sulking, that'd be a pain.",
   "box": "message"
  },
  {
   "id": "ev0281-29",
   "jp": "沖縄だけに空手ってか？\\nつまんねーんだよ、お前のオヤジギャグは。",
-  "en": "",
+  "en": "Empty hand, as in 'karate'? 'Cause we're in Okinawa? Your dad jokes are so lame, man.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0281-31",
   "jp": "勝手にギャグ化すんなっての！",
-  "en": "",
+  "en": "Don't go turning it into a joke on your own!",
   "box": "message"
  },
  {
   "id": "ev0281-32",
   "jp": "まあ、冗談はこれくらいにして、と‥‥。\\nそろそろマジで土産選びした方がいいぜ？",
-  "en": "",
+  "en": "Well, joking aside... You'd better get serious about picking out a souvenir soon, y'know?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0281-34",
   "jp": "んっ？　ああ、そうだな。\\n（冗談だったのか‥‥。）",
-  "en": "",
+  "en": "Hm? Oh, yeah, you're right. (That was a joke...?)",
   "box": "message"
  },
  {
   "id": "ev0281-35",
   "jp": "よし、沖縄土産っぽいし、シーサーの置物にしよう。",
-  "en": "",
+  "en": "All right, I'll go with the shisa lion statue. That says Okinawa souvenir to me.",
   "box": "message"
  },
  {
   "id": "ev0281-36",
   "jp": "まあ、それっぽくはあるわな。",
-  "en": "",
+  "en": "Well, it does kinda look the part.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0281-38",
   "jp": "ほれ、買うモンが決まったんなら、\\nとっとと会計、済ましてこいよ。",
-  "en": "",
+  "en": "C'mon, if you've decided what to buy, hurry up and go pay for it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0281-46",
   "jp": "おお、わたしに土産とは！",
-  "en": "",
+  "en": "Ohh, a souvenir, for me!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0281-51",
   "jp": "これは‥‥シーサーか？",
-  "en": "",
+  "en": "This is... a shisa?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0281-53",
   "jp": "うん。魔除けにもなるんだって。",
-  "en": "",
+  "en": "Yeah. It's supposed to ward off evil, too.",
   "box": "message"
  },
  {
   "id": "ev0281-54",
   "jp": "どちらかと言えば、\\n魔を呼び寄せて収集したいのだが‥‥。",
-  "en": "",
+  "en": "If anything, I would rather call evil to me and collect it...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0281-56",
   "jp": "しかし、これはこれで趣がある。大事にしよう。",
-  "en": "",
+  "en": "But this has a charm of its own. I shall treasure it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0281-58",
   "jp": "（まあまあ喜んでもらえたかな‥‥。）",
-  "en": "",
+  "en": "(I guess she was fairly happy with it...)",
   "box": "message"
  },
  {
   "id": "ev0281-59",
   "jp": "土産、わざわざすまなかった。",
-  "en": "",
+  "en": "I am obliged to you for going to the trouble of a souvenir.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0281-61",
   "jp": "来年はどこへ行くかわからぬが、必ず{given}に\\n土産を買ってくる。楽しみにしているがよい。",
-  "en": "",
+  "en": "I know not where I shall go next year, but I will be sure to buy you a souvenir, {given}. Look forward to it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0281-66",
   "jp": "よし、ユタの実録ＤＶＤにしよう。\\nあの子、占いとか好きだし。",
-  "en": "",
+  "en": "All right, I'll go with the yuta shaman documentary DVD. She likes fortune-telling and stuff.",
   "box": "message"
  },
  {
   "id": "ev0281-67",
   "jp": "まあ、あの子の場合は九分九厘オカルトだけどな。",
-  "en": "",
+  "en": "Well, in her case, it's ninety-nine percent occult, though.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0281-69",
   "jp": "なんと、これはユタではないか！",
-  "en": "",
+  "en": "What!? Is this not a yuta!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0281-71",
   "jp": "やっぱり知ってたんだ。",
-  "en": "",
+  "en": "So you do know about them.",
   "box": "message"
  },
  {
   "id": "ev0281-72",
   "jp": "当然だ。沖縄では医者半分、ユタ半分と言われる程、\\n占いが生活に密着しておるのだぞ？",
-  "en": "",
+  "en": "Of course. In Okinawa, they say 'half doctor, half yuta'. That is how much a part of daily life fortune-telling is there.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0281-74",
   "jp": "へえ。\\n（予想以上に喜んでくれたみたいだな。）",
-  "en": "",
+  "en": "Huh. (Looks like she's even happier with it than I expected.)",
   "box": "message"
  },
  {
   "id": "ev0281-75",
   "jp": "よし、ガジュマルの鉢植えにしよう。",
-  "en": "",
+  "en": "All right, I'll go with the potted banyan tree.",
   "box": "message"
  },
  {
   "id": "ev0281-76",
   "jp": "せっかくの買い物に水を差すようだが、その類なら\\nホームセンターどころか百円ショップでも買えるぞ？",
-  "en": "",
+  "en": "Hate to rain on your shopping, but you can get those at a hardware store. Heck, even at a 100-yen shop, y'know?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0281-78",
   "jp": "うっ‥‥あ、でも、このタグに描かれてる\\n変な赤いマスコットが沖縄土産って感じで‥‥。",
-  "en": "",
+  "en": "Urk... Oh, but the weird red mascot on this tag kind of makes it feel like an Okinawa souvenir...",
   "box": "message"
  },
  {
   "id": "ev0281-79",
   "jp": "こんな所で、よかった探ししないでくれ。",
-  "en": "",
+  "en": "Quit hunting for a silver lining in a place like this, man.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0281-82",
   "jp": "‥‥ガジュマルだな。",
-  "en": "",
+  "en": "...It is a banyan.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0281-85",
   "jp": "‥‥まあ、遺伝子実験くらいには使えるか。",
-  "en": "",
+  "en": "...Well, I suppose I could at least use it for genetic experiments.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0281-87",
   "jp": "（突き返されるよりはマシと思っておこう‥‥。）",
-  "en": "",
+  "en": "(I'll just be glad she didn't shove it back at me...)",
   "box": "message"
  },
  {
   "id": "ev0281-172",
   "jp": "シーサーの置物",
-  "en": "",
+  "en": "Shisa Lion Statue",
   "box": "choice"
  },
  {
   "id": "ev0281-173",
   "jp": "ユタのＤＶＤ",
-  "en": "",
+  "en": "Yuta Shaman DVD",
   "box": "choice"
  },
  {
   "id": "ev0281-174",
   "jp": "ガジュマルの鉢植え",
-  "en": "",
+  "en": "Potted Banyan Tree",
   "box": "choice"
  }
 ]

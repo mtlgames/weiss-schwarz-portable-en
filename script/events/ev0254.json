@@ -2,375 +2,375 @@
  {
   "id": "ev0254-27",
   "jp": "アリア？　こんな所でなにしてるの？",
-  "en": "",
+  "en": "Aria? What are you doing out here?",
   "box": "message"
  },
  {
   "id": "ev0254-29",
   "jp": "{given}を待っておったのだ。\\n天啓により、ここで必ず会えると出てな。",
-  "en": "",
+  "en": "I was waiting for you, {given}. A revelation from heaven assured me I would meet you here.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0254-31",
   "jp": "まあ、次の時間は音楽だからね。\\n‥‥で、僕になにか用かな？",
-  "en": "",
+  "en": "Well, my next class is music. ...So, did you need me for something?",
   "box": "message"
  },
  {
   "id": "ev0254-32",
   "jp": "うむ。歌が上手くなるマシュマロを作ったゆえ、\\n味見をしてもらいたいのだ。",
-  "en": "",
+  "en": "Mm. I have made marshmallows that improve one's singing, and I would like you to taste them for me.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0254-34",
   "jp": "味見‥‥？\\n（人体実験の間違いじゃないのか？）",
-  "en": "",
+  "en": "Taste them...? (Are you sure you don't mean 'human experimentation'?)",
   "box": "message"
  },
  {
   "id": "ev0254-35",
   "jp": "なあ、よいであろう？\\nそなたのために作ったのだぞ？",
-  "en": "",
+  "en": "Come now, you do not mind, do you? I made them just for you, you know.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0254-37",
   "jp": "さあ、食べてみよ。",
-  "en": "",
+  "en": "Now, try one.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0254-39",
   "jp": "（ううう‥‥あんなキラキラした目で見られたら、\\n　断り切れないよ‥‥。）",
-  "en": "",
+  "en": "(Urrrgh... When she looks at me with those sparkling eyes, I just can't say no...)",
   "box": "message"
  },
  {
   "id": "ev0254-40",
   "jp": "‥‥うん、わかった。\\nじゃあ、ひとつ頂こうかな‥‥。",
-  "en": "",
+  "en": "...Yeah, okay. Then I guess I'll have one...",
   "box": "message"
  },
  {
   "id": "ev0254-41",
   "jp": "ひとつ？　ぜんぶで１６個あるのだぞ？\\n{given}の体質に合わせて調合したのだぞ？",
-  "en": "",
+  "en": "One? There are 16 of them in all, you know. I blended them to suit {given}'s constitution, you know.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0254-43",
   "jp": "（退路が断たれた‥‥。）",
-  "en": "",
+  "en": "(And there goes my escape route...)",
   "box": "message"
  },
  {
   "id": "ev0254-44",
   "jp": "さあ‥‥さあ‥‥。",
-  "en": "",
+  "en": "Come... Come now...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0254-46",
   "jp": "ううっ‥‥。\\n（ええーい、ちきしょう、こうなりゃヤケだ！！）",
-  "en": "",
+  "en": "Ugh... (Aaargh, dammit, now I'm just going for it!!)",
   "box": "message"
  },
  {
   "id": "ev0254-47",
   "jp": "はむはむはむはむっ‥‥！！",
-  "en": "",
+  "en": "Munch munch munch munch...!!",
   "box": "message"
  },
  {
   "id": "ev0254-48",
   "jp": "おおー、見事な食べっぷり、天晴れだ！",
-  "en": "",
+  "en": "Ohh, you eat with such magnificent gusto! Bravo!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0254-50",
   "jp": "ピピピ‥‥？\\n（あれれ‥‥？）",
-  "en": "",
+  "en": "Tweet-tweet...? (Huuuh...?)",
   "box": "message"
  },
  {
   "id": "ev0254-51",
   "jp": "ピピピッ、ピピピピ！？\\n（なんだっ、この声！？）",
-  "en": "",
+  "en": "Tweet-tweet, tweet-tweet-tweet!? (What's with this voice!?)",
   "box": "message"
  },
  {
   "id": "ev0254-52",
   "jp": "うむ！　歌がカナリアのように上手くなっておる！\\n大成功だ！",
-  "en": "",
+  "en": "Mm! Your singing has become as fine as a canary's! It is a great success!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0254-54",
   "jp": "ピッ！？　ピピピピピピピピピピピ！？\\n（なっ！？　これで成功なのかよ！？）",
-  "en": "",
+  "en": "Tweet!? Tweet-tweet-tweet-tweet-tweet!? (Wha--!? You call this a success!?)",
   "box": "message"
  },
  {
   "id": "ev0254-55",
   "jp": "いや、ちょっと‥‥。\\nほら、もうすぐ授業だし、間食は‥‥ねっ？",
-  "en": "",
+  "en": "Uh, hang on... Look, class is about to start, so snacking is kind of... You know?",
   "box": "message"
  },
  {
   "id": "ev0254-56",
   "jp": "‥‥そうか。ならば、仕方がない。\\n適当な輩を見繕って食させてみよう‥‥。",
-  "en": "",
+  "en": "...I see. Then it cannot be helped. I shall pick out some suitable fellow and have them eat it...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0254-59",
   "jp": "おい、そこのチョンマゲ女。\\nこちらへ来るがよい。",
-  "en": "",
+  "en": "Hark, you there, the topknot woman. Come over here.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0254-63",
   "jp": "チョンマゲ女とは、もしかして私のことか？",
-  "en": "",
+  "en": "By 'topknot woman', might you perhaps mean me?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0254-65",
   "jp": "（うわ‥‥怒ってるよ、柴さん‥‥。）",
-  "en": "",
+  "en": "(Yikes... Shiba-san's mad...)",
   "box": "message"
  },
  {
   "id": "ev0254-66",
   "jp": "そなたにプレゼントがあるのだ。\\n甘くて美味しいと推測されるマシュマロだ。",
-  "en": "",
+  "en": "I have a present for you. They are marshmallows, estimated to be sweet and delicious.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0254-68",
   "jp": "（推測って‥‥。‥‥でもよかった。\\n　柴さんなら怪しい物はパスするだろうし‥‥。）",
-  "en": "",
+  "en": "('Estimated'...? ...But that's a relief. Shiba-san wouldn't touch anything suspicious...)",
   "box": "message"
  },
  {
   "id": "ev0254-69",
   "jp": "そ、そうか‥‥。あ、甘い物は苦手なのだが、\\nご厚意は無下にするわけにはいかないな‥‥。",
-  "en": "",
+  "en": "I-Is that so...? I-I am not fond of sweet things, but I cannot let your kindness go to waste...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0254-71",
   "jp": "（受け取っちゃったよ！？\\n　でも、すぐ食べないだろうし、あとで事情を‥‥）",
-  "en": "",
+  "en": "(She took them!? But she probably won't eat them right away, so I'll just explain later and...)",
   "box": "message"
  },
  {
   "id": "ev0254-72",
   "jp": "ほれ、この場で食べてみよ。自然の素材に拘った\\n健康食品である上、とても甘いのだぞ。",
-  "en": "",
+  "en": "Go on, try one here and now. It is a health food made with a commitment to natural ingredients, and very sweet as well.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0254-74",
   "jp": "（なんか、白雪姫に毒リンゴを渡す魔女に見えるのは\\n　気のせいか‥‥？）",
-  "en": "",
+  "en": "(Is it just me, or does she look like the witch handing Snow White the poisoned apple...?)",
   "box": "message"
  },
  {
   "id": "ev0254-75",
   "jp": "し、仕方ないな‥‥。\\nでは、ひとつだけ‥‥。",
-  "en": "",
+  "en": "V-Very well, then... I shall have just one...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0254-77",
   "jp": "待った待った！　柴さん、それ食べちゃダメ！",
-  "en": "",
+  "en": "Wait, wait! Shiba-san, don't eat that!",
   "box": "message"
  },
  {
   "id": "ev0254-78",
   "jp": "授業前とはいえ、\\n特に校則的には問題はないはずだが？",
-  "en": "",
+  "en": "Class may be about to begin, but I do not believe this violates any school rule.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0254-80",
   "jp": "邪魔をするでない、{given}。\\nこれからいいデータが取れるところなのだぞ！",
-  "en": "",
+  "en": "Do not interfere, {given}. I am just about to get some fine data here!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0254-82",
   "jp": "（くっ‥‥この時代劇コンビ、\\n　妙な形で結束しやがって‥‥こうなったら！）",
-  "en": "",
+  "en": "(Argh... These two samurai-drama types are teaming up in the weirdest way... Fine, if that's how it's gonna be!)",
   "box": "message"
  },
  {
   "id": "ev0254-83",
   "jp": "あっ、こら、なにをする！？　返せ！",
-  "en": "",
+  "en": "Ah, hey, what are you doing!? Give it back!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0254-85",
   "jp": "（うう‥‥女王様のお毒見役ってところだな。\\n　南無三！！）",
-  "en": "",
+  "en": "(Ugh... I guess this makes me the queen's food taster. Heaven help me!!)",
   "box": "message"
  },
  {
   "id": "ev0254-88",
   "jp": "（次の音楽の時間は始終口パクでやり過ごした。）",
-  "en": "",
+  "en": "(I got through music class by lip-syncing the entire period.)",
   "box": "message"
  },
  {
   "id": "ev0254-89",
   "jp": "（放課後になって、やっと元に戻ったが‥‥今日ほど\\n　指されるのがドキドキした日はなかったなあ。）",
-  "en": "",
+  "en": "(By the end of the day I was finally back to normal, but I've never been so nervous about getting called on.)",
   "box": "message"
  },
  {
   "id": "ev0254-90",
   "jp": "（ちなみにあの毒物は、超常グッズＮｏ．６９９、\\n　『カナリア・マシュマロ』というらしい。）",
-  "en": "",
+  "en": "(By the way, that poison is apparently called Paranormal Gadget No. 699, 'Canary Marshmallows'.)",
   "box": "message"
  },
  {
   "id": "ev0254-91",
   "jp": "（今度、ああいうモノを作る時は、\\n　せめて解毒剤も用意しておいてほしいものだ。）",
-  "en": "",
+  "en": "(Next time she makes something like that, I wish she'd at least have an antidote ready.)",
   "box": "message"
  },
  {
   "id": "ev0254-96",
   "jp": "特別講義、お疲れ様でした、夜月博士。",
-  "en": "",
+  "en": "Thank you for your special lecture, Dr. Yozuki.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0254-99",
   "jp": "いや、表の学会では抹殺されておる私が\\nこうして講義を持てるのだ。感謝するのはこちらだ。",
-  "en": "",
+  "en": "Nay, I have been struck from the public academic world, yet here I may lecture like this. It is I who should thank you.",
   "box": "message",
   "speaker": "夜月"
  },
  {
   "id": "ev0254-100",
   "jp": "遺伝子解析の真の第一人者は、あなただという認識、\\n国内有識者の一致した意見です。",
-  "en": "",
+  "en": "The experts of this country all agree that you are the true leading authority on gene analysis.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0254-102",
   "jp": "事実、今日の受講者は希望者多数のため、学園に\\n出資している企業の中で抽選が行われたそうです。",
-  "en": "",
+  "en": "In fact, so many applied today that I hear a lottery was held among the companies that fund the academy.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0254-104",
   "jp": "ほう‥‥そうであったか。",
-  "en": "",
+  "en": "Oh...? Is that so.",
   "box": "message",
   "speaker": "夜月"
  },
  {
   "id": "ev0254-105",
   "jp": "コホン‥‥ときに、西田先生。\\nアリアはどのような様子か、お聞かせ願えぬか？",
-  "en": "",
+  "en": "Ahem... By the way, Nishida-sensei. Might I ask you to tell me how Aria is faring?",
   "box": "message",
   "speaker": "夜月"
  },
  {
   "id": "ev0254-106",
   "jp": "はい‥‥。\\n学業は非常に優秀です。また、運動も秀でています。",
-  "en": "",
+  "en": "Yes... Her studies are extremely good. She also excels at athletics.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0254-108",
   "jp": "ただ、ひとつ心配なのは、\\nオカルト方面に興味が移っていることです。",
-  "en": "",
+  "en": "The one thing that worries me is that her interest has been shifting toward the occult.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0254-110",
   "jp": "知識を有効活用するためにも、\\nもっと違う興味を持って頂きたいところですが‥‥。",
-  "en": "",
+  "en": "So that her knowledge can be put to good use, I would like her to take more of an interest in other things, but...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0254-112",
   "jp": "なるほどのう‥‥。",
-  "en": "",
+  "en": "I see, I see...",
   "box": "message",
   "speaker": "夜月"
  },
  {
   "id": "ev0254-113",
   "jp": "あの子には私の果たせなかったクイーンの座を\\n射止めるために、ここへ通わせたのだ。",
-  "en": "",
+  "en": "I sent that child here to win the seat of Queen, which I myself could not attain.",
   "box": "message",
   "speaker": "夜月"
  },
  {
   "id": "ev0254-114",
   "jp": "なんとしても夢を叶えてもらわねば困る。\\nなのに、オカルトなどに現を抜かしておるとは‥‥。",
-  "en": "",
+  "en": "She must fulfill that dream, no matter what. And yet she fritters away her time on the occult and the like...",
   "box": "message",
   "speaker": "夜月"
  },
  {
   "id": "ev0254-115",
   "jp": "お嬢様は学園の宝でもあります。私たち教師一同、\\nこれより一層、厳しく鍛え上げさせて頂きます。",
-  "en": "",
+  "en": "Your daughter is a treasure of this academy, too. All of us teachers will train her even more strictly from here on.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0254-117",
   "jp": "よろしく頼みます。\\n‥‥では、私はこれで。",
-  "en": "",
+  "en": "I leave her in your hands. ...Now then, I must take my leave.",
   "box": "message",
   "speaker": "夜月"
  },
  {
   "id": "ev0254-207",
   "jp": "‥‥うん、わかった",
-  "en": "",
+  "en": "...Yeah, okay",
   "box": "choice"
  },
  {
   "id": "ev0254-208",
   "jp": "いや、ちょっと‥‥",
-  "en": "",
+  "en": "Uh, hang on...",
   "box": "choice"
  }
 ]

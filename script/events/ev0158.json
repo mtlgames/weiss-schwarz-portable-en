@@ -2,257 +2,257 @@
  {
   "id": "ev0158-18",
   "jp": "（５月か‥‥。\\n　転校してきてもう１ヶ月経つんだな。）",
-  "en": "",
+  "en": "(May, huh...? It's already been a month since I transferred here.)",
   "box": "message"
  },
  {
   "id": "ev0158-22",
   "jp": "なに、こんな所でボケっとしているのよ？",
-  "en": "",
+  "en": "What are you doing, spacing out in a place like this?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-24",
   "jp": "ああ、天珀さんか。\\nいやあ、月日が経つのは早いもんだと思ってね。",
-  "en": "",
+  "en": "Oh, Ameku-san. I was just thinking how fast time goes by.",
   "box": "message"
  },
  {
   "id": "ev0158-25",
   "jp": "光陰矢の如し、月日に関守なしと言うから、\\nぼさっとしてると、みんなとの差が開く一方よ。",
-  "en": "",
+  "en": "Time flies like an arrow, and it waits for no one. Keep dawdling, and the others will only leave you further behind.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-27",
   "jp": "うっ、耳が痛いなあ‥‥。",
-  "en": "",
+  "en": "Urk, that one stings...",
   "box": "message"
  },
  {
   "id": "ev0158-28",
   "jp": "それはそうと、来月は修学旅行よ。\\n岸君以外の子とも仲良くしときなさいよね。",
-  "en": "",
+  "en": "That reminds me, the school trip is next month. You should make friends with someone besides Kishi-kun, too.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-30",
   "jp": "えっ、修学旅行！？",
-  "en": "",
+  "en": "Huh? The school trip!?",
   "box": "message"
  },
  {
   "id": "ev0158-31",
   "jp": "呆れた‥‥。\\n年間スケジュール、頭に叩き込んでなかったの？",
-  "en": "",
+  "en": "Unbelievable... You mean you haven't drilled the annual schedule into your head?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-34",
   "jp": "‥‥それより、どうしよう！？\\n積み立てやってないし、修学旅行に行けないよ！",
-  "en": "",
+  "en": "...Forget that, what am I going to do!? I haven't been paying into the trip fund, so I can't go!",
   "box": "message"
  },
  {
   "id": "ev0158-35",
   "jp": "積み立て？　そんなものはいらないわよ。",
-  "en": "",
+  "en": "The trip fund? You don't need anything like that.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-37",
   "jp": "‥‥へっ？",
-  "en": "",
+  "en": "...Huh?",
   "box": "message"
  },
  {
   "id": "ev0158-38",
   "jp": "この学園ではその様な諸経費は\\nすべてスポンサー持ちになっているから。",
-  "en": "",
+  "en": "At this academy, all expenses of that kind are covered by our sponsors.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-40",
   "jp": "スポンサー持ちって‥‥。\\n（金持ちに金が集まる縮図を今、見た気がする。）",
-  "en": "",
+  "en": "Covered by sponsors... (I think I just saw a miniature model of how money flows to people who already have it.)",
   "box": "message"
  },
  {
   "id": "ev0158-41",
   "jp": "ついでだし、なにか修学旅行について\\nわからないことがあったら答えてあげるわ。",
-  "en": "",
+  "en": "While we're at it, if there's anything you don't know about the school trip, I'll answer your questions.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-43",
   "jp": "じゃあ、行き先を教えてくれるかな？",
-  "en": "",
+  "en": "Then can you tell me where we're going?",
   "box": "message"
  },
  {
   "id": "ev0158-44",
   "jp": "今年は沖縄だって。",
-  "en": "",
+  "en": "I'm told it's Okinawa this year.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-46",
   "jp": "沖縄！？　すっげー！",
-  "en": "",
+  "en": "Okinawa!? Awesome!",
   "box": "message"
  },
  {
   "id": "ev0158-47",
   "jp": "あのさ‥‥土産代もスポンサー持ちだったりする？",
-  "en": "",
+  "en": "So, uh... do the sponsors pay for souvenirs, too?",
   "box": "message"
  },
  {
   "id": "ev0158-48",
   "jp": "なわけないでしょ！\\n常識的に物事を考えなさいよね！",
-  "en": "",
+  "en": "Of course not! Try using some common sense!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-50",
   "jp": "ははは‥‥ごもっとも。",
-  "en": "",
+  "en": "Ahaha... Fair enough.",
   "box": "message"
  },
  {
   "id": "ev0158-51",
   "jp": "じゃあ、聞くけど‥‥飛行機に乗れたりする？",
-  "en": "",
+  "en": "Then let me ask you this... Do we get to ride on a plane?",
   "box": "message"
  },
  {
   "id": "ev0158-52",
   "jp": "行き先は海外じゃないけど、まあ、乗れるわね。",
-  "en": "",
+  "en": "The destination isn't overseas, but yes, you do get to ride on one.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-54",
   "jp": "すっげー！　さすが超名門校！\\nいっやあ、１度、乗ってみたかったんだよね！",
-  "en": "",
+  "en": "Awesome! That's a super-elite school for you! Man, I've always wanted to ride on one, just once!",
   "box": "message"
  },
  {
   "id": "ev0158-55",
   "jp": "子どもじゃあるまいし、\\nそんなことで、はしゃがないでくれる？",
-  "en": "",
+  "en": "You're not a child. Would you please not get so excited over something like that?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-57",
   "jp": "はいはい、ここに通うセレブな皆さんなら、\\n飛行機くらい珍しくないか。君もそうなんだろ？",
-  "en": "",
+  "en": "Right, right. I guess flying's nothing special to all the rich kids who go here. Same goes for you, right?",
   "box": "message"
  },
  {
   "id": "ev0158-58",
   "jp": "えっ‥‥私は‥‥。",
-  "en": "",
+  "en": "Huh...? I'm...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-60",
   "jp": "おやおやおやぁ‥‥？\\nさては、乗ったことないんだな？",
-  "en": "",
+  "en": "Well, well, weeell...? Don't tell me you've never been on a plane?",
   "box": "message"
  },
  {
   "id": "ev0158-61",
   "jp": "ううっ‥‥く、くだらない質問は却下します！",
-  "en": "",
+  "en": "Ugh... F-Frivolous questions will be dismissed!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-63",
   "jp": "（真面目な子を怒らせるとマジ怖いから、\\n　これ以上いじるのはやめておこう‥‥。）",
-  "en": "",
+  "en": "(Serious girls are seriously scary when they're angry, so I'd better stop teasing her now...)",
   "box": "message"
  },
  {
   "id": "ev0158-64",
   "jp": "予鈴も鳴ったことだし、質問はここまで。\\nなにか他に質問があったらホームルームで聞いて。",
-  "en": "",
+  "en": "There's the warning bell, so that's all the questions for now. If you have any others, ask them in homeroom.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-67",
   "jp": "それにしても、修学旅行かあ‥‥。\\n今から楽しみだよね？",
-  "en": "",
+  "en": "Still, a school trip... I can't wait. Can you?",
   "box": "message"
  },
  {
   "id": "ev0158-68",
   "jp": "私には関係ないわ。行かないから。",
-  "en": "",
+  "en": "It has nothing to do with me. I'm not going.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-71",
   "jp": "そんなことより、教室へ急ぎましょう。",
-  "en": "",
+  "en": "Never mind that. We should hurry to the classroom.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0158-73",
   "jp": "あ‥‥うん‥‥。",
-  "en": "",
+  "en": "Uh... sure...",
   "box": "message"
  },
  {
   "id": "ev0158-74",
   "jp": "（天珀さん、なんで修学旅行に行かないんだろ？\\n　なにか他の予定とか入ってるのかな‥‥？）",
-  "en": "",
+  "en": "(Why isn't Ameku-san going on the school trip? Does she have some other plans or something...?)",
   "box": "message"
  },
  {
   "id": "ev0158-75",
   "jp": "（気になるけど、本人に聞いても\\n　素直に教えてくれるキャラじゃないよな‥‥。）",
-  "en": "",
+  "en": "(I'm curious, but she's not the type who'd just tell me if I asked her...)",
   "box": "message"
  },
  {
   "id": "ev0158-77",
   "jp": "学力が上がった\\n魅力が少し上がった",
-  "en": "",
+  "en": "Academics rose{br}Charm rose a little",
   "box": "message"
  },
  {
   "id": "ev0158-165",
   "jp": "行き先はどこ？",
-  "en": "",
+  "en": "Where are we going?",
   "box": "choice"
  },
  {
   "id": "ev0158-166",
   "jp": "土産代もスポンサー持ち？",
-  "en": "",
+  "en": "Do sponsors pay for souvenirs, too?",
   "box": "choice"
  },
  {
   "id": "ev0158-167",
   "jp": "飛行機に乗れる？",
-  "en": "",
+  "en": "Do we get to ride on a plane?",
   "box": "choice"
  }
 ]

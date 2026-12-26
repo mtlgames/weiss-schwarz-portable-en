@@ -2,31 +2,31 @@
  {
   "id": "ev0176-26",
   "jp": "失敗すると辛いから、\\n誘いに乗ってくれそうな相手がいいな‥‥",
-  "en": "",
+  "en": "It'd hurt to get turned down, so I want someone who's likely to say yes...",
   "box": "message"
  },
  {
   "id": "ev0176-27",
   "jp": "ノリのいい{eg}とか‥‥\\nあとアリアなら、僕の誘いに乗ってくれるかな？",
-  "en": "",
+  "en": "Like {eg}, who's up for anything... Or maybe Aria would take me up on it?",
   "box": "message"
  },
  {
   "id": "ev0176-28",
   "jp": "さてと、じゃあ誰を誘おうか‥‥？",
-  "en": "",
+  "en": "Now then, who should I invite...?",
   "box": "message"
  },
  {
   "id": "ev0176-103",
   "jp": "江賀さんを海に誘おう",
-  "en": "",
+  "en": "Invite Ega-san to the beach",
   "box": "choice"
  },
  {
   "id": "ev0176-104",
   "jp": "アリアを海に誘おう",
-  "en": "",
+  "en": "Invite Aria to the beach",
   "box": "choice"
  }
 ]

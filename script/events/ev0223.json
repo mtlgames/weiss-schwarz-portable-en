@@ -2,489 +2,489 @@
  {
   "id": "ev0223-19",
   "jp": "（{kishi}でも誘ってみるかな。\\n　よし、そうと決まれば‥‥）",
-  "en": "",
+  "en": "(Maybe I'll see if {kishi} wants to do something. All right, now that that's settled...)",
   "box": "message"
  },
  {
   "id": "ev0223-22",
   "jp": "（おおっと、誰からだ？\\n　このナンバー、知らないぞ。）",
-  "en": "",
+  "en": "(Whoa, who's calling? I don't know this number.)",
   "box": "message"
  },
  {
   "id": "ev0223-23",
   "jp": "（‥‥ま、とりあえず出てみるか。）",
-  "en": "",
+  "en": "(...Well, I'll answer it anyway.)",
   "box": "message"
  },
  {
   "id": "ev0223-24",
   "jp": "はい、もしもし、{family}です‥‥。",
-  "en": "",
+  "en": "Hello, {family} speaking...",
   "box": "message"
  },
  {
   "id": "ev0223-26",
   "jp": "ああ、{p2}か。俺オレ。",
-  "en": "",
+  "en": "Hey, {p2}? It's me, me.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0223-28",
   "jp": "えーと、間に合ってます。",
-  "en": "",
+  "en": "Um, no thanks, I'm not interested.",
   "box": "message"
  },
  {
   "id": "ev0223-30",
   "jp": "こらこら、俺オレ詐欺と勘違いするなって！\\n俺だよ、岸だよ。岸麻雄！",
-  "en": "",
+  "en": "Hey, hey, this isn't one of those 'it's me' phone scams! It's me, Kishi. Asao Kishi!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-32",
   "jp": "ああ、なんだ、お前かあ。\\nビビらせるなよ、てっきりアレかと‥‥。",
-  "en": "",
+  "en": "Oh, it's just you. Don't scare me like that. I was sure it was one of those...",
   "box": "message"
  },
  {
   "id": "ev0223-33",
   "jp": "‥‥って、あれ？　僕、携帯の番号教えたっけ？",
-  "en": "",
+  "en": "...Wait, huh? Did I ever give you my cell number?",
   "box": "message"
  },
  {
   "id": "ev0223-34",
   "jp": "クラスの連絡網を作る時、番号を提出しただろ？",
-  "en": "",
+  "en": "You handed it in when we made the class contact list, remember?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-36",
   "jp": "あ、そっか。\\n‥‥それで、僕になんの用？",
-  "en": "",
+  "en": "Oh, right. ...So, what did you want?",
   "box": "message"
  },
  {
   "id": "ev0223-37",
   "jp": "今からお前の部屋に行ってもいいか？",
-  "en": "",
+  "en": "Is it okay if I come over to your room now?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-39",
   "jp": "僕の部屋に？\\nなんだ？　新作ゲームでも買ったのか？",
-  "en": "",
+  "en": "My room? What, did you buy a new game or something?",
   "box": "message"
  },
  {
   "id": "ev0223-40",
   "jp": "そうじゃなくて、今日は端午の節句だろ？\\n男同士で祝おうぜ！",
-  "en": "",
+  "en": "Nah, today's Boys' Day, right? Let's celebrate, just us guys!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-42",
   "jp": "男同士でって‥‥。\\n（なんだろう、この本能的な嫌悪感は？）",
-  "en": "",
+  "en": "Just us guys...? (What is this instinctive feeling of disgust?)",
   "box": "message"
  },
  {
   "id": "ev0223-43",
   "jp": "ん？　どうした？\\nなんか予定でも入ってんのか？",
-  "en": "",
+  "en": "Hm? What's up? You got plans or something?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-45",
   "jp": "いや、なんも。‥‥わかった、今片付けるから。\\n（まっ、誘う手間が省けたし、いっか。）",
-  "en": "",
+  "en": "No, nothing. ...Okay, I'll clean up now. (Well, it saves me the trouble of inviting him, so whatever.)",
   "box": "message"
  },
  {
   "id": "ev0223-46",
   "jp": "べつに気を遣わなくてもいいんだが‥‥。\\nじゃ、１０分後にそっちへ行くわ。",
-  "en": "",
+  "en": "You don't have to go to any trouble... Anyway, I'll be there in 10 minutes.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-49",
   "jp": "（さてと‥‥じゃあ、少し掃除するか。）",
-  "en": "",
+  "en": "(Now then... I guess I'll clean up a little.)",
   "box": "message"
  },
  {
   "id": "ev0223-50",
   "jp": "（おっ、来たか。）",
-  "en": "",
+  "en": "(Oh, he's here.)",
   "box": "message"
  },
  {
   "id": "ev0223-51",
   "jp": "よう、{p2}。",
-  "en": "",
+  "en": "Yo, {p2}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-53",
   "jp": "やあ、{kishi}。まあ、上がれよ。\\n‥‥って、なんだよ、その大荷物は？",
-  "en": "",
+  "en": "Hey, {kishi}. Come on in. ...Whoa, what's with all that luggage?",
   "box": "message"
  },
  {
   "id": "ev0223-54",
   "jp": "いいからいいから。\\nほんじゃ、遠慮なくお邪魔させてもらうぜ。",
-  "en": "",
+  "en": "Never mind, never mind. Well then, don't mind if I do.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-57",
   "jp": "まあ、適当なとこに腰掛けてくれよ。",
-  "en": "",
+  "en": "Just sit down wherever you like.",
   "box": "message"
  },
  {
   "id": "ev0223-58",
   "jp": "ああ、そうさせてもらうよ。",
-  "en": "",
+  "en": "Sure, I'll do that.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-60",
   "jp": "で、端午の節句を祝うとかって言ってたけど、\\nなにをすりゃいいんだ？",
-  "en": "",
+  "en": "So, you said we'd celebrate Boys' Day, but what are we supposed to do?",
   "box": "message"
  },
  {
   "id": "ev0223-61",
   "jp": "こいつをお前の部屋にも飾ってやりたくって、\\n持ってきた。",
-  "en": "",
+  "en": "I wanted to put this up in your room too, so I brought it over.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-63",
   "jp": "おおっ、すっげー！　立派な鎧飾りじゃん！",
-  "en": "",
+  "en": "Whoa, awesome! That's one fine set of display armor!",
   "box": "message"
  },
  {
   "id": "ev0223-64",
   "jp": "ははは、爺さんの代から、\\nずっと岸家の嫡男が引き継ぎ続けてる年代モンだ。",
-  "en": "",
+  "en": "Hahaha, it's a real antique. It's been handed down to the eldest Kishi son ever since my grandpa's day.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-66",
   "jp": "てゆーか、寮まで持ってきてるお前もすげーよ。\\n収納スペース、圧迫するだろうに。",
-  "en": "",
+  "en": "I mean, it's pretty amazing you even brought it to the dorm. It must eat up all your storage space.",
   "box": "message"
  },
  {
   "id": "ev0223-67",
   "jp": "それを犠牲にしても、\\nやっぱ、男の祭りを祝わずにはいられねーよ。",
-  "en": "",
+  "en": "Even if I have to sacrifice that, I just can't let a men's festival go by without celebrating it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-69",
   "jp": "そ、そうなんだ‥‥。\\n（なんだ、そのコダワリは‥‥？）",
-  "en": "",
+  "en": "I-I see... (What's he so particular about...?)",
   "box": "message"
  },
  {
   "id": "ev0223-70",
   "jp": "てゆーか、今からこれを組み立てるのか？\\n僕がお前の部屋に行った方が早かったんじゃ‥‥？",
-  "en": "",
+  "en": "Wait, are we putting this together now? Wouldn't it have been quicker for me to go to your room...?",
   "box": "message"
  },
  {
   "id": "ev0223-71",
   "jp": "いや、昨日の晩、電話で爺さんに『北向きに飾るとは\\n何事だーっ！』ってドヤされちまってさ‥‥。",
-  "en": "",
+  "en": "Nah, my grandpa chewed me out on the phone last night. 'What do you mean, it's facing north!?' he goes...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-73",
   "jp": "でも、今から荷物を片付けて飾り直すのも大変だろ？",
-  "en": "",
+  "en": "But it'd be a pain to clear out all my stuff and set it up again now, right?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-75",
   "jp": "なるほど、それで荷物の少なそうな僕のところへ。",
-  "en": "",
+  "en": "I see, so you came to my place because it looked like I wouldn't have much stuff.",
   "box": "message"
  },
  {
   "id": "ev0223-76",
   "jp": "まあ、そーゆーこった。\\nしっかし、まあ、見事な程ビンゴで助かったぜ。",
-  "en": "",
+  "en": "Well, that's about the size of it. And man, I hit the jackpot. You really saved me.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-78",
   "jp": "‥‥そりゃあ、よござんしたね。\\nなんもない部屋で。",
-  "en": "",
+  "en": "...Well, lucky you. Glad my room's so empty.",
   "box": "message"
  },
  {
   "id": "ev0223-79",
   "jp": "そうムクれんなって。\\n土産もたんまり持ってきたからよ。",
-  "en": "",
+  "en": "Aw, don't sulk. I brought you a whole pile of goodies, too.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-82",
   "jp": "柏餅にチマキ、菖蒲なんかも持ってきたぜ。",
-  "en": "",
+  "en": "I've got kashiwa mochi, chimaki rice dumplings, and even some iris leaves.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-84",
   "jp": "へえー、菖蒲湯かあ。シブいな、なかなか。",
-  "en": "",
+  "en": "Ohh, an iris bath, huh? Pretty old-school. I like it.",
   "box": "message"
  },
  {
   "id": "ev0223-85",
   "jp": "悪いが、俺が鎧飾り組み立てる間に\\n風呂沸かしてくれないか？",
-  "en": "",
+  "en": "Sorry, but could you heat up the bath while I put the armor together?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-88",
   "jp": "‥‥よし、完成っと！",
-  "en": "",
+  "en": "...All right, done!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-90",
   "jp": "おっ、出来たのか？",
-  "en": "",
+  "en": "Oh, is it finished?",
   "box": "message"
  },
  {
   "id": "ev0223-91",
   "jp": "ああ！　見てくれよ！",
-  "en": "",
+  "en": "Yeah! Take a look!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-93",
   "jp": "どれどれ‥‥。\\nおおおっ！　すっげーっ！！",
-  "en": "",
+  "en": "Let's see... Whoooa! That's awesome!!",
   "box": "message"
  },
  {
   "id": "ev0223-94",
   "jp": "いや、組み立てる前からすごいのは伝わってたけど、\\nこうしてみると、圧倒的な迫力だよな！",
-  "en": "",
+  "en": "I mean, I could tell it was amazing even before it was put together, but like this, it's just overwhelming!",
   "box": "message"
  },
  {
   "id": "ev0223-95",
   "jp": "だろっ？　ははは、感激してもらえてよかったぜ！",
-  "en": "",
+  "en": "Right? Hahaha, glad you're so impressed!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-97",
   "jp": "あっ、出来たと言えば、菖蒲湯の方も沸いたよ。\\n{kishi}、お前、先に入るか？",
-  "en": "",
+  "en": "Oh, speaking of finished, the iris bath's hot, too. You want to go first, {kishi}?",
   "box": "message"
  },
  {
   "id": "ev0223-98",
   "jp": "土産って言ったろ？　お前が先に入れよ。",
-  "en": "",
+  "en": "I said it was a present for you, didn't I? You go first.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-100",
   "jp": "そりゃあ、勝負事のゲン担ぎもあるし、\\n入りたいのは山々だけどさ。‥‥いいのか？",
-  "en": "",
+  "en": "Well, it's supposed to bring luck in a contest, so I'd love to go in. ...But are you sure?",
   "box": "message"
  },
  {
   "id": "ev0223-101",
   "jp": "ああ、構わないぜ。",
-  "en": "",
+  "en": "Yeah, go ahead.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-103",
   "jp": "ははは、じゃあ、遠慮なく先に頂くよ、{kishi}！",
-  "en": "",
+  "en": "Hahaha, all right, then I won't hold back. Thanks for letting me go first, {kishi}!",
   "box": "message"
  },
  {
   "id": "ev0223-106",
   "jp": "いや、こういうのって、客人を先にするモンだろ。\\n僕は{kishi}のあとでいいよ。",
-  "en": "",
+  "en": "Nah, you're supposed to let the guest go first with this kind of thing. I'm fine going after you, {kishi}.",
   "box": "message"
  },
  {
   "id": "ev0223-107",
   "jp": "そっか。郷に入っては郷に従えって言うし、\\nここはお前の指示に従わせてもらうか。",
-  "en": "",
+  "en": "Yeah? Well, they say when in Rome, do as the Romans do, so I'll follow your orders here.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-110",
   "jp": "いや、客人置いて、１番風呂に入っちゃ悪いだろ？",
-  "en": "",
+  "en": "No, it'd be rude to leave my guest sitting here and take the first bath myself, right?",
   "box": "message"
  },
  {
   "id": "ev0223-111",
   "jp": "そんなの気にする必要ねえって。",
-  "en": "",
+  "en": "You don't have to worry about stuff like that.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-113",
   "jp": "いや、でも‥‥。",
-  "en": "",
+  "en": "Yeah, but still...",
   "box": "message"
  },
  {
   "id": "ev0223-114",
   "jp": "あっ、じゃあ、一緒に入るってのはどうだ？",
-  "en": "",
+  "en": "Oh, then how about we go in together?",
   "box": "message"
  },
  {
   "id": "ev0223-115",
   "jp": "そうだな。べつに、それでも構わねーぜ。",
-  "en": "",
+  "en": "Sure. I don't really mind that, either.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-117",
   "jp": "‥‥いや、やっぱり、僕はあとでいいから、\\n{kishi}、お前が先、入れよ。",
-  "en": "",
+  "en": "...No, on second thought, I'm fine going later. You go in first, {kishi}.",
   "box": "message"
  },
  {
   "id": "ev0223-118",
   "jp": "そうか？　じゃあ、そうさせてもらうわ。",
-  "en": "",
+  "en": "Yeah? Okay, then I'll do that.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-120",
   "jp": "今日はすっかり長居しちまったな。",
-  "en": "",
+  "en": "Man, I really overstayed my welcome today.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-122",
   "jp": "いや、いいって、そんなの。\\n僕の方こそ、たんまり、ごちそうになったわけだし。",
-  "en": "",
+  "en": "Nah, don't worry about it. I'm the one who got treated to a whole feast.",
   "box": "message"
  },
  {
   "id": "ev0223-123",
   "jp": "まあ、俺ひとりじゃ食いきれなかったんだから、\\nこっちとしても助かったぜ。",
-  "en": "",
+  "en": "Well, I couldn't have eaten it all by myself, so you helped me out, too.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-125",
   "jp": "それに、お前とのダベりも楽しかったしよ。",
-  "en": "",
+  "en": "Besides, it was fun just shooting the breeze with you.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-127",
   "jp": "ははは、僕も楽しかったよ。",
-  "en": "",
+  "en": "Hahaha, I had fun, too.",
   "box": "message"
  },
  {
   "id": "ev0223-128",
   "jp": "じゃあ、今日はこの辺でな。\\n今度は俺の部屋に遊びに来いよな。歓迎すっからさ。",
-  "en": "",
+  "en": "Well, I'll call it a day. Come hang out in my room next time, okay? You're always welcome.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0223-130",
   "jp": "うん、ありがとう。\\nあ、それじゃ、また学校で。",
-  "en": "",
+  "en": "Yeah, thanks. Well, see you at school.",
   "box": "message"
  },
  {
   "id": "ev0223-132",
   "jp": "（こうして、端午の節句の１日は終わっていった。）",
-  "en": "",
+  "en": "(And so our Boys' Day came to an end.)",
   "box": "message"
  },
  {
   "id": "ev0223-133",
   "jp": "（なんとなく、友情も深まった気がするし、\\n　なんだかんだで楽しい１日だったよな。）",
-  "en": "",
+  "en": "(I kind of feel like we're better friends now, too. All in all, it was a fun day.)",
   "box": "message"
  },
  {
   "id": "ev0223-134",
   "jp": "うっぷ‥‥！",
-  "en": "",
+  "en": "Urp...!",
   "box": "message"
  },
  {
   "id": "ev0223-135",
   "jp": "（でも、チマキ食い過ぎたかも‥‥。\\n　賞味期限が今日までって言葉、庶民殺しだよな。）",
-  "en": "",
+  "en": "(But I might've eaten too many chimaki... The words 'best before today' are murder on us common folk.)",
   "box": "message"
  },
  {
   "id": "ev0223-266",
   "jp": "じゃあ、遠慮なく",
-  "en": "",
+  "en": "Okay, I won't hold back",
   "box": "choice"
  },
  {
   "id": "ev0223-267",
   "jp": "{kishi}のあとでいいよ",
-  "en": "",
+  "en": "I'll go after you, {kishi}",
   "box": "choice"
  },
  {
   "id": "ev0223-268",
   "jp": "一緒にどうだ？",
-  "en": "",
+  "en": "How about together?",
   "box": "choice"
  }
 ]

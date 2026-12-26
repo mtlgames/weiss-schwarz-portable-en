@@ -2,194 +2,194 @@
  {
   "id": "ev0221-26",
   "jp": "送辞。在校生代表、２年２組、天珀翠子！",
-  "en": "",
+  "en": "The farewell speech. Representing the student body, from Class 2-2, Suiko Ameku!",
   "box": "message",
   "speaker": "教頭"
  },
  {
   "id": "ev0221-30",
   "jp": "（へえ、天珀さんが送辞か。\\n　まあ、妥当な人選だよな。）",
-  "en": "",
+  "en": "(Huh, so Ameku-san's giving the farewell speech. Well, that's a sensible choice.)",
   "box": "message"
  },
  {
   "id": "ev0221-37",
   "jp": "文化祭や各種活動で大変お世話になり、\\n厳しくも心温まる温情を忘れることはありません。",
-  "en": "",
+  "en": "You did so much for us at the culture festival and in every activity. We shall never forget your strict but heartwarming kindness.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0221-39",
   "jp": "（相変わらず、堂々としていて立派なもんだよな。）",
-  "en": "",
+  "en": "(Poised as ever. She's really something.)",
   "box": "message"
  },
  {
   "id": "ev0221-40",
   "jp": "ふわあ～～‥‥。\\n（‥‥やっぱり、彼女はすげーや‥‥。）",
-  "en": "",
+  "en": "Yaaawn... (...Yep, she really is amazing...)",
   "box": "message"
  },
  {
   "id": "ev0221-41",
   "jp": "‥‥在校生代表、２年２組、天珀翠子。",
-  "en": "",
+  "en": "...Representing the student body, Suiko Ameku, Class 2-2.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0221-43",
   "jp": "（ん、んん‥‥っ。‥‥なんだろ‥‥？\\n　この、すがすがしいまでの拍手の反響は‥‥。）",
-  "en": "",
+  "en": "(Mm... Mmgh... ...What's that...? That downright refreshing echo of applause...)",
   "box": "message"
  },
  {
   "id": "ev0221-44",
   "jp": "（あっ‥‥眠っちゃってたよ。\\n　天珀さんに見られてないといいんだけど‥‥。）",
-  "en": "",
+  "en": "(Ah... I fell asleep. I hope Ameku-san didn't see me...)",
   "box": "message"
  },
  {
   "id": "ev0221-45",
   "jp": "（こうして、つつがなく卒業式は閉幕した。）",
-  "en": "",
+  "en": "(And so the graduation ceremony came to a close without a hitch.)",
   "box": "message"
  },
  {
   "id": "ev0221-46",
   "jp": "（来年の今頃は、僕も卒業証書をもらった連中と\\n　名残惜しい時間を過ごしているに違いない。）",
-  "en": "",
+  "en": "(This time next year, I'm sure I'll be the one lingering over goodbyes with everybody else who got a diploma.)",
   "box": "message"
  },
  {
   "id": "ev0221-47",
   "jp": "（まあ、無事進級できればの話だけど‥‥。）",
-  "en": "",
+  "en": "(Well, that's assuming I make it to the next grade in one piece...)",
   "box": "message"
  },
  {
   "id": "ev0221-49",
   "jp": "よお、{p2}。なにボーッとしてるんだ？\\nもしかして、３年に気になる先輩でもいたか？",
-  "en": "",
+  "en": "Hey, {p2}. What are you spacing out for? Don't tell me you had your eye on one of the third-years?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0221-51",
   "jp": "いや、そうじゃなくて‥‥\\n僕たちも来年なんだなと思ってさ‥‥。",
-  "en": "",
+  "en": "No, it's not that... I was just thinking, next year it'll be us...",
   "box": "message"
  },
  {
   "id": "ev0221-52",
   "jp": "なんだぁ？　おセンチモード発動かぁ？\\nかっははは、似合わねーっつーの！",
-  "en": "",
+  "en": "What's thiiis? Sentimental mode, activaaated? Kahaha, that so does not suit you!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0221-54",
   "jp": "わ、悪かったな、似合わなくてさ。",
-  "en": "",
+  "en": "W-Well, excuse me for not suiting it.",
   "box": "message"
  },
  {
   "id": "ev0221-55",
   "jp": "そんな、拗ねるなって。\\n笑ったのは悪かったよ。",
-  "en": "",
+  "en": "Aw, don't sulk, man. My bad for laughing.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0221-57",
   "jp": "いや、べつにいーけど‥‥。\\nガラにもないこと言ったのは自分でもわかってるし。",
-  "en": "",
+  "en": "No, it's fine, really... I know it was out of character for me.",
   "box": "message"
  },
  {
   "id": "ev0221-58",
   "jp": "卒業で離れ離れになって、はい、それまでーって、\\nうっすい関係じゃねーだろ、俺たちは？",
-  "en": "",
+  "en": "Graduation splits us up, and boom, that's the end of it? You and me aren't some flimsy thing like that, are we?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0221-61",
   "jp": "‥‥そうだな。\\nははは、なに心配してたんだか。",
-  "en": "",
+  "en": "...You're right. Ahaha, what was I even worried about?",
   "box": "message"
  },
  {
   "id": "ev0221-62",
   "jp": "ははは、まったくだよ、このおセンチさんめ。",
-  "en": "",
+  "en": "Hahaha, no kidding, Mr. Sentimental.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0221-64",
   "jp": "こらっ、そこサボらない！！",
-  "en": "",
+  "en": "Hey! No slacking off over there!!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0221-66",
   "jp": "うへえ、センチのセの字もない鬼が来るぞ‥‥。",
-  "en": "",
+  "en": "Yikes, here comes a demon without a single 'S' of 'sentimental' in her...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0221-68",
   "jp": "やっべえ‥‥。怒ってるよ、かなり。",
-  "en": "",
+  "en": "Oh, crap... She's mad. Really mad.",
   "box": "message"
  },
  {
   "id": "ev0221-69",
   "jp": "あなたたち、口の代わりに手を動かしなさい！",
-  "en": "",
+  "en": "Move your hands instead of your mouths, you two!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0221-71",
   "jp": "{family}君は特に！",
-  "en": "",
+  "en": "Especially you, {family}-kun!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0221-73",
   "jp": "ちょ、なんでだよ！？",
-  "en": "",
+  "en": "Hey, why me!?",
   "box": "message"
  },
  {
   "id": "ev0221-74",
   "jp": "体力が余ってるでしょう？\\n卒業式、寝てたんだから！",
-  "en": "",
+  "en": "You have stamina to spare, don't you? After all, you slept through the graduation ceremony!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0221-76",
   "jp": "ううっ！？\\n（み、見られてたか、やっぱり‥‥。）",
-  "en": "",
+  "en": "Urk!? (S-So she did see me...)",
   "box": "message"
  },
  {
   "id": "ev0221-77",
   "jp": "（恐るべし、翠子眼‥‥。）",
-  "en": "",
+  "en": "(Fear the Suiko Eye...)",
   "box": "message"
  },
  {
   "id": "ev0221-78",
   "jp": "ほら、いつまでも突っ立ってないで、\\nしっかり働きなさい！　要勤労！",
-  "en": "",
+  "en": "Come on, don't just stand there forever. Get to work, and do it properly! Labor diligently!",
   "box": "message",
   "speaker": "翠子"
  }

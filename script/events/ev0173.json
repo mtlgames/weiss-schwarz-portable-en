@@ -2,434 +2,434 @@
  {
   "id": "ev0173-19",
   "jp": "（あ‥‥やっぱり、ここに落としてたか。\\n　見つかってよかったよ、愛用のシャーペン。）",
-  "en": "",
+  "en": "(Ah... So I did drop it here. I'm glad I found it. That's my favorite mechanical pencil.)",
   "box": "message"
  },
  {
   "id": "ev0173-23",
   "jp": "柴さん、やはり引き受けてはもらえないの？",
-  "en": "",
+  "en": "Shiba-san, you still won't take it on?",
   "box": "message",
   "speaker": "女子生徒の声"
  },
  {
   "id": "ev0173-25",
   "jp": "‥‥すみません。",
-  "en": "",
+  "en": "...I am sorry.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-27",
   "jp": "（あれ、柴さん？\\n　なにを頼まれてるんだろ‥‥？）",
-  "en": "",
+  "en": "(Huh, Shiba-san? I wonder what she's being asked to do...?)",
   "box": "message"
  },
  {
   "id": "ev0173-29",
   "jp": "あなたを適任だと思っているのは\\n元部長の私だけではなく、剣道部全員の意見なのよ？",
-  "en": "",
+  "en": "I'm not the only one who thinks you're right for it. I may be the former captain, but the whole kendo club agrees.",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0173-30",
   "jp": "だからこそ、引き継ぎ限界の今日まで\\n次期部長を決めずに来たのに‥‥。",
-  "en": "",
+  "en": "That's why we've put off choosing the next captain until today, the very last day we can hand things over...",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0173-31",
   "jp": "‥‥正式に所属していない私がお引き受けすることは\\nやはりできません。",
-  "en": "",
+  "en": "...I am not an official member. I cannot accept the position, after all.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-33",
   "jp": "‥‥今まで通り、指南役のみで行かせてください。",
-  "en": "",
+  "en": "...Please let me continue solely as an instructor, as I have until now.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-35",
   "jp": "それだけの技量がありながら使わないなんて‥‥\\nあなたは卑怯よ！",
-  "en": "",
+  "en": "To have that much skill, and not use it... You're a coward!",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0173-38",
   "jp": "‥‥‥‥すみません。",
-  "en": "",
+  "en": "......I am sorry.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-40",
   "jp": "ご、ごめんなさい。\\nこんなこと、言うつもりはなかったのに‥‥。",
-  "en": "",
+  "en": "I-I'm sorry. I didn't mean to say something like that...",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0173-41",
   "jp": "‥‥先程の失言は私個人のもの‥‥。\\n決して剣道部の意見ではないから‥‥。",
-  "en": "",
+  "en": "...What I just blurted out was mine alone... It is absolutely not the opinion of the kendo club...",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0173-42",
   "jp": "‥‥いえ、私なら大丈夫ですから、\\n気にしないでください。",
-  "en": "",
+  "en": "...No, I am all right. Please do not let it trouble you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-44",
   "jp": "それに‥‥すべては私の我が儘が原因ですから‥‥。",
-  "en": "",
+  "en": "Besides... my own selfishness is the cause of it all...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-47",
   "jp": "‥‥部長の件はわかったわ。\\nじゃあ、これからも指南役、お願いね。",
-  "en": "",
+  "en": "...I understand about the captaincy. In that case, please keep on coaching us.",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0173-50",
   "jp": "では、失礼するわね。",
-  "en": "",
+  "en": "Well then, if you'll excuse me.",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0173-53",
   "jp": "‥‥え‥‥{family}君‥‥？",
-  "en": "",
+  "en": "...Ah... {family}-kun...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-55",
   "jp": "ごめん‥‥。覗き見する気はなかったんだけど‥‥\\nその場から動けなくなっちゃってさ‥‥。",
-  "en": "",
+  "en": "Sorry... I wasn't trying to spy on you, but... I kinda got stuck and couldn't leave...",
   "box": "message"
  },
  {
   "id": "ev0173-56",
   "jp": "‥‥ふっ‥‥君がいたことに気付かないなんて、\\n私もまだまだ精進が足りないな‥‥。",
-  "en": "",
+  "en": "...Hmph. To think I failed to notice you were there. My training is still lacking...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-58",
   "jp": "あのさ‥‥前から聞こうと思ってたんだけど、\\nどうして部活に入らないの？",
-  "en": "",
+  "en": "You know... I've been meaning to ask you for a while. Why don't you join a club?",
   "box": "message"
  },
  {
   "id": "ev0173-60",
   "jp": "ゴールデンウィークの時は、\\n君の剣はスポーツじゃないって言ってたけど‥‥",
-  "en": "",
+  "en": "Back in Golden Week, you told me that your sword isn't a sport, but...",
   "box": "message"
  },
  {
   "id": "ev0173-61",
   "jp": "それだけじゃないんじゃない？",
-  "en": "",
+  "en": "That's not the only reason, is it?",
   "box": "message"
  },
  {
   "id": "ev0173-62",
   "jp": "私の剣はスポーツではない。\\n‥‥命を賭した勝負など、人に見せるものではない。",
-  "en": "",
+  "en": "My sword is not a sport. ...A contest with lives at stake is not something to be put on show.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-64",
   "jp": "‥‥本当にそれだけ？",
-  "en": "",
+  "en": "...Is that really all?",
   "box": "message"
  },
  {
   "id": "ev0173-66",
   "jp": "ひとりで抱え込むと重い荷物でも、\\nふたりで分ければ半分になるだろ？",
-  "en": "",
+  "en": "Even if a load's too heavy to carry alone, it's only half as heavy when two people share it, right?",
   "box": "message"
  },
  {
   "id": "ev0173-68",
   "jp": "あ‥‥僕じゃ半分も持てないかもしれないね‥‥。\\nでも、１／４くらいは頑張るからさ‥‥。",
-  "en": "",
+  "en": "Oh... I might not be able to carry a whole half, though... But I'll do my best with, like, a quarter of it...",
   "box": "message"
  },
  {
   "id": "ev0173-69",
   "jp": "‥‥‥‥ふふっ、おかしな奴だな、君は。",
-  "en": "",
+  "en": "......Fufu, what a strange one you are.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-71",
   "jp": "聞かせてくれるね‥‥？",
-  "en": "",
+  "en": "So you'll tell me...?",
   "box": "message"
  },
  {
   "id": "ev0173-72",
   "jp": "‥‥そうだな。\\nそれ程、隠すようなことでもないし、いいだろう。",
-  "en": "",
+  "en": "...Very well. It is not so great a matter that I need to hide it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-74",
   "jp": "‥‥私が部活に入らない理由は４つある。",
-  "en": "",
+  "en": "...There are four reasons why I do not join a club.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-76",
   "jp": "ひとつは、\\n先程、{family}君が言った通りのこと‥‥。",
-  "en": "",
+  "en": "The first is just what you said a moment ago, {family}-kun...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-78",
   "jp": "ひとつは、先程、私が君に言った通りのこと‥‥。",
-  "en": "",
+  "en": "The first is just what I told you a moment ago...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-80",
   "jp": "‥‥ふたつ目は、クイーンになるまでは\\nなるべく目立ちたくないためだ。",
-  "en": "",
+  "en": "...The second is that I wish to stand out as little as possible until I become the Queen.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-82",
   "jp": "目立ちたくない‥‥？\\n（‥‥まあ確かに柴さんは照れ屋だからな‥‥。）",
-  "en": "",
+  "en": "You don't want to stand out...? (...Well, true, Shiba-san is pretty shy...)",
   "box": "message"
  },
  {
   "id": "ev0173-83",
   "jp": "‥‥みっつ目。面や防具の着用を強制される\\n公式の大会では、自分の力を発揮しきれない。",
-  "en": "",
+  "en": "...The third. In official tournaments, one is made to wear a mask and armor, and I cannot show my full strength.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-85",
   "jp": "練習試合を見た限り、\\n着けても充分強いと思うけど？",
-  "en": "",
+  "en": "From what I saw in the practice match, you're plenty strong even with them on.",
   "box": "message"
  },
  {
   "id": "ev0173-86",
   "jp": "これは勝ち負けではなく、それ以前の姿勢の問題だ。",
-  "en": "",
+  "en": "This is not about winning or losing. It is a question of attitude, which comes before that.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-88",
   "jp": "実力を出し切らない試合など、相手に対して失礼だ。\\nそのような勝負、したくはないし、してはならない。",
-  "en": "",
+  "en": "A match where I hold back my true ability is an insult to my opponent. I do not want such a contest, nor may I allow it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-90",
   "jp": "（どこまでもストイックだよな、柴さんって。）",
-  "en": "",
+  "en": "(Man, Shiba-san really never cuts herself any slack.)",
   "box": "message"
  },
  {
   "id": "ev0173-91",
   "jp": "‥‥それで、最後のひとつは？",
-  "en": "",
+  "en": "...So, what's the last one?",
   "box": "message"
  },
  {
   "id": "ev0173-92",
   "jp": "実は‥‥勧誘は剣道部からだけではないんだ‥‥。\\nそこばかりを贔屓するわけにはいかないだろう‥‥。",
-  "en": "",
+  "en": "The truth is... the kendo club is not the only one that has invited me... It would not do to favor them alone...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-94",
   "jp": "（‥‥律儀というか、なんというか‥‥。）",
-  "en": "",
+  "en": "(...What a sense of duty, or whatever you'd call it...)",
   "box": "message"
  },
  {
   "id": "ev0173-95",
   "jp": "君がすごく真摯に向き合ってるのはわかったけど、\\n学生の部活動なんだし、もう少し楽に考えたらどう？",
-  "en": "",
+  "en": "I can see you're taking this really seriously, but it's just a school club. Why not go a little easier on yourself?",
   "box": "message"
  },
  {
   "id": "ev0173-96",
   "jp": "それができたら、どれ程いいか‥‥。",
-  "en": "",
+  "en": "If only I could, how good that would be...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-98",
   "jp": "そりゃそうだね‥‥。",
-  "en": "",
+  "en": "Yeah, I guess so...",
   "box": "message"
  },
  {
   "id": "ev0173-99",
   "jp": "あのさ‥‥やっぱり部長、引き受けたら？",
-  "en": "",
+  "en": "Hey... Why not take the captain's job after all?",
   "box": "message"
  },
  {
   "id": "ev0173-100",
   "jp": "なぜだ？",
-  "en": "",
+  "en": "Why?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-102",
   "jp": "話を聞く限り、巫女のチカラとは無関係そうだし、\\n気持ちの持ちようで、ぜんぶ解決するじゃん。",
-  "en": "",
+  "en": "From what you've told me, it has nothing to do with your shrine maiden's power. Just look at it differently, and it's all solved.",
   "box": "message"
  },
  {
   "id": "ev0173-103",
   "jp": "‥‥確かにそうかもしれないな‥‥。\\nだが‥‥今、目立つわけにはいかないんだ。",
-  "en": "",
+  "en": "...You may indeed be right... But... I cannot afford to stand out now.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-105",
   "jp": "なるほどね。だいたいの事情はわかった。\\n僕は、柴さんの思う通りにするしかないと思うよ。",
-  "en": "",
+  "en": "I see. I think I get the picture. All you can really do is go with what you feel is right, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0173-106",
   "jp": "思う通りに？",
-  "en": "",
+  "en": "What I feel is right?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-108",
   "jp": "今までの考えを貫いても、べつの考えに変えても、\\n君がどういう選択をしても間違いじゃないんだ。",
-  "en": "",
+  "en": "Whether you stick to what you've always believed or change your mind, no choice you make will be wrong.",
   "box": "message"
  },
  {
   "id": "ev0173-109",
   "jp": "逆に言うと、最良の選択肢はないということか？",
-  "en": "",
+  "en": "To put it the other way around, you mean there is no best choice?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-111",
   "jp": "うん。‥‥だから、\\n君が選んだ答えをベストに持ってくしかないよ。",
-  "en": "",
+  "en": "Yeah. ...So you've just got to take the answer you picked and make it the best one.",
   "box": "message"
  },
  {
   "id": "ev0173-112",
   "jp": "そうか‥‥。なら、やはり今までの信念を貫こう。\\nあとになって悔やまないためにも。",
-  "en": "",
+  "en": "I see... Then I will hold to the convictions I have had until now. So that I have no regrets later.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-114",
   "jp": "おっと、４時限目が始まるよ！",
-  "en": "",
+  "en": "Whoops, 4th period's about to start!",
   "box": "message"
  },
  {
   "id": "ev0173-115",
   "jp": "急いで教室にもどらないとな‥‥。",
-  "en": "",
+  "en": "We must hurry back to the classroom...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-117",
   "jp": "うん、そうだね！",
-  "en": "",
+  "en": "Yeah, let's go!",
   "box": "message"
  },
  {
   "id": "ev0173-118",
   "jp": "‥‥それから‥‥ありがとう。\\n話を最後まで聞いてくれて‥‥。",
-  "en": "",
+  "en": "...And also... thank you. For hearing me out to the very end...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-120",
   "jp": "はは‥‥あんまり役にたてなかったけどね。\\n‥‥やっぱり、女子の問題は難しいや。",
-  "en": "",
+  "en": "Haha... I wasn't much help, though. ...Yeah, girls' problems are tough.",
   "box": "message"
  },
  {
   "id": "ev0173-121",
   "jp": "女子のって‥‥はっ！\\n私、誰にも話したことのないことを男子に‥‥！？",
-  "en": "",
+  "en": "Girls' problems...? Hah! To a boy, of all people, I have told things I never told anyone...!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-123",
   "jp": "きょ、今日の私はどうかしている！！",
-  "en": "",
+  "en": "S-Something is wrong with me today!!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0173-125",
   "jp": "‥‥‥‥。\\n（あんな全力疾走したら目立つんじゃないかな？）",
-  "en": "",
+  "en": "...... (Won't she stand out, sprinting off at full speed like that?)",
   "box": "message"
  },
  {
   "id": "ev0173-255",
   "jp": "もう少し楽に考えたら？",
-  "en": "",
+  "en": "Why not take it a bit easier?",
   "box": "choice"
  },
  {
   "id": "ev0173-256",
   "jp": "やっぱり引き受けたら？",
-  "en": "",
+  "en": "Why not say yes after all?",
   "box": "choice"
  },
  {
   "id": "ev0173-257",
   "jp": "思う通りにするしかない",
-  "en": "",
+  "en": "Just do what you feel is right",
   "box": "choice"
  }
 ]

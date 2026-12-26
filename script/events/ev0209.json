@@ -2,281 +2,281 @@
  {
   "id": "ev0209-22",
   "jp": "（よし、今日はヴァイスシュヴァルツの\\n　トレーニングをしよう。）",
-  "en": "",
+  "en": "(All right, today I'll do some Weiss Schwarz training.)",
   "box": "message"
  },
  {
   "id": "ev0209-25",
   "jp": "（‥‥でも、ひとりで何ができるんだろ？\\n　イメトレ？　ひとりヴァイス？　う～～ん‥‥。）",
-  "en": "",
+  "en": "(...But what can I even do alone? Mental training? Solo Weiss? Hmmmm...)",
   "box": "message"
  },
  {
   "id": "ev0209-26",
   "jp": "（早くも煮詰まった気が‥‥。\\n　とりあえず、購買部でも行ってみるか。）",
-  "en": "",
+  "en": "(I'm already stuck... I guess I'll try the school store, for starters.)",
   "box": "message"
  },
  {
   "id": "ev0209-30",
   "jp": "‥‥えーと‥‥。",
-  "en": "",
+  "en": "...Umm...",
   "box": "message"
  },
  {
   "id": "ev0209-31",
   "jp": "‥‥なにか買うの？",
-  "en": "",
+  "en": "...Are you buying something?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-33",
   "jp": "あーっ、どっから突っ込むべきか困る対応、\\nしないでくれよ！",
-  "en": "",
+  "en": "Argh, don't greet me in a way that leaves me no idea what to pick on first!",
   "box": "message"
  },
  {
   "id": "ev0209-34",
   "jp": "なに、怒ってんのよ！？\\n質問があるなら整理して言いなさいよね！",
-  "en": "",
+  "en": "What are you getting angry about!? If you have questions, organize them before you ask!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-36",
   "jp": "じゃあ、まず、なんで天珀さんがそこにいるの！？\\nいつものおばさん、もとい、お姉さんは！？",
-  "en": "",
+  "en": "Then for starters, why are you back there, Ameku-san!? Where's the usual old lady... I mean, young lady!?",
   "box": "message"
  },
  {
   "id": "ev0209-37",
   "jp": "私がここへ買い物に来た時、すごくつらそうな顔を\\nしていたので医務室へ行くようお願いしたんです！",
-  "en": "",
+  "en": "When I came here to shop, she looked like she was in terrible pain, so I asked her to go to the infirmary!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-39",
   "jp": "‥‥でも、責任感の強い方なので、\\n店を閉める訳にはいかないと言い張って‥‥。",
-  "en": "",
+  "en": "...But she has a strong sense of responsibility, and she insisted that she couldn't possibly close the store...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-41",
   "jp": "で、天珀さんが代わりに番犬をしてたと。",
-  "en": "",
+  "en": "So you took over for her as the watchdog, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0209-42",
   "jp": "番犬じゃありません！　店番です、み・せ・ば・ん！",
-  "en": "",
+  "en": "I am not a watchdog! I'm watching the store! The! Store!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-44",
   "jp": "店番なら、もっと愛想よくしてなよ！\\nさっきの態度じゃ、お客はＵターンしちゃうって！",
-  "en": "",
+  "en": "If you're watching the store, then try being friendlier! With that attitude, the customers will make a U-turn!",
   "box": "message"
  },
  {
   "id": "ev0209-45",
   "jp": "あ‥‥そう言えば、私がここに座ってから、\\nお客がひとりも‥‥。",
-  "en": "",
+  "en": "Oh... Now that you mention it, since I sat down here, there hasn't been a single customer...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-47",
   "jp": "それじゃ、店閉めてんのと同じじゃん。",
-  "en": "",
+  "en": "Then the store might as well be closed.",
   "box": "message"
  },
  {
   "id": "ev0209-48",
   "jp": "う‥‥。\\n非番だった人が来るまで３時間は掛かるのに‥‥。",
-  "en": "",
+  "en": "Ugh... And it'll take three hours for the off-duty clerk to get here...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-50",
   "jp": "購買部の人は住み込みじゃないからね。",
-  "en": "",
+  "en": "Well, the school store staff don't live on campus.",
   "box": "message"
  },
  {
   "id": "ev0209-52",
   "jp": "‥‥ね、ねえ、{family}君。\\nここで会うのも何かの縁って言葉、知ってるでしょ？",
-  "en": "",
+  "en": "...S-Say, {family}-kun. You know the expression, 'It must be fate that we met here,' don't you?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-54",
   "jp": "ここで会ったが百年目の間違いじゃない？",
-  "en": "",
+  "en": "Sure you don't mean, 'You've met your fate here'?",
   "box": "message"
  },
  {
   "id": "ev0209-55",
   "jp": "はあっ？　今、なんて？",
-  "en": "",
+  "en": "Excuse me? What did you just say?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-57",
   "jp": "い、いや、べつに‥‥。",
-  "en": "",
+  "en": "N-No, nothing...",
   "box": "message"
  },
  {
   "id": "ev0209-58",
   "jp": "で、相談なんだけど、あなたもバイトしてみない？",
-  "en": "",
+  "en": "Anyway, here's my proposal. Why don't you try working here, too?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-60",
   "jp": "‥‥うん、わかった。引き受けるよ。\\n（ここの損害を見過ごすわけにはいかないもんな。）",
-  "en": "",
+  "en": "...Okay, got it. I'll do it. (I can't just stand by and watch the store lose money.)",
   "box": "message"
  },
  {
   "id": "ev0209-61",
   "jp": "じゃあ、一緒に頑張りましょう。",
-  "en": "",
+  "en": "Then let's do our best together.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-64",
   "jp": "（その後、今まで閑古鳥が鳴いていた購買部は\\n　次第に従来の活気を取り戻していった。）",
-  "en": "",
+  "en": "(After that, the school store, which had been completely deserted, gradually got back its usual bustle.)",
   "box": "message"
  },
  {
   "id": "ev0209-65",
   "jp": "（それにつれて、天珀さんの接客も硬さが取れ、\\n　らしくなっていく。）",
-  "en": "",
+  "en": "(As it did, the stiffness went out of Ameku-san's customer service, and she started to look the part.)",
   "box": "message"
  },
  {
   "id": "ev0209-66",
   "jp": "（その姿をひと目見ようと多くの生徒が押し寄せ、\\n　気がつけば普段を上回る売り上げとなった模様。）",
-  "en": "",
+  "en": "(Loads of students flocked in for a glimpse of her, and before we knew it, sales had apparently beaten a normal day's.)",
   "box": "message"
  },
  {
   "id": "ev0209-67",
   "jp": "（これには駆けつけてきてくれた\\n　ピンチヒッターの人も目を丸くしてたっけ。）",
-  "en": "",
+  "en": "(Even the pinch hitter who came rushing over to help was wide-eyed at that.)",
   "box": "message"
  },
  {
   "id": "ev0209-68",
   "jp": "ふう～、やっとお役ご免か‥‥。疲れたあ‥‥。",
-  "en": "",
+  "en": "Phew, off duty at last... I'm beat...",
   "box": "message"
  },
  {
   "id": "ev0209-69",
   "jp": "‥‥{family}君、今日は助かったわ。\\nあ、あ、ありがとう‥‥。",
-  "en": "",
+  "en": "...{family}-kun, you were a big help today. Th-Th-Thank you...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-71",
   "jp": "べつにお礼なんていいよ。\\nちゃんとバイト代ももらえたんだしさ。",
-  "en": "",
+  "en": "You don't need to thank me. I got paid for it, after all.",
   "box": "message"
  },
  {
   "id": "ev0209-72",
   "jp": "バイト代か‥‥今日はいい経験になったわね。\\n労働がこんな気持ちのいいものだったなんて。",
-  "en": "",
+  "en": "Paid, hm...? Today was a good experience. I had no idea that labor could feel this satisfying.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-74",
   "jp": "なんだ、バイト初体験だったんだ。",
-  "en": "",
+  "en": "Oh, so this was your first part-time job.",
   "box": "message"
  },
  {
   "id": "ev0209-75",
   "jp": "そ、そんなことはどうでもいいでしょ！？",
-  "en": "",
+  "en": "Th-That doesn't matter, does it!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-77",
   "jp": "‥‥ぷっ‥‥くくく。",
-  "en": "",
+  "en": "...Pfft... Heh heh heh.",
   "box": "message"
  },
  {
   "id": "ev0209-78",
   "jp": "な、なによ？",
-  "en": "",
+  "en": "Wh-What?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-80",
   "jp": "ははは、天珀さんって面白いよね、\\n意外なとこピンポイントで。",
-  "en": "",
+  "en": "Ahaha, you're a funny person, you know that, Ameku-san? In the most unexpected, pinpoint ways.",
   "box": "message"
  },
  {
   "id": "ev0209-81",
   "jp": "わ、私は面白くなんかないわよ！\\nぶ、侮辱禁止ーっ！",
-  "en": "",
+  "en": "Th-There is nothing funny about me! I-Insults prohibited!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0209-83",
   "jp": "（一時はどうなるかと思ったけど、\\n　無事乗り切れて本当によかった。）",
-  "en": "",
+  "en": "(I wasn't sure how it'd go for a while there, but I'm really glad we made it through.)",
   "box": "message"
  },
  {
   "id": "ev0209-84",
   "jp": "（思わぬ収入も入って‥‥）",
-  "en": "",
+  "en": "(And I even got some unexpected income...)",
   "box": "message"
  },
  {
   "id": "ev0209-85",
   "jp": "（‥‥って、カード買い忘れてんじゃん、自分！）",
-  "en": "",
+  "en": "(...Wait, I forgot to buy any cards, you dummy!)",
   "box": "message"
  },
  {
   "id": "ev0209-87",
   "jp": "￥3000の入金があった",
-  "en": "",
+  "en": "Received 3000 yen",
   "box": "message"
  },
  {
   "id": "ev0209-187",
   "jp": "引き受ける",
-  "en": "",
+  "en": "Take the job",
   "box": "choice"
  },
  {
   "id": "ev0209-188",
   "jp": "断る",
-  "en": "",
+  "en": "Refuse",
   "box": "choice"
  }
 ]

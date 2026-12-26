@@ -2,199 +2,199 @@
  {
   "id": "ev0084-19",
   "jp": "（ふう‥‥西田先生、人使いが荒いよなあ‥‥。\\n　おかげでこんな時間だよ‥‥。）",
-  "en": "",
+  "en": "(Phew... Nishida-sensei sure works people hard... And now look how late it is...)",
   "box": "message"
  },
  {
   "id": "ev0084-22",
   "jp": "（さ、帰ろ帰ろ。\\n　‥‥って、おや‥‥？）",
-  "en": "",
+  "en": "(Okay, home, home. ...Huh? Is that...?)",
   "box": "message"
  },
  {
   "id": "ev0084-23",
   "jp": "やあ、柴さんも今帰り？",
-  "en": "",
+  "en": "Hey, Shiba-san. You heading home now, too?",
   "box": "message"
  },
  {
   "id": "ev0084-25",
   "jp": "あ‥‥ああ、そんなところだ。",
-  "en": "",
+  "en": "Ah... Yes, something like that.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0084-27",
   "jp": "あれ？　手、どうしたの？",
-  "en": "",
+  "en": "Huh? What happened to your hand?",
   "box": "message"
  },
  {
   "id": "ev0084-28",
   "jp": "これか‥‥。\\n実は、指南中、小手をまともにくらってな。",
-  "en": "",
+  "en": "This...? In truth, I took a strike square on the wrist while I was coaching.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0084-30",
   "jp": "なっ！？\\nもしかして、道場破りで剣豪が来たとか！？",
-  "en": "",
+  "en": "What!? Don't tell me some master swordsman showed up to challenge the dojo!?",
   "box": "message"
  },
  {
   "id": "ev0084-31",
   "jp": "いやいや、違う違う。\\nやられたのは、私と同じ２年の女子だ。",
-  "en": "",
+  "en": "No, no, nothing of the sort. The one who struck me was a girl in our own year.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0084-33",
   "jp": "柴さんらしくないじゃん、そんなケガするなんて。",
-  "en": "",
+  "en": "Getting hurt like that isn't like you, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0084-34",
   "jp": "まったくもって、その通りだ。\\n私もまだまだ未熟者だな。",
-  "en": "",
+  "en": "You are entirely right. I am still a novice with far to go.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0084-36",
   "jp": "柴さんがそんなヘマするわけないじゃん。\\n‥‥ホントのことを教えてよ。",
-  "en": "",
+  "en": "There's no way you'd slip up like that, Shiba-san. ...Come on, tell me the truth.",
   "box": "message"
  },
  {
   "id": "ev0084-37",
   "jp": "う、嘘などついてはいない！\\n‥‥私だって人間なんだ。こういう時もある‥‥。",
-  "en": "",
+  "en": "I-I am telling no lies! ...Even I am only human. There are times like this...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0084-39",
   "jp": "一応、手当はしてあるみたいだけど、\\nどんな具合なの？",
-  "en": "",
+  "en": "It looks like it's been treated, at least. How bad is it?",
   "box": "message"
  },
  {
   "id": "ev0084-40",
   "jp": "たいしたことはない。ただの打ち身だ。",
-  "en": "",
+  "en": "It is nothing serious. Merely a bruise.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0084-42",
   "jp": "‥‥だが、いい戒めになった。\\n明日から徹底的に心のたるみを矯正しないとな。",
-  "en": "",
+  "en": "...But it was a good lesson. From tomorrow, I must thoroughly correct this slackness of spirit.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0084-44",
   "jp": "明日からって‥‥\\nもう少しケガが治ってからにしたら？",
-  "en": "",
+  "en": "From tomorrow...? Why not wait until it's healed a bit more?",
   "box": "message"
  },
  {
   "id": "ev0084-45",
   "jp": "駄目だ！　最近の私のたるみっぷりは、\\n自分でも薄々気付いていたんだ‥‥。",
-  "en": "",
+  "en": "I cannot! I had begun to notice for myself just how slack I have been of late...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0084-47",
   "jp": "今、甘やかしてしまったら、\\nどんどん駄目な人間に堕ちて行くに違いない！",
-  "en": "",
+  "en": "If I go easy on myself now, I will surely sink lower and lower, until I am a hopeless wretch!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0084-49",
   "jp": "落ち着いてよ、柴さん。\\nそんなに自分を責めちゃいけないって。",
-  "en": "",
+  "en": "Calm down, Shiba-san. You shouldn't blame yourself so much.",
   "box": "message"
  },
  {
   "id": "ev0084-50",
   "jp": "なにを言う！？\\n半分は{family}君の責任もあるんだぞ！？",
-  "en": "",
+  "en": "What are you saying!? Half of the responsibility lies with you, {family}-kun!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0084-52",
   "jp": "は、半分！？　僕がなにかした！？",
-  "en": "",
+  "en": "H-Half!? Did I do something!?",
   "box": "message"
  },
  {
   "id": "ev0084-53",
   "jp": "いっ‥‥いやっ、なんでもないっ！\\nなにを言っているんだ、私は‥‥ははは‥‥。",
-  "en": "",
+  "en": "Wha... N-No, it is nothing! What in the world am I saying... Haha... ha...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0084-55",
   "jp": "えーと‥‥柴、さん？",
-  "en": "",
+  "en": "Umm... Shiba-san...?",
   "box": "message"
  },
  {
   "id": "ev0084-56",
   "jp": "あ、明日も早いゆえ、私は帰るから‥‥。\\nで、ではなっ‥‥！！",
-  "en": "",
+  "en": "I-I must rise early tomorrow, so I am going home... F-Farewell...!!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0084-58",
   "jp": "（‥‥どうしたんだろ？　変な柴さん。）",
-  "en": "",
+  "en": "(...What was that about? Shiba-san's acting weird.)",
   "box": "message"
  },
  {
   "id": "ev0084-59",
   "jp": "（もしかして、小手の他に面もくらったとか！？）",
-  "en": "",
+  "en": "(Wait, maybe she took one to the head as well as the wrist!?)",
   "box": "message"
  },
  {
   "id": "ev0084-60",
   "jp": "（‥‥って、さすがにそれはないか。）",
-  "en": "",
+  "en": "(...Nah, that can't be it.)",
   "box": "message"
  },
  {
   "id": "ev0084-62",
   "jp": "美波の{given}への興味が下がった",
-  "en": "",
+  "en": "Minami's interest in {given} dropped",
   "box": "message"
  },
  {
   "id": "ev0084-149",
   "jp": "道場破りが来たの？",
-  "en": "",
+  "en": "A dojo challenger came?",
   "box": "choice"
  },
  {
   "id": "ev0084-150",
   "jp": "柴さんらしくない",
-  "en": "",
+  "en": "Not like you, Shiba-san",
   "box": "choice"
  },
  {
   "id": "ev0084-151",
   "jp": "ホントのことを教えてよ",
-  "en": "",
+  "en": "Tell me the truth",
   "box": "choice"
  }
 ]

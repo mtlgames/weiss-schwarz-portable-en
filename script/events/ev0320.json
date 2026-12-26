@@ -2,13 +2,13 @@
  {
   "id": "ev0320-34",
   "jp": "僕はみんなを守りたかった。\\nアリアも、この学園の人たちも‥‥",
-  "en": "",
+  "en": "I wanted to protect everyone. Aria, and all the people at this academy...",
   "box": "message"
  },
  {
   "id": "ev0320-56",
   "jp": "気をしっかり持たぬか、{given}！\\nヘルト・ゼーレンが来るぞ！！",
-  "en": "",
+  "en": "Keep a firm hold on yourself, {given}! Held Seelen is coming!!",
   "box": "message",
   "speaker": "アリア"
  }

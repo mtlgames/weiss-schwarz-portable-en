@@ -2,117 +2,117 @@
  {
   "id": "ev0168-22",
   "jp": "やあ、柴さん。",
-  "en": "",
+  "en": "Hey, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0168-24",
   "jp": "あ、ああ‥‥。\\nな、な、なにか私に用事かな‥‥？",
-  "en": "",
+  "en": "A-Ah, yes... D-D-Do you have some business with me...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0168-26",
   "jp": "今日、ホワイトデーでしょ？\\nだから、はい、これ、チョコのお返し。",
-  "en": "",
+  "en": "It's White Day today, right? So here, this is to thank you for the chocolate.",
   "box": "message"
  },
  {
   "id": "ev0168-27",
   "jp": "ほ、ほわいとでーが何たるかは知らないが、\\nお返しというのであれば、受け取らなくてはな‥‥。",
-  "en": "",
+  "en": "I do not know what this W-White... Day may be, but if it is a gift in return, then I am bound to accept it...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0168-29",
   "jp": "まあ、イヤなら無理強いはできないけどね。",
-  "en": "",
+  "en": "Well, I can't force you to take it if you don't want it.",
   "box": "message"
  },
  {
   "id": "ev0168-30",
   "jp": "嫌ではない。",
-  "en": "",
+  "en": "It is not that I do not want it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0168-33",
   "jp": "あ‥‥いや、なんでもない‥‥。\\n‥‥ありがたく受け取らせてもらうよ。",
-  "en": "",
+  "en": "Ah... No, it is nothing... ...I will gratefully accept it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0168-36",
   "jp": "あ、ありがとう、{family}君‥‥。",
-  "en": "",
+  "en": "Th-Thank you, {family}-kun...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0168-38",
   "jp": "中身はとっても甘いクッキーだよ。",
-  "en": "",
+  "en": "They're cookies, really sweet ones.",
   "box": "message"
  },
  {
   "id": "ev0168-39",
   "jp": "中身は甘さ控えめのクッキーだから、安心して。",
-  "en": "",
+  "en": "They're cookies, but not too sweet, so don't worry.",
   "box": "message"
  },
  {
   "id": "ev0168-40",
   "jp": "気をつかわせて済まないな‥‥。",
-  "en": "",
+  "en": "I am sorry to have put you to such trouble...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0168-42",
   "jp": "べつにいいって。\\n僕は単に喜んでもらいたくて選んだだけだから。",
-  "en": "",
+  "en": "It was no trouble. I just picked something I thought would make you happy.",
   "box": "message"
  },
  {
   "id": "ev0168-43",
   "jp": "そうか‥‥。",
-  "en": "",
+  "en": "I see...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0168-45",
   "jp": "で、では、私はこれで‥‥。\\n‥‥またな、{family}君。",
-  "en": "",
+  "en": "W-Well then, I shall be going... ...See you again, {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0168-47",
   "jp": "（喜んでもらえたみたいで、よかったな。）",
-  "en": "",
+  "en": "(Looks like it made her happy. I'm glad.)",
   "box": "message"
  },
  {
   "id": "ev0168-48",
   "jp": "（‥‥さて、次のお返しに向かいますか！\\n　‥‥って、はっ！？）",
-  "en": "",
+  "en": "(...Okay, time to deliver the next one! ...Wait, hah!?)",
   "box": "message"
  },
  {
   "id": "ev0168-53",
   "jp": "（‥‥ピーンチ！）",
-  "en": "",
+  "en": "(...I'm in trouuuble!)",
   "box": "message"
  },
  {
   "id": "ev0168-54",
   "jp": "（‥‥とまあ、こんな感じで\\n　ホワイトデーは終わっていった‥‥。）",
-  "en": "",
+  "en": "(...And so, that's more or less how White Day came to an end...)",
   "box": "message"
  }
 ]

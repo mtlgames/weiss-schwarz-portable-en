@@ -2,83 +2,83 @@
  {
   "id": "ev0213-52",
   "jp": "こんなクソ暑い日にバレーしなくったっていいだろ？\\nそれより泳ごうぜ。",
-  "en": "",
+  "en": "We don't have to play volleyball on a scorching day like this, do we? Let's go swimming instead.",
   "box": "message"
  },
  {
   "id": "ev0213-53",
   "jp": "海は逃げないが、賞品は逃げるぜ？",
-  "en": "",
+  "en": "The sea's not going anywhere, but the prize sure is.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0213-56",
   "jp": "バレーしたあと、たっぷり泳ぎに付き合うからさ。\\nなっ？",
-  "en": "",
+  "en": "After volleyball, I'll swim with you as much as you want. Okay?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0213-58",
   "jp": "‥‥わかったよ。\\n（テキトーにこなすか‥‥。）",
-  "en": "",
+  "en": "...All right, fine. (I'll just coast through it...)",
   "box": "message"
  },
  {
   "id": "ev0213-59",
   "jp": "いや、僕はあんまりバレーは‥‥。",
-  "en": "",
+  "en": "Nah, I'm not really into volleyball...",
   "box": "message"
  },
  {
   "id": "ev0213-60",
   "jp": "大丈夫！　俺がついてる！",
-  "en": "",
+  "en": "Don't worry! You've got me!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0213-62",
   "jp": "ってことで、出場決定な。\\nエントリーしてくっから、ちょっと待ってろ。",
-  "en": "",
+  "en": "So that settles it, we're in. I'll go sign us up, so wait here a sec.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0213-64",
   "jp": "ええっ！？　あ、おい‥‥！",
-  "en": "",
+  "en": "Whaaat!? Ah, hey...!",
   "box": "message"
  },
  {
   "id": "ev0213-65",
   "jp": "（行っちまったよ‥‥。\\n　仕方ない、テキトーにこなすか‥‥。）",
-  "en": "",
+  "en": "(And there he goes... Oh well, I'll just coast through it...)",
   "box": "message"
  },
  {
   "id": "ev0213-76",
   "jp": "（あれよあれよと勝ち進み、\\n　気がつけば、いつの間にやら決勝戦‥‥。）",
-  "en": "",
+  "en": "(We won and won before we knew what was happening, and suddenly, there we were in the final match...)",
   "box": "message"
  },
  {
   "id": "ev0213-219",
   "jp": "それより泳ごうぜ",
-  "en": "",
+  "en": "Let's go swimming instead",
   "box": "choice"
  },
  {
   "id": "ev0213-220",
   "jp": "バレーはあまり‥‥",
-  "en": "",
+  "en": "Not really into volleyball...",
   "box": "choice"
  },
  {
   "id": "ev0213-221",
   "jp": "準備運動代わりに",
-  "en": "",
+  "en": "Just as a warm-up",
   "box": "choice"
  }
 ]

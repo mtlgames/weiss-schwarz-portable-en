@@ -2,115 +2,115 @@
  {
   "id": "ev0140-20",
   "jp": "や、やった！　勝ったぞ！\\nカップ戦‥‥優勝だーーーーっ！！",
-  "en": "",
+  "en": "I... I did it! I won! I'm the Cup Tournament... chaaampiooon!!",
   "box": "message"
  },
  {
   "id": "ev0140-23",
   "jp": "（‥‥でも、こんなに嬉しいなんて、\\n　思ってなかった‥‥あ、そうか‥‥。）",
-  "en": "",
+  "en": "(...I never thought I'd be this happy about it, though... Oh, I get it...)",
   "box": "message"
  },
  {
   "id": "ev0140-24",
   "jp": "（この勝利‥‥きっと素晴らしい相手との\\n　真剣勝負の賜物だからだ‥‥そう思う。）",
-  "en": "",
+  "en": "(This victory... I'm sure it came from a serious match against a wonderful opponent... That's what I believe.)",
   "box": "message"
  },
  {
   "id": "ev0140-25",
   "jp": "（神聖なヴァイスシュヴァルツを通じて\\n　僕と互いの魂をぶつけ合った相手、それは‥‥）",
-  "en": "",
+  "en": "(The one whose soul clashed with mine through the sacred game of Weiss Schwarz... was...)",
   "box": "message"
  },
  {
   "id": "ev0140-27",
   "jp": "いい試合だったぜ、{p2}。\\nお前の実力、マジ、ハンパねーや。",
-  "en": "",
+  "en": "That was a great match, {p2}. You're seriously insane, man.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0140-29",
   "jp": "いや、勝負は紙一重だったよ、{kishi}。\\nほんの少しだけ、僕に運が傾いただけだ。",
-  "en": "",
+  "en": "No, it was a razor-thin win, {kishi}. Luck just leaned my way a tiny bit.",
   "box": "message"
  },
  {
   "id": "ev0140-30",
   "jp": "運も実力のうちってヤツさ。",
-  "en": "",
+  "en": "Hey, luck's a skill, too.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0140-32",
   "jp": "だが、次に戦う時はこうはいかないぜ？\\n今日より格段に強くなった俺を見せてやるからな。",
-  "en": "",
+  "en": "Don't count on winning next time, though! Just wait till you see how much stronger I get!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0140-34",
   "jp": "ははっ、僕だって、\\nもっと成長した姿をお前に見せてやるよ。",
-  "en": "",
+  "en": "Haha, then I'll show you how much more I've grown, too.",
   "box": "message"
  },
  {
   "id": "ev0140-35",
   "jp": "お互い、もっと鍛え合っていこうぜ。",
-  "en": "",
+  "en": "Let's keep pushing each other to get better.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0140-37",
   "jp": "ああ、いいライバルとして‥‥。",
-  "en": "",
+  "en": "Yeah, as good rivals...",
   "box": "message"
  },
  {
   "id": "ev0140-38",
   "jp": "‥‥そして、『真友』としてな。",
-  "en": "",
+  "en": "...And as 'true friends'.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0140-40",
   "jp": "{p2}と出会えて、本当によかった。",
-  "en": "",
+  "en": "I'm really glad I met you, {p2}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0140-42",
   "jp": "（こうして、２年生最後の大イベント、\\n　カップ戦は終わった。）",
-  "en": "",
+  "en": "(And so the Cup Tournament, the last big event of my second year, came to an end.)",
   "box": "message"
  },
  {
   "id": "ev0140-43",
   "jp": "（最高の結果を出せた上に、{kishi}との友情も深めた\\n　今日のことは、一生忘れないだろう。）",
-  "en": "",
+  "en": "(I got the best result possible, and my friendship with {kishi} grew deeper. I'll never forget this day as long as I live.)",
   "box": "message"
  },
  {
   "id": "ev0140-44",
   "jp": "（しかし、僕の戦いはこれで終わりじゃない。）",
-  "en": "",
+  "en": "(But my battle doesn't end here.)",
   "box": "message"
  },
  {
   "id": "ev0140-45",
   "jp": "（これにあぐらをかくことなく、\\n　より一層、鍛えていかないとな。）",
-  "en": "",
+  "en": "(I can't rest on my laurels. I have to train even harder from now on.)",
   "box": "message"
  },
  {
   "id": "ev0140-46",
   "jp": "（{kishi}との、『真友』の誓いにかけて‥‥！）",
-  "en": "",
+  "en": "(I swear it on my vow with {kishi}, as 'true friends'...!)",
   "box": "message"
  }
 ]

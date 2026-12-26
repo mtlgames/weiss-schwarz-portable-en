@@ -2,471 +2,471 @@
  {
   "id": "ev0112-26",
   "jp": "（はあ‥‥襟沢先輩と学園で会えるのは今日までか。\\n　正直言って寂しいよな‥‥。）",
-  "en": "",
+  "en": "(Haah... So today's the last day I can see Erizawa-senpai at the academy. Honestly, I'm going to miss her...)",
   "box": "message"
  },
  {
   "id": "ev0112-27",
   "jp": "（それにも増して、送辞、答辞のあとに待ってる\\n　クイーン発表がユウウツだよな‥‥。）",
-  "en": "",
+  "en": "(And on top of that, after the farewell speech and the reply comes the Queen announcement. I'm dreading that...)",
   "box": "message"
  },
  {
   "id": "ev0112-28",
   "jp": "（もし、先輩の言う通りなら、今年のクイーンは\\n　間違いなく『真クイーン』に回されるはず‥‥。）",
-  "en": "",
+  "en": "(If senpai is right, this year's Queen is sure to be made the 'True Queen'...)",
   "box": "message"
  },
  {
   "id": "ev0112-29",
   "jp": "（めでたい席のはずなのに不安ばっかりだよ‥‥。）",
-  "en": "",
+  "en": "(This is supposed to be a happy occasion, but I'm nothing but worries...)",
   "box": "message"
  },
  {
   "id": "ev0112-46",
   "jp": "（『キング』！？\\n　今、あいつ‥‥『キング』って‥‥！？）",
-  "en": "",
+  "en": "('King'!? Did he just say... 'King'...!?)",
   "box": "message"
  },
  {
   "id": "ev0112-47",
   "jp": "（なんで、{kishi}の奴が\\n　その存在を知ってるんだよ‥‥？）",
-  "en": "",
+  "en": "(How does {kishi} know about that...?)",
   "box": "message"
  },
  {
   "id": "ev0112-99",
   "jp": "ぐっ‥‥！\\n（しまった！　襟沢先輩のことがバレたらマズい！）",
-  "en": "",
+  "en": "Ngh...! (Crap! It'll be bad if they find out about Erizawa-senpai!)",
   "box": "message"
  },
  {
   "id": "ev0112-105",
   "jp": "この岸麻雄の名が未来永劫、英雄として語られる。\\nフフフ‥‥素晴らしい‥‥。",
-  "en": "",
+  "en": "The name of Asao Kishi will be told as that of a hero for all eternity. Heh heh heh... Magnificent...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0112-110",
   "jp": "西田先生！　この学園は、クイーンとナイトを\\n育成するんじゃなかったのかよ！？",
-  "en": "",
+  "en": "Nishida-sensei! I thought this academy was supposed to train Queens and Knights!?",
   "box": "message"
  },
  {
   "id": "ev0112-116",
   "jp": "キングの器が現れりゃ『真クイーン』は用済み、\\n今年のクイーンは堂々と制御役に回せるってワケか。",
-  "en": "",
+  "en": "Once the King's vessel shows up, the 'True Queen' is no more use, so ya can openly make this year's Queen the controller, huh?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0112-118",
   "jp": "ふう～ん。\\nやっぱり、そこまで知ってたのね、襟沢さん。",
-  "en": "",
+  "en": "Hmmm. So you did know that much, just as I thought, Erizawa-san.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0112-121",
   "jp": "やっぱりだと？",
-  "en": "",
+  "en": "Just as you thought?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-123",
   "jp": "あなたの異能、『絶対記憶』の件は、学園が開発した\\n強力な自白剤を使って、お父様から伺っているのよ。",
-  "en": "",
+  "en": "We heard all about your Gift, 'Absolute Memory', from your father, with help from a powerful truth serum the academy developed.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0112-127",
   "jp": "なあに、その驚き様は？\\nまさか、学園が知らないとでも思ってたの？",
-  "en": "",
+  "en": "Why, what's with that shocked look? You didn't really think the academy had no idea, did youuu?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0112-129",
   "jp": "でなければ、あなたなんかを\\nここに置き続けるわけがないでしょう？",
-  "en": "",
+  "en": "Why else would we keep somebody like you around here, hon?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0112-131",
   "jp": "それとも、自分が父親が記憶を取り戻した時のための\\n人質とでも思っちゃったのかしらねェ？",
-  "en": "",
+  "en": "Or did you maybe think you were a hostage, for when your father got his memory baaack?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0112-133",
   "jp": "くっ‥‥！",
-  "en": "",
+  "en": "Kh...!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-135",
   "jp": "あらあら、図星ィ？　うふふ‥‥。\\nなんだかんだ言っても、お子ちゃまなのよねェ。",
-  "en": "",
+  "en": "Oh my, bull's-eyyye? Ufufu... You talk big, but you're still just a little kiddie, aren't you?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0112-137",
   "jp": "そんなに調子こいて笑ってっと、\\nカラスの足跡が消えなくなっぜ、オバサン。",
-  "en": "",
+  "en": "Keep on laughin' it up like that and those crow's feet are gonna stick, old lady.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-139",
   "jp": "オバ‥‥！？",
-  "en": "",
+  "en": "Old la...!?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0112-141",
   "jp": "ちょおっと！\\n私はまだアラサーにもなってないわよ！",
-  "en": "",
+  "en": "Now hold on just a minuuute! I'm not even pushing 30 yet!",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0112-143",
   "jp": "２５過ぎると人生早いって言うぜ？",
-  "en": "",
+  "en": "They say life goes by quick once you're past 25, y'know?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-145",
   "jp": "このガキ風情が‥‥。",
-  "en": "",
+  "en": "Why, you little brat...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0112-147",
   "jp": "コホン！　あの、西田先生‥‥。",
-  "en": "",
+  "en": "Ahem! Um, Nishida-sensei...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0112-149",
   "jp": "あ‥‥私としたことが‥‥。",
-  "en": "",
+  "en": "Ah... How very unlike me...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0112-151",
   "jp": "３月のカップ戦、このあたしが\\n{p1}の補佐としてついてやるぜ！",
-  "en": "",
+  "en": "For the Cup Tournament in March, I'm gonna be the one backin' up {p1}!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-153",
   "jp": "ふうーん。\\n卒業生である、あなたがクイーン候補にィ？",
-  "en": "",
+  "en": "Hmmm. You, a graduate, as a Queen candidate, huuuh?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0112-155",
   "jp": "っ‥‥！",
-  "en": "",
+  "en": "Tch...!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-157",
   "jp": "キングの座を争う戦いに前例なんかないハズ！\\nなら、今、ルールを作っても問題はないだろ！？",
-  "en": "",
+  "en": "There can't be any precedent for a battle over the King's throne! So there's no problem if we make the rules right now, is there!?",
   "box": "message"
  },
  {
   "id": "ev0112-158",
   "jp": "キング候補のひとりとして提言する！",
-  "en": "",
+  "en": "As one of the King candidates, I hereby propose it!",
   "box": "message"
  },
  {
   "id": "ev0112-159",
   "jp": "この戦いに於いては、かつて学園に在籍した、\\nすべてのクイーン候補にパートナーの権利があると！",
-  "en": "",
+  "en": "In this battle, every Queen candidate who was ever enrolled at the academy has the right to be a partner!",
   "box": "message"
  },
  {
   "id": "ev0112-160",
   "jp": "へへっ、言ってくれんじゃねーか、{p1}！",
-  "en": "",
+  "en": "Heheh, now you're talkin', {p1}!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-162",
   "jp": "フフ‥‥まあ、いいでしょう。",
-  "en": "",
+  "en": "Fufu... Oh, all riiight.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0112-164",
   "jp": "じゃあ、３月のカップ戦、楽しみにしているわよ、\\nおふたりさん。",
-  "en": "",
+  "en": "Well then, I'm looking forward to the Cup Tournament in March, you two.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0112-166",
   "jp": "岸君、行くわよ。",
-  "en": "",
+  "en": "Kishi-kun, let's go.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0112-168",
   "jp": "はい、先生。",
-  "en": "",
+  "en": "Yes, sensei.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0112-170",
   "jp": "（結局、この日の卒業式は\\n　メチャクチャになってしまった。）",
-  "en": "",
+  "en": "(In the end, that day's graduation ceremony was a complete mess.)",
   "box": "message"
  },
  {
   "id": "ev0112-171",
   "jp": "（そのため、カップ戦後に改めて、\\n　卒業の儀が行われることとなる。）",
-  "en": "",
+  "en": "(Because of that, it's going to be held all over again after the Cup Tournament.)",
   "box": "message"
  },
  {
   "id": "ev0112-172",
   "jp": "（それまでの間、現３年生は仮卒業という扱いとなり\\n　学園に留まってなくてはならないらしい。）",
-  "en": "",
+  "en": "(Until then, the current third-years count as provisional graduates, and apparently they have to stay at the academy.)",
   "box": "message"
  },
  {
   "id": "ev0112-173",
   "jp": "よく決断してくれたな、{p1}。",
-  "en": "",
+  "en": "I'm glad ya made up your mind, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-175",
   "jp": "僕にできることをやったまでですよ。",
-  "en": "",
+  "en": "I just did what I could do.",
   "box": "message"
  },
  {
   "id": "ev0112-176",
   "jp": "ああ、上出来だ。",
-  "en": "",
+  "en": "Yeah, and ya did great.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-178",
   "jp": "ははは‥‥でも、今でも震えが止まらないですよ。\\n覚悟を決めてたつもりなのに‥‥。",
-  "en": "",
+  "en": "Ahaha... But even now, I can't stop shaking. I thought I was ready for this...",
   "box": "message"
  },
  {
   "id": "ev0112-179",
   "jp": "そりゃ、あたしもおんなじさ。",
-  "en": "",
+  "en": "Well, that makes two of us.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-181",
   "jp": "えっ、先輩も‥‥！？",
-  "en": "",
+  "en": "Huh? You too, senpai...!?",
   "box": "message"
  },
  {
   "id": "ev0112-182",
   "jp": "あンだよ、悪りーかよ？",
-  "en": "",
+  "en": "What, ya got a problem with that?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-184",
   "jp": "ああ、いえ、べつに‥‥。",
-  "en": "",
+  "en": "Oh, no, not really...",
   "box": "message"
  },
  {
   "id": "ev0112-185",
   "jp": "初めてステージに立った時も、初めて音楽事務所に\\n持ち込みに行った時も怖くて仕方がなかった‥‥。",
-  "en": "",
+  "en": "The first time I stood on a stage, the first time I took my stuff to a music agency, I was scared outta my mind...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-187",
   "jp": "でも、それらに比べると、\\nどうってコトはねーんだけどな、意外と。",
-  "en": "",
+  "en": "But next to those, this ain't such a big deal. Surprisin'ly enough.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-189",
   "jp": "えっ？　‥‥ヴァイスに勝ったあと、\\nヘルト・ゼーレンと対峙すんのにですか！？",
-  "en": "",
+  "en": "What? ...Even though we'll be facing Held Seelen after we win at Weiss!?",
   "box": "message"
  },
  {
   "id": "ev0112-190",
   "jp": "こないだ{p1}にいろんなコト、\\n打ち明けた時に、開き直ったってのもあるけど‥‥。",
-  "en": "",
+  "en": "Part of it's that I stopped givin' a damn when I spilled all that stuff to ya the other day, {p1}, but...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-192",
   "jp": "たぶん‥‥\\nひとりじゃないって思ったからじゃねーかな。",
-  "en": "",
+  "en": "I think maybe... it's 'cause I felt like I'm not alone.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-194",
   "jp": "襟沢先輩‥‥。\\nそ、それって、もしかして‥‥こ、告白とか？",
-  "en": "",
+  "en": "Erizawa-senpai... I-Is that, by any chance... a c-confession?",
   "box": "message"
  },
  {
   "id": "ev0112-197",
   "jp": "ち、ちげーよ、バカ！\\nか、か、勝手に勘違いすんじゃねーよ！",
-  "en": "",
+  "en": "N-No it ain't, dummy! D-D-Don't go gettin' the wrong idea!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-199",
   "jp": "す、すいません‥‥。\\nそうですよね。ンなわけ、ないですよね。はは‥‥。",
-  "en": "",
+  "en": "S-Sorry... Yeah, of course. There's no way it would be. Haha...",
   "box": "message"
  },
  {
   "id": "ev0112-201",
   "jp": "とにかくだ！\\nあたしたちなら必ず勝てる！　そんな気がすんだよ。",
-  "en": "",
+  "en": "Anyway! You and me, we'll win for sure! I just got that feelin'.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-204",
   "jp": "あ、あのぅ‥‥。",
-  "en": "",
+  "en": "E-Excuse me...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0112-205",
   "jp": "はい？　‥‥って、あなたたちは‥‥！？\\n（先輩に２度も瞬殺された、ゴミ～な人たち！？）",
-  "en": "",
+  "en": "Yes? ...Wait, you guys are...!? (Those gaaarbage guys senpai has flattened in seconds, twice now!?)",
   "box": "message"
  },
  {
   "id": "ev0112-206",
   "jp": "あン？　なにしに来たんだよ？",
-  "en": "",
+  "en": "Hah? What're you doin' here?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-209",
   "jp": "い、いっやあ、今日が卒業式ってんで、\\nちょっくらお礼参りに来たんですがね‥‥。",
-  "en": "",
+  "en": "W-Weeell, since today's the graduation ceremony, we came by for a little payback, y'see...",
   "box": "message",
   "speaker": "不良Ｂ"
  },
  {
   "id": "ev0112-211",
   "jp": "なんか‥‥とてもそんな雰囲気じゃなくて‥‥。",
-  "en": "",
+  "en": "But it... really didn't seem like the mood for it...",
   "box": "message",
   "speaker": "不良Ｃ"
  },
  {
   "id": "ev0112-213",
   "jp": "それに、今まで４人とも腰を抜かしてて、\\n話し掛けられなかった次第で‥‥。",
-  "en": "",
+  "en": "Plus, all four of us were so scared our legs gave out, so we couldn't talk to you until now...",
   "box": "message",
   "speaker": "不良Ｄ"
  },
  {
   "id": "ev0112-214",
   "jp": "腰って‥‥。\\n（どんだけヘタレなんだよ。）",
-  "en": "",
+  "en": "Your legs gave out... (Just how pathetic can you get?)",
   "box": "message"
  },
  {
   "id": "ev0112-216",
   "jp": "ヘルトなんとかっつー化け物と戦う程のあんた方には\\nとても太刀打ちできねーと、やっと悟りました。",
-  "en": "",
+  "en": "We finally get it now. We're no match for folks who're gonna fight that Held-whatever monster.",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0112-217",
   "jp": "影ながら応援してるっス、姐さん。",
-  "en": "",
+  "en": "We'll be rootin' for you from the shadows, big sis.",
   "box": "message",
   "speaker": "不良Ｂ"
  },
  {
   "id": "ev0112-218",
   "jp": "あ、姐‥‥？",
-  "en": "",
+  "en": "B-Big sis...?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0112-221",
   "jp": "そ、それじゃ、ボクたち、失礼しまーす！！！！",
-  "en": "",
+  "en": "W-Well then, we'll be on our waaay!!!!",
   "box": "message",
   "speaker": "不良たち"
  },
  {
   "id": "ev0112-223",
   "jp": "（こうして、僕は襟沢先輩とペアを組んで、\\n　キング決定戦に出ることになった。）",
-  "en": "",
+  "en": "(And so, I teamed up with Erizawa-senpai to enter the battle that will decide the King.)",
   "box": "message"
  },
  {
   "id": "ev0112-224",
   "jp": "（どれだけ{kishi}が手強かろうが、\\n　どれだけヘルト・ゼーレンが強力だろうが‥‥）",
-  "en": "",
+  "en": "(No matter how tough {kishi} is, no matter how powerful Held Seelen is...)",
   "box": "message"
  },
  {
   "id": "ev0112-225",
   "jp": "（この戦いは絶対に負けられない。）",
-  "en": "",
+  "en": "(This is one battle we absolutely can't lose.)",
   "box": "message"
  },
  {
   "id": "ev0112-226",
   "jp": "（僕たちがやり遂げない限り、\\n　世界の戦禍は回避できないのだから！）",
-  "en": "",
+  "en": "(Because unless we see this through, there's no saving the world from the ravages of war!)",
   "box": "message"
  }
 ]

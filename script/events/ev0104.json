@@ -2,239 +2,239 @@
  {
   "id": "ev0104-20",
   "jp": "（まったく、天珀さん、人使いが荒いよな。\\n　職員室まで、こんな重い物を運ばせるなんて。）",
-  "en": "",
+  "en": "(Man, Ameku-san sure is a slave driver. Making me haul something this heavy all the way to the faculty room.)",
   "box": "message"
  },
  {
   "id": "ev0104-24",
   "jp": "失礼しました‥‥。",
-  "en": "",
+  "en": "'Scuse me...",
   "box": "message",
   "speaker": "英の声"
  },
  {
   "id": "ev0104-26",
   "jp": "（あれ？　今の声は‥‥。）",
-  "en": "",
+  "en": "(Huh? That voice just now...)",
   "box": "message"
  },
  {
   "id": "ev0104-27",
   "jp": "襟沢先輩？",
-  "en": "",
+  "en": "Erizawa-senpai?",
   "box": "message"
  },
  {
   "id": "ev0104-29",
   "jp": "あン？　ああ、なんだ、{p1}か。",
-  "en": "",
+  "en": "Hah? Oh, it's just you, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0104-31",
   "jp": "どうしたんですか？　かなり凹んでるようですけど。",
-  "en": "",
+  "en": "What's wrong? You look pretty down.",
   "box": "message"
  },
  {
   "id": "ev0104-32",
   "jp": "そりゃあ、凹みもするさ。\\nあたしの年越しライブ、ネットに上げられちまって。",
-  "en": "",
+  "en": "'Course I'm down. Somebody went and put my New Year's Eve gig up on the net.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0104-34",
   "jp": "えっ？　‥‥まさか、音楽活動のこと、学園に？",
-  "en": "",
+  "en": "What? ...Don't tell me the academy found out about your music?",
   "box": "message"
  },
  {
   "id": "ev0104-35",
   "jp": "そのまさかなんだよ。",
-  "en": "",
+  "en": "That's exactly what I'm tellin' ya.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0104-37",
   "jp": "撮影禁止の注意書きを無視した挙げ句、\\n動画サイトにアップするなんて犯罪だろ！　ったく！",
-  "en": "",
+  "en": "Ignorin' the \"no filming\" signs and then uploadin' it to a video site? That's a crime, ain't it!? Damn it!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0104-39",
   "jp": "おかげであたしは、今日から３日間、自室で謹慎。\\n当然、学園の外へも出られねー籠の鳥ってヤツさ。",
-  "en": "",
+  "en": "Thanks to that, I'm confined to my room for three days, startin' today. Can't leave the academy either, of course. I'm a bird in a cage.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0104-41",
   "jp": "でも、３日間程度で済んだんですから、\\nよかったじゃないですか。",
-  "en": "",
+  "en": "But you got off with only three days, so that's good, isn't it?",
   "box": "message"
  },
  {
   "id": "ev0104-42",
   "jp": "まっ、そう考えりゃ、儲けモンと言えなかねーか。",
-  "en": "",
+  "en": "Well, if ya look at it like that, guess ya could say I came out ahead.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0104-44",
   "jp": "済んだことをあれこれ考えても仕方ないですし、\\n前向きに捉えましょうよ。",
-  "en": "",
+  "en": "There's no use worrying over what's already done, so let's look on the bright side.",
   "box": "message"
  },
  {
   "id": "ev0104-45",
   "jp": "だな。",
-  "en": "",
+  "en": "Yeah.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0104-47",
   "jp": "サンキュー。\\n{p1}のおかげで、少しだけ気が晴れたぜ。",
-  "en": "",
+  "en": "Thanks. You cheered me up a little, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0104-50",
   "jp": "３日間の辛抱ですよ。\\nミソギだと思って耐えてください。",
-  "en": "",
+  "en": "You only have to hold out for three days. Think of it as a purification ritual and bear with it.",
   "box": "message"
  },
  {
   "id": "ev0104-51",
   "jp": "ちぇーっ。他人事だと思って。",
-  "en": "",
+  "en": "Tch. Easy for you to say.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0104-53",
   "jp": "あ‥‥すいません。",
-  "en": "",
+  "en": "Ah... Sorry.",
   "box": "message"
  },
  {
   "id": "ev0104-54",
   "jp": "‥‥まあ、いいさ。この期間に新曲でも作るから。",
-  "en": "",
+  "en": "...Eh, whatever. I'll use the time to write a new song or somethin'.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0104-56",
   "jp": "（襟沢先輩って、\\n　転んでもタダでは起きないタイプだな。）",
-  "en": "",
+  "en": "(Erizawa-senpai's the type who never falls down without picking something up while she's there.)",
   "box": "message"
  },
  {
   "id": "ev0104-57",
   "jp": "籠の鳥ねえ‥‥ぷぷっ。",
-  "en": "",
+  "en": "A bird in a cage, huh... Pfft.",
   "box": "message"
  },
  {
   "id": "ev0104-58",
   "jp": "あ゛？　今、似合わねーって思ったろ？",
-  "en": "",
+  "en": "Hahh? You just thought it doesn't suit me, didn't ya?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0104-60",
   "jp": "い、いえ、そんなことは‥‥。",
-  "en": "",
+  "en": "N-No, nothing like that...",
   "box": "message"
  },
  {
   "id": "ev0104-61",
   "jp": "怒らないから、正直に言ってみ？",
-  "en": "",
+  "en": "I won't get mad, so be honest. C'mon.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0104-63",
   "jp": "あ‥‥ちょっとだけ‥‥。",
-  "en": "",
+  "en": "Ah... Maybe just a little...",
   "box": "message"
  },
  {
   "id": "ev0104-66",
   "jp": "フンヌッ！",
-  "en": "",
+  "en": "Hnngh!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0104-68",
   "jp": "いてててて‥‥先輩、怒らないって言ったのに‥‥。\\n頭突き、マジ痛いんスけど‥‥。",
-  "en": "",
+  "en": "Ow, ow, ow... Senpai, you said you wouldn't get mad... That headbutt seriously hurts, you know...",
   "box": "message"
  },
  {
   "id": "ev0104-69",
   "jp": "お前も痛いだろうが、あたしも痛いんだ。\\nだから、おあいこな。",
-  "en": "",
+  "en": "Sure it hurts you, but it hurts me too. So we're even.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0104-71",
   "jp": "‥‥‥‥。\\n（なんだよ、その肉体言語的な理論武装は‥‥。）",
-  "en": "",
+  "en": ".... (What kind of logic is that? She's arguing with her body...)",
   "box": "message"
  },
  {
   "id": "ev0104-72",
   "jp": "んじゃ、あたしは部屋に戻るから。",
-  "en": "",
+  "en": "Well, I'm headin' back to my room.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0104-75",
   "jp": "（自室で謹慎か‥‥。\\n　３日間は襟沢先輩と会えないんだな‥‥。）",
-  "en": "",
+  "en": "(Confined to her room, huh... So I won't get to see Erizawa-senpai for three days...)",
   "box": "message"
  },
  {
   "id": "ev0104-77",
   "jp": "（おっと、やっべ‥‥。\\n　うっかりお遣いを忘れるとこだった‥‥。）",
-  "en": "",
+  "en": "(Whoops, crap... I almost forgot I was in the middle of an errand...)",
   "box": "message"
  },
  {
   "id": "ev0104-79",
   "jp": "英の{given}への興味が上がった",
-  "en": "",
+  "en": "Ei's interest in {given} rose",
   "box": "message"
  },
  {
   "id": "ev0104-171",
   "jp": "３日間で済んでよかった",
-  "en": "",
+  "en": "Good thing it's only three days",
   "box": "choice"
  },
  {
   "id": "ev0104-172",
   "jp": "３日間の辛抱ですよ",
-  "en": "",
+  "en": "Just hold out for three days",
   "box": "choice"
  },
  {
   "id": "ev0104-173",
   "jp": "籠の鳥ねえ‥‥",
-  "en": "",
+  "en": "A bird in a cage, huh...",
   "box": "choice"
  }
 ]

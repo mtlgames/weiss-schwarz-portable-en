@@ -2,383 +2,383 @@
  {
   "id": "ev0015-21",
   "jp": "呉尾先輩だよ‥‥。",
-  "en": "",
+  "en": "It's for Kureo-senpai...",
   "box": "message"
  },
  {
   "id": "ev0015-25",
   "jp": "マジかよ‥‥。お前が自らを地雷原に送り込む\\n自虐キャラだとは知らなかったぜ。",
-  "en": "",
+  "en": "Seriously...? Man, I never knew you were the kind of masochist who marches himself into a minefield.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0015-27",
   "jp": "どーゆー意味だよ？\\n事と次第によっちゃ、いくらお前でも‥‥。",
-  "en": "",
+  "en": "What's that supposed to mean? Depending on your answer, even if it's you, I'll...",
   "box": "message"
  },
  {
   "id": "ev0015-28",
   "jp": "そっか‥‥。お前は知らないのか、先輩の噂。",
-  "en": "",
+  "en": "Oh, right... You don't know the rumors about her, do you?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0015-30",
   "jp": "噂なんて、それ以上のモンじゃないだろ？",
-  "en": "",
+  "en": "Rumors are just rumors, aren't they?",
   "box": "message"
  },
  {
   "id": "ev0015-31",
   "jp": "そりゃまあ、そうかもな‥‥。\\nすまん、惚れた相手のこと、悪く言っちまって。",
-  "en": "",
+  "en": "Well, yeah, maybe so... Sorry, man. I shouldn't have bad-mouthed the girl you've fallen for.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0015-33",
   "jp": "そ、そんなんじゃないって！",
-  "en": "",
+  "en": "I-It's not like that!",
   "box": "message"
  },
  {
   "id": "ev0015-34",
   "jp": "ほれほれ、照れてないで、とっとと土産選べっての。\\n集合の時間まで３０分もないんだぜ？",
-  "en": "",
+  "en": "C'mon, quit blushing and pick a souvenir already. We've got less than 30 minutes before we have to meet up, you know?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0015-36",
   "jp": "お、おう、そうだったな。\\n（さて、なにを買ってってあげようかな？）",
-  "en": "",
+  "en": "Y-Yeah, you're right. (Now, what should I get her?)",
   "box": "message"
  },
  {
   "id": "ev0015-37",
   "jp": "よし、沖縄限定のポテチにしよう。",
-  "en": "",
+  "en": "All right, I'll go with the Okinawa-only potato chips.",
   "box": "message"
  },
  {
   "id": "ev0015-38",
   "jp": "沖縄土産に間違いはないが‥‥。\\nそれにノンアルコール泡盛風味って怪しすぎじゃね？",
-  "en": "",
+  "en": "Well, it's an Okinawa souvenir, no doubt about that... But isn't \"non-alcoholic awamori flavor\" way too fishy?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0015-40",
   "jp": "そっか‥‥。\\nじゃあ、こっちの海ぶどう風味にしとこっと。",
-  "en": "",
+  "en": "You think so...? Then I'll make it the sea grape flavor over here.",
   "box": "message"
  },
  {
   "id": "ev0015-41",
   "jp": "‥‥ポテチからは離れんのな。",
-  "en": "",
+  "en": "...So you're not budging from potato chips, huh.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0015-43",
   "jp": "‥‥でもまあ、とりあえず決まってなによりだ。",
-  "en": "",
+  "en": "...Well, anyway, glad you've made up your mind.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0015-45",
   "jp": "じゃあ、パパッと会計済ましてくるから。",
-  "en": "",
+  "en": "Okay, I'll go and pay for it real quick.",
   "box": "message"
  },
  {
   "id": "ev0015-46",
   "jp": "ああ、行ってこい。待っててやるから。",
-  "en": "",
+  "en": "Yeah, go on. I'll wait for you.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0015-48",
   "jp": "（こうして自由行動の１日も終わり、修学旅行も\\n　残すところ明日の朝発つ飛行機に乗るのみ。）",
-  "en": "",
+  "en": "(And so our free day came to an end. All that's left of the school trip is to catch our flight tomorrow morning.)",
   "box": "message"
  },
  {
   "id": "ev0015-49",
   "jp": "（それにしても、\\n　思い出深いものになって本当によかった。）",
-  "en": "",
+  "en": "(Still, I'm really glad it turned into a trip to remember.)",
   "box": "message"
  },
  {
   "id": "ev0015-50",
   "jp": "（これも{kishi}のおかげだな‥‥。）",
-  "en": "",
+  "en": "(And I have {kishi} to thank for that...)",
   "box": "message"
  },
  {
   "id": "ev0015-51",
   "jp": "（そして、帰ってきた僕は‥‥。）",
-  "en": "",
+  "en": "(And so, once I was back...)",
   "box": "message"
  },
  {
   "id": "ev0015-53",
   "jp": "えっ‥‥私にお土産ですか？",
-  "en": "",
+  "en": "Oh...? You brought me a souvenir?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0015-55",
   "jp": "はい。開けてみてくださいよ。",
-  "en": "",
+  "en": "Yes. Go on, open it.",
   "box": "message"
  },
  {
   "id": "ev0015-56",
   "jp": "まあ‥‥沖縄限定のポテチ。\\n味は、海ぶどう風味ですか？",
-  "en": "",
+  "en": "Oh my... Potato chips sold only in Okinawa. And the flavor is... sea grape?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0015-58",
   "jp": "珍しかったから買ってきたんですけど‥‥。\\nポテチって、あまり好きじゃなかったですか？",
-  "en": "",
+  "en": "I bought them because they seemed unusual, but... do you not like potato chips very much?",
   "box": "message"
  },
  {
   "id": "ev0015-59",
   "jp": "いえ、そんなことは‥‥。ただ、袋が大きいから、\\n１度開封したらしけてしまいそうで‥‥。",
-  "en": "",
+  "en": "No, it isn't that... It's just that the bag is so big, I'm afraid they would go stale once I opened it...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0015-61",
   "jp": "ああ、そうだ。一緒に食べませんか？\\nお茶は私が用意しますから。",
-  "en": "",
+  "en": "Oh, I know. Would you like to eat them together? I shall make us some tea.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0015-63",
   "jp": "あっ、いいですね、それ！",
-  "en": "",
+  "en": "Oh, that sounds great!",
   "box": "message"
  },
  {
   "id": "ev0015-64",
   "jp": "（こうして、僕は呉尾先輩とお茶した。）",
-  "en": "",
+  "en": "(And so I had tea with Kureo-senpai.)",
   "box": "message"
  },
  {
   "id": "ev0015-65",
   "jp": "（そしてその夜‥‥。）",
-  "en": "",
+  "en": "(Then, that night...)",
   "box": "message"
  },
  {
   "id": "ev0015-66",
   "jp": "うげっ、なんじゃこりゃあ！？\\n（全身、じんましんじゃねーか‥‥。）",
-  "en": "",
+  "en": "Urgh, what the heck is this!? (I'm covered in hives from head to toe...)",
   "box": "message"
  },
  {
   "id": "ev0015-67",
   "jp": "（ううう‥‥ポテチに入ってた成分のなにかが、\\n　体質に合わなかったんだ、きっと‥‥。）",
-  "en": "",
+  "en": "(Uuugh... Something in those potato chips must not have agreed with me...)",
   "box": "message"
  },
  {
   "id": "ev0015-68",
   "jp": "（‥‥呉尾先輩は大丈夫かな？）",
-  "en": "",
+  "en": "(...I wonder if Kureo-senpai's all right.)",
   "box": "message"
  },
  {
   "id": "ev0015-69",
   "jp": "（後日、確認したところ、\\n　呉尾先輩は大丈夫だったそうだ。）",
-  "en": "",
+  "en": "(I checked with her later, and it turned out Kureo-senpai had been just fine.)",
   "box": "message"
  },
  {
   "id": "ev0015-70",
   "jp": "よし、このハブのパペットにしよう。\\n先輩、動物大好きだし。",
-  "en": "",
+  "en": "All right, I'll go with this habu snake puppet. She loves animals, after all.",
   "box": "message"
  },
  {
   "id": "ev0015-71",
   "jp": "狙いはいいと思うが‥‥\\nあまりかわいくないと思うのは俺だけか？",
-  "en": "",
+  "en": "You've got the right idea, but... am I the only one who thinks it's not all that cute?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0015-73",
   "jp": "‥‥この際、かわいさには目をつぶろう。",
-  "en": "",
+  "en": "...Let's just turn a blind eye to the cuteness part.",
   "box": "message"
  },
  {
   "id": "ev0015-74",
   "jp": "いいのか、つぶって？",
-  "en": "",
+  "en": "You sure you should be turning a blind eye to that?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0015-76",
   "jp": "まあ‥‥ハブのパペットですか！\\nうふふ、かわいいですね。ありがとうございます。",
-  "en": "",
+  "en": "Oh my... A habu snake puppet! Ufufu, how cute it is. Thank you very much.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0015-80",
   "jp": "大丈夫よ、アレクサンドロス。\\nこれは本物のハブじゃないのですよ。",
-  "en": "",
+  "en": "It's all right, Alexandros. This is not a real habu.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0015-82",
   "jp": "（ははっ、ビビってやんの、こいつ。\\n　あっ、いいこと思いついた。）",
-  "en": "",
+  "en": "(Haha, look at him, he's scared stiff! Oh, I just had a great idea.)",
   "box": "message"
  },
  {
   "id": "ev0015-83",
   "jp": "呉尾先輩、少しそれを借りていいですか？",
-  "en": "",
+  "en": "Kureo-senpai, could I borrow that for a second?",
   "box": "message"
  },
  {
   "id": "ev0015-86",
   "jp": "（へへっ、かつてのカツサンドの恨みだ。\\n　もっとビビらせてやる。）",
-  "en": "",
+  "en": "(Heheh, this is payback for that cutlet sandwich. I'll give him an even bigger scare.)",
   "box": "message"
  },
  {
   "id": "ev0015-87",
   "jp": "シャーッ！　オレ様はハブだぞー！　シャーッ！",
-  "en": "",
+  "en": "Hisss! Fear me, for I am the mighty habu! Hisss!",
   "box": "message"
  },
  {
   "id": "ev0015-88",
   "jp": "ああっ、だめですよ、{family}君！\\nそれ以上、アレクサンドロスを挑発したら！",
-  "en": "",
+  "en": "Aah, you mustn't, {family}-kun! If you provoke Alexandros any further, he'll...!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0015-90",
   "jp": "ははは、大丈夫ですって！",
-  "en": "",
+  "en": "Hahaha, it'll be fine!",
   "box": "message"
  },
  {
   "id": "ev0015-91",
   "jp": "クゥゥゥゥ‥‥。",
-  "en": "",
+  "en": "Grrrrr...",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0015-92",
   "jp": "ガブッ！",
-  "en": "",
+  "en": "CHOMP!",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0015-93",
   "jp": "ギャーーーーーッ！！",
-  "en": "",
+  "en": "GYAAAAAAH!!",
   "box": "message"
  },
  {
   "id": "ev0015-94",
   "jp": "（アレクサンドロスの牙は思った以上に鋭く、\\n　パペットを貫き、僕は保健室行きとなった。）",
-  "en": "",
+  "en": "(Alexandros's fangs were sharper than I'd ever imagined. They went right through the puppet, and I went off to the infirmary.)",
   "box": "message"
  },
  {
   "id": "ev0015-95",
   "jp": "（ううう‥‥調子に乗りすぎちまった‥‥。）",
-  "en": "",
+  "en": "(Uuugh... I got way too carried away...)",
   "box": "message"
  },
  {
   "id": "ev0015-96",
   "jp": "よし、この紅いもビスケットっていう菓子にしよう。",
-  "en": "",
+  "en": "All right, I'll go with these sweets here, the purple sweet potato biscuits.",
   "box": "message"
  },
  {
   "id": "ev0015-97",
   "jp": "おっ、お前にしては、\\nまともっぽいチョイスだな。",
-  "en": "",
+  "en": "Whoa, that's a pretty sane choice, coming from you.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0015-99",
   "jp": "お前にしてはって、どーゆー意味だよ？",
-  "en": "",
+  "en": "What do you mean, \"coming from you\"?",
   "box": "message"
  },
  {
   "id": "ev0015-100",
   "jp": "小さいことを気にするなって。",
-  "en": "",
+  "en": "Don't sweat the small stuff, man.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0015-102",
   "jp": "まあ‥‥紅いものビスケットですか。\\nうふふ、美味しそうですね。ありがとうございます。",
-  "en": "",
+  "en": "Oh my... Purple sweet potato biscuits. Ufufu, they look delicious. Thank you very much.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0015-105",
   "jp": "ううっ、トイレトイレ‥‥！",
-  "en": "",
+  "en": "Urgh, toilet, toilet...!",
   "box": "message"
  },
  {
   "id": "ev0015-106",
   "jp": "（ううう‥‥ビスケットに入ってた成分のなにかが、\\n　体質に合わなかったんだ、きっと‥‥。）",
-  "en": "",
+  "en": "(Uuugh... Something in those biscuits must not have agreed with me...)",
   "box": "message"
  },
  {
   "id": "ev0015-191",
   "jp": "沖縄限定ポテチ",
-  "en": "",
+  "en": "Okinawa-only potato chips",
   "box": "choice"
  },
  {
   "id": "ev0015-192",
   "jp": "ハブのパペット",
-  "en": "",
+  "en": "Habu snake puppet",
   "box": "choice"
  },
  {
   "id": "ev0015-193",
   "jp": "紅いもビスケット",
-  "en": "",
+  "en": "Purple sweet potato biscuits",
   "box": "choice"
  }
 ]

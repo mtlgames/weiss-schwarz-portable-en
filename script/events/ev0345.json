@@ -2,109 +2,109 @@
  {
   "id": "ev0345-19",
   "jp": "（さて、昼メシも食べ終わったし、\\n　食後の運動といきますか‥‥。）",
-  "en": "",
+  "en": "(Now then, I've finished my lunch, so how about a little after-meal exercise...?)",
   "box": "message"
  },
  {
   "id": "ev0345-24",
   "jp": "おっし、３ポイント！",
-  "en": "",
+  "en": "All right, 3 points!",
   "box": "message"
  },
  {
   "id": "ev0345-25",
   "jp": "（決まった！　じゃあ、もう１本いくか！\\n　ボールは入口の方に‥‥ってあれ、誰かいる？）",
-  "en": "",
+  "en": "(It's in! Okay, one more! The ball's over by the entrance... Huh, is somebody there?)",
   "box": "message"
  },
  {
   "id": "ev0345-27",
   "jp": "あっ、すいません、こっちに投げてもらえますか。",
-  "en": "",
+  "en": "Oh, sorry, could you throw that over here?",
   "box": "message"
  },
  {
   "id": "ev0345-28",
   "jp": "ねえ、アンタ、\\n柴さんのクラスの{family}君だよね？",
-  "en": "",
+  "en": "Hey, you. You're {family}-kun from Shiba-san's class, right?",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0345-29",
   "jp": "えっ？　ええ、そうだけど‥‥君は？",
-  "en": "",
+  "en": "Huh? Yeah, that's me, but... who are you?",
   "box": "message"
  },
  {
   "id": "ev0345-31",
   "jp": "私たちは柴美波ファンクラブのひとつ、若柴会よ。",
-  "en": "",
+  "en": "We're the Young Shiba Society, one of the Minami Shiba Fan Clubs.",
   "box": "message",
   "speaker": "美波のファンＡ"
  },
  {
   "id": "ev0345-32",
   "jp": "ファ、ファンクラブ‥‥若柴会？\\n（‥‥たち？）",
-  "en": "",
+  "en": "F-Fan Club...? Young Shiba Society? (...Wait, 'we'?)",
   "box": "message"
  },
  {
   "id": "ev0345-33",
   "jp": "（‥‥っ！？）",
-  "en": "",
+  "en": "(...!?)",
   "box": "message"
  },
  {
   "id": "ev0345-35",
   "jp": "{family}君さあ、最近、美波様に近づき過ぎ。",
-  "en": "",
+  "en": "Listen, {family}-kun, you've been getting too close to Minami-sama lately.",
   "box": "message",
   "speaker": "美波のファンＢ"
  },
  {
   "id": "ev0345-37",
   "jp": "少しは自重してくれないかなあ。",
-  "en": "",
+  "en": "Could you maybe show a little restraint?",
   "box": "message",
   "speaker": "美波のファンＣ"
  },
  {
   "id": "ev0345-38",
   "jp": "いや、自重って言われても‥‥。",
-  "en": "",
+  "en": "Well, you say restraint, but...",
   "box": "message"
  },
  {
   "id": "ev0345-39",
   "jp": "（みんな、すごい形相だよ‥‥。\\n　いつの間にか囲まれてるし‥‥。怖えーよ‥‥。）",
-  "en": "",
+  "en": "(They all look furious... And they've got me surrounded before I knew it... Man, this is scary...)",
   "box": "message"
  },
  {
   "id": "ev0345-41",
   "jp": "美波ちゃんとは、どーゆー関係なん！？",
-  "en": "",
+  "en": "Just what're you to Minami-chan, huh!?",
   "box": "message",
   "speaker": "美波のファンＤ"
  },
  {
   "id": "ev0345-43",
   "jp": "事と返答次第じゃあ、許しませんわ！",
-  "en": "",
+  "en": "Depending on the facts and on your answer, we shall not forgive you!",
   "box": "message",
   "speaker": "美波のファンＥ"
  },
  {
   "id": "ev0345-44",
   "jp": "関係って‥‥。",
-  "en": "",
+  "en": "What am I to her...?",
   "box": "message"
  },
  {
   "id": "ev0345-45",
   "jp": "席が隣っていうだけなんだけど‥‥。",
-  "en": "",
+  "en": "We just sit next to each other, that's all...",
   "box": "message"
  },
  {

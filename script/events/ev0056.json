@@ -2,374 +2,374 @@
  {
   "id": "ev0056-24",
   "jp": "（‥‥呉尾先輩？\\n　なにかあったのかな、物憂げな顔して‥‥。）",
-  "en": "",
+  "en": "(...Kureo-senpai? I wonder if something happened. She looks so gloomy...)",
   "box": "message"
  },
  {
   "id": "ev0056-28",
   "jp": "（‥‥やっぱり、ほっとけないよな。\\n　ちょっと話を聞いてみるか。）",
-  "en": "",
+  "en": "(...I really can't just leave her like that. I'll go and hear what's wrong.)",
   "box": "message"
  },
  {
   "id": "ev0056-29",
   "jp": "どうしたんですか、呉尾先輩？",
-  "en": "",
+  "en": "What's the matter, Kureo-senpai?",
   "box": "message"
  },
  {
   "id": "ev0056-30",
   "jp": "あ‥‥。",
-  "en": "",
+  "en": "Ah...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0056-32",
   "jp": "（なんだ？\\n　僕、なにか先輩に悪いこと、したっけ？）",
-  "en": "",
+  "en": "(What was that? Did I do something bad to her?)",
   "box": "message"
  },
  {
   "id": "ev0056-33",
   "jp": "（とりあえず、追いかけよう！\\n　とにかく事情を聞かなくちゃな！）",
-  "en": "",
+  "en": "(Anyway, I'm going after her! I've got to find out what's going on!)",
   "box": "message"
  },
  {
   "id": "ev0056-34",
   "jp": "（とりあえず、胸に手を当ててよく考えてみよう。\\n　‥‥先輩を傷つけてしまったことは‥‥。）",
-  "en": "",
+  "en": "(First, let me put my hand on my heart and think hard. ...Have I ever done anything to hurt her...?)",
   "box": "message"
  },
  {
   "id": "ev0056-36",
   "jp": "（はあっ、ダメだ、思い当たらない！\\n　こうなったら、先輩に直接聞くしかないな‥‥。）",
-  "en": "",
+  "en": "(Haah, it's no good, I can't think of a thing! In that case, I'll just have to ask her directly...)",
   "box": "message"
  },
  {
   "id": "ev0056-37",
   "jp": "（ひとりになりたい時だってあるよな。\\n　今はそっとしといた方がいいかな‥‥。）",
-  "en": "",
+  "en": "(Everyone has times when they want to be alone. Maybe I'd better leave her be for now...)",
   "box": "message"
  },
  {
   "id": "ev0056-39",
   "jp": "見た、今の？　ウチのクラスの{family}君が、\\n呉尾先輩を泣かせたわよ。ひそひそ‥‥。",
-  "en": "",
+  "en": "Did you see that? {family}-kun from our class made Kureo-senpai cry. Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0056-41",
   "jp": "うん、見た見た。とんだ修羅場、みたいな？\\nひそひそ‥‥。",
-  "en": "",
+  "en": "Yeah, I saw, I saw. Talk about a messy lovers' quarrel, right? Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0056-42",
   "jp": "（か、勝手な解釈されてるし！？）",
-  "en": "",
+  "en": "(Th-They're jumping to their own conclusions!?)",
   "box": "message"
  },
  {
   "id": "ev0056-43",
   "jp": "しかも、追いかけもしないだなんて、\\nかなーり冷たい人間みたいね。　ひそひそ‥‥。",
-  "en": "",
+  "en": "And he isn't even going after her. He must be a preeetty cold person. Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0056-44",
   "jp": "実はとんだチャラ男なんじゃない？　ひそひそ‥‥。",
-  "en": "",
+  "en": "Maybe he's actually a total player? Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0056-45",
   "jp": "（ううう‥‥わかったよ、わかりましたよ。\\n　追いかけりゃいいんだろ、追いかけりゃ‥‥。）",
-  "en": "",
+  "en": "(Uuugh... Okay, okay, I get it already. I just have to go after her, right? I'll go after her...)",
   "box": "message"
  },
  {
   "id": "ev0056-46",
   "jp": "あの、呉尾先輩‥‥。\\n僕、なにか先輩にひどいことしましたか？",
-  "en": "",
+  "en": "Um, Kureo-senpai... Did I do something awful to you?",
   "box": "message"
  },
  {
   "id": "ev0056-49",
   "jp": "もし、なにか傷つけたようなことがあったら、\\n謝りますから！",
-  "en": "",
+  "en": "If I hurt you somehow, I apologize!",
   "box": "message"
  },
  {
   "id": "ev0056-50",
   "jp": "ちょっと、{family}君‥‥。\\n誤解しないでくださる？　これは違うの。",
-  "en": "",
+  "en": "Wait, {family}-kun... Please don't misunderstand. It isn't like that.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0056-52",
   "jp": "へっ？　‥‥違うって、なにがどう違うんです？",
-  "en": "",
+  "en": "Huh? ...What do you mean, it isn't like that?",
   "box": "message"
  },
  {
   "id": "ev0056-53",
   "jp": "{family}君が謝ることなんて、ひとつもないの。\\nむしろ、謝らなくてはいけないのは私の方‥‥。",
-  "en": "",
+  "en": "You have nothing at all to apologize for, {family}-kun. If anything, I am the one who must apologize...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0056-55",
   "jp": "えーと‥‥\\nなにがなんだか、ぜんぜんわからないんですが？",
-  "en": "",
+  "en": "Uh... I have absolutely no idea what's going on here.",
   "box": "message"
  },
  {
   "id": "ev0056-56",
   "jp": "私には関わらない方がいいですよ。\\n不幸になってしまうから‥‥。",
-  "en": "",
+  "en": "You had better not have anything to do with me. It will only bring you misfortune...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0056-59",
   "jp": "今までのことを、よく思い出してみてください。\\n私と関わった日、必ずひどい目に遭ってるはずです。",
-  "en": "",
+  "en": "Please think back carefully on everything so far. On days you spent with me, something terrible always happened to you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0056-61",
   "jp": "関わった日‥‥？",
-  "en": "",
+  "en": "Days I spent with you...?",
   "box": "message"
  },
  {
   "id": "ev0056-62",
   "jp": "そりゃあ、出会いはカツサンドを取られたり、\\n焼きそばパンを落としたり、散々でしたけど‥‥。",
-  "en": "",
+  "en": "Well, sure, the day we met was a disaster, with my cutlet sandwich getting stolen and my yakisoba bread falling in the canal...",
   "box": "message"
  },
  {
   "id": "ev0056-63",
   "jp": "（そういえば、ゴールデンウィークも\\n　ネムリイモにやられたっけ‥‥。）",
-  "en": "",
+  "en": "(Come to think of it, during Golden Week, that slumber yam knocked me out, too...)",
   "box": "message"
  },
  {
   "id": "ev0056-64",
   "jp": "（矢車草を見てたら、\\n　ハチにさされたこともあったな‥‥。）",
-  "en": "",
+  "en": "(And there was the time I got stung by a bee while I was looking at the cornflowers...)",
   "box": "message"
  },
  {
   "id": "ev0056-65",
   "jp": "（食堂でうどんをぶっ掛けられたことも‥‥。）",
-  "en": "",
+  "en": "(And the time I got udon dumped on me in the cafeteria...)",
   "box": "message"
  },
  {
   "id": "ev0056-66",
   "jp": "私は‥‥\\n自分と関わった人を不幸にしてしまう体質なんです。",
-  "en": "",
+  "en": "I have... a constitution that brings misfortune to those who get involved with me.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0056-68",
   "jp": "この学園の中で、それを知らないのは、\\nこの春から来た人ぐらいなものです。",
-  "en": "",
+  "en": "The only people in this academy who do not know about it are those who came here this spring.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0056-70",
   "jp": "（これが、呉尾先輩の噂ってヤツか‥‥。）",
-  "en": "",
+  "en": "(So this is that rumor about Kureo-senpai...)",
   "box": "message"
  },
  {
   "id": "ev0056-71",
   "jp": "今まで黙っていて、ごめんなさい！\\nだから、これ以上、私に関わらないでください！",
-  "en": "",
+  "en": "I am sorry I never told you until now! So please, don't have anything more to do with me!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0056-73",
   "jp": "ははっ、なに言ってるんですか。\\n今までのはタダの事故、偶然が重なっただけですよ。",
-  "en": "",
+  "en": "Haha, what are you talking about? Those were all just accidents. A bunch of coincidences in a row, that's all.",
   "box": "message"
  },
  {
   "id": "ev0056-74",
   "jp": "それに、僕はあの程度のこと、\\n不幸だなんて思ってませんから。",
-  "en": "",
+  "en": "Besides, I don't think of little things like that as misfortune.",
   "box": "message"
  },
  {
   "id": "ev0056-75",
   "jp": "ぐわはっ！？",
-  "en": "",
+  "en": "Gwagh!?",
   "box": "message"
  },
  {
   "id": "ev0056-76",
   "jp": "いてて‥‥。\\n誰だよ、サッカーボール、ぶつけたの！？",
-  "en": "",
+  "en": "Owww... Who just hit me with a soccer ball!?",
   "box": "message"
  },
  {
   "id": "ev0056-78",
   "jp": "悪い悪い！",
-  "en": "",
+  "en": "Sorry, sorry!",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0056-79",
   "jp": "‥‥ったく。\\nほら、ボール、返すぞ！",
-  "en": "",
+  "en": "...Sheesh. Here, have your ball back!",
   "box": "message"
  },
  {
   "id": "ev0056-80",
   "jp": "サンキュー！",
-  "en": "",
+  "en": "Thanks!",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0056-81",
   "jp": "‥‥ね？",
-  "en": "",
+  "en": "...You see?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0056-83",
   "jp": "いや、だから、こんなの偶然ですって！",
-  "en": "",
+  "en": "No, like I said, this kind of thing is just a coincidence!",
   "box": "message"
  },
  {
   "id": "ev0056-84",
   "jp": "うぁびしっ！？",
-  "en": "",
+  "en": "Bwagh!?",
   "box": "message"
  },
  {
   "id": "ev0056-85",
   "jp": "いてててて‥‥！\\n今度は誰だ、またサッカーボール、ぶつけたの！？",
-  "en": "",
+  "en": "Owwwww...! Who was it this time? Who hit me with a soccer ball again!?",
   "box": "message"
  },
  {
   "id": "ev0056-87",
   "jp": "悪りぃ！　コーナーキックに回転かけ損ねちまって！",
-  "en": "",
+  "en": "My bad! I messed up the spin on my corner kick!",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0056-88",
   "jp": "（‥‥まさか、ほんとに不幸を招くのか‥‥？）",
-  "en": "",
+  "en": "(...Don't tell me she really does bring misfortune...?)",
   "box": "message"
  },
  {
   "id": "ev0056-89",
   "jp": "（いやいやいや、たとえそうだったとしても、\\n　今さら前言撤回なんてカッコ悪い真似できるか！）",
-  "en": "",
+  "en": "(No, no, no, even if that's true, I can't do something as lame as taking back what I said now!)",
   "box": "message"
  },
  {
   "id": "ev0056-90",
   "jp": "さっきの２連発は僕の運が悪かっただけです！\\n先輩のせいじゃありませんから！",
-  "en": "",
+  "en": "Those two in a row just now were nothing but my own bad luck! It's not your fault, senpai!",
   "box": "message"
  },
  {
   "id": "ev0056-93",
   "jp": "ありがとうございます、{family}君‥‥。\\n優しい方ですね、あなたは。",
-  "en": "",
+  "en": "Thank you very much, {family}-kun... You are a kind person.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0056-95",
   "jp": "い、いえ、そんな‥‥！",
-  "en": "",
+  "en": "N-No, not really...!",
   "box": "message"
  },
  {
   "id": "ev0056-96",
   "jp": "でも‥‥そろそろ、ここから離れましょうか。",
-  "en": "",
+  "en": "But... perhaps we should be moving away from here.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0056-98",
   "jp": "はい？　急にどうしたんです？",
-  "en": "",
+  "en": "Huh? Why, all of a sudden?",
   "box": "message"
  },
  {
   "id": "ev0056-99",
   "jp": "男子陸上部の\\n砲丸投げの練習が始まるみたいですから‥‥。",
-  "en": "",
+  "en": "It looks as though the boys' track team is about to start shot put practice...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0056-101",
   "jp": "‥‥‥‥そっスね。",
-  "en": "",
+  "en": "...Good call.",
   "box": "message"
  },
  {
   "id": "ev0056-102",
   "jp": "（人を不幸にする体質か‥‥。）",
-  "en": "",
+  "en": "(A constitution that brings people misfortune, huh...)",
   "box": "message"
  },
  {
   "id": "ev0056-103",
   "jp": "（そんな噂が立ったら、孤立する一方だよな‥‥。\\n　そんなの、１番不幸なのは呉尾先輩じゃないか。）",
-  "en": "",
+  "en": "(With a rumor like that going around, she'd only get more isolated... Isn't Kureo-senpai the most unfortunate one of all?)",
   "box": "message"
  },
  {
   "id": "ev0056-104",
   "jp": "（なら、僕だけでも味方になってあげたいな。）",
-  "en": "",
+  "en": "(Then I want to be on her side, even if I'm the only one.)",
   "box": "message"
  },
  {
   "id": "ev0056-198",
   "jp": "追いかけよう",
-  "en": "",
+  "en": "Go after her",
   "box": "choice"
  },
  {
   "id": "ev0056-199",
   "jp": "胸に手を当てて考えよう",
-  "en": "",
+  "en": "Put my hand on my heart and think",
   "box": "choice"
  },
  {
   "id": "ev0056-200",
   "jp": "追いかけない方が‥‥",
-  "en": "",
+  "en": "Maybe I shouldn't go after her...",
   "box": "choice"
  }
 ]

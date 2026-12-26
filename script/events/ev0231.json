@@ -2,114 +2,114 @@
  {
   "id": "ev0231-20",
   "jp": "うむ‥‥わかったのだ。\\nなんとか考えてみようではないか。",
-  "en": "",
+  "en": "Mm... Very well. I shall try to think of something.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0231-24",
   "jp": "ありがとう、アリアちゃん。",
-  "en": "",
+  "en": "Thank you, Aria-chan.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0231-27",
   "jp": "やあ、アリア。ふたりで、なんの話？",
-  "en": "",
+  "en": "Hey, Aria. What are you two talking about?",
   "box": "message"
  },
  {
   "id": "ev0231-29",
   "jp": "おお、{given}か。\\n菜々から不幸を除去するグッズを依頼されたのだ。",
-  "en": "",
+  "en": "Oh, {given}, is it? Nana has asked me for a gadget that will remove her misfortune.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0231-31",
   "jp": "わがままなお願いだけど、\\n他に頼れるものはなくて‥‥。",
-  "en": "",
+  "en": "I know it is a selfish request, but I have nothing else to turn to...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0231-32",
   "jp": "案ずるでない。\\nそなたとわたしの仲ではないか。",
-  "en": "",
+  "en": "Do not fret. Are you and I not friends?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0231-33",
   "jp": "こんにちは、呉尾先輩。\\nアリアとなに話してたんですか？",
-  "en": "",
+  "en": "Hello, Kureo-senpai. What were you talking about with Aria?",
   "box": "message"
  },
  {
   "id": "ev0231-34",
   "jp": "それは‥‥",
-  "en": "",
+  "en": "Well, that is...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0231-35",
   "jp": "菜々から不幸を除去するグッズを依頼されたのだ。",
-  "en": "",
+  "en": "Nana has asked me for a gadget that will remove her misfortune.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0231-36",
   "jp": "ア、アリアちゃん‥‥。",
-  "en": "",
+  "en": "A-Aria-chan...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0231-37",
   "jp": "心配するでない。{given}は信用できる人間だ。\\nこの世界で、そなたの他では唯一の味方だ。",
-  "en": "",
+  "en": "Do not worry. {given} is a human we can trust. In all this world, he is my only ally besides you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0231-38",
   "jp": "へえ、アリアと呉尾先輩って仲がいいんだ。",
-  "en": "",
+  "en": "Wow, so you and Kureo-senpai are good friends, Aria.",
   "box": "message"
  },
  {
   "id": "ev0231-39",
   "jp": "うむ。大抵の人間とは気が合わぬが、菜々は違うぞ。\\n一緒におると楽しい気分になるのだ。",
-  "en": "",
+  "en": "Mm. I do not get along with most humans, but Nana is different. Being with her puts me in a merry mood.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0231-42",
   "jp": "では、まず因果律から計測せねばのう‥‥。\\n放課後、研究棟に来るがよい。",
-  "en": "",
+  "en": "Then we must begin by measuring the law of causality... Come to the Research Building after school.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0231-45",
   "jp": "（この休み時間は、\\n　ウソのように何事もなく過ぎていった‥‥。）",
-  "en": "",
+  "en": "(This break went by without a single incident. It was almost unbelievable...)",
   "box": "message"
  },
  {
   "id": "ev0231-46",
   "jp": "（いったい、どうして‥‥？）",
-  "en": "",
+  "en": "(But why on earth...?)",
   "box": "message"
  },
  {
   "id": "ev0231-47",
   "jp": "（‥‥って、べつに\\n　不幸を望んでるわけじゃないんだけどさ‥‥。）",
-  "en": "",
+  "en": "(...I mean, it's not like I'm hoping for misfortune or anything...)",
   "box": "message"
  }
 ]

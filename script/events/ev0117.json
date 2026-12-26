@@ -2,524 +2,524 @@
  {
   "id": "ev0117-19",
   "jp": "んっん～～。\\n（ホームルームも終わったし、さて、帰るか。）",
-  "en": "",
+  "en": "Nnn-nnngh. (Homeroom's over, so time to head home.)",
   "box": "message"
  },
  {
   "id": "ev0117-22",
   "jp": "（はあ‥‥今日もたくさん課題が出されたな。\\n　これが超進学校の宿命か‥‥。）",
-  "en": "",
+  "en": "(Haah... They gave us a ton of homework again today. I guess that's fate at a super-elite prep school...)",
   "box": "message"
  },
  {
   "id": "ev0117-24",
   "jp": "おい、そこの。",
-  "en": "",
+  "en": "Hey, you there.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0117-25",
   "jp": "（まずは数学のから潰してくかな‥‥。）",
-  "en": "",
+  "en": "(Maybe I'll start by knocking out the math...)",
   "box": "message"
  },
  {
   "id": "ev0117-26",
   "jp": "おいっ、シカトぶっこいてんじゃねぇぞ！",
-  "en": "",
+  "en": "Hey! Don't you ignore me, punk!",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0117-27",
   "jp": "へっ？　僕っ！？\\n（なんか、ヤバ気な４人組だな‥‥。）",
-  "en": "",
+  "en": "Huh? Me!? (These four look like bad news...)",
   "box": "message"
  },
  {
   "id": "ev0117-29",
   "jp": "おめぇしかいねぇだろが。",
-  "en": "",
+  "en": "You see anybody else here?",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0117-30",
   "jp": "あの‥‥なにかご用でしょうか‥‥？\\n（制服が学ランだし、他校生なんだろうな‥‥。）",
-  "en": "",
+  "en": "Um... Can I help you with something...? (They're in old-style school jackets, so they must be from another school...)",
   "box": "message"
  },
  {
   "id": "ev0117-32",
   "jp": "ちょっくら、襟沢呼んでこい。",
-  "en": "",
+  "en": "Go get Erizawa for us, will ya?",
   "box": "message",
   "speaker": "不良Ｂ"
  },
  {
   "id": "ev0117-33",
   "jp": "‥‥はい？\\n（‥‥誰だよ、それ。）",
-  "en": "",
+  "en": "...Sorry? (...Who's that?)",
   "box": "message"
  },
  {
   "id": "ev0117-35",
   "jp": "あ゛？　バックレてんじゃねーよ。",
-  "en": "",
+  "en": "Hahh? Don't play dumb with us.",
   "box": "message",
   "speaker": "不良Ｃ"
  },
  {
   "id": "ev0117-37",
   "jp": "ここの奴で襟沢知らねー奴、\\nいるわきゃねーだろが、よッ！！",
-  "en": "",
+  "en": "Ain't nobody at this school who don't know Erizawa, got it!?",
   "box": "message",
   "speaker": "不良Ｄ"
  },
  {
   "id": "ev0117-38",
   "jp": "いや、そう断言されても‥‥。\\n（有名人なのかな？　マジで知らないんだけど。）",
-  "en": "",
+  "en": "Well, you can say that all you want, but... (Is it somebody famous? I seriously have no idea.)",
   "box": "message"
  },
  {
   "id": "ev0117-39",
   "jp": "ははーん‥‥さてはテメエ、庇ってんな？",
-  "en": "",
+  "en": "Ohhh, I get it... You're covering for Erizawa, ain't you?",
   "box": "message",
   "speaker": "不良Ｂ"
  },
  {
   "id": "ev0117-40",
   "jp": "ええっ！？\\n（なんで、そういう結論になるんだよ！？）",
-  "en": "",
+  "en": "Whaaat!? (How do you end up with that conclusion!?)",
   "box": "message"
  },
  {
   "id": "ev0117-41",
   "jp": "オレの舎弟たちがこないだ襟沢にボッコにされてよ。\\n今日はそのお礼参りってヤツだ。",
-  "en": "",
+  "en": "Erizawa beat the crap outta my boys the other day. So today we're here for a little payback.",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0117-42",
   "jp": "それによ、あのオニ強の襟沢やっつけたとありゃあ、\\nオレらの株も上がるしよ。",
-  "en": "",
+  "en": "Plus, if word gets out we took down that demon Erizawa, our stock's gonna go way up.",
   "box": "message",
   "speaker": "不良Ｂ"
  },
  {
   "id": "ev0117-43",
   "jp": "あの‥‥４人掛かりでひとりをやっつけても、\\n株は上がらないんじゃないかと‥‥。",
-  "en": "",
+  "en": "Um... I don't think your stock goes up if it takes four of you to beat one person...",
   "box": "message"
  },
  {
   "id": "ev0117-44",
   "jp": "あ゛？　お前、アホか。\\nタイマンで勝てるわきゃねーだろ、アイツに。",
-  "en": "",
+  "en": "Hahh? Are you stupid? No way in hell could we win one-on-one against that monster.",
   "box": "message",
   "speaker": "不良Ｃ"
  },
  {
   "id": "ev0117-45",
   "jp": "はあ‥‥。\\n（そんなに強いんだ、襟沢って人。）",
-  "en": "",
+  "en": "Uh-huh... (So this Erizawa person's that strong.)",
   "box": "message"
  },
  {
   "id": "ev0117-46",
   "jp": "あの‥‥ところで、どうやって学園に？\\n（相当セキュリティ高いはずなんだけど‥‥。）",
-  "en": "",
+  "en": "Um... By the way, how did you get into the academy? (The security here's supposed to be really tight...)",
   "box": "message"
  },
  {
   "id": "ev0117-47",
   "jp": "ここに搬入するトラックの運ちゃんの\\n手伝いをする代わりに入れてもらったのさ。",
-  "en": "",
+  "en": "We gave the driver of a delivery truck a hand, and he let us in with him.",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0117-48",
   "jp": "さっすが、和田さん。あったまいいっス！",
-  "en": "",
+  "en": "That's our Wada-san! You're so smart!",
   "box": "message",
   "speaker": "不良Ｂ"
  },
  {
   "id": "ev0117-49",
   "jp": "フフーン、まあな。偏差値３８は伊達じゃねえぜ！",
-  "en": "",
+  "en": "Heheh, you know it. I don't pull a 38 average for nothin'!",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0117-50",
   "jp": "（偏差値３８が自慢できる学校なんだ‥‥。\\n　てゆーか、きちんと殺菌シャワー浴びたんだ。）",
-  "en": "",
+  "en": "(So at his school, a 38 average is something to brag about... Also, I see they took their disinfecting shower like good boys.)",
   "box": "message"
  },
  {
   "id": "ev0117-51",
   "jp": "そんなことより、とっとと襟沢呼んでこい。",
-  "en": "",
+  "en": "Never mind that, just hurry up and get Erizawa.",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0117-52",
   "jp": "いつまでも庇ってねーで、\\nとっとと連れて来やがれってんだ、よッ！！",
-  "en": "",
+  "en": "Quit covering already and bring Erizawa out here, got it!?",
   "box": "message",
   "speaker": "不良Ｄ"
  },
  {
   "id": "ev0117-53",
   "jp": "いや、だから、ホントに知らないんですって。",
-  "en": "",
+  "en": "Like I said, I really don't know who that is.",
   "box": "message"
  },
  {
   "id": "ev0117-54",
   "jp": "ははーん‥‥さてはテメエ、襟沢の舎弟だな？",
-  "en": "",
+  "en": "Ohhh, I get it... You're Erizawa's lackey, ain't you?",
   "box": "message",
   "speaker": "不良Ｂ"
  },
  {
   "id": "ev0117-55",
   "jp": "はあっ！？\\n（だから、なんでそういう結論に！？）",
-  "en": "",
+  "en": "What!? (Again, how do you end up with that conclusion!?)",
   "box": "message"
  },
  {
   "id": "ev0117-56",
   "jp": "そうか。なら、こいつを痛めつければ、\\n必ず襟沢が現れるよな？",
-  "en": "",
+  "en": "I see. So if we rough this guy up, Erizawa's bound to show, right?",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0117-57",
   "jp": "さっすが、和田さん！　あったまキレますね！",
-  "en": "",
+  "en": "That's our Wada-san! Your brain's a live wire!",
   "box": "message",
   "speaker": "不良Ｃ"
  },
  {
   "id": "ev0117-58",
   "jp": "いや、あの‥‥。\\n（頭の回路が切れてるの間違いじゃないのか？）",
-  "en": "",
+  "en": "Uh, well... (Are you sure you don't mean a blown fuse?)",
   "box": "message"
  },
  {
   "id": "ev0117-59",
   "jp": "んじゃ、さっそくやりましょうぜ！",
-  "en": "",
+  "en": "Then let's get right to it!",
   "box": "message",
   "speaker": "不良Ｄ"
  },
  {
   "id": "ev0117-60",
   "jp": "（三十六計逃げるに如かずって言うし‥‥\\n　よし、ダッシュだ！）",
-  "en": "",
+  "en": "(They do say that when all else fails, the best plan is to run... All right, time to dash!)",
   "box": "message"
  },
  {
   "id": "ev0117-61",
   "jp": "おおっと、そうは問屋が卸さないってか。",
-  "en": "",
+  "en": "Whoa there, it ain't gonna be that easy.",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0117-62",
   "jp": "（しかし、{given}は回り込まれた！\\n　‥‥って、くそっ！）",
-  "en": "",
+  "en": "(But {given}'s escape was blocked! ...Wait, damn it!)",
   "box": "message"
  },
  {
   "id": "ev0117-63",
   "jp": "誰かーっ！　不法侵入者が‥‥ふぐぉっ‥‥！？\\n（くそっ、口をタオルで‥‥！）",
-  "en": "",
+  "en": "Somebody! There are intruders in... Mmmph...!? (Damn, they've got a towel over my mouth...!)",
   "box": "message"
  },
  {
   "id": "ev0117-64",
   "jp": "おおっと、今、騒がれちゃ困るんだよな。",
-  "en": "",
+  "en": "Whoa there, can't have you making a fuss right now.",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0117-65",
   "jp": "タダでやられると思うなよ！\\n（こうなりゃ覚悟を決めるっきゃねーな！）",
-  "en": "",
+  "en": "Don't think I'm going down without a fight! (If it's come to this, I've got no choice but to brace myself!)",
   "box": "message"
  },
  {
   "id": "ev0117-66",
   "jp": "ほーう、さすがは襟沢の舎弟だ。いい子ちゃん学校の\\n野郎にしては威勢がいいじゃねえか。",
-  "en": "",
+  "en": "Hohhh, that's Erizawa's lackey for you. You've got some guts for a guy from a goody-goody school.",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0117-67",
   "jp": "（だから、舎弟じゃねえって。）",
-  "en": "",
+  "en": "(I told you, I'm not a lackey.)",
   "box": "message"
  },
  {
   "id": "ev0117-68",
   "jp": "たーく、どいてくんない？\\nそこ、ジャマなんだけど。",
-  "en": "",
+  "en": "Sheesh, ya mind movin'? You're in my way.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0117-70",
   "jp": "こ、この声は‥‥！？",
-  "en": "",
+  "en": "Th-That voice...!?",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0117-72",
   "jp": "襟沢英っ！！！！",
-  "en": "",
+  "en": "Ei Erizawa!!!!",
   "box": "message",
   "speaker": "不良たち"
  },
  {
   "id": "ev0117-73",
   "jp": "（この人が襟沢さん？　‥‥って、女子じゃん！）",
-  "en": "",
+  "en": "(This is Erizawa-san? ...Wait, she's a girl!)",
   "box": "message"
  },
  {
   "id": "ev0117-74",
   "jp": "襟沢、覚悟ーっ！",
-  "en": "",
+  "en": "Erizawa, prepare yourself!",
   "box": "message",
   "speaker": "不良Ｄ"
  },
  {
   "id": "ev0117-75",
   "jp": "ぐはあーっ！",
-  "en": "",
+  "en": "Gwaaagh!",
   "box": "message",
   "speaker": "不良Ｄ"
  },
  {
   "id": "ev0117-76",
   "jp": "高橋ーっ！！！",
-  "en": "",
+  "en": "Takahashiii!!!",
   "box": "message",
   "speaker": "不良たち"
  },
  {
   "id": "ev0117-77",
   "jp": "（たった１撃で！？　この人、強い。\\n　いや、強いってモンじゃない、まさにオニ強！）",
-  "en": "",
+  "en": "(In just one hit!? She's strong. No, strong doesn't even cover it. She really is a demon!)",
   "box": "message"
  },
  {
   "id": "ev0117-79",
   "jp": "なーんだ、弱々。話になんねーや。",
-  "en": "",
+  "en": "What the heck, he's a total weaklin'. This ain't even worth my time.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0117-81",
   "jp": "おのれーっ！　高橋の仇！！",
-  "en": "",
+  "en": "Damn youuu! This is for Takahashi!!",
   "box": "message",
   "speaker": "不良Ｃ"
  },
  {
   "id": "ev0117-82",
   "jp": "ふごごごご‥‥！",
-  "en": "",
+  "en": "Fgogogogo...!",
   "box": "message",
   "speaker": "不良Ｃ"
  },
  {
   "id": "ev0117-83",
   "jp": "あー、たりー。\\nめんどくさいから、残りは束になってきな。",
-  "en": "",
+  "en": "Ugh, what a drag. This is gettin' to be a pain, so the rest of ya come at me all at once.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0117-85",
   "jp": "バ、バカにしやがって！",
-  "en": "",
+  "en": "D-Don't you mock us!",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0117-86",
   "jp": "吠え面かかせてやんよ！",
-  "en": "",
+  "en": "We'll have you howlin' like a dog!",
   "box": "message",
   "speaker": "不良Ｂ"
  },
  {
   "id": "ev0117-87",
   "jp": "うぐっ‥‥！",
-  "en": "",
+  "en": "Urgh...!",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0117-88",
   "jp": "ごほーっ！",
-  "en": "",
+  "en": "Gohooo!",
   "box": "message",
   "speaker": "不良Ｂ"
  },
  {
   "id": "ev0117-89",
   "jp": "（しゅ、瞬殺！？）",
-  "en": "",
+  "en": "(Sh-She flattened them in seconds!?)",
   "box": "message"
  },
  {
   "id": "ev0117-90",
   "jp": "‥‥ま、こんなモンだろ。",
-  "en": "",
+  "en": "...Well, that's about that.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0117-92",
   "jp": "あ、ありがとうございます。えーと、襟沢さん？",
-  "en": "",
+  "en": "Th-Thank you very much. Um, Erizawa-san?",
   "box": "message"
  },
  {
   "id": "ev0117-93",
   "jp": "ん？　見ないツラだな。誰、お前？",
-  "en": "",
+  "en": "Hm? Never seen your face before. Who're you?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0117-95",
   "jp": "はい。先月ここに転校してきた、\\n２年２組の{family}{given}といいます。",
-  "en": "",
+  "en": "Right. I'm {given} {family} from Class 2-2. I transferred here last month.",
   "box": "message"
  },
  {
   "id": "ev0117-96",
   "jp": "あー、２年の転校生か。知らないはずだわ。",
-  "en": "",
+  "en": "Ahh, the second-year transfer student. No wonder I don't know ya.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0117-98",
   "jp": "あたしは３年７組の襟沢英。\\n‥‥んじゃ、用事があるから、これで。",
-  "en": "",
+  "en": "I'm Ei Erizawa, Class 3-7. ...Well, I got stuff to do, so see ya.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0117-100",
   "jp": "あ、はい。\\n（愛想のない先輩だな‥‥。）",
-  "en": "",
+  "en": "Ah, okay. (Not exactly a friendly senpai, is she...)",
   "box": "message"
  },
  {
   "id": "ev0117-101",
   "jp": "あー、{p1}っつったっけ？",
-  "en": "",
+  "en": "Oh yeah, {p1}, was it?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0117-103",
   "jp": "なんですか、襟沢先輩。",
-  "en": "",
+  "en": "What is it, Erizawa-senpai?",
   "box": "message"
  },
  {
   "id": "ev0117-104",
   "jp": "そこのゴミ、片しといてくんない。",
-  "en": "",
+  "en": "Clean up that trash there, will ya?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0117-106",
   "jp": "えっ、ゴミ？",
-  "en": "",
+  "en": "Huh? Trash?",
   "box": "message"
  },
  {
   "id": "ev0117-108",
   "jp": "えーと‥‥わかりました。",
-  "en": "",
+  "en": "Um... Okay.",
   "box": "message"
  },
  {
   "id": "ev0117-109",
   "jp": "‥‥じゃ。",
-  "en": "",
+  "en": "...Later.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0117-111",
   "jp": "（襟沢先輩か‥‥。）",
-  "en": "",
+  "en": "(Erizawa-senpai, huh...)",
   "box": "message"
  },
  {
   "id": "ev0117-112",
   "jp": "（えらく強いのはわかったけど、どんな人なんだろ？\\n　もしかして、不良だったりするのかな‥‥？）",
-  "en": "",
+  "en": "(I get that she's insanely strong, but what kind of person is she? Could she be some kind of delinquent...?)",
   "box": "message"
  },
  {
   "id": "ev0117-113",
   "jp": "（不良といえば、このゴミ～な人たち、\\n　片しとかなきゃいけないんだっけ‥‥。）",
-  "en": "",
+  "en": "(Speaking of delinquents, I'm supposed to clean up these gaaarbage guys, aren't I...)",
   "box": "message"
  },
  {
   "id": "ev0117-114",
   "jp": "（‥‥って、どうすりゃいいんだろ？）",
-  "en": "",
+  "en": "(...But how the heck do I do that?)",
   "box": "message"
  },
  {
   "id": "ev0117-116",
   "jp": "襟沢　英　をカードファイトの \\nパートナーに選択できるようになった。",
-  "en": "",
+  "en": "You can now choose Ei Erizawa as your Card Fight partner.",
   "box": "message"
  },
  {
   "id": "ev0117-216",
   "jp": "逃げる",
-  "en": "",
+  "en": "Run away",
   "box": "choice"
  },
  {
   "id": "ev0117-217",
   "jp": "助けを呼ぶ",
-  "en": "",
+  "en": "Call for help",
   "box": "choice"
  },
  {
   "id": "ev0117-218",
   "jp": "戦う",
-  "en": "",
+  "en": "Fight",
   "box": "choice"
  }
 ]

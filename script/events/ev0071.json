@@ -2,360 +2,360 @@
  {
   "id": "ev0071-20",
   "jp": "（ここは１年中、亜熱帯だな。）",
-  "en": "",
+  "en": "(It's subtropical in here all year round.)",
   "box": "message"
  },
  {
   "id": "ev0071-23",
   "jp": "（しかも、休み時間にサンルーム代わりに使う生徒も\\n　あまりいないし、ちょっとした穴場だよ。）",
-  "en": "",
+  "en": "(And hardly any students use it as a sunroom during breaks, so it's a nice little hidden spot.)",
   "box": "message"
  },
  {
   "id": "ev0071-25",
   "jp": "うふふ、アレクサンドロスが私以外の人に\\nこんなに甘えるなんて珍しいですわ。",
-  "en": "",
+  "en": "Ufufu. It's rare for Alexandros to be this affectionate with anyone but me.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0071-27",
   "jp": "（今の声は呉尾先輩だな。\\n　‥‥誰か一緒のようだけど‥‥？）",
-  "en": "",
+  "en": "(That was Kureo-senpai's voice. ...Sounds like she's with someone...?)",
   "box": "message"
  },
  {
   "id": "ev0071-28",
   "jp": "（なんか気になるし、ちょっと見てくるか‥‥。）",
-  "en": "",
+  "en": "(Now I'm curious. Maybe I'll go take a look...)",
   "box": "message"
  },
  {
   "id": "ev0071-31",
   "jp": "うふふ、アレクサンドロスもプトレマイオスも\\nアリアちゃんのことが好きみたいですわ。",
-  "en": "",
+  "en": "Ufufu. It seems both Alexandros and Ptolemaios are fond of you, Aria-chan.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0071-34",
   "jp": "それは嬉しいのだ。",
-  "en": "",
+  "en": "That makes me happy.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0071-36",
   "jp": "こんにちは、呉尾先輩。\\nアリアと一緒だったんですね。",
-  "en": "",
+  "en": "Hello, Kureo-senpai. So you were here with Aria.",
   "box": "message"
  },
  {
   "id": "ev0071-37",
   "jp": "おお、{given}か！\\nこのような所で会うとは奇遇だのう。",
-  "en": "",
+  "en": "Oho, {given}! What a coincidence, meeting you in a place such as this.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0071-39",
   "jp": "こんにちは、{family}君。",
-  "en": "",
+  "en": "Hello, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0071-41",
   "jp": "ここは季節を忘れそうな場所ですね。",
-  "en": "",
+  "en": "This place could make you forget what season it is.",
   "box": "message"
  },
  {
   "id": "ev0071-42",
   "jp": "ええ、ここは冬でも暖かいから、\\nこの子たちの楽園なんです。",
-  "en": "",
+  "en": "Yes. It's warm in here even in winter, so it's a paradise for these little ones.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0071-46",
   "jp": "あらあら、\\nプトレマイオスは故郷を思い出したそうです。",
-  "en": "",
+  "en": "Oh my. Ptolemaios says it reminds him of his homeland.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0071-48",
   "jp": "そ、そうですか‥‥。",
-  "en": "",
+  "en": "I-Is that so...?",
   "box": "message"
  },
  {
   "id": "ev0071-49",
   "jp": "あ、それはそうと、呉尾先輩。もしアリアが\\n失礼なこと言ったら、叱ってあげてくださいね。",
-  "en": "",
+  "en": "Oh, by the way, Kureo-senpai. If Aria ever says anything rude, please give her a scolding.",
   "box": "message"
  },
  {
   "id": "ev0071-50",
   "jp": "失礼なことなど言ってはおらぬ！　なあ、菜々よ。",
-  "en": "",
+  "en": "I have said nothing rude! Have I, Nana?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0071-52",
   "jp": "ええ、アリアちゃんは失礼なことなど、\\n言ってませんよ。",
-  "en": "",
+  "en": "No, Aria-chan hasn't said anything rude at all.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0071-55",
   "jp": "疑うのなら証人に立ってやると、\\nアレクサンドロスも言っております。",
-  "en": "",
+  "en": "If you doubt it, Alexandros says that he will take the stand as a witness.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0071-57",
   "jp": "あ、いえ、疑ってはいませんから‥‥。\\n（アレクサンドロスに立たれてもなあ‥‥。）",
-  "en": "",
+  "en": "Oh, no, I don't doubt it... (What good is it if Alexandros takes the stand...?)",
   "box": "message"
  },
  {
   "id": "ev0071-58",
   "jp": "どうか、今後とも、\\nアリアと仲良くしてあげてくださいね、呉尾先輩。",
-  "en": "",
+  "en": "Please keep being a good friend to Aria, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0071-59",
   "jp": "もちろんですわ。\\nむしろ、私の方こそお願いしたいくらいです。",
-  "en": "",
+  "en": "But of course. If anything, I am the one who should be asking that of her.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0071-61",
   "jp": "安心せよ、菜々。そなたは、\\nわたしにとって掛け替えのない友だからな。",
-  "en": "",
+  "en": "Rest easy, Nana. To me, you are a friend none could ever replace.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0071-63",
   "jp": "にしても、アリアが誰かと楽しそうに話してるのって\\n初めて見た気がするんだけど‥‥。",
-  "en": "",
+  "en": "Still, I think this is the first time I've seen you having such a fun chat with someone, Aria...",
   "box": "message"
  },
  {
   "id": "ev0071-66",
   "jp": "それに、この学園には嘘つきが多いが、\\n菜々は違うからのう。",
-  "en": "",
+  "en": "Besides, this academy is full of liars, but Nana is not one of them.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0071-68",
   "jp": "嘘つきって、どういう‥‥？",
-  "en": "",
+  "en": "Liars? What do you mean...?",
   "box": "message"
  },
  {
   "id": "ev0071-69",
   "jp": "言葉通りの意味だ。",
-  "en": "",
+  "en": "Exactly what I said.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0071-71",
   "jp": "良家の子女ばかりが通う学園では、仮面を被る必要は\\n多少なりともあるだろうが、わたしは好かぬ。",
-  "en": "",
+  "en": "At an academy for children of good families, one must wear a mask to some degree. But I do not care for it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0071-73",
   "jp": "（もしかして、\\n　あの涼花も仮面を被ってたりするのかな‥‥？）",
-  "en": "",
+  "en": "(Could it be that even Suzuka's wearing a mask, too...?)",
   "box": "message"
  },
  {
   "id": "ev0071-74",
   "jp": "他の人はどうか知らないけど、呉尾先輩は確かにね。\\nでなきゃ、動物たちにここまで好かれないもんな。",
-  "en": "",
+  "en": "I don't know about the others, but you're right about Kureo-senpai. Animals wouldn't love her this much otherwise.",
   "box": "message"
  },
  {
   "id": "ev0071-75",
   "jp": "さすがは{given}だ。よくわかっておる。",
-  "en": "",
+  "en": "That is my {given}. You understand well.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0071-77",
   "jp": "い、嫌ですわ‥‥。年上をからかっては‥‥。",
-  "en": "",
+  "en": "Oh, stop it... You mustn't tease your elders...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0071-79",
   "jp": "からかってなどおらぬ。なあ、{given}よ。",
-  "en": "",
+  "en": "We are not teasing you. Are we, {given}?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0071-81",
   "jp": "ええ。",
-  "en": "",
+  "en": "Nope.",
   "box": "message"
  },
  {
   "id": "ev0071-82",
   "jp": "あ、ありがとうございます‥‥。",
-  "en": "",
+  "en": "Th-Thank you very much...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0071-84",
   "jp": "アリア、他の人の悪口なんて言ったらダメだろ？",
-  "en": "",
+  "en": "Aria, you shouldn't badmouth other people, okay?",
   "box": "message"
  },
  {
   "id": "ev0071-85",
   "jp": "悪口ではない。事実だ。",
-  "en": "",
+  "en": "It is not badmouthing. It is fact.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0071-87",
   "jp": "どんな証拠があって、そんなことを言うんだよ？",
-  "en": "",
+  "en": "What proof do you have to go saying something like that?",
   "box": "message"
  },
  {
   "id": "ev0071-88",
   "jp": "天啓が教えてくれたのだ。\\nみんな、なにかを隠しておると！",
-  "en": "",
+  "en": "A revelation from heaven told me so. They are all hiding something!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0071-90",
   "jp": "ふ、ふたりとも、やめてください！",
-  "en": "",
+  "en": "P-Please stop it, both of you!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0071-92",
   "jp": "あ‥‥す、すいません‥‥。",
-  "en": "",
+  "en": "Ah... S-Sorry...",
   "box": "message"
  },
  {
   "id": "ev0071-93",
   "jp": "菜々が言うならやめるのだ‥‥。",
-  "en": "",
+  "en": "If Nana says so, I shall stop...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0071-95",
   "jp": "みんな、仲良く。ねっ？",
-  "en": "",
+  "en": "Let's all get along. All right?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0071-97",
   "jp": "うむ。",
-  "en": "",
+  "en": "Mm.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0071-99",
   "jp": "（僕がアリアの保護者だとするなら、\\n　差し詰め、呉尾先輩は猛獣使いってところかな。）",
-  "en": "",
+  "en": "(If I'm Aria's guardian, then I guess that makes Kureo-senpai the beast tamer.)",
   "box": "message"
  },
  {
   "id": "ev0071-100",
   "jp": "ああ、そうだ。\\nよろしければ、{family}君もお茶を飲みますか？",
-  "en": "",
+  "en": "Oh, that's right. Would you care for some tea as well, {family}-kun?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0071-102",
   "jp": "えっ、お茶‥‥ですか？",
-  "en": "",
+  "en": "Huh? Tea...?",
   "box": "message"
  },
  {
   "id": "ev0071-103",
   "jp": "水筒に入れてきたんですよ。\\nさっきまでアリアちゃんと一緒に飲んでて。",
-  "en": "",
+  "en": "I brought some in a thermos. Aria-chan and I were drinking it until just now.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0071-105",
   "jp": "菜々の淹れた紅茶は実に美味だぞ。",
-  "en": "",
+  "en": "The black tea Nana brews is truly delicious.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0071-107",
   "jp": "あ、それじゃ、僕も１杯だけ。\\n休み時間も残り少ないですしね。",
-  "en": "",
+  "en": "Oh, then I'll have a cup, too. Just one. There's not much of the break left, after all.",
   "box": "message"
  },
  {
   "id": "ev0071-108",
   "jp": "いざとなれば、わたしの超常グッズで\\n休み時間を無限コンティニューしてくれようぞ。",
-  "en": "",
+  "en": "If need be, I shall use my Paranormal Gadgets to grant this break infinite continues!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0071-110",
   "jp": "（こうして、この休み時間は３人＋αで\\n　ゆったりと過ごした。）",
-  "en": "",
+  "en": "(And so the three of us, plus a couple of extras, spent a relaxing break together.)",
   "box": "message"
  },
  {
   "id": "ev0071-111",
   "jp": "（しかし、この幸せ感たっぷりのイベントが、\\n　次の時限、地獄の尿意に繋がろうとは‥‥。）",
-  "en": "",
+  "en": "(Little did I know that this blissful event would lead to a hellish need to pee during the next class...)",
   "box": "message"
  },
  {
   "id": "ev0071-223",
   "jp": "嘘つきって？",
-  "en": "",
+  "en": "Liars?",
   "box": "choice"
  },
  {
   "id": "ev0071-224",
   "jp": "確かに先輩はね",
-  "en": "",
+  "en": "You're right about Senpai",
   "box": "choice"
  },
  {
   "id": "ev0071-225",
   "jp": "悪口はダメだろ",
-  "en": "",
+  "en": "You shouldn't badmouth people",
   "box": "choice"
  }
 ]

@@ -2,587 +2,587 @@
  {
   "id": "ev0018-20",
   "jp": "（よし、呉尾先輩を誘ってみよう。\\n　そうと決まれば蒸し風呂からは緊急離脱だ！）",
-  "en": "",
+  "en": "(All right, I'll invite Kureo-senpai. And now that that's settled, time for an emergency escape from this sauna!)",
   "box": "message"
  },
  {
   "id": "ev0018-23",
   "jp": "おはようございます、呉尾先輩。\\n‥‥お祈り、ですか？",
-  "en": "",
+  "en": "Good morning, Kureo-senpai. ...Are you praying?",
   "box": "message"
  },
  {
   "id": "ev0018-25",
   "jp": "はい。今日は曾祖父の命日ですから。\\n‥‥と言っても、私は面識がないのですけどね。",
-  "en": "",
+  "en": "Yes. Today is the anniversary of my great-grandfather's death. ...Although I never met him myself.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-27",
   "jp": "もしかして、戦争で？",
-  "en": "",
+  "en": "Was it in the war, by any chance?",
   "box": "message"
  },
  {
   "id": "ev0018-28",
   "jp": "いいえ。病気だと曾祖母から聞いています。",
-  "en": "",
+  "en": "No. My great-grandmother told me that it was an illness.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-30",
   "jp": "確かに曾祖父は絶望的な戦地へ行ってたそうですが、\\n奇跡的に生き延びて帰ってきたそうです。",
-  "en": "",
+  "en": "He was indeed sent to a hopeless battlefield, but I hear that he miraculously survived and came home.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-32",
   "jp": "そうなんですか。",
-  "en": "",
+  "en": "Is that so...",
   "box": "message"
  },
  {
   "id": "ev0018-33",
   "jp": "ああ、私ばかり喋ってしまって、ごめんなさい。\\nそれで、私になにかご用でしょうか？",
-  "en": "",
+  "en": "Oh, forgive me, I have been doing all the talking. So, was there something you wanted from me?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-35",
   "jp": "実は、一緒に海でもどうかなと‥‥。",
-  "en": "",
+  "en": "Actually, I was wondering if you'd like to go to the beach with me...",
   "box": "message"
  },
  {
   "id": "ev0018-36",
   "jp": "まあ、海ですか。",
-  "en": "",
+  "en": "Oh my, the beach?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-38",
   "jp": "でも、私なんかが行っていいんでしょうか‥‥？",
-  "en": "",
+  "en": "But is it really all right for someone like me to go...?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-40",
   "jp": "海水浴を楽しんでいる人たちを\\n不幸にしてしまったら、どう責任を取れば‥‥。",
-  "en": "",
+  "en": "If I brought misfortune to the people enjoying their day at the beach, how could I ever make it up to them...?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-42",
   "jp": "海はみんなのモノですよ。\\n呉尾先輩にも行く権利はありますから！",
-  "en": "",
+  "en": "The sea belongs to everyone. You've got a right to go there too, Kureo-senpai!",
   "box": "message"
  },
  {
   "id": "ev0018-43",
   "jp": "しかし‥‥。",
-  "en": "",
+  "en": "But...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-45",
   "jp": "だ、だったら‥‥\\n僕とあまり離れないようにしてください。",
-  "en": "",
+  "en": "I-In that case... please don't stray too far from me.",
   "box": "message"
  },
  {
   "id": "ev0018-48",
   "jp": "他の人への降りかかる分、\\n僕がぜんぶ受け止めてみせますから！",
-  "en": "",
+  "en": "Whatever's going to rain down on other people, I'll take every last bit of it myself!",
   "box": "message"
  },
  {
   "id": "ev0018-49",
   "jp": "そんな‥‥！？",
-  "en": "",
+  "en": "You can't mean that...!?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-51",
   "jp": "僕なら大丈夫ですから！",
-  "en": "",
+  "en": "I'll be fine, really!",
   "box": "message"
  },
  {
   "id": "ev0018-52",
   "jp": "あ‥‥ありがとうございます、{family}君。",
-  "en": "",
+  "en": "Ah... Thank you very much, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-54",
   "jp": "じゃあ、２人分の外出届、出してくるんで、\\n先輩は支度してきてください。",
-  "en": "",
+  "en": "Okay, I'll go hand in requests to leave campus for the two of us, so please go and get ready.",
   "box": "message"
  },
  {
   "id": "ev0018-57",
   "jp": "（こうして僕たちふたり＋αはバスに乗り、\\n　近くの海水浴場へやってきた。）",
-  "en": "",
+  "en": "(And so the two of us, plus a couple extra, got on the bus and came to a nearby beach.)",
   "box": "message"
  },
  {
   "id": "ev0018-58",
   "jp": "思ったより空いててよかった。\\nそれより、呉尾先輩はまだかな‥‥？",
-  "en": "",
+  "en": "I'm glad it's not as crowded as I thought. Anyway, is Kureo-senpai still not ready...?",
   "box": "message"
  },
  {
   "id": "ev0018-59",
   "jp": "お、お待たせしてすみません‥‥。",
-  "en": "",
+  "en": "I-I'm sorry to have kept you waiting...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-61",
   "jp": "（先輩の性格がそのまんま出たような、\\n　おとなしめの水着だな‥‥。）",
-  "en": "",
+  "en": "(That's a pretty modest swimsuit... It's like her personality in swimsuit form...)",
   "box": "message"
  },
  {
   "id": "ev0018-63",
   "jp": "アッアッ‥‥！",
-  "en": "",
+  "en": "Eek, eek...!",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0018-64",
   "jp": "まあ‥‥じろじろ見るな、このエッチ野郎なんて、\\n言ったら失礼ですよ、アレクサンドロス。",
-  "en": "",
+  "en": "Oh my... \"Stop staring, you dirty pervert\"? It's rude to say such things, Alexandros.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-66",
   "jp": "え、えーと‥‥僕はジロジロなんて見てないからね、\\nアレクサンドロス？",
-  "en": "",
+  "en": "U-Uh... I'm not staring at all, okay, Alexandros?",
   "box": "message"
  },
  {
   "id": "ev0018-69",
   "jp": "えっ？　水着姿が魅力的でないと言うのかだなんて、\\n聞いてはいけませんよ、プトレマイオス。",
-  "en": "",
+  "en": "Oh? \"Are you saying she isn't attractive in a swimsuit?\" You mustn't ask him that, Ptolemaios.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-71",
   "jp": "清楚な感じで、素敵な水着だと思います。\\nそれに、先輩によく似合ってますし。",
-  "en": "",
+  "en": "I think it's a lovely swimsuit, very neat and elegant. And it looks great on you, too.",
   "box": "message"
  },
  {
   "id": "ev0018-72",
   "jp": "あ、ありがとうございます‥‥。\\n‥‥な、なんだか照れてしまいますね‥‥。",
-  "en": "",
+  "en": "Th-Thank you very much... ...I-I feel a little bashful now...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-74",
   "jp": "はは‥‥。\\n（照れられると、こっちまで照れちゃうよ‥‥。）",
-  "en": "",
+  "en": "Haha... (When she gets bashful, it makes me bashful, too...)",
   "box": "message"
  },
  {
   "id": "ev0018-75",
   "jp": "似合ってるとは思いますが、少し地味な気が‥‥。",
-  "en": "",
+  "en": "I think it looks good on you, but it's maybe a little plain...",
   "box": "message"
  },
  {
   "id": "ev0018-76",
   "jp": "そうですよね‥‥。自分でもわかってるんです。\\nですが、これ以上派手なのはちょっと‥‥。",
-  "en": "",
+  "en": "It is, isn't it...? I am aware of it myself. But anything flashier than this would be a bit...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-78",
   "jp": "ちょっと、プトレマイオス！\\nそんなことを言うものではありませんよ。",
-  "en": "",
+  "en": "Now, now, Ptolemaios! That is not a nice thing to say.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-80",
   "jp": "あの‥‥なんて言ったんですか？",
-  "en": "",
+  "en": "Um... What did he say?",
   "box": "message"
  },
  {
   "id": "ev0018-81",
   "jp": "‥‥さすがに失礼すぎて、私の口からは言えません。",
-  "en": "",
+  "en": "...It is far too rude for me to repeat.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-83",
   "jp": "落ち着いてて、大人っぽいですよ。\\nなんか、僕がガキに見えちゃいますね‥‥。",
-  "en": "",
+  "en": "It's elegant and really grown-up. I kind of look like a little kid next to you...",
   "box": "message"
  },
  {
   "id": "ev0018-84",
   "jp": "そんなこと、ありませんよ！\\n{family}君の方こそ、若者らしくて素敵です！",
-  "en": "",
+  "en": "That isn't true at all! You are the one who looks wonderful, {family}-kun, so young and lively!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-86",
   "jp": "あ‥‥えっと‥‥な、なにを言ってるのかしら？\\nいけませんよ、アレクサンドロスったら。",
-  "en": "",
+  "en": "Ah... Um... Wh-What in the world are you saying? That is very naughty of you, Alexandros.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-88",
   "jp": "（‥‥ブンブン首を振ってますけど？）",
-  "en": "",
+  "en": "(...Then why's he shaking his head like crazy?)",
   "box": "message"
  },
  {
   "id": "ev0018-89",
   "jp": "それはそうと、アレクサンドロスたちはどうします？\\n一緒に連れてくわけにはいきませんよね？",
-  "en": "",
+  "en": "Anyway, what do we do about Alexandros and Ptolemaios? We can't really take them in with us, can we?",
   "box": "message"
  },
  {
   "id": "ev0018-90",
   "jp": "大丈夫です。\\nこう見えても、彼らは泳ぎも達者なんですよ。",
-  "en": "",
+  "en": "It will be all right. They may not look it, but they are both excellent swimmers.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-92",
   "jp": "そうなんですか‥‥？\\n（もしかして、学校のプールで一緒に‥‥？）",
-  "en": "",
+  "en": "Are they really...? (Wait, does she swim with them in the school pool...?)",
   "box": "message"
  },
  {
   "id": "ev0018-93",
   "jp": "では、そろそろ泳ぎましょうか？",
-  "en": "",
+  "en": "Well then, shall we go for a swim?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-95",
   "jp": "了解です。",
-  "en": "",
+  "en": "Roger that.",
   "box": "message"
  },
  {
   "id": "ev0018-96",
   "jp": "ふう‥‥だいぶ泳ぎましたね。",
-  "en": "",
+  "en": "Phew... We've done quite a bit of swimming.",
   "box": "message"
  },
  {
   "id": "ev0018-97",
   "jp": "ええ。そろそろ身体が冷えてきましたし、\\n一旦上がりましょう。",
-  "en": "",
+  "en": "Yes. I'm starting to feel a little chilly, so let us get out for a while.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-99",
   "jp": "そうですね。\\n特にプトレマイオスの体温が心配ですし。",
-  "en": "",
+  "en": "Good idea. I'm especially worried about Ptolemaios's body temperature.",
   "box": "message"
  },
  {
   "id": "ev0018-100",
   "jp": "うふふ、身を案じてくれてありがとう、と\\nプトレマイオスが言ってますわ。",
-  "en": "",
+  "en": "Ufufu. \"Thank you for your concern,\" says Ptolemaios.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-102",
   "jp": "じゃあ、浜へ向かって泳ぎ‥‥",
-  "en": "",
+  "en": "Okay, let's swim for the shore--",
   "box": "message"
  },
  {
   "id": "ev0018-103",
   "jp": "ぐうっ‥‥！！\\n（やっべ、足がつりやがった‥‥！？）",
-  "en": "",
+  "en": "Ngh...!! (Oh, crap, my leg's cramping up...!?)",
   "box": "message"
  },
  {
   "id": "ev0018-104",
   "jp": "どうかしましたか？",
-  "en": "",
+  "en": "Is something the matter?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-106",
   "jp": "あっ、右足がつって‥‥。\\nでも、大丈夫です。治し方は知ってますから。",
-  "en": "",
+  "en": "Ah, my right leg's cramping... But it's okay. I know how to fix it.",
   "box": "message"
  },
  {
   "id": "ev0018-107",
   "jp": "いちちちち‥‥！！\\n（うっそ、左腕がクラゲに！？）",
-  "en": "",
+  "en": "Ow, ow, ow, ow...!! (No way, a jellyfish got my left arm!?)",
   "box": "message"
  },
  {
   "id": "ev0018-108",
   "jp": "{family}君、今、助けに行きます！",
-  "en": "",
+  "en": "{family}-kun, I'm coming to help you!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-110",
   "jp": "こっちには、友達になれそうもない奴がいます！\\n来ちゃダメです‥‥ゴボゴボッ‥‥。",
-  "en": "",
+  "en": "There's something over here I don't think we can be friends with! Don't come any closer... Blub, blub...",
   "box": "message"
  },
  {
   "id": "ev0018-111",
   "jp": "（うっ‥‥ダメだ‥‥沈む‥‥。\\n　‥‥息が‥‥苦しい‥‥。）",
-  "en": "",
+  "en": "(Urgh... It's no use... I'm sinking... ...I can't... breathe...)",
   "box": "message"
  },
  {
   "id": "ev0018-112",
   "jp": "（‥‥くそ‥‥僕の命運もここまでか‥‥。）",
-  "en": "",
+  "en": "(...Damn it... So this is where my luck runs out...)",
   "box": "message"
  },
  {
   "id": "ev0018-114",
   "jp": "クアーッ！",
-  "en": "",
+  "en": "Kwaaah!",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0018-115",
   "jp": "（ん？　今の、なんの声だ？\\n　まさか、溺れた僕を食べに来たサメとか！？）",
-  "en": "",
+  "en": "(Hm? What was that sound? Don't tell me it's a shark that's come to eat me now that I'm drowning!?)",
   "box": "message"
  },
  {
   "id": "ev0018-116",
   "jp": "（く、喰われるーっ！）",
-  "en": "",
+  "en": "(I-I'm gonna be eaten!)",
   "box": "message"
  },
  {
   "id": "ev0018-117",
   "jp": "（‥‥って、あれ‥‥？　海面に向かってる？\\n　いったい、なにが‥‥？）",
-  "en": "",
+  "en": "(...Wait, huh...? I'm heading for the surface? What on earth is going on...?)",
   "box": "message"
  },
  {
   "id": "ev0018-118",
   "jp": "ゲホッゲホッ‥‥。",
-  "en": "",
+  "en": "Cough, cough...",
   "box": "message"
  },
  {
   "id": "ev0018-119",
   "jp": "{family}君、しっかりして！",
-  "en": "",
+  "en": "{family}-kun, stay with me!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-121",
   "jp": "んっ‥‥んんーっ‥‥。\\nあ‥‥呉尾‥‥先輩‥‥？",
-  "en": "",
+  "en": "Ngh... Nnngh... Ah... Kureo... senpai...?",
   "box": "message"
  },
  {
   "id": "ev0018-122",
   "jp": "ああ、よかったあ‥‥。",
-  "en": "",
+  "en": "Oh, thank goodness...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-124",
   "jp": "えっ、ウミガメ‥‥？\\nもしかして、ウミガメに助けられたの、僕‥‥？",
-  "en": "",
+  "en": "Huh, a sea turtle...? Wait, was I just rescued by a sea turtle...?",
   "box": "message"
  },
  {
   "id": "ev0018-125",
   "jp": "ええ。この顔はハトメヒトに間違いないですわ。\\nありがとう、ハトメヒト。",
-  "en": "",
+  "en": "Yes. I would know this face anywhere, it is Hatmehit. Thank you, Hatmehit.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-128",
   "jp": "クアックアッ！",
-  "en": "",
+  "en": "Kwah, kwah!",
   "box": "message",
   "speaker": "ハトメヒト"
  },
  {
   "id": "ev0018-129",
   "jp": "ええっと‥‥先輩の飼ってるウミガメなんですか？",
-  "en": "",
+  "en": "Uh... Is this a sea turtle you keep as a pet?",
   "box": "message"
  },
  {
   "id": "ev0018-130",
   "jp": "私の実家では、毎年ウミガメを孵化させて、\\nある程度大きくなったら海に放しているんです。",
-  "en": "",
+  "en": "At my family home, we hatch sea turtles every year and release them into the sea once they have grown big enough.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-132",
   "jp": "この子もその中の１匹です。うふふ。",
-  "en": "",
+  "en": "This little one is one of them. Ufufu.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-134",
   "jp": "（やっぱり海の生き物も飼ってるんだ‥‥。）",
-  "en": "",
+  "en": "(So they do keep sea creatures, too...)",
   "box": "message"
  },
  {
   "id": "ev0018-135",
   "jp": "はい、到着っと！",
-  "en": "",
+  "en": "Okay, here we are!",
   "box": "message"
  },
  {
   "id": "ev0018-136",
   "jp": "‥‥私のせいでまた、\\nあなたに不幸が降りかかってしまい、ごめんなさい。",
-  "en": "",
+  "en": "...I am sorry. Because of me, misfortune has befallen you yet again.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-138",
   "jp": "なにを言ってるんですか。\\n先輩がいたから僕は生きて帰ってこれたんですよ？",
-  "en": "",
+  "en": "What are you talking about? It's because you were there that I made it back alive, you know?",
   "box": "message"
  },
  {
   "id": "ev0018-139",
   "jp": "今日は助けてもらってありがとうございました！",
-  "en": "",
+  "en": "Thank you for saving me today!",
   "box": "message"
  },
  {
   "id": "ev0018-140",
   "jp": "‥‥{family}君。",
-  "en": "",
+  "en": "...{family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-142",
   "jp": "ちょっとしたアクシデントは行楽のスパイスですよ。\\nまた、どっか遊びに誘ってもいいですか？",
-  "en": "",
+  "en": "A little accident is the spice of any outing. Is it okay if I invite you out somewhere again?",
   "box": "message"
  },
  {
   "id": "ev0018-143",
   "jp": "‥‥ええ、もちろんです。\\n私なんかでよろしければ‥‥‥‥。",
-  "en": "",
+  "en": "...Yes, of course. If you don't mind being with only me...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-145",
   "jp": "『なんか』なんて要らないっスよ。",
-  "en": "",
+  "en": "You can drop the \"only.\"",
   "box": "message"
  },
  {
   "id": "ev0018-146",
   "jp": "ありがとうございます。\\nこんなに楽しかった海は初めてです。",
-  "en": "",
+  "en": "Thank you very much. I have never had such a lovely time at the beach before.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-148",
   "jp": "アッアッアッアッ！",
-  "en": "",
+  "en": "Eek, eek, eek, eek!",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0018-149",
   "jp": "彼らも喜んでます。\\nまた遊びに連れて行ってほしいそうです。",
-  "en": "",
+  "en": "They are delighted, too. They say they would like you to take them out again.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-151",
   "jp": "ははは、それはよかった。\\n‥‥ああ、じゃあ今日はこの辺で失礼しますね。",
-  "en": "",
+  "en": "Hahaha, I'm glad to hear that. ...Oh, well, I'd better get going for today.",
   "box": "message"
  },
  {
   "id": "ev0018-152",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0018-154",
   "jp": "（アクシデントは行楽のスパイスなんて、\\n　カッコつけすぎたかなあ‥‥？）",
-  "en": "",
+  "en": "(\"An accident is the spice of any outing\"... Was I trying too hard to sound cool...?)",
   "box": "message"
  },
  {
   "id": "ev0018-155",
   "jp": "（でもまあ、呉尾先輩を笑顔にできたんだから、\\n　よしとするか。）",
-  "en": "",
+  "en": "(Well, I did get Kureo-senpai to smile, so I'll call it a win.)",
   "box": "message"
  },
  {
   "id": "ev0018-264",
   "jp": "よく似合ってます",
-  "en": "",
+  "en": "It looks great on you",
   "box": "choice"
  },
  {
   "id": "ev0018-265",
   "jp": "少し地味な気が‥‥",
-  "en": "",
+  "en": "It's maybe a little plain...",
   "box": "choice"
  },
  {
   "id": "ev0018-266",
   "jp": "大人っぽいですね",
-  "en": "",
+  "en": "It's really grown-up",
   "box": "choice"
  }
 ]

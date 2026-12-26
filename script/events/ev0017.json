@@ -2,320 +2,320 @@
  {
   "id": "ev0017-20",
   "jp": "（よし、まずはプールでひと泳ぎといこうか！\\n　クールダウンすれば、課題だってはかどるし！）",
-  "en": "",
+  "en": "(All right, first up, a swim in the pool! Once I've cooled down, I'll breeze through my assignments, too!)",
   "box": "message"
  },
  {
   "id": "ev0017-23",
   "jp": "（そうと決まれば、さっそく準備しないとな。）",
-  "en": "",
+  "en": "(Now that that's settled, I'd better get my things ready.)",
   "box": "message"
  },
  {
   "id": "ev0017-24",
   "jp": "あっ、おはようございます、呉尾先輩！",
-  "en": "",
+  "en": "Ah, good morning, Kureo-senpai!",
   "box": "message"
  },
  {
   "id": "ev0017-26",
   "jp": "おはようございます、{family}君。\\n朝から水泳ですか？",
-  "en": "",
+  "en": "Good morning, {family}-kun. Are you going swimming this early?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-28",
   "jp": "ええ、まあ。まずはクールダウンってヤツですよ。\\nこの時間なら空いてると思って。‥‥先輩は？",
-  "en": "",
+  "en": "Yeah, pretty much. I figured I'd start by cooling down. And it should be empty at this hour. ...What about you?",
   "box": "message"
  },
  {
   "id": "ev0017-29",
   "jp": "私も同じです。\\nもっとも、ひと泳ぎは先程、済ませましたけど。",
-  "en": "",
+  "en": "The same as you. Although I have already finished my swim.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-31",
   "jp": "えっ、もう？　まだ、部の朝練の子が\\nチラホラいるくらいの時間なのに‥‥。",
-  "en": "",
+  "en": "Huh, already? But it's so early, there are only a few kids from the team here for morning practice...",
   "box": "message"
  },
  {
   "id": "ev0017-32",
   "jp": "‥‥だって、私がみんなの泳ぎたい時間に泳いだら、\\n大迷惑でしょう‥‥？",
-  "en": "",
+  "en": "...Well, if I swam at a time when everyone else wants to, I would be a terrible nuisance to them, wouldn't I...?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-34",
   "jp": "‥‥そ、そんなことは‥‥。\\n（ないですと言ってやれん自分がもどかしい‥‥。）",
-  "en": "",
+  "en": "...Th-That's... (I can't bring myself to say \"not true,\" and it's so frustrating...)",
   "box": "message"
  },
  {
   "id": "ev0017-35",
   "jp": "とにかく、そういうネガティブ思考はダメです。\\nまずはそこから直しましょう。",
-  "en": "",
+  "en": "Anyway, no more negative thinking like that. Let's start by fixing that part.",
   "box": "message"
  },
  {
   "id": "ev0017-36",
   "jp": "そ、そうですよね。\\n私も極力明るく振る舞ってるつもりなんですけど。",
-  "en": "",
+  "en": "Y-Yes, you are right. I do try to act as cheerfully as I can, but...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-39",
   "jp": "それはそうと、先輩はこれからどちらへ？\\nやっぱり課題着手とか？",
-  "en": "",
+  "en": "By the way, where are you off to now? Are you getting started on your assignments, too?",
   "box": "message"
  },
  {
   "id": "ev0017-40",
   "jp": "そうしたいのは山々なんですけれど、\\n法事があるので、これから実家へ向かうんですよ。",
-  "en": "",
+  "en": "I would dearly love to, but there is a memorial service, so I am on my way to my family home.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-42",
   "jp": "法事って、どなたの？",
-  "en": "",
+  "en": "A memorial service? For whom?",
   "box": "message"
  },
  {
   "id": "ev0017-43",
   "jp": "曾祖母の７年忌です。\\n実家での宿泊許可も特別に頂きました。",
-  "en": "",
+  "en": "It is my great-grandmother's seventh-year memorial. I even received special permission to stay the night there.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-45",
   "jp": "久々に実家の動物たちの世話が出来るので、\\nとても嬉しいです。",
-  "en": "",
+  "en": "I shall get to look after the animals at home for the first time in a while, so I am very happy.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-47",
   "jp": "（実家にもいろいろいるのか‥‥。）",
-  "en": "",
+  "en": "(So she's got all kinds of them at home, too...)",
   "box": "message"
  },
  {
   "id": "ev0017-48",
   "jp": "うふふ、甘えん坊のホルス、大きくなったかしら？",
-  "en": "",
+  "en": "Ufufu, I wonder if my little Horus has gotten bigger? He is such a cuddly boy.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-50",
   "jp": "ホルス？　えーと‥‥イヌ、ですか？",
-  "en": "",
+  "en": "Horus? Uh... Is that... a dog?",
   "box": "message"
  },
  {
   "id": "ev0017-51",
   "jp": "いいえ、カバです。",
-  "en": "",
+  "en": "No, he is a hippo.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-53",
   "jp": "カ、カバっスか！？\\n（大きくなるにも程があるだろ！？）",
-  "en": "",
+  "en": "A h-hippo!? (There's \"getting bigger,\" and then there's that!)",
   "box": "message"
  },
  {
   "id": "ev0017-54",
   "jp": "家に帰ると、必ず一緒に泳いであげるんですよ。",
-  "en": "",
+  "en": "Whenever I go home, I always go swimming with him.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-56",
   "jp": "へ、へえ‥‥プールがあるんですね‥‥。",
-  "en": "",
+  "en": "O-Oh... So you have a pool there...",
   "box": "message"
  },
  {
   "id": "ev0017-57",
   "jp": "{family}君は、カバはお好きですか？",
-  "en": "",
+  "en": "{family}-kun, do you like hippos?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-59",
   "jp": "え、えーと‥‥ウナギの蒲焼きなら‥‥。",
-  "en": "",
+  "en": "U-Uh... Well, I like hip-hop...",
   "box": "message"
  },
  {
   "id": "ev0017-62",
   "jp": "まあ、プトレマイオスったら、世界中のカバに\\n謝れだなんて、そんなこと言ってはいけませんよ。",
-  "en": "",
+  "en": "Oh my, Ptolemaios. You mustn't tell him to apologize to every hippo in the world.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-64",
   "jp": "（‥‥プトレマイオスは\\n　そんなこと言ってないと思うんだけどな‥‥。）",
-  "en": "",
+  "en": "(...I really don't think Ptolemaios is saying that...)",
   "box": "message"
  },
  {
   "id": "ev0017-65",
   "jp": "意外とかわいいですよね。ピクピク動く耳とか。",
-  "en": "",
+  "en": "They're cuter than you'd think, aren't they? Like the way their ears twitch.",
   "box": "message"
  },
  {
   "id": "ev0017-66",
   "jp": "それはもう、とってもかわいいですよ。うふふ。",
-  "en": "",
+  "en": "Oh yes, they are ever so cute. Ufufu.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-68",
   "jp": "（呉尾先輩って、ほんとに動物好きなんだな。）",
-  "en": "",
+  "en": "(Kureo-senpai really does love animals, doesn't she?)",
   "box": "message"
  },
  {
   "id": "ev0017-69",
   "jp": "凶暴な動物だって聞いたことがありますけど、\\n怖くはないですか？",
-  "en": "",
+  "en": "I've heard they're ferocious animals. Aren't you scared?",
   "box": "message"
  },
  {
   "id": "ev0017-70",
   "jp": "心を開放すれば怖くなんかありませんよ。\\n生きとし生きるもの、すべてがわかりあえます。",
-  "en": "",
+  "en": "There is nothing to be scared of if you open your heart. All living things can come to understand one another.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-72",
   "jp": "ミミズだって、コブラだって、カギムシだって、\\nみんなみんな友達です。",
-  "en": "",
+  "en": "Earthworms, cobras, velvet worms... Each and every one of them is our friend.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-74",
   "jp": "（カギムシって、なに！？）",
-  "en": "",
+  "en": "(What the heck is a velvet worm!?)",
   "box": "message"
  },
  {
   "id": "ev0017-76",
   "jp": "アッアッアッ！",
-  "en": "",
+  "en": "Eek, eek, eek!",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0017-77",
   "jp": "そうですわね。そろそろ行かないと、\\nバスに乗り遅れてしまいますね。",
-  "en": "",
+  "en": "Yes, you are right. If we don't leave soon, we shall miss our bus.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-79",
   "jp": "それでは{family}君、ごきげんよう。",
-  "en": "",
+  "en": "Well then, {family}-kun, good day to you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0017-81",
   "jp": "法事にはふさわしくない言葉かもしれませんが、\\n楽しんできてくださいね。",
-  "en": "",
+  "en": "Maybe this isn't the right thing to say about a memorial service, but have a good time.",
   "box": "message"
  },
  {
   "id": "ev0017-84",
   "jp": "（それにしても、カバ飼ってるとはな‥‥。\\n　まさか、実家が動物園ってことはないよな？）",
-  "en": "",
+  "en": "(Still, I can't believe she keeps a hippo... Her family home isn't actually a zoo, is it?)",
   "box": "message"
  },
  {
   "id": "ev0017-85",
   "jp": "（う～む‥‥。）",
-  "en": "",
+  "en": "(Hmmm...)",
   "box": "message"
  },
  {
   "id": "ev0017-87",
   "jp": "危ない！！　よけろ！！",
-  "en": "",
+  "en": "Look out!! Get out of the way!!",
   "box": "message",
   "speaker": "男子水球部員"
  },
  {
   "id": "ev0017-88",
   "jp": "えっ‥‥？",
-  "en": "",
+  "en": "Huh...?",
   "box": "message"
  },
  {
   "id": "ev0017-89",
   "jp": "ぐああっはっ！？",
-  "en": "",
+  "en": "Gwaaagh!?",
   "box": "message"
  },
  {
   "id": "ev0017-90",
   "jp": "きょ、今日は水球のボールかよ‥‥。",
-  "en": "",
+  "en": "S-So today it's a water polo ball...",
   "box": "message"
  },
  {
   "id": "ev0017-91",
   "jp": "（保健室で意識を取り戻した時、\\n　太陽は既に西に沈みかけていた。）",
-  "en": "",
+  "en": "(By the time I came to in the infirmary, the sun was already sinking in the west.)",
   "box": "message"
  },
  {
   "id": "ev0017-92",
   "jp": "（はあ‥‥クールダウンするはずが、\\n　ノックダウンする羽目になるとはな‥‥。）",
-  "en": "",
+  "en": "(Haah... I was supposed to get cooled down, not knocked down...)",
   "box": "message"
  },
  {
   "id": "ev0017-94",
   "jp": "菜々の{given}への興味が上がった",
-  "en": "",
+  "en": "Nana's interest in {given} rose",
   "box": "message"
  },
  {
   "id": "ev0017-189",
   "jp": "蒲焼きなら‥‥",
-  "en": "",
+  "en": "Well, I like hip-hop...",
   "box": "choice"
  },
  {
   "id": "ev0017-190",
   "jp": "意外とかわいいですよね",
-  "en": "",
+  "en": "They're cuter than you'd think",
   "box": "choice"
  },
  {
   "id": "ev0017-191",
   "jp": "凶暴では？",
-  "en": "",
+  "en": "Aren't they ferocious?",
   "box": "choice"
  }
 ]

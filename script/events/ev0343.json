@@ -2,212 +2,212 @@
  {
   "id": "ev0343-19",
   "jp": "柴さん、そこ空いてるみたいだけど、\\n相席してもいいかな？",
-  "en": "",
+  "en": "Shiba-san, that seat looks free. Mind if I join you?",
   "box": "message"
  },
  {
   "id": "ev0343-23",
   "jp": "‥‥と、特に問題はない。\\n‥‥普段から隣同士なわけだからな‥‥。",
-  "en": "",
+  "en": "...I-I see no particular problem. ...We are always next to each other as it is...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0343-25",
   "jp": "うん、ありがとう。\\n‥‥よいしょっと。",
-  "en": "",
+  "en": "Great, thanks. ...And down we go.",
   "box": "message"
  },
  {
   "id": "ev0343-26",
   "jp": "相変わらず、野菜中心なんだね、お昼。",
-  "en": "",
+  "en": "Your lunch is mostly vegetables again, huh?",
   "box": "message"
  },
  {
   "id": "ev0343-27",
   "jp": "‥‥今日は『なす味噌炒め定食』を頼んでみた。",
-  "en": "",
+  "en": "...Today I tried ordering the 'miso-fried eggplant set meal'.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0343-29",
   "jp": "それって、\\n『肉なす味噌炒め定食を肉抜きで』って頼むの？",
-  "en": "",
+  "en": "So do you order it like, 'The miso-fried pork and eggplant set meal, hold the pork'?",
   "box": "message"
  },
  {
   "id": "ev0343-30",
   "jp": "いや、食堂の人も心得たもので、\\nさっき私が言ったメニューで作ってくれるんだ。",
-  "en": "",
+  "en": "No, the cafeteria staff know me well by now. They make it for me under the name I just told you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0343-32",
   "jp": "あれ‥‥？　柴さんの食べてるメニュー、\\nなんか、他の人のと少し違う気が‥‥。",
-  "en": "",
+  "en": "Huh...? What you're eating looks a little different from what everybody else has, Shiba-san...",
   "box": "message"
  },
  {
   "id": "ev0343-33",
   "jp": "他の人のは『肉なす味噌炒め定食』だが、\\n私のは『なす味噌炒め定食』だからな‥‥。",
-  "en": "",
+  "en": "Theirs is the 'miso-fried pork and eggplant set meal', but mine is the 'miso-fried eggplant set meal', you see...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0343-41",
   "jp": "そうなんだ‥‥。\\n（『選ばれし巫女』って、大変なんだな‥‥。）",
-  "en": "",
+  "en": "I see... (Being a 'Chosen Shrine Maiden' sure is tough...)",
   "box": "message"
  },
  {
   "id": "ev0343-42",
   "jp": "{family}君には、\\n食べてはいけない物とかはないのか？",
-  "en": "",
+  "en": "Is there anything that you must not eat, {family}-kun?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0343-44",
   "jp": "え‥‥？　特にないなあ。\\n体質的にも、宗教的にも‥‥。",
-  "en": "",
+  "en": "Huh...? Not really. No allergies, no religious rules...",
   "box": "message"
  },
  {
   "id": "ev0343-45",
   "jp": "強いて言えば、\\nかき氷と天ぷらを一緒に食べないことくらいかな。",
-  "en": "",
+  "en": "If I had to name something, I guess I don't eat shaved ice together with tempura.",
   "box": "message"
  },
  {
   "id": "ev0343-46",
   "jp": "食べ合わせというものだな。\\n科学的な根拠はあまりないそうだが、私も守る方だ。",
-  "en": "",
+  "en": "Ah, foods that must not be combined. They say there is little scientific basis for it, but I observe those rules, too.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0343-47",
   "jp": "ああ、やっぱりねえ。",
-  "en": "",
+  "en": "Ah, I figured you would.",
   "box": "message"
  },
  {
   "id": "ev0343-48",
   "jp": "じゃあさ、柴さんの好きな食べ物って、なに？",
-  "en": "",
+  "en": "So, what's your favorite food, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0343-49",
   "jp": "そうだな‥‥。\\nいろいろあるが、１番は甘‥‥",
-  "en": "",
+  "en": "Let me see... There are many, but what I like best is de...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0343-50",
   "jp": "甘‥‥？",
-  "en": "",
+  "en": "De...?",
   "box": "message"
  },
  {
   "id": "ev0343-51",
   "jp": "あ、天草下島産のアオサ汁だ。\\n‥‥カボチャの煮っ転がしとかも好きだな‥‥。",
-  "en": "",
+  "en": "D-Delicious aosa seaweed soup, from Shimoshima Island in Amakusa. ...I also like simmered pumpkin and such...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0343-52",
   "jp": "天草下島？　他のアオサと違うの？",
-  "en": "",
+  "en": "Shimoshima Island? Is it any different from other aosa?",
   "box": "message"
  },
  {
   "id": "ev0343-53",
   "jp": "え‥‥？　あ‥‥その、なんというか‥‥\\n微妙に違うんだよ、微妙にな‥‥。",
-  "en": "",
+  "en": "Huh...? Ah... Well, how should I put it... It is subtly different. Yes, subtly...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0343-55",
   "jp": "へえ、素朴な物が好みなんだね。",
-  "en": "",
+  "en": "Wow, so you like simple, homey food.",
   "box": "message"
  },
  {
   "id": "ev0343-56",
   "jp": "え？　あ、ああ、まあな‥‥。",
-  "en": "",
+  "en": "Huh? Y-Yes, I suppose so...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0343-58",
   "jp": "そのアオサをふり掛けた\\nお好み焼きなども好きだな‥‥。",
-  "en": "",
+  "en": "I also like things such as okonomiyaki, sprinkled with that same aosa...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0343-59",
   "jp": "あ、お好み焼きなら僕も好きだよ。\\n（柴さんの食べるのって、具はキャベツのみとか？）",
-  "en": "",
+  "en": "Oh, I like okonomiyaki, too. (Does the kind Shiba-san eats have only cabbage in it, or what?)",
   "box": "message"
  },
  {
   "id": "ev0343-60",
   "jp": "‥‥なんか、今、ごまかさなかった？",
-  "en": "",
+  "en": "...Did you just kind of dodge the question?",
   "box": "message"
  },
  {
   "id": "ev0343-61",
   "jp": "うっ‥‥。な、なにを言う！？　失礼な！",
-  "en": "",
+  "en": "Urk... Wh-What are you saying!? How rude!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0343-63",
   "jp": "ご、ごめん、悪かったよ、ほんと。",
-  "en": "",
+  "en": "S-Sorry, my bad, really.",
   "box": "message"
  },
  {
   "id": "ev0343-64",
   "jp": "わ、わかればいいんだ‥‥。",
-  "en": "",
+  "en": "S-So long as you understand...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0343-65",
   "jp": "（というような話をしながら、\\n　この日の昼休みは柴さんとお昼した。）",
-  "en": "",
+  "en": "(And chatting about things like that, I spent the day's lunch break eating with Shiba-san.)",
   "box": "message"
  },
  {
   "id": "ev0343-171",
   "jp": "天草下島？",
-  "en": "",
+  "en": "Shimoshima Island?",
   "box": "choice"
  },
  {
   "id": "ev0343-172",
   "jp": "素朴な物が好みなんだね",
-  "en": "",
+  "en": "So you like simple, homey food",
   "box": "choice"
  },
  {
   "id": "ev0343-173",
   "jp": "‥‥ごまかした？",
-  "en": "",
+  "en": "...Did you dodge the question?",
   "box": "choice"
  }
 ]

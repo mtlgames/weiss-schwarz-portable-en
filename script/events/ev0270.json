@@ -2,308 +2,308 @@
  {
   "id": "ev0270-32",
   "jp": "準優勝とかは意味がないから！\\n絶対にてっぺんにのし上がるわよ！　いいわね！？",
-  "en": "",
+  "en": "Second place and all that is worthless, okaaay!? We're clawing our way to the very top, no matter what! Got iiit!?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0270-35",
   "jp": "おーっ！！",
-  "en": "",
+  "en": "Yeahhh!!",
   "box": "message",
   "speaker": "クラス全員"
  },
  {
   "id": "ev0270-36",
   "jp": "（ははっ、まさにクラス一丸って感じだなあ。\\n　よーし、僕も頑張るぞ！）",
-  "en": "",
+  "en": "(Haha, now that's what I call a class united. All right, I'm gonna give it my all, too!)",
   "box": "message"
  },
  {
   "id": "ev0270-37",
   "jp": "（‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥応援を。）",
-  "en": "",
+  "en": "(................At cheering.)",
   "box": "message"
  },
  {
   "id": "ev0270-39",
   "jp": "‥‥楽しんでおるようだな、{given}。",
-  "en": "",
+  "en": "...You seem to be enjoying yourself, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-41",
   "jp": "あっ、アリア。‥‥って、なんで制服なんだよ？",
-  "en": "",
+  "en": "Oh, Aria. ...Wait, why are you in your uniform?",
   "box": "message"
  },
  {
   "id": "ev0270-42",
   "jp": "‥‥さては、サボってたな？\\nダメだぞ、学校行事にはきちんと出ないと。",
-  "en": "",
+  "en": "...Don't tell me you were skipping? That's no good. You've got to show up for school events.",
   "box": "message"
  },
  {
   "id": "ev0270-43",
   "jp": "くだらぬ行事だからな、今日１日図書館にでも\\nこもるつもりでおったが‥‥多少、気が変わった。",
-  "en": "",
+  "en": "It is a worthless event, so I had meant to shut myself in the library all day today... But I had a slight change of heart.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-45",
   "jp": "で、どう変わったんだ？",
-  "en": "",
+  "en": "So, what changed?",
   "box": "message"
  },
  {
   "id": "ev0270-46",
   "jp": "{given}があまりにも楽しそうだったから、\\nつい出てきてしまったのだ。",
-  "en": "",
+  "en": "You looked to be having so much fun, {given}, that I came out in spite of myself.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-48",
   "jp": "（‥‥天の岩戸かよ。）",
-  "en": "",
+  "en": "(...What are you, the sun goddess coming out of her cave?)",
   "box": "message"
  },
  {
   "id": "ev0270-49",
   "jp": "ときに、{given}は、\\nどうしても自分のクラスを勝たせたいのか？",
-  "en": "",
+  "en": "By the way, {given}, do you want your class to win, no matter what it takes?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-51",
   "jp": "そりゃあ、絶対に勝ってもらいたいよ。\\nそのために応援してるわけだしさ。",
-  "en": "",
+  "en": "Well, yeah, I absolutely want them to win. That's what I'm cheering for, after all.",
   "box": "message"
  },
  {
   "id": "ev0270-52",
   "jp": "うむ、そうか‥‥。",
-  "en": "",
+  "en": "Mm, I see...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-54",
   "jp": "では、これとこれとこれ‥‥\\nそれに、これとこれとこれを貸してやろう。",
-  "en": "",
+  "en": "Then I shall lend you this, and this, and this... And this, and this, and this as well.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-56",
   "jp": "えーと‥‥これは願掛けのお守り？",
-  "en": "",
+  "en": "Um... Are these good-luck charms?",
   "box": "message"
  },
  {
   "id": "ev0270-57",
   "jp": "そうだ。全国津々浦々の神社仏閣より取り寄せた\\n必勝祈願のお守りだ。",
-  "en": "",
+  "en": "They are. Charms for certain victory, ordered from shrines and temples in every corner of the land.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-59",
   "jp": "なに？　これだけでは足りぬと？",
-  "en": "",
+  "en": "What? You say that these alone are not enough?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-61",
   "jp": "‥‥よくわからないけど、\\nそんなに大量にお守りが必要なのかな‥‥？",
-  "en": "",
+  "en": "...I don't really get it, but do I actually need that many charms...?",
   "box": "message"
  },
  {
   "id": "ev0270-62",
   "jp": "そなたのクラスは本来優勝は元より、\\n３位にも入れぬ運命なのだ。",
-  "en": "",
+  "en": "Your class is fated not even to place in the top 3, let alone win the championship.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-64",
   "jp": "それを変えるとなると、\\nやはり、大量のお守りが必要となる。",
-  "en": "",
+  "en": "If that is to be changed, then a great quantity of charms is needed, as I thought.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-67",
   "jp": "しかし、ひとつひとつ出していたのでは\\n埒があかぬな。",
-  "en": "",
+  "en": "But taking them out one by one will get us nowhere.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-69",
   "jp": "あのさ、その結論、\\nなんだかイヤな予感がするんだけど‥‥。",
-  "en": "",
+  "en": "Um, I've got kind of a bad feeling about where you're going with this...",
   "box": "message"
  },
  {
   "id": "ev0270-70",
   "jp": "出でよ、我がお守りコレクションたち！！",
-  "en": "",
+  "en": "Come forth, my collection of charms!!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-72",
   "jp": "どわああーーっ！！\\n大量のお守りが僕の上にーーっ！！",
-  "en": "",
+  "en": "Gwaaaah!! There's a mountain of charms coming down on meee!!",
   "box": "message"
  },
  {
   "id": "ev0270-73",
   "jp": "うむ！　これなら、優勝間違いなしだ！",
-  "en": "",
+  "en": "Mm! With this, the championship is as good as won!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-75",
   "jp": "こらーっ！\\n喜んでないで、お守りをどけてくれーっ！",
-  "en": "",
+  "en": "Heyyy! Quit celebrating and get these charms off meee!",
   "box": "message"
  },
  {
   "id": "ev0270-76",
   "jp": "（山のようなお守りが功を奏したのか、\\n　我がクラスは見事、逆転優勝を成し遂げた。）",
-  "en": "",
+  "en": "(Maybe that mountain of charms did the trick, because our class pulled off a spectacular comeback and won it all.)",
   "box": "message"
  },
  {
   "id": "ev0270-77",
   "jp": "（僕はそのお守りの山の下敷きになり、罰を受ける\\n　孫悟空のような状態で見ていただけだけど‥‥。）",
-  "en": "",
+  "en": "(Not that I did anything but watch, pinned under that mountain of charms like the Monkey King serving out his punishment...)",
   "box": "message"
  },
  {
   "id": "ev0270-78",
   "jp": "（しかし、優勝シーンをそんな状態で見ている光景は\\n　かなりマヌケに映ったに違いない‥‥。）",
-  "en": "",
+  "en": "(And I must have looked like a complete idiot, watching our moment of victory in that state...)",
   "box": "message"
  },
  {
   "id": "ev0270-79",
   "jp": "（ううう‥‥報道部の奴、\\n　面白半分に撮りやがって‥‥。）",
-  "en": "",
+  "en": "(Ugh... Those Press Club jerks, taking pictures of me just for laughs...)",
   "box": "message"
  },
  {
   "id": "ev0270-80",
   "jp": "まあ、絶対にって程じゃないけど、\\n勝てるものなら勝ってもらいたいよね。",
-  "en": "",
+  "en": "Well, I wouldn't say no matter what, but if we can win, I'd like us to win.",
   "box": "message"
  },
  {
   "id": "ev0270-83",
   "jp": "う～ん、優勝して何が手に入るってモンでもないし、\\n別にそれ程には‥‥。",
-  "en": "",
+  "en": "Hmmm, it's not like we get anything for winning the championship, so not all that much, really...",
   "box": "message"
  },
  {
   "id": "ev0270-84",
   "jp": "そうか。\\nでは、一緒にサボろうではないか。",
-  "en": "",
+  "en": "I see. Then let us skip it together.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-86",
   "jp": "えっ！？\\nあ‥‥いや、さすがに、それはちょっと‥‥。",
-  "en": "",
+  "en": "Huh!? Uh... no, okay, that's really a bit much...",
   "box": "message"
  },
  {
   "id": "ev0270-87",
   "jp": "勝っても負けてもどうでもいい勝負など、\\n時間の浪費に過ぎぬと思うのだが？",
-  "en": "",
+  "en": "A contest where it makes no difference whether you win or lose is nothing but a waste of time, would you not agree?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-89",
   "jp": "そう言われると身も蓋もないけど、\\nクラスの付き合いってものがあるわけで‥‥。",
-  "en": "",
+  "en": "When you put it that way, there's not much I can say, but there's such a thing as getting along with your class...",
   "box": "message"
  },
  {
   "id": "ev0270-90",
   "jp": "もうよい！　わたしはひとりでサボるぞ。",
-  "en": "",
+  "en": "Enough! I shall skip it by myself.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-92",
   "jp": "あっ、こらこら、そんなことを堂々と言っちゃ‥‥。",
-  "en": "",
+  "en": "Ah, hey, hey, don't just come out and say something like that...",
   "box": "message"
  },
  {
   "id": "ev0270-93",
   "jp": "そなたのクラスは勝てぬ運命にある。\\n‥‥まあ、天命に従うのも勉強のひとつであろう。",
-  "en": "",
+  "en": "Your class is fated not to win. ...Well, I suppose bowing to the will of heaven is a lesson in itself.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0270-95",
   "jp": "お、おい、アリア‥‥！\\n（‥‥捨てゼリフ吐いて、行っちまったよ‥‥。）",
-  "en": "",
+  "en": "H-Hey, Aria...! (...She dropped that parting shot and just walked off...)",
   "box": "message"
  },
  {
   "id": "ev0270-96",
   "jp": "（結局、我がクラスは、リレーのルール改正に伴う\\n　柴さんのボイコットが祟り、６位で閉幕する。）",
-  "en": "",
+  "en": "(In the end, Shiba-san boycotted the relay over a change in the rules. That came back to bite us, and we finished in 6th.)",
   "box": "message"
  },
  {
   "id": "ev0270-97",
   "jp": "（その順位を不服とした西田先生は、クラス全員の\\n　共同責任としてグラウンド２０周を命じるし‥‥）",
-  "en": "",
+  "en": "(Nishida-sensei was so unhappy with that, she made the whole class run 20 laps of the field to share the blame...)",
   "box": "message"
  },
  {
   "id": "ev0270-98",
   "jp": "（アリアの暴言を聞いていたクラスメイトからは\\n　彼女の監督不行届きを責められる始末‥‥。）",
-  "en": "",
+  "en": "(And my classmates, who'd heard Aria's outburst, laid into me for failing to keep an eye on her...)",
   "box": "message"
  },
  {
   "id": "ev0270-99",
   "jp": "（はあ‥‥こんなことなら、一緒にサボってた方が\\n　まだマシだったかもな‥‥。トホホ‥‥。）",
-  "en": "",
+  "en": "(Haah... If I'd known it'd end up like this, I'd have been better off skipping it with her... Sob...)",
   "box": "message"
  },
  {
   "id": "ev0270-195",
   "jp": "絶対に勝たせたい",
-  "en": "",
+  "en": "I absolutely want to win",
   "box": "choice"
  },
  {
   "id": "ev0270-196",
   "jp": "勝てるものなら",
-  "en": "",
+  "en": "If we can win, sure",
   "box": "choice"
  },
  {
   "id": "ev0270-197",
   "jp": "別にそれ程には‥‥",
-  "en": "",
+  "en": "Not all that much...",
   "box": "choice"
  }
 ]

@@ -2,173 +2,173 @@
  {
   "id": "ev0346-19",
   "jp": "（謎の建物、研究棟か‥‥。）",
-  "en": "",
+  "en": "(The mysterious building, the Research Building...)",
   "box": "message"
  },
  {
   "id": "ev0346-22",
   "jp": "（薄気味悪い雰囲気、確かにあるよな‥‥。\\n　なんか出そうだし‥‥。）",
-  "en": "",
+  "en": "(It really does have a creepy feel to it... Like something's about to pop out...)",
   "box": "message"
  },
  {
   "id": "ev0346-24",
   "jp": "あら、{family}君？",
-  "en": "",
+  "en": "Oh, {family}-kun?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0346-26",
   "jp": "出たーっ！！",
-  "en": "",
+  "en": "It's a ghooost!!",
   "box": "message"
  },
  {
   "id": "ev0346-28",
   "jp": "人に対して出たとはなんですか！　失礼な！",
-  "en": "",
+  "en": "What do you mean, 'a ghost'!? Is that how you greet a person!? How rude!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0346-31",
   "jp": "次の時間は現国です。\\nそろそろ戻らないと遅れますよ。",
-  "en": "",
+  "en": "Next period is modern Japanese. If you don't head back soon, you will be late.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0346-32",
   "jp": "ああ、わかってる。\\n‥‥あ、ところで、天珀さんはここで何してたの？",
-  "en": "",
+  "en": "Yeah, I know. ...Oh, by the way, what were you doing here, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0346-33",
   "jp": "あなたの知ったことではありません。",
-  "en": "",
+  "en": "That is no concern of yours.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0346-35",
   "jp": "そんな言い方ってないだろ！\\nクラスメイトに対してひどいなあ！",
-  "en": "",
+  "en": "You don't have to put it like that! That's a mean thing to say to a classmate!",
   "box": "message"
  },
  {
   "id": "ev0346-36",
   "jp": "ひどいですって？\\n人をオバケ扱いした人がなに言ってるんですか？",
-  "en": "",
+  "en": "Mean, you say? And what would you call treating a person like a ghost?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0346-38",
   "jp": "だから、それについては謝ったじゃないか！",
-  "en": "",
+  "en": "Like I said, I already apologized for that!",
   "box": "message"
  },
  {
   "id": "ev0346-39",
   "jp": "どうせ反射的に言っただけでしょう？\\nあなたの謝罪は水素より軽いですから。",
-  "en": "",
+  "en": "You only said it by reflex, didn't you? Your apologies are lighter than hydrogen, after all.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0346-40",
   "jp": "まだ初日のこと引きずってんのかよ？　ヤな奴。",
-  "en": "",
+  "en": "You're still holding a grudge about my first day? What a jerk.",
   "box": "message"
  },
  {
   "id": "ev0346-41",
   "jp": "ヤな奴で結構。\\n私はあなたなんかと馴れ合う気などありませんから。",
-  "en": "",
+  "en": "A jerk is fine by me. I have no intention of getting chummy with the likes of you.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0346-43",
   "jp": "あっそ！\\n（なんでこんな奴が委員長なんだ‥‥？）",
-  "en": "",
+  "en": "Oh, is that so!? (Why is somebody like this our class rep...?)",
   "box": "message"
  },
  {
   "id": "ev0346-44",
   "jp": "確かにそうだよね‥‥。詮索して悪かったよ。",
-  "en": "",
+  "en": "Yeah, you're right... Sorry for prying.",
   "box": "message"
  },
  {
   "id": "ev0346-45",
   "jp": "いえ、べつに謝られる程のことは‥‥。",
-  "en": "",
+  "en": "No, it's nothing you need to apologize for...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0346-47",
   "jp": "いーや、知ったことだよ。こっちはクラスに\\n慣れるために、いろいろ知らなきゃなんないんだよ！",
-  "en": "",
+  "en": "Oh yes, it is my concern! I've got to learn all kinds of things if I'm going to get used to this class!",
   "box": "message"
  },
  {
   "id": "ev0346-48",
   "jp": "‥‥少し角の立つ言い方をしてしまったようですね。\\n言い改めます。あなたの知る必要のない情報です。",
-  "en": "",
+  "en": "...It seems I put that a little harshly. Allow me to rephrase. It is information you have no need to know.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0346-50",
   "jp": "あっそ。\\n（謝る気ゼロなわけね‥‥。）",
-  "en": "",
+  "en": "Oh, is that so. (So she's got zero intention of apologizing...)",
   "box": "message"
  },
  {
   "id": "ev0346-51",
   "jp": "‥‥無駄話してたせいで、こんな時間じゃない！\\nほら、急いで戻るわよ！",
-  "en": "",
+  "en": "...Look at the time, all because of this idle chatter! Come on, we have to hurry back!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0346-53",
   "jp": "ああ、うん‥‥。\\n（僕のせいなのか、それって！？）",
-  "en": "",
+  "en": "Oh, right... (Wait, is that my fault!?)",
   "box": "message"
  },
  {
   "id": "ev0346-54",
   "jp": "（ああ、ムカつくなあ！　なんだよ、あの態度！？\\n　硬くて刺々しい、まるで剣山のような奴だよ！）",
-  "en": "",
+  "en": "(Argh, she ticks me off! What is with that attitude!? Stiff and prickly, she's like a flower arranger's bed of needles!)",
   "box": "message"
  },
  {
   "id": "ev0346-55",
   "jp": "（‥‥ったく、あんな委員長のいるクラスで、\\n　うまくやっていけんのかな、自分‥‥。）",
-  "en": "",
+  "en": "(...Sheesh. Am I really going to get along okay in a class with a class rep like that...?)",
   "box": "message"
  },
  {
   "id": "ev0346-143",
   "jp": "そんな言い方はないだろ",
-  "en": "",
+  "en": "You don't have to put it like that",
   "box": "choice"
  },
  {
   "id": "ev0346-144",
   "jp": "確かにそうだよね‥‥",
-  "en": "",
+  "en": "Yeah, you're right...",
   "box": "choice"
  },
  {
   "id": "ev0346-145",
   "jp": "知ったことだよ",
-  "en": "",
+  "en": "It is my concern",
   "box": "choice"
  }
 ]

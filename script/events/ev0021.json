@@ -2,353 +2,353 @@
  {
   "id": "ev0021-19",
   "jp": "白黒学園では２週間に１度のペースで\\nヴァイスシュヴァルツを使っての",
-  "en": "",
+  "en": "Once every two weeks, Shirokuro Academy puts Weiss Schwarz to use",
   "box": "message"
  },
  {
   "id": "ev0021-22",
   "jp": "カードファイト大会が開催される。\\nその名は『学内練習試合』、通称『学練』。",
-  "en": "",
+  "en": "in a great Card Fight competition. Its name: the 'Academy Practice Meet', or 'Practice Meet' for short.",
   "box": "message"
  },
  {
   "id": "ev0021-23",
   "jp": "この『学練』は、学年末に開催される\\n『学園長賜杯争奪最強騎士決定戦』、",
-  "en": "",
+  "en": "The 'Practice Meet' differs from the year-end 'Headmaster's Cup Strongest Knight Championship',",
   "box": "message"
  },
  {
   "id": "ev0021-24",
   "jp": "通称『カップ戦』とは異なり、\\n各人の腕試しを主な目的としている。",
-  "en": "",
+  "en": "better known as the 'Cup Tournament', in that it is mainly a chance for everyone to test their skills.",
   "box": "message"
  },
  {
   "id": "ev0021-25",
   "jp": "そして今、自身初の大会に臨む戦士がひとり、\\n会場入りを果たした。",
-  "en": "",
+  "en": "And now, a lone warrior about to face the first tournament of his life has set foot in the venue.",
   "box": "message"
  },
  {
   "id": "ev0021-27",
   "jp": "（ついに来たか‥‥学内練習試合。\\n　ううっ、さすがに緊張するなあ‥‥。）",
-  "en": "",
+  "en": "(So the day's finally here... The Academy Practice Meet. Urgh, now I really am getting nervous...)",
   "box": "message"
  },
  {
   "id": "ev0021-29",
   "jp": "ずいぶんガッチガチじゃないか。\\nお前らしくない。",
-  "en": "",
+  "en": "Aren't you stiff as a board. That's not like you.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0021-33",
   "jp": "なんだ？\\n緊張のあまり、俺の声もわからなかったか？",
-  "en": "",
+  "en": "What's the matter? So nervous you couldn't even recognize my voice?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-35",
   "jp": "あ、いや、べつに‥‥。\\nまあ、緊張してんのは確かだけどさ‥‥。",
-  "en": "",
+  "en": "Oh, no, it's not that... Well, okay, I am nervous, but still...",
   "box": "message"
  },
  {
   "id": "ev0021-36",
   "jp": "学練はその名の通り、練習試合だ。\\nまずは気楽な気持ちで臨めよ。",
-  "en": "",
+  "en": "The Practice Meet's just what it sounds like: a bunch of practice matches. Start out nice and relaxed.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-37",
   "jp": "あ、ああ、そうだな‥‥。",
-  "en": "",
+  "en": "Y-yeah, you're right...",
   "box": "message"
  },
  {
   "id": "ev0021-38",
   "jp": "でもま、初めてじゃわからないことも多いだろう。\\n少し説明してやるよ。",
-  "en": "",
+  "en": "Still, there's probably a lot you don't know, this being your first time. Let me explain a few things.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-40",
   "jp": "学練は、ほぼ毎月２回行われるんだが、\\n月半ばのものと月末のものでは微妙に違うんだ。",
-  "en": "",
+  "en": "The Practice Meet's held twice a month, pretty much every month, but the mid-month and month-end ones are a little different.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-41",
   "jp": "どう違うんだ、それって。",
-  "en": "",
+  "en": "Different how?",
   "box": "message"
  },
  {
   "id": "ev0021-42",
   "jp": "学練には、目的別に次の２つの戦いの場が\\n用意されている。",
-  "en": "",
+  "en": "The Practice Meet has two kinds of battles, each with its own purpose.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-43",
   "jp": "まず、ただ練習したい人が集まって行う\\n『練習試合』。",
-  "en": "",
+  "en": "First there's the 'Practice Match', for people who just want to get together and practice.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-44",
   "jp": "そしてヴァイスシュヴァルツの一定レギュレーション\\nに沿って行われる『ミニトーナメント』だ。",
-  "en": "",
+  "en": "Then there's the 'Mini Tournament', which is played under a set Weiss Schwarz regulation.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-45",
   "jp": "どちらに出ても勝つごとに報酬がもらえるんだが、\\n『ミニトーナメント』は月末の学練のみ開催される。",
-  "en": "",
+  "en": "You get a reward for every win in either one, but the 'Mini Tournament' is only held at the month-end Practice Meet.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-46",
   "jp": "じゃあ、今日は『練習試合』のみなんだ？",
-  "en": "",
+  "en": "So today it's only the 'Practice Match'?",
   "box": "message"
  },
  {
   "id": "ev0021-47",
   "jp": "ああ、そういうことだな。",
-  "en": "",
+  "en": "Yeah, that's about it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-49",
   "jp": "それと、学練は自由参加だ。\\n出なくても特にペナルティはない。",
-  "en": "",
+  "en": "Also, the Practice Meet is optional. There's no real penalty if you don't enter.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-50",
   "jp": "だけど、しっかりお金やポイントを稼ぎたいのなら、\\nじゃんじゃん出た方がいいぜ。腕試しにもなるしな。",
-  "en": "",
+  "en": "But if you want to rack up money and points, you should enter as often as you can, man. It's a good test of your skills, too.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-51",
   "jp": "なるほどね。",
-  "en": "",
+  "en": "I see.",
   "box": "message"
  },
  {
   "id": "ev0021-52",
   "jp": "ああ、それから、もうひとつ。学園内で行われる\\nあらゆる大会の目的を教えてやるよ。",
-  "en": "",
+  "en": "Oh yeah, one more thing. Let me tell you the purpose behind every tournament held at this academy.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-53",
   "jp": "目的？",
-  "en": "",
+  "en": "The purpose?",
   "box": "message"
  },
  {
   "id": "ev0021-54",
   "jp": "ファイトは『ナイトとクイーンのペア』で行うのが\\n理想とされているんだが‥‥",
-  "en": "",
+  "en": "Ideally, you're supposed to fight as a 'Knight and Queen pair', but...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-55",
   "jp": "これは『自分こそ真のナイト、クイーンである』と\\n周囲に認めさせるためのアピールなんだ。",
-  "en": "",
+  "en": "That's really a way of showing off, to make everyone around you accept that 'I'm the true Knight' or 'I'm the true Queen'.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-56",
   "jp": "つまり、ペアで勝っていけば、\\nそれだけナイトやクイーンに近づくってこと？",
-  "en": "",
+  "en": "So if you keep winning as a pair, you get that much closer to being the Knight or the Queen?",
   "box": "message"
  },
  {
   "id": "ev0021-57",
   "jp": "平たく言えば、そういうことだな。",
-  "en": "",
+  "en": "Put simply, yeah, that's it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-58",
   "jp": "けど、実際には、そういうのは少数派。俺も含め、\\nパートナー探し中っていうのがほとんどだよ。",
-  "en": "",
+  "en": "But the people doing that are actually in the minority. Most of us, me included, are still looking for a partner.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-59",
   "jp": "だから学練は、強さをアピールすることで\\nそれを見つける場でもあるわけだ。",
-  "en": "",
+  "en": "So the Practice Meet's also a place to find one, by showing everybody how strong you are.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-60",
   "jp": "‥‥なんか、恋人探しみたいだな。",
-  "en": "",
+  "en": "...Kinda sounds like looking for a girlfriend.",
   "box": "message"
  },
  {
   "id": "ev0021-61",
   "jp": "そう考えればニュアンスも伝わり易いかもな。",
-  "en": "",
+  "en": "Thinking of it that way might make it easier to get the idea.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-62",
   "jp": "でもま、とりあえず、\\nひとりでもファイトできるみたいでよかったよ。",
-  "en": "",
+  "en": "Well, anyway, I'm just glad I can fight even on my own.",
   "box": "message"
  },
  {
   "id": "ev0021-63",
   "jp": "それでも問題はないが‥‥\\nパートナーを早めに見つけた方がいいのは確かだな。",
-  "en": "",
+  "en": "There's no problem with that, but... you're definitely better off finding a partner sooner rather than later.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-64",
   "jp": "そうかもしんないけど、そんなに簡単には‥‥。\\nほとんどの奴が探し中って言うんなら尚更さあ。",
-  "en": "",
+  "en": "Maybe so, but it's not going to be that easy... Especially if almost everyone else is looking, too.",
   "box": "message"
  },
  {
   "id": "ev0021-65",
   "jp": "現実、パートナーシップを築くってのは難しいよ。",
-  "en": "",
+  "en": "Realistically, yeah, building a partnership is hard.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-66",
   "jp": "お互い、自分がナイト、クイーンである確信、\\nそして信頼がないと成立しないんだからな‥‥。",
-  "en": "",
+  "en": "It won't work unless you're both sure you're the Knight and the Queen, and you trust each other...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-67",
   "jp": "だから、俺から言えるのは、まずは身近な女子に\\nパートナーを頼んでみろってこと。",
-  "en": "",
+  "en": "So all I can tell you is this: start by asking a girl you're close to if she'll be your partner.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-69",
   "jp": "えっ？　‥‥でも、転校してきたばかりだし、\\n相手のこと、よく知らないんだけど‥‥。",
-  "en": "",
+  "en": "Huh? ...But I only just transferred here. I don't really know any of them that well...",
   "box": "message"
  },
  {
   "id": "ev0021-70",
   "jp": "組んでから知っていけばいいだろ？\\nもし、うまくいかなかったら他の子と組めばいい。",
-  "en": "",
+  "en": "You can get to know her after you team up, right? And if it doesn't work out, just team up with another girl.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-71",
   "jp": "う～ん。\\nそれって相手に失礼じゃないのかなあ‥‥。",
-  "en": "",
+  "en": "Hmmm. Isn't that kind of rude to her, though...?",
   "box": "message"
  },
  {
   "id": "ev0021-72",
   "jp": "難しく考えるなって。１度組んだパートナーを\\n変えることは、別段悪いことじゃない。",
-  "en": "",
+  "en": "Don't overthink it. There's nothing especially wrong with switching partners after you've teamed up.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-73",
   "jp": "みんなそういう事情はすでに承知でパートナー探しを\\nしてるんだ。恨む奴なんてこの学園にはいないって。",
-  "en": "",
+  "en": "Everybody knows how it works when they go looking for a partner. Nobody at this academy's gonna hold a grudge.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-74",
   "jp": "まあ、あまりころころ変えるのも、\\n信頼関係を築くにはよくないけどな。",
-  "en": "",
+  "en": "Well, switching around too often isn't great for building trust, though.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-75",
   "jp": "なるほど‥‥。\\nだいたいは把握したよ。ありがとう、{kishi}。",
-  "en": "",
+  "en": "I see... I think I've got the gist of it. Thanks, {kishi}.",
   "box": "message"
  },
  {
   "id": "ev0021-76",
   "jp": "じゃあ、俺は向こうでバトってくるわ。\\nまたな、{family}。",
-  "en": "",
+  "en": "All right, I'm gonna go battle over there. See you, {family}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0021-78",
   "jp": "ああ！",
-  "en": "",
+  "en": "Yeah!",
   "box": "message"
  },
  {
   "id": "ev0021-79",
   "jp": "（さて、学練のエントリーだけど、\\n　どうしようかな‥‥？）",
-  "en": "",
+  "en": "(Now, about entering the Practice Meet... What should I do...?)",
   "box": "message"
  },
  {
   "id": "ev0021-80",
   "jp": "（よし、出場だ！\\n　何事もトライしてみるのが一番だしな。）",
-  "en": "",
+  "en": "(All right, I'm in! The best thing to do is give everything a try.)",
   "box": "message"
  },
  {
   "id": "ev0021-81",
   "jp": "（今回は出場するのをやめておこう‥‥。\\n　まだ先は長いんだし、今焦る必要はないよな。）",
-  "en": "",
+  "en": "(I'll sit this one out... There's still a long way to go. No need to rush things now.)",
   "box": "message"
  },
  {
   "id": "ev0021-82",
   "jp": "（‥‥というわけで、\\n　僕の初めての学練は辞退する形となった。）",
-  "en": "",
+  "en": "(...And so, I ended up withdrawing from my very first Practice Meet.)",
   "box": "message"
  },
  {
   "id": "ev0021-202",
   "jp": "練習試合に出場する",
-  "en": "",
+  "en": "Enter the Practice Match",
   "box": "choice"
  },
  {
   "id": "ev0021-203",
   "jp": "練習試合に出場しない",
-  "en": "",
+  "en": "Don't enter the Practice Match",
   "box": "choice"
  }
 ]

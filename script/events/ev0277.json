@@ -2,624 +2,624 @@
  {
   "id": "ev0277-23",
   "jp": "（よし、アリアを誘ってみよう。\\n　そうと決まれば蒸し風呂からは緊急離脱だ！）",
-  "en": "",
+  "en": "(All right, I'll go invite Aria. And now that that's settled, time for an emergency exit from this steam bath!)",
   "box": "message"
  },
  {
   "id": "ev0277-26",
   "jp": "おはよう、アリア。朝から調べ物かい？",
-  "en": "",
+  "en": "Good morning, Aria. Looking something up first thing in the morning?",
   "box": "message"
  },
  {
   "id": "ev0277-28",
   "jp": "うむ。まあ、そのようなものだ。\\n次の超常グッズのヒントを探しておったのだ。",
-  "en": "",
+  "en": "Mm. Well, something of the sort. I was searching for hints for my next Paranormal Gadget.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-31",
   "jp": "うむ。まあ、そのようなものだ。\\n発明のヒントになるようなモノを探しておったのだ。",
-  "en": "",
+  "en": "Mm. Well, something of the sort. I was searching for something that might give me a hint for an invention.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-33",
   "jp": "へえー、発明かあ。\\n（超天才は言うことが違うよな‥‥。）",
-  "en": "",
+  "en": "Wow, an invention, huh. (Super-geniuses really do talk on a different level...)",
   "box": "message"
  },
  {
   "id": "ev0277-34",
   "jp": "それはそうと、\\n{given}は、なにをしにここへ？",
-  "en": "",
+  "en": "Be that as it may, what have you come here for, {given}?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-36",
   "jp": "ああ、君を海に誘いに来たんだけど‥‥\\n邪魔しちゃ悪いよね？",
-  "en": "",
+  "en": "Oh, I came to invite you to the beach, but... I shouldn't bother you, should I?",
   "box": "message"
  },
  {
   "id": "ev0277-37",
   "jp": "海とな！？\\n‥‥それはまた、なんと不吉な‥‥。",
-  "en": "",
+  "en": "The sea, you say!? ...Now that is most ominous...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-39",
   "jp": "ふ、不吉って‥‥？",
-  "en": "",
+  "en": "O-Ominous...?",
   "box": "message"
  },
  {
   "id": "ev0277-40",
   "jp": "そなたには水難の相が出ておる。海や川、\\nプールは元より、シャワーさえ危険なまでの凶相だ。",
-  "en": "",
+  "en": "Trouble with water is written on your face. Seas, rivers, pools, of course, but so dire that even a shower is a danger.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-42",
   "jp": "シャワーでも！？",
-  "en": "",
+  "en": "Even a shower!?",
   "box": "message"
  },
  {
   "id": "ev0277-43",
   "jp": "だが、安心するがよい。\\nこんな時のために、よいものがある！",
-  "en": "",
+  "en": "But you may rest easy. I have just the thing for a time like this!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-45",
   "jp": "よいもの？",
-  "en": "",
+  "en": "Just the thing?",
   "box": "message"
  },
  {
   "id": "ev0277-46",
   "jp": "超常グッズＮｏ．０１４、\\n厄除けぬいぐるみ『つきまくりウサたん』だ。",
-  "en": "",
+  "en": "Paranormal Gadget No. 014, the stuffed charm against evil, 'Super-Lucky Bunny-tan'.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-48",
   "jp": "これを肌身離さず持っておれば、あらゆる難も\\n降りかかることはない。さあ、持つがよい。",
-  "en": "",
+  "en": "So long as you keep this on you at all times, no trouble of any kind shall befall you. Come, take it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-50",
   "jp": "え‥‥いや、なんつーか‥‥。",
-  "en": "",
+  "en": "Uh... no, I mean, how do I put this...",
   "box": "message"
  },
  {
   "id": "ev0277-51",
   "jp": "え‥‥いや、なんつーか‥‥。\\n（今、あらぬ空間から取り出したような‥‥。）",
-  "en": "",
+  "en": "Uh... no, I mean, how do I put this... (Did she just pull that out of thin air...?)",
   "box": "message"
  },
  {
   "id": "ev0277-52",
   "jp": "どうした？　遠慮はいらぬぞ？\\nわたしと海へ行きたくはないのか？",
-  "en": "",
+  "en": "What is the matter? You need not hold back, you know? Do you not want to go to the sea with me?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-54",
   "jp": "そりゃあ、行きたいけどさ‥‥。でも、大の男が\\n６０ｃｍはあるピンクの兎を持つってのは‥‥。",
-  "en": "",
+  "en": "Of course I want to go, but... A grown guy carrying around a pink bunny that's got to be 60 cm tall is kind of...",
   "box": "message"
  },
  {
   "id": "ev0277-55",
   "jp": "持たねば死ぬのだぞ？　海の底へ沈んだ挙げ句、\\nヌタウナギに侵入され、臓物を喰われるのだぞ？",
-  "en": "",
+  "en": "Without it, you die, you know? You sink to the bottom of the sea, and hagfish slither in and feast upon your entrails.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-57",
   "jp": "ヌタ‥‥。\\n（やっべ、今、想像しちまったよ‥‥。）",
-  "en": "",
+  "en": "Hag... (Oh, crap, now I'm picturing it...)",
   "box": "message"
  },
  {
   "id": "ev0277-58",
   "jp": "‥‥わかったよ。持てばいいんだろ、持てば。",
-  "en": "",
+  "en": "...Okay, okay. I just have to carry it, right? I'll carry it.",
   "box": "message"
  },
  {
   "id": "ev0277-59",
   "jp": "うむ、それでよい。\\nでは、参ろうか！",
-  "en": "",
+  "en": "Mm, that is as it should be. Then let us be off!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-62",
   "jp": "思ったより空いててよかった。\\nそれより、アリアはまだかな‥‥？",
-  "en": "",
+  "en": "Good thing it's less crowded than I thought. Anyway, is Aria still not ready...?",
   "box": "message"
  },
  {
   "id": "ev0277-64",
   "jp": "待たせたな、{given}。",
-  "en": "",
+  "en": "I have kept you waiting, {given}.",
   "box": "message",
   "speaker": "アリアの声"
  },
  {
   "id": "ev0277-66",
   "jp": "（‥‥どう見ても１学年下には見えん。）",
-  "en": "",
+  "en": "(...No matter how I look at her, I can't believe she's only one grade below me.)",
   "box": "message"
  },
  {
   "id": "ev0277-67",
   "jp": "{given}、なにを凝視しておる？",
-  "en": "",
+  "en": "{given}, what are you staring at so hard?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-69",
   "jp": "あ、いや、かわいい水着だなと思ってさ‥‥。",
-  "en": "",
+  "en": "Oh, no, I was just thinking that's a cute swimsuit...",
   "box": "message"
  },
  {
   "id": "ev0277-70",
   "jp": "そうか。\\n自分のセンスを褒められるのは悪い気分ではないな。",
-  "en": "",
+  "en": "I see. It is not a bad feeling to have one's taste praised.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-72",
   "jp": "できれば、中身付きのコメントが\\nほしかったところではあるが‥‥。",
-  "en": "",
+  "en": "Though if possible, I would have liked a comment that included the one wearing it...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-74",
   "jp": "はは‥‥ごめんごめん。\\nもちろん、よく似合ってるよ‥‥。",
-  "en": "",
+  "en": "Haha... Sorry, sorry. Of course, it looks great on you, too...",
   "box": "message"
  },
  {
   "id": "ev0277-75",
   "jp": "（見た目は小学生だけど、\\n　中身は立派なレディだってこと、忘れてた‥‥。）",
-  "en": "",
+  "en": "(She may look like a grade schooler, but I forgot that on the inside, she's a proper lady...)",
   "box": "message"
  },
  {
   "id": "ev0277-76",
   "jp": "あ、いや、よく似合ってるなと思ってさ‥‥。",
-  "en": "",
+  "en": "Oh, no, I was just thinking how well it suits you...",
   "box": "message"
  },
  {
   "id": "ev0277-77",
   "jp": "おお、そうか！　似合っておるか！\\n選ぶのに迷った甲斐があったというものだ！",
-  "en": "",
+  "en": "Ohh, is that so! It suits me, does it! Then it was worth all the trouble I had choosing it!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-80",
   "jp": "あ、いや、ビキニは着ないのかなって思って‥‥。",
-  "en": "",
+  "en": "Oh, no, I was just wondering if you'd go for something more grown-up...",
   "box": "message"
  },
  {
   "id": "ev0277-81",
   "jp": "なんと、ビキニが好きであったのか！？\\n‥‥そのような天啓は受けておらなんだから‥‥。",
-  "en": "",
+  "en": "What!? You were fond of the grown-up style!? ...I received no such revelation, so...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-83",
   "jp": "ううん、今着てるのも充分かわいいよ。",
-  "en": "",
+  "en": "No, no, the one you're wearing now is plenty cute, too.",
   "box": "message"
  },
  {
   "id": "ev0277-84",
   "jp": "フォローなどいらぬ。余計空しくなるではないか。",
-  "en": "",
+  "en": "I need no comforting. It only makes me feel emptier.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-86",
   "jp": "（傷つけちゃったかな‥‥。）",
-  "en": "",
+  "en": "(Did I hurt her feelings...?)",
   "box": "message"
  },
  {
   "id": "ev0277-87",
   "jp": "だが、安心せよ。\\n１０年後にはビキニの似合うレディになる。",
-  "en": "",
+  "en": "But rest easy. In 10 years, I shall be a lady whom the grown-up style suits.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-89",
   "jp": "あ、うん‥‥。\\n（突っ込むべきかな‥‥？）",
-  "en": "",
+  "en": "Uh, right... (Should I be making a comeback here...?)",
   "box": "message"
  },
  {
   "id": "ev0277-90",
   "jp": "では、さっそく海を満喫しようぞ♪",
-  "en": "",
+  "en": "Then let us enjoy the sea to the fullest at once♪",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-92",
   "jp": "そ、そうだね。\\nまずは、なにして遊ぼっか？",
-  "en": "",
+  "en": "Y-Yeah. So, what should we play first?",
   "box": "message"
  },
  {
   "id": "ev0277-93",
   "jp": "{given}に任せる！\\nなにしろ、そなたはわたしの運命の人だからのう！",
-  "en": "",
+  "en": "I leave it to you, {given}! You are my destined one, after all!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-95",
   "jp": "ちょっ、そんなこと、大声で言わないでったら‥‥。",
-  "en": "",
+  "en": "Hey, I told you not to say things like that so loudly...",
   "box": "message"
  },
  {
   "id": "ev0277-97",
   "jp": "あのふたり、兄妹かしら‥‥？",
-  "en": "",
+  "en": "I wonder if those two are brother and sister...?",
   "box": "message",
   "speaker": "女性Ａ"
  },
  {
   "id": "ev0277-99",
   "jp": "でも、リアル妹にしては仲良すぎじゃね？",
-  "en": "",
+  "en": "But aren't they a little too close for a real brother and sister?",
   "box": "message",
   "speaker": "男性Ａ"
  },
  {
   "id": "ev0277-101",
   "jp": "しっかも、あの男、ピンクのぬいぐるみなんか\\n抱えてるしよ。なーんか怪しくね？",
-  "en": "",
+  "en": "And look at that guy, he's lugging around a pink stuffed animal. Kinda fishy, don't ya think?",
   "box": "message",
   "speaker": "男性Ｂ"
  },
  {
   "id": "ev0277-104",
   "jp": "（‥‥ううっ、周囲の注目浴びてるよ‥‥。）",
-  "en": "",
+  "en": "(...Ugh, everybody around us is staring...)",
   "box": "message"
  },
  {
   "id": "ev0277-106",
   "jp": "一応、通報しておいた方がいいかしら‥‥？",
-  "en": "",
+  "en": "Maybe we should report him, just in case...?",
   "box": "message",
   "speaker": "女性Ｃ"
  },
  {
   "id": "ev0277-108",
   "jp": "そうよね‥‥。\\nなにか問題があってからじゃ遅いものね‥‥。",
-  "en": "",
+  "en": "Good point... It'd be too late once something's already happened...",
   "box": "message",
   "speaker": "女性Ｄ"
  },
  {
   "id": "ev0277-109",
   "jp": "（ダメだ、もう耐えられん！）",
-  "en": "",
+  "en": "(It's no use, I can't take it anymore!)",
   "box": "message"
  },
  {
   "id": "ev0277-110",
   "jp": "よーし、アリア、海まで競争だ！",
-  "en": "",
+  "en": "All right, Aria, race you to the water!",
   "box": "message"
  },
  {
   "id": "ev0277-111",
   "jp": "競争とな！？　よーし、負けぬぞ！",
-  "en": "",
+  "en": "A race, you say!? Very well, I shall not lose!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-113",
   "jp": "じゃあ、よーい‥‥ドン！\\n（緊急退避ーっ！！）",
-  "en": "",
+  "en": "Okay, on your mark, get set... go! (Emergency evacuatiooon!!)",
   "box": "message"
  },
  {
   "id": "ev0277-114",
   "jp": "いやあ、しかしアリアは、\\n足も速い上に泳ぎも上手なんだね。",
-  "en": "",
+  "en": "Man, Aria, you're not just a fast runner, you're a good swimmer, too.",
   "box": "message"
  },
  {
   "id": "ev0277-115",
   "jp": "わたしを、そんじょそこらの頭でっかちと\\n一緒くたにするでない。",
-  "en": "",
+  "en": "Do not lump me in with your common, everyday bookworm.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-117",
   "jp": "水泳はどこかで習ってたの？",
-  "en": "",
+  "en": "Did you take swimming lessons somewhere?",
   "box": "message"
  },
  {
   "id": "ev0277-118",
   "jp": "習ってなどおらぬ。\\n強いて言うなら、生まれる前に習ったという感じか。",
-  "en": "",
+  "en": "I have taken no lessons. If I had to say, it is as if I learned before I was born.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-120",
   "jp": "へえ、そうなんだ‥‥。\\n（話の展開が怪しくなりそうだから切り上げよう。）",
-  "en": "",
+  "en": "Huh, is that right... (This conversation's about to get weird, so let's leave it at that.)",
   "box": "message"
  },
  {
   "id": "ev0277-121",
   "jp": "なんだ！？",
-  "en": "",
+  "en": "What the!?",
   "box": "message"
  },
  {
   "id": "ev0277-123",
   "jp": "高波の恐れがあります！！\\n至急、高い場所へ退避ください！！",
-  "en": "",
+  "en": "There is a danger of high waves!! Please evacuate to higher ground immediately!!",
   "box": "message",
   "speaker": "監視員"
  },
  {
   "id": "ev0277-124",
   "jp": "高波！？　‥‥高い所ったって、ここ海じゃん！！",
-  "en": "",
+  "en": "High waves!? ...What higher ground!? We're in the ocean!!",
   "box": "message"
  },
  {
   "id": "ev0277-125",
   "jp": "{given}、浜まで急ぐぞ！",
-  "en": "",
+  "en": "{given}, make haste for the beach!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-127",
   "jp": "お、おう！！",
-  "en": "",
+  "en": "R-Right!!",
   "box": "message"
  },
  {
   "id": "ev0277-128",
   "jp": "ぐうっ‥‥！！\\n（こんな時に足がつりやがるとは‥‥！？）",
-  "en": "",
+  "en": "Gah...!! (My leg had to cramp up now, of all times...!?)",
   "box": "message"
  },
  {
   "id": "ev0277-129",
   "jp": "どうした、{given}！？",
-  "en": "",
+  "en": "What is the matter, {given}!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-131",
   "jp": "アリア、振り向いてる余裕はないよ！\\n浜まで一気に泳ぐんだ！　僕もすぐ行くから！",
-  "en": "",
+  "en": "Aria, there's no time to look back! Swim straight for the beach! I'll be right behind you!",
   "box": "message"
  },
  {
   "id": "ev0277-132",
   "jp": "そなた、なにを隠しておる！？",
-  "en": "",
+  "en": "What are you hiding!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-134",
   "jp": "隠してなんかないよ。\\n‥‥僕を信じてくれるよね？",
-  "en": "",
+  "en": "I'm not hiding anything. ...You believe me, don't you?",
   "box": "message"
  },
  {
   "id": "ev0277-135",
   "jp": "‥‥わかった。‥‥では、浜で会おうぞ！",
-  "en": "",
+  "en": "...Very well. ...Then let us meet on the beach!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-137",
   "jp": "（なんとか、足を治さないと‥‥。\\n　まあ、高波なんて、そんなすぐには‥‥。）",
-  "en": "",
+  "en": "(I've got to do something about this leg... Well, it's not like a high wave's going to come that soon...)",
   "box": "message"
  },
  {
   "id": "ev0277-138",
   "jp": "（‥‥って、ちょっと待て、高波かよっ！？）",
-  "en": "",
+  "en": "(...Hey, hold on, is that a high wave!?)",
   "box": "message"
  },
  {
   "id": "ev0277-139",
   "jp": "うあーーっ！？",
-  "en": "",
+  "en": "Uwaaaah!?",
   "box": "message"
  },
  {
   "id": "ev0277-141",
   "jp": "（‥‥アリアは無事かな‥‥？）",
-  "en": "",
+  "en": "(...I wonder if Aria's safe...)",
   "box": "message"
  },
  {
   "id": "ev0277-142",
   "jp": "（‥‥って、あれ？　なんで意識があるんだ？\\n　高波に呑まれたはず‥‥だよな？）",
-  "en": "",
+  "en": "(...Wait, huh? How am I conscious? I was swallowed by a high wave... wasn't I?)",
   "box": "message"
  },
  {
   "id": "ev0277-143",
   "jp": "（‥‥もしかして、霊魂になっちまったとか？）",
-  "en": "",
+  "en": "(...Don't tell me I've turned into a ghost?)",
   "box": "message"
  },
  {
   "id": "ev0277-144",
   "jp": "‥‥アリア？\\n‥‥そうか、君も死んじゃったんだね‥‥。",
-  "en": "",
+  "en": "...Aria? ...I see, so you died, too...",
   "box": "message"
  },
  {
   "id": "ev0277-145",
   "jp": "なにをたわけたことを言っておるのだ。\\nふたりとも、ちゃんと生きておるぞ。",
-  "en": "",
+  "en": "What foolishness are you spouting? We are both very much alive.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-147",
   "jp": "えっ？　でも、ここ海の中‥‥だよね？\\nえっ？　えっ？　なにがどうなってんの！？",
-  "en": "",
+  "en": "Huh? But we're under the sea... right? Huh? Huh? What in the world is going on!?",
   "box": "message"
  },
  {
   "id": "ev0277-148",
   "jp": "『つきまくりウサたん』の中に入っておった\\n球状のエア・バリアが作動したのだ。",
-  "en": "",
+  "en": "The spherical air barrier inside 'Super-Lucky Bunny-tan' has activated.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-150",
   "jp": "なるほど。水難の相を避けるってのは、\\nこういうことだったのか‥‥。",
-  "en": "",
+  "en": "I see. So this is what it meant by keeping me out of trouble with water...",
   "box": "message"
  },
  {
   "id": "ev0277-151",
   "jp": "（助けられておいて言うのもなんだけど、\\n　超常グッズというより、とんでもグッズだよな。）",
-  "en": "",
+  "en": "(I hate to say it after it saved my life, but that's not a Paranormal Gadget, it's a Preposterous Gadget.)",
   "box": "message"
  },
  {
   "id": "ev0277-152",
   "jp": "しばらくは中の空気は保つ。\\nせっかくだ、海中散策を楽しもうではないか。",
-  "en": "",
+  "en": "The air inside shall last for a while. Since we are here, let us enjoy a stroll beneath the sea.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-154",
   "jp": "ああ、そうだね。\\n‥‥でも、どうやって動かすの、これ？",
-  "en": "",
+  "en": "Yeah, good idea. ...But how do you move this thing?",
   "box": "message"
  },
  {
   "id": "ev0277-155",
   "jp": "ただ、念じるだけだ。\\nでは、参ろうか！",
-  "en": "",
+  "en": "You merely will it to move. Now, let us be off!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-157",
   "jp": "念じるだけって、ちょ‥‥待って‥‥って、\\nおわああーーっ！！",
-  "en": "",
+  "en": "What do you mean, will it... Hey, wai... Hold on... Gwaaaaah!!",
   "box": "message"
  },
  {
   "id": "ev0277-158",
   "jp": "今日はほんと、助かったよ。\\nありがとう、アリア。",
-  "en": "",
+  "en": "You really saved me today. Thanks, Aria.",
   "box": "message"
  },
  {
   "id": "ev0277-159",
   "jp": "この程度、労としては多くない。\\nそれより、礼を言わねばならぬのは、わたしの方だ。",
-  "en": "",
+  "en": "It was no great labor. Besides, I am the one who must give thanks.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-162",
   "jp": "海があのように楽しめたのは初めてだ。\\nきっと、{given}のおかげだな。ありがとう。",
-  "en": "",
+  "en": "That is the first time I have ever enjoyed the sea so. It must be thanks to you, {given}. I am grateful.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-164",
   "jp": "ああ、いや‥‥喜んでもらえて、よかったよ。",
-  "en": "",
+  "en": "Oh, no... I'm just glad you had a good time.",
   "box": "message"
  },
  {
   "id": "ev0277-165",
   "jp": "名残惜しいが、今日のところはこれで解散だ。\\nでは、また明日な。",
-  "en": "",
+  "en": "I am loath to part, but here we disperse for today. Until tomorrow, then.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0277-167",
   "jp": "（こうしてアリアと過ごした海の１日は\\n　終わっていった。）",
-  "en": "",
+  "en": "(And so my day at the beach with Aria came to an end.)",
   "box": "message"
  },
  {
   "id": "ev0277-168",
   "jp": "（それにしても、\\n　こうしてまた帰って来られるとは‥‥。）",
-  "en": "",
+  "en": "(Still, to think I actually made it back here alive...)",
   "box": "message"
  },
  {
   "id": "ev0277-169",
   "jp": "（アリアと天啓と、とんでもグッズ‥‥\\n　もとい、超常グッズには感謝しないとな。）",
-  "en": "",
+  "en": "(I've got to thank Aria, the revelations, and that Preposterous Gadget... I mean, Paranormal Gadget.)",
   "box": "message"
  },
  {
   "id": "ev0277-283",
   "jp": "かわいい水着だね",
-  "en": "",
+  "en": "That's a cute swimsuit",
   "box": "choice"
  },
  {
   "id": "ev0277-285",
   "jp": "ビキニは着ないの？",
-  "en": "",
+  "en": "Nothing more grown-up?",
   "box": "choice"
  }
 ]

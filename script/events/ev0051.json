@@ -2,163 +2,163 @@
  {
   "id": "ev0051-19",
   "jp": "（昼休みはどこもけっこう活気があるよな、\\n　この学園って。）",
-  "en": "",
+  "en": "(Everywhere's pretty lively during lunch break at this academy.)",
   "box": "message"
  },
  {
   "id": "ev0051-22",
   "jp": "（まあ、そういうのは嫌いじゃないけどね。\\n　それはそうと、このまま昼寝でもするかな‥‥。）",
-  "en": "",
+  "en": "(Well, I don't mind that kind of thing. Anyway, maybe I'll just take a nap here...)",
   "box": "message"
  },
  {
   "id": "ev0051-24",
   "jp": "あ、{given}くん。",
-  "en": "",
+  "en": "Oh, {given}-kun.",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0051-26",
   "jp": "やあ、涼花。こんにちは。",
-  "en": "",
+  "en": "Hey, Suzuka. Hi there.",
   "box": "message"
  },
  {
   "id": "ev0051-28",
   "jp": "ここで会うとは、これまた奇遇ですなあ～。\\n今なにしてたの？　お昼寝かな？",
-  "en": "",
+  "en": "Well, well, what a coincidence, running into you here! What were you up to just now? Taking a nap?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0051-29",
   "jp": "まあ、そんなとこ。そういう涼花は？\\n‥‥って手に持ってるのは本？",
-  "en": "",
+  "en": "Yeah, pretty much. How about you, Suzuka? ...Is that a book you're holding?",
   "box": "message"
  },
  {
   "id": "ev0051-32",
   "jp": "なになに？　『激うま！　お弁当レシピ１００選』。\\nああ、料理本ね。",
-  "en": "",
+  "en": "Let's see... \"Crazy Good! 100 Best Lunch Box Recipes.\" Oh, it's a cookbook.",
   "box": "message"
  },
  {
   "id": "ev0051-33",
   "jp": "みんなにちょっと頼まれちゃってね、\\n幻のカツサンドの再現にトライしてみようかと。",
-  "en": "",
+  "en": "Everyone kind of asked me to, so I thought I'd try to recreate the legendary cutlet sandwich.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0051-34",
   "jp": "幻のカツサンド？",
-  "en": "",
+  "en": "The legendary cutlet sandwich?",
   "box": "message"
  },
  {
   "id": "ev0051-35",
   "jp": "食堂に不定期で働きに来る人が作る、\\n１日限定３０食のカツサンドなんだよ。",
-  "en": "",
+  "en": "It's a cutlet sandwich made by someone who works in the cafeteria now and then. They only sell 30 a day.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0051-37",
   "jp": "残念ながら私は食べたことないんだけど、\\nみんなの舌の記憶を元に、作っちゃおうって計画。",
-  "en": "",
+  "en": "Sadly, I've never had one, but the plan is to make it based on what everyone's taste buds remember.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0051-38",
   "jp": "なるほど。\\nで、その本が参考資料ってわけだね？",
-  "en": "",
+  "en": "I see. And that book's your reference material, right?",
   "box": "message"
  },
  {
   "id": "ev0051-39",
   "jp": "正解！\\nちなみに、この著者が幻の逸品を作ってたその人。",
-  "en": "",
+  "en": "Correct! By the way, the author is the very person who made that legendary dish.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0051-41",
   "jp": "さすがに、まんまのレシピはないけど、\\n調味料選びのクセとかは参考になるからね。",
-  "en": "",
+  "en": "The exact recipe isn't in here, of course, but I can learn a lot from things like their habits in choosing seasonings.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0051-42",
   "jp": "みんなが復活希望する程だから、\\n相当美味しいんだね。",
-  "en": "",
+  "en": "If everybody wants it back that badly, it must be really delicious.",
   "box": "message"
  },
  {
   "id": "ev0051-43",
   "jp": "大きな声じゃ言えないけど、美味しいだけじゃなくて\\n勝負運もバッチリつくって噂なんだよね‥‥。",
-  "en": "",
+  "en": "I can't say this too loudly, but rumor has it they're not just delicious, they bring you winning luck, too...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0051-44",
   "jp": "そりゃあ、希望者が出るわけだ。",
-  "en": "",
+  "en": "Well, no wonder people are asking for it.",
   "box": "message"
  },
  {
   "id": "ev0051-45",
   "jp": "{given}くんが食べたらきっとすごいよ！\\nだって、更にラッキー上乗せな感じになると思うし。",
-  "en": "",
+  "en": "I bet it'd be amazing if you ate one, {given}-kun! I mean, it'd be like piling even more luck on top.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0051-47",
   "jp": "かき揚げ丼の上に更に天丼が盛りつけられちゃう、\\nスペシャル丼ってくらいの豪華さだね♪",
-  "en": "",
+  "en": "It'd be as fancy as a special rice bowl, with a whole tempura bowl served on top of a mixed tempura bowl! ♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0051-49",
   "jp": "そ、そうかな。\\n（よくわからないけど、ほめられてるみたいだ。）",
-  "en": "",
+  "en": "Y-You think so? (I don't really get it, but it sounds like a compliment.)",
   "box": "message"
  },
  {
   "id": "ev0051-50",
   "jp": "{given}くんには必要かもね。\\nラッキーな感じが乏しいし。補給しないと。",
-  "en": "",
+  "en": "You might need one, {given}-kun. You seem a little low on luck. You've got to stock up.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0051-52",
   "jp": "そ、そうかな‥‥。\\n（よくわからんが、なにかが足りないようだぞ僕。）",
-  "en": "",
+  "en": "Y-You think so...? (I don't really get it, but apparently I'm lacking something.)",
   "box": "message"
  },
  {
   "id": "ev0051-53",
   "jp": "味が再現できたら、\\n{given}くんにも分けてあげるね！",
-  "en": "",
+  "en": "If I manage to recreate the taste, I'll share some with you, too, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0051-55",
   "jp": "その時はよろしくね。",
-  "en": "",
+  "en": "I'll be counting on you when you do.",
   "box": "message"
  },
  {
   "id": "ev0051-56",
   "jp": "（幻のカツサンドか‥‥。）",
-  "en": "",
+  "en": "(The legendary cutlet sandwich, huh...)",
   "box": "message"
  },
  {

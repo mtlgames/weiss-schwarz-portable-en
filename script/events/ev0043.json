@@ -2,551 +2,551 @@
  {
   "id": "ev0043-22",
   "jp": "（ううう‥‥まさか、こんなわびしい年末年始を\\n　過ごすことになるとは夢にも思わなかった‥‥。）",
-  "en": "",
+  "en": "(Uuugh... Never in my wildest dreams did I think I'd spend the New Year holidays in such misery...)",
   "box": "message"
  },
  {
   "id": "ev0043-25",
   "jp": "（正月休みは唯一家に帰れる期間なのに、まさか、\\n　僕抜きの家族旅行で帰郷を拒否されるとは‥‥。）",
-  "en": "",
+  "en": "(It's the only time we're allowed to go home, and my family tells me not to come, because they're off on a trip without me...)",
   "box": "message"
  },
  {
   "id": "ev0043-26",
   "jp": "ふわあ～～‥‥。",
-  "en": "",
+  "en": "Yaaawn...",
   "box": "message"
  },
  {
   "id": "ev0043-27",
   "jp": "（大晦日っからダラダラとテレビを見続けてるけど、\\n　おんなじ芸人ばかりで、いい加減飽きたし‥‥。）",
-  "en": "",
+  "en": "(I've been lazing in front of the TV since New Year's Eve, but it's the same comedians over and over, and I'm sick of it...)",
   "box": "message"
  },
  {
   "id": "ev0043-28",
   "jp": "（‥‥もう３時か。そろそろ寝るかな。）",
-  "en": "",
+  "en": "(...3 a.m. already? Maybe I should get to bed.)",
   "box": "message"
  },
  {
   "id": "ev0043-29",
   "jp": "ん？　こんなハンパな時間にあけおめメールかな？\\n‥‥よいしょっと。",
-  "en": "",
+  "en": "Hm? Is that a Happy New Year e-mail, at this weird hour? ...Heave-ho.",
   "box": "message"
  },
  {
   "id": "ev0043-30",
   "jp": "（あっ、呉尾先輩からだ。どれどれ‥‥。）",
-  "en": "",
+  "en": "(Oh, it's from Kureo-senpai. Let's have a look...)",
   "box": "message"
  },
  {
   "id": "ev0043-31",
   "jp": "（『よろしければ、初日の出を見に高台の公園まで\\n　　行きませんか？　ＯＫなら電話下さい。』か。）",
-  "en": "",
+  "en": "('If you like, would you come to the hilltop park to see the first sunrise? If it is OK, please call me.' Huh.)",
   "box": "message"
  },
  {
   "id": "ev0043-32",
   "jp": "（‥‥あれ？　もしかして、先輩からの誘いって、\\n　これが初めてじゃ‥‥？）",
-  "en": "",
+  "en": "(...Wait. Isn't this the very first time she's ever invited me somewhere...?)",
   "box": "message"
  },
  {
   "id": "ev0043-33",
   "jp": "（こいつは、是が非でも初日の出だな。\\n　まずは電話電話っと‥‥。）",
-  "en": "",
+  "en": "(Then I'm seeing that first sunrise no matter what. First of all, phone, phone...)",
   "box": "message"
  },
  {
   "id": "ev0043-35",
   "jp": "あ、もしもし‥‥。",
-  "en": "",
+  "en": "Ah, hello...?",
   "box": "message"
  },
  {
   "id": "ev0043-37",
   "jp": "は、はい‥‥く、呉尾です。\\nお、お電話‥‥あ、ありがとうございます。",
-  "en": "",
+  "en": "Y-Yes... Th-This is Kureo. Th-Thank you... for c-calling me.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-39",
   "jp": "明けましておめでとうございます。\\n{family}です。",
-  "en": "",
+  "en": "Happy New Year. It's {family}.",
   "box": "message"
  },
  {
   "id": "ev0043-40",
   "jp": "あ、明けまして、\\nお、おめでとうごじゃ‥‥ございます。",
-  "en": "",
+  "en": "H-Happy... H-Happy Noo... New Year to you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-42",
   "jp": "えーと‥‥そんなに緊張しなくても‥‥。",
-  "en": "",
+  "en": "Uh... You don't have to be that nervous...",
   "box": "message"
  },
  {
   "id": "ev0043-43",
   "jp": "ご、ごめんなさい。\\n電話で友達と話すことって、あまりなくて‥‥。",
-  "en": "",
+  "en": "I-I'm sorry. I don't often talk with friends on the phone...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-45",
   "jp": "そうなんですか。\\n‥‥あっ、で、初日の出の件なんですけど‥‥。",
-  "en": "",
+  "en": "Oh, I see. ...Ah, so, about the first sunrise...",
   "box": "message"
  },
  {
   "id": "ev0043-46",
   "jp": "も、もしかして、ＯＫでしょうか‥‥？",
-  "en": "",
+  "en": "M-Might it possibly be OK...?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-48",
   "jp": "はい。もしかしなくてもＯＫですよ。",
-  "en": "",
+  "en": "Yes. There's no \"possibly\" about it, it's OK.",
   "box": "message"
  },
  {
   "id": "ev0043-49",
   "jp": "あ‥‥ありがとうございます！！",
-  "en": "",
+  "en": "Oh... Thank you very much!!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-51",
   "jp": "それで、待ち合わせはどこにしましょうか？",
-  "en": "",
+  "en": "So, where should we meet up?",
   "box": "message"
  },
  {
   "id": "ev0043-52",
   "jp": "‥‥実は、もう寮の前まで来てるんです‥‥。",
-  "en": "",
+  "en": "...The truth is, I am already in front of your dorm...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-54",
   "jp": "へっ！？　高台の公園ならすぐ近くですよ？\\nこんな早く来ても初日の出にはまだ‥‥。",
-  "en": "",
+  "en": "Huh!? But the hilltop park's right nearby. If you come this early, the first sunrise won't be for ages...",
   "box": "message"
  },
  {
   "id": "ev0043-55",
   "jp": "‥‥って、それより外じゃ寒いですし、\\nとりあえず僕の部屋まで来てください！",
-  "en": "",
+  "en": "...Wait, never mind that, it's cold outside. Just come on up to my room for now!",
   "box": "message"
  },
  {
   "id": "ev0043-56",
   "jp": "ゴールデンウィークの時に運んでくれたから、\\nわかりますよね？",
-  "en": "",
+  "en": "You helped carry me back here during Golden Week, so you know where it is, right?",
   "box": "message"
  },
  {
   "id": "ev0043-57",
   "jp": "男子寮で唯一灯りが点いてる部屋ですから、\\nすぐわかると思います。",
-  "en": "",
+  "en": "It's the only room in the boys' dorm with its light on, so you should find it right away.",
   "box": "message"
  },
  {
   "id": "ev0043-58",
   "jp": "‥‥はい。今、向かいますね‥‥。\\nでは、また‥‥。",
-  "en": "",
+  "en": "...Yes. I'm on my way now... Well then, see you soon...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-60",
   "jp": "（いつもと雰囲気が違ってるように感じたけど、\\n　緊張してたからかな‥‥？）",
-  "en": "",
+  "en": "(She didn't sound like her usual self. Was she just nervous...?)",
   "box": "message"
  },
  {
   "id": "ev0043-61",
   "jp": "あっ、はい！　今、開けます！",
-  "en": "",
+  "en": "Ah, yes! I'll open the door right now!",
   "box": "message"
  },
  {
   "id": "ev0043-62",
   "jp": "むさ苦しい部屋ですが、どうぞ‥‥って、\\nええっ‥‥その恰好でここまで来たんですか！？",
-  "en": "",
+  "en": "It's a bit of a pigsty, but come on... Whaaat!? You came all this way dressed like that!?",
   "box": "message"
  },
  {
   "id": "ev0043-63",
   "jp": "え‥‥ええ‥‥。\\n学園の前まではタクシーで来ましたから‥‥。",
-  "en": "",
+  "en": "Y-Yes... I took a taxi as far as the academy, so...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-65",
   "jp": "とにかく、中へ入ってこたつにあたってください。\\n（緊張だけじゃなく、凍えてたんだ‥‥。）",
-  "en": "",
+  "en": "Just come inside and get under the kotatsu. (So she wasn't only nervous, she was freezing...)",
   "box": "message"
  },
  {
   "id": "ev0043-66",
   "jp": "では、お邪魔しますね‥‥。",
-  "en": "",
+  "en": "Then please pardon the intrusion...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-68",
   "jp": "少しはあったまりましたか？",
-  "en": "",
+  "en": "Have you warmed up a little?",
   "box": "message"
  },
  {
   "id": "ev0043-69",
   "jp": "はい、おかげさまで。\\nこたつなんて、久しぶりです。",
-  "en": "",
+  "en": "Yes, thanks to you. It's been a long time since I last sat at a kotatsu.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-71",
   "jp": "こたつは暖房界の王様って言われるくらい、\\nいいモノなんですよ。",
-  "en": "",
+  "en": "Kotatsu are so great, they're called the kings of the heating world.",
   "box": "message"
  },
  {
   "id": "ev0043-72",
   "jp": "へえ、そうなんですかあ。\\n使える豆知識、ありがとうございます。",
-  "en": "",
+  "en": "Oh, is that so? Thank you very much for the useful bit of trivia.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-74",
   "jp": "えーと‥‥あまりよそで使っちゃいけませんよ？\\n（笑わせるつもりが、真に受けられちゃったよ。）",
-  "en": "",
+  "en": "Uh... Try not to use it anywhere else, okay? (I was trying to make her laugh, and she took me at my word.)",
   "box": "message"
  },
  {
   "id": "ev0043-75",
   "jp": "はあ‥‥。",
-  "en": "",
+  "en": "I see...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-77",
   "jp": "このこたつ、実は僕がつけた名前があるんです。",
-  "en": "",
+  "en": "Actually, I gave this kotatsu a name.",
   "box": "message"
  },
  {
   "id": "ev0043-78",
   "jp": "まあ、なんていうんですか？",
-  "en": "",
+  "en": "Oh my, what is it called?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-80",
   "jp": "こーちゃんといいます。",
-  "en": "",
+  "en": "Its name is Ko-chan.",
   "box": "message"
  },
  {
   "id": "ev0043-81",
   "jp": "うふふ、素敵なお名前ですね。\\nよしよーし、こーちゃん。",
-  "en": "",
+  "en": "Ufufu, what a lovely name. There, there, Ko-chan.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-83",
   "jp": "ははは。\\n（こたつを撫でてるよ‥‥。）",
-  "en": "",
+  "en": "Hahaha. (She's petting the kotatsu...)",
   "box": "message"
  },
  {
   "id": "ev0043-84",
   "jp": "どのくらい前にあたったことがあるんですか？",
-  "en": "",
+  "en": "How long ago was the last time you sat at one?",
   "box": "message"
  },
  {
   "id": "ev0043-85",
   "jp": "父の恩師の葬儀の時ですから、\\nかれこれ１０年くらい前になりますねえ。",
-  "en": "",
+  "en": "It was at the funeral of a teacher my father was indebted to, so it must be some ten years ago now.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-87",
   "jp": "そうなんですか。\\n（やっぱりブルジョアな家庭にはないんだな‥‥。）",
-  "en": "",
+  "en": "Oh, is that so. (So bourgeois families really don't have them...)",
   "box": "message"
  },
  {
   "id": "ev0043-88",
   "jp": "さて、そろそろ頃合いなんで、\\n高台の公園に向かいましょうか。",
-  "en": "",
+  "en": "Well, it's about time, so shall we head for the hilltop park?",
   "box": "message"
  },
  {
   "id": "ev0043-89",
   "jp": "そうですね。行きましょう。",
-  "en": "",
+  "en": "Yes. Let us go.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-92",
   "jp": "すーすー。",
-  "en": "",
+  "en": "Zzz... Zzz...",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0043-95",
   "jp": "あらあら、ふたりとも、すっかり舟を漕いじゃって。",
-  "en": "",
+  "en": "Oh my, the two of them have nodded right off.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-97",
   "jp": "起こすのも可哀想ですし、\\n部屋に置いていきましょうか？",
-  "en": "",
+  "en": "It'd be a shame to wake them, so should we leave them here in my room?",
   "box": "message"
  },
  {
   "id": "ev0043-98",
   "jp": "‥‥そうですね。そうしましょう。",
-  "en": "",
+  "en": "...You are right. Let us do that.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-100",
   "jp": "ああ、それと‥‥。\\nはい、これを着てください。",
-  "en": "",
+  "en": "Oh, and one more thing... Here, please put this on.",
   "box": "message"
  },
  {
   "id": "ev0043-101",
   "jp": "これは‥‥コートですか？",
-  "en": "",
+  "en": "Is this... a coat?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-103",
   "jp": "あいにく男物ですが、外はまだ寒いですし‥‥。",
-  "en": "",
+  "en": "It's a men's coat, I'm afraid, but it's still cold out...",
   "box": "message"
  },
  {
   "id": "ev0043-104",
   "jp": "はい。お気遣い、ありがとうございます。",
-  "en": "",
+  "en": "Yes. Thank you very much for your concern.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-106",
   "jp": "なんか‥‥曇ってきちゃいましたね‥‥。",
-  "en": "",
+  "en": "It's kind of... clouded over, hasn't it...?",
   "box": "message"
  },
  {
   "id": "ev0043-107",
   "jp": "‥‥初日の出の直前までは\\n雲なんて少しも出てなかったのに‥‥。",
-  "en": "",
+  "en": "...And there wasn't a cloud in the sky until right before the first sunrise...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-109",
   "jp": "‥‥しょうがないですよ、こればっかりは。\\n初日の出は諦めて初詣にシフトしましょう。",
-  "en": "",
+  "en": "...There's nothing we can do about this one. Let's give up on the first sunrise and switch to the first shrine visit.",
   "box": "message"
  },
  {
   "id": "ev0043-110",
   "jp": "そうですね。",
-  "en": "",
+  "en": "Yes, let's.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-112",
   "jp": "‥‥晴れましたね。",
-  "en": "",
+  "en": "...It has cleared up.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-114",
   "jp": "‥‥はい。神社に着いた途端、初日の出を\\nブロックしてたヤツら、消えちゃいましたね‥‥。",
-  "en": "",
+  "en": "...Yeah. The second we got to the shrine, those clouds that were blocking the first sunrise just vanished...",
   "box": "message"
  },
  {
   "id": "ev0043-115",
   "jp": "あ、でも、よかったじゃないですか。\\n初詣日和になって‥‥。",
-  "en": "",
+  "en": "Ah, but isn't that great? It's turned into perfect weather for the first shrine visit...",
   "box": "message"
  },
  {
   "id": "ev0043-116",
   "jp": "え、ええ‥‥。",
-  "en": "",
+  "en": "Y-Yes...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-118",
   "jp": "（しかし、ふたりの不運は、\\n　これで終わる程甘くはなかった‥‥。）",
-  "en": "",
+  "en": "(But the bad luck of us two wasn't about to let us off that easily...)",
   "box": "message"
  },
  {
   "id": "ev0043-119",
   "jp": "（人の投げた賽銭が頭に当たる、引いたおみくじが\\n　大凶などは常識的な範囲だが‥‥）",
-  "en": "",
+  "en": "(Getting hit on the head by other people's offering coins and drawing the worst possible fortune were still within reason...)",
   "box": "message"
  },
  {
   "id": "ev0043-120",
   "jp": "（神社の鈴緒が切れたのには、さすがに青ざめた。）",
-  "en": "",
+  "en": "(But when the rope of the shrine bell snapped, even I went pale.)",
   "box": "message"
  },
  {
   "id": "ev0043-121",
   "jp": "ふう‥‥無事、初詣が終わってなによりでしたね。",
-  "en": "",
+  "en": "Phew... I'm just glad we got through our first shrine visit in one piece.",
   "box": "message"
  },
  {
   "id": "ev0043-122",
   "jp": "ええ、本当に。",
-  "en": "",
+  "en": "Yes, so am I.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-124",
   "jp": "アッ！！",
-  "en": "",
+  "en": "Eek!!",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0043-125",
   "jp": "ごめんなさい、ふたりを置いてってしまって‥‥。\\nあまりにもよく寝ていたから‥‥。",
-  "en": "",
+  "en": "I'm sorry we left the two of you behind... You were sleeping so soundly...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-127",
   "jp": "‥‥アアッ、アッ！？",
-  "en": "",
+  "en": "...Eeek, eek!?",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0043-128",
   "jp": "えっ！？　大丈夫ですわ、そんな心配しなくても。\\n{family}君は手も握りませんから‥‥。",
-  "en": "",
+  "en": "Oh!? It's all right, you needn't worry so much. {family}-kun won't even hold my hand...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-130",
   "jp": "（‥‥手ぐらいつないだ方がよかったのかな？）",
-  "en": "",
+  "en": "(...Should I at least have held her hand?)",
   "box": "message"
  },
  {
   "id": "ev0043-131",
   "jp": "あ‥‥そ、それでは私たちはこの辺で失礼しますね。",
-  "en": "",
+  "en": "Ah... W-Well then, please excuse us.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-133",
   "jp": "はい。気をつけて帰ってくださいね。\\n帰るまでが初詣ですから。",
-  "en": "",
+  "en": "Okay. Take care on your way back. The first shrine visit isn't over until you get home.",
   "box": "message"
  },
  {
   "id": "ev0043-134",
   "jp": "うふふ、そうですね。",
-  "en": "",
+  "en": "Ufufu, you are right.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-136",
   "jp": "あ、そうそう、大切なことを言い忘れてましたわ。",
-  "en": "",
+  "en": "Oh, that's right, I forgot to say something important.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-139",
   "jp": "今年もよろしくお願いいたしますね。",
-  "en": "",
+  "en": "I look forward to another year with you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0043-141",
   "jp": "あ‥‥こちらこそ、よろしくです。",
-  "en": "",
+  "en": "Ah... So do I.",
   "box": "message"
  },
  {
   "id": "ev0043-142",
   "jp": "（こんな感じで、\\n　呉尾先輩との初詣で今年がスタートした。）",
-  "en": "",
+  "en": "(And that's how my year began, with Kureo-senpai and our first shrine visit.)",
   "box": "message"
  },
  {
   "id": "ev0043-143",
   "jp": "（幸先のよいスタートと言えないところが\\n　もどかしいけど‥‥。）",
-  "en": "",
+  "en": "(It's frustrating that I can't call it a promising start, though...)",
   "box": "message"
  },
  {
   "id": "ev0043-260",
   "jp": "こたつは暖房界の王様です",
-  "en": "",
+  "en": "Kotatsu are the kings of heating",
   "box": "choice"
  },
  {
   "id": "ev0043-261",
   "jp": "こーちゃんといいます",
-  "en": "",
+  "en": "Its name is Ko-chan",
   "box": "choice"
  },
  {
   "id": "ev0043-262",
   "jp": "どのくらい前に？",
-  "en": "",
+  "en": "How long ago was it?",
   "box": "choice"
  }
 ]

@@ -2,397 +2,397 @@
  {
   "id": "ev0257-24",
   "jp": "やあ、アリア。\\nこんな所でなにしてるんだい？",
-  "en": "",
+  "en": "Hey, Aria. What are you doing in a place like this?",
   "box": "message"
  },
  {
   "id": "ev0257-26",
   "jp": "天啓があってな‥‥。\\n待っておったのだ、{given}を。",
-  "en": "",
+  "en": "I received a revelation from heaven... I was waiting for you, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-28",
   "jp": "天啓が？\\n（‥‥いつになく厳しい顔？）",
-  "en": "",
+  "en": "A revelation from heaven? (...She looks more serious than usual.)",
   "box": "message"
  },
  {
   "id": "ev0257-29",
   "jp": "もしかして‥‥\\nなにか悪いことでも起きたりするのかな‥‥？",
-  "en": "",
+  "en": "Don't tell me... Is something bad about to happen...?",
   "box": "message"
  },
  {
   "id": "ev0257-30",
   "jp": "知っておったのか？\\nまさか、そなたも天啓を聞くことが‥‥！？",
-  "en": "",
+  "en": "You knew already? Do not tell me that you, too, can hear revelations from heaven...!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-32",
   "jp": "ないない。\\nアリアの様子でなんとなくわかっただけだよ。",
-  "en": "",
+  "en": "No, no. I just kind of got that feeling from the way you look, Aria.",
   "box": "message"
  },
  {
   "id": "ev0257-33",
   "jp": "わたしの様子とな？\\nきゃはっ、さすがは運命の人だな、{given}は{i:ea4f}",
-  "en": "",
+  "en": "From the way I look? Kyaha! That is my destined one for you, {given}{i:ea4f}",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-35",
   "jp": "あ、あのさ、アリア。\\nそれで、どんな内容なんだ、今回の天啓って？",
-  "en": "",
+  "en": "S-So, um, Aria. What did this latest revelation from heaven say?",
   "box": "message"
  },
  {
   "id": "ev0257-36",
   "jp": "おお、そうであったな。\\nつい浮かれてしまい、忘れるところであった。",
-  "en": "",
+  "en": "Oh, that is right. I was so giddy, I nearly forgot.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-38",
   "jp": "忘れんでくれ、本題を。",
-  "en": "",
+  "en": "Please don't forget the main point.",
   "box": "message"
  },
  {
   "id": "ev0257-39",
   "jp": "結論から言おう。\\n今宵、そなたは悪夢にうなされるのだ。",
-  "en": "",
+  "en": "Let me begin with the conclusion. Tonight, you shall be tormented by a nightmare.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-41",
   "jp": "‥‥‥‥はあ。",
-  "en": "",
+  "en": "...Right.",
   "box": "message"
  },
  {
   "id": "ev0257-42",
   "jp": "そこで、超常グッズＮｏ．２００、\\n『悪い夢パクパクくん』の登場だ。",
-  "en": "",
+  "en": "And that is where Paranormal Gadget No. 200, 'Bad Dream Muncher-kun', makes its entrance.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-44",
   "jp": "えーと‥‥ただの枕だよね、それ。",
-  "en": "",
+  "en": "Um... That's just a pillow, right?",
   "box": "message"
  },
  {
   "id": "ev0257-45",
   "jp": "ただの枕と思うなかれ。これを使って眠れば、\\nどんな悪夢も素敵な夢に早変わりするのだ！",
-  "en": "",
+  "en": "Think it not a mere pillow. Sleep on this, and any nightmare whatsoever transforms at once into a lovely dream!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-47",
   "jp": "えーと‥‥ただの枕だよね、それ。\\n（今、あらぬ空間から取り出したような‥‥。）",
-  "en": "",
+  "en": "Um... That's just a pillow, right? (Did she just pull that out of thin air...?)",
   "box": "message"
  },
  {
   "id": "ev0257-49",
   "jp": "（う、うさんくせー！\\n　超常グッズってより、とんでもグッズだよな。）",
-  "en": "",
+  "en": "(S-So fishy! Forget Paranormal Gadget, that's a Preposterous Gadget.)",
   "box": "message"
  },
  {
   "id": "ev0257-50",
   "jp": "これをひと晩貸そう。\\nさあ、受け取るがよい、{given}。",
-  "en": "",
+  "en": "I shall lend you this for one night. Now, accept it, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-52",
   "jp": "いや、べつにいいよ。\\n悪夢程度じゃ死ぬことないし。",
-  "en": "",
+  "en": "Nah, I'm fine, really. It's not like a nightmare's going to kill me.",
   "box": "message"
  },
  {
   "id": "ev0257-53",
   "jp": "睡眠に入るたびに悪夢で起こされるのだぞ？\\n寝不足からノイローゼになったらどうする気だ？",
-  "en": "",
+  "en": "A nightmare will wake you every time you fall asleep, you know. What if the lack of sleep gives you a breakdown?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-55",
   "jp": "えーと‥‥そんなに怖いの？",
-  "en": "",
+  "en": "Um... Is it really that scary?",
   "box": "message"
  },
  {
   "id": "ev0257-56",
   "jp": "聞いたら、ひと晩どころでは済まなくなるが‥‥\\nそれでも聞きたいと言うのなら‥‥。",
-  "en": "",
+  "en": "If I tell you, your nightmares will last far longer than one night... But if you still wish to know...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-58",
   "jp": "撤回します。貸してください。",
-  "en": "",
+  "en": "I take it back. Please lend me the pillow.",
   "box": "message"
  },
  {
   "id": "ev0257-59",
   "jp": "うむ、それでよい。",
-  "en": "",
+  "en": "Mm, that is as it should be.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-62",
   "jp": "おお、おお、素直でうい奴だのう、{given}は。",
-  "en": "",
+  "en": "There, there. What a sweet, obedient fellow you are, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-64",
   "jp": "その小動物を愛でる仕種はちょっと‥‥。",
-  "en": "",
+  "en": "Could you not pet me like I'm some small animal...?",
   "box": "message"
  },
  {
   "id": "ev0257-65",
   "jp": "えーと‥‥どんな怖い夢なのかな？",
-  "en": "",
+  "en": "Um... How scary a dream are we talking?",
   "box": "message"
  },
  {
   "id": "ev0257-66",
   "jp": "語ってもよいのか？",
-  "en": "",
+  "en": "Are you certain I may tell you?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-68",
   "jp": "いえ、枕をお借りします！",
-  "en": "",
+  "en": "No, I'll borrow the pillow!",
   "box": "message"
  },
  {
   "id": "ev0257-70",
   "jp": "（枕と睨み合って３０分か‥‥。どうも今ひとつ、\\n　ベッドに入る踏ん切りがつかないんだよな‥‥。）",
-  "en": "",
+  "en": "(I've been in a staring contest with this pillow for 30 minutes... I just can't quite bring myself to get into bed...)",
   "box": "message"
  },
  {
   "id": "ev0257-71",
   "jp": "（でも、このまま徹夜ってのもアレだし、\\n　ここは、とんでもグッズと心中するつもりで‥‥）",
-  "en": "",
+  "en": "(But staying up all night isn't great, either. Guess I'll go down with this Preposterous Gadget...)",
   "box": "message"
  },
  {
   "id": "ev0257-72",
   "jp": "（おやすみなさい！）",
-  "en": "",
+  "en": "(Good night!)",
   "box": "message"
  },
  {
   "id": "ev0257-74",
   "jp": "にゃーにゃー。",
-  "en": "",
+  "en": "Meow, meow.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0257-76",
   "jp": "ご主人様、起きてくださいにゃー。",
-  "en": "",
+  "en": "Master, please wake up, meow.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0257-78",
   "jp": "（ん‥‥？　あれ、もう朝？\\n　てゆーか、誰の声‥‥？）",
-  "en": "",
+  "en": "(Nn...? Huh, is it morning already? Wait, whose voice is that...?)",
   "box": "message"
  },
  {
   "id": "ev0257-79",
   "jp": "ア、アリア！？　なんて恰好してんの！？\\nなに、その耳とシッポは！？　えっ！？　えっ！？",
-  "en": "",
+  "en": "A-Aria!? What are you dressed up as!? What's with the ears and the tail!? Huh!? Huh!?",
   "box": "message"
  },
  {
   "id": "ev0257-80",
   "jp": "きゃはっ、なにを慌てておるのかにゃー？　アリアは\\n{given}様に飼われておるネコだにゃー{i:ea4f}",
-  "en": "",
+  "en": "Kyaha! What are you so flustered about, meow? Aria is {given}-sama's pet cat, meow{i:ea4f}",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-82",
   "jp": "なーんだ、そっかあ‥‥。",
-  "en": "",
+  "en": "Oh, is that all...",
   "box": "message"
  },
  {
   "id": "ev0257-83",
   "jp": "って、ンなわけあるかーっ！？\\nえーとえーと‥‥落ち着け、自分‥‥。",
-  "en": "",
+  "en": "Wait, like hell it is!! Okay, okay... Calm down, me...",
   "box": "message"
  },
  {
   "id": "ev0257-84",
   "jp": "いつまでも独りゴト言ってないで、\\nいつものようにアリアを愛でてほしいにゃー。",
-  "en": "",
+  "en": "Stop talking to yourself forever and pamper Aria like you always do, meow.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-86",
   "jp": "い、いつものようにって‥‥？",
-  "en": "",
+  "en": "L-Like I always do...?",
   "box": "message"
  },
  {
   "id": "ev0257-87",
   "jp": "ノドの下を撫でたり、やさしくチューしたり‥‥。",
-  "en": "",
+  "en": "Scratch me under the chin, give me a little peck...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-89",
   "jp": "チュ、チューって‥‥。",
-  "en": "",
+  "en": "A-A peck...?",
   "box": "message"
  },
  {
   "id": "ev0257-90",
   "jp": "アリアはネコだにゃー。\\nネコだから倫理面での問題はないはずだにゃー。",
-  "en": "",
+  "en": "Aria is a cat, meow. And since she is a cat, there should be no problem at all, meow.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-92",
   "jp": "えっ！？　あっ、いや、そーかもしんないけど‥‥。",
-  "en": "",
+  "en": "Huh!? Uh, well, maybe that's true, but...",
   "box": "message"
  },
  {
   "id": "ev0257-93",
   "jp": "にゃーにゃー。ほらほら、ネコだにゃー。\\n厳しい条例でもへっちゃらにゃー。",
-  "en": "",
+  "en": "Meow, meow. See, see? A cat, meow. Strict rules mean nothing to a cat, meow.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-95",
   "jp": "‥‥それにはコメントしないぞ。",
-  "en": "",
+  "en": "...No comment on that one.",
   "box": "message"
  },
  {
   "id": "ev0257-96",
   "jp": "‥‥はあ‥‥はあ‥‥。",
-  "en": "",
+  "en": "...Haah... Haah...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-98",
   "jp": "今度はどうしたの‥‥いきなり？",
-  "en": "",
+  "en": "Now what's wrong... all of a sudden?",
   "box": "message"
  },
  {
   "id": "ev0257-99",
   "jp": "{given}様と話しておったら、\\n身体が火照ってきたにゃー。は、発情期かもにゃー。",
-  "en": "",
+  "en": "Talking with {given}-sama has made Aria all restless, meow. M-Maybe spring has come early, meow.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-101",
   "jp": "いや、さすがに、それはちょっと‥‥。",
-  "en": "",
+  "en": "No, okay, that's really a bit much...",
   "box": "message"
  },
  {
   "id": "ev0257-102",
   "jp": "なにを照れておるのかにゃー。\\nいつものように愛でてほしいにゃー。",
-  "en": "",
+  "en": "What are you so shy about, meow? Pamper Aria like you always do, meow.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-104",
   "jp": "だから、いつものようにって、なに！？\\n‥‥って、聞いたらヤバイ気がする、今度は！",
-  "en": "",
+  "en": "I'm asking you, what do you mean, like I always do!? ...Wait, I get the feeling I really shouldn't ask this time!",
   "box": "message"
  },
  {
   "id": "ev0257-105",
   "jp": "大丈夫だにゃー。\\nこれは夢の中の出来事だからにゃー。",
-  "en": "",
+  "en": "It is all right, meow. This is all happening in a dream, meow.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0257-107",
   "jp": "えっ、夢！？\\nなーんだ、夢かあ‥‥。",
-  "en": "",
+  "en": "Huh, a dream!? Oh, it's just a dream...",
   "box": "message"
  },
  {
   "id": "ev0257-108",
   "jp": "‥‥って、夢ーっ！？",
-  "en": "",
+  "en": "...Wait, a DREAM!?",
   "box": "message"
  },
  {
   "id": "ev0257-109",
   "jp": "はあ、はあ‥‥。\\nうわ‥‥すっごい、寝汗‥‥。",
-  "en": "",
+  "en": "Haah, haah... Ugh... I'm drenched in sweat...",
   "box": "message"
  },
  {
   "id": "ev0257-110",
   "jp": "（確かに悪夢じゃなくなってたけど‥‥\\n　心臓に悪いのは変わんないじゃん‥‥。）",
-  "en": "",
+  "en": "(Sure, it wasn't a nightmare anymore... But it's still just as bad for my heart...)",
   "box": "message"
  },
  {
   "id": "ev0257-111",
   "jp": "（それにしても‥‥普段のアリアとは\\n　見事なまでに真逆だったな、夢の猫アリア‥‥。）",
-  "en": "",
+  "en": "(Still... The cat Aria in my dream was the perfect opposite of the usual Aria...)",
   "box": "message"
  },
  {
   "id": "ev0257-214",
   "jp": "悪夢で死ぬことはない",
-  "en": "",
+  "en": "A nightmare won't kill me",
   "box": "choice"
  },
  {
   "id": "ev0257-215",
   "jp": "ありがとう",
-  "en": "",
+  "en": "Thanks",
   "box": "choice"
  },
  {
   "id": "ev0257-216",
   "jp": "どんな夢なの‥‥？",
-  "en": "",
+  "en": "What kind of dream...?",
   "box": "choice"
  }
 ]

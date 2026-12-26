@@ -2,438 +2,438 @@
  {
   "id": "ev0241-20",
   "jp": "（なんだろ、この違和感は‥‥？）",
-  "en": "",
+  "en": "(What is it? Something feels off...)",
   "box": "message"
  },
  {
   "id": "ev0241-23",
   "jp": "（いつもと、どこか違う気がするんだけど‥‥。\\n　なんだろう？）",
-  "en": "",
+  "en": "(It's like something's different from usual... But what?)",
   "box": "message"
  },
  {
   "id": "ev0241-24",
   "jp": "（う～ん‥‥。）",
-  "en": "",
+  "en": "(Hmmm...)",
   "box": "message"
  },
  {
   "id": "ev0241-25",
   "jp": "（あ‥‥。そうか、体育館が静かすぎるんだ。\\n　いつもは部活の人たちの声が聞こえてくるよな。）",
-  "en": "",
+  "en": "(Ah... That's it, the gym's too quiet. Normally you can hear the sports clubs from here.)",
   "box": "message"
  },
  {
   "id": "ev0241-26",
   "jp": "（なにかあったのかな‥‥？\\n　‥‥ちょっと覗いてくるかな。）",
-  "en": "",
+  "en": "(I wonder if something happened... ...Maybe I'll go take a peek.)",
   "box": "message"
  },
  {
   "id": "ev0241-27",
   "jp": "（え‥‥？　‥‥アリア？）",
-  "en": "",
+  "en": "(Huh...? ...Aria?)",
   "box": "message"
  },
  {
   "id": "ev0241-29",
   "jp": "おお、{given}か。",
-  "en": "",
+  "en": "Oh, it is you, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-31",
   "jp": "‥‥もしかして、アリアひとり？",
-  "en": "",
+  "en": "...Are you here all alone, Aria?",
   "box": "message"
  },
  {
   "id": "ev0241-32",
   "jp": "今、ようやっと、ふたりになったがな。",
-  "en": "",
+  "en": "There are two of us now, at long last.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-34",
   "jp": "（‥‥ようやっと？）",
-  "en": "",
+  "en": "(...At long last?)",
   "box": "message"
  },
  {
   "id": "ev0241-35",
   "jp": "ところで、\\n{given}は白黒学園の７不思議を知っておるか？",
-  "en": "",
+  "en": "By the way, {given}, do you know of the Seven Mysteries of Shirokuro Academy?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-37",
   "jp": "いや、知らないけど‥‥。",
-  "en": "",
+  "en": "No, I don't...",
   "box": "message"
  },
  {
   "id": "ev0241-38",
   "jp": "わたしがここに来たのは他でもない。\\nそのうちのひとつ、『白い人』を見にきたのだ。",
-  "en": "",
+  "en": "I have come here for one reason only. To see one of the seven, the 'White Figure'.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-40",
   "jp": "白い人？　なんなんだ、それは？",
-  "en": "",
+  "en": "The White Figure? What's that?",
   "box": "message"
  },
  {
   "id": "ev0241-41",
   "jp": "うむ。平たく言えば幽霊に分類されるな。",
-  "en": "",
+  "en": "Mm. Put plainly, it would be classified as a ghost.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-43",
   "jp": "真夏の昼下がり、\\n誰もいない体育館に、それは現れるらしい。",
-  "en": "",
+  "en": "They say it appears on midsummer afternoons, in the gym when no one is there.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-45",
   "jp": "げっ。マジかよ‥‥。",
-  "en": "",
+  "en": "Ugh. Seriously...?",
   "box": "message"
  },
  {
   "id": "ev0241-46",
   "jp": "白い人はカメラ、ビデオの類には一切\\nうつらぬそうだ。故に、目視に頼る以外、手はない。",
-  "en": "",
+  "en": "It is said that the White Figure never shows up on camera or video. Hence, one can rely only on the naked eye.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-48",
   "jp": "説によれば、インターハイで痛恨のミスをした\\nバスケ部員が、それを苦にここのゴールに縄を‥‥",
-  "en": "",
+  "en": "One theory holds that a basketball player who made a crushing mistake at the Inter-High took a rope to this very hoop, and...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-50",
   "jp": "いや、それ以上の解説はいらないから！",
-  "en": "",
+  "en": "Okay, I don't need to hear any more than that!",
   "box": "message"
  },
  {
   "id": "ev0241-51",
   "jp": "ここからが良いところなのだがのう‥‥。",
-  "en": "",
+  "en": "But I was just getting to the good part...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-54",
   "jp": "それはそうと‥‥運動部の奴らが誰もいないって、\\nどういうことなんだ？",
-  "en": "",
+  "en": "Anyway... How come there's nobody here from any of the sports clubs?",
   "box": "message"
  },
  {
   "id": "ev0241-55",
   "jp": "それは、わたしが人払いの結界を張ったからだ。\\nわたしとそなたしか、ここへは入れぬ。",
-  "en": "",
+  "en": "Because I have put up a barrier to keep people away. None but you and I may enter.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-57",
   "jp": "それで、さっきの『ようやっと』につながるわけか。",
-  "en": "",
+  "en": "So that's what you meant by 'at long last'.",
   "box": "message"
  },
  {
   "id": "ev0241-58",
   "jp": "‥‥そろそろ、白い人の現れる時刻ぞ。\\nとくと観賞しようではないか。よいであろう？",
-  "en": "",
+  "en": "...It is nearly time for the White Figure to appear. Let us enjoy the spectacle to the fullest. You do not mind, do you?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-60",
   "jp": "こんなの、インターハイを控えてる人に迷惑だろ？\\nすぐに結界を解いてあげようよ。",
-  "en": "",
+  "en": "Isn't this a pain for the people with the Inter-High coming up? Come on, let's take that barrier down right now.",
   "box": "message"
  },
  {
   "id": "ev0241-61",
   "jp": "やだ。",
-  "en": "",
+  "en": "Don't wanna.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-63",
   "jp": "そりゃあ、ここまで待っておいて、\\n今さら解くなんてイヤだろうけどさ‥‥。",
-  "en": "",
+  "en": "Well, sure, I get that you don't want to take it down after waiting all this time...",
   "box": "message"
  },
  {
   "id": "ev0241-64",
   "jp": "でも、自分のワガママで、\\n他の人の夢を壊すのはいけないことだよ？",
-  "en": "",
+  "en": "But it's wrong to ruin other people's dreams just to get your own way, you know?",
   "box": "message"
  },
  {
   "id": "ev0241-66",
   "jp": "‥‥わかったのだ。\\nそなたがそこまで言うのなら仕方がない‥‥。",
-  "en": "",
+  "en": "...I understand. If you insist to that extent, then I have no choice...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-68",
   "jp": "（こうして、アリアはしぶしぶ結界を解き、\\n　体育館は普段の活気を取り戻した。）",
-  "en": "",
+  "en": "(And so Aria grudgingly took down the barrier, and the gym got its usual energy back.)",
   "box": "message"
  },
  {
   "id": "ev0241-69",
   "jp": "（僕も心霊ショーなんて見たくなかったし、\\n　よかったよかった。）",
-  "en": "",
+  "en": "(I didn't want to see some ghost show anyway, so all's well that ends well.)",
   "box": "message"
  },
  {
   "id": "ev0241-70",
   "jp": "（‥‥しかし、よくよく考えてみると、\\n　誰もいない体育館の幽霊って、誰が見たんだろ？）",
-  "en": "",
+  "en": "(...But now that I think about it, if the ghost only shows up when the gym's empty, who saw it?)",
   "box": "message"
  },
  {
   "id": "ev0241-71",
   "jp": "（まあ、学校の７不思議なんかに、\\n　マジ突っ込みするのは無粋なんだろうけどさ。）",
-  "en": "",
+  "en": "(Well, I guess it's no fun to seriously pick apart something like a school's Seven Mysteries.)",
   "box": "message"
  },
  {
   "id": "ev0241-72",
   "jp": "‥‥なあ、アリア。誰もいない体育館ってことは、\\n僕たちがいたら成立しないんじゃねーか？",
-  "en": "",
+  "en": "...Hey, Aria. If it has to be a gym with nobody in it, doesn't that rule it out as long as we're here?",
   "box": "message"
  },
  {
   "id": "ev0241-73",
   "jp": "‥‥あ。",
-  "en": "",
+  "en": "...Ah.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-75",
   "jp": "それは盲点であった‥‥。",
-  "en": "",
+  "en": "That was a blind spot...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-77",
   "jp": "ははは‥‥。\\n（アリアは天才だけど、お間抜けな面もあるよな。）",
-  "en": "",
+  "en": "Ahaha... (Aria's a genius, but she's got her ditzy side, too.)",
   "box": "message"
  },
  {
   "id": "ev0241-78",
   "jp": "わたしとしたことが無駄な時間を費やしてしまった。\\nこれ以上の維持は無意味だな‥‥。",
-  "en": "",
+  "en": "To think that I, of all people, would waste my time so. There is no point in keeping this up any longer...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-80",
   "jp": "（アリアが結界を解くと、次第に運動部員が集まり、\\n　体育館は普段の活気を取り戻した。）",
-  "en": "",
+  "en": "(Once Aria took down the barrier, the sports clubs trickled in, and the gym got its usual energy back.)",
   "box": "message"
  },
  {
   "id": "ev0241-81",
   "jp": "（僕も心霊ショーなんて見たくなかったし、\\n　めでたしめでたしだ。）",
-  "en": "",
+  "en": "(I didn't want to see some ghost show anyway, so it's a happy ending for me.)",
   "box": "message"
  },
  {
   "id": "ev0241-82",
   "jp": "（‥‥にしても、誰もいない体育館の幽霊って、\\n　今まで誰も変だと思わなかったのか？）",
-  "en": "",
+  "en": "(...Still, a ghost in a gym with nobody in it? Did no one ever think that was weird before now?)",
   "box": "message"
  },
  {
   "id": "ev0241-83",
   "jp": "うん、わかった。\\nここまでお膳立てが整ってて見ない手はないよな。",
-  "en": "",
+  "en": "Yeah, okay. With the stage all set like this, we can't not watch.",
   "box": "message"
  },
  {
   "id": "ev0241-84",
   "jp": "それに、運動部の連中にとっても、\\nいい小休止になるだろうしね。",
-  "en": "",
+  "en": "Besides, it'll make a nice little breather for the sports clubs, too.",
   "box": "message"
  },
  {
   "id": "ev0241-85",
   "jp": "うむ。では、白い人の出現を待とう。",
-  "en": "",
+  "en": "Mm. Then let us await the coming of the White Figure.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-87",
   "jp": "（しかし、白い人は一向に現れる気配を見せず、\\n　いたずらに時間が流れていった‥‥。）",
-  "en": "",
+  "en": "(But the White Figure showed no sign of ever appearing, and the time just slipped away...)",
   "box": "message"
  },
  {
   "id": "ev0241-88",
   "jp": "まったく、いつまで\\nわたしたちを待たせるつもりなのだ、白い人は！？",
-  "en": "",
+  "en": "Honestly, how long does this White Figure intend to keep us waiting!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-90",
   "jp": "‥‥なあ、アリア。素朴な疑問なんだけど‥‥。",
-  "en": "",
+  "en": "...Hey, Aria. I've got kind of a simple question...",
   "box": "message"
  },
  {
   "id": "ev0241-91",
   "jp": "なんだ？　言うてみよ、{given}。",
-  "en": "",
+  "en": "What is it? Speak, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-93",
   "jp": "誰もいない体育館ってことは、\\n僕たちがいたら成立しないんじゃねーのか？",
-  "en": "",
+  "en": "If it has to be a gym with nobody in it, doesn't that rule it out as long as we're here?",
   "box": "message"
  },
  {
   "id": "ev0241-96",
   "jp": "‥‥‥‥。\\n（アリアは天才だけど、お間抜けな面もあるよな。）",
-  "en": "",
+  "en": "... (Aria's a genius, but she's got her ditzy side, too.)",
   "box": "message"
  },
  {
   "id": "ev0241-97",
   "jp": "わたしとしたことが無駄な時間を費やしてしまった。\\nもはや結界はなんの意味も成さぬな‥‥。",
-  "en": "",
+  "en": "To think that I, of all people, would waste my time so. The barrier no longer serves any purpose...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-99",
   "jp": "待っててあげるから、解いてきなよ。",
-  "en": "",
+  "en": "I'll wait for you, so go take it down.",
   "box": "message"
  },
  {
   "id": "ev0241-100",
   "jp": "うむ‥‥。",
-  "en": "",
+  "en": "Mm...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-104",
   "jp": "ちっ、一緒に出て行ってくれればよかったのに‥‥。",
-  "en": "",
+  "en": "Tch. You could've left along with her...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0241-105",
   "jp": "へ‥‥？\\n（今の声、誰‥‥？）",
-  "en": "",
+  "en": "Huh...? (Whose voice was that just now...?)",
   "box": "message"
  },
  {
   "id": "ev0241-106",
   "jp": "（アリアが結界を解くと、次第に運動部員が集まり、\\n　体育館は普段に近い活気を取り戻した。）",
-  "en": "",
+  "en": "(Once Aria took down the barrier, the sports clubs trickled in, and the gym got most of its usual energy back.)",
   "box": "message"
  },
  {
   "id": "ev0241-107",
   "jp": "（‥‥にしても、さっきの声はいったい‥‥？）",
-  "en": "",
+  "en": "(...But seriously, what was that voice just now...?)",
   "box": "message"
  },
  {
   "id": "ev0241-108",
   "jp": "どうしたのだ、{given}？\\n顔が蒼白いぞ？",
-  "en": "",
+  "en": "What is the matter, {given}? You are pale as a sheet.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0241-110",
   "jp": "い、いや、なんでも‥‥。",
-  "en": "",
+  "en": "N-No, it's nothing...",
   "box": "message"
  },
  {
   "id": "ev0241-112",
   "jp": "アリアの{given}への興味が下がった",
-  "en": "",
+  "en": "Aria's interest in {given} dropped",
   "box": "message"
  },
  {
   "id": "ev0241-113",
   "jp": "アリアの{given}への興味が上がった",
-  "en": "",
+  "en": "Aria's interest in {given} rose",
   "box": "message"
  },
  {
   "id": "ev0241-114",
   "jp": "体力が上がった\\n幸運が上がった",
-  "en": "",
+  "en": "Stamina rose{br}Luck rose",
   "box": "message"
  },
  {
   "id": "ev0241-115",
   "jp": "アリアの信頼度が少し上がった",
-  "en": "",
+  "en": "Aria's Trust rose a little",
   "box": "message"
  },
  {
   "id": "ev0241-116",
   "jp": "アリアの信頼度が上がった",
-  "en": "",
+  "en": "Aria's Trust rose",
   "box": "message"
  },
  {
   "id": "ev0241-117",
   "jp": "アリアの信頼度がすごく上がった",
-  "en": "",
+  "en": "Aria's Trust rose a lot",
   "box": "message"
  },
  {
   "id": "ev0241-214",
   "jp": "運動部の人に迷惑だろ",
-  "en": "",
+  "en": "It's a pain for the sports clubs",
   "box": "choice"
  },
  {
   "id": "ev0241-215",
   "jp": "人がいたらダメなんじゃ？",
-  "en": "",
+  "en": "Isn't it a no-go with people here?",
   "box": "choice"
  },
  {
   "id": "ev0241-216",
   "jp": "うん、わかった",
-  "en": "",
+  "en": "Yeah, okay",
   "box": "choice"
  }
 ]

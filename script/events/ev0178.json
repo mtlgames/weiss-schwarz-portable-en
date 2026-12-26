@@ -2,306 +2,306 @@
  {
   "id": "ev0178-19",
   "jp": "（よし、今日は少し学園内を散歩してみるかな。\\n　なにか新しい発見があるかもしれないし！）",
-  "en": "",
+  "en": "(All right, maybe I'll take a little stroll around the academy today. I might even discover something new!)",
   "box": "message"
  },
  {
   "id": "ev0178-23",
   "jp": "あれ？　どこかへお出掛け？",
-  "en": "",
+  "en": "Huh? Are you heading out somewhere?",
   "box": "message"
  },
  {
   "id": "ev0178-25",
   "jp": "ああ。実家の手伝いに呼ばれてな。",
-  "en": "",
+  "en": "Yes. I have been called home to help my family.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-27",
   "jp": "柴さんの実家って、もしかして神社とか？\\n転校してきた日に『巫女』って言ってたし。",
-  "en": "",
+  "en": "Is your family home a shrine or something, Shiba-san? You did say 'shrine maiden' the day I transferred in.",
   "box": "message"
  },
  {
   "id": "ev0178-28",
   "jp": "ここから鬼門の方角にある龍峯神社が私の実家だ。",
-  "en": "",
+  "en": "My home is Tatsumine Shrine. It lies northeast of here, in the direction of the demon gate.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-30",
   "jp": "へえ、やっぱり。",
-  "en": "",
+  "en": "Wow, I knew it.",
   "box": "message"
  },
  {
   "id": "ev0178-31",
   "jp": "あのさ、僕も見に行っていいかな？",
-  "en": "",
+  "en": "Hey, would it be okay if I came to watch, too?",
   "box": "message"
  },
  {
   "id": "ev0178-34",
   "jp": "龍峯神社って、小さい頃に\\n１回だけ行ったはずなんだけど、覚えてなくてさ。",
-  "en": "",
+  "en": "I'm pretty sure I went to Tatsumine Shrine just once when I was little, but I don't remember it.",
   "box": "message"
  },
  {
   "id": "ev0178-35",
   "jp": "だ、駄目だ！\\nやましい心で見られては、大事な神事が‥‥。",
-  "en": "",
+  "en": "Y-You must not! If you were to watch with impure thoughts, our sacred rite would be...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-37",
   "jp": "そんな心で見ないって。\\nそれに、見学禁止ってわけでもないんでしょ？",
-  "en": "",
+  "en": "I won't be thinking anything like that. Besides, it's not like visitors aren't allowed, right?",
   "box": "message"
  },
  {
   "id": "ev0178-38",
   "jp": "‥‥それは、そうだが‥‥。",
-  "en": "",
+  "en": "...That is true, but...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-40",
   "jp": "大丈夫。ほら、カメラも持ってないし。",
-  "en": "",
+  "en": "It'll be fine. See? I don't even have a camera on me.",
   "box": "message"
  },
  {
   "id": "ev0178-41",
   "jp": "‥‥わ、わかった‥‥。\\nべつに男子禁制というわけではないからな‥‥。",
-  "en": "",
+  "en": "...V-Very well... It is not as though men are forbidden to enter...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-43",
   "jp": "ははっ、ありがとう。",
-  "en": "",
+  "en": "Haha, thanks.",
   "box": "message"
  },
  {
   "id": "ev0178-44",
   "jp": "（龍峯神社って、こんなんだったんだ‥‥。\\n　ぜんぜん記憶にないなあ‥‥。）",
-  "en": "",
+  "en": "(So this is what Tatsumine Shrine looks like... I don't remember it one bit...)",
   "box": "message"
  },
  {
   "id": "ev0178-46",
   "jp": "（‥‥って、考え込んでてもしょうがない。\\n　そろそろ巫女神楽の時間だし、行ってみよう！）",
-  "en": "",
+  "en": "(...Well, no use standing around thinking about it. It's almost time for the shrine maidens' kagura dance. Let's go see!)",
   "box": "message"
  },
  {
   "id": "ev0178-47",
   "jp": "（うわあ‥‥柴さんの巫女姿・祭祀バージョン、\\n　きれいだなあ‥‥。）",
-  "en": "",
+  "en": "(Wow... Shiba-san in her shrine maiden outfit, sacred rite version. She's beautiful...)",
   "box": "message"
  },
  {
   "id": "ev0178-48",
   "jp": "（うう‥‥カメラを持ってこなかったことが、\\n　マジ悔やまれるよ‥‥。）",
-  "en": "",
+  "en": "(Ugh... I seriously regret not bringing my camera...)",
   "box": "message"
  },
  {
   "id": "ev0178-49",
   "jp": "（ビデオ撮ってる人、結構いるな‥‥。この舞を\\n　動画サイトに上げたら１００万ＨＩＴは固いぞ。）",
-  "en": "",
+  "en": "(Quite a few people are filming this... Put this dance on a video site and it'd get a million hits, easy.)",
   "box": "message"
  },
  {
   "id": "ev0178-52",
   "jp": "（はっ！　つい、見入って、マヌケな顔してたかも。\\n　‥‥柴さんに見られてないといいけど‥‥。）",
-  "en": "",
+  "en": "(Hah! I got so caught up in it, I might've had a dopey look on my face. ...I hope Shiba-san didn't see...)",
   "box": "message"
  },
  {
   "id": "ev0178-53",
   "jp": "今日はお疲れ様。\\n巫女神楽っての？　初めて見たよ。",
-  "en": "",
+  "en": "Good work today. That was a shrine maiden's kagura, right? It's the first time I've seen one.",
   "box": "message"
  },
  {
   "id": "ev0178-54",
   "jp": "そうか‥‥。‥‥退屈じゃなかったか？",
-  "en": "",
+  "en": "I see... ...You were not bored?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-56",
   "jp": "ううん、ぜんぜん。",
-  "en": "",
+  "en": "Nope, not at all.",
   "box": "message"
  },
  {
   "id": "ev0178-57",
   "jp": "なら、よかった‥‥。",
-  "en": "",
+  "en": "Then I am glad...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-59",
   "jp": "柴さんの舞、とっても優雅だったよ。",
-  "en": "",
+  "en": "Your dance was really elegant, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0178-60",
   "jp": "ありがとう‥‥。\\n日々の修練が認められたみたいで嬉しいよ‥‥。",
-  "en": "",
+  "en": "Thank you... It makes me happy, as if my daily training had been recognized...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-62",
   "jp": "柴さん、あの衣装、よく似合ってたよ。",
-  "en": "",
+  "en": "That costume really suited you, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0178-63",
   "jp": "そ、そうか‥‥。\\n‥‥まあ、幼い頃から着慣れたものだからな‥‥。",
-  "en": "",
+  "en": "I-Is that so... ...Well, I have been used to wearing it since I was very young...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-65",
   "jp": "なんていうか‥‥可愛かった。",
-  "en": "",
+  "en": "How do I put it... You were cute.",
   "box": "message"
  },
  {
   "id": "ev0178-66",
   "jp": "か‥‥か、か、か、可愛い？\\nこ、こ、こ、この私がか‥‥？",
-  "en": "",
+  "en": "C... C-C-C-Cute? M-M-M-Me, of all people...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-68",
   "jp": "ご、ごめん！　傷つけちゃった？",
-  "en": "",
+  "en": "S-Sorry! Did I hurt your feelings?",
   "box": "message"
  },
  {
   "id": "ev0178-69",
   "jp": "い‥‥いや、気にするな‥‥。こっちこそ済まない。\\n言われ慣れない言葉に取り乱してしまって‥‥。",
-  "en": "",
+  "en": "N... No, think nothing of it... It is I who should apologize. I am not used to hearing that word, and I lost my composure...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-71",
   "jp": "柴さんの舞、どんな由来があるの？",
-  "en": "",
+  "en": "Where does your dance come from, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0178-72",
   "jp": "元々は巫女自身の上に神が舞い降りる、\\n神がかりの儀式のために行われたものだったらしい。",
-  "en": "",
+  "en": "It is said that it was first performed as a rite of divine possession, in which a god descends upon the shrine maiden herself.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-74",
   "jp": "それが次第に様式化して、\\n現在の祈祷や奉納の舞となったと母から聞いている。",
-  "en": "",
+  "en": "My mother told me that it gradually took on a set form, and became the dance of prayer and offering we have today.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-76",
   "jp": "‥‥あっ！！",
-  "en": "",
+  "en": "...Ah!!",
   "box": "message"
  },
  {
   "id": "ev0178-77",
   "jp": "どうした？",
-  "en": "",
+  "en": "What is the matter?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-79",
   "jp": "あ、いや‥‥せっかく、柴さんの実家に行ったんなら\\nご両親に挨拶すればよかったと思ってさ‥‥。",
-  "en": "",
+  "en": "Oh, no... I just thought, since I went all the way to your home, Shiba-san, I should've introduced myself to your parents...",
   "box": "message"
  },
  {
   "id": "ev0178-80",
   "jp": "りょ、両親に挨拶‥‥！？\\nまだ私たちは、そんな関係ではないはずでは‥‥！？",
-  "en": "",
+  "en": "I-Introduced yourself to my parents...!? But surely you and I are not yet in that sort of relationship...!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-82",
   "jp": "お、落ち着いてよ！　ホントにただの挨拶だから！",
-  "en": "",
+  "en": "C-Calm down! I really do just mean saying hello!",
   "box": "message"
  },
  {
   "id": "ev0178-83",
   "jp": "そ、そうか‥‥。冷静さを欠いて済まなかった。\\n‥‥私もまだまだ修行が足りないな‥‥。",
-  "en": "",
+  "en": "I-I see... Forgive me for losing my head. ...I still have much training ahead of me...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-85",
   "jp": "‥‥もうこんな時間だし、\\nこの辺でそろそろお開きってことでいい？",
-  "en": "",
+  "en": "...It's already this late. Should we call it a day around here?",
   "box": "message"
  },
  {
   "id": "ev0178-86",
   "jp": "ああ、そうだな‥‥。\\n‥‥じゃあ、またな、{family}君。",
-  "en": "",
+  "en": "Yes, let us do so... ...Well then, until next time, {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0178-88",
   "jp": "（今日は貴重な体験したような気がする‥‥。\\n　柴さんのあんな姿を拝めるなんて‥‥。）",
-  "en": "",
+  "en": "(I feel like I got to experience something precious today... To think I got to behold Shiba-san looking like that...)",
   "box": "message"
  },
  {
   "id": "ev0178-89",
   "jp": "（‥‥部屋に戻ったら、\\n　念写にトライしてみっかな‥‥。）",
-  "en": "",
+  "en": "(...When I get back to my room, maybe I'll try printing the image onto a photo with my mind...)",
   "box": "message"
  },
  {
   "id": "ev0178-200",
   "jp": "優雅な舞だったよ",
-  "en": "",
+  "en": "Your dance was elegant",
   "box": "choice"
  },
  {
   "id": "ev0178-201",
   "jp": "衣装、似合ってたよ",
-  "en": "",
+  "en": "That costume suited you",
   "box": "choice"
  },
  {
   "id": "ev0178-202",
   "jp": "舞の由来は？",
-  "en": "",
+  "en": "Where does the dance come from?",
   "box": "choice"
  }
 ]

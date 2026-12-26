@@ -2,49 +2,49 @@
  {
   "id": "ev0041-15",
   "jp": "うう～～～っ、暑い～～～。",
-  "en": "",
+  "en": "Uuugh, it's so hooot...",
   "box": "message"
  },
  {
   "id": "ev0041-20",
   "jp": "冷房設定を２８℃以下にできないクーラーって、\\n初めてみた‥‥。",
-  "en": "",
+  "en": "I've never seen an air conditioner that can't be set below 28 degrees before...",
   "box": "message"
  },
  {
   "id": "ev0041-21",
   "jp": "でも絶対この部屋、２８℃じゃないだろ！",
-  "en": "",
+  "en": "And there is no way this room is 28 degrees!",
   "box": "message"
  },
  {
   "id": "ev0041-22",
   "jp": "ふう～っ、今のツッコミで\\n更に室温が３℃くらい上がった気がする。",
-  "en": "",
+  "en": "Phew... I feel like that outburst just raised the room temperature another 3 degrees.",
   "box": "message"
  },
  {
   "id": "ev0041-23",
   "jp": "こういう日は海にでも行きたいなあ。\\n誰か誘ってみようかな‥‥。",
-  "en": "",
+  "en": "Days like this make me want to go to the beach. Maybe I should invite someone...",
   "box": "message"
  },
  {
   "id": "ev0041-95",
   "jp": "涼花、翠子、美波　を海に誘う",
-  "en": "",
+  "en": "Invite Suzuka, Suiko, or Minami to the beach",
   "box": "choice"
  },
  {
   "id": "ev0041-96",
   "jp": "瀬利奈、アリア、菜々　を海に誘う",
-  "en": "",
+  "en": "Invite Serina, Aria, or Nana to the beach",
   "box": "choice"
  },
  {
   "id": "ev0041-97",
   "jp": "英、岸　を海に誘う",
-  "en": "",
+  "en": "Invite Ei or Kishi to the beach",
   "box": "choice"
  }
 ]

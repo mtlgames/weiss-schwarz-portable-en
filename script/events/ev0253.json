@@ -2,508 +2,508 @@
  {
   "id": "ev0253-28",
   "jp": "どうしたんだ、溜め息なんてついて？\\nお前らしくないぞ。",
-  "en": "",
+  "en": "What's with the sigh? That's not like you.",
   "box": "message"
  },
  {
   "id": "ev0253-29",
   "jp": "溜め息だってつきたくもなるぜ。\\n昨日、俺のケータイ、故障しちまってよ‥‥。",
-  "en": "",
+  "en": "You'd be sighing too, man. My cell phone broke down on me yesterday...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-31",
   "jp": "なーんだ。\\nだったら、ショップで直してもらえばいいじゃん。",
-  "en": "",
+  "en": "Oh, is that all? Then just have them fix it at the shop.",
   "box": "message"
  },
  {
   "id": "ev0253-32",
   "jp": "それで直ってりゃ、溜め息なんてつきゃあしねーよ。\\n完っ全にオシャカで、データも取り出せないんだと。",
-  "en": "",
+  "en": "If they could, I wouldn't be sighing. It's tooootally dead, and they said they can't even get the data out.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-34",
   "jp": "専門家もお手上げじゃあ、どうしようもないな。\\nスパッと諦めるしかないんじゃないか？",
-  "en": "",
+  "en": "If even the experts are stumped, there's nothing you can do. Maybe you should just make a clean break and give up?",
   "box": "message"
  },
  {
   "id": "ev0253-35",
   "jp": "まったくもって、その通りなんだが‥‥\\nそう簡単に割り切れるもんじゃねーんだよ。",
-  "en": "",
+  "en": "You're absolutely right, but... it's not that easy to just let go, you know?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-37",
   "jp": "あん中にゃあ、\\n大事な写真データもあったってのによぉ‥‥。",
-  "en": "",
+  "en": "I mean, I had some really important photos in there...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-39",
   "jp": "気持ちはわかるけどさ‥‥。",
-  "en": "",
+  "en": "I know how you feel, but still...",
   "box": "message"
  },
  {
   "id": "ev0253-41",
   "jp": "どうかしたのか、{given}？",
-  "en": "",
+  "en": "Is something the matter, {given}?",
   "box": "message",
   "speaker": "アリアの声"
  },
  {
   "id": "ev0253-43",
   "jp": "あっ、アリア‥‥。",
-  "en": "",
+  "en": "Oh, Aria...",
   "box": "message"
  },
  {
   "id": "ev0253-44",
   "jp": "そうだ！　アリアなら直せるかも！",
-  "en": "",
+  "en": "That's it! Maybe Aria can fix it!",
   "box": "message"
  },
  {
   "id": "ev0253-45",
   "jp": "なにっ、本当か！？",
-  "en": "",
+  "en": "What, seriously!?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-48",
   "jp": "なにか困っておるのか？\\n話してみよ、{given}。",
-  "en": "",
+  "en": "Are you having some kind of trouble? Speak, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-50",
   "jp": "いや、実はさ‥‥。",
-  "en": "",
+  "en": "Well, actually, it's like this...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-52",
   "jp": "貴様には聞いておらぬわ！",
-  "en": "",
+  "en": "I was not asking you!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-54",
   "jp": "ひぃっ‥‥！？",
-  "en": "",
+  "en": "Eek...!?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-56",
   "jp": "こらこら、そんなこと言ったらダメだろ？\\n仮にも上級生なんだぞ？",
-  "en": "",
+  "en": "Hey, hey, you can't talk like that. He's technically your upperclassman, you know?",
   "box": "message"
  },
  {
   "id": "ev0253-57",
   "jp": "仮にもって、ひどくね‥‥？",
-  "en": "",
+  "en": "'Technically'? Ouch, man...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-59",
   "jp": "うむぅ‥‥。\\n{given}に恥をかかせてしまったか？",
-  "en": "",
+  "en": "Mmm... Have I brought shame upon you, {given}?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-61",
   "jp": "いや、べつに恥って程のことはないけど。",
-  "en": "",
+  "en": "Nah, it's not as bad as shame or anything.",
   "box": "message"
  },
  {
   "id": "ev0253-62",
   "jp": "なら、よいのだが‥‥。",
-  "en": "",
+  "en": "Then all is well...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-64",
   "jp": "‥‥それで、なにを直してほしいのだ？\\nいじめか？　足の長さか？　背の高さか？",
-  "en": "",
+  "en": "...Now then, what is it you want fixed? The bullying? The length of your legs? Your height?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-66",
   "jp": "君って、そんな目で僕を見てたのか‥‥。",
-  "en": "",
+  "en": "So that's how you've been seeing me all this time...",
   "box": "message"
  },
  {
   "id": "ev0253-67",
   "jp": "いやっ、ちが‥‥！",
-  "en": "",
+  "en": "N-No, that is not...!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-69",
   "jp": "あのー、話が前に進まないんスけど‥‥。",
-  "en": "",
+  "en": "Um, we're not really getting anywhere here...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-71",
   "jp": "貴様の指図など受けぬ！　この、たわけメガネが！",
-  "en": "",
+  "en": "I take no orders from the likes of you! You four-eyed dunce!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-73",
   "jp": "たわけメガネって‥‥。",
-  "en": "",
+  "en": "Four-eyed dunce...?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-75",
   "jp": "ああ、実は君に直してもらいたい物って、\\n彼の携帯電話なんだ。",
-  "en": "",
+  "en": "Yeah, so, the thing we'd actually like you to fix is his cell phone.",
   "box": "message"
  },
  {
   "id": "ev0253-76",
   "jp": "携帯‥‥。",
-  "en": "",
+  "en": "A cell phone...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-78",
   "jp": "せめて中のデータだけでも救出したいんだけど、\\n頼めないかな？",
-  "en": "",
+  "en": "We'd like to at least rescue the data inside. Think you could do that for us?",
   "box": "message"
  },
  {
   "id": "ev0253-81",
   "jp": "‥‥やっぱり、ムリかあ。\\nそりゃあ、ショップでもサジ投げられたんだもんな。",
-  "en": "",
+  "en": "...I guess it's impossible after all. I mean, even the shop threw in the towel.",
   "box": "message"
  },
  {
   "id": "ev0253-82",
   "jp": "誤解をするでない。\\n直せるが、イヤなだけだ。",
-  "en": "",
+  "en": "Do not misunderstand. I can fix it. I simply do not want to.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-84",
   "jp": "えーと‥‥もしかして、{kishi}のだから？",
-  "en": "",
+  "en": "Um... Is that because it belongs to {kishi}?",
   "box": "message"
  },
  {
   "id": "ev0253-85",
   "jp": "それだけではない。",
-  "en": "",
+  "en": "That is not the only reason.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-87",
   "jp": "それもあるんだ‥‥。",
-  "en": "",
+  "en": "So it's one of them...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-89",
   "jp": "わたしは俗世間に蔓延する機械がキライなのだ。",
-  "en": "",
+  "en": "I detest the machines that overrun this vulgar world.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-91",
   "jp": "だから、携帯電話もパソコンも大っキライだ！",
-  "en": "",
+  "en": "That is why I hate cell phones and computers, too!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-93",
   "jp": "（それで持ってなかったんだ‥‥。）",
-  "en": "",
+  "en": "(So that's why she didn't have one...)",
   "box": "message"
  },
  {
   "id": "ev0253-94",
   "jp": "だから、携帯電話もパソコンも持ち合わせておらぬ。",
-  "en": "",
+  "en": "That is why I own neither a cell phone nor a computer.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-96",
   "jp": "（携帯も持たないなんて、\\n　ほんとにキライなんだな‥‥。）",
-  "en": "",
+  "en": "(She doesn't even have a cell phone. She must really hate them...)",
   "box": "message"
  },
  {
   "id": "ev0253-97",
   "jp": "（そんなアリアに修理を頼むってのも酷だよな‥‥。\\n　でも、彼女にしか直せないのは確かだし‥‥。）",
-  "en": "",
+  "en": "(It'd be cruel to ask Aria to fix one, then... But it's also true that she's the only one who can...)",
   "box": "message"
  },
  {
   "id": "ev0253-98",
   "jp": "君に頼むのも気が引けるけどさ‥‥\\nなんとかお願いするよ。頼む、この通り！",
-  "en": "",
+  "en": "I feel bad asking you this, but... Please, could you find a way to do it? I'm begging you here!",
   "box": "message"
  },
  {
   "id": "ev0253-101",
   "jp": "‥‥{given}の頼みでは仕方がないのう。\\n今回だけは、ト・ク・ベ・ツに直してやろう。",
-  "en": "",
+  "en": "...If it is {given} who asks, then I have no choice. I shall fix it just this once, as a S-P-E-C-I-A-L favor.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-103",
   "jp": "サンキュー、助かるぜ！",
-  "en": "",
+  "en": "Thanks, you're a lifesaver!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-105",
   "jp": "それ以上、騒ぐと貴様の身体を携帯サイズにするぞ？",
-  "en": "",
+  "en": "Make any more noise, and I shall shrink your body down to cell phone size.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-107",
   "jp": "はい‥‥。\\nお礼さえ聞いてもらえないのか‥‥。",
-  "en": "",
+  "en": "Yes, ma'am... Man, she won't even let me say thank you...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-109",
   "jp": "えっ、前の休み時間に頼んだのに、\\nもう直ったの！？",
-  "en": "",
+  "en": "What? I only asked you last break, and it's already fixed!?",
   "box": "message"
  },
  {
   "id": "ev0253-110",
   "jp": "この程度のこと、造作もない。",
-  "en": "",
+  "en": "A thing of this level is no trouble at all.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-112",
   "jp": "おおっ、すっげー！　中のデータの救出どころか、\\n本体自体も新品同様になってるぜ！",
-  "en": "",
+  "en": "Whoa, that's amazing! She saved all my data AND made the phone as good as new!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-114",
   "jp": "‥‥てゆーか、\\n欠けてるパーツ、どうやって直したんだ？",
-  "en": "",
+  "en": "...Wait, how'd you fix the parts that were missing?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-116",
   "jp": "フン、そんなこともわからぬのか？\\n空気中の元素から作ればいいだけのことであろう。",
-  "en": "",
+  "en": "Hmph, do you not understand even that much? One need only make them from the elements in the air.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-118",
   "jp": "‥‥く、空気中の？",
-  "en": "",
+  "en": "...I-In the air?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-120",
   "jp": "（{kishi}、そこに突っ込んだら負けだぞ‥‥。）",
-  "en": "",
+  "en": "({kishi}, if you try to argue with that one, you've already lost...)",
   "box": "message"
  },
  {
   "id": "ev0253-121",
   "jp": "とにかく助かったよ。ありがとうな、夜月さん。",
-  "en": "",
+  "en": "Anyway, you really saved me. Thanks, Yozuki-san.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-123",
   "jp": "一応は、わたしの運命の人の友人だからな、貴様も。",
-  "en": "",
+  "en": "Even you are a friend of my destined one, after all. More or less.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-125",
   "jp": "その代わり、{given}がいじめられておった時は\\nその身を呈して助けるのだぞ？",
-  "en": "",
+  "en": "In exchange, should {given} ever be bullied, you are to throw yourself in harm's way to save him, understood?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-127",
   "jp": "いや、アリア‥‥\\nいじめられっ子じゃないからね、僕は。",
-  "en": "",
+  "en": "Um, Aria... I'm not some bullied kid, okay?",
   "box": "message"
  },
  {
   "id": "ev0253-128",
   "jp": "ああ、約束するぜ。必ず助けてやる。",
-  "en": "",
+  "en": "Yeah, I promise. I'll save him, no matter what.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-130",
   "jp": "ちょ、{kishi}まで！？\\n（そーゆー妙な設定付け、やめてくれよ‥‥。）",
-  "en": "",
+  "en": "H-Hey, not you too, {kishi}! (Quit giving me this weird backstory, would you...?)",
   "box": "message"
  },
  {
   "id": "ev0253-131",
   "jp": "おお、そうだ、忘れておった。\\nついでだから、新機能も追加しておいたのだ。",
-  "en": "",
+  "en": "Oh, that is right, I forgot. While I was at it, I added a new feature as well.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-133",
   "jp": "新機能？　なにそれ？",
-  "en": "",
+  "en": "A new feature? What's that?",
   "box": "message"
  },
  {
   "id": "ev0253-134",
   "jp": "これからは何時間喋っても電話料金は無料だ。\\nもはや基本料金さえ要らぬぞ。",
-  "en": "",
+  "en": "From now on, no matter how many hours you talk, your calls are free. You no longer even need to pay the basic fee.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-138",
   "jp": "それ、違法だからーーーっ！！",
-  "en": "",
+  "en": "That's illegaaaaaal!!",
   "box": "message",
   "speaker": "ふたり"
  },
  {
   "id": "ev0253-140",
   "jp": "（アリアの蛇足サービス除去バージョンは、\\n　更に次の休み時間に上がってきた。）",
-  "en": "",
+  "en": "(The version minus Aria's unnecessary extras was ready by the break after that.)",
   "box": "message"
  },
  {
   "id": "ev0253-141",
   "jp": "（なにはともあれ、\\n　{kishi}の携帯が直ってなによりだ。）",
-  "en": "",
+  "en": "(In any case, I'm just glad {kishi}'s phone got fixed.)",
   "box": "message"
  },
  {
   "id": "ev0253-142",
   "jp": "（それにしても、\\n　アリアが機械嫌いだったなんて意外だよな‥‥。）",
-  "en": "",
+  "en": "(Still, I never would've guessed that Aria hates machines...)",
   "box": "message"
  },
  {
   "id": "ev0253-143",
   "jp": "悪い、{kishi}。\\nそんなわけだから、アリアには頼めないよ‥‥。",
-  "en": "",
+  "en": "Sorry, {kishi}. With all that, I can't ask Aria to do it...",
   "box": "message"
  },
  {
   "id": "ev0253-144",
   "jp": "そうか‥‥。なら、仕方ないな。",
-  "en": "",
+  "en": "I see... Then I guess that's that.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-146",
   "jp": "まあ、これで俺もスパッと諦めがついたぜ。",
-  "en": "",
+  "en": "Well, now I can finally make a clean break and give up on it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-148",
   "jp": "‥‥天啓ゆえ、教室に戻らねば。\\nさらばだ、{given}。",
-  "en": "",
+  "en": "...A revelation from heaven bids me return to class. Farewell, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0253-153",
   "jp": "さて、と‥‥俺たちも教室に戻るか。",
-  "en": "",
+  "en": "Well then... Guess we should head back to class, too.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0253-155",
   "jp": "ああ、そうだな。",
-  "en": "",
+  "en": "Yeah, let's go.",
   "box": "message"
  },
  {
   "id": "ev0253-156",
   "jp": "（この翌日、{kishi}の携帯は最新機種になっていた。）",
-  "en": "",
+  "en": "(The next day, {kishi} had the very latest model of cell phone.)",
   "box": "message"
  },
  {
   "id": "ev0253-157",
   "jp": "（本当にスパッと諦める男らしさを見てしまうと、\\n 　少しだけ羨ましく感じてしまう。）",
-  "en": "",
+  "en": "(Seeing a guy manly enough to really make a clean break like that makes me just a little envious.)",
   "box": "message"
  },
  {
   "id": "ev0253-158",
   "jp": "（それはそうと、\\n　アリアが機械嫌いだったなんて意外だよな‥‥。）",
-  "en": "",
+  "en": "(Anyway, I never would've guessed that Aria hates machines...)",
   "box": "message"
  },
  {
   "id": "ev0253-285",
   "jp": "修理を頼む",
-  "en": "",
+  "en": "Ask her to fix it",
   "box": "choice"
  },
  {
   "id": "ev0253-286",
   "jp": "修理を頼まない",
-  "en": "",
+  "en": "Don't ask her to fix it",
   "box": "choice"
  }
 ]

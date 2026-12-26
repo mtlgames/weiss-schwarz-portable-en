@@ -2,143 +2,143 @@
  {
   "id": "ev0106-22",
   "jp": "やっぱり、ここでしたか、襟沢先輩。",
-  "en": "",
+  "en": "I knew you'd be here, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0106-24",
   "jp": "ああ、{p1}か。なんか、あたしに用か？",
-  "en": "",
+  "en": "Oh, {p1}. Ya need me for somethin'?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0106-26",
   "jp": "今日、ホワイトデーでしょう？\\nだから、これ、お返しです。",
-  "en": "",
+  "en": "Today's White Day, right? So here, this is in return for your chocolate.",
   "box": "message"
  },
  {
   "id": "ev0106-27",
   "jp": "お‥‥。",
-  "en": "",
+  "en": "Oh...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0106-29",
   "jp": "えーと‥‥先輩？",
-  "en": "",
+  "en": "Um... Senpai?",
   "box": "message"
  },
  {
   "id": "ev0106-30",
   "jp": "あ‥‥いや、悪りぃ。\\nこーゆーの、慣れてなくてさ‥‥。",
-  "en": "",
+  "en": "Ah... Nah, my bad. I just ain't used to this kinda thing...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0106-32",
   "jp": "サンキュ、{p1}。",
-  "en": "",
+  "en": "Thanks, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0106-35",
   "jp": "‥‥でも、意外ですね。",
-  "en": "",
+  "en": "...That's a surprise, though.",
   "box": "message"
  },
  {
   "id": "ev0106-36",
   "jp": "意外って、なにがだ？",
-  "en": "",
+  "en": "Surprise? What is?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0106-38",
   "jp": "ライブとかやると、ファンからプレゼントとか\\nあるでょう？　だから、てっきり慣れてるもんかと。",
-  "en": "",
+  "en": "When you play gigs, you must get presents from fans and stuff, right? So I figured you'd be used to it.",
   "box": "message"
  },
  {
   "id": "ev0106-39",
   "jp": "Ｅｉは正体不明っていう設定でやってるから、\\nプレゼントもファンレターもお断りしてるんだよ。",
-  "en": "",
+  "en": "The whole deal with Ei is that nobody knows who she is, so I turn down presents and fan letters.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0106-41",
   "jp": "それに、チョコを配るパフォーマンスもしねーから、\\n必然的にホワイトデーのお返しも、ねえってワケだ。",
-  "en": "",
+  "en": "Plus I don't do that thing where ya hand out chocolates at the show, so naturally there ain't any White Day gifts comin' back either.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0106-43",
   "jp": "なるほど。",
-  "en": "",
+  "en": "I see.",
   "box": "message"
  },
  {
   "id": "ev0106-44",
   "jp": "ちなみに、今までにホワイトデーを受け取ったことは\\nあるんですか？",
-  "en": "",
+  "en": "By the way, have you ever gotten a White Day gift before?",
   "box": "message"
  },
  {
   "id": "ev0106-45",
   "jp": "あ゛？　お前、そーゆーコト、聞くか、フツー？",
-  "en": "",
+  "en": "Hahh? Who the hell just comes out and asks somethin' like that?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0106-47",
   "jp": "‥‥もしかして、僕が初めてとか？",
-  "en": "",
+  "en": "...Could it be that I'm your first?",
   "box": "message"
  },
  {
   "id": "ev0106-48",
   "jp": "バ、バカにすんじゃねーよ！\\nあるよ、それくらい！",
-  "en": "",
+  "en": "D-Don't make fun of me! 'Course I've gotten one before!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0106-50",
   "jp": "そ、そうなんですか‥‥。それは失礼しました。",
-  "en": "",
+  "en": "O-Oh, you have...? Sorry, that was rude of me.",
   "box": "message"
  },
  {
   "id": "ev0106-51",
   "jp": "小さい頃、ウチの親父にだけどな‥‥。",
-  "en": "",
+  "en": "From my old man, when I was little...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0106-53",
   "jp": "‥‥‥‥。\\n（‥‥それ、カウントに入れるの、アリっスか？）",
-  "en": "",
+  "en": ".... (...Are we allowed to count that?)",
   "box": "message"
  },
  {
   "id": "ev0106-54",
   "jp": "（これで、ぜんぶ返し終わったな‥‥。\\n　よし、帰るか‥‥。）",
-  "en": "",
+  "en": "(That's all of my return gifts handed out... All right, time to head home...)",
   "box": "message"
  },
  {
   "id": "ev0106-55",
   "jp": "（‥‥とまあ、こんな感じで\\n　ホワイトデーは終わっていった。）",
-  "en": "",
+  "en": "(...And so, that's pretty much how White Day came to an end.)",
   "box": "message"
  }
 ]

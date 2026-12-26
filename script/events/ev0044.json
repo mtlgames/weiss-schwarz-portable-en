@@ -2,281 +2,281 @@
  {
   "id": "ev0044-18",
   "jp": "（早いもので、ヘルト・ゼーレンとの激闘から\\n　１ヶ月半近くが過ぎ去った。）",
-  "en": "",
+  "en": "(Time flies. Nearly a month and a half has gone by since our fierce battle with Held Seelen.)",
   "box": "message"
  },
  {
   "id": "ev0044-21",
   "jp": "（あの日、生け贄になりかけた{kishi}たちも、\\n　今ではすっかり体調も元通りに回復していた。）",
-  "en": "",
+  "en": "({kishi} and the others, who were nearly sacrificed that day, have made a full recovery by now.)",
   "box": "message"
  },
  {
   "id": "ev0044-22",
   "jp": "（呉尾先輩はというと、\\n　この春から大学へ進学している。）",
-  "en": "",
+  "en": "(As for Kureo-senpai, she started university this spring.)",
   "box": "message"
  },
  {
   "id": "ev0044-23",
   "jp": "（会う機会は減ったが、それでも、\\n　なるべく休日には会うようにしている。）",
-  "en": "",
+  "en": "(We have fewer chances to meet, but even so, we try to see each other on days off whenever we can.)",
   "box": "message"
  },
  {
   "id": "ev0044-24",
   "jp": "（先輩は以前に比べてだいぶ明るくなったし、\\n　友達もずいぶん増えたらしい。）",
-  "en": "",
+  "en": "(She's a lot more cheerful than she used to be, and it sounds like she's made quite a few friends, too.)",
   "box": "message"
  },
  {
   "id": "ev0044-25",
   "jp": "（だから、悪い虫がつかないか心配だ。\\n　くっそ、もう１年早く生まれていればなあ‥‥。）",
-  "en": "",
+  "en": "(So I'm worried about some creep hitting on her. Damn it, if only I'd been born one year earlier...)",
   "box": "message"
  },
  {
   "id": "ev0044-26",
   "jp": "（‥‥と嘆くのには理由がある。実はまだ、\\n　お互いの気持ちを確かめていない状態だからだ。）",
-  "en": "",
+  "en": "(...There's a reason I'm moaning about it. The truth is, we still haven't told each other how we feel.)",
   "box": "message"
  },
  {
   "id": "ev0044-27",
   "jp": "（みんなの前であんなコトをし、デートっぽいモノを\\n　ほぼ毎週し、正直今さらって気もするけど‥‥。）",
-  "en": "",
+  "en": "(After doing THAT in front of everyone, and going on what are basically dates nearly every week, it does feel a bit late...)",
   "box": "message"
  },
  {
   "id": "ev0044-28",
   "jp": "（でも、呉尾先輩と正式にお付き合いするなら、\\n　筋を通しておいた方がいい‥‥。）",
-  "en": "",
+  "en": "(But if I'm going to go out with Kureo-senpai officially, I'd better do things properly...)",
   "box": "message"
  },
  {
   "id": "ev0044-29",
   "jp": "（その話が、どこをどう捻れたのか、わからんうちに\\n　なぜか僕が先輩の家に行くことになってしまう。）",
-  "en": "",
+  "en": "(I don't know where or how that idea got twisted around, but somehow I've ended up having to go to her family's house.)",
   "box": "message"
  },
  {
   "id": "ev0044-30",
   "jp": "お、お待たせしました‥‥。\\nあれこれ悩んだ末、結局制服になってしまいました。",
-  "en": "",
+  "en": "S-Sorry to keep you waiting... I agonized over what to wear, and ended up in my school uniform after all.",
   "box": "message"
  },
  {
   "id": "ev0044-32",
   "jp": "べつに気取る必要はありませんよ。\\n普段通りの{family}君でいいんです。",
-  "en": "",
+  "en": "There is no need to put on airs. Just be the same {family}-kun as always.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0044-34",
   "jp": "そ、そうですか‥‥。\\n（カップ戦の時よか緊張してねーか、自分？）",
-  "en": "",
+  "en": "Y-You think so...? (Am I more nervous now than I was at the Cup Tournament?)",
   "box": "message"
  },
  {
   "id": "ev0044-35",
   "jp": "車は校門の前に待機させてあります。\\nさあ、急ぎましょう。",
-  "en": "",
+  "en": "I have a car waiting in front of the school gate. Come, let us hurry.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0044-37",
   "jp": "えーと‥‥先輩のお父さん、\\n僕なんかを認めてくれますかね‥‥？",
-  "en": "",
+  "en": "Um... Do you think your father will accept someone who's only... me...?",
   "box": "message"
  },
  {
   "id": "ev0044-38",
   "jp": "うふふ、『なんか』は禁止、ですよ？",
-  "en": "",
+  "en": "Ufufu, \"only\" is forbidden, remember?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0044-40",
   "jp": "あ‥‥そうでしたね‥‥はは‥‥。",
-  "en": "",
+  "en": "Ah... Right, I remember... Haha...",
   "box": "message"
  },
  {
   "id": "ev0044-41",
   "jp": "大丈夫です。だって{family}君は、\\n私にとって初めての異性のお友達ですから‥‥。",
-  "en": "",
+  "en": "It will be all right. After all, {family}-kun, you are the very first male friend I have ever had...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0044-44",
   "jp": "アアッ！　アッ！　アッ！",
-  "en": "",
+  "en": "Eeek! Eek! Eek!",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0044-47",
   "jp": "はいはい、人間では初めての、でしたね。",
-  "en": "",
+  "en": "Yes, yes, the first human one.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0044-50",
   "jp": "パオーン‥‥パオーン‥‥\\nパオーン！　パオーーン！　パオーーーン！！",
-  "en": "",
+  "en": "Pawoo... Pawoo... Pawooo! Pawoooo! Pawooooo!!",
   "box": "message",
   "speaker": "ゾウたちの鳴き声"
  },
  {
   "id": "ev0044-51",
   "jp": "なっ‥‥なんだっ！？",
-  "en": "",
+  "en": "Wh-What's that!?",
   "box": "message"
  },
  {
   "id": "ev0044-52",
   "jp": "どわああああーーーっ！？",
-  "en": "",
+  "en": "Uwaaaaah!?",
   "box": "message"
  },
  {
   "id": "ev0044-53",
   "jp": "うふふ、みんな、{family}君を歓迎してますわ。",
-  "en": "",
+  "en": "Ufufu, everyone is welcoming you, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0044-56",
   "jp": "ウンガガガーウンガーッ！！",
-  "en": "",
+  "en": "Oongh, gah, gah, gaaah, oongh, gaaah!!",
   "box": "message",
   "speaker": "ミナミゾウアザラシ"
  },
  {
   "id": "ev0044-57",
   "jp": "ほ、ほんとに歓迎なんスか！？\\nめっちゃ手荒いんですけど‥‥！？",
-  "en": "",
+  "en": "I-Is this really a welcome!? They're being awfully rough about it...!?",
   "box": "message"
  },
  {
   "id": "ev0044-59",
   "jp": "パオー！！　グララアガア！！",
-  "en": "",
+  "en": "Pawooo!! Grraaaaagh!!",
   "box": "message",
   "speaker": "アフリカゾウ"
  },
  {
   "id": "ev0044-60",
   "jp": "あいててっ！",
-  "en": "",
+  "en": "Ow, ow, ow!",
   "box": "message"
  },
  {
   "id": "ev0044-61",
   "jp": "あらあら、どうやら、\\n嫉妬が半分混じってる子がいるみたいです‥‥。",
-  "en": "",
+  "en": "Oh dear, it would seem that for some of them, it is half out of jealousy...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0044-63",
   "jp": "嫉妬って‥‥。",
-  "en": "",
+  "en": "Jealousy...?",
   "box": "message"
  },
  {
   "id": "ev0044-65",
   "jp": "グァオーン！！",
-  "en": "",
+  "en": "ROAAAR!!",
   "box": "message",
   "speaker": "ライオン"
  },
  {
   "id": "ev0044-66",
   "jp": "いやいやいや、肉食の子はシャレになりませんって！",
-  "en": "",
+  "en": "No, no, no, it stops being funny when it's a carnivore!",
   "box": "message"
  },
  {
   "id": "ev0044-68",
   "jp": "まあ‥‥みんな、\\n私がお嫁に行ってしまうと勘違いしているようです。",
-  "en": "",
+  "en": "Oh my... It seems they have all mistakenly decided that I am leaving home to be married.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0044-70",
   "jp": "せ、先輩、ちゃんと説明してあげてくださいよ～っ！",
-  "en": "",
+  "en": "S-Senpai, please explain it to them properlyyy!",
   "box": "message"
  },
  {
   "id": "ev0044-71",
   "jp": "そうですね。\\nもう少し、きちんとお話しておくべきでした。",
-  "en": "",
+  "en": "You are right. I should have talked it over with them a little more carefully.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0044-73",
   "jp": "ええっ、プトレマイオスったら、そんな‥‥！？",
-  "en": "",
+  "en": "Oh!? Ptolemaios, how could you...!?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0044-75",
   "jp": "な、なにを言われたんですか？",
-  "en": "",
+  "en": "Wh-What did he say to you?",
   "box": "message"
  },
  {
   "id": "ev0044-76",
   "jp": "{family}君がお婿さんに来てくれれば‥‥って、\\nそんなこと、言えませーん！",
-  "en": "",
+  "en": "\"If only {family}-kun would marry into our family\"... Oh, I could never say such a thing!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0044-78",
   "jp": "（こうして、僕たちは平穏な生活を手に入れた。）",
-  "en": "",
+  "en": "(And so we got our peaceful life at last.)",
   "box": "message"
  },
  {
   "id": "ev0044-79",
   "jp": "（まあ、人生は山あり谷ありだから、\\n　すべてが順風満帆ってわけにはいかないけど‥‥）",
-  "en": "",
+  "en": "(Well, life has its ups and downs, so not everything is smooth sailing, but...)",
   "box": "message"
  },
  {
   "id": "ev0044-80",
   "jp": "（今までが今までだっただけに、大抵のことは\\n　笑顔でスルーできるようになった。）",
-  "en": "",
+  "en": "(After everything we've been through, we can now let most things slide with a smile.)",
   "box": "message"
  },
  {
   "id": "ev0044-81",
   "jp": "（ともあれ、呉尾先輩のご家族に交際は認められて、\\n　まずはホッとひと安心。）",
-  "en": "",
+  "en": "(Anyway, Kureo-senpai's family approved of us dating, so for now, I can breathe a sigh of relief.)",
   "box": "message"
  },
  {
   "id": "ev0044-82",
   "jp": "（あとは動物たちの信頼だけなんだけど‥‥\\n　これは、まだまだ遠い道のりのようだ。）",
-  "en": "",
+  "en": "(All that's left is to win the animals' trust... but it looks like there's still a long, long road ahead.)",
   "box": "message"
  },
  {
   "id": "ev0044-83",
   "jp": "（‥‥でも、とりあえず、\\n　肉食の子には早く認めてもらわないとな‥‥。）",
-  "en": "",
+  "en": "(...For now, though, I'd really like the carnivores to approve of me as soon as possible...)",
   "box": "message"
  }
 ]

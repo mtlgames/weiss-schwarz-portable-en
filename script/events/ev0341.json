@@ -2,254 +2,254 @@
  {
   "id": "ev0341-19",
   "jp": "（あれ‥‥？\\n　あの荷物運んでる子って、柴さんだよな。）",
-  "en": "",
+  "en": "(Huh...? That girl carrying all that stuff is Shiba-san, isn't it?)",
   "box": "message"
  },
  {
   "id": "ev0341-22",
   "jp": "（‥‥ちょっと話し掛けてみるか。）",
-  "en": "",
+  "en": "(...Maybe I'll go talk to her.)",
   "box": "message"
  },
  {
   "id": "ev0341-23",
   "jp": "やあ、柴さん。なに運んでるの？",
-  "en": "",
+  "en": "Hey, Shiba-san. What are you carrying?",
   "box": "message"
  },
  {
   "id": "ev0341-25",
   "jp": "次の授業で使うプリントだ。\\n今日は私が日直だからな。",
-  "en": "",
+  "en": "Handouts for the next class. I am on class duty today.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-27",
   "jp": "日直って、もうひとりは？\\n‥‥まさか、サボってるとか‥‥！？",
-  "en": "",
+  "en": "Class duty? Where's the other person, then? ...Don't tell me they're slacking off...!?",
   "box": "message"
  },
  {
   "id": "ev0341-28",
   "jp": "いや、そうじゃない。私が断っただけだ。",
-  "en": "",
+  "en": "No, that is not so. I simply declined their help.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-30",
   "jp": "断ったって‥‥なんで？\\nそれ、結構な重さあるんじゃない？",
-  "en": "",
+  "en": "Declined...? Why? Isn't that pretty heavy?",
   "box": "message"
  },
  {
   "id": "ev0341-31",
   "jp": "この程度の荷物、私ひとりで充分だ。\\n修行にもなるしな。",
-  "en": "",
+  "en": "For a load like this, I am more than enough on my own. It also serves as training.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-32",
   "jp": "でも、ここまで運ぶの大変だったろ？\\n僕が半分持つよ。",
-  "en": "",
+  "en": "But it must've been tough carrying it this far, right? I'll take half.",
   "box": "message"
  },
  {
   "id": "ev0341-33",
   "jp": "気持ちだけ頂いておくよ。\\nやはり自分の使命は自分で果たさないとな。",
-  "en": "",
+  "en": "I shall accept only the thought. One must fulfill one's mission with one's own hands, after all.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-35",
   "jp": "ここからは僕が代わりに持つよ。\\nもう腕がパンパンなんじゃない？",
-  "en": "",
+  "en": "I'll carry it for you from here. Your arms must be about to burst, right?",
   "box": "message"
  },
  {
   "id": "ev0341-36",
   "jp": "心配は無用だ。\\nそれに、やはり自分の使命は自分で果たさないとな。",
-  "en": "",
+  "en": "Your concern is unnecessary. Besides, one must fulfill one's mission with one's own hands.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-37",
   "jp": "ちょっと待ってて。今、台車借りてくるから。",
-  "en": "",
+  "en": "Wait here a sec. I'll go borrow a cart.",
   "box": "message"
  },
  {
   "id": "ev0341-38",
   "jp": "余計な気遣いは無用だ。\\nこれしきの重さ、なんということはない。",
-  "en": "",
+  "en": "There is no need to trouble yourself. A weight such as this is nothing at all.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-40",
   "jp": "そう？　でも、なんだか崩れそうだよ？\\nこの辺でいったんまとめ直した方が‥‥。",
-  "en": "",
+  "en": "You sure? It looks like it's about to topple over, though. Maybe you should stop here and restack it...",
   "box": "message"
  },
  {
   "id": "ev0341-41",
   "jp": "崩れる前に運べばいいだけのことだ。",
-  "en": "",
+  "en": "I need only deliver it before it topples.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-42",
   "jp": "‥‥って、おわあああっ！？",
-  "en": "",
+  "en": "...Wait, whoaaah!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-43",
   "jp": "ああ‥‥私としたことが‥‥。\\n急いでかき集めなければ‥‥。",
-  "en": "",
+  "en": "Aah... How could I, of all people... I must hurry and gather them up...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-44",
   "jp": "‥‥って、なにを勝手に拾っているんだ？",
-  "en": "",
+  "en": "...Hold on, why are you picking them up without asking?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-46",
   "jp": "えっ‥‥？　ダメなの？",
-  "en": "",
+  "en": "Huh...? Am I not supposed to?",
   "box": "message"
  },
  {
   "id": "ev0341-47",
   "jp": "あ、当たり前だ。‥‥男子の手など借りたら、\\nへ、変な噂を立てられかねないだろう？",
-  "en": "",
+  "en": "O-Of course not. ...If I accepted a boy's help, p-people might start strange rumors about us, might they not?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-48",
   "jp": "‥‥変な噂？",
-  "en": "",
+  "en": "...Strange rumors?",
   "box": "message"
  },
  {
   "id": "ev0341-49",
   "jp": "‥‥ああ、そうだ。\\nそれが立つと、大変なことになってしまうらしい。",
-  "en": "",
+  "en": "...Yes, precisely. I hear that once those begin, something terrible happens.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-50",
   "jp": "‥‥最初は、お互い、そのような気などなくても、\\n意識していくうちに、徐々にその気になり‥‥",
-  "en": "",
+  "en": "...At first, neither of them has any such feelings. But as they grow aware of each other, little by little they start to...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-51",
   "jp": "やがて、あんな事や、こんな事をする、おかしくも\\n如何わしい、只ならぬ仲になってしまうんだ‥‥。",
-  "en": "",
+  "en": "And before long, they are doing this and that together, in an improper, indecent and most uncommon relationship...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-52",
   "jp": "えーと‥‥。\\n（すごい妄想。恋愛方面に相当疎いんじゃ‥‥？）",
-  "en": "",
+  "en": "Um... (That's some wild imagination. She must be pretty clueless when it comes to romance...)",
   "box": "message"
  },
  {
   "id": "ev0341-53",
   "jp": "‥‥でもさ、ひとりでコレぜんぶを拾ってたら、\\n次の授業には間に合わないんじゃない？",
-  "en": "",
+  "en": "...But if you pick up all of these by yourself, you won't make it in time for the next class, will you?",
   "box": "message"
  },
  {
   "id": "ev0341-54",
   "jp": "う‥‥確かに、そんな気もするが‥‥。",
-  "en": "",
+  "en": "Ugh... I do get that feeling, yes...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-55",
   "jp": "だったら、悩んでないで、君も拾って拾って。",
-  "en": "",
+  "en": "Then stop fretting and start picking. Come on, you too.",
   "box": "message"
  },
  {
   "id": "ev0341-56",
   "jp": "‥‥あ、ああ‥‥。",
-  "en": "",
+  "en": "...V-Very well...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-57",
   "jp": "ふう‥‥。\\nなんとか間に合ったみたいだね。",
-  "en": "",
+  "en": "Phew... Looks like we made it in time.",
   "box": "message"
  },
  {
   "id": "ev0341-58",
   "jp": "‥‥ありがとう、{family}君。\\n君のおかげだ。",
-  "en": "",
+  "en": "...Thank you, {family}-kun. It is thanks to you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-59",
   "jp": "‥‥この礼は、いつか必ずする。\\nだ、だが、変な要求は呑まないからな‥‥？",
-  "en": "",
+  "en": "...I will repay you for this someday, without fail. B-But I will not agree to any strange demands, understood...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-60",
   "jp": "そんなのしないって‥‥。\\n（変な要求って、どんなだよ？）",
-  "en": "",
+  "en": "I won't make any... (What kind of strange demands, exactly?)",
   "box": "message"
  },
  {
   "id": "ev0341-61",
   "jp": "そ、そうか‥‥。なら、いいんだ。\\n‥‥で、では、また教室で！",
-  "en": "",
+  "en": "I-I see... Then all is well. ...W-Well then, I will see you in the classroom!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0341-62",
   "jp": "（‥‥あんなに猛スピードで走って、\\n　またプリント落とさなきゃいいけど‥‥。）",
-  "en": "",
+  "en": "(...Running off at that crazy speed, I just hope she doesn't drop the handouts again...)",
   "box": "message"
  },
  {
   "id": "ev0341-152",
   "jp": "半分持つよ",
-  "en": "",
+  "en": "I'll carry half",
   "box": "choice"
  },
  {
   "id": "ev0341-153",
   "jp": "代わりに持つよ",
-  "en": "",
+  "en": "I'll carry it for you",
   "box": "choice"
  },
  {
   "id": "ev0341-154",
   "jp": "台車借りてくるよ",
-  "en": "",
+  "en": "I'll go borrow a cart",
   "box": "choice"
  }
 ]

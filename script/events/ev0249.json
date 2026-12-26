@@ -2,296 +2,296 @@
  {
   "id": "ev0249-22",
   "jp": "ほら、そこっ！　しゃきしゃき働く！",
-  "en": "",
+  "en": "You there! Look lively and get to work!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0249-26",
   "jp": "は、はい！",
-  "en": "",
+  "en": "Y-Yes, ma'am!",
   "box": "message",
   "speaker": "一年生男子生徒"
  },
  {
   "id": "ev0249-29",
   "jp": "（こうして卒業式のリハーサルをやってみると、\\n　改めて年度末なんだっていう実感が湧くよな。）",
-  "en": "",
+  "en": "(Rehearsing the graduation ceremony like this really drives home that it's the end of the school year.)",
   "box": "message"
  },
  {
   "id": "ev0249-30",
   "jp": "ほら、{family}君！\\nちんたら長テーブルを運ばない！",
-  "en": "",
+  "en": "Come now, {family}-kun! Do not dawdle with that table!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0249-32",
   "jp": "へーい。\\n（相変わらず厳しいよな、ウチの現場監督は。）",
-  "en": "",
+  "en": "Yes, ma'am... (Our site foreman's as strict as ever.)",
   "box": "message"
  },
  {
   "id": "ev0249-35",
   "jp": "あっ、すいません！",
-  "en": "",
+  "en": "Ah, I'm so sorry!",
   "box": "message"
  },
  {
   "id": "ev0249-36",
   "jp": "‥‥って、アリアじゃないか。\\nケガはなかったか？",
-  "en": "",
+  "en": "...Oh, it's just you, Aria. You're not hurt, are you?",
   "box": "message"
  },
  {
   "id": "ev0249-38",
   "jp": "アリア？　人違いではありませんか？\\n私は３年４組の楠本です。",
-  "en": "",
+  "en": "Aria? Might you have me confused with someone else? I am Kusumoto, from Class 3-4.",
   "box": "message",
   "speaker": "アリア似の女子"
  },
  {
   "id": "ev0249-39",
   "jp": "へっ？\\n（確かにアリアはこんなに背は高くないよな‥‥。）",
-  "en": "",
+  "en": "Huh? (Come to think of it, Aria's nowhere near this tall...)",
   "box": "message"
  },
  {
   "id": "ev0249-40",
   "jp": "重ね重ね、すいませんでした！",
-  "en": "",
+  "en": "I'm sorry again, for everything!",
   "box": "message"
  },
  {
   "id": "ev0249-41",
   "jp": "（それにしても、雰囲気がよく似ていたな‥‥。）",
-  "en": "",
+  "en": "(Still, she really did have the same air about her...)",
   "box": "message"
  },
  {
   "id": "ev0249-43",
   "jp": "なにを呆けておるのだ、そなたは？",
-  "en": "",
+  "en": "What are you standing there gaping at?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0249-45",
   "jp": "おわっ！？　今度は本物か！？",
-  "en": "",
+  "en": "Whoa!? Is it the real one this time!?",
   "box": "message"
  },
  {
   "id": "ev0249-46",
   "jp": "本物？",
-  "en": "",
+  "en": "The real one?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0249-48",
   "jp": "あ‥‥いや、さっき、アリアと雰囲気がよく似た人と\\nぶつかっちゃってさ‥‥。",
-  "en": "",
+  "en": "Ah... See, I just bumped into someone who felt a lot like you, Aria...",
   "box": "message"
  },
  {
   "id": "ev0249-49",
   "jp": "ああ、失敗作のことか。",
-  "en": "",
+  "en": "Ah, you mean the failure.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0249-51",
   "jp": "失敗作って‥‥どういう意味だよ、アリア？",
-  "en": "",
+  "en": "A failure...? What's that supposed to mean, Aria?",
   "box": "message"
  },
  {
   "id": "ev0249-52",
   "jp": "失敗作は失敗作だ。\\nそれ以上でもなければ、それ以下でもない。",
-  "en": "",
+  "en": "A failure is a failure. No more than that, and no less.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0249-54",
   "jp": "先輩に対して、そんな言い方はないだろ？",
-  "en": "",
+  "en": "Is that any way to talk about a senpai?",
   "box": "message"
  },
  {
   "id": "ev0249-55",
   "jp": "言っておくが、失敗作はひとりではない。\\n２年にも１年にも、それは存在している。",
-  "en": "",
+  "en": "Let me tell you, there is more than one failure. They exist among the second-years and the first-years as well.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0249-57",
   "jp": "アリア、君はなにを言って‥‥？",
-  "en": "",
+  "en": "Aria, what are you talking about...?",
   "box": "message"
  },
  {
   "id": "ev0249-63",
   "jp": "（なんだ‥‥？　今まで気付かなかったけど、\\n　アリアに似た子が、こんなにも‥‥。）",
-  "en": "",
+  "en": "(What the...? I never noticed until now, but there are this many girls who look like Aria...?)",
   "box": "message"
  },
  {
   "id": "ev0249-64",
   "jp": "確かに一般の生徒に比べれば優秀ではある。\\nが、いずれもクイーンに届かぬ出来損ないばかりだ。",
-  "en": "",
+  "en": "They do excel, compared to the average student. But every one of them is a reject who falls short of Queen.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0249-66",
   "jp": "いい加減にしろよ！\\n人を見下したような言い方するな！",
-  "en": "",
+  "en": "That's enough! Quit talking like you're looking down on people!",
   "box": "message"
  },
  {
   "id": "ev0249-67",
   "jp": "劣っておる者を見下して、なにがいけない？",
-  "en": "",
+  "en": "And what is wrong with looking down on one's inferiors?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0249-69",
   "jp": "君はなにを以て、出来損ない呼ばわりをするんだ？\\n頭脳か？　知識か？",
-  "en": "",
+  "en": "What makes you call them rejects? Their intelligence? How much they know?",
   "box": "message"
  },
  {
   "id": "ev0249-70",
   "jp": "無論、それもある。\\n‥‥が、決定的なことは、他にある。",
-  "en": "",
+  "en": "Those too, of course. ...But the deciding factor lies elsewhere.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0249-72",
   "jp": "なんだよ、そりゃ？",
-  "en": "",
+  "en": "And what's that?",
   "box": "message"
  },
  {
   "id": "ev0249-73",
   "jp": "彼女らは皆、『夜月』の名を継げなかった。\\nそれがすべてだ。",
-  "en": "",
+  "en": "Not one of them was able to inherit the name 'Yozuki'. That is all there is to it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0249-75",
   "jp": "夜月の‥‥名‥‥？",
-  "en": "",
+  "en": "The Yozuki... name...?",
   "box": "message"
  },
  {
   "id": "ev0249-76",
   "jp": "捨てられた者には、捨てられるだけの理由がある。",
-  "en": "",
+  "en": "Those who are cast aside have been cast aside for good reason.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0249-78",
   "jp": "アリア‥‥君がそんなことを言う子だったなんて、\\n知らなかったよ、まったく。",
-  "en": "",
+  "en": "Aria... I had no idea you were the kind of girl who'd say something like that. Seriously.",
   "box": "message"
  },
  {
   "id": "ev0249-79",
   "jp": "いったい、わたしのなにが気に入らぬというのだ、\\n{given}は！？",
-  "en": "",
+  "en": "What in the world is it about me that displeases you, {given}!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0249-81",
   "jp": "ぜんぶだよ！　最近の君はおかしいよ！",
-  "en": "",
+  "en": "All of it! You've been acting strange lately!",
   "box": "message"
  },
  {
   "id": "ev0249-82",
   "jp": "おかしくなどない！\\n‥‥実に不愉快だ。わたしはもう帰る！",
-  "en": "",
+  "en": "I am not strange! ...This is most unpleasant. I am going home!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0249-84",
   "jp": "ちょ、話はまだ済んでねーだろ！　待てよ、アリア！",
-  "en": "",
+  "en": "H-Hey, we're not done talking! Wait, Aria!",
   "box": "message"
  },
  {
   "id": "ev0249-86",
   "jp": "どこへ行く気ですか、{family}君は？",
-  "en": "",
+  "en": "And just where do you think you are going, {family}-kun?",
   "box": "message",
   "speaker": "翠子の声"
  },
  {
   "id": "ev0249-88",
   "jp": "あ‥‥いや、まだ済んでないから‥‥。",
-  "en": "",
+  "en": "Ah... No, it's just, we weren't done...",
   "box": "message"
  },
  {
   "id": "ev0249-89",
   "jp": "済んでないのは片付け、ですよね？",
-  "en": "",
+  "en": "What is not done is the cleanup, correct?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0249-91",
   "jp": "えっ？　あ‥‥その‥‥。",
-  "en": "",
+  "en": "Huh? Uh... Well...",
   "box": "message"
  },
  {
   "id": "ev0249-92",
   "jp": "片付けですよねっ！？",
-  "en": "",
+  "en": "The cleanup, correct!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0249-94",
   "jp": "‥‥はい‥‥。",
-  "en": "",
+  "en": "...Yes, ma'am...",
   "box": "message"
  },
  {
   "id": "ev0249-95",
   "jp": "（片付けをしながらも、僕の頭の中は\\n　アリアに対する怒りと疑問で沸騰していた。）",
-  "en": "",
+  "en": "(Even while I cleaned up, my head was boiling over with anger at Aria, and with questions.)",
   "box": "message"
  },
  {
   "id": "ev0249-96",
   "jp": "（いくら超天才だからって、\\n　人を蔑んでいいわけがないっていう怒り‥‥。）",
-  "en": "",
+  "en": "(Anger, because no matter how much of a super-genius she is, that doesn't give her the right to scorn people...)",
   "box": "message"
  },
  {
   "id": "ev0249-97",
   "jp": "（そして、『夜月の名を継げなかった』という\\n　言葉に対する疑問‥‥。）",
-  "en": "",
+  "en": "(And questions, about what she meant by 'not able to inherit the Yozuki name'...)",
   "box": "message"
  },
  {
   "id": "ev0249-98",
   "jp": "（アリア‥‥。\\n　君はいったい、どんな過去を背負ってるんだ？）",
-  "en": "",
+  "en": "(Aria... Just what kind of past are you carrying around with you?)",
   "box": "message"
  }
 ]

@@ -2,257 +2,257 @@
  {
   "id": "ev0398-20",
   "jp": "はぐはむ、はぐはむ‥‥もぐもぐもぐもぐ‥‥\\n（焼きそばパン、うま～～！！）",
-  "en": "",
+  "en": "Chomp, munch, chomp, munch... Nom, nom, nom, nom... (Yakisoba bread is sooo good!!)",
   "box": "message"
  },
  {
   "id": "ev0398-24",
   "jp": "あの‥‥２組の{family}さんですよね？",
-  "en": "",
+  "en": "Um... You're {family}-san from Class 2, right?",
   "box": "message",
   "speaker": "ロングヘアの女子生徒"
  },
  {
   "id": "ev0398-25",
   "jp": "えっ‥‥？　うん、そうだけど‥‥。\\n（誰だろ、この子‥‥？）",
-  "en": "",
+  "en": "Huh...? Yeah, that's me... (Who's this girl...?)",
   "box": "message"
  },
  {
   "id": "ev0398-26",
   "jp": "ええっとぉ‥‥ううんっと‥‥",
-  "en": "",
+  "en": "Ummm... Wellll...",
   "box": "message",
   "speaker": "ロングヘアの女子生徒"
  },
  {
   "id": "ev0398-27",
   "jp": "（あれ、後ろに見えてるのって手紙‥‥？\\n　‥‥もしかして、僕にもついに春到来！？）",
-  "en": "",
+  "en": "(Huh, is that a letter behind her back...? ...Could it be? Has love finally come my way!?)",
   "box": "message"
  },
  {
   "id": "ev0398-28",
   "jp": "な、なにか、僕に用かな‥‥？",
-  "en": "",
+  "en": "D-Did you want something from me...?",
   "box": "message"
  },
  {
   "id": "ev0398-29",
   "jp": "こ、この手紙を‥‥",
-  "en": "",
+  "en": "Th-This letter...",
   "box": "message",
   "speaker": "ロングヘアの女子生徒"
  },
  {
   "id": "ev0398-30",
   "jp": "（ドキドキ‥‥。）",
-  "en": "",
+  "en": "(Ba-dump, ba-dump...)",
   "box": "message"
  },
  {
   "id": "ev0398-31",
   "jp": "岸さんに渡してください！",
-  "en": "",
+  "en": "Please give it to Kishi-san!",
   "box": "message",
   "speaker": "ロングヘアの女子生徒"
  },
  {
   "id": "ev0398-32",
   "jp": "は‥‥？",
-  "en": "",
+  "en": "Huh...?",
   "box": "message"
  },
  {
   "id": "ev0398-33",
   "jp": "失礼します！",
-  "en": "",
+  "en": "Excuse me!",
   "box": "message",
   "speaker": "ロングヘアの女子生徒"
  },
  {
   "id": "ev0398-34",
   "jp": "はあっ‥‥。\\n（どーすっかなあ、この手紙‥‥。）",
-  "en": "",
+  "en": "Haah... (What am I supposed to do with this letter...?)",
   "box": "message"
  },
  {
   "id": "ev0398-35",
   "jp": "（でもま、受け取っちまったからには、\\n　ちゃんと{kishi}の奴に渡さなきゃな‥‥。）",
-  "en": "",
+  "en": "(Well, now that I've taken it, I've got to make sure {kishi} gets it...)",
   "box": "message"
  },
  {
   "id": "ev0398-37",
   "jp": "おっ‥‥なんだ、その手紙？",
-  "en": "",
+  "en": "Oh...? What's with the letter?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0398-39",
   "jp": "ああ、{kishi}、ちょうどいいところに。",
-  "en": "",
+  "en": "Ah, {kishi}, perfect timing.",
   "box": "message"
  },
  {
   "id": "ev0398-41",
   "jp": "（なんかムカつくし、焼却炉に捨てちゃおうかな？\\n　そうだ、そうしよう！）",
-  "en": "",
+  "en": "(This kind of ticks me off, so maybe I'll toss it in the incinerator. Yeah, let's do that!)",
   "box": "message"
  },
  {
   "id": "ev0398-42",
   "jp": "おわああっ！？　{kishi}‥‥。",
-  "en": "",
+  "en": "Whoaaa!? {kishi}...",
   "box": "message"
  },
  {
   "id": "ev0398-43",
   "jp": "なに、そんなに驚いてんだよ？",
-  "en": "",
+  "en": "What are you so shocked about?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0398-45",
   "jp": "べ、べつに驚いてなんて‥‥。\\nああ、それより、ちょうどよかった。",
-  "en": "",
+  "en": "I-I'm not shocked or anything... Oh, anyway, perfect timing.",
   "box": "message"
  },
  {
   "id": "ev0398-46",
   "jp": "（なんだろう、この屈辱感は‥‥？）",
-  "en": "",
+  "en": "(What is this feeling of humiliation...?)",
   "box": "message"
  },
  {
   "id": "ev0398-47",
   "jp": "（そうだ、目には目を、屈辱には屈辱を。\\n　この手紙、見ちゃえ‥‥。）",
-  "en": "",
+  "en": "(That's it. An eye for an eye, a humiliation for a humiliation. I'll just take a peek at this letter...)",
   "box": "message"
  },
  {
   "id": "ev0398-48",
   "jp": "ロングヘアの女子から、\\nお前に渡してくれって頼まれたんだよ。‥‥はいよ。",
-  "en": "",
+  "en": "A girl with long hair asked me to give this to you. ...Here.",
   "box": "message"
  },
  {
   "id": "ev0398-49",
   "jp": "俺にか？　どれどれ‥‥。",
-  "en": "",
+  "en": "To me? Let's have a look...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0398-51",
   "jp": "はあっ‥‥。",
-  "en": "",
+  "en": "Haah...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0398-52",
   "jp": "なあなあ、ラブレターか？",
-  "en": "",
+  "en": "Hey, hey, is it a love letter?",
   "box": "message"
  },
  {
   "id": "ev0398-53",
   "jp": "まあな。\\n‥‥ほんと、困るんだよな、こーゆーのは。",
-  "en": "",
+  "en": "Pretty much. ...Man, I really don't know what to do about this kind of thing.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0398-55",
   "jp": "付き合う気ないのか？　結構レベル高かったぞ？",
-  "en": "",
+  "en": "You're not going to go out with her? She was pretty high-level, you know.",
   "box": "message"
  },
  {
   "id": "ev0398-56",
   "jp": "理想が高い訳じゃねーよ。まだ１７年しか生きてない\\n未熟な自分に、恋愛はまだ早いって思うだけだ。",
-  "en": "",
+  "en": "It's not that I've got high standards. I've only lived 17 years. I just think I'm still too green for romance.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0398-57",
   "jp": "それよりも今は友情を大切にして、\\n人間として、ひと回り大きく成長すべき時期だろ？",
-  "en": "",
+  "en": "Right now's the time to value friendship instead, and grow into a bigger person, don't you think?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0398-58",
   "jp": "聖人君子みたいだな、お前ってさ‥‥。",
-  "en": "",
+  "en": "You're like some kind of saint, you know that...?",
   "box": "message"
  },
  {
   "id": "ev0398-59",
   "jp": "フッ、そこら辺のチャラ男と一緒にすんなっての。",
-  "en": "",
+  "en": "Heh, don't lump me in with every playboy out there.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0398-60",
   "jp": "あ‥‥ああ‥‥。\\n（顔、近けーよ‥‥。）",
-  "en": "",
+  "en": "Y... Yeah... (Your face is too close, man...)",
   "box": "message"
  },
  {
   "id": "ev0398-62",
   "jp": "ちょっと見てよ、あのふたり。\\n見つめ合ってるわよ。ひそひそ‥‥。",
-  "en": "",
+  "en": "Hey, look at those two. They're gazing into each other's eyes. Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0398-64",
   "jp": "岸君、女子と付き合うつもりがないみたいだし‥‥\\nスクープよ、これは！　ひそひそ‥‥。",
-  "en": "",
+  "en": "Kishi-kun doesn't seem to want to date girls... This is a scoop! Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0398-65",
   "jp": "（み、見られてる！\\n　しかも、あらぬ噂の種を撒こうとしてるし！）",
-  "en": "",
+  "en": "(Th-They're watching us! And they're about to sow the seeds of some crazy rumor!)",
   "box": "message"
  },
  {
   "id": "ev0398-66",
   "jp": "おい、人と話をする時は、ちゃんと目を見て話せよ。",
-  "en": "",
+  "en": "Hey, when you're talking to someone, look them in the eye.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0398-67",
   "jp": "（く、空気読めーっ！！）",
-  "en": "",
+  "en": "(R-Read the rooooom!!)",
   "box": "message"
  },
  {
   "id": "ev0398-153",
   "jp": "{kishi}に渡さなきゃな",
-  "en": "",
+  "en": "I've got to give it to {kishi}",
   "box": "choice"
  },
  {
   "id": "ev0398-154",
   "jp": "焼却炉に捨てよう",
-  "en": "",
+  "en": "Toss it in the incinerator",
   "box": "choice"
  },
  {
   "id": "ev0398-155",
   "jp": "中を見ちゃえ‥‥",
-  "en": "",
+  "en": "Take a peek inside...",
   "box": "choice"
  }
 ]

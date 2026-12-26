@@ -2,364 +2,364 @@
  {
   "id": "ev0090-19",
   "jp": "（‥‥『今日の放課後、聖櫃の間に来てほしい』。\\n　柴さんからの手紙には確かにそうあったな‥‥。）",
-  "en": "",
+  "en": "(...'Please come to the Ark Chamber after school today.' That's definitely what Shiba-san's letter said...)",
   "box": "message"
  },
  {
   "id": "ev0090-22",
   "jp": "（隣の席なんだから、たったそれだけのこと、\\n　口で伝えりゃいいのに‥‥。）",
-  "en": "",
+  "en": "(She sits right next to me. If that's all it was, she could've just told me...)",
   "box": "message"
  },
  {
   "id": "ev0090-23",
   "jp": "‥‥柴さん、来たよ。どこにいるの？",
-  "en": "",
+  "en": "...Shiba-san, I'm here. Where are you?",
   "box": "message"
  },
  {
   "id": "ev0090-25",
   "jp": "ここだ、{family}君‥‥。",
-  "en": "",
+  "en": "Over here, {family}-kun...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-27",
   "jp": "なんだ、そこにいたのか。\\n‥‥それで、僕になんの用？",
-  "en": "",
+  "en": "Oh, there you are. ...So, what did you want to see me about?",
   "box": "message"
  },
  {
   "id": "ev0090-30",
   "jp": "‥‥柴さん？",
-  "en": "",
+  "en": "...Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0090-31",
   "jp": "‥‥今日、ここに来てもらったのは、\\n{family}君に伝えたいことがあったからだ‥‥。",
-  "en": "",
+  "en": "...I asked you to come here today because there is something I wish to tell you, {family}-kun...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-33",
   "jp": "‥‥僕に？",
-  "en": "",
+  "en": "...Tell me?",
   "box": "message"
  },
  {
   "id": "ev0090-34",
   "jp": "‥‥私が、新たな自分に生まれ変わるために‥‥\\n是非とも聞いてもらいたいのだが‥‥。",
-  "en": "",
+  "en": "...In order that I may be reborn as a new self... I would very much like you to hear it...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-36",
   "jp": "‥‥これは、私が今まで隠していたこと‥‥。\\n君に背負う気がなければ帰ってもらって構わない。",
-  "en": "",
+  "en": "...This is something I have kept hidden until now... If you do not wish to bear it, you are free to leave.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-38",
   "jp": "柴さんが自分の中の敵と戦って出した結論だろ？\\n‥‥話してよ。僕は逃げないから。",
-  "en": "",
+  "en": "You fought the enemy inside yourself, and this is your answer, right, Shiba-san? ...Tell me. I won't run away.",
   "box": "message"
  },
  {
   "id": "ev0090-39",
   "jp": "‥‥ありがとう。",
-  "en": "",
+  "en": "...Thank you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-41",
   "jp": "‥‥私がこの学園に来た目的は、\\n来るべき災厄を自分の代で消滅させるためなんだ。",
-  "en": "",
+  "en": "...I came to this academy for one purpose: to destroy the coming calamity in my own generation.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-43",
   "jp": "それって‥‥ヘルト・ゼーレンのこと？",
-  "en": "",
+  "en": "Do you mean... Held Seelen?",
   "box": "message"
  },
  {
   "id": "ev0090-44",
   "jp": "ああ。‥‥名前はあの時、初めて知ったのだが、\\n同一のモノと思って間違いはない。",
-  "en": "",
+  "en": "Yes. ...I first learned its name back then, but there is no doubt that they are one and the same.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-46",
   "jp": "もしかして‥‥柴さんは、\\n{kishi}や西田先生が言ったこと、知ってたの！？",
-  "en": "",
+  "en": "Wait... Shiba-san, did you already know the things {kishi} and Nishida-sensei told us!?",
   "box": "message"
  },
  {
   "id": "ev0090-47",
   "jp": "‥‥大方は母より聞かされていた‥‥。",
-  "en": "",
+  "en": "...I had heard most of it from my mother...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-49",
   "jp": "‥‥母も私同様‥‥いや、私など足元にも及ばぬ程の\\n『選ばれし巫女』だったんだ。",
-  "en": "",
+  "en": "...Like me, my mother... No, she was a 'Chosen Shrine Maiden' so great that I could not hold a candle to her.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-51",
   "jp": "‥‥故に、自分のチカラがあるうちに、\\nキングとなり得る器が現れないことを知ってしまう。",
-  "en": "",
+  "en": "...And so she came to know that no vessel fit to be King would appear while she still had her power.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-53",
   "jp": "‥‥そして、私の代に、それが現れることもまた\\n予見してしまう‥‥。",
-  "en": "",
+  "en": "...She also foresaw that one would appear in my generation...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-55",
   "jp": "‥‥本来、『選ばれし巫女』は\\n柴の家系から偶発的に生まれるとされている‥‥。",
-  "en": "",
+  "en": "...It is said that a 'Chosen Shrine Maiden' is born into the Shiba bloodline only by chance...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-57",
   "jp": "そしてそれは、『チカラ』を継続させるため、\\n男性とは隔離され、独りでその生涯を終える‥‥。",
-  "en": "",
+  "en": "To preserve her 'power', she is kept apart from men and must live out her days alone...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-59",
   "jp": "‥‥だが母は、私が『チカラ』を持って生まれる事を\\n知ると、敢えて禁忌を侵したんだ。",
-  "en": "",
+  "en": "...But when my mother learned that I would be born with the 'power', she knowingly broke that taboo.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-61",
   "jp": "それが‥‥君の背負った宿命‥‥。",
-  "en": "",
+  "en": "So that's... the destiny you were made to bear...",
   "box": "message"
  },
  {
   "id": "ev0090-62",
   "jp": "‥‥私が男子との距離を置いていたのも、\\nすべてはヘルト・ゼーレンと戦うため‥‥。",
-  "en": "",
+  "en": "...The distance I kept from boys was also for that. All of it was to fight Held Seelen...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-64",
   "jp": "‥‥目立つ行動を避けていたのも、\\n内なる闘志を極力悟られないようにするためだった。",
-  "en": "",
+  "en": "...I avoided standing out as well, so that no one would sense the fighting spirit within me, as far as I could help it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-66",
   "jp": "‥‥心理戦を強いられた際に弱点とならないよう、\\n趣味嗜好も隠さなければならなかった‥‥。",
-  "en": "",
+  "en": "...Even my tastes and hobbies had to be hidden, lest they become a weakness should I be forced into a battle of nerves...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-68",
   "jp": "（重千代に、そんな秘密があったとは‥‥。）",
-  "en": "",
+  "en": "(So that was the secret behind Shigechiyo...)",
   "box": "message"
  },
  {
   "id": "ev0090-69",
   "jp": "‥‥だが、{family}君には、\\n私の本性をいろいろと見られてしまったがな‥‥。",
-  "en": "",
+  "en": "...Though you, {family}-kun, ended up seeing a good deal of my true nature...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-71",
   "jp": "まあね‥‥。",
-  "en": "",
+  "en": "Yeah, I guess so...",
   "box": "message"
  },
  {
   "id": "ev0090-72",
   "jp": "でも、よく打ち明けてくれたね‥‥。\\nこれで気持ちが楽になったんじゃない？",
-  "en": "",
+  "en": "But I'm glad you opened up to me... Doesn't that take a weight off your mind?",
   "box": "message"
  },
  {
   "id": "ev0090-73",
   "jp": "‥‥いや、まだだ‥‥。",
-  "en": "",
+  "en": "...No, not yet...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-76",
   "jp": "‥‥私は‥‥一番重い仮面を、まだ外していない。",
-  "en": "",
+  "en": "...I... have yet to take off the heaviest mask of all.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-78",
   "jp": "柴さん‥‥？",
-  "en": "",
+  "en": "Shiba-san...?",
   "box": "message"
  },
  {
   "id": "ev0090-79",
   "jp": "でも‥‥その前に、ひとつ聞かせてくれないか？",
-  "en": "",
+  "en": "But... before that, will you let me ask you one thing?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-81",
   "jp": "‥‥なに？　言ってみてよ。",
-  "en": "",
+  "en": "...What is it? Go ahead.",
   "box": "message"
  },
  {
   "id": "ev0090-82",
   "jp": "‥‥キングを決めるカップ戦‥‥\\nこの私をパートナーにする意志があるか？",
-  "en": "",
+  "en": "...The Cup Tournament that will decide the King... Are you willing to make me your partner?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-84",
   "jp": "‥‥知っての通り、私は巫女のチカラを失い、\\n黄泉斬も抜けなくなった身だ‥‥。",
-  "en": "",
+  "en": "...As you know, I have lost my shrine maiden's power, and I can no longer draw Yomikiri...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-86",
   "jp": "だが‥‥ヘルト・ゼーレンを倒すために、\\n私は今もこうして学園にしがみついている！",
-  "en": "",
+  "en": "But... in order to defeat Held Seelen, I am still clinging to this academy, even now!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-88",
   "jp": "勝てるとは断言できない‥‥。しかし、君が私を\\n指名してくれるのなら、この命を捨ててでも！",
-  "en": "",
+  "en": "I cannot promise victory... But if you choose me as your partner, I shall fight even at the cost of my life!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-90",
   "jp": "‥‥柴さんの命は捨てさせないよ。",
-  "en": "",
+  "en": "...I won't let you throw your life away, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0090-93",
   "jp": "ふたりで勝とう。そして、笑い合おう。",
-  "en": "",
+  "en": "Let's win this together. And then let's laugh about it together.",
   "box": "message"
  },
  {
   "id": "ev0090-94",
   "jp": "‥‥あ‥‥ありがとう‥‥。\\n‥‥これで、やっと外せる‥‥。",
-  "en": "",
+  "en": "...Th... Thank you... ...Now, at last, I can take it off...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-96",
   "jp": "‥‥私は‥‥\\n{family}{given}君のことが好きなんだ。",
-  "en": "",
+  "en": "...I... am in love with you, {given} {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-99",
   "jp": "‥‥必死に自分の気持ちに気付かない振りを\\nしてきたけど‥‥霊力の半減でやっと気付いたんだ。",
-  "en": "",
+  "en": "...I tried desperately to pretend I had not noticed my own feelings... Only when my spiritual power was halved did I see it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-101",
   "jp": "‥‥使命のために君を嫌いになろうと思ったことは、\\n１度や２度じゃない‥‥。でも、できなかった‥‥。",
-  "en": "",
+  "en": "...More than once or twice, I thought to make myself hate you for the sake of my mission... But I could not...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-103",
   "jp": "‥‥済まない。自分ばかり喋ってしまって‥‥。\\nでは、そろそろ寮に戻ろうか‥‥。",
-  "en": "",
+  "en": "...Forgive me. I have done all the talking... Well then, shall we head back to the dorms...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-105",
   "jp": "待ってよ、柴さん！　‥‥僕の返事がまだだよ。",
-  "en": "",
+  "en": "Wait, Shiba-san! ...You haven't heard my answer yet.",
   "box": "message"
  },
  {
   "id": "ev0090-107",
   "jp": "‥‥いや、それはカップ戦のあとで聞くよ‥‥。",
-  "en": "",
+  "en": "...No, I will hear that after the Cup Tournament...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-109",
   "jp": "この晴れた気分のまま、最終決戦に臨みたいんだ。",
-  "en": "",
+  "en": "I want to face the final battle with my heart as clear as it is now.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-111",
   "jp": "‥‥そっか。‥‥うん、わかった。\\n今はカップ戦に向けて集中しないといけないしね！",
-  "en": "",
+  "en": "...I see. ...Yeah, okay. Right now we've got to focus on the Cup Tournament, after all!",
   "box": "message"
  },
  {
   "id": "ev0090-112",
   "jp": "ああ。\\nうだうだ悩んでいた時間を取り戻さないとな。",
-  "en": "",
+  "en": "Yes. I must make up for all the time I spent dithering.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0090-114",
   "jp": "（はあ‥‥まさか、こんなカタチで告白されるとは、\\n　思ってなかったよ‥‥。）",
-  "en": "",
+  "en": "(Haah... I never thought I'd get confessed to like this...)",
   "box": "message"
  },
  {
   "id": "ev0090-115",
   "jp": "（なんか、エンディングっぽい気がするなあ‥‥。\\n　‥‥って、まさか、死亡フラグ！？）",
-  "en": "",
+  "en": "(This kinda feels like the ending... Wait, don't tell me it's a death flag!?)",
   "box": "message"
  },
  {
   "id": "ev0090-116",
   "jp": "（いやいやいや、そんなことにならないためにも、\\n　今夜はヴァイスシュヴァルツの特訓だ！！）",
-  "en": "",
+  "en": "(No, no, no! To make sure that doesn't happen, tonight it's special training in Weiss Schwarz!!)",
   "box": "message"
  }
 ]

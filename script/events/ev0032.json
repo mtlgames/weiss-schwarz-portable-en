@@ -2,372 +2,372 @@
  {
   "id": "ev0032-18",
   "jp": "（そうだ、涼花を誘ってみよう。\\n　ふたりで思い出の場所に行くのもいいかもな。）",
-  "en": "",
+  "en": "(I know, I'll ask Suzuka out. It might be nice for the two of us to visit a place we have memories of.)",
   "box": "message"
  },
  {
   "id": "ev0032-21",
   "jp": "ああ、ここにいたのか。",
-  "en": "",
+  "en": "Oh, so this is where you were.",
   "box": "message"
  },
  {
   "id": "ev0032-23",
   "jp": "あっ、{given}くん。\\n私になにか用かな？",
-  "en": "",
+  "en": "Oh, {given}-kun. Did you need me for something?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-25",
   "jp": "今、時間とかある？\\n大丈夫‥‥かな？",
-  "en": "",
+  "en": "Do you have some time right now? Are you... free?",
   "box": "message"
  },
  {
   "id": "ev0032-26",
   "jp": "うん、べつにいいよ。",
-  "en": "",
+  "en": "Yeah, sure, I don't mind.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-28",
   "jp": "そっかそっか。なら‥‥\\nよかったら、どっか出掛けてみない？",
-  "en": "",
+  "en": "Great, great. Then... if you'd like, do you want to go out somewhere?",
   "box": "message"
  },
  {
   "id": "ev0032-29",
   "jp": "うん、いいね！　行こう、行こう！",
-  "en": "",
+  "en": "Ooh, sounds good! Let's go, let's go!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-31",
   "jp": "実は私も外出届を出したんだけど、\\n行く宛てのないクチだったんだよね。",
-  "en": "",
+  "en": "To tell the truth, I turned in a request to leave campus too, but I was one of those people with nowhere to go.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-33",
   "jp": "そうと決まればさっそく出掛けよう。\\n涼花はどこか行きたい場所とかある？",
-  "en": "",
+  "en": "Then it's settled. Let's head out right away. Is there anywhere you want to go, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0032-34",
   "jp": "うーん‥‥そうだねえ‥‥。",
-  "en": "",
+  "en": "Hmm... Let me think...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-36",
   "jp": "じゃあ、小さい頃に行ったあの動物園は？",
-  "en": "",
+  "en": "Then how about that zoo we went to when we were little?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-38",
   "jp": "ああ、あそこかあ！\\nうん、いいね。そこにしよう！",
-  "en": "",
+  "en": "Oh, that place! Yeah, sounds good. Let's go there!",
   "box": "message"
  },
  {
   "id": "ev0032-39",
   "jp": "（ということで僕と涼花は、子どもの頃\\n　行ったことのある思い出の動物園にやってきた。）",
-  "en": "",
+  "en": "(And so Suzuka and I came to the zoo we'd been to as kids, a place full of memories.)",
   "box": "message"
  },
  {
   "id": "ev0032-40",
   "jp": "あははっ、かわいい！",
-  "en": "",
+  "en": "Ahaha, so cute!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-43",
   "jp": "キュルキュル‥‥。",
-  "en": "",
+  "en": "Prrr, prrr...",
   "box": "message",
   "speaker": "カピバラ"
  },
  {
   "id": "ev0032-44",
   "jp": "ほら、{given}くんもこっち来て撫でてみなよ！\\nとってもかわいいよ！",
-  "en": "",
+  "en": "Come on, {given}-kun, come over here and pet it, too! It's really cute!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-46",
   "jp": "カピバラって世界最大のネズミだろ？\\n噛みつかれたらと思うと、ちょっとこわいなあ。",
-  "en": "",
+  "en": "A capybara's the biggest rodent in the world, right? It's a little scary to think it might bite me.",
   "box": "message"
  },
  {
   "id": "ev0032-47",
   "jp": "ははは、おとなしいから大丈夫だよ。\\n私が保証するって。",
-  "en": "",
+  "en": "Hahaha, it's gentle, so you'll be fine. I guarantee it.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-49",
   "jp": "う、うん。それならちょっとだけ‥‥。",
-  "en": "",
+  "en": "O-Okay. Just a little, then...",
   "box": "message"
  },
  {
   "id": "ev0032-50",
   "jp": "キュルキュルキュル‥‥。",
-  "en": "",
+  "en": "Prrr, prrr, prrr...",
   "box": "message",
   "speaker": "カピバラ"
  },
  {
   "id": "ev0032-51",
   "jp": "ノドを鳴らしてるよ。撫でるの、上手だね。",
-  "en": "",
+  "en": "It's purring. You're good at petting.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-53",
   "jp": "こうしてみると、かわいいもんだね。\\n大きなぬいぐるみって感じでさ。",
-  "en": "",
+  "en": "It's pretty cute, now that I'm up close. It's like a big stuffed animal.",
   "box": "message"
  },
  {
   "id": "ev0032-54",
   "jp": "うんうん、そんな感じ！",
-  "en": "",
+  "en": "Yeah, yeah, it's just like that!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-56",
   "jp": "前に来た時も{given}くん、\\n今日みたいに触るの躊躇してたよね。",
-  "en": "",
+  "en": "The last time we came, {given}-kun, you were scared to touch it, just like today.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-59",
   "jp": "カピバラって、早い話ネズミだろ？\\n触ってくさくない？",
-  "en": "",
+  "en": "A capybara's basically a rat, right? Won't my hands stink if I touch it?",
   "box": "message"
  },
  {
   "id": "ev0032-60",
   "jp": "動物園に来てそんな野暮なことは言わないの！",
-  "en": "",
+  "en": "Don't be such a killjoy when you're at the zoo!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-62",
   "jp": "まあ、それもそうか。\\nじゃあ、僕も撫でてみよっと！",
-  "en": "",
+  "en": "Well, good point. Okay, I'll try petting it, too!",
   "box": "message"
  },
  {
   "id": "ev0032-65",
   "jp": "前に来た時のことがあるから、\\nてっきり言い訳してるのかと思っちゃったよ。",
-  "en": "",
+  "en": "After what happened the last time we came, I was sure you were just making excuses.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-67",
   "jp": "ちゃんと成長してるんだね、ふふっ。",
-  "en": "",
+  "en": "You really have grown up, haven't you? Hehe.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-69",
   "jp": "よーし、僕も触れ合うぞ！",
-  "en": "",
+  "en": "All right, I'm gonna get up close and personal, too!",
   "box": "message"
  },
  {
   "id": "ev0032-70",
   "jp": "そうそう。\\nせっかく来たんだから楽しまないとね！",
-  "en": "",
+  "en": "That's the spirit. We came all this way, so we've got to enjoy ourselves!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-74",
   "jp": "触れるようになったんだね、ふふっ。",
-  "en": "",
+  "en": "So you can touch them now, hehe.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-76",
   "jp": "ああ、ごめん。\\n１０年だもの、成長してて当然だよね。",
-  "en": "",
+  "en": "Oh, sorry. It's been ten years. Of course you've grown up.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-78",
   "jp": "あのさ‥‥それって、どういうこと？",
-  "en": "",
+  "en": "Um... What do you mean by that?",
   "box": "message"
  },
  {
   "id": "ev0032-79",
   "jp": "忘れちゃったの？",
-  "en": "",
+  "en": "Did you forget?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-81",
   "jp": "前に来た時、カピバラがこわくて\\n{given}くん、泣いちゃったじゃない。",
-  "en": "",
+  "en": "The last time we came, you were so scared of the capybara that you cried, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-83",
   "jp": "いや、泣いたのは涼花の方だろ？",
-  "en": "",
+  "en": "No, you were the one who cried, Suzuka, right?",
   "box": "message"
  },
  {
   "id": "ev0032-84",
   "jp": "違うよ、泣いたのは{given}くんだって！\\nちゃんと思い出してよ～！",
-  "en": "",
+  "en": "No, I wasn't. You were the one who cried, {given}-kun! Come on, remember it right!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-86",
   "jp": "えーっと‥‥そうだっけ？",
-  "en": "",
+  "en": "Umm... Was I?",
   "box": "message"
  },
  {
   "id": "ev0032-87",
   "jp": "そうでしょ！？",
-  "en": "",
+  "en": "You were!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-89",
   "jp": "うーん‥‥\\nそう言われてみると、そんな気もしてきた。",
-  "en": "",
+  "en": "Hmm... Now that you say it, I'm starting to think maybe I was.",
   "box": "message"
  },
  {
   "id": "ev0032-90",
   "jp": "きっと自分に都合の悪い記憶だから、\\n改竄しちゃったんだよ。",
-  "en": "",
+  "en": "I bet it was an embarrassing memory for you, so you went and rewrote it.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-92",
   "jp": "うん、そうかもね。",
-  "en": "",
+  "en": "Yeah, maybe so.",
   "box": "message"
  },
  {
   "id": "ev0032-93",
   "jp": "今日はなかなか楽しかったよ。",
-  "en": "",
+  "en": "Today was a lot of fun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-95",
   "jp": "僕も楽しかった。\\nまた機会があったら、どっか行こうね。",
-  "en": "",
+  "en": "I had fun, too. If we get another chance, let's go somewhere again.",
   "box": "message"
  },
  {
   "id": "ev0032-96",
   "jp": "うん、そうだね！\\nでも、次は{given}くんが場所決めてね。",
-  "en": "",
+  "en": "Yeah, let's! But next time, you pick the place, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-98",
   "jp": "うん、わかったよ。",
-  "en": "",
+  "en": "Okay, will do.",
   "box": "message"
  },
  {
   "id": "ev0032-99",
   "jp": "思い出の場所もいいけどさ、\\n今度はまだ行ったことのないとこにしようか。",
-  "en": "",
+  "en": "Places with memories are nice and all, but next time, let's go somewhere we've never been.",
   "box": "message"
  },
  {
   "id": "ev0032-100",
   "jp": "うん、そうだね。",
-  "en": "",
+  "en": "Yeah, let's.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-102",
   "jp": "じゃあ、女子寮はこっちだから。",
-  "en": "",
+  "en": "Well, the girls' dorm is this way.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0032-104",
   "jp": "じゃあね。",
-  "en": "",
+  "en": "See you.",
   "box": "message"
  },
  {
   "id": "ev0032-105",
   "jp": "（さて、帰って今日撮ったデジカメデータの整理でも\\n　するかな。よく撮れてるといいけど‥‥。）",
-  "en": "",
+  "en": "(Okay, maybe I'll head back and sort through the digital photos I took today. Hope they came out well...)",
   "box": "message"
  },
  {
   "id": "ev0032-106",
   "jp": "（‥‥それにしても、カピバラで泣いたのは\\n　涼花の方だったと思うんだけどなあ‥‥。）",
-  "en": "",
+  "en": "(...Still, I'm pretty sure the one who cried over the capybara was Suzuka...)",
   "box": "message"
  },
  {
   "id": "ev0032-107",
   "jp": "（まっ、いいか。）",
-  "en": "",
+  "en": "(Oh, well.)",
   "box": "message"
  },
  {
   "id": "ev0032-212",
   "jp": "ちょっとこわいな",
-  "en": "",
+  "en": "It's a little scary",
   "box": "choice"
  },
  {
   "id": "ev0032-213",
   "jp": "‥‥くさくない？",
-  "en": "",
+  "en": "...Won't I stink?",
   "box": "choice"
  },
  {
   "id": "ev0032-214",
   "jp": "よーし、触れ合うぞ",
-  "en": "",
+  "en": "All right, time to get close",
   "box": "choice"
  }
 ]

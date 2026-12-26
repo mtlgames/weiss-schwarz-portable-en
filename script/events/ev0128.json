@@ -2,155 +2,155 @@
  {
   "id": "ev0128-22",
   "jp": "（『ひめゆりの塔』や『平和祈念公園』といった \\n　定番コースをバスで回ったり‥‥）",
-  "en": "",
+  "en": "(We took a bus around the standard sights, like the Himeyuri Monument and Peace Memorial Park...)",
   "box": "message"
  },
  {
   "id": "ev0128-27",
   "jp": "（よし、{kishi}を誘ってみよう。）",
-  "en": "",
+  "en": "(All right, I'll try inviting {kishi}.)",
   "box": "message"
  },
  {
   "id": "ev0128-28",
   "jp": "おはよう、{kishi}。",
-  "en": "",
+  "en": "Morning, {kishi}.",
   "box": "message"
  },
  {
   "id": "ev0128-30",
   "jp": "ああ、おはよう、{p2}。\\n‥‥あれ、ひとりか？",
-  "en": "",
+  "en": "Oh, morning, {p2}. ...Huh, you alone?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0128-32",
   "jp": "まあね。そう言うお前は？",
-  "en": "",
+  "en": "Pretty much. What about you?",
   "box": "message"
  },
  {
   "id": "ev0128-33",
   "jp": "今日はひとりでプラプラしようと思ってたから、\\n誘いはぜんぶ断ってきたんだよ。",
-  "en": "",
+  "en": "I was planning to wander around on my own today, so I turned down all my invitations.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0128-36",
   "jp": "お前と一緒に回ろうかと思ったんだけど、\\nそれならしょうがないな。‥‥じゃあな。",
-  "en": "",
+  "en": "I was thinking of going around with you, but I guess that's that, then. ...See you.",
   "box": "message"
  },
  {
   "id": "ev0128-37",
   "jp": "まあ、待てよ。",
-  "en": "",
+  "en": "Whoa, hold on.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0128-40",
   "jp": "そうだな、べつにいいぜ。\\n男ふたりで沖縄珍道中ってのも悪かないだろ。",
-  "en": "",
+  "en": "Yeah, sure, why not? Two guys bumbling their way across Okinawa doesn't sound half bad.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0128-42",
   "jp": "ははは、そうだな。じゃあ、行こうか。",
-  "en": "",
+  "en": "Hahaha, true. All right, let's go.",
   "box": "message"
  },
  {
   "id": "ev0128-43",
   "jp": "（{kishi}と一緒に巡った沖縄は予想以上に楽しく、\\n　あっと言う間に時間が過ぎていった。）",
-  "en": "",
+  "en": "(Touring Okinawa with {kishi} was even more fun than I expected, and the time just flew by.)",
   "box": "message"
  },
  {
   "id": "ev0128-44",
   "jp": "（それは土産を買うのを忘れるほどに‥‥。）",
-  "en": "",
+  "en": "(So much fun, in fact, that I forgot to buy any souvenirs...)",
   "box": "message"
  },
  {
   "id": "ev0128-45",
   "jp": "（まさか、ホテルの近くで\\n　土産を買うハメになろうとは‥‥とほほ‥‥。）",
-  "en": "",
+  "en": "(I never thought I'd get stuck buying souvenirs right by the hotel... Sigh...)",
   "box": "message"
  },
  {
   "id": "ev0128-46",
   "jp": "悪かったな、{p2}。\\n土産買うなんて思わなかったからさ‥‥。",
-  "en": "",
+  "en": "Sorry, {p2}. I didn't think you'd be buying souvenirs...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0128-48",
   "jp": "べつにお前のせいじゃないから気にするなって。\\n途中で気付かなかった僕が悪いんだから‥‥。",
-  "en": "",
+  "en": "It's not your fault, so don't worry about it. I'm the one who didn't notice along the way...",
   "box": "message"
  },
  {
   "id": "ev0128-49",
   "jp": "そうだな、確かに{p2}のミスだな。\\nじゃあ俺の無罪、確定っと！",
-  "en": "",
+  "en": "You're right, that one's definitely on you, {p2}. So I'm officially declared innocent!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0128-51",
   "jp": "前言撤回、お前も１割くらい悪い。",
-  "en": "",
+  "en": "I take that back. It's about ten percent your fault, too.",
   "box": "message"
  },
  {
   "id": "ev0128-52",
   "jp": "ああ、それでいい。",
-  "en": "",
+  "en": "Yeah, that's more like it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0128-54",
   "jp": "ムリにいい子ちゃんぶるこたぁねえ。\\n俺たち、思ってることを言い合える仲になろうぜ？",
-  "en": "",
+  "en": "No need to force yourself to play nice, man. Let's be the kind of friends who say what they think, okay?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0128-57",
   "jp": "‥‥ってことで、誰への土産なんだ？\\nほれほれ、言ってみろよ。",
-  "en": "",
+  "en": "...And on that note, who's the souvenir for? Come on, spill it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0128-59",
   "jp": "（失ったなにかを返せ。）",
-  "en": "",
+  "en": "(Give me back whatever it is I just lost.)",
   "box": "message"
  },
  {
   "id": "ev0128-60",
   "jp": "誰にも言わないからさ、教えろって。",
-  "en": "",
+  "en": "I won't tell anyone, so let me in on it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0128-164",
   "jp": "江賀さんへのお土産",
-  "en": "",
+  "en": "A souvenir for Ega-san",
   "box": "choice"
  },
  {
   "id": "ev0128-165",
   "jp": "アリアへのお土産",
-  "en": "",
+  "en": "A souvenir for Aria",
   "box": "choice"
  }
 ]

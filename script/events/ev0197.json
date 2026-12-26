@@ -2,411 +2,411 @@
  {
   "id": "ev0197-19",
   "jp": "（昼休みももうすぐ終わるし、\\n　早めに教室に戻るかな。）",
-  "en": "",
+  "en": "(Lunch break's almost over. Maybe I'll head back to the classroom early.)",
   "box": "message"
  },
  {
   "id": "ev0197-23",
   "jp": "あっ、{family}君。ちょっといい？",
-  "en": "",
+  "en": "Ah, {family}-kun. Do you have a moment?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-25",
   "jp": "いいけど、なにかな？",
-  "en": "",
+  "en": "Sure, what is it?",
   "box": "message"
  },
  {
   "id": "ev0197-26",
   "jp": "今日の放課後、聖櫃の間に来てほしいんだけど‥‥\\n予定とか大丈夫？",
-  "en": "",
+  "en": "I'd like you to come to the Ark Chamber after school today... Do you have any plans?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-28",
   "jp": "今ンとこ大丈夫だよ。なにか手伝い事かな？",
-  "en": "",
+  "en": "Nope, I'm free so far. Do you need help with something?",
   "box": "message"
  },
  {
   "id": "ev0197-29",
   "jp": "‥‥それは来た時に話すから。",
-  "en": "",
+  "en": "...I'll tell you when you get there.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-31",
   "jp": "‥‥わかった。\\n（なんの話だろ？　ちょっと怖い気もするけど。）",
-  "en": "",
+  "en": "...Okay. (I wonder what it's about. I'm kind of scared to find out.)",
   "box": "message"
  },
  {
   "id": "ev0197-32",
   "jp": "（聖櫃の間って言ってたよな、たしか‥‥。）",
-  "en": "",
+  "en": "(She did say the Ark Chamber, if I remember right...)",
   "box": "message"
  },
  {
   "id": "ev0197-33",
   "jp": "天珀さん‥‥いるの？",
-  "en": "",
+  "en": "Ameku-san... are you here?",
   "box": "message"
  },
  {
   "id": "ev0197-35",
   "jp": "来てくれたのね‥‥。",
-  "en": "",
+  "en": "You came...",
   "box": "message",
   "speaker": "翠子の声"
  },
  {
   "id": "ev0197-37",
   "jp": "うん‥‥。\\nそれで、話っていうのは‥‥？",
-  "en": "",
+  "en": "Yeah... So, what did you want to talk about...?",
   "box": "message"
  },
  {
   "id": "ev0197-38",
   "jp": "今日は、{family}君に真実を知ってもらいたくて\\nここに呼び出したの。",
-  "en": "",
+  "en": "I called you here today because I want you to know the truth, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-40",
   "jp": "真実‥‥？",
-  "en": "",
+  "en": "The truth...?",
   "box": "message"
  },
  {
   "id": "ev0197-41",
   "jp": "本当は誰にも言うつもりはなかったんだけど‥‥\\n{family}君にだけは隠しておきたくなくて‥‥。",
-  "en": "",
+  "en": "I never intended to tell anyone, but... you're the one person I don't want to hide it from, {family}-kun...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-43",
   "jp": "もちろん、これは命令じゃない。\\nだから、当然あなたに拒否権はあるわ。",
-  "en": "",
+  "en": "Of course, this isn't an order. So naturally, you have the right to refuse.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-45",
   "jp": "‥‥使うと思ってる？",
-  "en": "",
+  "en": "...Do you think I'm going to use it?",
   "box": "message"
  },
  {
   "id": "ev0197-46",
   "jp": "‥‥ううん。",
-  "en": "",
+  "en": "...No.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-48",
   "jp": "なら、そういうこと。\\n‥‥話してよ。ぜんぶ聞くから。",
-  "en": "",
+  "en": "Then there's your answer. ...Tell me. I'll listen to all of it.",
   "box": "message"
  },
  {
   "id": "ev0197-51",
   "jp": "私の身体はね、生まれつき免疫力が極度に低いの。\\n無菌室みたいな場所でないと生きていけないくらい。",
-  "en": "",
+  "en": "I was born with an extremely weak immune system. So weak that I can only live in a place like a sterile room.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-53",
   "jp": "えっ‥‥？　でも、外に出てるじゃない？",
-  "en": "",
+  "en": "Huh...? But you go outside, don't you?",
   "box": "message"
  },
  {
   "id": "ev0197-54",
   "jp": "この学園の敷地内は特殊な磁場で守られているの。\\n私がここで普通に暮らしていけるのも、そのおかげ。",
-  "en": "",
+  "en": "The grounds of this academy are protected by a special magnetic field. That's what lets me live a normal life here.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-56",
   "jp": "特殊な磁場？　バリアみたいなもの？",
-  "en": "",
+  "en": "A special magnetic field? Like some kind of barrier?",
   "box": "message"
  },
  {
   "id": "ev0197-57",
   "jp": "ええ、そう取ってもらって間違いではないわ。",
-  "en": "",
+  "en": "Yes, you wouldn't be wrong to think of it that way.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-59",
   "jp": "研究棟の地下７００メートルには、\\n『レーベニウム』という新元素が眠っているの。",
-  "en": "",
+  "en": "700 meters below the Research Building lies a new element called 'Lebenium.'",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-61",
   "jp": "‥‥というより、『レーベニウム』のある土地の上に\\n研究棟を造り、その周囲に学園を建てたんだけどね。",
-  "en": "",
+  "en": "...Or rather, they built the Research Building on top of the land where the 'Lebenium' was, and the academy around it.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-63",
   "jp": "どんな元素なの、それって？",
-  "en": "",
+  "en": "What kind of element is it?",
   "box": "message"
  },
  {
   "id": "ev0197-64",
   "jp": "その周期から鑑みて、本来自然界には存在しないと\\nされていたウンウンヘキシウムという元素と同一‥‥",
-  "en": "",
+  "en": "Judging from its period, it's thought to be identical to ununhexium, an element said not to exist in nature...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-66",
   "jp": "もしくはそれに近いものと考えられてる。",
-  "en": "",
+  "en": "Or else something very close to it.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-68",
   "jp": "それって、変じゃない？　歴史的発見のハズなのに、\\nそんなニュース、見たことないんだけど‥‥。",
-  "en": "",
+  "en": "Isn't that weird? It should be a historic discovery, but I've never seen anything about it in the news...",
   "box": "message"
  },
  {
   "id": "ev0197-69",
   "jp": "国家機密だからよ。\\n無論、学会にも発表してないわ。",
-  "en": "",
+  "en": "Because it's a state secret. Needless to say, it hasn't been announced to the scientific community, either.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-71",
   "jp": "『レーベニウム』は強力な兵器になり得るの。\\n学園のセキュリティが異常なまでなのも、そのせい。",
-  "en": "",
+  "en": "'Lebenium' could be made into a powerful weapon. That's also why the academy's security is so abnormally tight.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-73",
   "jp": "もっとも、まだ未知な部分が多くて、\\nなにに使えるのかさえ、あまりわかっていないのよ。",
-  "en": "",
+  "en": "That said, so much about it is still unknown that they hardly even understand what it can be used for.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-75",
   "jp": "でも、君の身体は、それに守られてるんだよね？\\nだったら、医療とかに使えるんじゃない？",
-  "en": "",
+  "en": "But it's protecting your body, right? Then couldn't it be used for medicine or something?",
   "box": "message"
  },
  {
   "id": "ev0197-76",
   "jp": "そう考えるのが妥当な線よね。\\nだから、私がここに買われて来たんだけど‥‥。",
-  "en": "",
+  "en": "That would be the reasonable conclusion. And that's why I was bought and brought here...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-78",
   "jp": "なっ‥‥！？　買われて‥‥？",
-  "en": "",
+  "en": "What...!? Bought...?",
   "box": "message"
  },
  {
   "id": "ev0197-79",
   "jp": "両親は裕福でなかったみたいでね、無菌室の中でしか\\n生きられない私を養い切れなかったのよ‥‥。",
-  "en": "",
+  "en": "It seems my parents weren't well off. They couldn't afford to keep a child who could only live in a sterile room...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-81",
   "jp": "それで、医師の紹介で『レーベニウム』の研究用の\\n素体を求めていた学園側と交渉、商談成立ってわけ。",
-  "en": "",
+  "en": "A doctor put them in touch with the academy, which wanted a test subject for 'Lebenium' research. And so a deal was struck.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-83",
   "jp": "そのあと、本当の親とは‥‥？",
-  "en": "",
+  "en": "And after that, did you ever see your real parents...?",
   "box": "message"
  },
  {
   "id": "ev0197-84",
   "jp": "会えるわけないじゃない、そういう契約なんだから。\\nこの天珀翠子って名前も学園側が用意したモノだし。",
-  "en": "",
+  "en": "Of course I can't see them. That was the contract. Even the name Suiko Ameku is something the academy provided.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-86",
   "jp": "でもね、研究棟の人たちには良くしてもらってるよ。\\n感謝してる‥‥これは嘘偽りのない気持ち。",
-  "en": "",
+  "en": "But you know, the people in the Research Building are good to me. I'm grateful to them... and I honestly mean that.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-88",
   "jp": "まあ、人体実験（モルモット）はキツいけど‥‥\\nそれは、お互いの仕事だからね‥‥。",
-  "en": "",
+  "en": "Being a guinea pig for human experiments is hard, I admit... but we all have our jobs to do...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-91",
   "jp": "結論。\\n私こと天珀翠子は人間ではありませんでした。以上！",
-  "en": "",
+  "en": "In conclusion: I, Suiko Ameku, turned out not to be a human being. That is all!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-93",
   "jp": "‥‥そんなことで、\\n僕が天珀さんとの距離を置くと思ったわけ？",
-  "en": "",
+  "en": "...Did you really think I'd distance myself from you over something like that, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0197-96",
   "jp": "天珀さんはどうしたいんだよ？　今の結論には、\\n君の意志がちっとも入ってないじゃないか！",
-  "en": "",
+  "en": "What do you want to do, Ameku-san? There wasn't one bit of what you want in that conclusion!",
   "box": "message"
  },
  {
   "id": "ev0197-99",
   "jp": "私と一緒にいたってロクな目に遭わないってこと、\\nなんでわからないの？　あったま悪いんじゃない！？",
-  "en": "",
+  "en": "Nothing good will ever come of being with me. Why can't you understand that? Are you stupid or something!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-101",
   "jp": "そんなこと、どうして言い切れるんだよ？",
-  "en": "",
+  "en": "How can you be so sure of that?",
   "box": "message"
  },
  {
   "id": "ev0197-102",
   "jp": "僕は、これからも今まで通り、ヴァイスしたり、\\nケンカしたり、やってくつもりだよ。",
-  "en": "",
+  "en": "I'm planning to carry on just like we always have, playing Weiss Schwarz, fighting and all the rest.",
   "box": "message"
  },
  {
   "id": "ev0197-103",
   "jp": "でもね‥‥天珀さんが僕から離れたいって言うんなら\\n話は変わるよ。",
-  "en": "",
+  "en": "But you know... if you're telling me you want to get away from me, Ameku-san, then that's a different story.",
   "box": "message"
  },
  {
   "id": "ev0197-104",
   "jp": "君は頭がいい。聡明だよ。でもズルいよ。\\nとっくに出ている自分の中の答えを言わないなんて。",
-  "en": "",
+  "en": "You're smart. You're brilliant. But you're not being fair. You've known your own answer all along, and you won't say it.",
   "box": "message"
  },
  {
   "id": "ev0197-105",
   "jp": "‥‥わ、私だって‥‥ずっと‥‥ずっとずっと\\n今まで通りやっていきたいわよ！",
-  "en": "",
+  "en": "...I-I want that, too... I want us to go on... forever and ever... just like we always have!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-107",
   "jp": "ケンカしたり、笑ったり、ののしり合ったり、\\nヴァイスしたり、口論したり、舌戦したり！",
-  "en": "",
+  "en": "Fighting, laughing, calling each other names, playing Weiss Schwarz, arguing, trading barbs!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-109",
   "jp": "だけど‥‥だけど‥‥！",
-  "en": "",
+  "en": "But... But...!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-111",
   "jp": "大丈夫。天珀さんは正真正銘、普通の子だよ。",
-  "en": "",
+  "en": "It's okay. You're a normal girl, Ameku-san. One hundred percent genuine.",
   "box": "message"
  },
  {
   "id": "ev0197-112",
   "jp": "‥‥私が‥‥普通の子？\\nま、また根拠のないことを‥‥。",
-  "en": "",
+  "en": "...I'm... a normal girl? Th-There you go again, with no evidence whatsoever...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-114",
   "jp": "ははっ、根拠ならあるじゃん。\\n哀しいって思うから出てるんだろ、涙。",
-  "en": "",
+  "en": "Haha, I've got evidence right here. You're crying because you feel sad, aren't you?",
   "box": "message"
  },
  {
   "id": "ev0197-115",
   "jp": "‥‥な‥‥泣いてなんかいないわよ！　ずずっ‥‥。",
-  "en": "",
+  "en": "...I... I am not crying! Sniffle...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-117",
   "jp": "強がりもそこまでくれば世界遺産級だよ。\\n‥‥ほら、ハンカチ。",
-  "en": "",
+  "en": "When you can act that tough, it ought to be a World Heritage Site. ...Here, take my handkerchief.",
   "box": "message"
  },
  {
   "id": "ev0197-118",
   "jp": "だ、だから‥‥泣いてないってば。\\n‥‥だって‥‥哀しくなんてないもの‥‥。",
-  "en": "",
+  "en": "I-I told you... I'm not crying. ...Because... I'm not sad at all...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0197-121",
   "jp": "（天珀さんが泣きやんだ頃には\\n　辺りは星が輝いていた。）",
-  "en": "",
+  "en": "(By the time Ameku-san stopped crying, the stars were shining all around us.)",
   "box": "message"
  },
  {
   "id": "ev0197-122",
   "jp": "（‥‥天珀さんの涙‥‥初めて見たな。）",
-  "en": "",
+  "en": "(...That's the first time I've ever seen Ameku-san cry.)",
   "box": "message"
  },
  {
   "id": "ev0197-123",
   "jp": "（‥‥自分で言っておいてなんだけど、\\n　普通の子っぽいところもあったんだな‥‥。）",
-  "en": "",
+  "en": "(...I know I'm the one who said it, but she really does have a normal girl side to her...)",
   "box": "message"
  },
  {
   "id": "ev0197-124",
   "jp": "（‥‥だけどさ。今まで通りにやっていきたい事、\\n　ほとんどケンカばっかりって‥‥。）",
-  "en": "",
+  "en": "(...Still, all those things she wants to go on doing like always... Almost every one of them was fighting...)",
   "box": "message"
  },
  {
   "id": "ev0197-125",
   "jp": "（まあ、そこがいかにも天珀さんらしいっちゃ\\n　らしいところなんだけどさ‥‥ははは。）",
-  "en": "",
+  "en": "(Well, I guess you could say that's exactly what makes her Ameku-san... Ahaha.)",
   "box": "message"
  }
 ]

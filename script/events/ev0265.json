@@ -2,208 +2,208 @@
  {
   "id": "ev0265-135",
   "jp": "面白い。実に面白いではないか。",
-  "en": "",
+  "en": "Interesting. How very interesting.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0265-140",
   "jp": "戦うのだ、{given}よ。\\nわたしがそなたの補佐をしてやろう。",
-  "en": "",
+  "en": "Fight, {given}. I shall serve as your support.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0265-142",
   "jp": "ほらほら、女の子からのお誘いに応えないなんて、\\n男としてどーなの？",
-  "en": "",
+  "en": "Come on, come ooon. A girl's inviting you, and you won't even answer? What kind of man does thaaat?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0265-144",
   "jp": "夜月さん、母親が果たせなかったクイーンの夢を\\n叶えられるチャンスなのよォ？",
-  "en": "",
+  "en": "Yozuki-san, this is your chance to fulfill the dream your mother never could and become Queen, you knooow?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0265-147",
   "jp": "あの人の夢だと？　フッ、くだらぬな。\\nわたしは純粋にチカラが欲しいだけだ。",
-  "en": "",
+  "en": "That person's dream, you say? Hmph, how trivial. I simply want power, pure and simple.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0265-149",
   "jp": "純粋に‥‥？",
-  "en": "",
+  "en": "Pure and simple...?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0265-151",
   "jp": "地球を戦禍にだと？\\nフフフ、小さいな。ミジンコにも劣る小ささだ。",
-  "en": "",
+  "en": "Plunge the Earth into the ravages of war? Heh heh heh, how small. Smaller even than a water flea.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0265-153",
   "jp": "わたしなら全宇宙‥‥\\nいや、時間さえも支配してみせる！",
-  "en": "",
+  "en": "If it were me, I would rule the entire universe... No, I would rule even time itself!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0265-155",
   "jp": "ヘルト・ゼーレンのチカラが手に入るなら、\\n地球の消滅さえ安い対価だ！",
-  "en": "",
+  "en": "If the power of Held Seelen can be mine, then even the annihilation of the Earth is a cheap price to pay!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0265-157",
   "jp": "いや、あの‥‥夜月さん？\\n地球を消滅させたらダメだと思うんだけど‥‥？",
-  "en": "",
+  "en": "Um, hold on... Yozuki-san? I don't think you're supposed to annihilate the Earth, hon...?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0265-159",
   "jp": "きゃはははは！",
-  "en": "",
+  "en": "Kyahahahaha!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0265-161",
   "jp": "‥‥な、なんか、この子、ヤバいかも。",
-  "en": "",
+  "en": "...Th-This girl might actually be bad news.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0265-163",
   "jp": "‥‥ってことで、その子のことはよろしくねェ。\\nじゃっ！",
-  "en": "",
+  "en": "...Sooo, I'll leave that girl to you, 'kaaay? Bye now!",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0265-165",
   "jp": "えっ、ちょっ‥‥！？\\n（僕の意思を無視しすぎだよ、みんな‥‥。）",
-  "en": "",
+  "en": "Huh? Wai--!? (Everybody's ignoring what I want way too much here...)",
   "box": "message"
  },
  {
   "id": "ev0265-166",
   "jp": "さあ、共に戦おうぞ、{given}。",
-  "en": "",
+  "en": "Come, let us fight side by side, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0265-168",
   "jp": "どうしたのだ？\\nこのわたしが手を組もうと言っておるのだぞ？",
-  "en": "",
+  "en": "What is the matter? I, of all people, am offering to join hands with you, you know?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0265-170",
   "jp": "‥‥悪いけど、アリア‥‥君とは組めない。",
-  "en": "",
+  "en": "...Sorry, Aria... I can't team up with you.",
   "box": "message"
  },
  {
   "id": "ev0265-171",
   "jp": "なぜだ！？\\nクイーン候補生としてのわたしに何が不満なのだ！？",
-  "en": "",
+  "en": "Why not!? What fault do you find in me as a Queen candidate!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0265-173",
   "jp": "確かに君は優秀かもしれない‥‥。",
-  "en": "",
+  "en": "You may well be brilliant...",
   "box": "message"
  },
  {
   "id": "ev0265-174",
   "jp": "でも、地球を戦禍に巻き込むことに\\nなんの抵抗も感じない君とは組みたくないんだ！",
-  "en": "",
+  "en": "But I don't want to team up with someone who feels nothing about dragging the Earth into the ravages of war!",
   "box": "message"
  },
  {
   "id": "ev0265-175",
   "jp": "{kishi}との戦い‥‥君以外のパートナーを探す。\\n‥‥見つからない時は、ひとりで戦う！",
-  "en": "",
+  "en": "For the fight with {kishi}... I'll find a partner other than you. ...And if I can't find one, I'll fight alone!",
   "box": "message"
  },
  {
   "id": "ev0265-176",
   "jp": "ふざけるな！\\n制御する者がおらねば、容れ物になるだけだぞ！？",
-  "en": "",
+  "en": "Do not be absurd! With no one to control you, you will be nothing but a container!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0265-178",
   "jp": "‥‥そうなったら‥‥\\nそれまでの器だったってことだ！",
-  "en": "",
+  "en": "...If it comes to that... then that's just the kind of vessel I was cut out to be!",
   "box": "message"
  },
  {
   "id": "ev0265-179",
   "jp": "うわっ、自分の使命を放棄したぞ、あいつ！？",
-  "en": "",
+  "en": "Whoa, he just threw away his own mission!?",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0265-181",
   "jp": "でも、夜月さんの手にチカラが渡ったら、\\n大変なことになるし‥‥！",
-  "en": "",
+  "en": "But if that power fell into Yozuki-san's hands, it'd be a catastrophe...!",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0265-182",
   "jp": "だからって、岸の奴を応援するわけにも‥‥！",
-  "en": "",
+  "en": "Even so, it's not like we can root for Kishi...!",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0265-184",
   "jp": "もうダメだぁーっ！！",
-  "en": "",
+  "en": "We're all doooomed!!",
   "box": "message",
   "speaker": "全校生徒"
  },
  {
   "id": "ev0265-185",
   "jp": "（結局、大混乱のまま、\\n　卒業式は自然解散的に閉幕した。）",
-  "en": "",
+  "en": "(In the end, the graduation ceremony just sort of broke up on its own, still in total chaos.)",
   "box": "message"
  },
  {
   "id": "ev0265-186",
   "jp": "（決まってることはただひとつ、地球を救うため、\\n　僕が{kishi}と戦うこと‥‥それだけだ。）",
-  "en": "",
+  "en": "(Only one thing is certain. To save the Earth, I'm going to fight {kishi}... That's all there is to it.)",
   "box": "message"
  },
  {
   "id": "ev0265-187",
   "jp": "（しかし、アリアがあんな野望を‥‥。）",
-  "en": "",
+  "en": "(But to think that Aria had an ambition like that...)",
   "box": "message"
  },
  {
   "id": "ev0265-189",
   "jp": "（とにかく、今はパートナーを見つけないと‥‥。）",
-  "en": "",
+  "en": "(Anyway, right now I've got to find a partner...)",
   "box": "message"
  }
 ]

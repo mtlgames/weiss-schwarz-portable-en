@@ -2,26 +2,26 @@
  {
   "id": "ev0266-20",
   "jp": "（もうすぐ新年か‥‥。\\n　なんか、今年はいろいろあり過ぎたよな‥‥。）",
-  "en": "",
+  "en": "(It's almost the new year... Man, way too much happened this year...)",
   "box": "message"
  },
  {
   "id": "ev0266-23",
   "jp": "（それにしても、ウチの親も薄情だよな。\\n　息子抜きで家族旅行と洒落込むとは‥‥。）",
-  "en": "",
+  "en": "(Still, my parents are pretty heartless, too. Treating themselves to a family trip without their own son...)",
   "box": "message"
  },
  {
   "id": "ev0266-28",
   "jp": "さあ、新年へのカウントダウンです！",
-  "en": "",
+  "en": "And now, the countdown to the new year!",
   "box": "message",
   "speaker": "テレビの中の人"
  },
  {
   "id": "ev0266-29",
   "jp": "（いよいよ、今年ともお別れか‥‥。\\n　さらば、今年。また会う日まで。）",
-  "en": "",
+  "en": "(So it's finally time to say goodbye to this year... Farewell, this year. Until we meet again.)",
   "box": "message"
  },
  {
@@ -35,534 +35,534 @@
  {
   "id": "ev0266-32",
   "jp": "新年あけましておめでとうだ、{given}！",
-  "en": "",
+  "en": "A happy new year to you, {given}!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-34",
   "jp": "どわあーーっ！？　ア、アリア！？",
-  "en": "",
+  "en": "Gwaaah!? A-Aria!?",
   "box": "message"
  },
  {
   "id": "ev0266-35",
   "jp": "（そうか‥‥ワームホール、\\n　繋がったまんまだったんだっけ‥‥。）",
-  "en": "",
+  "en": "(Oh, right... The wormhole. It's been connected this whole time...)",
   "box": "message"
  },
  {
   "id": "ev0266-36",
   "jp": "（って‥‥あれ？）",
-  "en": "",
+  "en": "(Wait... Huh?)",
   "box": "message"
  },
  {
   "id": "ev0266-37",
   "jp": "ワームホールは君の部屋と繋がってたんじゃ‥‥？\\n実家に帰ったんだろ、君は？",
-  "en": "",
+  "en": "Wasn't the wormhole connected to your room...? You went back to your family's home, right?",
   "box": "message"
  },
  {
   "id": "ev0266-38",
   "jp": "うむ。だから今度は、\\n実家にあるわたしの部屋とも繋げてみた。",
-  "en": "",
+  "en": "Mm. That is why, this time, I connected it to my room at my family's home as well.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-40",
   "jp": "あ、そーなんだ‥‥。",
-  "en": "",
+  "en": "Oh, you did, huh...",
   "box": "message"
  },
  {
   "id": "ev0266-41",
   "jp": "どわあーーっ！？\\nア、アリア、いったいどっから‥‥！？",
-  "en": "",
+  "en": "Gwaaah!? A-Aria, where on earth did you come from...!?",
   "box": "message"
  },
  {
   "id": "ev0266-42",
   "jp": "ワームホールだ。\\nこの部屋と実家にあるわたしの部屋を繋げてみた。",
-  "en": "",
+  "en": "A wormhole. I have connected this room with my room at my family's home.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-44",
   "jp": "ワームホール？",
-  "en": "",
+  "en": "A wormhole?",
   "box": "message"
  },
  {
   "id": "ev0266-45",
   "jp": "その講義を始めるとなると、\\n元日は終わってしまうが‥‥聞くか？",
-  "en": "",
+  "en": "If I begin that lecture, New Year's Day will be over by the end of it... Will you hear it?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-47",
   "jp": "いえ、ひと言でお願いします。",
-  "en": "",
+  "en": "No thanks. One sentence, please.",
   "box": "message"
  },
  {
   "id": "ev0266-48",
   "jp": "２つの地点を別次元の空間を利用して結ぶ\\nトンネルのようなモノだ。",
-  "en": "",
+  "en": "It is something like a tunnel that joins two points by way of a space in another dimension.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-50",
   "jp": "なるほど‥‥。\\n（原理はわからんが、すごいモノには間違いない。）",
-  "en": "",
+  "en": "I see... (I don't get how it works, but it's definitely something amazing.)",
   "box": "message"
  },
  {
   "id": "ev0266-51",
   "jp": "ああ、そうそう、僕の挨拶はまだだったね。\\n‥‥明けましておめでとう、今年もよろしくね。",
-  "en": "",
+  "en": "Oh, that's right, I haven't said my greeting yet. ...Happy New Year. I'm looking forward to another year with you.",
   "box": "message"
  },
  {
   "id": "ev0266-52",
   "jp": "こちらこそ、よろしくだ。\\nそして、お年玉だ。",
-  "en": "",
+  "en": "And I with you. Now then, here is your New Year's money.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-54",
   "jp": "いやいやいや、下級生からもらうモンじゃないし！",
-  "en": "",
+  "en": "No, no, no, that's not something I can take from an underclassman!",
   "box": "message"
  },
  {
   "id": "ev0266-55",
   "jp": "そうなのか？　わたしの株式を運営させておる\\nスタッフには毎年配っておるのだが‥‥。",
-  "en": "",
+  "en": "Is that so? I hand it out every year to the staff who manage my stocks, though...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-57",
   "jp": "あ‥‥えーと、それとは立場が違うから。",
-  "en": "",
+  "en": "Ah... Um, that's a different kind of relationship.",
   "box": "message"
  },
  {
   "id": "ev0266-58",
   "jp": "そう‥‥なのか？",
-  "en": "",
+  "en": "Is... that so?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-60",
   "jp": "そういうモノなんだよ。",
-  "en": "",
+  "en": "That's just how it works.",
   "box": "message"
  },
  {
   "id": "ev0266-61",
   "jp": "ふう‥‥難しいものだのう‥‥。",
-  "en": "",
+  "en": "Phew... What a difficult business it is...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-63",
   "jp": "（あなた程の超天才が、なぜそれを理解できないのか\\n　一般人の僕には理解できないのですが‥‥。）",
-  "en": "",
+  "en": "(How a super-genius like you can't understand that is something an ordinary guy like me can't understand...)",
   "box": "message"
  },
  {
   "id": "ev0266-64",
   "jp": "それはさておき、今日はそなたに朗報があるのだ。",
-  "en": "",
+  "en": "Be that as it may, I have good news for you today.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-66",
   "jp": "朗報？",
-  "en": "",
+  "en": "Good news?",
   "box": "message"
  },
  {
   "id": "ev0266-67",
   "jp": "ここより北東に神社があるのだが、\\nこの辺りでは最強のパワースポットなのだ！",
-  "en": "",
+  "en": "There is a shrine to the northeast of here, and it is the mightiest power spot in the area!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-69",
   "jp": "それって、龍峯神社のこと？",
-  "en": "",
+  "en": "You mean Tatsumine Shrine?",
   "box": "message"
  },
  {
   "id": "ev0266-70",
   "jp": "おお、知っておったか！\\nさすが、わたしの運命の人だ。耳聡いのう。",
-  "en": "",
+  "en": "Ohh, so you knew of it! That is my destined one for you. You have sharp ears.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-72",
   "jp": "そりゃあ、僕はここの生まれだから‥‥。",
-  "en": "",
+  "en": "Well, yeah, I was born here...",
   "box": "message"
  },
  {
   "id": "ev0266-73",
   "jp": "そうであったか。それは初耳だ。",
-  "en": "",
+  "en": "Is that so? This is the first I have heard of it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-75",
   "jp": "そうだっけ？\\n小学校入る前まではこの町に住んでたんだよ。",
-  "en": "",
+  "en": "Is it? I lived in this town until just before I started elementary school.",
   "box": "message"
  },
  {
   "id": "ev0266-76",
   "jp": "でも、龍峯神社がパワースポットだったなんて、\\n知らなかったけどね。",
-  "en": "",
+  "en": "But I had no idea Tatsumine Shrine was a power spot.",
   "box": "message"
  },
  {
   "id": "ev0266-77",
   "jp": "実は、わたしも去年の秋口に知ったばかりなのだ。\\n教師の西田に連れて行ってもらってな♪",
-  "en": "",
+  "en": "In truth, I only learned of it early last fall myself. Nishida, the teacher, took me there♪",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-79",
   "jp": "あそこは実に興味深い。古井戸の結界は強力だったし\\n立ち入り禁止の場所からは強い霊気も感じた。",
-  "en": "",
+  "en": "It is a most fascinating place. The barrier on the old well was powerful, and I sensed strong spirits in the off-limits area.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-81",
   "jp": "強力だったって‥‥\\nまさか封印、解いちゃったわけじゃないよな？",
-  "en": "",
+  "en": "'Was' powerful...? Don't tell me you went and broke the seal?",
   "box": "message"
  },
  {
   "id": "ev0266-82",
   "jp": "そんなことはせぬ！\\n‥‥まあ、解きたかったのは確かだが‥‥。",
-  "en": "",
+  "en": "I would do no such thing! ...Well, it is true that I wanted to...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-84",
   "jp": "そんな、パズルみたいに‥‥。",
-  "en": "",
+  "en": "It's not a puzzle, you know...",
   "box": "message"
  },
  {
   "id": "ev0266-85",
   "jp": "で、結局、西田先生は、なんのためアリアを？",
-  "en": "",
+  "en": "So, in the end, what did Nishida-sensei want with you there, Aria?",
   "box": "message"
  },
  {
   "id": "ev0266-86",
   "jp": "どこかに魔物を封じておる場所はないかと\\n聞きおってな。それで古井戸の話につながるわけだ。",
-  "en": "",
+  "en": "She asked me if there was any place where evil spirits are sealed away. And that is where the old well comes in.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-88",
   "jp": "あの古井戸からは、１０８の邪気を感じた。\\nそのことを西田に伝えたら、大層喜んでおったぞ。",
-  "en": "",
+  "en": "From that old well, I sensed 108 malicious presences. When I told Nishida of it, she was greatly pleased.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-90",
   "jp": "へえー。\\n（あの先生の趣味は今ひとつわからんな‥‥。）",
-  "en": "",
+  "en": "Huh. (I really don't get what that teacher is into...)",
   "box": "message"
  },
  {
   "id": "ev0266-91",
   "jp": "‥‥さて、ここからが本題なのだが、この神社で\\n初詣と初日の出を見るツアーを計画したい。",
-  "en": "",
+  "en": "...Now, here is the main topic. I wish to plan a tour to this shrine, for our first visit and the first sunrise of the year.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-93",
   "jp": "おっ、いいね！　行こう行こう。",
-  "en": "",
+  "en": "Ooh, sounds good! Let's go, let's go.",
   "box": "message"
  },
  {
   "id": "ev0266-94",
   "jp": "きゃははっ、{given}なら絶対に、\\nふたつ返事してくれると思っておった{i:ea4f}",
-  "en": "",
+  "en": "Kyahaha! I just knew that you would say yes on the spot, {given}{i:ea4f}",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-96",
   "jp": "でも、出掛けるにはまだ早いし、\\n朝の４時にグラウンドに集合ってことでいい？",
-  "en": "",
+  "en": "But it's still too early to head out, so how about we meet on the sports field at 4 in the morning?",
   "box": "message"
  },
  {
   "id": "ev0266-97",
   "jp": "この部屋にいてはいけないのか？",
-  "en": "",
+  "en": "May I not stay in this room?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-99",
   "jp": "これでも健全な男子なんだよ？　ムラムラってきて、\\nおかしなことになったら初日の出どころじゃないよ？",
-  "en": "",
+  "en": "I'm a guy, you know? If people got the wrong idea and it turned into a huge fuss, we could forget all about the sunrise.",
   "box": "message"
  },
  {
   "id": "ev0266-100",
   "jp": "運命の人ゆえ、おかしなことは構わぬが、\\n初日の出が見られぬのは大変だな‥‥。",
-  "en": "",
+  "en": "You are my destined one, so I do not mind a fuss, but it would be a grave matter to miss the first sunrise...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-102",
   "jp": "やむを得ぬ。一旦、引き上げるとしよう。",
-  "en": "",
+  "en": "I have no choice. I shall withdraw for the time being.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-104",
   "jp": "初日の出って、寒いよ‥‥。\\n明日、陽が出てから初詣行くってことじゃダメ？",
-  "en": "",
+  "en": "It's freezing at the first sunrise... Can't we just make our shrine visit tomorrow, once the sun's up?",
   "box": "message"
  },
  {
   "id": "ev0266-105",
   "jp": "やだ！　絶対に初詣に行きたいのだ！",
-  "en": "",
+  "en": "Don't wanna! I want to go on our first shrine visit, no matter what!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-107",
   "jp": "うう‥‥わかったよ。\\n行けばいいんだろう、行けば‥‥。",
-  "en": "",
+  "en": "Ugh... Okay, okay. I just have to go, right? I'll go...",
   "box": "message"
  },
  {
   "id": "ev0266-108",
   "jp": "きゃははっ、やったー{i:ea4f}",
-  "en": "",
+  "en": "Kyahaha! Hooraaay{i:ea4f}",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-113",
   "jp": "初日の出って、朝早いじゃん。眠いよ‥‥。\\n明日、陽が出てから初詣行くってことじゃダメ？",
-  "en": "",
+  "en": "The first sunrise means getting up early. I'm sleepy... Can't we just make our shrine visit tomorrow, once the sun's up?",
   "box": "message"
  },
  {
   "id": "ev0266-115",
   "jp": "ああ、もう、しょうがないなあ‥‥。\\nじゃあ行くから、少し仮眠取らせてよ。",
-  "en": "",
+  "en": "Oh, fine, you win... I'll go, so just let me take a little nap first.",
   "box": "message"
  },
  {
   "id": "ev0266-116",
   "jp": "うむ、わかった！\\nでは、わたしも仮眠を取らせてもらうとしよう。",
-  "en": "",
+  "en": "Mm, understood! Then I, too, shall take a nap.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-118",
   "jp": "‥‥って、ちょっと待て待て！\\nまさか、ここで一緒に寝る気じゃないよね？",
-  "en": "",
+  "en": "...Whoa, wait, wait! You're not planning on napping in here with me, are you?",
   "box": "message"
  },
  {
   "id": "ev0266-119",
   "jp": "その方が効率がよかろう？",
-  "en": "",
+  "en": "Would that not be more efficient?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-122",
   "jp": "朝の４時にグラウンドに集合ってことでいいね？",
-  "en": "",
+  "en": "We'll meet on the sports field at 4 in the morning, okay?",
   "box": "message"
  },
  {
   "id": "ev0266-123",
   "jp": "うむ、了解だ。\\nでは、その時間に会おうぞ。",
-  "en": "",
+  "en": "Mm, agreed. Then let us meet at that hour.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0266-125",
   "jp": "やれやれ‥‥。\\n（じゃあ、少し休むかな‥‥。）",
-  "en": "",
+  "en": "Good grief... (Well, guess I'll get a little rest...)",
   "box": "message"
  },
  {
   "id": "ev0266-126",
   "jp": "ううっ、寒っ‥‥。\\n（まだかな‥‥？　もう約束の時間過ぎてんのに。）",
-  "en": "",
+  "en": "Ugh, it's freezing... (Isn't she here yet...? It's already past the time we said.)",
   "box": "message"
  },
  {
   "id": "ev0266-127",
   "jp": "（とんでもグッズは持っているのに、\\n　携帯持ってないから連絡つかないんだよな‥‥。）",
-  "en": "",
+  "en": "(She's got all those Preposterous Gadgets, but she doesn't have a cell phone, so I can't get in touch with her...)",
   "box": "message"
  },
  {
   "id": "ev0266-128",
   "jp": "（彼女の携帯の番号知らないから、\\n　こっちから連絡つけられないんだよな‥‥。）",
-  "en": "",
+  "en": "(I don't know her cell number, so I've got no way to get in touch with her from my end...)",
   "box": "message"
  },
  {
   "id": "ev0266-129",
   "jp": "（ワームホールを使ってって手もあるけど、\\n　それはちょっと最終手段としてもナシだよな。）",
-  "en": "",
+  "en": "(I could always use the wormhole, but even as a last resort, that's kind of a no-go.)",
   "box": "message"
  },
  {
   "id": "ev0266-130",
   "jp": "（あっ、足音。\\n　ふう～、やっと来たか‥‥。）",
-  "en": "",
+  "en": "(Ah, footsteps. Phewww, she's finally here...)",
   "box": "message"
  },
  {
   "id": "ev0266-132",
   "jp": "あなたが{family}様‥‥ですね？",
-  "en": "",
+  "en": "Would you be... {family}-sama?",
   "box": "message",
   "speaker": "黒服の男性"
  },
  {
   "id": "ev0266-133",
   "jp": "えっ？　ええ、まあ‥‥。",
-  "en": "",
+  "en": "Huh? Uh, yes, I am...",
   "box": "message"
  },
  {
   "id": "ev0266-134",
   "jp": "申し遅れました。私は、アリア様の資産を\\n運用している古橘川と言います。",
-  "en": "",
+  "en": "Forgive me for not introducing myself sooner. My name is Kokitsukawa. I manage Aria-sama's assets.",
   "box": "message",
   "speaker": "黒服の男性"
  },
  {
   "id": "ev0266-136",
   "jp": "今日はアリア様からの伝言を伝えに参りました。",
-  "en": "",
+  "en": "I have come today to deliver a message from Aria-sama.",
   "box": "message",
   "speaker": "古橘川"
  },
  {
   "id": "ev0266-137",
   "jp": "伝言‥‥ですか？",
-  "en": "",
+  "en": "A message...?",
   "box": "message"
  },
  {
   "id": "ev0266-139",
   "jp": "アリア様は風邪を発症されたため、\\n急遽、入院されました。従いましてここへは‥‥。",
-  "en": "",
+  "en": "Aria-sama has come down with a cold and was hospitalized on short notice. Consequently, she will not be coming here...",
   "box": "message",
   "speaker": "古橘川"
  },
  {
   "id": "ev0266-140",
   "jp": "風邪で入院‥‥？\\n（さっきはあんなに元気だったのに‥‥。）",
-  "en": "",
+  "en": "Hospitalized for a cold...? (But she was so full of energy just a little while ago...)",
   "box": "message"
  },
  {
   "id": "ev0266-141",
   "jp": "そうですか‥‥。\\nじゃあ、陽が昇ったらお見舞いに行かないと‥‥。",
-  "en": "",
+  "en": "I see... Then once the sun's up, I should go and visit her...",
   "box": "message"
  },
  {
   "id": "ev0266-142",
   "jp": "それはなりません。\\nアリア様はこの間、誰にもお会いしたくないと‥‥。",
-  "en": "",
+  "en": "I am afraid you cannot. Aria-sama does not wish to see anyone during this time...",
   "box": "message",
   "speaker": "古橘川"
  },
  {
   "id": "ev0266-144",
   "jp": "お正月休み明けには、また元気な姿で会えるかと。\\nどうか、それまでは。",
-  "en": "",
+  "en": "I expect you will see her in good health again after the New Year holidays. Until then, please bear with us.",
   "box": "message",
   "speaker": "古橘川"
  },
  {
   "id": "ev0266-146",
   "jp": "それでは失礼致します。",
-  "en": "",
+  "en": "Now, if you will excuse me.",
   "box": "message",
   "speaker": "古橘川"
  },
  {
   "id": "ev0266-147",
   "jp": "（‥‥入院か。心配だな‥‥アリア。）",
-  "en": "",
+  "en": "(...In the hospital, huh. I'm worried about you... Aria.)",
   "box": "message"
  },
  {
   "id": "ev0266-148",
   "jp": "（龍峯神社でお参りしたら\\n　アリアの回復の助けになるかな？）",
-  "en": "",
+  "en": "(If I say a prayer at Tatsumine Shrine, would that help Aria get better?)",
   "box": "message"
  },
  {
   "id": "ev0266-149",
   "jp": "（パワースポットって話だし‥‥\\n　よし！　今からいってみるか！）",
-  "en": "",
+  "en": "(She did say it's a power spot... All right! I'll head over there right now!)",
   "box": "message"
  },
  {
   "id": "ev0266-279",
   "jp": "いいね！",
-  "en": "",
+  "en": "Sounds good!",
   "box": "choice"
  },
  {
   "id": "ev0266-280",
   "jp": "寒いよ‥‥",
-  "en": "",
+  "en": "It's freezing...",
   "box": "choice"
  },
  {
   "id": "ev0266-281",
   "jp": "眠いよ‥‥",
-  "en": "",
+  "en": "I'm sleepy...",
   "box": "choice"
  }
 ]

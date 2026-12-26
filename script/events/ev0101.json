@@ -2,186 +2,186 @@
  {
   "id": "ev0101-20",
   "jp": "（‥‥ったく、天珀さん、人使い荒いよなあ。\\n　あんな重たいモン、研究棟まで運ばせるなんて。）",
-  "en": "",
+  "en": "(...Sheesh, Ameku-san sure is a slave driver. Making me haul something that heavy all the way to the Research Building.)",
   "box": "message"
  },
  {
   "id": "ev0101-23",
   "jp": "（そりゃあ、僕は部活に入ってないけどさ‥‥。）",
-  "en": "",
+  "en": "(I mean, it's true that I'm not in any club, but still...)",
   "box": "message"
  },
  {
   "id": "ev0101-25",
   "jp": "あなたは成績もトップクラスだし、運動能力も高い。\\nクイーンとして充分なステータスをもってるわ。",
-  "en": "",
+  "en": "Your grades are top-class, and your athletic ability is high. You have more than enough status to be Queen.",
   "box": "message",
   "speaker": "西田の声"
  },
  {
   "id": "ev0101-27",
   "jp": "（あれ？　この声は西田先生？\\n　クイーンって‥‥誰と話してんだろ？）",
-  "en": "",
+  "en": "(Huh? Is that Nishida-sensei's voice? The Queen...? Who's she talking to?)",
   "box": "message"
  },
  {
   "id": "ev0101-28",
   "jp": "でも、素行不良と人望のなさが致命的。\\n今のままじゃ、クイーンには推薦できないわねェ。",
-  "en": "",
+  "en": "But your bad behavior and lack of popularity are fatal. As you are now, I just can't recommend you for Queen, hooon.",
   "box": "message",
   "speaker": "西田の声"
  },
  {
   "id": "ev0101-31",
   "jp": "べつに推薦なんていいっスから。\\nあたし、ンなモンになる気、ありませんから。",
-  "en": "",
+  "en": "I don't need any recommendation. I got no plans to turn into somethin' like that.",
   "box": "message",
   "speaker": "英の声"
  },
  {
   "id": "ev0101-33",
   "jp": "（えっ‥‥襟沢先輩！？）",
-  "en": "",
+  "en": "(What...? Erizawa-senpai!?)",
   "box": "message"
  },
  {
   "id": "ev0101-35",
   "jp": "ここを出れば、音楽活動のバックボーンができる。\\nそれだけのために、今までガマンしてきたんです。",
-  "en": "",
+  "en": "Once I'm outta here, I'll have a backbone for my music. I've put up with it all this time just for that.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0101-38",
   "jp": "あら、そうなの？\\nそれは学園にとっても好都合なお話ねェ。",
-  "en": "",
+  "en": "Oh, is that sooo? Well, that works out nicely for the academy too, hon.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0101-42",
   "jp": "今年は例年になく、有能な人材が多くてねぇ、\\nクイーン候補には不自由しないのよ。",
-  "en": "",
+  "en": "We've got an unusually big crop of talent this year, you see. We're hardly short on Queen candidates, nooo.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0101-46",
   "jp": "オオカミよりヒツジの方が\\nクイーンとして、ふさわしいものねェ。",
-  "en": "",
+  "en": "After all, a sheep makes a much more suitable Queen than a wolf, doesn't iiit?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0101-48",
   "jp": "‥‥なにが言いたい？",
-  "en": "",
+  "en": "...What're you gettin' at?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0101-50",
   "jp": "あら、わからないの？",
-  "en": "",
+  "en": "Oh my, you don't know?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0101-52",
   "jp": "‥‥当たり前だ。",
-  "en": "",
+  "en": "...'Course I don't.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0101-54",
   "jp": "うふふっ、あなたって、とーんだカマトトさんねェ。",
-  "en": "",
+  "en": "Ufufu, you're quite the little Miss Innocent, aren't youuu?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0101-57",
   "jp": "じゃあねェ、カマトトさん。",
-  "en": "",
+  "en": "Bye-byeee, little Miss Innocent.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0101-61",
   "jp": "あの‥‥襟沢先輩‥‥。",
-  "en": "",
+  "en": "Um... Erizawa-senpai...",
   "box": "message"
  },
  {
   "id": "ev0101-62",
   "jp": "{p1}‥‥。聞いてたのか‥‥？",
-  "en": "",
+  "en": "{p1}... Were ya listenin'...?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0101-65",
   "jp": "誰かがクイーンになることは、\\nずっと前から覚悟していたつもりだった‥‥。",
-  "en": "",
+  "en": "I thought I'd made my peace a long time ago with somebody becomin' the Queen...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0101-68",
   "jp": "だから‥‥\\nなるべく他人と接しないようにしてきたんだ‥‥。",
-  "en": "",
+  "en": "That's why... I've tried to stay away from people as much as I could...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0101-70",
   "jp": "知り合いにならなければ‥‥\\nそいつの結末に胸を痛めることもないから‥‥。",
-  "en": "",
+  "en": "If I never get to know 'em... then how they end up can't break my heart...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0101-72",
   "jp": "先輩‥‥？",
-  "en": "",
+  "en": "Senpai...?",
   "box": "message"
  },
  {
   "id": "ev0101-73",
   "jp": "悪い、{p1}‥‥。\\n今は‥‥今はひとりにしてくれ‥‥。",
-  "en": "",
+  "en": "Sorry, {p1}... Right now... Right now, just leave me alone...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0101-75",
   "jp": "あ‥‥はい‥‥。",
-  "en": "",
+  "en": "Ah... Okay...",
   "box": "message"
  },
  {
   "id": "ev0101-76",
   "jp": "（結末に胸を痛めることもないって‥‥\\n　どういう意味なんだろう‥‥？）",
-  "en": "",
+  "en": "(How they end up can't break her heart... What does she mean by that...?)",
   "box": "message"
  },
  {
   "id": "ev0101-77",
   "jp": "（西田先生の、オオカミよりヒツジの方が\\n　ふさわしいって言葉も気になるし‥‥。）",
-  "en": "",
+  "en": "(And I'm curious about what Nishida-sensei said, that a sheep is more suitable than a wolf...)",
   "box": "message"
  },
  {
   "id": "ev0101-78",
   "jp": "（いったい、先輩はなにを知ってるんだろう‥‥？）",
-  "en": "",
+  "en": "(What in the world does senpai know...?)",
   "box": "message"
  },
  {
   "id": "ev0101-80",
   "jp": "英の{given}への興味が下がった",
-  "en": "",
+  "en": "Ei's interest in {given} dropped",
   "box": "message"
  }
 ]

@@ -2,537 +2,537 @@
  {
   "id": "ev0025-19",
   "jp": "（今日は白黒学園高等部の体育祭だ。）",
-  "en": "",
+  "en": "(Today is the Sports Festival of Shirokuro Academy's high school division.)",
   "box": "message"
  },
  {
   "id": "ev0025-22",
   "jp": "（午前の競技が終了した現時点で、我が２年２組は\\n　クラス別順位をぶっちぎりの１位としていた。）",
-  "en": "",
+  "en": "(The morning events are over, and right now our Class 2-2 is in first place in the class rankings by a mile.)",
   "box": "message"
  },
  {
   "id": "ev0025-23",
   "jp": "（まあ、ほとんどが柴さんと{kishi}の活躍だけど、\\n　僕だってそれなりは貢献している‥‥と思う。）",
-  "en": "",
+  "en": "(Okay, that's mostly thanks to Shiba-san and {kishi}, but I've been pulling my weight, too... I think.)",
   "box": "message"
  },
  {
   "id": "ev0025-25",
   "jp": "あ、あのっ‥‥。",
-  "en": "",
+  "en": "U-Um...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0025-28",
   "jp": "ああ、呉尾先輩！\\n‥‥って、なんで制服姿なんです？",
-  "en": "",
+  "en": "Oh, Kureo-senpai! ...Wait, why are you in your uniform?",
   "box": "message"
  },
  {
   "id": "ev0025-30",
   "jp": "ほら‥‥私が出ると、クラスのみんなに迷惑が\\n掛かってしまうでしょう？　だから今日は見学です。",
-  "en": "",
+  "en": "Well, you see... If I took part, I would only cause trouble for everyone in my class. So I am just watching today.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-32",
   "jp": "迷惑って‥‥。みんな、迷信に呑まれすぎだよ！\\nよし、僕が先輩のクラスの人たちに言ってやります！",
-  "en": "",
+  "en": "Trouble...? Everyone's way too caught up in superstition! All right, I'll go give your classmates a piece of my mind!",
   "box": "message"
  },
  {
   "id": "ev0025-33",
   "jp": "ううん！　私のことならいいの！\\nみんなが楽しめれば、私はそれで満足ですから。",
-  "en": "",
+  "en": "No! Please don't worry about me! As long as everyone else has fun, that is enough for me.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-35",
   "jp": "いや、しかし‥‥。",
-  "en": "",
+  "en": "No, but still...",
   "box": "message"
  },
  {
   "id": "ev0025-36",
   "jp": "それより、一緒にお昼を食べませんか？\\n手作りのサンドイッチ、作りすぎてしまって‥‥。",
-  "en": "",
+  "en": "More importantly, would you like to have lunch with me? I'm afraid I made far too many sandwiches...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-38",
   "jp": "そんなに作ったんなら、\\nアリアも呼んだ方がいいですね。",
-  "en": "",
+  "en": "If you made that many, we'd better call Aria over, too.",
   "box": "message"
  },
  {
   "id": "ev0025-39",
   "jp": "それが‥‥アリアちゃん、見つからなくて‥‥。",
-  "en": "",
+  "en": "About that... I couldn't find Aria-chan anywhere...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-41",
   "jp": "（あいつ、どっかでサボってるな‥‥。）",
-  "en": "",
+  "en": "(She's slacking off somewhere, isn't she...?)",
   "box": "message"
  },
  {
   "id": "ev0025-42",
   "jp": "そうなんですか。でも、安心してください。\\n僕なら先輩の作ったモノ、残さず食べますから！",
-  "en": "",
+  "en": "Oh, I see. But don't you worry. If it's something you made, I'll eat every last bite!",
   "box": "message"
  },
  {
   "id": "ev0025-43",
   "jp": "あまり、無茶はしなくていいですよ？",
-  "en": "",
+  "en": "You needn't push yourself too hard, all right?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-45",
   "jp": "いえいえ、ほんとに平気です。\\nだって男子ですから！",
-  "en": "",
+  "en": "No, no, I'll be totally fine. I'm a guy, after all!",
   "box": "message"
  },
  {
   "id": "ev0025-46",
   "jp": "うふふ、頼もしいですね。",
-  "en": "",
+  "en": "Ufufu, how reliable you are.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-48",
   "jp": "ははは！",
-  "en": "",
+  "en": "Hahaha!",
   "box": "message"
  },
  {
   "id": "ev0025-49",
   "jp": "あ、それはそうとして‥‥。\\n先輩も午後の競技から参加してもらえないですか？",
-  "en": "",
+  "en": "Oh, and on another note... Won't you join in for the afternoon events, senpai?",
   "box": "message"
  },
  {
   "id": "ev0025-52",
   "jp": "先輩にとって、学園生活最後の体育祭なんですよ？\\n少しくらい思い出を残さないとダメですよ。",
-  "en": "",
+  "en": "This is the last Sports Festival of your school life, you know? You've got to make at least a few memories.",
   "box": "message"
  },
  {
   "id": "ev0025-53",
   "jp": "でも、やはり‥‥。",
-  "en": "",
+  "en": "But I really shouldn't...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-55",
   "jp": "誰かが迷惑とかじゃなくて、たまには\\nワガママ言わないと、自分を不幸にしちゃいますよ。",
-  "en": "",
+  "en": "Forget about causing trouble for someone. If you're never selfish once in a while, you'll make yourself unhappy.",
   "box": "message"
  },
  {
   "id": "ev0025-56",
   "jp": "もう充分、周囲の人たちに気を遣ったんですから、\\nこれくらい許してくれますって、みんな。",
-  "en": "",
+  "en": "You've been more than considerate enough of the people around you. They'll all let you have this much.",
   "box": "message"
  },
  {
   "id": "ev0025-57",
   "jp": "そうかもしれませんね‥‥。",
-  "en": "",
+  "en": "Perhaps you are right...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-59",
   "jp": "わかりました！\\n勇気を振り絞って、ワガママ言ってみますね！",
-  "en": "",
+  "en": "Very well! I shall summon up my courage and try being selfish!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-61",
   "jp": "その意気ですよ！\\n（勇気が必要って、どんだけいい人なんだよ‥‥。）",
-  "en": "",
+  "en": "That's the spirit! (She needs courage for that? Just how nice a person is she...?)",
   "box": "message"
  },
  {
   "id": "ev0025-62",
   "jp": "でも、いざとなったら決意が揺らぐかもしれません。\\nそうならないためにも、体操着に着替えてきます！",
-  "en": "",
+  "en": "But my resolve might waver when the moment comes. To make sure it doesn't, I shall go and change into my gym clothes!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-64",
   "jp": "えっ、今ですか？",
-  "en": "",
+  "en": "Huh, right now?",
   "box": "message"
  },
  {
   "id": "ev0025-65",
   "jp": "すみませんが、それからお昼とさせてください！",
-  "en": "",
+  "en": "I'm sorry, but please let us have lunch after that!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-67",
   "jp": "は、はあ‥‥。",
-  "en": "",
+  "en": "S-Sure...",
   "box": "message"
  },
  {
   "id": "ev0025-68",
   "jp": "では、失礼します！",
-  "en": "",
+  "en": "Well then, please excuse me!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-70",
   "jp": "（呉尾先輩、やる気を出してくれたのはいいけど、\\n　なんか、お預けをくらったイヌみたいだな‥‥。）",
-  "en": "",
+  "en": "(I'm glad Kureo-senpai's all fired up now, but I feel like a dog that's been told to wait for its dinner...)",
   "box": "message"
  },
  {
   "id": "ev0025-71",
   "jp": "はあ‥‥。\\n（呉尾先輩、遅いな‥‥。）",
-  "en": "",
+  "en": "Haah... (Kureo-senpai's sure taking her time...)",
   "box": "message"
  },
  {
   "id": "ev0025-72",
   "jp": "はあ、はあ‥‥。\\nお待たせして、ごめんなさい。",
-  "en": "",
+  "en": "Haah, haah... I'm sorry to have kept you waiting.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-74",
   "jp": "あ、いえ‥‥。",
-  "en": "",
+  "en": "Ah, no...",
   "box": "message"
  },
  {
   "id": "ev0025-75",
   "jp": "じゃあ、すぐに中庭に行って食べましょうね。",
-  "en": "",
+  "en": "Now, let us go straight to the courtyard and eat.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-77",
   "jp": "えっと‥‥ここじゃダメですか？\\n（もうお昼の休憩時間、ヤバいんだけど‥‥。）",
-  "en": "",
+  "en": "Um... Can't we eat here? (We're seriously running out of lunch break...)",
   "box": "message"
  },
  {
   "id": "ev0025-78",
   "jp": "だって‥‥恥ずかしいですから‥‥。",
-  "en": "",
+  "en": "But... it would be embarrassing...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-81",
   "jp": "どうですか、お味は？\\n塩分、薄すぎませんか？",
-  "en": "",
+  "en": "How do they taste? Did I use too little salt?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-83",
   "jp": "はい、ぜんぜんＯＫですよ！\\nそれに、とっても美味しいし！",
-  "en": "",
+  "en": "No, they're totally fine! And they're really delicious, too!",
   "box": "message"
  },
  {
   "id": "ev0025-84",
   "jp": "うふふ、喜んで頂けて嬉しいですわ。",
-  "en": "",
+  "en": "Ufufu, I am so glad you like them.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-86",
   "jp": "ははは‥‥。\\n（流した汗の分はスポドリで補給しとこう‥‥。）",
-  "en": "",
+  "en": "Hahaha... (I'll make up for all that sweat with a sports drink later...)",
   "box": "message"
  },
  {
   "id": "ev0025-87",
   "jp": "これはこれでアリだとは思いますけど‥‥\\n汗流したあとだけに、ちょっと塩分が恋しいかなと。",
-  "en": "",
+  "en": "I think they work fine the way they are, but... after sweating that much, I kind of miss the salt.",
   "box": "message"
  },
  {
   "id": "ev0025-88",
   "jp": "ごめんなさい‥‥。私、体育祭に出るの、\\n初等部の１年以来だから、感覚を忘れていて‥‥。",
-  "en": "",
+  "en": "I'm sorry... I haven't taken part in a Sports Festival since my first year of elementary school, so I had forgotten...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-90",
   "jp": "あっ、いえいえ、お気遣いなく‥‥。",
-  "en": "",
+  "en": "Oh, no, no, please don't worry about it...",
   "box": "message"
  },
  {
   "id": "ev0025-91",
   "jp": "なんつーか、健康によさそうな味付けですよね。",
-  "en": "",
+  "en": "How do I put it... They taste like they'd be good for my health.",
   "box": "message"
  },
  {
   "id": "ev0025-92",
   "jp": "うふふ、いつもアレクサンドロスたちの健康には\\n気を遣ってますから、自然と薄味になってしまって。",
-  "en": "",
+  "en": "Ufufu, I am always mindful of Alexandros and Ptolemaios's health, so I tend to season things lightly.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-94",
   "jp": "そうなんですか‥‥。\\n（僕は人間なんですけど‥‥。）",
-  "en": "",
+  "en": "Oh, is that so... (I'm a human being, though...)",
   "box": "message"
  },
  {
   "id": "ev0025-95",
   "jp": "アレクサンドロス、プトレマイオス、お味はどう？",
-  "en": "",
+  "en": "Alexandros, Ptolemaios, how does yours taste?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-101",
   "jp": "うふふ、そう、美味しいの。よかったわ。",
-  "en": "",
+  "en": "Ufufu, it's delicious, is it? I'm so glad.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-103",
   "jp": "（アレクサンドロスの方はともかく、\\n　プトレマイオスの方って、ただの生き餌じゃん。）",
-  "en": "",
+  "en": "(Never mind Alexandros, what Ptolemaios is having is just live bugs.)",
   "box": "message"
  },
  {
   "id": "ev0025-104",
   "jp": "（にしたって、作りすぎだろ、この量。\\n　アリアがひとり増えたところで完食はムリ！）",
-  "en": "",
+  "en": "(Even so, she made way too much. Adding one Aria wouldn't get us through all of this!)",
   "box": "message"
  },
  {
   "id": "ev0025-105",
   "jp": "（にしたって、作りすぎだろ、この量。\\n　いくら男子高校生ったって、限界があるって。）",
-  "en": "",
+  "en": "(Even so, she made way too much. I may be a high school guy, but there are limits.)",
   "box": "message"
  },
  {
   "id": "ev0025-106",
   "jp": "さあ、どんどん召し上がれ。",
-  "en": "",
+  "en": "Now, please eat as much as you like.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-108",
   "jp": "は、はい‥‥。\\n（そろそろ限界なんだけど‥‥。）",
-  "en": "",
+  "en": "Th-Thanks... (I'm just about at my limit, though...)",
   "box": "message"
  },
  {
   "id": "ev0025-109",
   "jp": "やはり、男子はすごいですね。\\nそんな見事な食べっぷりを見ると、嬉しくなります。",
-  "en": "",
+  "en": "Boys really are amazing. It makes me so happy to watch you eat with such a splendid appetite.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-111",
   "jp": "えっ？　そ、そうですか？\\n（も、も少し頑張っちゃおっかなあ‥‥。）",
-  "en": "",
+  "en": "Huh? Y-You think so? (M-Maybe I'll push myself just a little further...)",
   "box": "message"
  },
  {
   "id": "ev0025-112",
   "jp": "げふーっ。ご、ごちそうさまでしたあ‥‥。\\n（なんとか午後の部開始前に間に合った‥‥。）",
-  "en": "",
+  "en": "Buuurp. Th-Thanks for the meal... (Somehow I made it before the afternoon events start...)",
   "box": "message"
  },
  {
   "id": "ev0025-113",
   "jp": "お粗末様でした。",
-  "en": "",
+  "en": "I'm glad you enjoyed my humble cooking.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-115",
   "jp": "さて、もうすぐ午後の競技ですね‥‥。\\nお互い、頑張りましょう！",
-  "en": "",
+  "en": "Now then, the afternoon events are about to start... Let us both do our best!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-117",
   "jp": "は、はい‥‥。",
-  "en": "",
+  "en": "R-Right...",
   "box": "message"
  },
  {
   "id": "ev0025-118",
   "jp": "（こうして、エネルギー充填３００％状態で\\n　午後の部を迎えることとなったわけだが‥‥）",
-  "en": "",
+  "en": "(And so I went into the afternoon with my energy charged to 300%, but...)",
   "box": "message"
  },
  {
   "id": "ev0025-119",
   "jp": "（スタートのピストルの不発が連発、借り物競争の\\n　紙が白紙、二人三脚でハチマキが切れる‥‥）",
-  "en": "",
+  "en": "(The starting pistol misfired over and over, the slips in the scavenger race were blank, headbands snapped in the three-legged race...)",
   "box": "message"
  },
  {
   "id": "ev0025-120",
   "jp": "（数々のアクシデントが僕のクラスに降りかかり、\\n　あっという間に午前の貯金は底をつく。）",
-  "en": "",
+  "en": "(One accident after another rained down on my class, and in no time, our lead from the morning was all used up.)",
   "box": "message"
  },
  {
   "id": "ev0025-121",
   "jp": "（‥‥で、結局、優勝どころか、３位入賞までも\\n　逃してしまうという残念な結果で終わった‥‥。）",
-  "en": "",
+  "en": "(...And in the end, forget winning, we even missed out on third place. What a letdown...)",
   "box": "message"
  },
  {
   "id": "ev0025-122",
   "jp": "（その無惨な歴史的転落劇に西田先生の怒りが爆発。\\n　クラス全員にグラウンド２０周の刑が下される。）",
-  "en": "",
+  "en": "(That ghastly, historic fall from grace made Nishida-sensei explode. The whole class was sentenced to 20 laps around the field.)",
   "box": "message"
  },
  {
   "id": "ev0025-124",
   "jp": "ごめんなさい‥‥。\\nやはり、あなたを不幸にしてしまって‥‥。",
-  "en": "",
+  "en": "I'm sorry... I have brought you misfortune after all...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-126",
   "jp": "や、やだなあ‥‥。\\n呉尾先輩のせいじゃないですって。",
-  "en": "",
+  "en": "C-Come on... It's not your fault, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0025-127",
   "jp": "でも‥‥。",
-  "en": "",
+  "en": "But...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-129",
   "jp": "先輩のクラス、なにかアクシデントはありましたか？",
-  "en": "",
+  "en": "Did your class have any accidents?",
   "box": "message"
  },
  {
   "id": "ev0025-130",
   "jp": "あ‥‥。\\n‥‥そういえば、特には‥‥。",
-  "en": "",
+  "en": "Ah... ...Now that you mention it, not particularly...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-132",
   "jp": "でしょっ？　だから、ウチのクラスのことも、\\n呉尾先輩の責任なんかじゃありませんって！",
-  "en": "",
+  "en": "See? So what happened to our class isn't your responsibility either, Kureo-senpai!",
   "box": "message"
  },
  {
   "id": "ev0025-133",
   "jp": "‥‥だといいんですけど‥‥。",
-  "en": "",
+  "en": "...I do hope so...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-135",
   "jp": "そんなことより、体育祭は楽しめましたか？",
-  "en": "",
+  "en": "Never mind that. Did you have fun at the Sports Festival?",
   "box": "message"
  },
  {
   "id": "ev0025-136",
   "jp": "はい。\\n応援だけでしたけど、楽しかったですよ。",
-  "en": "",
+  "en": "Yes. All I did was cheer, but I had fun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-138",
   "jp": "そいつはよかったですね。",
-  "en": "",
+  "en": "I'm really glad to hear that.",
   "box": "message"
  },
  {
   "id": "ev0025-140",
   "jp": "ああ、そろそろアレクサンドロスたちの\\n食事の時間なので、この辺で失礼しますね。",
-  "en": "",
+  "en": "Oh, it is almost mealtime for Alexandros and Ptolemaios, so please excuse us.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0025-142",
   "jp": "はい。じゃあ、また。",
-  "en": "",
+  "en": "Okay. See you later.",
   "box": "message"
  },
  {
   "id": "ev0025-143",
   "jp": "（こうして、\\n　波乱に富んだ体育祭の１日は終わっていった。）",
-  "en": "",
+  "en": "(And so the eventful day of the Sports Festival came to an end.)",
   "box": "message"
  },
  {
   "id": "ev0025-144",
   "jp": "（いろんな不幸はあったけど、最後に見られた\\n　先輩の笑顔で、すべてチャラになった気がする。）",
-  "en": "",
+  "en": "(All sorts of misfortunes happened, but I feel like the smile she gave me at the end made up for everything.)",
   "box": "message"
  },
  {
   "id": "ev0025-146",
   "jp": "日頃の体力向上の努力を認められ、 \\n学園からＣＶＰを授与された。",
-  "en": "",
+  "en": "In recognition of your daily efforts to raise your Stamina, the academy awarded you CVP.",
   "box": "message"
  },
  {
   "id": "ev0025-275",
   "jp": "ぜんぜんＯＫです！",
-  "en": "",
+  "en": "They're totally fine!",
   "box": "choice"
  },
  {
   "id": "ev0025-276",
   "jp": "これはこれで‥‥",
-  "en": "",
+  "en": "They work as they are...",
   "box": "choice"
  },
  {
   "id": "ev0025-277",
   "jp": "健康によさそうです",
-  "en": "",
+  "en": "They taste healthy",
   "box": "choice"
  }
 ]

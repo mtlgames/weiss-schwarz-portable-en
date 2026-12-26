@@ -2,311 +2,311 @@
  {
   "id": "ev0013-19",
   "jp": "（よし、呉尾先輩を誘ってみよう。）",
-  "en": "",
+  "en": "(All right, I'll invite Kureo-senpai.)",
   "box": "message"
  },
  {
   "id": "ev0013-22",
   "jp": "（そうと決まれば、\\n　さっそく探しに行かないとな。）",
-  "en": "",
+  "en": "(Now that that's settled, I'd better go and look for her.)",
   "box": "message"
  },
  {
   "id": "ev0013-23",
   "jp": "おはようございます、呉尾先輩。",
-  "en": "",
+  "en": "Good morning, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0013-25",
   "jp": "おはようございます、{family}君。",
-  "en": "",
+  "en": "Good morning, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0013-27",
   "jp": "でも、プールにいたとは意外ですね。",
-  "en": "",
+  "en": "I didn't expect to find you at the pool, though.",
   "box": "message"
  },
  {
   "id": "ev0013-28",
   "jp": "ここはプトレマイオスが喜ぶものですから、\\nよく来るんですよ。",
-  "en": "",
+  "en": "Ptolemaios is so happy when we are here, so we come quite often.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0013-30",
   "jp": "そうなんですか。\\nまあ、ここは１年通して暖かいですからね。",
-  "en": "",
+  "en": "I see. Well, it is warm in here all year round.",
   "box": "message"
  },
  {
   "id": "ev0013-32",
   "jp": "アッアッ、アッアッ！",
-  "en": "",
+  "en": "Eek, eek! Eek, eek!",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0013-33",
   "jp": "うふふっ、アレクサンドロスもここが好きなのね。\\nええ、わかってますよ。",
-  "en": "",
+  "en": "Ufufu, you like it here too, don't you, Alexandros? Yes, I know you do.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0013-35",
   "jp": "（‥‥今、ほんとにそう言ってるように\\n　聞こえてしまった‥‥。大丈夫か、自分？）",
-  "en": "",
+  "en": "(...Just now, it really sounded to me like he was saying that... Am I going to be all right?)",
   "box": "message"
  },
  {
   "id": "ev0013-36",
   "jp": "ああ、それで、なにか私にご用でしょうか？",
-  "en": "",
+  "en": "Oh, and was there something you wanted from me?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0013-38",
   "jp": "そうそう、今日はいい天気ですし、\\nどこかに出掛けませんか？",
-  "en": "",
+  "en": "Right, right. The weather's nice today, so would you like to go out somewhere?",
   "box": "message"
  },
  {
   "id": "ev0013-39",
   "jp": "えっ？　私たちと‥‥ですか？",
-  "en": "",
+  "en": "Oh? With... us?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0013-41",
   "jp": "はい。\\n（私たち、ね‥‥。）",
-  "en": "",
+  "en": "Yes. (\"Us,\" huh...)",
   "box": "message"
  },
  {
   "id": "ev0013-42",
   "jp": "ああ‥‥あなたは去年のゴールデンウィークに起きた\\nあの事件を知らないのですね‥‥？",
-  "en": "",
+  "en": "Ah... Then you do not know about the incident that happened during Golden Week last year...?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0013-44",
   "jp": "あの事件‥‥？\\nえーと‥‥どんな事件なんですか？",
-  "en": "",
+  "en": "The incident...? Uh... What kind of incident was it?",
   "box": "message"
  },
  {
   "id": "ev0013-45",
   "jp": "‥‥実は、その日、私と出掛けた友人が、\\nこの近くにある公園で遭難してしまったんです。",
-  "en": "",
+  "en": "...The truth is, a friend who went out with me that day became lost and had to be rescued, in a park near here.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0013-47",
   "jp": "‥‥はい？\\nあの‥‥今、公園で遭難って聞こえたんですが‥‥？",
-  "en": "",
+  "en": "...Sorry? Um... It sounded like you just said someone had to be rescued in a park...?",
   "box": "message"
  },
  {
   "id": "ev0013-48",
   "jp": "ええ。城跡公園の温室植物園で遭難を‥‥。",
-  "en": "",
+  "en": "Yes. In the botanical greenhouse at Castle Ruins Park...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0013-50",
   "jp": "‥‥‥‥。\\n（そんな危険な場所じゃないと思うんだけど‥‥。）",
-  "en": "",
+  "en": "... (I don't think it's that dangerous a place...)",
   "box": "message"
  },
  {
   "id": "ev0013-51",
   "jp": "あそこはプトレマイオスが大好きで、\\nよく行ってたんですけど、あれ以来‥‥。",
-  "en": "",
+  "en": "Ptolemaios loves it there, and we used to go quite often, but ever since then...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0013-53",
   "jp": "あ‥‥えーと‥‥すみません、呉尾先輩！\\n急に用事を思い出してしまって‥‥。",
-  "en": "",
+  "en": "Ah... Uh... I'm sorry, Kureo-senpai! I just remembered something I have to do...",
   "box": "message"
  },
  {
   "id": "ev0013-54",
   "jp": "まあ、急用ですか。\\nそれは大変です、早くいった方がいいですよ。",
-  "en": "",
+  "en": "Oh my, something urgent? That is terrible. You had better hurry along.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0013-58",
   "jp": "そんなことを言ってはいけません、プトレマイオス。\\n{family}君は臆病者ではありませんよ。",
-  "en": "",
+  "en": "You mustn't say such things, Ptolemaios. {family}-kun is not a coward.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0013-60",
   "jp": "（‥‥ほんとにプトレマイオスが\\n　そう言ってるんスか、呉尾先輩‥‥？）",
-  "en": "",
+  "en": "(...Is Ptolemaios really saying that, Kureo-senpai...?)",
   "box": "message"
  },
  {
   "id": "ev0013-61",
   "jp": "（適当な言い訳で、あの場を去ったけど‥‥\\n　呉尾先輩、絶対感づいてるよな‥‥。）",
-  "en": "",
+  "en": "(I made up an excuse and got out of there, but... Kureo-senpai definitely saw through it...)",
   "box": "message"
  },
  {
   "id": "ev0013-62",
   "jp": "（チキンな僕でごめんなさい‥‥。）",
-  "en": "",
+  "en": "(I'm sorry for being such a chicken...)",
   "box": "message"
  },
  {
   "id": "ev0013-64",
   "jp": "菜々の{given}への興味が下がった",
-  "en": "",
+  "en": "Nana's interest in {given} dropped",
   "box": "message"
  },
  {
   "id": "ev0013-65",
   "jp": "あ‥‥えーと‥‥すみません、呉尾先輩。\\n少しだけ考えさせてもらっていいですか‥‥？",
-  "en": "",
+  "en": "Ah... Uh... I'm sorry, Kureo-senpai. Could you let me think about it for just a bit...?",
   "box": "message"
  },
  {
   "id": "ev0013-66",
   "jp": "え‥‥？　あ、はい、構いませんよ。",
-  "en": "",
+  "en": "Oh...? Ah, yes, I don't mind at all.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0013-69",
   "jp": "（あの温室植物園って、\\n　このプールより、ずっと小さかったよな？）",
-  "en": "",
+  "en": "(That botanical greenhouse is way smaller than this pool, isn't it?)",
   "box": "message"
  },
  {
   "id": "ev0013-70",
   "jp": "（どうやったら、あんな所で遭難‥‥‥‥？）",
-  "en": "",
+  "en": "(How could anyone get lost in a place like that...?)",
   "box": "message"
  },
  {
   "id": "ev0013-71",
   "jp": "（‥‥って、な、なんだ！？\\n　急に身体のバランスが崩れて‥‥！？）",
-  "en": "",
+  "en": "(...Wh-What the!? I'm suddenly losing my balance...!?)",
   "box": "message"
  },
  {
   "id": "ev0013-72",
   "jp": "ああっ、危ない、{family}君！",
-  "en": "",
+  "en": "Aah, look out, {family}-kun!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0013-74",
   "jp": "とっとっと‥‥おわあぁっ！？",
-  "en": "",
+  "en": "Whoa, whoa, whoa... Uwaaah!?",
   "box": "message"
  },
  {
   "id": "ev0013-75",
   "jp": "（はあ‥‥まさかプールに落ちるなんてな‥‥。）",
-  "en": "",
+  "en": "(Haah... I can't believe I fell in the pool...)",
   "box": "message"
  },
  {
   "id": "ev0013-76",
   "jp": "（しかも、私服はぜんぶまとめて洗濯中ときた。\\n　学校ジャージで出掛けるのもアレだし‥‥。）",
-  "en": "",
+  "en": "(And on top of that, all my regular clothes are in the wash. I'm not about to go out in my school tracksuit, either...)",
   "box": "message"
  },
  {
   "id": "ev0013-77",
   "jp": "（てなわけで、この日は自分の部屋で\\n　ダラダラ過ごすことになった‥‥。）",
-  "en": "",
+  "en": "(And so I ended up lazing around in my room for the rest of the day...)",
   "box": "message"
  },
  {
   "id": "ev0013-78",
   "jp": "（‥‥だっせ。）",
-  "en": "",
+  "en": "(...So lame.)",
   "box": "message"
  },
  {
   "id": "ev0013-79",
   "jp": "じゃあ、そこへ行きましょうよ。",
-  "en": "",
+  "en": "Then let's go there.",
   "box": "message"
  },
  {
   "id": "ev0013-80",
   "jp": "えっ？　でも‥‥。",
-  "en": "",
+  "en": "Oh? But...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0013-82",
   "jp": "僕は、あそこに何回か行ったことがありますけど、\\n１回も遭難したことはないです。だから大丈夫です！",
-  "en": "",
+  "en": "I've been there a few times myself, and I haven't gotten lost once. So we'll be fine!",
   "box": "message"
  },
  {
   "id": "ev0013-83",
   "jp": "そうですか？\\n‥‥では、お言葉に甘えさせて頂きますね。",
-  "en": "",
+  "en": "Are you sure? ...Then I shall gladly take you up on your kind offer.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0013-85",
   "jp": "菜々の信頼度が少し上がった",
-  "en": "",
+  "en": "Nana's Trust rose a little",
   "box": "message"
  },
  {
   "id": "ev0013-86",
   "jp": "菜々の信頼度が上がった",
-  "en": "",
+  "en": "Nana's Trust rose",
   "box": "message"
  },
  {
   "id": "ev0013-87",
   "jp": "菜々の信頼度がすごく上がった",
-  "en": "",
+  "en": "Nana's Trust rose a lot",
   "box": "message"
  },
  {
   "id": "ev0013-175",
   "jp": "出掛けるのはやめよう",
-  "en": "",
+  "en": "Let's not go out",
   "box": "choice"
  },
  {
   "id": "ev0013-176",
   "jp": "少し考えさせて‥‥",
-  "en": "",
+  "en": "Let me think a bit...",
   "box": "choice"
  },
  {
   "id": "ev0013-177",
   "jp": "そこへ行きましょう",
-  "en": "",
+  "en": "Let's go there",
   "box": "choice"
  }
 ]

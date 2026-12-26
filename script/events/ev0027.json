@@ -2,135 +2,135 @@
  {
   "id": "ev0027-19",
   "jp": "やあ涼花。さっきからなに見てんの？",
-  "en": "",
+  "en": "Hey, Suzuka. What have you been looking at all this time?",
   "box": "message"
  },
  {
   "id": "ev0027-23",
   "jp": "シャガの花をね。ほら。",
-  "en": "",
+  "en": "The shaga flowers. See?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0027-25",
   "jp": "色も形もかわいい花だね。",
-  "en": "",
+  "en": "They're cute. The color and the shape, too.",
   "box": "message"
  },
  {
   "id": "ev0027-26",
   "jp": "{given}くんもそう思う？\\nシャガはね、私の一番好きな花なんだ！",
-  "en": "",
+  "en": "You think so too, {given}-kun? You know, shaga are my favorite flowers of all!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0027-28",
   "jp": "へ、へえ、そうなんだ。\\n（身を乗り出して力説するくらい好きなのか。）",
-  "en": "",
+  "en": "O-Oh, is that so? (She loves them enough to lean right in and make a speech about it, huh?)",
   "box": "message"
  },
  {
   "id": "ev0027-29",
   "jp": "熱心に見てるから何かと思えば、なんだ、花か‥‥。",
-  "en": "",
+  "en": "You were staring so hard, I wondered what it was. Oh, it's just flowers...",
   "box": "message"
  },
  {
   "id": "ev0027-30",
   "jp": "なんだとは、ひどいなあ。\\nかわいいと思わない？",
-  "en": "",
+  "en": "\"Just flowers\"? That's mean! Don't you think they're cute?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0027-32",
   "jp": "ん～、まあ、かわいいっちゃあ、かわいいけどね。",
-  "en": "",
+  "en": "Hmm, well, I guess they're cute, if you put it that way.",
   "box": "message"
  },
  {
   "id": "ev0027-33",
   "jp": "でしょう？　私の一番好きな花なんだよ。",
-  "en": "",
+  "en": "Right? They're my favorite flowers of all.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0027-36",
   "jp": "シャガっていうんだ、へえ。‥‥花のことは\\nよく知らないけど、なんとなくアヤメに似てるよね。",
-  "en": "",
+  "en": "So they're called shaga, huh? ...I don't know much about flowers, but they kind of look like irises.",
   "box": "message"
  },
  {
   "id": "ev0027-37",
   "jp": "いいところに気付いたね。\\nシャガはアヤメ科の植物なんだよ！",
-  "en": "",
+  "en": "Good eye! Shaga are part of the iris family!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0027-39",
   "jp": "そうなんだ。詳しいんだね。",
-  "en": "",
+  "en": "Oh, really? You sure know a lot about them.",
   "box": "message"
  },
  {
   "id": "ev0027-40",
   "jp": "そりゃあ、私の一番好きな花だからねえ。",
-  "en": "",
+  "en": "Well, of course. They're my favorite flowers of all.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0027-42",
   "jp": "名残惜しいけど、もう行かないとね‥‥。",
-  "en": "",
+  "en": "I hate to leave them, but I have to get going...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0027-44",
   "jp": "また来ればいいじゃない。\\nそんなにすぐには枯れないだろ？",
-  "en": "",
+  "en": "You can always come back, right? They won't wither away that fast.",
   "box": "message"
  },
  {
   "id": "ev0027-45",
   "jp": "そうだね。\\nよっし、次、来る時はデシカメ持ってこよっと！",
-  "en": "",
+  "en": "You're right. Okay, next time I come, I'm bringing my digital camera!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0027-47",
   "jp": "（一番好きな花か‥‥。プレゼントしたら喜ぶかな？\\n　‥‥あまり花屋で売ってそうもないけど。）",
-  "en": "",
+  "en": "(Her favorite flower, huh... Would she like it if I gave her some? ...I doubt any florist sells them, though.)",
   "box": "message"
  },
  {
   "id": "ev0027-50",
   "jp": "幸運が上がった\\n魅力が少し上がった",
-  "en": "",
+  "en": "Luck rose{br}Charm rose a little",
   "box": "message"
  },
  {
   "id": "ev0027-135",
   "jp": "かわいい花だね",
-  "en": "",
+  "en": "They're cute flowers",
   "box": "choice"
  },
  {
   "id": "ev0027-136",
   "jp": "なんだ、花か‥‥",
-  "en": "",
+  "en": "Oh, it's just flowers...",
   "box": "choice"
  },
  {
   "id": "ev0027-137",
   "jp": "アヤメに似てるよね",
-  "en": "",
+  "en": "They look like irises",
   "box": "choice"
  }
 ]

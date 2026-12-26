@@ -2,226 +2,226 @@
  {
   "id": "ev0259-20",
   "jp": "（ハンカチＯＫ、携帯ＯＫ、髪のセット、\\n　バッチリ‥‥とまではいかないけど許容範囲。）",
-  "en": "",
+  "en": "(Handkerchief, check. Phone, check. Hair... not exactly perfect, but within tolerance.)",
   "box": "message"
  },
  {
   "id": "ev0259-23",
   "jp": "（よし、登校準備完了。\\n　じゃあ、テレビを消して‥‥っと‥‥）",
-  "en": "",
+  "en": "(All right, ready for school. Now to turn off the TV, and...)",
   "box": "message"
  },
  {
   "id": "ev0259-25",
   "jp": "たった今、新しいニュースが入りました。本日未明、\\n遺伝子工学の権威、夜月マリ博士が失踪しました。",
-  "en": "",
+  "en": "This just in. Early this morning, Dr. Mari Yozuki, a leading authority on genetic engineering, disappeared.",
   "box": "message",
   "speaker": "アナウンサー"
  },
  {
   "id": "ev0259-26",
   "jp": "（えっ‥‥。夜月博士って、\\n　もしかして、アリアのお母さんじゃ‥‥。）",
-  "en": "",
+  "en": "(What...? Dr. Yozuki... Could that be Aria's mother...?)",
   "box": "message"
  },
  {
   "id": "ev0259-27",
   "jp": "（えっ‥‥夜月？\\n　アリアと同じ苗字だな‥‥。）",
-  "en": "",
+  "en": "(What...? Yozuki? That's the same last name as Aria's...)",
   "box": "message"
  },
  {
   "id": "ev0259-28",
   "jp": "（気になるし、ちょっとネットで調べてみよう。）",
-  "en": "",
+  "en": "(It's bugging me, so I'll do a quick search online.)",
   "box": "message"
  },
  {
   "id": "ev0259-30",
   "jp": "（へえ、夜月博士って、ここのＯＧなんだ。\\n　血縁関係はさすがに書いてないか‥‥。）",
-  "en": "",
+  "en": "(Huh, so Dr. Yozuki is an alumna of this school. Of course, it doesn't say who she's related to...)",
   "box": "message"
  },
  {
   "id": "ev0259-31",
   "jp": "（おっと、もうこんな時間か。\\n　そろそろ行かなきゃ。）",
-  "en": "",
+  "en": "(Whoa, is it that late already? I'd better get going.)",
   "box": "message"
  },
  {
   "id": "ev0259-32",
   "jp": "（教室に入るや否や、僕の疑問は解決する。）",
-  "en": "",
+  "en": "(The moment I walked into the classroom, my question was answered.)",
   "box": "message"
  },
  {
   "id": "ev0259-33",
   "jp": "（夜月博士がアリアの母親だという話題は、情報通の\\n　女子の会話から、否応なく鼓膜に届いたからだ。）",
-  "en": "",
+  "en": "(Some girls who always know the latest were talking, and whether I liked it or not, I heard that Dr. Yozuki is Aria's mother.)",
   "box": "message"
  },
  {
   "id": "ev0259-34",
   "jp": "（アリア、心配してるだろうな‥‥。）",
-  "en": "",
+  "en": "(Aria must be worried sick...)",
   "box": "message"
  },
  {
   "id": "ev0259-35",
   "jp": "（とうとう今日１日会わなかったな‥‥。）",
-  "en": "",
+  "en": "(In the end, I didn't see her all day...)",
   "box": "message"
  },
  {
   "id": "ev0259-36",
   "jp": "（教室にも図書館にもいなかったし、\\n　もしかして、実家の方へ帰ってるのかな？）",
-  "en": "",
+  "en": "(She wasn't in her classroom or the library. Maybe she went back to her family's place?)",
   "box": "message"
  },
  {
   "id": "ev0259-37",
   "jp": "（でも、念のため、研究棟にも行ってみるか‥‥。）",
-  "en": "",
+  "en": "(But just in case, I'll check the Research Building, too...)",
   "box": "message"
  },
  {
   "id": "ev0259-38",
   "jp": "えっ、アリア‥‥？\\nなんで、こんな所にいるんだよ！？",
-  "en": "",
+  "en": "Huh, Aria...? What are you doing in a place like this!?",
   "box": "message"
  },
  {
   "id": "ev0259-40",
   "jp": "おお、{given}か。今日は１日、世界最大規模の\\n加速器を個人使用する日であったからな。",
-  "en": "",
+  "en": "Oh, it is you, {given}. Today was my day to have the world's largest particle accelerator all to myself, you see.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0259-42",
   "jp": "超巨大な円形地下トンネルを使った\\n２２兆ボルトの実験は実に楽しかったぞ。",
-  "en": "",
+  "en": "A 22-trillion-volt experiment, using a colossal circular underground tunnel. It was truly a delight.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0259-44",
   "jp": "アリア‥‥君、お母さんの事件、知らないのか？",
-  "en": "",
+  "en": "Aria... Don't you know about what happened to your mom?",
   "box": "message"
  },
  {
   "id": "ev0259-45",
   "jp": "失踪事件と騒いでいた件であろう。\\n無論、知っておる。",
-  "en": "",
+  "en": "You mean the disappearance everyone was making such a fuss over. Of course I know.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0259-47",
   "jp": "だったら、なんで、こんな場所で実験なんか\\nしてられるんだよ？　心配じゃないのか？",
-  "en": "",
+  "en": "Then how can you be doing experiments in a place like this? Aren't you worried?",
   "box": "message"
  },
  {
   "id": "ev0259-48",
   "jp": "しておらぬ。",
-  "en": "",
+  "en": "I am not.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0259-50",
   "jp": "なっ‥‥？　なに言ってんだよ、アリア‥‥。",
-  "en": "",
+  "en": "Wha...? What are you saying, Aria...?",
   "box": "message"
  },
  {
   "id": "ev0259-51",
   "jp": "大丈夫だ。あの人なら死んではおらぬ。",
-  "en": "",
+  "en": "There is no need to worry. That person is not dead.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0259-53",
   "jp": "（『あの人』‥‥。）",
-  "en": "",
+  "en": "('That person'...)",
   "box": "message"
  },
  {
   "id": "ev0259-54",
   "jp": "‥‥なんで、そんなことがわかるんだよ？",
-  "en": "",
+  "en": "...How can you possibly know that?",
   "box": "message"
  },
  {
   "id": "ev0259-55",
   "jp": "（水晶玉‥‥？）",
-  "en": "",
+  "en": "(Her crystal ball...?)",
   "box": "message"
  },
  {
   "id": "ev0259-56",
   "jp": "ねえ、アリア‥‥\\n君の水晶玉、中心が黒くなってない？",
-  "en": "",
+  "en": "Hey, Aria... Isn't your crystal ball black in the middle?",
   "box": "message"
  },
  {
   "id": "ev0259-57",
   "jp": "‥‥水晶玉の中に擬似的なブラックホールを\\n造ってみたのだ。",
-  "en": "",
+  "en": "...I tried creating a simulated black hole inside the crystal ball.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0259-59",
   "jp": "擬似的な‥‥ブラックホール？",
-  "en": "",
+  "en": "A simulated... black hole?",
   "box": "message"
  },
  {
   "id": "ev0259-60",
   "jp": "知っておるか、{given}？\\nブラックホールの中では時間が進まぬのだぞ。",
-  "en": "",
+  "en": "Did you know, {given}? Inside a black hole, time does not move forward.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0259-62",
   "jp": "アリア‥‥？",
-  "en": "",
+  "en": "Aria...?",
   "box": "message"
  },
  {
   "id": "ev0259-63",
   "jp": "‥‥さて、わたしはこれより、実験結果のレポートを\\n書かねばならぬ。悪いが先に帰るぞ。",
-  "en": "",
+  "en": "...Well then, I must now write my report on the results of the experiment. Forgive me, but I am going on ahead.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0259-65",
   "jp": "ちょっと待てよ、アリア！",
-  "en": "",
+  "en": "Hold on a second, Aria!",
   "box": "message"
  },
  {
   "id": "ev0259-67",
   "jp": "（事件のつらさを隠すために、\\n　実験に没頭してたのかな‥‥？）",
-  "en": "",
+  "en": "(Was she burying herself in experiments to hide how much it hurt...?)",
   "box": "message"
  },
  {
   "id": "ev0259-68",
   "jp": "（でも、そんな感じには見えなかったな‥‥。）",
-  "en": "",
+  "en": "(But she didn't seem that way at all...)",
   "box": "message"
  },
  {
   "id": "ev0259-69",
   "jp": "（アリア‥‥。君はいったい‥‥？）",
-  "en": "",
+  "en": "(Aria... Just what are you...?)",
   "box": "message"
  }
 ]

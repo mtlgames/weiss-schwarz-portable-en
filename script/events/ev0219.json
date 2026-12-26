@@ -2,428 +2,428 @@
  {
   "id": "ev0219-20",
   "jp": "んっん～～～‥‥。",
-  "en": "",
+  "en": "Mmmnnn...",
   "box": "message"
  },
  {
   "id": "ev0219-23",
   "jp": "（あれっ‥‥もう９時半になるのか！？\\n　しくったぁ～。初日の出、見損ねちまった‥‥。）",
-  "en": "",
+  "en": "(Huh...? It's already 9:30!? Oh, maaan. I missed the first sunrise of the year...)",
   "box": "message"
  },
  {
   "id": "ev0219-24",
   "jp": "（とりあえず、あけおめメールでも打つかな。\\n　携帯携帯っと‥‥。）",
-  "en": "",
+  "en": "(I guess I'll start by sending out some Happy New Year texts. Phone, phone...)",
   "box": "message"
  },
  {
   "id": "ev0219-25",
   "jp": "うおっ！？\\n（‥‥{kishi}から？　なんだろ？）",
-  "en": "",
+  "en": "Whoa!? (...It's from {kishi}? I wonder what he wants.)",
   "box": "message"
  },
  {
   "id": "ev0219-26",
   "jp": "はい、もしもし、{family}です。",
-  "en": "",
+  "en": "Hello, {family} speaking.",
   "box": "message"
  },
  {
   "id": "ev0219-28",
   "jp": "よっ、{p2}、あけましておめっとさん。",
-  "en": "",
+  "en": "Yo, {p2}, Happy New Year, man.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-30",
   "jp": "ああ、あけましておめでとう、{kishi}。",
-  "en": "",
+  "en": "Yeah, Happy New Year, {kishi}.",
   "box": "message"
  },
  {
   "id": "ev0219-31",
   "jp": "今、お前は実家か？",
-  "en": "",
+  "en": "Are you at your folks' place right now?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-33",
   "jp": "いや、それが、家の連中、僕をハブにして\\n旅行に行っちまってさ。‥‥で、今、寮なんだよ。",
-  "en": "",
+  "en": "No, actually, my family ditched me and went off on a trip. ...So I'm in the dorm right now.",
   "box": "message"
  },
  {
   "id": "ev0219-34",
   "jp": "ははは！　そいつは災難だったな。\\n唯一、家に戻れる期間なのによ。",
-  "en": "",
+  "en": "Hahaha! Man, that's rough. And this is the only time we're allowed to go home, too.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-36",
   "jp": "まったくだよ、ホント。\\n‥‥って、悪い。新年早々グチっちまって。",
-  "en": "",
+  "en": "You're telling me. ...Oh, sorry. Here I am griping right at the start of the new year.",
   "box": "message"
  },
  {
   "id": "ev0219-37",
   "jp": "いや、いいって。\\nそれより、初詣行かないか？",
-  "en": "",
+  "en": "Nah, it's fine. More importantly, want to go on the first shrine visit of the year?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-39",
   "jp": "初詣って‥‥お前、実家に帰ってるんだろ？",
-  "en": "",
+  "en": "The first shrine visit...? But you're back at your folks' place, right?",
   "box": "message"
  },
  {
   "id": "ev0219-40",
   "jp": "そうなんだが、たまたま今、学園の近くに住んでる\\n親戚んちに挨拶回りで来てんだよ。",
-  "en": "",
+  "en": "I was, but right now I just happen to be paying a New Year's visit to some relatives who live near the academy.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-42",
   "jp": "まあ、今すぐってワケにはいかないが、\\n１１時にグラウンドで待ち合わせって感じでどうだ？",
-  "en": "",
+  "en": "I can't make it right away, but how about we meet up on the sports field at eleven?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-44",
   "jp": "僕の方は、ぜんぜんそれでＯＫだよ。",
-  "en": "",
+  "en": "That's totally fine by me.",
   "box": "message"
  },
  {
   "id": "ev0219-45",
   "jp": "よし、じゃあ、またな。",
-  "en": "",
+  "en": "All right, see you then.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-48",
   "jp": "（初詣か‥‥。じゃ、あっついシャワーでも浴びて、\\n　身体を叩き起こしますか！）",
-  "en": "",
+  "en": "(The first shrine visit of the year, huh... All right, let's take a hot shower and shock this body awake!)",
   "box": "message"
  },
  {
   "id": "ev0219-49",
   "jp": "お待たせ、{kishi}。",
-  "en": "",
+  "en": "Sorry to keep you waiting, {kishi}.",
   "box": "message"
  },
  {
   "id": "ev0219-50",
   "jp": "おっ、やっと来たか。\\n‥‥さては、２度寝したな？",
-  "en": "",
+  "en": "Oh, finally here, huh? ...I bet you went back to sleep, didn't you?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-52",
   "jp": "そ、そんなこといいだろ、時間通りなんだからさ。",
-  "en": "",
+  "en": "Wh-What does it matter? I'm right on time.",
   "box": "message"
  },
  {
   "id": "ev0219-53",
   "jp": "ははは、そりゃそーだな。",
-  "en": "",
+  "en": "Hahaha, yeah, true enough.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-55",
   "jp": "それにしても、今日は日差しが暖かいね。\\nとても真冬とは思えないよ。",
-  "en": "",
+  "en": "The sun sure is warm today, though. You'd never think it was the middle of winter.",
   "box": "message"
  },
  {
   "id": "ev0219-56",
   "jp": "ああ。上着があると暑いくらいだから、\\nハナから着てこなかったよ。",
-  "en": "",
+  "en": "Yeah. It's so warm a jacket would make you sweat, so I didn't bother wearing one in the first place.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-58",
   "jp": "でも、陽が陰ると途端に寒くなるだろうし、\\nそろそろ行こうか、初詣。",
-  "en": "",
+  "en": "It'll probably get cold the second the sun goes in, though, so let's get going on that shrine visit.",
   "box": "message"
  },
  {
   "id": "ev0219-59",
   "jp": "だな。『１年の計は元旦にあり』って言うし、\\nなんとか午前中に済ませようぜ。",
-  "en": "",
+  "en": "Right. They do say 'New Year's Day is the key to the year,' so let's try to get it done before noon.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-61",
   "jp": "（こうして、僕たちは学園の北東に位置する、\\n　龍峯神社で参拝を済ませた。）",
-  "en": "",
+  "en": "(And so we paid our respects at Tatsumine Shrine, on the northeast side of the academy.)",
   "box": "message"
  },
  {
   "id": "ev0219-62",
   "jp": "おおっ！　見ろよ、{p2}！",
-  "en": "",
+  "en": "Whoa! Check it out, {p2}!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-65",
   "jp": "大吉だぞ、大吉！\\nかあーっ、こいつは春から縁起がいいぜ！！",
-  "en": "",
+  "en": "Great luck! I drew great luck! Maaan, what a way to kick off the new year!!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-67",
   "jp": "すっげーな、{kishi}！",
-  "en": "",
+  "en": "That's awesome, {kishi}!",
   "box": "message"
  },
  {
   "id": "ev0219-68",
   "jp": "よーし、それじゃ、僕も引くぞ！\\n（なにがでるかな‥‥♪　‥‥えいっ！）",
-  "en": "",
+  "en": "All right, then I'm drawing one too! (What's it gonna be...♪ ...Hah!)",
   "box": "message"
  },
  {
   "id": "ev0219-69",
   "jp": "おおっ！　僕も大吉だよ！！　ラッキー！！",
-  "en": "",
+  "en": "Whoa! I got great luck too!! Lucky me!!",
   "box": "message"
  },
  {
   "id": "ev0219-70",
   "jp": "あっ‥‥僕は中吉だよ。\\n大吉ほどじゃないけど、割といいんじゃない？",
-  "en": "",
+  "en": "Oh... Mine's medium luck. Not as good as great luck, but still pretty decent, right?",
   "box": "message"
  },
  {
   "id": "ev0219-71",
   "jp": "ははっ、ふたり揃ってツイてるな、今年は！",
-  "en": "",
+  "en": "Haha, looks like we're both on a roll this year!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-73",
   "jp": "うん！　すごくいい年になりそうだ！\\n‥‥って、お前、持ち帰るのか？",
-  "en": "",
+  "en": "Yeah! This is gonna be a really good year! ...Wait, you're taking that home with you?",
   "box": "message"
  },
  {
   "id": "ev0219-74",
   "jp": "ああ、大吉だからな。\\nそれにいいコトも書いてあったし。",
-  "en": "",
+  "en": "Yeah, it's great luck, after all. Plus, it had something nice written on it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-76",
   "jp": "いいこと？",
-  "en": "",
+  "en": "Something nice?",
   "box": "message"
  },
  {
   "id": "ev0219-77",
   "jp": "友情運がずば抜けていいとさ。",
-  "en": "",
+  "en": "It says my luck in friendship is off the charts.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-81",
   "jp": "ねえ、ちょっと‥‥あれ、岸君じゃない？\\nひそひそ‥‥。",
-  "en": "",
+  "en": "Hey, look... Isn't that Kishi-kun? Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ａの声"
  },
  {
   "id": "ev0219-83",
   "jp": "今日も{family}君と一緒なんだね。\\nひそひそ‥‥。",
-  "en": "",
+  "en": "He's with {family}-kun again today. Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ｂの声"
  },
  {
   "id": "ev0219-84",
   "jp": "（今の声、聞き覚えが‥‥。\\n　２年２組のパパラッチふたり組か‥‥。）",
-  "en": "",
+  "en": "(I've heard those voices before... It's that pair of paparazzi from Class 2-2, huh...)",
   "box": "message"
  },
  {
   "id": "ev0219-85",
   "jp": "気にすんなって。\\n言いたい奴には言わせておけばいいさ。",
-  "en": "",
+  "en": "Don't let it bug you. If people want to talk, just let 'em talk.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-87",
   "jp": "あ、ああ‥‥そうだな‥‥。",
-  "en": "",
+  "en": "Y-Yeah... You're right...",
   "box": "message"
  },
  {
   "id": "ev0219-88",
   "jp": "それより、\\nこれからお前のこと、下の名前で呼んでもいいか？",
-  "en": "",
+  "en": "Anyway, mind if I call you by your first name from now on?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-90",
   "jp": "えっ‥‥？　どうしたんだ、突然？",
-  "en": "",
+  "en": "Huh...? What's this all of a sudden?",
   "box": "message"
  },
  {
   "id": "ev0219-91",
   "jp": "友情運アップの記念ってわけじゃないが‥‥\\nそろそろ、そう呼んでもいい頃だと思ってさ。",
-  "en": "",
+  "en": "It's not like I'm celebrating my friendship luck or anything... I just figured it was about time I did.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-93",
   "jp": "ああ、構わないよ。\\n‥‥ちょっと照れくさいけどな。",
-  "en": "",
+  "en": "Sure, I don't mind. ...It's a little embarrassing, though.",
   "box": "message"
  },
  {
   "id": "ev0219-94",
   "jp": "サンキュ、{p2}。",
-  "en": "",
+  "en": "Thanks, {p2}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-96",
   "jp": "今、岸君、{family}君のこと、\\n名前で呼んだわよ‥‥。ひそひそ‥‥。",
-  "en": "",
+  "en": "Kishi-kun just called {family}-kun by his first name... Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ａの声"
  },
  {
   "id": "ev0219-97",
   "jp": "あのふたり、ただならないカンケイなのかも‥‥。\\nひそひそ‥‥。",
-  "en": "",
+  "en": "Maybe there's something going on between those two... Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ｂの声"
  },
  {
   "id": "ev0219-98",
   "jp": "（‥‥いつか、あいつらとは\\n　キッチリ話をつける必要がありそうだな‥‥。）",
-  "en": "",
+  "en": "(...One of these days, I'm going to have to sit those two down and set them straight...)",
   "box": "message"
  },
  {
   "id": "ev0219-99",
   "jp": "それじゃ、俺はウチの親父たちと合流するから、\\n今日はこの辺でな、{p2}。",
-  "en": "",
+  "en": "Well, I've got to go meet up with my old man and the rest of the family, so I'll leave you here, {p2}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-101",
   "jp": "ああ。また新学期にな、{kishi}。",
-  "en": "",
+  "en": "Yeah. See you next term, {kishi}.",
   "box": "message"
  },
  {
   "id": "ev0219-104",
   "jp": "（さて、帰ったら、昨日食べ損ねた\\n　そばでも食べるかな‥‥。）",
-  "en": "",
+  "en": "(Now then, maybe I'll go home and eat the New Year's Eve soba I missed out on yesterday...)",
   "box": "message"
  },
  {
   "id": "ev0219-105",
   "jp": "（こんな感じに、元日は過ぎていった。）",
-  "en": "",
+  "en": "(And that's how New Year's Day went by.)",
   "box": "message"
  },
  {
   "id": "ev0219-106",
   "jp": "今まで通りがいいな。照れくさいってのもあるけど、\\n礼節を重んじる日本人っぽいし‥‥。",
-  "en": "",
+  "en": "I'd rather keep things how they are. It's embarrassing, for one, and being proper about it feels more Japanese...",
   "box": "message"
  },
  {
   "id": "ev0219-109",
   "jp": "まあ、苗字にも誇りを持ってるし、\\nそれはそれでいいけどな。",
-  "en": "",
+  "en": "Well, I'm proud of my family name, too, so that works for me.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-111",
   "jp": "岸君と{family}君‥‥本当に仲がいいわね‥‥。\\nひそひそ‥‥。",
-  "en": "",
+  "en": "Kishi-kun and {family}-kun... They really are close, aren't they... Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ａの声"
  },
  {
   "id": "ev0219-112",
   "jp": "あのふたり、そっちのカンケイなのかも‥‥。\\nひそひそ‥‥。",
-  "en": "",
+  "en": "Maybe those two are, you know, like that... Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ｂの声"
  },
  {
   "id": "ev0219-113",
   "jp": "ああ、構わないよ。その代わりっちゃナンだけど、\\n僕もお前のこと、『麻雄』って呼んでもいいかな？",
-  "en": "",
+  "en": "Sure, I don't mind. But in exchange, I guess, is it okay if I call you 'Asao'?",
   "box": "message"
  },
  {
   "id": "ev0219-114",
   "jp": "もちろん、いいぜ、{p2}。",
-  "en": "",
+  "en": "Of course it is, {p2}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0219-116",
   "jp": "今、岸君と{family}君、\\n名前で呼び合ったわよ‥‥。ひそひそ‥‥。",
-  "en": "",
+  "en": "Kishi-kun and {family}-kun just called each other by their first names... Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ａの声"
  },
  {
   "id": "ev0219-117",
   "jp": "あのふたり、あぶないカンケイなのかも‥‥。\\nひそひそ‥‥。",
-  "en": "",
+  "en": "Maybe those two have a forbidden relationship... Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ｂの声"
  },
  {
   "id": "ev0219-250",
   "jp": "ああ、構わないよ",
-  "en": "",
+  "en": "Sure, I don't mind",
   "box": "choice"
  },
  {
   "id": "ev0219-251",
   "jp": "今まで通りがいいな",
-  "en": "",
+  "en": "I'd rather keep things how they are",
   "box": "choice"
  },
  {
   "id": "ev0219-252",
   "jp": "僕も下の名で呼んでも",
-  "en": "",
+  "en": "Can I use your first name too?",
   "box": "choice"
  }
 ]

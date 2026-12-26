@@ -1,0 +1,464 @@
+# Shop, card collection, room menu, deck labels, fight pause menu, series logos
+# screen headings
+10486_22E330	2,0,92,32	0	shop_head	School Store	alpha
+8447_FDC14	0,0,92,68	0	shop_head	Dorm|My Room	#00000000
+997_375D74	0,0,128,32	0	shop_head	Ark Chamber	alpha
+# Ark Chamber title, one glyph per texture in Japanese: the English is cut in four
+997_23FEAC	0,0,64,64	0	shop_chrome		alpha
+997_23FEAC	0,14,64,36	0	shop_chrome	Ark	#00000000
+997_2413FC	0,0,64,64	0	shop_chrome		alpha
+997_2413FC	0,14,64,36	0	shop_chrome	Cha	#00000000
+997_24294C	0,0,64,64	0	shop_chrome		alpha
+997_24294C	0,14,64,36	0	shop_chrome	mb	#00000000
+997_243E9C	0,0,64,64	0	shop_chrome		alpha
+997_243E9C	0,14,64,36	0	shop_chrome	er	#00000000
+997_222FBC	0,0,64,16	0	shop_plain	Ark Chamber	alpha
+997_223F64	0,0,96,16	0	shop_plain	Receive a Card	alpha
+997_224CBC	0,0,96,16	0	shop_plain	Donate a Card	alpha
+997_225A14	0,0,64,16	0	shop_plain	Card Select	alpha
+# auction and deck panels
+1796_11BBA4	85,30,12,66	90	shop_pink	Listing Details	copy:66,30
+5916_11A430	88,29,11,64	90	shop_violet	Deck Info	copy:77,29
+5916_12CAA0	98,29,11,66	90	shop_violet	Deck Info	copy:86,29
+5916_11A430	65,30,10,13	90	shop_chip	Yel	rows
+5916_11A430	65,70,10,13	90	shop_chip	Grn	rows
+5916_11A430	65,110,10,13	90	shop_chip	Red	rows
+5916_11A430	65,150,10,13	90	shop_chip	Blu	rows
+5916_12CAA0	56,30,10,13	90	shop_chip	Yel	rows
+5916_12CAA0	56,70,10,13	90	shop_chip	Grn	rows
+5916_12CAA0	56,110,10,13	90	shop_chip	Red	rows
+5916_12CAA0	56,150,10,13	90	shop_chip	Blu	rows
+8234_9DC40	90,5,12,60	90	shop_pink	Listing Date	rows
+8234_9DC40	90,74,12,16	90	shop_pink	Mo	rows
+8234_9DC40	90,95,12,16	90	shop_pink	Wk	rows
+8234_9DC40	90,208,12,44	90	shop_pink	Wks Ago	rows
+8234_9DC40	54,10,32,36	90	shop_pink	Listed|Card	rows
+8234_9DC40	20,10,31,36	90	shop_pink	Bid|Terms	rows
+8234_AEB40	50,50,26,30	90	shop_navy	Bid|Status	copy:76,50
+10486_246350	41,12,12,66	90	shop_navy	Bid Terms	copy:25,110
+10486_246350	25,12,12,66	90	shop_navy	Trade Terms 1	copy:25,110
+10486_246350	9,12,12,66	90	shop_navy	Trade Terms 2	copy:9,110
+8234_A6140	10,9,32,37	90	shop_dim	Listed|Card	rows
+8234_A6140	44,89,11,79	90	shop_red	Can Be Listed	rows
+8234_AA640	13,51,32,26	90	shop_side	Bid|Status	rows
+8234_AA640	9,160,14,48	90	shop_dim	0 Bids	copy:24,160
+8234_B8540	7,80,14,48	90	shop_dim	0 Bids	alpha
+8234_B7040	7,0,19,24	90	shop_top	Bid	alpha
+8234_B7040	12,28,15,16	90	shop_side	Mo	alpha
+8234_B7040	12,48,15,16	90	shop_side	Wk	alpha
+8234_B7040	6,69,22,40	90	shop_side	/ Bids	alpha
+8234_B7040	6,112,18,16	90	shop_side		alpha
+10486_252590	35,9,13,79	90	shop_navy	Owned	rows
+# vertical column heads over a red rule
+10486_2050A4	2,24,12,118	90	shop_side	Card Pack	rows
+10486_2050A4	2,156,12,34	90	shop_side	Price	rows
+10486_2050A4	2,192,12,52	90	shop_side	Quantity	rows
+5916_2BCED4,8447_DD74C	2,24,12,132	90	shop_side	Item Name	rows
+# item kinds
+10486_1FEBB4	49,20,14,90	90	shop_side	Consumables	alpha
+10486_1FEBB4	33,20,14,90	90	shop_side	Sleeves	alpha
+10486_1FEBB4	17,20,14,90	90	shop_side	Playmats	alpha
+10486_1FEBB4	1,20,14,90	90	shop_side	Deck Holders	alpha
+8447_D724C	48,22,15,86	90	shop_side	Sleeves	alpha
+8447_D724C	32,22,15,86	90	shop_side	Playmats	alpha
+8447_D724C	17,22,15,86	90	shop_side	Skins	alpha
+8447_D724C	1,22,15,86	90	shop_side	Voice Sets	alpha
+5916_2BA98C	49,21,14,88	90	shop_side	Deck Holders	alpha
+# price tags: a white box, the colour inside it, the word
+997_141540,997_143A40,997_2A4E68	0,54,32,64	0	shop_tag		copy:0,130
+997_141540	5,55,22,62	0	shop_tag		#ffffff
+997_141540	6,56,20,60	90	shop_tag	CVP Earned	#a400ff
+997_143A40	5,55,22,52	0	shop_tag		#ffffff
+997_143A40	6,56,20,50	90	shop_tag	Subtotal	#a400ff
+997_2A4E68	4,56,22,56	0	shop_tag		#ffffff
+997_2A4E68	5,57,20,54	90	shop_tag	CVP Held	#a400ff
+8234_1C7C5C	0,56,64,48	0	shop_tag		copy:0,130
+8234_1C7C5C	10,59,20,42	0	shop_tag		#ffffff
+8234_1C7C5C	11,60,18,40	90	shop_tag	Subtotal	#ff0000
+8234_1C7C5C	32,57,20,46	0	shop_tag		#ffffff
+8234_1C7C5C	33,58,18,44	90	shop_tag	Funds	#ff0000
+# button hints
+5916_140B34	6,21,20,40	90	shop_hint	Put In	rows
+5916_141884	6,21,20,40	90	shop_hint	Take Out	rows
+5916_1425D0	6,21,20,40	90	shop_hint	Details	rows
+# card count buttons
+5957_15C7C4	34,3,28,12	0	shop_side	Max	rows
+5957_15C7C4	38,19,23,12	0	shop_side	cards	rows
+# high five
+5957_8AC0	16,111,48,19	0	shop_sidel	High Five!	#00000000
+5957_8AC0	79,111,48,19	0	shop_sidel	Cancel	#00000000
+# cut-ins
+5957_1BE0	0,2,32,186	90	shop_fx	Card Effect Activated!	#00000000
+5957_E9930	22,42,42,84	90	shop_blueglow	Favor!!	alpha
+5957_E9930	0,42,18,40	90	shop_gold	Success!	#00000000
+5957_E9930	0,84,18,42	90	shop_blueglow	Failed...	#00000000
+# menu buttons
+10486_20AEC0	14,4,100,17	0	shop_button	Buy Packs	rows
+10486_20AEC0	14,28,100,17	0	shop_button	Buy Items	rows
+10486_20AEC0	14,52,100,17	0	shop_button	View Bulletin Board	rows
+10486_20AEC0	14,76,100,17	0	shop_button	Leave the Store	rows
+997_363600	14,4,100,17	0	shop_button	Receive a Card	rows
+997_363600	14,28,100,17	0	shop_button	Donate a Card	rows
+997_363600	14,52,100,17	0	shop_button	Leave Ark Chamber	rows
+8447_E2040	14,4,100,17	0	shop_button	Edit Deck	rows
+8447_E2040	14,28,100,17	0	shop_button	Fight Settings	rows
+8447_E2040	14,52,100,17	0	shop_button	Consumables	rows
+8447_E2040	14,76,100,17	0	shop_button	Check Partner	rows
+8447_E2040	14,100,100,17	0	shop_button	Profile	rows
+8447_E2040	14,124,100,17	0	shop_button	Calendar	rows
+8447_E2040	14,148,100,17	0	shop_button	Tutorial	rows
+8447_E2040	14,172,100,17	0	shop_button	Gallery	rows
+8447_E2040	14,196,101,16	0	shop_button	My Profile	rows
+8447_E2040	14,220,101,16	0	shop_button	Profile List	rows
+8447_E2040	142,4,100,17	0	shop_button	Leave Room	rows
+8447_E2040	142,28,100,17	0	shop_button	Save	rows
+8447_E2040	142,52,100,17	0	shop_button	Load	rows
+8447_E2040	142,76,100,17	0	shop_button	Return to Title	rows
+8447_E2040	139,100,27,17	0	shop_button		copy:143,28
+8447_E2040	166,100,27,17	0	shop_button		copy:143,28
+8447_E2040	193,100,27,17	0	shop_button		copy:143,28
+8447_E2040	220,100,23,17	0	shop_button		copy:143,28
+8447_E2040	142,100,100,17	0	shop_button	Ad Hoc Menu	none
+8447_E2040	142,124,100,17	0	shop_button	Free Fight	rows
+8447_E2040	139,220,27,17	0	shop_button		copy:143,28
+8447_E2040	166,220,27,17	0	shop_button		copy:143,28
+8447_E2040	193,220,27,17	0	shop_button		copy:143,28
+8447_E2040	220,220,23,17	0	shop_button		copy:143,28
+8447_E2040	142,220,100,17	0	shop_button	Card Collection	none
+# series and sort list
+10486_234A34	2,49,254,16	0	shop_list	Magical Girl Lyrical Nanoha	alpha
+10486_234A34	2,65,254,16	0	shop_list	The Melancholy of Haruhi Suzumiya	alpha
+10486_234A34	2,81,254,16	0	shop_list	A Certain Magical Index / A Certain Scientific Railgun	alpha
+10486_234A34	2,97,254,16	0	shop_list	Angel Beats! / Kud Wafter	alpha
+10486_234A34	2,145,254,16	0	shop_list	Detective Opera Milky Holmes	alpha
+10486_234A34	2,161,254,16	0	shop_list	Macross Frontier the Movie	alpha
+10486_234A34	2,177,254,16	0	shop_list	Bandai Namco	alpha
+10486_234A34	2,193,254,16	0	shop_list	Favor Quantity	alpha
+10486_234A34	2,209,254,16	0	shop_list	Favor Contents	alpha
+# fight pause menu
+5957_138540	20,1,96,22	0	shop_pause	Pause	#00000000
+5957_138540	16,24,100,23	0	shop_pause	Config	#00000000
+5957_138540	140,0,104,16	0	shop_pausesmall	Return to Fight	#00000000
+5957_138540	140,16,104,16	0	shop_pausesmall	Check Partner	#00000000
+5957_138540	140,32,104,16	0	shop_pausesmall	Config	#00000000
+5957_138540	140,48,104,18	0	shop_pausesmall	Give Up	#00000000
+5957_138540	108,97,136,190	0	shop_pausesmall		#bfbfbf
+5957_138540	108,108,136,1	0	shop_pausesmall		#a2a2a2
+5957_138540	108,109,136,1	0	shop_pausesmall		#9d9d9d
+5957_138540	108,140,136,1	0	shop_pausesmall		#a2a2a2
+5957_138540	108,141,136,1	0	shop_pausesmall		#9d9d9d
+5957_138540	108,172,136,1	0	shop_pausesmall		#a2a2a2
+5957_138540	108,173,136,1	0	shop_pausesmall		#9d9d9d
+5957_138540	108,204,136,1	0	shop_pausesmall		#a2a2a2
+5957_138540	108,205,136,1	0	shop_pausesmall		#9d9d9d
+5957_138540	108,236,136,1	0	shop_pausesmall		#a2a2a2
+5957_138540	108,237,136,1	0	shop_pausesmall		#9d9d9d
+5957_138540	108,268,136,1	0	shop_pausesmall		#a2a2a2
+5957_138540	108,269,136,1	0	shop_pausesmall		#9d9d9d
+5957_138540	108,97,136,15	0	shop_opthead	Fight Speed	none
+5957_138540	108,129,136,15	0	shop_opthead	Climax Settings	none
+5957_138540	108,161,136,15	0	shop_opthead	Placement Combo Settings	none
+5957_138540	108,193,136,15	0	shop_opthead	Button Input on Damage	none
+5957_138540	108,225,136,15	0	shop_opthead	Fight Voice Settings	none
+5957_138540	108,257,136,15	0	shop_opthead	Data Install	none
+5957_138540	122,113,36,15	0	shop_opt	Normal	none
+5957_138540	161,113,28,15	0	shop_opt	Fast	none
+5957_138540	192,113,38,15	0	shop_opt	Fastest	none
+5957_138540	115,145,62,15	0	shop_opt	Effects ON	none
+5957_138540	171,145,66,15	0	shop_opt	Effects OFF	none
+5957_138540	115,177,62,15	0	shop_opt	Effects ON	none
+5957_138540	171,177,66,15	0	shop_opt	Effects OFF	none
+5957_138540	113,209,24,15	0	shop_opt	ON	none
+5957_138540	145,209,28,15	0	shop_opt	OFF	none
+5957_138540	180,209,60,15	0	shop_opt	Finisher Only	none
+5957_138540	143,241,28,15	0	shop_opt	ON	none
+5957_138540	177,241,30,15	0	shop_opt	OFF	none
+5957_138540	143,273,28,15	0	shop_opt	ON	none
+5957_138540	177,273,30,15	0	shop_opt	OFF	none
+5957_138540	188,417,68,15	0	shop_tabr	Match Info	rows
+5957_138540	238,434,18,13	0	shop_tabr		rows
+5957_138540	162,449,62,14	0	shop_tabl	Game Info	rows
+5957_138540	162,466,46,13	0	shop_tabplain	Turn	rows
+5957_138540	162,490,46,13	0	shop_tabplain	Phase	rows
+5957_138540	1,450,77,13	0	shop_tabplain	Special Favor	rows
+5957_138540	4,466,46,13	0	shop_tabplain	Favor	rows
+5957_138540	34,490,61,13	0	shop_tabplain	Favor Info	rows
+# card trait list
+997_27A530	0,0,64,16	0	shop_black		alpha
+997_27A530	1,0,62,16	0	shop_black	Trait	none
+997_27A530	0,16,64,16	0	shop_black		alpha
+997_27A530	1,16,62,16	0	shop_black	SOS Brigade	none
+997_27A530	0,32,64,16	0	shop_black		alpha
+997_27A530	1,32,62,16	0	shop_black	Aragami	none
+997_27A530	0,48,64,16	0	shop_black		alpha
+997_27A530	1,48,62,16	0	shop_black	Waitress	none
+997_27A530	0,64,64,16	0	shop_black		alpha
+997_27A530	1,64,62,16	0	shop_black	Okama	none
+997_27A530	0,80,64,16	0	shop_black		alpha
+997_27A530	1,80,62,16	0	shop_black	Otaku	none
+997_27A530	0,96,64,16	0	shop_black		alpha
+997_27A530	1,96,62,16	0	shop_black	Heterochromia	none
+997_27A530	0,112,64,16	0	shop_black		alpha
+997_27A530	1,112,62,16	0	shop_black	Forehead	none
+997_27A530	0,128,64,16	0	shop_black		alpha
+997_27A530	1,128,62,16	0	shop_black	Sweets	none
+997_27A530	0,144,64,16	0	shop_black		alpha
+997_27A530	1,144,62,16	0	shop_black	Tea	none
+997_27A530	0,160,64,16	0	shop_black		alpha
+997_27A530	1,160,62,16	0	shop_black	Bento	none
+997_27A530	0,176,64,16	0	shop_black		alpha
+997_27A530	1,176,62,16	0	shop_black	Card Game	none
+997_27A530	0,192,64,16	0	shop_black		alpha
+997_27A530	1,192,62,16	0	shop_black	Frog	none
+997_27A530	0,208,64,16	0	shop_black		alpha
+997_27A530	1,208,62,16	0	shop_black	Camera	none
+997_27A530	0,224,64,16	0	shop_black		alpha
+997_27A530	1,224,62,16	0	shop_black	Clone	none
+997_27A530	0,240,64,16	0	shop_black		alpha
+997_27A530	1,240,62,16	0	shop_black	Cook	none
+997_27A530	64,0,64,16	0	shop_black		alpha
+997_27A530	65,0,62,16	0	shop_black	Servant	none
+997_27A530	64,16,64,16	0	shop_black		alpha
+997_27A530	65,16,62,16	0	shop_black	Watermelon	none
+997_27A530	64,32,64,16	0	shop_black		alpha
+997_27A530	65,32,62,16	0	shop_black	Sports	none
+997_27A530	64,48,64,16	0	shop_black		alpha
+997_27A530	65,48,62,16	0	shop_black	Cigarette	none
+997_27A530	64,64,64,16	0	shop_black		alpha
+997_27A530	65,64,62,16	0	shop_black	Television	none
+997_27A530	64,80,64,16	0	shop_black		alpha
+997_27A530	65,80,62,16	0	shop_black	Drill	none
+997_27A530	64,96,64,16	0	shop_black		alpha
+997_27A530	65,96,62,16	0	shop_black	Dress	none
+997_27A530	64,112,64,16	0	shop_black		alpha
+997_27A530	65,112,62,16	0	shop_black	Narcissist	none
+997_27A530	64,128,64,16	0	shop_black		alpha
+997_27A530	65,128,62,16	0	shop_black	Internet	none
+997_27A530	64,144,64,16	0	shop_black		alpha
+997_27A530	65,144,62,16	0	shop_black	Pilot	none
+997_27A530	64,160,64,16	0	shop_black		alpha
+997_27A530	65,160,62,16	0	shop_black	Pajamas	none
+997_27A530	64,176,64,16	0	shop_black		alpha
+997_27A530	65,176,62,16	0	shop_black	Vajra	none
+997_27A530	64,192,64,16	0	shop_black		alpha
+997_27A530	65,192,62,16	0	shop_black	Fomicry	none
+997_27A530	64,208,64,16	0	shop_black		alpha
+997_27A530	65,208,62,16	0	shop_black	Headphones	none
+997_27A530	64,224,64,16	0	shop_black		alpha
+997_27A530	65,224,62,16	0	shop_black	Homunculus	none
+997_27A530	64,240,64,16	0	shop_black		alpha
+997_27A530	65,240,62,16	0	shop_black	Master	none
+997_27A530	128,0,64,16	0	shop_black		alpha
+997_27A530	129,0,62,16	0	shop_black	Manager	none
+997_27A530	128,16,64,16	0	shop_black		alpha
+997_27A530	129,16,62,16	0	shop_black	Eyebrows	none
+997_27A530	128,32,64,16	0	shop_black		alpha
+997_27A530	129,32,62,16	0	shop_black	Maid	none
+997_27A530	128,48,64,16	0	shop_black		alpha
+997_27A530	129,48,62,16	0	shop_black	Mecha	none
+997_27A530	128,64,64,16	0	shop_black		alpha
+997_27A530	129,64,62,16	0	shop_black	Glasses	none
+997_27A530	128,80,64,16	0	shop_black		alpha
+997_27A530	129,80,62,16	0	shop_black	Unison	none
+997_27A530	128,96,64,16	0	shop_black		alpha
+997_27A530	129,96,62,16	0	shop_black	Ramen	none
+997_27A530	128,112,64,16	0	shop_black		alpha
+997_27A530	129,112,62,16	0	shop_black	Love	none
+997_27A530	128,128,64,16	0	shop_black		alpha
+997_27A530	129,128,62,16	0	shop_black	Demon	none
+997_27A530	128,144,64,16	0	shop_black		alpha
+997_27A530	129,144,62,16	0	shop_black	Alien	none
+997_27A530	128,160,64,16	0	shop_black		alpha
+997_27A530	129,160,62,16	0	shop_black	Shadow	none
+997_27A530	128,176,64,16	0	shop_black		alpha
+997_27A530	129,176,62,16	0	shop_black	Flame	none
+997_27A530	128,192,64,16	0	shop_black		alpha
+997_27A530	129,192,62,16	0	shop_black	Royalty	none
+997_27A530	128,208,64,16	0	shop_black		alpha
+997_27A530	129,208,62,16	0	shop_black	Music	none
+997_27A530	128,224,64,16	0	shop_black		alpha
+997_27A530	129,224,62,16	0	shop_black	Mask	none
+997_27A530	128,240,64,16	0	shop_black		alpha
+997_27A530	129,240,62,16	0	shop_black	Science	none
+997_27A530	192,0,64,16	0	shop_black		alpha
+997_27A530	193,0,62,16	0	shop_black	Phantom Thief	none
+997_27A530	192,16,64,16	0	shop_black		alpha
+997_27A530	193,16,62,16	0	shop_black	Cyborg	none
+997_27A530	192,32,64,16	0	shop_black		alpha
+997_27A530	193,32,62,16	0	shop_black	Eyepatch	none
+997_27A530	192,48,64,16	0	shop_black		alpha
+997_27A530	193,48,62,16	0	shop_black	Void	none
+997_27A530	192,64,64,16	0	shop_black		alpha
+997_27A530	193,64,62,16	0	shop_black	Police	none
+997_27A530	192,80,64,16	0	shop_black		alpha
+997_27A530	193,80,62,16	0	shop_black	Umbrella	none
+997_27A530	192,96,64,16	0	shop_black		alpha
+997_27A530	193,96,62,16	0	shop_black	Familiar	none
+997_27A530	192,112,64,16	0	shop_black		alpha
+997_27A530	193,112,62,16	0	shop_black	Death	none
+997_27A530	192,128,64,16	0	shop_black		alpha
+997_27A530	193,128,62,16	0	shop_black	Time	none
+997_27A530	192,144,64,16	0	shop_black		alpha
+997_27A530	193,144,62,16	0	shop_black	Butler	none
+997_27A530	192,160,64,16	0	shop_black		alpha
+997_27A530	193,160,62,16	0	shop_black	Alcohol	none
+997_27A530	192,176,64,16	0	shop_black		alpha
+997_27A530	193,176,62,16	0	shop_black	Shield	none
+997_27A530	192,192,64,16	0	shop_black		alpha
+997_27A530	193,192,62,16	0	shop_black	Female Attire	none
+997_27A530	192,208,64,16	0	shop_black		alpha
+997_27A530	193,208,62,16	0	shop_black	God	none
+997_27A530	192,224,64,16	0	shop_black		alpha
+997_27A530	193,224,62,16	0	shop_black	God Arc	none
+997_27A530	192,240,64,16	0	shop_black		alpha
+997_27A530	193,240,62,16	0	shop_black	Doll	none
+# deck filter labels
+997_259FE8	0,0,190,16	0	shop_black		alpha
+997_259FE8	1,0,187,16	0	shop_black	Title	none
+997_259FE8	0,16,190,16	0	shop_black		alpha
+997_259FE8	1,16,187,16	0	shop_black	Magical Girl Lyrical Nanoha A's	none
+997_259FE8	0,32,190,16	0	shop_black		alpha
+997_259FE8	1,32,187,16	0	shop_black	Magical Girl Lyrical Nanoha StrikerS	none
+997_259FE8	0,48,190,16	0	shop_black		alpha
+997_259FE8	1,48,187,16	0	shop_black	Magical Girl Lyrical Nanoha The MOVIE 1st	none
+997_259FE8	0,64,190,16	0	shop_black		alpha
+997_259FE8	1,64,187,16	0	shop_black	A Certain Magical Index / A Certain Scientific Railgun	none
+997_259FE8	0,96,190,16	0	shop_black		alpha
+997_259FE8	1,96,187,16	0	shop_black	Kud Wafter	none
+997_259FE8	0,112,190,16	0	shop_black		alpha
+997_259FE8	1,112,187,16	0	shop_black	The Melancholy of Haruhi Suzumiya	none
+997_259FE8	0,176,190,16	0	shop_black		alpha
+997_259FE8	1,176,187,16	0	shop_black	Detective Opera Milky Holmes	none
+997_259FE8	0,192,190,16	0	shop_black		alpha
+997_259FE8	1,192,187,16	0	shop_black	Macross Frontier the Movie	none
+997_259FE8	0,208,190,16	0	shop_black		alpha
+997_259FE8	1,208,187,16	0	shop_black	Other	none
+997_259FE8	0,224,62,16	0	shop_black		alpha
+997_259FE8	1,224,60,16	0	shop_black	Color	none
+997_259FE8	0,240,62,16	0	shop_black		alpha
+997_259FE8	1,240,60,16	0	shop_black	Yellow	none
+997_259FE8	0,256,62,16	0	shop_black		alpha
+997_259FE8	1,256,60,16	0	shop_black	Green	none
+997_259FE8	0,272,62,16	0	shop_black		alpha
+997_259FE8	1,272,60,16	0	shop_black	Red	none
+997_259FE8	0,288,62,16	0	shop_black		alpha
+997_259FE8	1,288,60,16	0	shop_black	Blue	none
+997_259FE8	64,224,31,16	0	shop_black		alpha
+997_259FE8	65,224,29,16	0	shop_black	Type	none
+997_259FE8	96,224,80,16	0	shop_black		alpha
+997_259FE8	97,224,78,16	0	shop_black	Level	none
+997_259FE8	96,240,80,16	0	shop_black		alpha
+997_259FE8	97,240,78,16	0	shop_black	Cost	none
+997_259FE8	96,256,80,16	0	shop_black		alpha
+997_259FE8	97,256,78,16	0	shop_black	Soul	none
+997_259FE8	96,272,80,16	0	shop_black		alpha
+997_259FE8	97,272,78,16	0	shop_black	Ability	none
+997_259FE8	96,288,80,16	0	shop_black		alpha
+997_259FE8	97,288,78,16	0	shop_black	None	none
+997_259FE8	96,304,80,16	0	shop_black		alpha
+997_259FE8	97,304,78,16	0	shop_black	Trigger	none
+997_259FE8	96,320,80,16	0	shop_black		alpha
+997_259FE8	97,320,78,16	0	shop_black	Counter	none
+997_259FE8	192,224,64,16	0	shop_black		alpha
+997_259FE8	193,224,62,16	0	shop_black	Rarity	none
+997_259FE8	0,384,64,16	0	shop_black		alpha
+997_259FE8	1,384,62,16	0	shop_black	Swimsuit	none
+997_259FE8	0,400,64,16	0	shop_black		alpha
+997_259FE8	1,400,62,16	0	shop_black	Student Council	none
+997_259FE8	0,416,64,16	0	shop_black		alpha
+997_259FE8	1,416,62,16	0	shop_black	Teacher	none
+997_259FE8	0,432,64,16	0	shop_black		alpha
+997_259FE8	1,432,62,16	0	shop_black	Fan	none
+997_259FE8	0,448,64,16	0	shop_black		alpha
+997_259FE8	1,448,62,16	0	shop_black	Twins	none
+997_259FE8	0,464,64,16	0	shop_black		alpha
+997_259FE8	1,464,62,16	0	shop_black	Detective	none
+997_259FE8	0,480,64,16	0	shop_black		alpha
+997_259FE8	1,480,62,16	0	shop_black	Brigade Chief	none
+997_259FE8	0,496,64,16	0	shop_black		alpha
+997_259FE8	1,496,62,16	0	shop_black	Male Attire	none
+997_259FE8	64,384,64,16	0	shop_black		alpha
+997_259FE8	65,384,62,16	0	shop_black	Insect	none
+997_259FE8	64,400,64,16	0	shop_black		alpha
+997_259FE8	65,400,62,16	0	shop_black	Psychic	none
+997_259FE8	64,416,64,16	0	shop_black		alpha
+997_259FE8	65,416,62,16	0	shop_black	Angel	none
+997_259FE8	64,432,64,16	0	shop_black		alpha
+997_259FE8	65,432,62,16	0	shop_black	Animal	none
+997_259FE8	64,448,64,16	0	shop_black		alpha
+997_259FE8	65,448,62,16	0	shop_black	Snaggletooth	none
+997_259FE8	64,464,64,16	0	shop_black		alpha
+997_259FE8	65,464,62,16	0	shop_black	Headband	none
+997_259FE8	64,480,64,16	0	shop_black		alpha
+997_259FE8	65,480,62,16	0	shop_black	Secretary	none
+997_259FE8	64,496,64,16	0	shop_black		alpha
+997_259FE8	65,496,62,16	0	shop_black	Illness	none
+997_259FE8	128,384,64,16	0	shop_black		alpha
+997_259FE8	129,384,62,16	0	shop_black	Fonic Artes	none
+997_259FE8	128,400,64,16	0	shop_black		alpha
+997_259FE8	129,400,62,16	0	shop_black	Weapon	none
+997_259FE8	128,416,64,16	0	shop_black		alpha
+997_259FE8	129,416,62,16	0	shop_black	Judgment	none
+997_259FE8	128,432,64,16	0	shop_black		alpha
+997_259FE8	129,432,62,16	0	shop_black	Jewel	none
+997_259FE8	128,448,64,16	0	shop_black		alpha
+997_259FE8	129,448,62,16	0	shop_black	Book	none
+997_259FE8	128,464,64,16	0	shop_black		alpha
+997_259FE8	129,464,62,16	0	shop_black	Magic	none
+997_259FE8	128,480,64,16	0	shop_black		alpha
+997_259FE8	129,480,62,16	0	shop_black	Dragon	none
+997_259FE8	128,496,64,16	0	shop_black		alpha
+997_259FE8	129,496,62,16	0	shop_black	Alchemy	none
+997_259FE8	192,480,64,16	0	shop_black		alpha
+997_259FE8	193,480,62,16	0	shop_black	Japanese Clothes	none
+997_259FE8	192,496,64,16	0	shop_black		alpha
+997_259FE8	193,496,62,16	0	shop_black	Shrine Maiden	none
+# side tabs
+5916_96F6C	0,6,16,52	90	shop_side	Deck	alpha
+997_79214	0,0,16,64	90	shop_side	Binder	alpha
+# series logos: Lyrical Nanoha (A's and StrikerS stay)
+997_2E0680	68,42,64,30	0	shop_logostar		like:#e60028,#ffffff,#a85058,#d8a0a0
+997_2E0680	26,40,44,29	0	shop_logostar		#00000000
+997_2E0680	26,41,46,14	0	shop_logoblue	Magical Girl	none
+997_2E0680	26,55,46,14	0	shop_logogold	Lyrical	none
+997_2E0680	68,42,66,30	0	shop_logored	Nanoha	none
+997_2E0680	114,94,54,18	0	shop_logostar		like:#f02840,#ffffff,#c07078,#e0b0b0
+997_2E0680	84,93,30,19	0	shop_logostar		#00000000
+997_2E0680	70,92,44,10	0	shop_logoblue	Magical Girl	none
+997_2E0680	70,102,44,10	0	shop_logogold	Lyrical	none
+997_2E0680	112,93,58,19	0	shop_logored	Nanoha	none
+# Haruhi
+997_2F0BD0	92,0,60,214	0	shop_logostar		alpha
+997_2F0BD0	99,2,46,208	90	shop_haruhi	The Melancholy of|Haruhi Suzumiya	none
+997_2F0BD0	92,216,60,40	0	shop_logostar		alpha
+# Index and Railgun
+997_301120	0,0,256,256	0	shop_logostar		#00000000
+997_301120	8,18,240,40	0	shop_index	A Certain Magical	none
+997_301120	8,58,240,46	0	shop_indexbig	Index	none
+997_301120	8,116,240,40	0	shop_railgun	A Certain Scientific	none
+997_301120	8,156,240,46	0	shop_railgunbig	Railgun	none
+# Angel Beats! and Kud Wafter: only the kana
+997_311670	164,80,47,8	0	shop_logostar		like:#ffffff,#f0b0b8
+997_311670	40,146,148,42	0	shop_logostar		like:#f0a860,#f8c0a0,#a0c860,#80b8e0,#e898b8,#ffffff
+997_311670	0,214,256,42	0	shop_logostar		#00000000
+# Fate: only the kana
+997_321BC0	66,95,54,10	0	shop_logostar		like:#c02838,#c86068
+997_321BC0	84,183,82,11	0	shop_logostar		like:#c02838,#c86068
+# THE IDOLM@STER and Dearly Stars: only the kana
+997_332110	54,72,45,11	0	shop_logostar		copy:176,72
+997_332110	99,72,45,11	0	shop_logostar		copy:176,72
+997_332110	92,114,34,8	0	shop_logostar		copy:172,114
+997_332110	126,114,30,8	0	shop_logostar		copy:172,114
+997_332110	127,143,104,12	0	shop_logostar		like:#ffe850,#ffb830,#fff0a0,#ff8820
+# Milky Holmes
+997_342660	0,0,256,256	0	shop_logostar		#00000000
+997_342660	22,64,212,30	0	shop_milky	Detective Opera	none
+997_342660	14,96,228,52	0	shop_milkybig	Milky Holmes	none
+# Macross Frontier the Movie, both films
+997_352BB0	0,0,256,256	0	shop_logostar		#00000000
+997_352BB0	20,38,110,20	0	shop_macmovie	The Movie	none
+997_352BB0	11,58,202,34	0	shop_macross	Macross Frontier	none
+997_352BB0	60,93,152,18	0	shop_macsub	~The False Songstress~	none
+997_352BB0	47,119,110,20	0	shop_macmovie	The Movie	none
+997_352BB0	38,139,202,34	0	shop_macross	Macross Frontier	none
+997_352BB0	87,174,152,18	0	shop_macsubred	~The Wings of Goodbye~	none

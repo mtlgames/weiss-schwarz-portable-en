@@ -2,525 +2,525 @@
  {
   "id": "ev0267-24",
   "jp": "（それはそうと、アリアはどこだろ？\\n　突拍子もないこと、してないといいけど‥‥。）",
-  "en": "",
+  "en": "(Anyway, where's Aria? I hope she's not up to anything outrageous...)",
   "box": "message"
  },
  {
   "id": "ev0267-25",
   "jp": "（えーと‥‥あっ、いたいた。）",
-  "en": "",
+  "en": "(Let's see... Ah, there she is.)",
   "box": "message"
  },
  {
   "id": "ev0267-26",
   "jp": "やあ、アリア。",
-  "en": "",
+  "en": "Hey, Aria.",
   "box": "message"
  },
  {
   "id": "ev0267-28",
   "jp": "おお、{given}ではないか！\\nどこにおったのだ、ずいぶん探したのだぞ？",
-  "en": "",
+  "en": "Why, if it is not {given}! Where have you been? I searched for you for quite some time, you know?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-30",
   "jp": "ははは‥‥ごめんごめん。\\n（‥‥なんで謝ってんだろ、自分。）",
-  "en": "",
+  "en": "Ahaha... Sorry, sorry. (...Why am I apologizing?)",
   "box": "message"
  },
  {
   "id": "ev0267-31",
   "jp": "それはそうと、楽しんでる？",
-  "en": "",
+  "en": "Anyway, are you having fun?",
   "box": "message"
  },
  {
   "id": "ev0267-32",
   "jp": "無論だ。なんと言ってもクリスマスなのだからな。",
-  "en": "",
+  "en": "Naturally. It is Christmas, after all.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-34",
   "jp": "それはよかった。\\n（ちゃんと楽しんでいるみたいだな。）",
-  "en": "",
+  "en": "Glad to hear it. (Looks like she really is enjoying herself.)",
   "box": "message"
  },
  {
   "id": "ev0267-35",
   "jp": "夜にはサンタが来るのだぞ。\\n{given}も胸が躍っているのではないか？",
-  "en": "",
+  "en": "Santa comes tonight, you know. Is your heart not dancing as well, {given}?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-37",
   "jp": "えっ、サンタ‥‥？",
-  "en": "",
+  "en": "Huh? Santa...?",
   "box": "message"
  },
  {
   "id": "ev0267-38",
   "jp": "よもや、サンタを知らぬわけではあるまい？",
-  "en": "",
+  "en": "Surely you do not mean to say that you have never heard of Santa?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-40",
   "jp": "いや、知ってるけど‥‥。",
-  "en": "",
+  "en": "No, I've heard of him, but...",
   "box": "message"
  },
  {
   "id": "ev0267-41",
   "jp": "楽しみだのう♪",
-  "en": "",
+  "en": "I can hardly wait♪",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-43",
   "jp": "（さすがに高校生にもなって信じてるのは\\n　ちょっとまずいような‥‥。）",
-  "en": "",
+  "en": "(Still believing in him when you're in high school is kind of a problem...)",
   "box": "message"
  },
  {
   "id": "ev0267-44",
   "jp": "（でも、夢を壊すのもちょっと‥‥。\\n　どうしたもんかなあ‥‥？）",
-  "en": "",
+  "en": "(But I'd hate to crush her dreams... What am I supposed to do here...?)",
   "box": "message"
  },
  {
   "id": "ev0267-45",
   "jp": "あのさ、アリア‥‥。\\n言いにくいんだけど、サンタはいないんだ。",
-  "en": "",
+  "en": "Listen, Aria... This is hard to say, but there is no Santa.",
   "box": "message"
  },
  {
   "id": "ev0267-46",
   "jp": "ふむ。確かにそういう俗説もあるな。\\nだが、謀られてはいけないぞ、{given}。",
-  "en": "",
+  "en": "Hmm. Indeed, there is such a popular myth. But you must not let yourself be deceived, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-48",
   "jp": "あ‥‥うん。\\n（俗説って‥‥。）",
-  "en": "",
+  "en": "Uh... right. (A popular myth...?)",
   "box": "message"
  },
  {
   "id": "ev0267-49",
   "jp": "もしかして、サタンと間違えてたり‥‥？",
-  "en": "",
+  "en": "You're not mixing him up with Satan, by any chance...?",
   "box": "message"
  },
  {
   "id": "ev0267-50",
   "jp": "そなた、わたしを莫迦にしておるのか？\\n運命の人と言えど、それ以上の侮辱は許さぬぞ？",
-  "en": "",
+  "en": "Are you making a fool of me? You may be my destined one, but I shall not forgive any further insult.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-52",
   "jp": "ごめん‥‥。",
-  "en": "",
+  "en": "Sorry...",
   "box": "message"
  },
  {
   "id": "ev0267-55",
   "jp": "でも、いい子にしてないとダメなんだぞ？",
-  "en": "",
+  "en": "But he only comes if you've been a good girl, you know?",
   "box": "message"
  },
  {
   "id": "ev0267-56",
   "jp": "そなたは、わたしがいい子ではないと申すのか？",
-  "en": "",
+  "en": "Do you mean to say that I am not a good girl?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-58",
   "jp": "えっ‥‥あ、いや、そうじゃないよ。\\n君はいい子だよ、うん。",
-  "en": "",
+  "en": "Huh...? Ah, no, that's not what I meant. You're a good girl, yep.",
   "box": "message"
  },
  {
   "id": "ev0267-59",
   "jp": "そうか！　ならば、必ずサンタは現れるな。",
-  "en": "",
+  "en": "I see! In that case, Santa is certain to appear.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-61",
   "jp": "あ‥‥うん。\\n（これはこれで、どうしよう‥‥。）",
-  "en": "",
+  "en": "Uh... yeah. (Now I've got a whole different problem...)",
   "box": "message"
  },
  {
   "id": "ev0267-62",
   "jp": "ときに、{given}は、\\nサンタがどこから来るかは知っておるか？",
-  "en": "",
+  "en": "By the way, {given}, do you know where Santa comes from?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-64",
   "jp": "北欧の方じゃない？　フィンランド‥‥だっけ？",
-  "en": "",
+  "en": "Somewhere up in Northern Europe, right? Was it... Finland?",
   "box": "message"
  },
  {
   "id": "ev0267-65",
   "jp": "寓話ではそのように書いてあるものもあるが‥‥\\n実は、北天に浮かぶアンドロメダ銀河から来ておる。",
-  "en": "",
+  "en": "Some fables do say so... But in truth, he comes from the Andromeda Galaxy, which floats in the northern sky.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-68",
   "jp": "平たく言えば大昔の人が見た宇宙人こそ、\\nサンタクロースなのだ。",
-  "en": "",
+  "en": "Put plainly, Santa Claus is none other than an alien seen by the people of long ago.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-70",
   "jp": "‥‥ええーと、トナカイさんとソリは？",
-  "en": "",
+  "en": "...Ummm, what about the reindeer and the sleigh?",
   "box": "message"
  },
  {
   "id": "ev0267-71",
   "jp": "ＵＦＯだ。",
-  "en": "",
+  "en": "A UFO.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-73",
   "jp": "そもそも、トナカイが空を飛べるわけがなかろう。\\n高校生にもなって、わからぬのか？",
-  "en": "",
+  "en": "Reindeer cannot fly to begin with. Do you not understand that, even though you are in high school?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-75",
   "jp": "（サンタを宇宙人と信じてる高校生に\\n　非難された！？）",
-  "en": "",
+  "en": "(I just got lectured by a high schooler who believes Santa is an alien!?)",
   "box": "message"
  },
  {
   "id": "ev0267-76",
   "jp": "‥‥じゃあ、よい子へのプレゼントは？",
-  "en": "",
+  "en": "...So what about the presents for good children?",
   "box": "message"
  },
  {
   "id": "ev0267-77",
   "jp": "キャトルミューティレーションで犠牲となった\\n牛の肉が偶然、貧しい家の煙突から入ったのだ。",
-  "en": "",
+  "en": "The meat of a cow that fell victim to cattle mutilation happened to drop down the chimney of a poor household.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-79",
   "jp": "それを神からの贈り物と勘違いした人が\\n広めた話が徐々に変化して、ああなっていったのだ。",
-  "en": "",
+  "en": "Someone mistook it for a gift from God and spread the tale. It changed little by little, and ended up as it is now.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-81",
   "jp": "（‥‥変化しすぎじゃね？）",
-  "en": "",
+  "en": "(...Isn't that a little TOO much change?)",
   "box": "message"
  },
  {
   "id": "ev0267-82",
   "jp": "ちなみに、なぜ老人のような姿をしておるかと\\n言うとだな‥‥",
-  "en": "",
+  "en": "Incidentally, as for why he has the appearance of an old man...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-84",
   "jp": "あ、ちょっと悪いんだけど、お腹へってるから、\\nなにか食べたいんだよね。いいかな‥‥？",
-  "en": "",
+  "en": "Oh, sorry to interrupt, but I'm hungry, so I'd like to get something to eat. Is that okay...?",
   "box": "message"
  },
  {
   "id": "ev0267-85",
   "jp": "おお、それはすまなかったのだ。\\nでは、この話は食事をしながらすることにしよう。",
-  "en": "",
+  "en": "Oh, forgive me. Then let us continue this talk over our meal.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-87",
   "jp": "（うう‥‥結局、続くのか‥‥。）",
-  "en": "",
+  "en": "(Ugh... So it's going to continue after all...)",
   "box": "message"
  },
  {
   "id": "ev0267-88",
   "jp": "それから、これはわたしからのプレゼントだ。\\n受け取るがよい。",
-  "en": "",
+  "en": "Also, this is a present from me. You may accept it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-90",
   "jp": "ありがとう。‥‥中、見てもいい？",
-  "en": "",
+  "en": "Thank you. ...Can I look inside?",
   "box": "message"
  },
  {
   "id": "ev0267-91",
   "jp": "ああ、構わぬぞ。存分に見るがよい。",
-  "en": "",
+  "en": "Yes, I do not mind. Look to your heart's content.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-93",
   "jp": "（なんだろう、アリアからのプレゼント。）",
-  "en": "",
+  "en": "(I wonder what it is, this present from Aria.)",
   "box": "message"
  },
  {
   "id": "ev0267-94",
   "jp": "これは‥‥毛糸の手袋？\\nもしかして、手編み！？",
-  "en": "",
+  "en": "Are these... wool gloves? Wait, did you knit them yourself!?",
   "box": "message"
  },
  {
   "id": "ev0267-95",
   "jp": "う‥‥うむ。{given}のために編んだのだ。",
-  "en": "",
+  "en": "M... Mm. I knitted them for you, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-97",
   "jp": "へえ‥‥。よく編めてるじゃん。\\n大事に使うよ。",
-  "en": "",
+  "en": "Wow... You did a great job on them. I'll take good care of these.",
   "box": "message"
  },
  {
   "id": "ev0267-98",
   "jp": "そうか！　超常グッズＮｏ．７２２、\\n『マジック手袋くん』もきっと喜んでおるぞ！",
-  "en": "",
+  "en": "I see! Then Paranormal Gadget No. 722, 'Magic Gloves-kun', must be overjoyed as well!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-101",
   "jp": "超常グッズ‥‥？\\n（なんだ、その怪しい響きは‥‥？）",
-  "en": "",
+  "en": "Paranormal Gadget...? (What's with that fishy-sounding name...?)",
   "box": "message"
  },
  {
   "id": "ev0267-102",
   "jp": "超常グッズとは、森羅万象、すべての不可思議を\\n錬成して作り上げた、わたしの発明品だ。",
-  "en": "",
+  "en": "Paranormal Gadgets are my inventions, wrought through the alchemy of every mystery in all creation.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-104",
   "jp": "れ、錬成‥‥？\\n（超常グッズというより、とんでもグッズじゃん！）",
-  "en": "",
+  "en": "A-Alchemy...? (That's not a Paranormal Gadget, that's a Preposterous Gadget!)",
   "box": "message"
  },
  {
   "id": "ev0267-105",
   "jp": "どうした？　表情が固まっておるぞ？",
-  "en": "",
+  "en": "What is the matter? Your face has gone stiff.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-108",
   "jp": "‥‥ああ、そういえば、\\n僕もアリアにプレゼントがあったんだっけ。",
-  "en": "",
+  "en": "...Oh, that reminds me, I've got a present for you too, Aria.",
   "box": "message"
  },
  {
   "id": "ev0267-109",
   "jp": "なんと、プレゼントとな！？",
-  "en": "",
+  "en": "What!? A present, you say!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-111",
   "jp": "これはなんだ？",
-  "en": "",
+  "en": "What is this?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-113",
   "jp": "えーと‥‥童謡がたくさん入ったＣＤだけど‥‥。\\n一応、クリスマスの曲も入ってるし‥‥。",
-  "en": "",
+  "en": "Um... It's a CD with a whole lot of nursery rhymes on it... It's got some Christmas songs, too, for what it's worth...",
   "box": "message"
  },
  {
   "id": "ev0267-114",
   "jp": "‥‥まあよい。\\n超常グッズの材料として使えんでもないしのう。",
-  "en": "",
+  "en": "...Oh well. It is not as if I could not use it as material for a Paranormal Gadget.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-116",
   "jp": "（１回も聴かれることなく再生工場行きとは‥‥。）",
-  "en": "",
+  "en": "(Straight to the recycling plant without being played even once, huh...)",
   "box": "message"
  },
  {
   "id": "ev0267-117",
   "jp": "むむっ！？\\nこれは廃墟マニア垂涎のＤＶＤではないか‥‥。",
-  "en": "",
+  "en": "Hrmm!? Is this not the DVD that every ruins enthusiast drools over...?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-119",
   "jp": "実は、幽霊が映っちゃってるんで、\\n絶版となった号をたまたま古本屋で見つけたんだ。",
-  "en": "",
+  "en": "Actually, there's a ghost caught on it, so that issue went out of print. I happened to find it at a used bookstore.",
   "box": "message"
  },
  {
   "id": "ev0267-120",
   "jp": "なんと、幽霊とな！？\\nこれはいい物を頂いた！　ありがとうなのだ！",
-  "en": "",
+  "en": "What!? A ghost, you say!? This is a fine thing you have given me! Thank you!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-122",
   "jp": "（喜んでもらえてよかった。\\n　キープしている間の苦痛が報われたよ‥‥。）",
-  "en": "",
+  "en": "(I'm glad she likes it. All that suffering while I had the thing in my room has paid off...)",
   "box": "message"
  },
  {
   "id": "ev0267-123",
   "jp": "おおっ、これは\\nパワーストーン・コレクトセットではないか！",
-  "en": "",
+  "en": "Ohh, is this not a power stone collector's set!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-125",
   "jp": "小粒だけど、\\n一通りメジャーなモノは詰まってるんだって。",
-  "en": "",
+  "en": "The stones are small, but it's supposed to have pretty much all the major ones.",
   "box": "message"
  },
  {
   "id": "ev0267-126",
   "jp": "そうか。ありがとうだ、{given}。",
-  "en": "",
+  "en": "I see. I thank you, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-128",
   "jp": "（まあ、それなりに喜ばれたかな。）",
-  "en": "",
+  "en": "(Well, I guess she was reasonably happy with it.)",
   "box": "message"
  },
  {
   "id": "ev0267-129",
   "jp": "じゃあ、ごちそうを食べに行こうか。",
-  "en": "",
+  "en": "Okay, let's go dig into the feast.",
   "box": "message"
  },
  {
   "id": "ev0267-130",
   "jp": "きゃはっ、ごちそうだ、ごちそうだ♪",
-  "en": "",
+  "en": "Kyaha! A feast, a feast♪",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0267-132",
   "jp": "（とまあ、こんな感じに\\n　アリアとクリスマスパーティーを楽しんだ。）",
-  "en": "",
+  "en": "(And so, that's how Aria and I enjoyed the Christmas party.)",
   "box": "message"
  },
  {
   "id": "ev0267-133",
   "jp": "（でもね、アリア‥‥。チキン食べてる時に\\n　キャトルの話はやめてほしかったな‥‥。）",
-  "en": "",
+  "en": "(But you know, Aria... I really wish you hadn't talked about cattle mutilation while I was eating chicken...)",
   "box": "message"
  },
  {
   "id": "ev0267-135",
   "jp": "楽しい童謡１００選の購入費用\\n￥２０００を出費した",
-  "en": "",
+  "en": "You spent 2000 yen to buy the 100 Fun Nursery Rhymes",
   "box": "message"
  },
  {
   "id": "ev0267-137",
   "jp": "廃墟のＤＶＤの購入費用\\n￥６０００を出費した",
-  "en": "",
+  "en": "You spent 6000 yen to buy the Ruins DVD",
   "box": "message"
  },
  {
   "id": "ev0267-138",
   "jp": "アリアの{given}への興味が最高になった",
-  "en": "",
+  "en": "Aria's interest in {given} reached its peak",
   "box": "message"
  },
  {
   "id": "ev0267-139",
   "jp": "パワーストーンの購入費用\\n￥１００００を出費した",
-  "en": "",
+  "en": "You spent 10000 yen to buy the Power Stones",
   "box": "message"
  },
  {
   "id": "ev0267-232",
   "jp": "サンタはいないよ",
-  "en": "",
+  "en": "There is no Santa",
   "box": "choice"
  },
  {
   "id": "ev0267-233",
   "jp": "もしかしてサタン？",
-  "en": "",
+  "en": "You don't mean Satan?",
   "box": "choice"
  },
  {
   "id": "ev0267-234",
   "jp": "いることにしておこう",
-  "en": "",
+  "en": "Let's say he's real",
   "box": "choice"
  },
  {
   "id": "ev0267-288",
   "jp": "楽しい童謡１００選　（￥２０００）",
-  "en": "",
+  "en": "100 Fun Nursery Rhymes (2000 yen)",
   "box": "choice"
  },
  {
   "id": "ev0267-289",
   "jp": "廃墟のＤＶＤ　（￥６０００）",
-  "en": "",
+  "en": "Ruins DVD (6000 yen)",
   "box": "choice"
  },
  {
   "id": "ev0267-290",
   "jp": "パワーストーン　（￥１００００）",
-  "en": "",
+  "en": "Power Stones (10000 yen)",
   "box": "choice"
  }
 ]

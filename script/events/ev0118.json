@@ -2,142 +2,142 @@
  {
   "id": "ev0118-26",
   "jp": "（‥‥でも、襟沢先輩の姿、見当たらないなあ。\\n　まだ来てないのかな‥‥？）",
-  "en": "",
+  "en": "(...I don't see Erizawa-senpai anywhere, though. Maybe she's not here yet...?)",
   "box": "message"
  },
  {
   "id": "ev0118-27",
   "jp": "（‥‥って、あの群れるのが嫌いな先輩が、\\n　こんな所に来るわけないよな、よく考えりゃ。）",
-  "en": "",
+  "en": "(...Actually, come to think of it, there's no way senpai would come to a place like this. She hates running with a pack.)",
   "box": "message"
  },
  {
   "id": "ev0118-28",
   "jp": "（‥‥とすると、たぶん、あそこしかないな。）",
-  "en": "",
+  "en": "(...In that case, there's probably only one place she could be.)",
   "box": "message"
  },
  {
   "id": "ev0118-29",
   "jp": "（‥‥やっぱり。）",
-  "en": "",
+  "en": "(...I knew it.)",
   "box": "message"
  },
  {
   "id": "ev0118-30",
   "jp": "‥‥襟沢先輩。\\nクリスマスパーティー、行きませんか？",
-  "en": "",
+  "en": "...Erizawa-senpai. Would you like to go to the Christmas party?",
   "box": "message"
  },
  {
   "id": "ev0118-32",
   "jp": "行かねーよ。群れんのキライだし。",
-  "en": "",
+  "en": "Ain't goin'. I hate runnin' with a pack.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0118-34",
   "jp": "（‥‥これまた、やっぱり。）",
-  "en": "",
+  "en": "(...I knew that too.)",
   "box": "message"
  },
  {
   "id": "ev0118-35",
   "jp": "しっかし、{p1}の方から来てくれるとは、\\nラッキーだったぜ。",
-  "en": "",
+  "en": "Man, though, lucky for me that you're the one who came here, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0118-38",
   "jp": "ああ、いやな。\\nこれから迎えに行こうと思ってたトコだったんだ。",
-  "en": "",
+  "en": "Oh, y'see, I was just about to go and get ya.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0118-40",
   "jp": "僕を‥‥？　なにかご用でも？",
-  "en": "",
+  "en": "Get me...? Did you need me for something?",
   "box": "message"
  },
  {
   "id": "ev0118-41",
   "jp": "ご用っつーか‥‥ご招待って言った方が正解かな。",
-  "en": "",
+  "en": "Not so much need ya for somethin'... More like I'm invitin' ya to somethin'.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0118-43",
   "jp": "ご招待？",
-  "en": "",
+  "en": "Inviting me?",
   "box": "message"
  },
  {
   "id": "ev0118-44",
   "jp": "ようこそ、\\n襟沢英、クリスマス・スペシャルライブへ。",
-  "en": "",
+  "en": "Welcome to Ei Erizawa's Christmas Special Live.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0118-46",
   "jp": "今から、ここで！？",
-  "en": "",
+  "en": "Right now, right here!?",
   "box": "message"
  },
  {
   "id": "ev0118-47",
   "jp": "ん？　ダメか？",
-  "en": "",
+  "en": "Hm? Is that bad?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0118-49",
   "jp": "いやいや、そうじゃないです。むしろ光栄なくらい。\\nただちょっと、経緯が呑み込めないっつーか‥‥。",
-  "en": "",
+  "en": "No, no, not at all. It's more like an honor. It's just, I don't quite get how it came to this...",
   "box": "message"
  },
  {
   "id": "ev0118-50",
   "jp": "ほら、文化祭のステージで消化不良だったからさ。\\nここで、そのフラストレーションを解消ってワケだ。",
-  "en": "",
+  "en": "Y'know how that show at the culture festival left me hangin'? So I'm gonna work off all that frustration right here.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0118-52",
   "jp": "ああ、なるほど。\\n今年の汚れは今年のうちにってヤツですね？",
-  "en": "",
+  "en": "Ohh, I see. Like year-end cleaning: this year's dirt goes out with this year, right?",
   "box": "message"
  },
  {
   "id": "ev0118-53",
   "jp": "ぷくく‥‥なんだよ、それ？\\nお前、たまーに面白いこと言うよな。ぷははは！",
-  "en": "",
+  "en": "Pfffft... What the heck's that? Ya say some funny stuff once in a while, y'know that? Bwahaha!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0118-55",
   "jp": "そ、そうスか？\\n（この人の笑いの沸点、どこまで低いんだ‥‥？）",
-  "en": "",
+  "en": "I-I do? (Just how easy is it to make this person laugh...?)",
   "box": "message"
  },
  {
   "id": "ev0118-56",
   "jp": "‥‥ま、他にもモロモロあっけど‥‥\\n要は、とにかく歌いたい気分ってことだ。",
-  "en": "",
+  "en": "...Well, there's all kinds of other reasons too, but... basically, I just feel like singin'.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0118-58",
   "jp": "‥‥聴いてくれるな？",
-  "en": "",
+  "en": "...You'll listen, won't ya?",
   "box": "message",
   "speaker": "英"
  },

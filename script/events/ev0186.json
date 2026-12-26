@@ -2,78 +2,78 @@
  {
   "id": "ev0186-23",
   "jp": "（じゃあ、さっそく天珀さんに渡してこようっと。）",
-  "en": "",
+  "en": "(All right, I'll go and give this to Ameku-san right away.)",
   "box": "message"
  },
  {
   "id": "ev0186-25",
   "jp": "やあ、天珀さん。",
-  "en": "",
+  "en": "Hey, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0186-27",
   "jp": "ああ、{family}君‥‥。\\n私になにか用事でも‥‥？",
-  "en": "",
+  "en": "Oh, {family}-kun... Did you need something from me...?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0186-29",
   "jp": "今日、ホワイトデーでしょ？\\nだから、はい、これ。",
-  "en": "",
+  "en": "Today's White Day, right? So, here, this is for you.",
   "box": "message"
  },
  {
   "id": "ev0186-30",
   "jp": "‥‥いいの、本当にもらっても。",
-  "en": "",
+  "en": "...Are you sure? I can really have this?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0186-32",
   "jp": "当たり前だろ。そのために用意したんだし。",
-  "en": "",
+  "en": "Of course. That's what I got it for.",
   "box": "message"
  },
  {
   "id": "ev0186-33",
   "jp": "じゃ、じゃあ、せっかくだから、もらってあげるわ。",
-  "en": "",
+  "en": "W-Well, since you went to all that trouble, I suppose I can take it off your hands.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0186-35",
   "jp": "あ‥‥もし食べたくなかったら、\\n捨てちゃってもいいからね。",
-  "en": "",
+  "en": "Um... if you don't want to eat it, you can just throw it out.",
   "box": "message"
  },
  {
   "id": "ev0186-36",
   "jp": "た、食べ物に罪はないんだから、\\nそんな無下な扱い、するわけないでしょ‥‥。",
-  "en": "",
+  "en": "F-Food has done nothing wrong. I would never treat it so heartlessly...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0186-38",
   "jp": "そ、そう？",
-  "en": "",
+  "en": "Y-Yeah?",
   "box": "message"
  },
  {
   "id": "ev0186-39",
   "jp": "‥‥じゃ、じゃあ、私、もう行くから！\\nまたね、{family}君。",
-  "en": "",
+  "en": "...W-Well, I'm going now! See you later, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0186-42",
   "jp": "（喜んでもらえたみたいだな‥‥。\\n　渡してよかった、うん。）",
-  "en": "",
+  "en": "(Looks like she was happy with it... I'm glad I gave it to her. Yeah.)",
   "box": "message"
  }
 ]

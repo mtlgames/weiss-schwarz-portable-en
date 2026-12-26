@@ -2,257 +2,257 @@
  {
   "id": "ev0029-19",
   "jp": "（あのプリント用紙を運んでるのって、\\n　涼花だよな？）",
-  "en": "",
+  "en": "(That's Suzuka carrying all that printer paper, isn't it?)",
   "box": "message"
  },
  {
   "id": "ev0029-22",
   "jp": "おーい、涼花。",
-  "en": "",
+  "en": "Heeey, Suzuka!",
   "box": "message"
  },
  {
   "id": "ev0029-24",
   "jp": "ああ、{given}くん。",
-  "en": "",
+  "en": "Oh, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-26",
   "jp": "重たそうだね。半分持とうか？",
-  "en": "",
+  "en": "That looks heavy. Want me to take half?",
   "box": "message"
  },
  {
   "id": "ev0029-27",
   "jp": "本当？　助かるよ～。先生に頼まれちゃってね、\\n研究棟まで運んでる途中だったんだよ。",
-  "en": "",
+  "en": "Really? You're a lifesaver! A teacher asked me to do it, and I was on my way to the Research Building with it.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-29",
   "jp": "なら‥‥これだけ、頼めるかな？\\nはいっ。",
-  "en": "",
+  "en": "In that case... could you take just this much? Here.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-31",
   "jp": "うん。\\nそれじゃ‥‥よいしょっと！",
-  "en": "",
+  "en": "Sure. Okay... Heave-ho!",
   "box": "message"
  },
  {
   "id": "ev0029-32",
   "jp": "ぬおっ、けっこうあるな、これ。",
-  "en": "",
+  "en": "Oof, this is a lot heavier than it looks.",
   "box": "message"
  },
  {
   "id": "ev0029-33",
   "jp": "でしょ？　お米の袋並だよね。",
-  "en": "",
+  "en": "Isn't it? It's about as heavy as a bag of rice.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-35",
   "jp": "こんなもん運ばせるなら男子に頼みゃあいいのに。",
-  "en": "",
+  "en": "If they need something like this carried, they should just ask a boy.",
   "box": "message"
  },
  {
   "id": "ev0029-36",
   "jp": "男女差別すると世間がうるさいんだって。",
-  "en": "",
+  "en": "They say if you treat boys and girls differently, society makes a fuss about it.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-37",
   "jp": "いや、世間と隔離されてるから、ここ。",
-  "en": "",
+  "en": "Uh, but this place is cut off from society.",
   "box": "message"
  },
  {
   "id": "ev0029-38",
   "jp": "あはは。\\nそういえば、そうだったね。",
-  "en": "",
+  "en": "Ahaha. Now that you mention it, that's true.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-40",
   "jp": "いやあ、終わった終わった。\\nどうもね、{given}くん。ほんと助かったよ。",
-  "en": "",
+  "en": "Whew, all done, all done. Thanks, {given}-kun. You really helped me out.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-41",
   "jp": "いえいえ、どういたしまして。",
-  "en": "",
+  "en": "No, no, don't mention it.",
   "box": "message"
  },
  {
   "id": "ev0029-42",
   "jp": "それはそうと、この研究棟で働いてる人たちって、\\nやっぱりなにか研究とかしてるのかな？",
-  "en": "",
+  "en": "By the way, the people working in this Research Building... I guess they're researching something?",
   "box": "message"
  },
  {
   "id": "ev0029-43",
   "jp": "そこら辺は私もよくわかんないんだよねえ。\\nたぶん、生徒は誰も知らないんじゃないかな。",
-  "en": "",
+  "en": "You know, I don't really know much about that myself. I don't think any of the students do.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-45",
   "jp": "あっ、そうそう、こんな噂があるんだよ。\\n研究棟の地下深くに貴重な資源が眠ってるんだって。",
-  "en": "",
+  "en": "Oh, right, there's this one rumor. They say a precious resource lies sleeping deep beneath the Research Building.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-47",
   "jp": "ははは、そんなのただの都市伝説だって。\\nそもそも地下深くっていうのが怪しいしさ。",
-  "en": "",
+  "en": "Hahaha, that's just an urban legend. \"Deep underground\" already sounds fishy to begin with.",
   "box": "message"
  },
  {
   "id": "ev0029-48",
   "jp": "それはそうなんだけど‥‥\\nもう少し食いついてくるかと思ったのになあ‥‥。",
-  "en": "",
+  "en": "Well, that's true, but... I thought you'd bite a little harder than that...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-50",
   "jp": "（うっすい反応返したのはマズかったかなあ‥‥。）",
-  "en": "",
+  "en": "(Was it a mistake to give her such a bland reaction...?)",
   "box": "message"
  },
  {
   "id": "ev0029-51",
   "jp": "おおっ、すっげー！！\\nそれって、見つけたら世紀の大発見じゃん！",
-  "en": "",
+  "en": "Ooh, that's awesome!! If somebody found that, it'd be the discovery of the century!",
   "box": "message"
  },
  {
   "id": "ev0029-52",
   "jp": "もしかしたら学園の名前がつくかもよ。\\n元素ナンバー９８番のカリホルニウムみたいに！",
-  "en": "",
+  "en": "Maybe they'd even name it after the academy. Like element number 98, californium!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-54",
   "jp": "え、えーと‥‥涼花って元素マニア？",
-  "en": "",
+  "en": "U-Um... Suzuka, are you some kind of element geek?",
   "box": "message"
  },
  {
   "id": "ev0029-55",
   "jp": "あはは、なに言ってんの。\\n元素周期表くらい初等部で覚えるでしょ？",
-  "en": "",
+  "en": "Ahaha, what are you talking about? Everyone learns the periodic table in elementary school, right?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-56",
   "jp": "そう‥‥だっけ？\\n（いやいや、ここだけだと思うぞ、そんなの。）",
-  "en": "",
+  "en": "Did we...? (No, no, I'm pretty sure that's only at this school.)",
   "box": "message"
  },
  {
   "id": "ev0029-57",
   "jp": "貴重な資源って‥‥レアメタルの一種とか？",
-  "en": "",
+  "en": "This precious resource... Is it some kind of rare metal?",
   "box": "message"
  },
  {
   "id": "ev0029-58",
   "jp": "へえ！　そうきなすったかあ。いい線いってるよ。\\nでも、惜しい！　竜田揚げと唐揚げってところかな。",
-  "en": "",
+  "en": "Ooh! So that's your angle, is it? Not bad at all. But so close! It's like tatsuta-age versus karaage chicken.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-60",
   "jp": "‥‥‥‥。\\n（え～と、たぶん近いけど違う、って意味？）",
-  "en": "",
+  "en": "... (Umm, so she means I'm close, but it's not quite the same thing?)",
   "box": "message"
  },
  {
   "id": "ev0029-61",
   "jp": "そうじゃなくてね、\\nまだ発見されてない元素なんだって。",
-  "en": "",
+  "en": "It's not that. They say it's an element nobody's discovered yet.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-62",
   "jp": "それって、元素周期表３桁の\\nウンウンなんとかってシリーズ？",
-  "en": "",
+  "en": "You mean the three-digit ones on the periodic table, that whole Unun-something-ium series?",
   "box": "message"
  },
  {
   "id": "ev0029-63",
   "jp": "そうかもね。‥‥まあ、あくまでも噂なんだけど、\\n胸躍っちゃう話だよね！",
-  "en": "",
+  "en": "Maybe so. ...Well, it's only a rumor, but doesn't it make your heart dance?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-64",
   "jp": "そこまで！？\\n（涼花って元素マニアなのか？）",
-  "en": "",
+  "en": "That much!? (Is Suzuka an element geek?)",
   "box": "message"
  },
  {
   "id": "ev0029-65",
   "jp": "さて、用事は済んだし、教室棟に戻ろっか。",
-  "en": "",
+  "en": "Well, our errand's done, so shall we head back to the Classroom Building?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0029-68",
   "jp": "（こうして僕は研究棟の新たな噂をゲットした！）",
-  "en": "",
+  "en": "(And so, I scored a brand-new rumor about the Research Building!)",
   "box": "message"
  },
  {
   "id": "ev0029-69",
   "jp": "（‥‥たぶん、\\n　この先、なんの役にも立たないだろうけど。）",
-  "en": "",
+  "en": "(...Not that it'll ever be the slightest bit of use to me, probably.)",
   "box": "message"
  },
  {
   "id": "ev0029-72",
   "jp": "体力が少し上がった\\n学力が上がった",
-  "en": "",
+  "en": "Stamina rose a little{br}Academics rose",
   "box": "message"
  },
  {
   "id": "ev0029-169",
   "jp": "ただの都市伝説だって",
-  "en": "",
+  "en": "It's just an urban legend",
   "box": "choice"
  },
  {
   "id": "ev0029-170",
   "jp": "おおっ、すっげー！！",
-  "en": "",
+  "en": "Ooh, that's awesome!!",
   "box": "choice"
  },
  {
   "id": "ev0029-171",
   "jp": "レアメタルの一種？",
-  "en": "",
+  "en": "Some kind of rare metal?",
   "box": "choice"
  }
 ]

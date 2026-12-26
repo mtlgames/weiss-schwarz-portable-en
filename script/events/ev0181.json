@@ -2,148 +2,148 @@
  {
   "id": "ev0181-21",
   "jp": "（それにしても昼休みって、あっと言う間に\\n　終わるよな‥‥。もう少し長くてもバチは‥‥）",
-  "en": "",
+  "en": "(Man, lunch break is always over in a flash... Would it kill them to make it a little longer...?)",
   "box": "message"
  },
  {
   "id": "ev0181-24",
   "jp": "（‥‥って、あれ‥‥？）",
-  "en": "",
+  "en": "(...Wait, huh...?)",
   "box": "message"
  },
  {
   "id": "ev0181-25",
   "jp": "天珀さん、どこ行くの？ \\nもうすぐ午後の授業が始まっちゃうよ？",
-  "en": "",
+  "en": "Where are you going, Ameku-san? Afternoon classes are about to start.",
   "box": "message"
  },
  {
   "id": "ev0181-27",
   "jp": "これから研究棟に行かないといけないのよ。",
-  "en": "",
+  "en": "I have to go to the Research Building now.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0181-29",
   "jp": "研究棟？\\n物理の授業、移動になったの？",
-  "en": "",
+  "en": "The Research Building? Did they move our physics class there?",
   "box": "message"
  },
  {
   "id": "ev0181-30",
   "jp": "そうじゃなくて、ちょっとした用事があるの。\\nだから、午後の授業は休むことになるわ。",
-  "en": "",
+  "en": "No, I have a small matter to attend to. That's why I'll be absent from afternoon classes.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0181-32",
   "jp": "それから、帰りのホームルームの仕切りだけど、\\n副委員のあなたにお願いするわね。",
-  "en": "",
+  "en": "And as for running homeroom at the end of the day, I'm leaving that to you, since you're the vice rep.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0181-34",
   "jp": "うん、わかった。任せてよ！",
-  "en": "",
+  "en": "Okay, got it. Leave it to me!",
   "box": "message"
  },
  {
   "id": "ev0181-35",
   "jp": "じゃあ、よろしくね。",
-  "en": "",
+  "en": "I'm counting on you, then.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0181-37",
   "jp": "えーっ、イヤだなあ‥‥。",
-  "en": "",
+  "en": "Whaaat? I don't wanna...",
   "box": "message"
  },
  {
   "id": "ev0181-38",
   "jp": "小１時間教育したいところだけど、あいにく今は\\n時間がないの。だから、ひと言だけ言っておくわ。",
-  "en": "",
+  "en": "I'd love to spend the better part of an hour educating you, but unfortunately, I have no time. So I'll say just this.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0181-40",
   "jp": "やりなさい！",
-  "en": "",
+  "en": "Do it!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0181-43",
   "jp": "‥‥って、無駄な時間を取らせないで。\\n私、急いでるんだから！",
-  "en": "",
+  "en": "...Honestly, don't make me waste my time. I'm in a hurry!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0181-45",
   "jp": "授業を休む程、大切な用事ってなんなの？",
-  "en": "",
+  "en": "What's so important that you have to miss class for it?",
   "box": "message"
  },
  {
   "id": "ev0181-46",
   "jp": "‥‥あなたには関係ないことよ。\\nそれより、さっきの返事は？",
-  "en": "",
+  "en": "...That doesn't concern you. More importantly, what's your answer?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0181-48",
   "jp": "副委員だからね。役割はちゃんと果たすよ。",
-  "en": "",
+  "en": "I'm the vice rep, right? I'll do my job properly.",
   "box": "message"
  },
  {
   "id": "ev0181-49",
   "jp": "安心した。\\n‥‥じゃあ、よろしくね。",
-  "en": "",
+  "en": "That's a relief. ...I'm counting on you, then.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0181-51",
   "jp": "（‥‥ずいぶん慌てていたようだけど、\\n　そんなに大事な用なのかな‥‥？）",
-  "en": "",
+  "en": "(...She seemed to be in a real rush. Is it really that important...?)",
   "box": "message"
  },
  {
   "id": "ev0181-52",
   "jp": "（今朝の遅刻と、なにか関係あるとか‥‥。）",
-  "en": "",
+  "en": "(Maybe it's got something to do with her being late this morning...)",
   "box": "message"
  },
  {
   "id": "ev0181-53",
   "jp": "（おっと、やっべー！\\n　急いで教室に戻らないと‥‥！！）",
-  "en": "",
+  "en": "(Whoa, crap! I'd better hurry back to the classroom...!!)",
   "box": "message"
  },
  {
   "id": "ev0181-136",
   "jp": "任せてよ！",
-  "en": "",
+  "en": "Leave it to me!",
   "box": "choice"
  },
  {
   "id": "ev0181-137",
   "jp": "イヤだなあ‥‥",
-  "en": "",
+  "en": "I don't wanna...",
   "box": "choice"
  },
  {
   "id": "ev0181-138",
   "jp": "用事ってなに？",
-  "en": "",
+  "en": "What do you have to do?",
   "box": "choice"
  }
 ]

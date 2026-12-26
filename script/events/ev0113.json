@@ -2,700 +2,700 @@
  {
   "id": "ev0113-27",
   "jp": "（それはそうと、ひとりで回るのもなんだし、\\n　襟沢先輩を誘ってみようかな。）",
-  "en": "",
+  "en": "(Anyway, it's no fun going around alone. Maybe I'll try inviting Erizawa-senpai.)",
   "box": "message"
  },
  {
   "id": "ev0113-28",
   "jp": "おはようございます、襟沢先輩。",
-  "en": "",
+  "en": "Good morning, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0113-30",
   "jp": "ああ、{p1}か。おはよう。",
-  "en": "",
+  "en": "Oh, {p1}. Mornin'.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-32",
   "jp": "いやあ、すごいですね、ここの文化祭。\\n普通の学校のとは比べ物にならないですよ！",
-  "en": "",
+  "en": "Man, the culture festival here is amazing. A normal school's doesn't even compare!",
   "box": "message"
  },
  {
   "id": "ev0113-33",
   "jp": "そうだな。あたしもそう思うよ。\\nこーゆー雰囲気、キライじゃないな。",
-  "en": "",
+  "en": "Yeah, I think so too. This kinda mood ain't half bad.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-35",
   "jp": "なら、今日はサボらないわけですね？",
-  "en": "",
+  "en": "So you're not going to skip out today, then?",
   "box": "message"
  },
  {
   "id": "ev0113-36",
   "jp": "あ゛？　あたしにケンカ売りに来たのか？",
-  "en": "",
+  "en": "Hahh? Did ya come here to pick a fight with me?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-38",
   "jp": "いやいや、そうじゃなくて、\\n一緒に回りませんかって誘いに来たんですよ。",
-  "en": "",
+  "en": "No, no, that's not it. I came to ask if you'd like to go around with me.",
   "box": "message"
  },
  {
   "id": "ev0113-39",
   "jp": "はあ？　あたしと？",
-  "en": "",
+  "en": "Huh? With me?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-42",
   "jp": "おいおい、お前、他に誘う相手いねーのか？\\nあたしは群れるのは‥‥。",
-  "en": "",
+  "en": "C'mon, don't ya have anybody else to ask? I don't like runnin' with a pack...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-44",
   "jp": "ふたりなら群れじゃないですよね？",
-  "en": "",
+  "en": "Two people isn't a pack, is it?",
   "box": "message"
  },
  {
   "id": "ev0113-45",
   "jp": "そりゃまー、そーだけどよ‥‥。",
-  "en": "",
+  "en": "Well, yeah, I guess that's true, but...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-47",
   "jp": "お願いします！！",
-  "en": "",
+  "en": "Please, I'm begging you!!",
   "box": "message"
  },
  {
   "id": "ev0113-48",
   "jp": "ちょ、ちょっと待て！\\nこんな所で、そんな大声出すんじゃ‥‥",
-  "en": "",
+  "en": "H-Hey, hold on! Don't go shoutin' like that in a place like this...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-51",
   "jp": "なになに、どーしたの、あの子？　ひそひそ‥‥。",
-  "en": "",
+  "en": "Hey, hey, what's with that boy? Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0113-53",
   "jp": "襟沢にカツアゲされてんじゃね？　ひそひそ‥‥。",
-  "en": "",
+  "en": "Isn't Erizawa shaking him down for money? Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0113-55",
   "jp": "かわいそーにな。　ひそひそ‥‥。",
-  "en": "",
+  "en": "Poor guy. Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0113-56",
   "jp": "うっ‥‥。こ、これは違‥‥！",
-  "en": "",
+  "en": "Ugh... N-No, this ain't what it...!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-58",
   "jp": "だぁーーっ！　わぁったよ！",
-  "en": "",
+  "en": "Daaah! All right, already!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-60",
   "jp": "ありがとうございます！",
-  "en": "",
+  "en": "Thank you so much!",
   "box": "message"
  },
  {
   "id": "ev0113-61",
   "jp": "‥‥たーく、{p1}も変わってんなぁ‥‥。",
-  "en": "",
+  "en": "...Sheesh, you're a real weirdo, {p1}...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-63",
   "jp": "はい？　今、なんて？",
-  "en": "",
+  "en": "Sorry? What did you just say?",
   "box": "message"
  },
  {
   "id": "ev0113-64",
   "jp": "なんでもねーよ。‥‥ほら、とっとと回ろうぜ。",
-  "en": "",
+  "en": "Nothin'. ...C'mon, let's get goin' already.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-66",
   "jp": "ういーっス。",
-  "en": "",
+  "en": "Yes, ma'aaam.",
   "box": "message"
  },
  {
   "id": "ev0113-67",
   "jp": "（食べ物屋、射的、ヨーヨーすくいにお化け屋敷‥‥\\n　僕と襟沢先輩はひと通り文化祭を回った。）",
-  "en": "",
+  "en": "(Food stalls, a shooting gallery, yo-yo fishing, a haunted house... Erizawa-senpai and I made the rounds of the culture festival.)",
   "box": "message"
  },
  {
   "id": "ev0113-68",
   "jp": "これで大方、めぼしい所は回りましたね。\\n‥‥他、どっか行きたいトコとかあります？",
-  "en": "",
+  "en": "I think that covers most of the good spots. ...Is there anywhere else you'd like to go?",
   "box": "message"
  },
  {
   "id": "ev0113-69",
   "jp": "そうだなあ‥‥。\\n‥‥ん？　ああ、そろそろだな。",
-  "en": "",
+  "en": "Lemme think... ...Hm? Oh, it's just about time.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-71",
   "jp": "なにが、そろそろなんですか？",
-  "en": "",
+  "en": "Time for what?",
   "box": "message"
  },
  {
   "id": "ev0113-72",
   "jp": "白黒音楽祭だよ。\\nたしか、特設ステージでやるとか書いてあったよな？",
-  "en": "",
+  "en": "The Shirokuro Music Festival. It said they're doin' it on a special stage, didn't it?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-74",
   "jp": "えーと‥‥パンフパンフっと‥‥。",
-  "en": "",
+  "en": "Um... Pamphlet, pamphlet...",
   "box": "message"
  },
  {
   "id": "ev0113-75",
   "jp": "ああ、はい。１５時からですから、あと５分ですね。",
-  "en": "",
+  "en": "Ah, here it is. It starts at 3 p.m., so that's five minutes from now.",
   "box": "message"
  },
  {
   "id": "ev0113-76",
   "jp": "なら、急がねーと！　ほら、行くぞ、{p1}！",
-  "en": "",
+  "en": "Then we gotta hurry! C'mon, let's go, {p1}!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-80",
   "jp": "私たちのステージはこれで終了です！！",
-  "en": "",
+  "en": "And that's the end of our show!!",
   "box": "message",
   "speaker": "軽音部員Ａ"
  },
  {
   "id": "ev0113-82",
   "jp": "みんな、最後までありがとーっ！！",
-  "en": "",
+  "en": "Thanks for staying till the end, everybodyyy!!",
   "box": "message",
   "speaker": "軽音部員Ｂ"
  },
  {
   "id": "ev0113-85",
   "jp": "（うっわあ‥‥なんか、むっちゃ不機嫌そう‥‥。）",
-  "en": "",
+  "en": "(Yikes... She looks like she's in a really foul mood...)",
   "box": "message"
  },
  {
   "id": "ev0113-86",
   "jp": "あの‥‥先輩？",
-  "en": "",
+  "en": "Um... Senpai?",
   "box": "message"
  },
  {
   "id": "ev0113-87",
   "jp": "‥‥なあ、さっきのステージ、どう思う？",
-  "en": "",
+  "en": "...Hey, what'd ya think of that show just now?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-89",
   "jp": "まあ、まとまってたと思いますよ。\\n３曲ともミスらしいミスはなかったですし。",
-  "en": "",
+  "en": "Well, I thought they were pretty tight. There weren't any real mistakes in any of the three songs.",
   "box": "message"
  },
  {
   "id": "ev0113-90",
   "jp": "‥‥そうか。だとしたら、\\nあたしがあいつらに高望みしてるのかもな‥‥。",
-  "en": "",
+  "en": "...Yeah? Then maybe I'm just expectin' too much from 'em...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-92",
   "jp": "まあ、ところどころボロはありましたけど、\\n彼女たちはアマチュアですし‥‥。",
-  "en": "",
+  "en": "Well, it was a little rough here and there, but they're amateurs, so...",
   "box": "message"
  },
  {
   "id": "ev0113-93",
   "jp": "いや、ステージに立つ以上、プロもアマも関係ねえ。\\n客の甘やかしは奏者をダメにすんだぜ。",
-  "en": "",
+  "en": "Nah, once you're up on a stage, pro or amateur don't matter. When the crowd goes easy on ya, it ruins ya as a player.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-95",
   "jp": "そんなに、ひどかったですか？",
-  "en": "",
+  "en": "Was it really that bad?",
   "box": "message"
  },
  {
   "id": "ev0113-96",
   "jp": "ああ、聴くに堪えられるレベルじゃねーな。\\nあれはダメダメだ。",
-  "en": "",
+  "en": "Yeah, it ain't even at a level you can stand to listen to. That was no good at all.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-98",
   "jp": "プロ級のモノを期待してるわけじゃないけど、\\nうーん、イマイチでしたね。",
-  "en": "",
+  "en": "I'm not expecting pro-level stuff or anything, but... Hmm, it was kind of meh.",
   "box": "message"
  },
  {
   "id": "ev0113-99",
   "jp": "そうだな。確かに音を楽しむのが音楽だけど、\\nあいつらのは『楽しませる』段階じゃねーよな。",
-  "en": "",
+  "en": "Yeah. Sure, music's all about enjoyin' sound, but those girls ain't at the stage of 'makin' other people enjoy it'.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-102",
   "jp": "さて、ここで前半７組が終了しましたので、\\nここで毎年恒例の飛び入り参加を募集しまーす！",
-  "en": "",
+  "en": "All right, that's the first seven groups done, so it's time for our yearly tradition: we're looking for walk-on performers!",
   "box": "message",
   "speaker": "ＭＣ役の放送部員"
  },
  {
   "id": "ev0113-103",
   "jp": "先輩、出たらどうですか？",
-  "en": "",
+  "en": "Why don't you enter, senpai?",
   "box": "message"
  },
  {
   "id": "ev0113-104",
   "jp": "え‥‥？　いや、あたしが歌ったらマズいだろ？",
-  "en": "",
+  "en": "Huh...? Nah, it'd be bad if I sang, wouldn't it?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-106",
   "jp": "ああ、そっか。\\nＥｉであることがバレちゃいますよね‥‥。",
-  "en": "",
+  "en": "Oh, right. They'd find out that you're Ei...",
   "box": "message"
  },
  {
   "id": "ev0113-107",
   "jp": "じゃあ、演奏だけってのはどうです？\\nそれなら、気付かれませんって！",
-  "en": "",
+  "en": "Then how about just playing? Nobody will notice that way!",
   "box": "message"
  },
  {
   "id": "ev0113-108",
   "jp": "ああ、その手があるな。",
-  "en": "",
+  "en": "Ohh, there's that trick.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-110",
   "jp": "え‥‥？　いや、あたしは遠慮するよ。",
-  "en": "",
+  "en": "Huh...? Nah, I'll pass.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-112",
   "jp": "どうしてです？　先輩なら優勝狙えるんじゃ？",
-  "en": "",
+  "en": "Why? You could go for first place, couldn't you, senpai?",
   "box": "message"
  },
  {
   "id": "ev0113-113",
   "jp": "ごほっごほっ‥‥\\n実は昨夜からノドの調子が悪くてな‥‥。",
-  "en": "",
+  "en": "*Cough, cough*... Truth is, my throat's been actin' up since last night...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-115",
   "jp": "そうなんですか‥‥。\\nなら、演奏だけってのはどうです？",
-  "en": "",
+  "en": "Oh, I see... Then how about just playing?",
   "box": "message"
  },
  {
   "id": "ev0113-116",
   "jp": "ああ‥‥その手があったか‥‥。",
-  "en": "",
+  "en": "Ohh... I never thought of that...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-118",
   "jp": "（こうして、襟沢先輩は飛び入りという形で\\n　白黒音楽祭のステージに立った。）",
-  "en": "",
+  "en": "(And so Erizawa-senpai took the stage of the Shirokuro Music Festival as a walk-on.)",
   "box": "message"
  },
  {
   "id": "ev0113-119",
   "jp": "（先輩の演奏は、イントロだけで\\n　既に桁違いの実力差を見せつけていた。）",
-  "en": "",
+  "en": "(From the intro alone, senpai's playing was already showing off a skill in a whole different league.)",
   "box": "message"
  },
  {
   "id": "ev0113-120",
   "jp": "（他の出場者の顔がこわばるその様子に、\\n　自然と持ち上がる頬を抑えられない。）",
-  "en": "",
+  "en": "(The other contestants' faces went stiff, and seeing that, I couldn't keep the corners of my mouth from creeping up.)",
   "box": "message"
  },
  {
   "id": "ev0113-121",
   "jp": "（ド肝を抜かれたのは出場者だけではなかった。\\n　観客も、そして審査員もその衝撃を隠せない。）",
-  "en": "",
+  "en": "(The contestants weren't the only ones who were floored. The audience, and even the judges, couldn't hide their shock.)",
   "box": "message"
  },
  {
   "id": "ev0113-122",
   "jp": "（しかし、それが歓声に変わるのに、\\n　さして時間は掛からなかった。）",
-  "en": "",
+  "en": "(But it didn't take very long for that to turn into cheers.)",
   "box": "message"
  },
  {
   "id": "ev0113-123",
   "jp": "（手拍子が生み出す天地を揺るがすような轟音は、\\n　僕の鼓膜を心地よいリズムで連打しまくる。）",
-  "en": "",
+  "en": "(The clapping made a roar that shook heaven and earth, and it hammered my eardrums with a wonderful rhythm.)",
   "box": "message"
  },
  {
   "id": "ev0113-124",
   "jp": "（やっぱり、先輩はスゲーや！\\n　ヴォーカルレスでもこれだけ魅了できるなんて！）",
-  "en": "",
+  "en": "(Senpai really is incredible! She can captivate people this much without even singing!)",
   "box": "message"
  },
  {
   "id": "ev0113-125",
   "jp": "な、なんだ！？\\n（ステージの音響機材が、いきなり崩れた！？）",
-  "en": "",
+  "en": "Wh-What the!? (The sound equipment on the stage just collapsed!?)",
   "box": "message"
  },
  {
   "id": "ev0113-127",
   "jp": "やあっと見つけたぜ、襟沢ぁっ！",
-  "en": "",
+  "en": "Finally found ya, Erizawaaa!",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0113-128",
   "jp": "（あれは、前に先輩に瞬殺されたゴミ～な人たち！）",
-  "en": "",
+  "en": "(It's those gaaarbage guys senpai flattened in seconds that time!)",
   "box": "message"
  },
  {
   "id": "ev0113-130",
   "jp": "あん時ゃあ、よくもやってくれたなあ、アーン！",
-  "en": "",
+  "en": "You really did a number on us back then, huhhh!?",
   "box": "message",
   "speaker": "不良Ｂ"
  },
  {
   "id": "ev0113-132",
   "jp": "今日はギッタンギッタンにしてやるぜ！",
-  "en": "",
+  "en": "Today we're gonna beat you to a pulp!",
   "box": "message",
   "speaker": "不良Ｃ"
  },
  {
   "id": "ev0113-134",
   "jp": "襟沢、覚悟しやがれ！",
-  "en": "",
+  "en": "Prepare yourself, Erizawa!",
   "box": "message",
   "speaker": "不良Ｄ"
  },
  {
   "id": "ev0113-135",
   "jp": "あたしの演奏を台無しにしてくれた罪、\\n片手足で済むと思うなよ？",
-  "en": "",
+  "en": "You just wrecked my performance. Don't think you're gettin' off with just one arm and one leg.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-137",
   "jp": "（やべっ！　マジでキレてるよ、先輩！\\n　なんとかしなきゃ‥‥！）",
-  "en": "",
+  "en": "(Uh-oh! She's seriously lost it! I've got to do something...!)",
   "box": "message"
  },
  {
   "id": "ev0113-138",
   "jp": "ここじゃ、みんなに迷惑が掛かる！　表へ出やがれ！",
-  "en": "",
+  "en": "You're bothering everybody in here! Take it outside!",
   "box": "message"
  },
  {
   "id": "ev0113-139",
   "jp": "お前は確か、襟沢の舎弟！？",
-  "en": "",
+  "en": "Hey, aren't you Erizawa's lackey!?",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0113-140",
   "jp": "舎弟のクセにナマイキな！",
-  "en": "",
+  "en": "You've got some nerve for a lackey!",
   "box": "message",
   "speaker": "不良Ｂ"
  },
  {
   "id": "ev0113-141",
   "jp": "いや、僕は舎弟じゃ‥‥",
-  "en": "",
+  "en": "No, I'm not her lackey...",
   "box": "message"
  },
  {
   "id": "ev0113-143",
   "jp": "{family}君って、襟沢先輩の舎弟だったんだ。\\nひそひそ‥‥。",
-  "en": "",
+  "en": "So {family}-kun was Erizawa-senpai's lackey. Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0113-145",
   "jp": "あんなにおとなしそうなキャラなのに、意外～。\\nひそひそ‥‥。",
-  "en": "",
+  "en": "And he seems like such a quiet guy, tooo. What a surprise. Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0113-146",
   "jp": "（ううう‥‥みんな、誤解し始めてるし‥‥。）",
-  "en": "",
+  "en": "(Uuugh... Now everybody's starting to get the wrong idea...)",
   "box": "message"
  },
  {
   "id": "ev0113-147",
   "jp": "（‥‥なんて、嘆いてる場合じゃないよな。）",
-  "en": "",
+  "en": "(...But this is no time to be moping about it.)",
   "box": "message"
  },
  {
   "id": "ev0113-148",
   "jp": "と、とにかく！　とっとと表に出ろっ！",
-  "en": "",
+  "en": "A-Anyway! Get outside, right now!",
   "box": "message"
  },
  {
   "id": "ev0113-149",
   "jp": "せりゃっ！",
-  "en": "",
+  "en": "Seryah!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-151",
   "jp": "ぐふぃいい～～～っ！！",
-  "en": "",
+  "en": "Gufweeeeeh!!",
   "box": "message",
   "speaker": "不良Ａ"
  },
  {
   "id": "ev0113-152",
   "jp": "（よ、弱っ！　またも瞬殺じゃん！\\n　てゆーか、先輩が強すぎるのか‥‥。）",
-  "en": "",
+  "en": "(H-He's so weak! Flattened in seconds again! Or maybe senpai's just too strong...)",
   "box": "message"
  },
  {
   "id": "ev0113-153",
   "jp": "‥‥もう２度とそのツラを見せるな。\\nこっから先は命の保証はしねーからな。",
-  "en": "",
+  "en": "...Don't ever show me that face again. Next time, I ain't guaranteein' you'll live.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-155",
   "jp": "いや、気絶してる相手に言っても‥‥。",
-  "en": "",
+  "en": "Uh, he's out cold. I don't think he can hear you...",
   "box": "message"
  },
  {
   "id": "ev0113-156",
   "jp": "ふう‥‥今日は助かったよ。",
-  "en": "",
+  "en": "Whew... You saved me today.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-158",
   "jp": "はい？　僕、なにかしましたっけ？",
-  "en": "",
+  "en": "Sorry? Did I do something?",
   "box": "message"
  },
  {
   "id": "ev0113-159",
   "jp": "お前があの時、表に出るように言わなかったら、\\n体育館まで担架が４つ来るところだった。",
-  "en": "",
+  "en": "If you hadn't told 'em to take it outside back there, we'd have had four stretchers comin' to the gym.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-161",
   "jp": "えーと‥‥。\\n（恐ろしいこと、しれっと言うなあ、この人。）",
-  "en": "",
+  "en": "Um... (She says such terrifying things without batting an eye.)",
   "box": "message"
  },
  {
   "id": "ev0113-162",
   "jp": "ああ、それはそうと、\\n白黒音楽祭‥‥どうなったんでしょうね？",
-  "en": "",
+  "en": "Oh, by the way, I wonder what happened with the Shirokuro Music Festival...",
   "box": "message"
  },
  {
   "id": "ev0113-163",
   "jp": "さあな。\\n今さら体育館になんて、戻れるわけねーしなあ。",
-  "en": "",
+  "en": "Who knows. It ain't like we can go back to the gym now.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-165",
   "jp": "ったく、奴らが来なけりゃ、最後まで出来たのによ！\\nああっ、なんか、またムカついてきた！",
-  "en": "",
+  "en": "Damn it, if those guys hadn't shown up, I could've played to the end! Aaagh, I'm gettin' pissed off all over again!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-167",
   "jp": "お、落ち着いてください！\\nフラストレーションな気持ちはよくわかります！",
-  "en": "",
+  "en": "P-Please calm down! I totally understand how frustrated you are!",
   "box": "message"
  },
  {
   "id": "ev0113-168",
   "jp": "でも、学園祭だけがステージってわけじゃないです。\\nまた今度、他の所で天辺に立ちましょう。",
-  "en": "",
+  "en": "But the school festival isn't the only stage there is. Let's go take the top spot somewhere else next time.",
   "box": "message"
  },
  {
   "id": "ev0113-169",
   "jp": "でも、学園祭だけがステージってわけじゃないです。\\nまた今度、他の所で聴かせてください。",
-  "en": "",
+  "en": "But the school festival isn't the only stage there is. Please let me hear you play somewhere else next time.",
   "box": "message"
  },
  {
   "id": "ev0113-170",
   "jp": "そうだな‥‥。",
-  "en": "",
+  "en": "Yeah...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-172",
   "jp": "‥‥あっ、もうすぐ後夜祭が始まるみたいですね。\\nどうです、一緒に？",
-  "en": "",
+  "en": "...Oh, looks like the after-party's about to start. Want to go together?",
   "box": "message"
  },
  {
   "id": "ev0113-173",
   "jp": "いや。そんな所に、乱闘騒ぎの張本人がいたら、\\n周囲の奴ら、ドン引きするだろ？",
-  "en": "",
+  "en": "Nah. If the one who started that whole brawl shows up there, everybody around's gonna be creeped out, right?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-175",
   "jp": "ああ、それはそうですね‥‥。\\nじゃあ、僕も出るのはやめときます。",
-  "en": "",
+  "en": "Ah, that's true... Then I won't go either.",
   "box": "message"
  },
  {
   "id": "ev0113-176",
   "jp": "‥‥んじゃ、またな。",
-  "en": "",
+  "en": "...Well, see ya.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-178",
   "jp": "ああ、{p1}。",
-  "en": "",
+  "en": "Oh, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-180",
   "jp": "なんですか、先輩？",
-  "en": "",
+  "en": "What is it, senpai?",
   "box": "message"
  },
  {
   "id": "ev0113-181",
   "jp": "‥‥今年の文化祭、今までン中でサイコーだったぜ。",
-  "en": "",
+  "en": "...This year's culture festival was the best one I ever had.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0113-184",
   "jp": "（襟沢先輩にとって最後の文化祭、\\n　最高って言ってもらえて嬉しかったけど‥‥）",
-  "en": "",
+  "en": "(It was Erizawa-senpai's last culture festival, and I was happy to hear her call it the best, but...)",
   "box": "message"
  },
  {
   "id": "ev0113-185",
   "jp": "（できることなら、あのステージ、\\n　最後までやらせてあげたかったな‥‥。）",
-  "en": "",
+  "en": "(If only I could have, I'd have let her play on that stage right to the end...)",
   "box": "message"
  },
  {
   "id": "ev0113-311",
   "jp": "まとまってたと思いますよ",
-  "en": "",
+  "en": "I thought they were pretty tight",
   "box": "choice"
  },
  {
   "id": "ev0113-312",
   "jp": "アマチュアですから‥‥",
-  "en": "",
+  "en": "Well, they're amateurs...",
   "box": "choice"
  },
  {
   "id": "ev0113-313",
   "jp": "うーん、イマイチ",
-  "en": "",
+  "en": "Hmm, kind of meh",
   "box": "choice"
  }
 ]

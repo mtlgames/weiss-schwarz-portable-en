@@ -2,129 +2,129 @@
  {
   "id": "ev0245-20",
   "jp": "（う、運動でもしようかと外に出たはいいけど‥‥\\n　寒い！　今日は寒すぎる！）",
-  "en": "",
+  "en": "(I-I came outside thinking I'd get some exercise, but... It's cold! It's way too cold today!)",
   "box": "message"
  },
  {
   "id": "ev0245-23",
   "jp": "（運動は中止、中止！\\n　早く暖かいところに逃げ込もう‥‥。）",
-  "en": "",
+  "en": "(Exercise is canceled, canceled! I've gotta escape to someplace warm, and fast...)",
   "box": "message"
  },
  {
   "id": "ev0245-24",
   "jp": "（どこにしようか‥‥ん、そういえば、\\n　こないだアリアが言ってたっけ。）",
-  "en": "",
+  "en": "(But where...? Hm, come to think of it, Aria said something the other day.)",
   "box": "message"
  },
  {
   "id": "ev0245-25",
   "jp": "（『暖をとりたい時は、プールを利用するのがいい』\\n　‥‥って。）",
-  "en": "",
+  "en": "('When you wish to warm yourself, the pool is a good place to go'... or something like that.)",
   "box": "message"
  },
  {
   "id": "ev0245-26",
   "jp": "（うう‥‥体に寒さがしみる‥‥。多少の不安は\\n　あるけど、ものは試しで行ってみるか！）",
-  "en": "",
+  "en": "(Urgh... The cold's cutting right through me... I'm a little uneasy about it, but it's worth a shot!)",
   "box": "message"
  },
  {
   "id": "ev0245-27",
   "jp": "（ああ、暖かい‥‥外とは別世界だな、ここは。\\n　まるで年中無休の亜熱帯だよ。）",
-  "en": "",
+  "en": "(Ahh, it's so warm... It's a whole different world in here. Like the subtropics, all year round.)",
   "box": "message"
  },
  {
   "id": "ev0245-28",
   "jp": "（しかも、休み時間にサンルーム代わりに使う生徒も\\n　あまりいないし、ちょっとした穴場だな。）",
-  "en": "",
+  "en": "(And not many students use it as a sunroom during breaks, so it's kind of a hidden gem.)",
   "box": "message"
  },
  {
   "id": "ev0245-29",
   "jp": "（さて、それじゃあ昼寝でも‥‥。）",
-  "en": "",
+  "en": "(Now then, maybe I'll take a nap...)",
   "box": "message"
  },
  {
   "id": "ev0245-31",
   "jp": "きゃはは、くすぐったいのだ、アレクサンドロスよ。",
-  "en": "",
+  "en": "Kyahaha! That tickles, Alexandros.",
   "box": "message",
   "speaker": "アリアの声"
  },
  {
   "id": "ev0245-33",
   "jp": "（今の声はアリア？　アレクサンドロスってことは、\\n　呉尾先輩と一緒なのか。）",
-  "en": "",
+  "en": "(Was that Aria's voice? If she's talking to Alexandros, she must be with Kureo-senpai.)",
   "box": "message"
  },
  {
   "id": "ev0245-34",
   "jp": "（相手が呉尾先輩となると‥‥なにか失礼なこと\\n　してないか心配だな。ちょっと見てくるか‥‥。）",
-  "en": "",
+  "en": "(If it's Kureo-senpai she's with... I'm worried she's being rude to her. Maybe I should go take a look...)",
   "box": "message"
  },
  {
   "id": "ev0245-43",
   "jp": "やあ、アリア。\\nこんにちは、呉尾先輩。",
-  "en": "",
+  "en": "Hey, Aria. Hello, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0245-46",
   "jp": "（まあ、アリアに教えてもらったから、\\n　いまここにいるんだけどね。）",
-  "en": "",
+  "en": "(Well, I'm only here now because Aria told me about it.)",
   "box": "message"
  },
  {
   "id": "ev0245-57",
   "jp": "（この状況‥‥もしかしてアリアの情報って、\\n　呉尾先輩が発信元で僕に伝わったものなのかな？）",
-  "en": "",
+  "en": "(Wait, looking at this... Did Aria's tip actually start with Kureo-senpai and then get passed on to me?)",
   "box": "message"
  },
  {
   "id": "ev0245-58",
   "jp": "あ、それはそうと、アリア。\\n呉尾先輩に失礼なこと言ってないだろうね？",
-  "en": "",
+  "en": "Oh, by the way, Aria. You haven't said anything rude to Kureo-senpai, have you?",
   "box": "message"
  },
  {
   "id": "ev0245-59",
   "jp": "言うわけがなかろう！　なあ、菜々よ。",
-  "en": "",
+  "en": "Of course I have not! Is that not so, Nana?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0245-119",
   "jp": "‥‥いや、そういうのはいいから。",
-  "en": "",
+  "en": "...No, we really don't need any of that.",
   "box": "message"
  },
  {
   "id": "ev0245-125",
   "jp": "体力が少し上がった\\n幸運がすごく上がった",
-  "en": "",
+  "en": "Stamina rose a little{br}Luck rose a lot",
   "box": "message"
  },
  {
   "id": "ev0245-127",
   "jp": "アリア の信頼度が少し上がった",
-  "en": "",
+  "en": "Aria's Trust rose a little",
   "box": "message"
  },
  {
   "id": "ev0245-128",
   "jp": "アリア の信頼度が上がった",
-  "en": "",
+  "en": "Aria's Trust rose",
   "box": "message"
  },
  {
   "id": "ev0245-129",
   "jp": "アリア の信頼度がすごく上がった",
-  "en": "",
+  "en": "Aria's Trust rose a lot",
   "box": "message"
  }
 ]

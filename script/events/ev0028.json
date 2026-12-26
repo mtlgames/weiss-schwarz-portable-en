@@ -2,211 +2,211 @@
  {
   "id": "ev0028-19",
   "jp": "（放課後の学校を散策も、けっこう楽しいもんだな。\\n　前の学校にはない部もたくさんあるし。）",
-  "en": "",
+  "en": "(Wandering around the school after class is actually pretty fun. They've got lots of clubs my old school didn't.)",
   "box": "message"
  },
  {
   "id": "ev0028-22",
   "jp": "（次は美術室を見てみよっと。\\n　まあ、定番の美術部だろうけど。）",
-  "en": "",
+  "en": "(Let's check out the art room next. Well, I'm sure it's just your standard art club.)",
   "box": "message"
  },
  {
   "id": "ev0028-23",
   "jp": "失礼しまーす。ちょっと見学させてください。",
-  "en": "",
+  "en": "Excuse me. Mind if I have a look around?",
   "box": "message"
  },
  {
   "id": "ev0028-24",
   "jp": "あれ‥‥涼花？　君は美術部だったの？",
-  "en": "",
+  "en": "Huh...? Suzuka? Are you in the art club?",
   "box": "message"
  },
  {
   "id": "ev0028-26",
   "jp": "ううん。今日は美術部の友達に頼まれちゃって、\\nちょっとモデルをね‥‥。",
-  "en": "",
+  "en": "Nope. A friend in the art club asked me for a favor today, so I'm doing a little modeling...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0028-28",
   "jp": "モデル？　‥‥でも、誰もいないけど？",
-  "en": "",
+  "en": "Modeling? ...But there's nobody here.",
   "box": "message"
  },
  {
   "id": "ev0028-29",
   "jp": "今は休憩中なんだよ。\\n私も描いてる子も少し疲れちゃったから。",
-  "en": "",
+  "en": "We're on a break right now. The girl who's drawing me and I both got a little tired.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0028-30",
   "jp": "モデルって言ったけど‥‥\\nまさか、ヌ、ヌードじゃないよな‥‥！？",
-  "en": "",
+  "en": "You said modeling, but... They're not making you wear some e-embarrassing costume, are they...!?",
   "box": "message"
  },
  {
   "id": "ev0028-31",
   "jp": "ええっ！？　なワケないじゃないっ！！\\n{given}くんのエッチ、スケッチ、ペンタッチ！",
-  "en": "",
+  "en": "Whaaat!? Of course not!! {given}-kun, you brat, you rat, you paint splat!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0028-33",
   "jp": "ご、ごめん！\\n（ペ、ペンタッチ！？）",
-  "en": "",
+  "en": "S-Sorry! (P-Paint splat!?)",
   "box": "message"
  },
  {
   "id": "ev0028-34",
   "jp": "でも、いかがわしい気持ちで言ったんじゃないんだ。\\nつい心配になってさ‥‥。",
-  "en": "",
+  "en": "I wasn't trying to tease you, honest. I just got worried, that's all...",
   "box": "message"
  },
  {
   "id": "ev0028-35",
   "jp": "そ、そうだったんだ‥‥。\\nえっと‥‥早とちりしちゃってゴメンね‥‥。",
-  "en": "",
+  "en": "O-Oh, is that why... Um... Sorry for jumping to conclusions...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0028-37",
   "jp": "それにしてもモデルかあ‥‥。動かないのって、\\nけっこうキツいんだろ？　涼花に務まるの？",
-  "en": "",
+  "en": "Still, modeling, huh... Isn't it pretty tough to stay still? Are you cut out for that, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0028-38",
   "jp": "えへへ‥‥自分でも\\n安請け合いしちゃったと思ってたり‥‥。",
-  "en": "",
+  "en": "Ehehe... I've been thinking I might have said yes a little too easily myself...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0028-39",
   "jp": "ははは‥‥。\\nじっとしてるの、昔っから苦手だったもんなあ。",
-  "en": "",
+  "en": "Hahaha... You never were any good at sitting still, even back then.",
   "box": "message"
  },
  {
   "id": "ev0028-40",
   "jp": "ああ、でも、引き受けたからには、\\n最後までやり抜くつもりだよ、絶対。",
-  "en": "",
+  "en": "Oh, but now that I've agreed to it, I'm going to see it through to the end. Definitely.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0028-42",
   "jp": "そっか。頑張れよ。",
-  "en": "",
+  "en": "I see. Good luck.",
   "box": "message"
  },
  {
   "id": "ev0028-43",
   "jp": "うん！",
-  "en": "",
+  "en": "Thanks!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0028-45",
   "jp": "涼花がモデルなら僕も描いてみたいかなあ。",
-  "en": "",
+  "en": "If you're the model, Suzuka, I kind of want to draw you, too.",
   "box": "message"
  },
  {
   "id": "ev0028-46",
   "jp": "男子のは、さすがに照れくさいかなあ‥‥。",
-  "en": "",
+  "en": "I'd be a bit too embarrassed with a boy drawing me...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0028-47",
   "jp": "そっかあ、残念。",
-  "en": "",
+  "en": "Aw, too bad.",
   "box": "message"
  },
  {
   "id": "ev0028-49",
   "jp": "あら？　どちらさん？",
-  "en": "",
+  "en": "Oh? And who's this?",
   "box": "message",
   "speaker": "美術部員・女子"
  },
  {
   "id": "ev0028-50",
   "jp": "ああ、彼は隣のクラスにきた４月からの転校生で、\\n私の幼馴染みなの。",
-  "en": "",
+  "en": "Oh, he transferred into the class next door in April. He's a childhood friend of mine.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0028-51",
   "jp": "どうも、{family}です。",
-  "en": "",
+  "en": "Hi, I'm {family}.",
   "box": "message"
  },
  {
   "id": "ev0028-52",
   "jp": "そうなんだ。\\nああ、せっかくだし、見学してきます？",
-  "en": "",
+  "en": "Oh, I see. Well, since you're here, would you like to stay and watch?",
   "box": "message",
   "speaker": "美術部員・女子"
  },
  {
   "id": "ev0028-53",
   "jp": "いや、邪魔しちゃ悪いし、僕はここで。",
-  "en": "",
+  "en": "No, I wouldn't want to get in the way, so I'll be going.",
   "box": "message"
  },
  {
   "id": "ev0028-54",
   "jp": "そっか‥‥\\nじゃあ、またね。",
-  "en": "",
+  "en": "Oh... Well, see you later.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0028-56",
   "jp": "あ、うん。",
-  "en": "",
+  "en": "Oh, yeah.",
   "box": "message"
  },
  {
   "id": "ev0028-57",
   "jp": "（涼花がモデルねえ‥‥。\\n　ま、あんだけかわいけりゃ依頼はくるか。）",
-  "en": "",
+  "en": "(Suzuka as a model, huh... Well, when you're that cute, I guess people are going to ask.)",
   "box": "message"
  },
  {
   "id": "ev0028-58",
   "jp": "（でも、見学のお誘い断ったのは、\\n　もったいなかったかも‥‥。）",
-  "en": "",
+  "en": "(But maybe it was a waste to turn down that invitation to watch...)",
   "box": "message"
  },
  {
   "id": "ev0028-148",
   "jp": "まさか、ヌード！？ ",
-  "en": "",
+  "en": "In some embarrassing costume!? ",
   "box": "choice"
  },
  {
   "id": "ev0028-149",
   "jp": "涼花に務まるの？",
-  "en": "",
+  "en": "Is Suzuka cut out for that?",
   "box": "choice"
  },
  {
   "id": "ev0028-150",
   "jp": "僕も描いてみたい",
-  "en": "",
+  "en": "I want to draw you, too",
   "box": "choice"
  }
 ]

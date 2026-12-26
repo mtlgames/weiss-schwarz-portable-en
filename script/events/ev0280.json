@@ -2,433 +2,433 @@
  {
   "id": "ev0280-21",
   "jp": "（よし、今日は体力温存だ。\\n　‥‥というわけで、２度寝決定。）",
-  "en": "",
+  "en": "(All right, today I'm saving my strength. ...Which means it's decided: I'm going back to sleep.)",
   "box": "message"
  },
  {
   "id": "ev0280-24",
   "jp": "（おやすみなさい‥‥。）",
-  "en": "",
+  "en": "(Good night...)",
   "box": "message"
  },
  {
   "id": "ev0280-26",
   "jp": "いつまで寝ておるつもりだ？\\n早く起きよ、{given}。",
-  "en": "",
+  "en": "How long do you intend to sleep? Wake up at once, {given}.",
   "box": "message",
   "speaker": "アリアの声"
  },
  {
   "id": "ev0280-28",
   "jp": "（あれ‥‥？\\n　僕、アリアの夢、見てるのかな‥‥？）",
-  "en": "",
+  "en": "(Huh...? Am I having a dream about Aria...?)",
   "box": "message"
  },
  {
   "id": "ev0280-29",
   "jp": "ほう‥‥わたしのモーニングコールでもおきぬか。\\nならば、次の手段に打って出るとしようかのぅ。",
-  "en": "",
+  "en": "Oho... So even my wake-up call does not rouse you. Then I suppose I shall have to resort to my next measure.",
   "box": "message",
   "speaker": "アリアの声"
  },
  {
   "id": "ev0280-31",
   "jp": "ふうー。ふうー。",
-  "en": "",
+  "en": "Fwoo. Fwoo.",
   "box": "message",
   "speaker": "アリアの声"
  },
  {
   "id": "ev0280-33",
   "jp": "（あっ{i:ea4f}　僕の耳に息がぁ‥‥はふ～ん‥‥{i:ea4f}\\n　‥‥って、やけにリアルなんだけど‥‥？）",
-  "en": "",
+  "en": "(Ah{i:ea4f} Something's blowing in my eaaar... Hee hee, that tickles...{i:ea4f} ...Wait, isn't this awfully real...?)",
   "box": "message"
  },
  {
   "id": "ev0280-35",
   "jp": "おお、やっと起きたか。\\nおはよう、{given}。",
-  "en": "",
+  "en": "Oh, you are awake at last. Good morning, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-37",
   "jp": "ああ、おはよう、アリア‥‥。",
-  "en": "",
+  "en": "Oh, good morning, Aria...",
   "box": "message"
  },
  {
   "id": "ev0280-38",
   "jp": "‥‥って、ちょっと待てい！\\nなんで君がここに！？",
-  "en": "",
+  "en": "...Wait, hold it right there! What are you doing here!?",
   "box": "message"
  },
  {
   "id": "ev0280-39",
   "jp": "べつによいではないか。\\n{given}は、わたしの運命の人なのだぞ？",
-  "en": "",
+  "en": "What does it matter? You are my destined one, {given}, are you not?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-41",
   "jp": "近い将来のための予行練習だと思えばよかろう？",
-  "en": "",
+  "en": "You need only think of it as a rehearsal for the near future.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-43",
   "jp": "じゃなくって！\\n僕が聞きたいのは、どうやってここに入ったかだよ！",
-  "en": "",
+  "en": "That's not the point! What I want to know is how you got in here!",
   "box": "message"
  },
  {
   "id": "ev0280-44",
   "jp": "ふむ‥‥ときに{given}、物質の９９％以上は\\n空間で出来ていることを知っておるか？",
-  "en": "",
+  "en": "Hmm... By the way, {given}, did you know that more than 99% of all matter is made of empty space?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-46",
   "jp": "えーと‥‥。\\n先生、その話は長くなりますか？",
-  "en": "",
+  "en": "Um... Professor, is this going to be a long story?",
   "box": "message"
  },
  {
   "id": "ev0280-47",
   "jp": "最初から話すとなると５時間１７分２３秒掛かるが、\\n要点だけなら２８分０７秒まで縮められるぞ？",
-  "en": "",
+  "en": "From the beginning, it would take 5 hours, 17 minutes and 23 seconds. The main points alone, 28 minutes and 7 seconds.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-49",
   "jp": "講義はいいから、入った手段だけ教えてくれない？",
-  "en": "",
+  "en": "Never mind the lecture. Could you just tell me how you got in?",
   "box": "message"
  },
  {
   "id": "ev0280-50",
   "jp": "この部屋とわたしの部屋をワームホールで繋げた。\\n以上だ。",
-  "en": "",
+  "en": "I connected this room to my room with a wormhole. That is all.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-53",
   "jp": "その説明は２７時間以上掛かるが？",
-  "en": "",
+  "en": "That explanation would take over 27 hours, you know?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-55",
   "jp": "ひと言でお願いします。",
-  "en": "",
+  "en": "One sentence, please.",
   "box": "message"
  },
  {
   "id": "ev0280-59",
   "jp": "これで、お互い、\\n逢いたい時に逢いに行けるというわけだ。",
-  "en": "",
+  "en": "And so now, we may each go and see the other whenever we wish.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-61",
   "jp": "そんなわけにはいかないだろ？\\n男子と女子がふたりっきりで同じ部屋って‥‥。",
-  "en": "",
+  "en": "We can't do that, okay? A guy and a girl in the same room, just the two of them...",
   "box": "message"
  },
  {
   "id": "ev0280-62",
   "jp": "そんなことより、夏休みだぞ、夏休み！\\n怪談や肝試し、ＵＭＡ目撃情報のシーズンなのだぞ！",
-  "en": "",
+  "en": "Never mind that. It is summer vacation, summer vacation! The season of ghost stories, tests of courage and cryptid sightings!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-64",
   "jp": "あ、こら、人の話を聞けっての！",
-  "en": "",
+  "en": "Ah, hey, listen when people are talking to you!",
   "box": "message"
  },
  {
   "id": "ev0280-65",
   "jp": "きゃははっ、楽しみ～♪",
-  "en": "",
+  "en": "Kyahaha! I can hardly waaait♪",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-67",
   "jp": "ふう‥‥ま、いっか。\\n（ほんと、楽しそうだよな‥‥。）",
-  "en": "",
+  "en": "Phew... Oh well. (She really does look like she's having fun...)",
   "box": "message"
  },
  {
   "id": "ev0280-68",
   "jp": "ところで、{given}は\\n幽霊やＵＭＡを見たことがあるのか？",
-  "en": "",
+  "en": "By the way, {given}, have you ever seen a ghost or a cryptid?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-70",
   "jp": "いや、そんなもん、見たことないよ。",
-  "en": "",
+  "en": "No, I've never seen anything like that.",
   "box": "message"
  },
  {
   "id": "ev0280-71",
   "jp": "それは人生の半分を損しておるぞ。",
-  "en": "",
+  "en": "Then you are missing out on half of life.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-74",
   "jp": "いーや、ないよ。\\nつーか、見たくもないし。",
-  "en": "",
+  "en": "Nooope, never. And I don't want to, either.",
   "box": "message"
  },
  {
   "id": "ev0280-75",
   "jp": "おそらくそれは、食わず嫌いのようなものだ。",
-  "en": "",
+  "en": "That is most likely the same as disliking a food you have never tasted.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-77",
   "jp": "‥‥違うと思います。",
-  "en": "",
+  "en": "...I don't think it is, ma'am.",
   "box": "message"
  },
  {
   "id": "ev0280-78",
   "jp": "思い出したくもないが、すごく小さい頃に１度だけ\\nうすぼんやりとした幽霊をな‥‥。",
-  "en": "",
+  "en": "I don't even want to remember it, but just once, when I was really little, I saw this faint, hazy ghost...",
   "box": "message"
  },
  {
   "id": "ev0280-79",
   "jp": "おおっ、幽霊とな！\\nそれでどんな顔をしておった？　足はあったか？",
-  "en": "",
+  "en": "Ohh, a ghost, you say! And what sort of face did it have? Did it have feet?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-81",
   "jp": "いや、だから、思い出したくもないんだって。",
-  "en": "",
+  "en": "Look, like I said, I don't even want to remember it.",
   "box": "message"
  },
  {
   "id": "ev0280-82",
   "jp": "それで、僕の部屋にいつまで居座るつもり？",
-  "en": "",
+  "en": "So, how long are you planning on camping out in my room?",
   "box": "message"
  },
  {
   "id": "ev0280-83",
   "jp": "うむ、そうであった。\\n大事な用件を伝えにきたのだ、わたしは。",
-  "en": "",
+  "en": "Mm, that is right. I came here to tell you of an important matter.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-85",
   "jp": "なに？　その用件って？",
-  "en": "",
+  "en": "What? What's this important matter?",
   "box": "message"
  },
  {
   "id": "ev0280-86",
   "jp": "そなたに大至急、グラウンドに来てもらいたい。\\nさあ、早く立つのだ！",
-  "en": "",
+  "en": "I want you to come to the sports field with all possible haste. Come, on your feet, quickly!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-88",
   "jp": "ちょ‥‥まだ、スウェットのままなんだけど？",
-  "en": "",
+  "en": "Hey... I'm still in my sweats here, you know?",
   "box": "message"
  },
  {
   "id": "ev0280-89",
   "jp": "いいから来るのだ！\\n{given}に見てもらいたいモノがある！",
-  "en": "",
+  "en": "Never mind that, just come! There is something I want you to see, {given}!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-91",
   "jp": "えっ？　あっ、こらこら、引っ張るんじゃない！",
-  "en": "",
+  "en": "Huh? Ah, hey, hey, quit pulling me!",
   "box": "message"
  },
  {
   "id": "ev0280-93",
   "jp": "どうだ？　よく描けておろう？",
-  "en": "",
+  "en": "Well? Is it not finely drawn?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-95",
   "jp": "君が描いたのか、このミステリーサークル！？",
-  "en": "",
+  "en": "You're the one who drew this crop circle!?",
   "box": "message"
  },
  {
   "id": "ev0280-96",
   "jp": "ミステリーサークルではない！　魔法陣だ！！",
-  "en": "",
+  "en": "It is not a crop circle! It is a magic circle!!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-98",
   "jp": "ま、魔法陣～！？",
-  "en": "",
+  "en": "A m-magic circllle!?",
   "box": "message"
  },
  {
   "id": "ev0280-99",
   "jp": "そうだ。今日はまだ初日であるわけだから、\\nまずは小手調べ、地獄からケルベロスを召還しよう。",
-  "en": "",
+  "en": "It is. As today is only the first day, let us warm up by summoning Cerberus from hell.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-101",
   "jp": "（初日でケルベロスだとすると、\\n　８月３１日には、なにが召還されんだよ‥‥？）",
-  "en": "",
+  "en": "(If it's Cerberus on the first day, what's she going to be summoning by August 31st...?)",
   "box": "message"
  },
  {
   "id": "ev0280-102",
   "jp": "ようし‥‥では、参ろうか！",
-  "en": "",
+  "en": "Very well... Then let us begin!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-104",
   "jp": "っと、ちょい待ち！",
-  "en": "",
+  "en": "Whoa, hold on a sec!",
   "box": "message"
  },
  {
   "id": "ev0280-105",
   "jp": "どうした？　質問でもあるのか？",
-  "en": "",
+  "en": "What is the matter? Do you have a question?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-107",
   "jp": "ケルベロスなんて召還してどうするの？",
-  "en": "",
+  "en": "What are you going to do with Cerberus once you've summoned him?",
   "box": "message"
  },
  {
   "id": "ev0280-108",
   "jp": "どうもしない。わたしが見てみたいだけだ。",
-  "en": "",
+  "en": "Nothing at all. I simply want to see him.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-110",
   "jp": "でも、あれって番犬なんだろ？\\n急にいなくなったら、飼い主が困るんじゃない？",
-  "en": "",
+  "en": "But he's a guard dog, right? If he suddenly disappeared, wouldn't his owner be in trouble?",
   "box": "message"
  },
  {
   "id": "ev0280-113",
   "jp": "それに、ご主人恋しさのあまり、\\n寂しくって死んじゃうかもよ？",
-  "en": "",
+  "en": "And he might miss his master so much that he dies of loneliness, you know?",
   "box": "message"
  },
  {
   "id": "ev0280-114",
   "jp": "ふむう‥‥。\\nそう考えると不憫な気もするのう‥‥。",
-  "en": "",
+  "en": "Hmmm... When you put it that way, I do feel rather sorry for him...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-116",
   "jp": "だから、そのままにしとこう？　ねっ？",
-  "en": "",
+  "en": "So let's just leave him where he is, okay? Please?",
   "box": "message"
  },
  {
   "id": "ev0280-117",
   "jp": "そうだな。{given}の言う通りだ。",
-  "en": "",
+  "en": "You are right. It is just as you say, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0280-119",
   "jp": "じゃあ、着替えたら食堂に行こっか。",
-  "en": "",
+  "en": "Okay, once I get changed, let's go to the cafeteria.",
   "box": "message"
  },
  {
   "id": "ev0280-121",
   "jp": "その前に、やることがあるんじゃないかしら？\\nおふたりさん。",
-  "en": "",
+  "en": "Isn't there something you need to do before that? You two.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0280-125",
   "jp": "私の言いたいこと、わかってるわよね？",
-  "en": "",
+  "en": "You know what I'm about to say, don't you?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0280-127",
   "jp": "‥‥朝ごはんのあとじゃダメかな‥‥？",
-  "en": "",
+  "en": "...I don't suppose it could wait until after breakfast...?",
   "box": "message"
  },
  {
   "id": "ev0280-131",
   "jp": "（魔法陣を消し終えた僕らの朝食は\\n　ブランチとなった。）",
-  "en": "",
+  "en": "(By the time we'd finished erasing the magic circle, our breakfast had turned into brunch.)",
   "box": "message"
  },
  {
   "id": "ev0280-132",
   "jp": "（しっかし、初日からこれかあ‥‥。\\n　いったい、どんな夏休みになることやら‥‥。）",
-  "en": "",
+  "en": "(Man, and this is only the first day... Just what kind of summer vacation is this going to be...?)",
   "box": "message"
  },
  {
   "id": "ev0280-239",
   "jp": "見たことはない",
-  "en": "",
+  "en": "Never seen one",
   "box": "choice"
  },
  {
   "id": "ev0280-240",
   "jp": "見たくもない",
-  "en": "",
+  "en": "Don't want to see one",
   "box": "choice"
  },
  {
   "id": "ev0280-241",
   "jp": "小さい頃に‥‥",
-  "en": "",
+  "en": "When I was little...",
   "box": "choice"
  }
 ]

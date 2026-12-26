@@ -2,454 +2,454 @@
  {
   "id": "ev0031-19",
   "jp": "（今日は白黒学園の文化祭だ。）",
-  "en": "",
+  "en": "(Today is Shirokuro Academy's Culture Festival.)",
   "box": "message"
  },
  {
   "id": "ev0031-22",
   "jp": "（一般に開放されることが皆無なこの学園において、\\n　唯一の例外的な１日と言えるかもしれない。）",
-  "en": "",
+  "en": "(At this academy, which is never open to the public, it's probably the one exceptional day of the year.)",
   "box": "message"
  },
  {
   "id": "ev0031-23",
   "jp": "（まあ、あの殺菌シャワーの洗礼からは\\n　免れられないけど。）",
-  "en": "",
+  "en": "(Though even today, nobody gets out of a baptism in that disinfecting shower.)",
   "box": "message"
  },
  {
   "id": "ev0031-24",
   "jp": "（それはそうと、ひとりで回るのもなんだし、\\n　呉尾先輩でも誘ってみようかな。）",
-  "en": "",
+  "en": "(Anyway, it's no fun going around alone. Maybe I'll invite Kureo-senpai.)",
   "box": "message"
  },
  {
   "id": "ev0031-27",
   "jp": "あ、おはようございます、{family}君。",
-  "en": "",
+  "en": "Ah, good morning, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-29",
   "jp": "すごいですね、ここの文化祭。\\n普通の学校のとは比べ物になりませんよ！",
-  "en": "",
+  "en": "The Culture Festival here is amazing. It's nothing like the ones at normal schools!",
   "box": "message"
  },
  {
   "id": "ev0031-30",
   "jp": "うふふ、そうなんですか。私は、\\n他の文化祭に行ったことがないのでわかりませんが。",
-  "en": "",
+  "en": "Ufufu, is that so? I have never been to any other culture festival, so I wouldn't know.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-32",
   "jp": "えっ、１回も‥‥ですか？",
-  "en": "",
+  "en": "Huh, not even... once?",
   "box": "message"
  },
  {
   "id": "ev0031-33",
   "jp": "はい。誘ってくれる友人がいないもので‥‥。\\nそれに、行ったら悪いような気がしますし‥‥。",
-  "en": "",
+  "en": "No. I have no friends who would invite me... And I feel it would be wrong of me to go...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-35",
   "jp": "あ‥‥すいません、つらいこと思い出させちゃって。",
-  "en": "",
+  "en": "Ah... I'm sorry, I made you think of something painful.",
   "box": "message"
  },
  {
   "id": "ev0031-36",
   "jp": "いえ、あなたのせいではありませんわ。\\nすべて私の体質が原因ですから‥‥。",
-  "en": "",
+  "en": "No, it isn't your fault. It is all because of this constitution of mine...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-38",
   "jp": "えっと、それでですね、\\nもしよかったら、僕と一緒に文化祭、回りませんか？",
-  "en": "",
+  "en": "Um, so, what I wanted to ask was... If you'd like, would you go around the Culture Festival with me?",
   "box": "message"
  },
  {
   "id": "ev0031-39",
   "jp": "本当ですか‥‥？　嬉しいです。",
-  "en": "",
+  "en": "Really...? I would love to.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-42",
   "jp": "アアッ！　アアッ！",
-  "en": "",
+  "en": "Eeek! Eeek!",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0031-43",
   "jp": "もちろん、君たちも一緒だよ、\\nアレクサンドロス、プトレマイオス。",
-  "en": "",
+  "en": "Of course you two are coming with us, Alexandros, Ptolemaios.",
   "box": "message"
  },
  {
   "id": "ev0031-46",
   "jp": "うふふ、プトレマイオスったら、照れてますわ。",
-  "en": "",
+  "en": "Ufufu. Oh, Ptolemaios, you're blushing.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-48",
   "jp": "へ、へえ‥‥。\\n（カメレオンって、照れても赤くはならないんだ。）",
-  "en": "",
+  "en": "O-Oh... (So chameleons don't turn red even when they blush.)",
   "box": "message"
  },
  {
   "id": "ev0031-49",
   "jp": "それじゃ、まずは腹ごしらえといきましょうか。",
-  "en": "",
+  "en": "Okay, let's start by getting some food in us.",
   "box": "message"
  },
  {
   "id": "ev0031-50",
   "jp": "いろいろとお店はありますけど、\\nどれにしましょうか？",
-  "en": "",
+  "en": "There are all sorts of stalls. Which one shall we choose?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-52",
   "jp": "それじゃ、定番中の定番、たこ焼きにしましょう！",
-  "en": "",
+  "en": "Then let's go with takoyaki, the classic of classics!",
   "box": "message"
  },
  {
   "id": "ev0031-53",
   "jp": "‥‥犠牲になってくれたタコたちに\\n感謝して食べましょうね‥‥。",
-  "en": "",
+  "en": "...Let us eat them with gratitude to the octopuses who gave their lives for us...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-55",
   "jp": "は、はあ。\\n（このチョイスは失敗したかなあ‥‥。）",
-  "en": "",
+  "en": "S-Sure. (Maybe this was the wrong choice...)",
   "box": "message"
  },
  {
   "id": "ev0031-56",
   "jp": "いきなり炭水化物はヘビーなんで、\\nまずはりんご飴にいきましょうか。",
-  "en": "",
+  "en": "Diving straight into carbs is kind of heavy, so let's start with candy apples.",
   "box": "message"
  },
  {
   "id": "ev0031-57",
   "jp": "はい。りんごは実家で欠かしたことはないくらい、\\n馴染みの深い果物なんですよ。",
-  "en": "",
+  "en": "Yes. Apples are a very familiar fruit to me. We never run out of them at my family home.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-59",
   "jp": "そうなんですか。\\n（‥‥実家は動物園とか？　いや、まさかな。）",
-  "en": "",
+  "en": "Oh, really? (...Is her family home a zoo or something? Nah, it can't be.)",
   "box": "message"
  },
  {
   "id": "ev0031-60",
   "jp": "それじゃ、当たり外れの出にくい\\n焼きそばにしましょう！",
-  "en": "",
+  "en": "Then let's go with yakisoba! It's hard to have bad luck with that one!",
   "box": "message"
  },
  {
   "id": "ev0031-61",
   "jp": "‥‥ありがとうございます。\\n気を遣って頂いて‥‥。",
-  "en": "",
+  "en": "...Thank you very much. You are so considerate of me...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-63",
   "jp": "あ、いえ、そーゆー意味じゃないですって！",
-  "en": "",
+  "en": "Ah, no, that's not what I meant!",
   "box": "message"
  },
  {
   "id": "ev0031-64",
   "jp": "それにしても、すごい行列ですね。",
-  "en": "",
+  "en": "Still, that is quite a long line.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-66",
   "jp": "それだけ美味しいって評判の店なんですよ、きっと。",
-  "en": "",
+  "en": "That just means the stall is famous for being delicious, I'm sure.",
   "box": "message"
  },
  {
   "id": "ev0031-67",
   "jp": "うふふ、それは楽しみです。",
-  "en": "",
+  "en": "Ufufu, I can hardly wait.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-69",
   "jp": "ええっ、売り切れ！？",
-  "en": "",
+  "en": "Whaaat, sold out!?",
   "box": "message"
  },
  {
   "id": "ev0031-71",
   "jp": "ごめんなさい。\\n前の人がいきなり１０個買われて‥‥。",
-  "en": "",
+  "en": "I'm sorry. The person in front of you suddenly bought ten of them...",
   "box": "message",
   "speaker": "売り子の女子生徒"
  },
  {
   "id": "ev0031-72",
   "jp": "そんなあ‥‥。",
-  "en": "",
+  "en": "Oh, come on...",
   "box": "message"
  },
  {
   "id": "ev0031-73",
   "jp": "気を取り直しましょう、{family}君。\\nまだ、他にもお店はありますから。",
-  "en": "",
+  "en": "Let's not be discouraged, {family}-kun. There are still other stalls.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-75",
   "jp": "そうですね‥‥。\\nあっ、じゃあ、あの紐くじでも引きましょう。",
-  "en": "",
+  "en": "You're right... Oh, then let's try our luck at that string-pull lottery.",
   "box": "message"
  },
  {
   "id": "ev0031-76",
   "jp": "あの‥‥私は、運がないので‥‥。",
-  "en": "",
+  "en": "Um... I don't have any luck, so...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-78",
   "jp": "大丈夫ですよ。\\nほら、ハズレなしって書いてあるでしょう？",
-  "en": "",
+  "en": "It'll be fine. Look, it says \"Every string wins,\" see?",
   "box": "message"
  },
  {
   "id": "ev0031-79",
   "jp": "あ‥‥ほんと‥‥。",
-  "en": "",
+  "en": "Oh... So it does...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-81",
   "jp": "どの紐を引いても、\\nなにかしらそれなりの景品はもらえるはずです。",
-  "en": "",
+  "en": "Whichever string you pull, you should get some kind of halfway decent prize.",
   "box": "message"
  },
  {
   "id": "ev0031-82",
   "jp": "うふふ、それなら私でもいけそうな気がします！",
-  "en": "",
+  "en": "Ufufu, then I feel that even I might be able to do it!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-84",
   "jp": "（‥‥と思った僕が甘かった。）",
-  "en": "",
+  "en": "(...I was a fool to think so.)",
   "box": "message"
  },
  {
   "id": "ev0031-85",
   "jp": "‥‥いっくら素人のやる出店だからって、紐の先に\\n飴玉すら付けられてないくじがあるなんて‥‥。",
-  "en": "",
+  "en": "...I know these stalls are run by amateurs, but a string without so much as a piece of candy on the end...?",
   "box": "message"
  },
  {
   "id": "ev0031-86",
   "jp": "でも、代わりにティッシュペーパー頂きましたよ。\\nほら。",
-  "en": "",
+  "en": "But they gave me a pack of tissues instead. See?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-88",
   "jp": "‥‥ええ、まあ。\\n（それ、駅前とかで配ってたヤツだよな、絶対。）",
-  "en": "",
+  "en": "...Yeah, I guess. (Those are the ones they hand out for free in front of the station, no question.)",
   "box": "message"
  },
  {
   "id": "ev0031-89",
   "jp": "（その後も、呉尾先輩と一緒に、\\n　ありとあらゆるものにトライした。）",
-  "en": "",
+  "en": "(After that, Kureo-senpai and I went on to try anything and everything.)",
   "box": "message"
  },
  {
   "id": "ev0031-90",
   "jp": "（しかし、体育館の演劇は停電で中止になるわ、\\n　お化け屋敷は修理中と、ことごとく阻まれる。）",
-  "en": "",
+  "en": "(But the play in the gym was canceled by a power outage, the haunted house was under repair... We were thwarted at every turn.)",
   "box": "message"
  },
  {
   "id": "ev0031-91",
   "jp": "（メイド喫茶が動物の入店お断りなのは仕方ないが、\\n　動物嫌いを理由に断るオチ研はいかがなものか。）",
-  "en": "",
+  "en": "(I get the maid cafe not letting animals in, but the Rakugo Club turning us away because they don't like animals? Seriously?)",
   "box": "message"
  },
  {
   "id": "ev0031-92",
   "jp": "（動物に好かれる先輩のために金魚すくいに行くも、\\n　すべてすくわれ終わったあとだったり‥‥）",
-  "en": "",
+  "en": "(Animals love her, so I took her to scoop goldfish, only to find that every last one had already been scooped...)",
   "box": "message"
  },
  {
   "id": "ev0031-93",
   "jp": "（キンキンに冷やしすぎて中まで凍ったラムネとか、\\n　とにかく、なにひとつマトモに楽しめない有様。）",
-  "en": "",
+  "en": "(And then there was the ramune soda, chilled so hard it was frozen solid. We couldn't enjoy one single thing properly.)",
   "box": "message"
  },
  {
   "id": "ev0031-94",
   "jp": "はあっ‥‥すいません、呉尾先輩。\\nこんなハズじゃなかったんですけど‥‥。",
-  "en": "",
+  "en": "Haah... I'm sorry, Kureo-senpai. This isn't how it was supposed to go...",
   "box": "message"
  },
  {
   "id": "ev0031-95",
   "jp": "うふふ‥‥。",
-  "en": "",
+  "en": "Ufufu...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-97",
   "jp": "あの‥‥先輩？　なにがおかしいんです？",
-  "en": "",
+  "en": "Um... Senpai? What's so funny?",
   "box": "message"
  },
  {
   "id": "ev0031-98",
   "jp": "不運もこれだけ続くと楽しいですわ。",
-  "en": "",
+  "en": "When bad luck goes on for this long, it becomes rather fun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-100",
   "jp": "そりゃまあ‥‥なんとなくわかります。\\n他人に言っても信じてもらえない事ばかりですし。",
-  "en": "",
+  "en": "Well, yeah... I kind of get that. Nobody would believe half of this if we told them.",
   "box": "message"
  },
  {
   "id": "ev0031-101",
   "jp": "最後の文化祭がこんなに楽しく過ごせてよかった。\\n‥‥ありがとうございます、{family}君。",
-  "en": "",
+  "en": "I'm so glad I could have this much fun at my last Culture Festival. ...Thank you very much, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-103",
   "jp": "あなたと回れてよかった‥‥。",
-  "en": "",
+  "en": "I'm glad that I could go around with you...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-105",
   "jp": "先輩‥‥。",
-  "en": "",
+  "en": "Senpai...",
   "box": "message"
  },
  {
   "id": "ev0031-106",
   "jp": "アアッアッ！",
-  "en": "",
+  "en": "Eeek, eek!",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0031-107",
   "jp": "ええっ！？　アレクサンドロスったら、\\nそんなこと、とても言えませんわ‥‥！",
-  "en": "",
+  "en": "Oh!? Alexandros, really, I could never say such a thing...!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-109",
   "jp": "なんて言ったんです、アレクサンドロスは？",
-  "en": "",
+  "en": "What did Alexandros say?",
   "box": "message"
  },
  {
   "id": "ev0031-110",
   "jp": "後夜祭も一緒に楽しめ‥‥だそうです。",
-  "en": "",
+  "en": "He says... \"Enjoy the After-Party together, too.\"",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-112",
   "jp": "ははっ、いいですよ。\\n呉尾先輩さえよければ、ですけど。",
-  "en": "",
+  "en": "Haha, sure. If it's all right with you, Kureo-senpai, that is.",
   "box": "message"
  },
  {
   "id": "ev0031-113",
   "jp": "じゃ、じゃあ‥‥。",
-  "en": "",
+  "en": "Th-Then...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0031-115",
   "jp": "（てなわけで、\\n　僕は呉尾先輩と後夜祭までしっかり楽しんだ。）",
-  "en": "",
+  "en": "(And so I had a great time with Kureo-senpai, all the way through the After-Party.)",
   "box": "message"
  },
  {
   "id": "ev0031-116",
   "jp": "（キャンプファイヤーの火の粉が\\n　服に燃え移って熱い思いをしたけど‥‥。）",
-  "en": "",
+  "en": "(Sparks from the bonfire did set my clothes alight and give me a good roasting, though...)",
   "box": "message"
  },
  {
   "id": "ev0031-117",
   "jp": "（でもま、先輩の思い出の１ページとして残れるなら\\n　それもありかなって気がする。）",
-  "en": "",
+  "en": "(But hey, if it goes down as a page in her memories, I feel like that's not so bad, either.)",
   "box": "message"
  },
  {
   "id": "ev0031-119",
   "jp": "日頃の学力向上の努力を認められ、 \\n学園からＣＶＰを授与された。",
-  "en": "",
+  "en": "In recognition of your daily efforts to raise your Academics, the academy awarded you CVP.",
   "box": "message"
  },
  {
   "id": "ev0031-213",
   "jp": "たこ焼き",
-  "en": "",
+  "en": "Takoyaki",
   "box": "choice"
  },
  {
   "id": "ev0031-214",
   "jp": "りんご飴",
-  "en": "",
+  "en": "Candy apples",
   "box": "choice"
  },
  {
   "id": "ev0031-215",
   "jp": "焼きそば",
-  "en": "",
+  "en": "Yakisoba",
   "box": "choice"
  }
 ]

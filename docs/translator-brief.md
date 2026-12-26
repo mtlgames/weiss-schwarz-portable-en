@@ -53,7 +53,8 @@ Dry run: `python -X utf8 tools/batches.py fit "text" --id ID`. Never edit tools,
 - Menus: Title Case for labels, sentence case for messages. はい　X -> "Yes, X"; いいえ　X -> "No, X".
 
 ## Mistakes from earlier reviews
-(added as batches are reviewed)
+- Full name with honorific ({family}{given}君) -> {given} {family}-kun.
+- Sexual jokes about or by the students (minors): keep the scene and the embarrassment, make the joke harmless.
 
 ## Consistency
 For a recurring name or term not in the glossary, pick a form, use it consistently, and report it.

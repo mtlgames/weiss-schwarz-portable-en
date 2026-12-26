@@ -2,440 +2,440 @@
  {
   "id": "ev0143-21",
   "jp": "（よし、天珀さんを誘ってみよう。）",
-  "en": "",
+  "en": "(All right, I'll try inviting Ameku-san.)",
   "box": "message"
  },
  {
   "id": "ev0143-24",
   "jp": "（あのお堅い委員長のことだ、\\n　きっとどこにも遊びに行ってないだろうしな。）",
-  "en": "",
+  "en": "(Knowing our strait-laced class rep, I bet she hasn't gone out anywhere.)",
   "box": "message"
  },
  {
   "id": "ev0143-25",
   "jp": "おはよう、天珀さん。",
-  "en": "",
+  "en": "Morning, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0143-27",
   "jp": "ああ、{family}君ですか。\\n私になにか用事でも？",
-  "en": "",
+  "en": "Oh, it's you, {family}-kun. Did you need something from me?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-29",
   "jp": "用事って程じゃないけど、もし時間があるんなら、\\nどっか出掛けてみないかなと思ってさ。",
-  "en": "",
+  "en": "Nothing major. I just thought, if you've got the time, maybe we could go out somewhere.",
   "box": "message"
  },
  {
   "id": "ev0143-30",
   "jp": "頼れる知り合いが、まだ少ないんだよね。\\nだから僕を助けると思ってさ。お願い。",
-  "en": "",
+  "en": "I still don't know many people here I can count on. So think of it as helping me out. Please?",
   "box": "message"
  },
  {
   "id": "ev0143-31",
   "jp": "‥‥なぜ、あなたと一緒に\\n出掛けなくてはならないんですか？",
-  "en": "",
+  "en": "...And why must I go out with you?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-33",
   "jp": "ゴールデンウイークなのに暇で暇でさ。\\n天珀さんなら予定空いてると思って‥‥。",
-  "en": "",
+  "en": "It's Golden Week, and I'm bored out of my mind. I figured you'd have nothing planned, Ameku-san...",
   "box": "message"
  },
  {
   "id": "ev0143-34",
   "jp": "はあ？　なぜ、あなたなんかと一緒に\\n出掛けなくてはならないんですか？",
-  "en": "",
+  "en": "Excuse me? Why must I go out with the likes of you?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-36",
   "jp": "なぜって‥‥そりゃあ、せっかくの休みだし、\\n暇してるクラスメイト同士だし‥‥。",
-  "en": "",
+  "en": "Why? Well... we've finally got some time off, and we're two classmates with nothing to do...",
   "box": "message"
  },
  {
   "id": "ev0143-37",
   "jp": "私は、心身ともに疲れていない状態で休むなど、\\nそんな堕落した道を歩むつもりはありません。",
-  "en": "",
+  "en": "Resting when one is tired in neither mind nor body is the path of decadence. I have no intention of walking it.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-39",
   "jp": "（国宝級に気難しい奴だな‥‥。）",
-  "en": "",
+  "en": "(She's so hard to please, she ought to be a national treasure...)",
   "box": "message"
  },
  {
   "id": "ev0143-40",
   "jp": "よしんば気晴らしが必要な状態であったとしても、\\nあなたと出掛けることなど考えられません。",
-  "en": "",
+  "en": "And even supposing I did need a diversion, going out with you would be unthinkable.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-42",
   "jp": "なっ！？　‥‥ずいぶんな言い種じゃん、それって。",
-  "en": "",
+  "en": "Wha--!? ...That's a pretty harsh way to put it, you know.",
   "box": "message"
  },
  {
   "id": "ev0143-43",
   "jp": "私は事実を伝えたまでです。\\n真実に傷つく愚者に詫びる気など毛頭ありません。",
-  "en": "",
+  "en": "I merely stated a fact. I have not the slightest intention of apologizing to a fool who is wounded by the truth.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-45",
   "jp": "愚者って‥‥。\\n（面と向かってそこまで言うか、フツー。）",
-  "en": "",
+  "en": "A fool...? (Who says that right to somebody's face?)",
   "box": "message"
  },
  {
   "id": "ev0143-46",
   "jp": "ついでに言うと、私はとある本を探している最中。\\n邪魔しないでほしいというのが本心です。",
-  "en": "",
+  "en": "I might add that I am in the middle of looking for a certain book. Frankly, I would like you to stay out of my way.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-48",
   "jp": "なんだ、探し物してたんだ。　手伝おうか？",
-  "en": "",
+  "en": "Oh, you were looking for something? Want a hand?",
   "box": "message"
  },
  {
   "id": "ev0143-49",
   "jp": "いえ、結構。\\nひとりで探す方が効率がいいですから。",
-  "en": "",
+  "en": "No, thank you. It is more efficient to search alone.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-51",
   "jp": "こんな広い図書館なんだよ。\\nどう考えたって、ふたりで探した方が早いって。",
-  "en": "",
+  "en": "In a library this huge? There's no way two people wouldn't be faster than one.",
   "box": "message"
  },
  {
   "id": "ev0143-52",
   "jp": "‥‥まあ、あなたがどうしてもそうしたいと言うなら\\n私には止める権利はありませんけど‥‥。",
-  "en": "",
+  "en": "...Well, if you absolutely insist, I suppose I have no right to stop you...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-54",
   "jp": "じゃあ、そうするよ。\\n‥‥ああ、探してる本、教えてくれる？",
-  "en": "",
+  "en": "Then I insist. ...Oh, right. Can you tell me what book we're looking for?",
   "box": "message"
  },
  {
   "id": "ev0143-55",
   "jp": "（こうして天珀さんの探している小説に、\\n　捜査網が敷かれた。）",
-  "en": "",
+  "en": "(And so the dragnet went out for the novel Ameku-san was after.)",
   "box": "message"
  },
  {
   "id": "ev0143-56",
   "jp": "（そして‥‥）",
-  "en": "",
+  "en": "(And then...)",
   "box": "message"
  },
  {
   "id": "ev0143-57",
   "jp": "あった！　見つけたよ、天珀さん！\\n探してた『真・廷臣八十八卿列参事件』！",
-  "en": "",
+  "en": "Got it! I found it, Ameku-san! 'The True Affair of the Eighty-Eight Court Nobles'!",
   "box": "message"
  },
  {
   "id": "ev0143-58",
   "jp": "え‥‥どこにあったの？",
-  "en": "",
+  "en": "Huh...? Where was it?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-60",
   "jp": "天文年間の並んでるとこだけど。",
-  "en": "",
+  "en": "Over where they keep the astronomy almanacs.",
   "box": "message"
  },
  {
   "id": "ev0143-61",
   "jp": "なぜ歴史小説がそんな所に‥‥？　‥‥って言うか、\\nなんでそんな場所を探す気になったの！？",
-  "en": "",
+  "en": "Why would a historical novel be there...? ...Or rather, what possessed you to look in a place like that!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-63",
   "jp": "いや、歴史書とか、文学とかのコーナーなら\\n天珀さんがとっくに探してると思って。",
-  "en": "",
+  "en": "Well, I figured you'd have already checked the history and literature sections, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0143-64",
   "jp": "なるほど、それで‥‥。\\nどうりで私には見つからないはずだわ‥‥。",
-  "en": "",
+  "en": "I see, so that's why... No wonder I couldn't find it...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-66",
   "jp": "でも、一応、お礼は言うべきよね。\\nだから、言ってあげるわ。心して聞きなさい。",
-  "en": "",
+  "en": "Still, I suppose I ought to thank you. So thank you I shall. Listen very carefully.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-68",
   "jp": "あ‥‥うん。\\n（とても感謝の弁を述べる態度とは思えんが‥‥。）",
-  "en": "",
+  "en": "Uh... sure. (This is not the attitude of someone about to express gratitude...)",
   "box": "message"
  },
  {
   "id": "ev0143-69",
   "jp": "こほん‥‥。",
-  "en": "",
+  "en": "Ahem...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-71",
   "jp": "‥‥あ、ありがとう。‥‥助かり、ました‥‥。",
-  "en": "",
+  "en": "...Th-Thank you. ...You were... a great help...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-73",
   "jp": "はい、ちゃんと言ったからね！\\nこれでチャラ、貸し借りなし！　いいわね！？",
-  "en": "",
+  "en": "There, I've said it! Now we're even, and nobody owes anybody anything! Is that clear!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-75",
   "jp": "‥‥ぷっ‥‥くくく‥‥。",
-  "en": "",
+  "en": "...Pfft... Heh heh heh...",
   "box": "message"
  },
  {
   "id": "ev0143-76",
   "jp": "な、なにがおかしいんですか！？",
-  "en": "",
+  "en": "Wh-What is so funny!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-78",
   "jp": "ああ、ごめん‥‥。\\nでも天珀さんって、なんか面白いね‥‥ははは‥‥！",
-  "en": "",
+  "en": "Ah, sorry... It's just, you're kind of a funny person, Ameku-san... Ahaha...!",
   "box": "message"
  },
  {
   "id": "ev0143-79",
   "jp": "え‥‥私が‥‥？",
-  "en": "",
+  "en": "Huh...? I am...?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-81",
   "jp": "だって、たかがお礼を言うだけで、\\nあんな緊張するなんて、フツーいないって、ははは！",
-  "en": "",
+  "en": "I mean, who gets that nervous just saying thank you? Nobody does that! Ahaha!",
   "box": "message"
  },
  {
   "id": "ev0143-82",
   "jp": "こ、ここは図書館です。バカ笑いをやめなさい！\\n要静粛！",
-  "en": "",
+  "en": "Th-This is a library. Stop that idiotic laughter! Observe silence!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-84",
   "jp": "（今日は天珀さんの意外な一面が見られたな。）",
-  "en": "",
+  "en": "(I got to see an unexpected side of Ameku-san today.)",
   "box": "message"
  },
  {
   "id": "ev0143-85",
   "jp": "（外出はできなかったけど、\\n　これはこれで楽しい休日だったかも。）",
-  "en": "",
+  "en": "(We never did go out, but maybe this was a fun day off in its own way.)",
   "box": "message"
  },
  {
   "id": "ev0143-86",
   "jp": "意地っ張りだなあ、ほんとは手伝ってほしいくせに。\\nこんな広い図書館をひとりでって無謀だよ。",
-  "en": "",
+  "en": "You're so stubborn. You know you want the help. Searching a library this huge by yourself is just reckless.",
   "box": "message"
  },
  {
   "id": "ev0143-87",
   "jp": "意地なんか張っていません。\\n私はこの図書館のことをよく知っているんですから。",
-  "en": "",
+  "en": "I am not being stubborn. I happen to know this library very well.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-89",
   "jp": "じゃあ、なんで探し物が発生するんだよ？",
-  "en": "",
+  "en": "Then how come you've got something to look for?",
   "box": "message"
  },
  {
   "id": "ev0143-90",
   "jp": "‥‥それは‥‥。",
-  "en": "",
+  "en": "...That's...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-92",
   "jp": "（とっさのアドリブが苦手と見た。）",
-  "en": "",
+  "en": "(Not so good at improvising, I see.)",
   "box": "message"
  },
  {
   "id": "ev0143-93",
   "jp": "とにかく、僕も一緒に探すよ。\\n天珀さんが止めても勝手に探すから。",
-  "en": "",
+  "en": "Anyway, I'm helping you look, Ameku-san. Even if you tell me to stop, I'll just go ahead and do it.",
   "box": "message"
  },
  {
   "id": "ev0143-94",
   "jp": "あなたの方がよっぽど意地っ張りじゃない！\\nもう知りません。どうぞ、ご勝手に！",
-  "en": "",
+  "en": "You're far more stubborn than I am! I wash my hands of this. Do as you please!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-96",
   "jp": "はいはい、独断で探させてもらうよ。\\nでも、なにを探してるかは教えてほしいんだけど。",
-  "en": "",
+  "en": "Yes, ma'am. I'll search on my own authority, then. I'd still like to know what I'm looking for, though.",
   "box": "message"
  },
  {
   "id": "ev0143-97",
   "jp": "え‥‥歴史小説だったの？\\n数字があるから、てっきり理数系のヤツかと‥‥。",
-  "en": "",
+  "en": "Huh...? It was a historical novel? It had a number in it, so I was sure it was some math or science thing...",
   "box": "message"
  },
  {
   "id": "ev0143-98",
   "jp": "呆れた‥‥。\\n私には見つからないはずだわ‥‥。",
-  "en": "",
+  "en": "Unbelievable... No wonder I couldn't find it...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-100",
   "jp": "こ、ここは図書館です。バカ笑いをやめなさい！ \\n要静粛！",
-  "en": "",
+  "en": "Th-This is a library. Stop that idiotic laughter! Observe silence!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-101",
   "jp": "天珀さんがそう言うのなら、そうなんだろうね。\\n邪魔しちゃってごめんよ。",
-  "en": "",
+  "en": "If you say so, Ameku-san, then I guess that's how it is. Sorry for getting in your way.",
   "box": "message"
  },
  {
   "id": "ev0143-105",
   "jp": "な、なんでもありません。\\nさあ、とっとと帰ってください！",
-  "en": "",
+  "en": "I-It's nothing. Now, off with you! Go home!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0143-107",
   "jp": "はいはい。",
-  "en": "",
+  "en": "Okay, okay.",
   "box": "message"
  },
  {
   "id": "ev0143-108",
   "jp": "（天珀さんの言うことを真に受けて出てきたけど、\\n　どう考えたって、ふたりの方が早いよなあ‥‥。）",
-  "en": "",
+  "en": "(I took Ameku-san at her word and left, but two people really would've been faster, no matter how you look at it...)",
   "box": "message"
  },
  {
   "id": "ev0143-109",
   "jp": "（やっぱり一緒に探してあげるべきだったかな？）",
-  "en": "",
+  "en": "(Maybe I should've helped her look after all.)",
   "box": "message"
  },
  {
   "id": "ev0143-111",
   "jp": "翠子の{given}への興味が上がった",
-  "en": "",
+  "en": "Suiko's interest in {given} rose",
   "box": "message"
  },
  {
   "id": "ev0143-112",
   "jp": "翠子の{given}への興味が下がった",
-  "en": "",
+  "en": "Suiko's interest in {given} dropped",
   "box": "message"
  },
  {
   "id": "ev0143-113",
   "jp": "翠子の信頼度が少し上がった",
-  "en": "",
+  "en": "Suiko's Trust rose a little",
   "box": "message"
  },
  {
   "id": "ev0143-114",
   "jp": "翠子の信頼度が上がった",
-  "en": "",
+  "en": "Suiko's Trust rose",
   "box": "message"
  },
  {
   "id": "ev0143-115",
   "jp": "翠子の信頼度がすごく上がった",
-  "en": "",
+  "en": "Suiko's Trust rose a lot",
   "box": "message"
  },
  {
   "id": "ev0143-198",
   "jp": "僕を助けると思って",
-  "en": "",
+  "en": "Think of it as helping me out",
   "box": "choice"
  },
  {
   "id": "ev0143-199",
   "jp": "暇で暇でしょうがなくて",
-  "en": "",
+  "en": "I'm bored out of my mind",
   "box": "choice"
  },
  {
   "id": "ev0143-208",
   "jp": "一緒に探すよ",
-  "en": "",
+  "en": "I'll help you look",
   "box": "choice"
  },
  {
   "id": "ev0143-209",
   "jp": "手伝ってほしいくせに",
-  "en": "",
+  "en": "You know you want the help",
   "box": "choice"
  },
  {
   "id": "ev0143-210",
   "jp": "なら、手伝わないけど",
-  "en": "",
+  "en": "Then I won't help",
   "box": "choice"
  }
 ]

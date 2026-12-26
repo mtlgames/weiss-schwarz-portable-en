@@ -2,162 +2,162 @@
  {
   "id": "ev0086-21",
   "jp": "あー、退屈だー。",
-  "en": "",
+  "en": "Aaah, I'm so bored.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0086-25",
   "jp": "おいおい、どんだけ脱力しまくってるんだよ。\\nしょうがないだろ。",
-  "en": "",
+  "en": "Hey, hey, how limp can one guy get? It's not like we can do anything about it.",
   "box": "message"
  },
  {
   "id": "ev0086-27",
   "jp": "なあ、{p2}。\\nなんか面白いことやってくれよ。",
-  "en": "",
+  "en": "Hey, {p2}. Do something funny for me.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0086-29",
   "jp": "って、今度は無茶振りかよ？",
-  "en": "",
+  "en": "Oh, so now you're putting me on the spot?",
   "box": "message"
  },
  {
   "id": "ev0086-30",
   "jp": "だって退屈なんだよ、自習時間ってヤツはさあ。\\n‥‥なんか笑えるネタとか持ってないか？",
-  "en": "",
+  "en": "I can't help it, man, study hall is just so boring. ...Don't you have any good jokes or anything?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0086-32",
   "jp": "笑えるネタといえば、とっておきのがあるよ。",
-  "en": "",
+  "en": "If you want something funny, I've been saving a really good one.",
   "box": "message"
  },
  {
   "id": "ev0086-33",
   "jp": "おっ？　なんだそれ？　言ってみろよ。",
-  "en": "",
+  "en": "Ooh? What is it? Let's hear it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0086-35",
   "jp": "‥‥じゃあ、ちょっと耳貸せよ。",
-  "en": "",
+  "en": "...Okay, lend me your ear for a sec.",
   "box": "message"
  },
  {
   "id": "ev0086-36",
   "jp": "おう。",
-  "en": "",
+  "en": "Sure.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0086-38",
   "jp": "‥‥一昨日さあ、図書館で見ちゃったんだよ。",
-  "en": "",
+  "en": "...So, the day before yesterday, I saw something in the library.",
   "box": "message"
  },
  {
   "id": "ev0086-39",
   "jp": "‥‥見たって‥‥なにをだよ？",
-  "en": "",
+  "en": "...Saw something...? Saw what?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0086-41",
   "jp": "‥‥乙女チックな詩集の‥‥\\n（はっ！　なんだ、この背中が焼け付く感じは！？）",
-  "en": "",
+  "en": "...These super girly poetry... (Hah! What's this burning feeling on my back!?)",
   "box": "message"
  },
  {
   "id": "ev0086-42",
   "jp": "（柴さんからすごいプレッシャーを感じる‥‥。\\n　怒りのオーラが燃え上がってるような‥‥！）",
-  "en": "",
+  "en": "(I'm sensing incredible pressure from Shiba-san... It's like an aura of rage is blazing up around her...!)",
   "box": "message"
  },
  {
   "id": "ev0086-44",
   "jp": "‥‥{family}君、ちょっといいかな？",
-  "en": "",
+  "en": "...{family}-kun, might I have a moment?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0086-46",
   "jp": "へっ‥‥？　あ、ああ、うん‥‥。\\n（にこやかな顔が怖いんスけど‥‥。）",
-  "en": "",
+  "en": "Huh...? Oh, uh, sure... (That sweet smile of hers is terrifying...)",
   "box": "message"
  },
  {
   "id": "ev0086-47",
   "jp": "‥‥さっき、岸君になにを伝えようとしたんだ？",
-  "en": "",
+  "en": "...What were you about to tell Kishi-kun just now?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0086-49",
   "jp": "あ‥‥いや、中庭にオオカマキリがいたなって‥‥。",
-  "en": "",
+  "en": "Uh... Well, that there was a giant mantis in the courtyard...",
   "box": "message"
  },
  {
   "id": "ev0086-50",
   "jp": "一昨日、図書館でって言っていた気がするのだが？",
-  "en": "",
+  "en": "I seem to recall you saying it was in the library, the day before yesterday.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0086-52",
   "jp": "うっ‥‥！\\n（しまった、隣の席じゃ聞こえて当然だよな‥‥。）",
-  "en": "",
+  "en": "Urk...! (Damn, she sits right next to me. Of course she heard...)",
   "box": "message"
  },
  {
   "id": "ev0086-53",
   "jp": "‥‥なにを見たか知らないが‥‥\\nもし誰かに喋ったら‥‥。",
-  "en": "",
+  "en": "...I do not know what you saw, but... should you speak of it to anyone...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0086-55",
   "jp": "は、はい、秘密厳守を誓わせて頂きます！\\n（ひえーっ、マジ怖えーーっ！！）",
-  "en": "",
+  "en": "Y-Yes, ma'am! I solemnly swear to keep it a secret! (Eeek, she's seriously scary!!)",
   "box": "message"
  },
  {
   "id": "ev0086-56",
   "jp": "おっ、来た来た。それでそれで、なにを見たんだよ？",
-  "en": "",
+  "en": "Hey, there you are. So, so, what'd you see?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0086-58",
   "jp": "あ‥‥いや、その話はなかったことになったから。",
-  "en": "",
+  "en": "Uh... About that. Let's just say that story never happened.",
   "box": "message"
  },
  {
   "id": "ev0086-61",
   "jp": "（うう‥‥秘密厳守か‥‥。\\n　ますます誰かにブチまけたくなってきたよ‥‥。）",
-  "en": "",
+  "en": "(Ugh... Sworn to secrecy, huh... Now I want to blab it to someone even more...)",
   "box": "message"
  },
  {
   "id": "ev0086-62",
   "jp": "（はあ‥‥穴でも掘って叫んでみるかな‥‥。）",
-  "en": "",
+  "en": "(Haah... Maybe I should go dig a hole and shout it in there...)",
   "box": "message"
  }
 ]

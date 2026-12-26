@@ -2,520 +2,520 @@
  {
   "id": "ev0161-23",
   "jp": "（‥‥でも、柴さんの姿、見当たらないなあ。\\n　まだ来てないのかな‥‥？）",
-  "en": "",
+  "en": "(...But I don't see Shiba-san anywhere. Maybe she's not here yet...?)",
   "box": "message"
  },
  {
   "id": "ev0161-24",
   "jp": "（‥‥もしかして‥‥。）",
-  "en": "",
+  "en": "(...Wait, could she be...?)",
   "box": "message"
  },
  {
   "id": "ev0161-25",
   "jp": "（‥‥やっぱり。それにしてもクリスマスにまで\\n　素振りとは‥‥柴さんらしいというか‥‥。）",
-  "en": "",
+  "en": "(...Knew it. Still, practice swings, even on Christmas... I guess that's just like Shiba-san...)",
   "box": "message"
  },
  {
   "id": "ev0161-26",
   "jp": "‥‥柴さん。\\nクリスマスパーティー、もう始まってるよ？",
-  "en": "",
+  "en": "...Shiba-san. The Christmas party's already started, you know?",
   "box": "message"
  },
  {
   "id": "ev0161-28",
   "jp": "‥‥ああ、わかっている。",
-  "en": "",
+  "en": "...Yes, I know.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-30",
   "jp": "わかってるって‥‥出ないつもり？",
-  "en": "",
+  "en": "You know...? So you're not planning to come?",
   "box": "message"
  },
  {
   "id": "ev0161-31",
   "jp": "‥‥私は巫女。\\nだから、西洋の行事はちょっとな‥‥。",
-  "en": "",
+  "en": "...I am a shrine maiden. And so, Western festivities are a little...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-33",
   "jp": "きっと大丈夫だよ。日本は八百万の神様がいるんだ、\\n西洋の神様がひとり増えてたって問題視しないって。",
-  "en": "",
+  "en": "I'm sure it's fine. Japan's got eight million gods. Nobody's going to mind if one more shows up from the West.",
   "box": "message"
  },
  {
   "id": "ev0161-34",
   "jp": "ふふっ‥‥。\\nまあ、確かにそうかもしれないな。",
-  "en": "",
+  "en": "Fufu... Well, you may be right about that.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-36",
   "jp": "だが、やはり私は参加しないことにするよ。\\n今まで貫いてきた信念を曲げるわけにはな‥‥。",
-  "en": "",
+  "en": "But I believe I will stay away after all. I cannot bend the convictions I have held to all this time...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-38",
   "jp": "そっか‥‥。こんな楽しい日に\\n宗教戦争勃発ってのは、ちょっとないか‥‥。",
-  "en": "",
+  "en": "I see... Yeah, a holy war breaking out on such a fun day would be a bit much...",
   "box": "message"
  },
  {
   "id": "ev0161-39",
   "jp": "向こうの神様は唯一無二の存在だからな。",
-  "en": "",
+  "en": "The god on their side is the one and only, after all.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-41",
   "jp": "黙って参加しても、わかりゃしないって。",
-  "en": "",
+  "en": "If you just come and keep quiet about it, nobody will ever know.",
   "box": "message"
  },
  {
   "id": "ev0161-42",
   "jp": "‥‥そんな気持ちで参加して楽しめると思うか？",
-  "en": "",
+  "en": "...Do you think I could enjoy myself, attending with such feelings in my heart?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-44",
   "jp": "ごめん、ムリだよね‥‥。",
-  "en": "",
+  "en": "Sorry. I guess you couldn't...",
   "box": "message"
  },
  {
   "id": "ev0161-45",
   "jp": "じゃあ、ここでプレゼントを渡すよ。",
-  "en": "",
+  "en": "Then I'll give you your present here.",
   "box": "message"
  },
  {
   "id": "ev0161-46",
   "jp": "‥‥プレゼント？\\nいや、だから私は‥‥。",
-  "en": "",
+  "en": "...A present? No, as I was saying, I...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-48",
   "jp": "言い方が西洋っぽければ‥‥お布施‥‥はお寺か。\\nお歳暮‥‥これもちょっと違うな。",
-  "en": "",
+  "en": "If the word sounds too Western... how about alms? No, that's for temples. A year-end gift...? Not quite right, either.",
   "box": "message"
  },
  {
   "id": "ev0161-49",
   "jp": "う～～ん‥‥じゃあ、奉納品ってところで！",
-  "en": "",
+  "en": "Hmmm... Okay, then let's call it an offering to the shrine!",
   "box": "message"
  },
  {
   "id": "ev0161-50",
   "jp": "‥‥まあ、それなら。",
-  "en": "",
+  "en": "...Well, in that case...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-52",
   "jp": "おお、これは暖かそうだ。大事に使わせてもらうよ。",
-  "en": "",
+  "en": "Oh, this looks warm. I will take good care of it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-54",
   "jp": "ははは、気に入ってもらえてよかったよ。\\n（迷った甲斐があったな。）",
-  "en": "",
+  "en": "Hahaha, I'm glad you like it. (All that agonizing was worth it.)",
   "box": "message"
  },
  {
   "id": "ev0161-55",
   "jp": "これは‥‥獣の皮か？",
-  "en": "",
+  "en": "Is this... the hide of a beast?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-57",
   "jp": "え？　まあ、毛皮だからね‥‥。",
-  "en": "",
+  "en": "Huh? Well, it is fur, so...",
   "box": "message"
  },
  {
   "id": "ev0161-58",
   "jp": "他者の亡骸をその身に纏えば穢れるとされている。\\n済まないが、これは‥‥。",
-  "en": "",
+  "en": "It is said that to wear the remains of another creature brings defilement. I am sorry, but this is...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-60",
   "jp": "あ‥‥ごめん。\\n（もう少し気を回せばよかった‥‥。）",
-  "en": "",
+  "en": "Oh... Sorry. (I should've put a bit more thought into it...)",
   "box": "message"
  },
  {
   "id": "ev0161-61",
   "jp": "これは‥‥！？",
-  "en": "",
+  "en": "This is...!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-63",
   "jp": "ちょっと子どもっぽ過ぎたかな？\\n気に入らなかったらムリしてもらわなくても‥‥",
-  "en": "",
+  "en": "Was it a bit too childish? If you don't like it, you don't have to force yourself to take it...",
   "box": "message"
  },
  {
   "id": "ev0161-64",
   "jp": "い、いや‥‥ありがたく頂くよ‥‥。",
-  "en": "",
+  "en": "N-No... I accept it with gratitude...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-66",
   "jp": "ははは、受け取ってもらえてよかった。\\n（なんか、メチャクチャ喜んでない‥‥？）",
-  "en": "",
+  "en": "Hahaha, I'm glad you'll take it. (Is it just me, or is she absolutely thrilled...?)",
   "box": "message"
  },
  {
   "id": "ev0161-67",
   "jp": "‥‥しかし、困ったな。\\n私から返せるものは、あいにく持ち合わせて‥‥",
-  "en": "",
+  "en": "...But this is a problem. Unfortunately, I have nothing with me to give you in return...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-69",
   "jp": "いいよ、べつに。\\nさっき言ったろ？　奉納品だって。",
-  "en": "",
+  "en": "Don't worry about it. I told you, didn't I? It's an offering.",
   "box": "message"
  },
  {
   "id": "ev0161-70",
   "jp": "ふふ、そうだったな。\\n‥‥だが、べつの形でいずれ礼は返すよ。",
-  "en": "",
+  "en": "Fufu, so you did. ...Still, I will repay you someday, in some other form.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-72",
   "jp": "‥‥うん、わかった。\\n（律儀だよな、柴さんって。）",
-  "en": "",
+  "en": "...Yeah, okay. (Shiba-san has such a strong sense of duty.)",
   "box": "message"
  },
  {
   "id": "ev0161-73",
   "jp": "‥‥‥‥クリスマス、か。",
-  "en": "",
+  "en": "......Christmas, hm.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-75",
   "jp": "‥‥本心を言えば、私もみんなと一緒に\\n楽しいひと時を過ごしたいと思っているんだ。",
-  "en": "",
+  "en": "...If I am to speak my true feelings, I, too, wish to spend an enjoyable time together with everyone.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-77",
   "jp": "でもさ、巫女のチカラが絡むんじゃ仕方がないよ。",
-  "en": "",
+  "en": "But if your shrine maiden's power is at stake, there's nothing you can do.",
   "box": "message"
  },
  {
   "id": "ev0161-81",
   "jp": "‥‥この前、実家に帰った時に霊力を計測したんだ。",
-  "en": "",
+  "en": "...When I went home a while ago, I had my spiritual power measured.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-83",
   "jp": "霊力？　それって、君のチカラのこと？",
-  "en": "",
+  "en": "Spiritual power? You mean your shrine maiden's power?",
   "box": "message"
  },
  {
   "id": "ev0161-84",
   "jp": "‥‥ああ。",
-  "en": "",
+  "en": "...Yes.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-86",
   "jp": "それで、どうだったの？",
-  "en": "",
+  "en": "So, how did it go?",
   "box": "message"
  },
  {
   "id": "ev0161-87",
   "jp": "‥‥かつての半分以下になっていたんだ。\\nこのままではクイーンにはなることは難しい‥‥。",
-  "en": "",
+  "en": "...It had fallen to less than half of what it once was. At this rate, it will be hard for me to become the Queen...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-90",
   "jp": "‥‥それ以来、心に焦りが生じ、\\n物事すべてに集中できなくなっている‥‥。",
-  "en": "",
+  "en": "...Ever since then, I have been so anxious that I can no longer concentrate on anything...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-92",
   "jp": "私の剣術は研ぎ澄まされた集中力を極意とする\\n心妙剣‥‥。今の曇った心ではそれが使えない！",
-  "en": "",
+  "en": "The secret of my art, the Sublime Mind Sword, is honed concentration... With my heart clouded like this, I cannot use it!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-94",
   "jp": "（それでウチの剣道部員に小手を‥‥。）",
-  "en": "",
+  "en": "(So that's how one of our kendo club members got her on the wrist...)",
   "box": "message"
  },
  {
   "id": "ev0161-95",
   "jp": "巫女のチカラが弱まった上に、剣技をも失っては、\\nクイーンへの道は絶望的だ‥‥。",
-  "en": "",
+  "en": "My shrine maiden's power has weakened. If I lose my sword skill as well, my path to becoming the Queen is hopeless...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-97",
   "jp": "‥‥で、集中力を取り戻すために素振りを？",
-  "en": "",
+  "en": "...So you've been doing practice swings to get your concentration back?",
   "box": "message"
  },
  {
   "id": "ev0161-98",
   "jp": "‥‥情けない話だが、こうして足掻く以外、\\n解決策が見つからなかったんだ。",
-  "en": "",
+  "en": "...Shameful as it is, I could find no other solution than to struggle on like this.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-100",
   "jp": "でもさ、根をつめるのは逆効果だと思うよ？",
-  "en": "",
+  "en": "But, you know, I think pushing yourself too hard will only backfire.",
   "box": "message"
  },
  {
   "id": "ev0161-101",
   "jp": "そんなこと、わかっている！\\nしかし‥‥！！",
-  "en": "",
+  "en": "I know that much! But...!!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-103",
   "jp": "押してもダメなら引いてみなって言うじゃん。\\n発想を変えてみようよ。",
-  "en": "",
+  "en": "You know what they say: if pushing doesn't work, try pulling. Let's try changing how you think about it.",
   "box": "message"
  },
  {
   "id": "ev0161-104",
   "jp": "発想を‥‥？",
-  "en": "",
+  "en": "Change how I think...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-106",
   "jp": "焦ってダメなんだったら、逆にリラックスするとか、\\n開き直るとか‥‥。",
-  "en": "",
+  "en": "If you're too wound up to think straight, try the opposite. Relax, or just say, 'Whatever happens, happens'...",
   "box": "message"
  },
  {
   "id": "ev0161-107",
   "jp": "リラックス、か‥‥。",
-  "en": "",
+  "en": "Relax, hm...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-109",
   "jp": "‥‥その発想はなかったな‥‥。\\nすごいな、{family}君は。",
-  "en": "",
+  "en": "...That thought had not occurred to me... You are remarkable, {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-111",
   "jp": "だが、具体的にはどうしたら‥‥？\\n‥‥なにか、いい知恵はないか？",
-  "en": "",
+  "en": "But what, specifically, should I do...? ...Do you not have some good idea?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-113",
   "jp": "さっきから、ずっと考えてるんだけどさ‥‥。\\nごめん、ひとつしか思いつかないや。",
-  "en": "",
+  "en": "I've been thinking about it this whole time, but... Sorry, I can only come up with one.",
   "box": "message"
  },
  {
   "id": "ev0161-114",
   "jp": "ひとつあるのか！？\\nだったら言ってみてくれないか！？",
-  "en": "",
+  "en": "You have one!? Then will you not tell me!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-116",
   "jp": "‥‥じゃあ、言うけど‥‥とりあえず、\\nクリスマスパーティーに出るってのは、どう？",
-  "en": "",
+  "en": "...Okay, here goes... For starters, how about coming to the Christmas party?",
   "box": "message"
  },
  {
   "id": "ev0161-118",
   "jp": "ははは、やっぱりダメだよね。",
-  "en": "",
+  "en": "Hahaha, yeah, I figured that was a no.",
   "box": "message"
  },
  {
   "id": "ev0161-119",
   "jp": "‥‥いや、いいかもしれない。\\n今の私にはそのくらいの荒療治が必要だ。",
-  "en": "",
+  "en": "...No, it may be a good idea. In my present state, I need a drastic remedy of that sort.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-121",
   "jp": "（荒療治って‥‥。）",
-  "en": "",
+  "en": "(A drastic remedy, she says...)",
   "box": "message"
  },
  {
   "id": "ev0161-122",
   "jp": "‥‥それじゃ、行ってみる？",
-  "en": "",
+  "en": "...So, shall we go?",
   "box": "message"
  },
  {
   "id": "ev0161-125",
   "jp": "ははっ、リラックスだよ、リラックス。",
-  "en": "",
+  "en": "Haha, relax, just relax.",
   "box": "message"
  },
  {
   "id": "ev0161-126",
   "jp": "そ、そうだったな‥‥。",
-  "en": "",
+  "en": "Y-Yes, that was the idea...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-128",
   "jp": "‥‥柴さんって、クールな子だと思ってたけど、\\nほんとは熱い子なんだね。",
-  "en": "",
+  "en": "...You know, I always thought you were a cool and collected girl, Shiba-san, but you're actually pretty passionate.",
   "box": "message"
  },
  {
   "id": "ev0161-129",
   "jp": "な、な、な、なにを言っている‥‥。\\n‥‥人をからかうのは、よしてくれ‥‥。",
-  "en": "",
+  "en": "Wh-Wh-Wh-What are you saying...? ...Please do not tease me...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0161-131",
   "jp": "（べつに、からかってなんか\\n　いないんだけどな‥‥。）",
-  "en": "",
+  "en": "(I wasn't really teasing her, though...)",
   "box": "message"
  },
  {
   "id": "ev0161-132",
   "jp": "（このあと、柴さんにとって\\n　初めてのクリスマスパーティーを楽しんだ。）",
-  "en": "",
+  "en": "(After that, we enjoyed what was Shiba-san's very first Christmas party.)",
   "box": "message"
  },
  {
   "id": "ev0161-133",
   "jp": "（相変わらず男子との接触は避けてたけど、\\n　彼女には大きな一歩に違いない。）",
-  "en": "",
+  "en": "(She was still avoiding contact with boys, but I'm sure it was a big step for her.)",
   "box": "message"
  },
  {
   "id": "ev0161-134",
   "jp": "（これで、巫女のチカラも、集中力も\\n　戻ってくれるといいんだけどな‥‥。）",
-  "en": "",
+  "en": "(I just hope this helps bring back her shrine maiden's power and her concentration...)",
   "box": "message"
  },
  {
   "id": "ev0161-136",
   "jp": "毛糸の腹巻きの購入費用\\n￥２０００を出費した",
-  "en": "",
+  "en": "You spent 2000 yen to buy a woolen belly warmer",
   "box": "message"
  },
  {
   "id": "ev0161-138",
   "jp": "毛皮の手袋の購入費用\\n￥５０００を出費した",
-  "en": "",
+  "en": "You spent 5000 yen to buy fur gloves",
   "box": "message"
  },
  {
   "id": "ev0161-140",
   "jp": "羊のぬいぐるみの購入費用\\n￥３０００を出費した",
-  "en": "",
+  "en": "You spent 3000 yen to buy a stuffed sheep",
   "box": "message"
  },
  {
   "id": "ev0161-141",
   "jp": "美波の{given}への興味が最高になった",
-  "en": "",
+  "en": "Minami's interest in {given} reached its peak",
   "box": "message"
  },
  {
   "id": "ev0161-230",
   "jp": "大丈夫だよ",
-  "en": "",
+  "en": "I'm sure it's fine",
   "box": "choice"
  },
  {
   "id": "ev0161-231",
   "jp": "そっか‥‥",
-  "en": "",
+  "en": "I see...",
   "box": "choice"
  },
  {
   "id": "ev0161-232",
   "jp": "わかりゃしないって",
-  "en": "",
+  "en": "Nobody will ever know",
   "box": "choice"
  },
  {
   "id": "ev0161-242",
   "jp": "毛糸の腹巻き　（￥２０００）",
-  "en": "",
+  "en": "Woolen belly warmer (2000 yen)",
   "box": "choice"
  },
  {
   "id": "ev0161-243",
   "jp": "毛皮の手袋　（￥５０００）",
-  "en": "",
+  "en": "Fur gloves (5000 yen)",
   "box": "choice"
  },
  {
   "id": "ev0161-244",
   "jp": "羊のぬいぐるみ　（￥３０００）",
-  "en": "",
+  "en": "Stuffed sheep (3000 yen)",
   "box": "choice"
  }
 ]

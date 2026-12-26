@@ -2,312 +2,312 @@
  {
   "id": "ev0033-19",
   "jp": "おはよう、涼花。",
-  "en": "",
+  "en": "Morning, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0033-23",
   "jp": "あっ、おはよう、{given}くん。",
-  "en": "",
+  "en": "Oh, good morning, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-25",
   "jp": "あのさ、もしよかったら一緒にどうかなと思って。",
-  "en": "",
+  "en": "So, uh, I was wondering if you'd like to go around together.",
   "box": "message"
  },
  {
   "id": "ev0033-26",
   "jp": "ちょうどよかった。\\n私も誘おうと思って探してたとこだったんだよ。",
-  "en": "",
+  "en": "Perfect timing. I was just looking for you to ask you the same thing.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-28",
   "jp": "ほんと？",
-  "en": "",
+  "en": "Really?",
   "box": "message"
  },
  {
   "id": "ev0033-29",
   "jp": "転校２ヶ月目で修学旅行じゃ、\\n回る相手に不自由してるんじゃないかと思ってね。",
-  "en": "",
+  "en": "A school trip in only your second month here? I figured you might have trouble finding someone to go around with.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-31",
   "jp": "そりゃまあ、そうなんだけどさ、\\nそういうことは思ってても言っちゃダメだろ。",
-  "en": "",
+  "en": "Well, yeah, you're not wrong, but even if you think that, you're not supposed to say it.",
   "box": "message"
  },
  {
   "id": "ev0033-32",
   "jp": "ははは、そうだよね。ごめんごめん。\\nでも、悪気はないんだよ？",
-  "en": "",
+  "en": "Hahaha, you're right. Sorry, sorry. I didn't mean anything bad by it, though, okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-34",
   "jp": "うん、わかってるから。",
-  "en": "",
+  "en": "Yeah, I know.",
   "box": "message"
  },
  {
   "id": "ev0033-37",
   "jp": "ううん、なんでもない。\\n‥‥さ、早く行こ。",
-  "en": "",
+  "en": "No, it's nothing. ...Come on, let's go.",
   "box": "message"
  },
  {
   "id": "ev0033-40",
   "jp": "んっんーーーっ！　太陽が気持ちいいね！",
-  "en": "",
+  "en": "Mm, mmmmm! The sun feels so good!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-42",
   "jp": "うん！　お昼を過ぎるとキツくなるからなあ。\\nこの時間がちょうどいいよね。",
-  "en": "",
+  "en": "Yeah! It gets harsh once it's past noon. This time of day's just right.",
   "box": "message"
  },
  {
   "id": "ev0033-43",
   "jp": "このまま泳いじゃおっか？",
-  "en": "",
+  "en": "Should we just go for a swim like this?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-45",
   "jp": "帰りどうするんだよ？\\n濡れた制服のままタクシーに乗るのか？",
-  "en": "",
+  "en": "And how do we get back? Take a taxi in our soaking wet uniforms?",
   "box": "message"
  },
  {
   "id": "ev0033-46",
   "jp": "ははっ、冗談だって。",
-  "en": "",
+  "en": "Haha, I'm just kidding.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-48",
   "jp": "でも、たしかに泳ぎたくなる気持ちはわかるよ。",
-  "en": "",
+  "en": "But I totally get why you'd want to swim.",
   "box": "message"
  },
  {
   "id": "ev0033-49",
   "jp": "じゃあさ、靴脱いで少し海に入ってみようよ。",
-  "en": "",
+  "en": "Then let's take off our shoes and wade in a little.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-51",
   "jp": "そうだな。それくらいなら。",
-  "en": "",
+  "en": "Good idea. That much should be fine.",
   "box": "message"
  },
  {
   "id": "ev0033-52",
   "jp": "うわあ、気持ちいい！",
-  "en": "",
+  "en": "Wow, it feels great!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-54",
   "jp": "うん！　入って正解だったね。",
-  "en": "",
+  "en": "Yeah! Going in was the right call.",
   "box": "message"
  },
  {
   "id": "ev0033-55",
   "jp": "ああっ、見て！　綺麗なサカナがいるよ！",
-  "en": "",
+  "en": "Oh, look! There are some pretty fish!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-57",
   "jp": "じゃあ餌付けしてみよっか。こんなこともあろうかと\\n魚肉ソーセージ持ってきてたんだ。",
-  "en": "",
+  "en": "Then let's try feeding them. I brought a fish sausage along, just in case something like this came up.",
   "box": "message"
  },
  {
   "id": "ev0033-58",
   "jp": "だめだよ、そんなことしたら！",
-  "en": "",
+  "en": "No, you can't do that!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-60",
   "jp": "えっ？　でもテレビでレポーターがあげてたよ？",
-  "en": "",
+  "en": "Huh? But I saw a reporter feeding them on TV.",
   "box": "message"
  },
  {
   "id": "ev0033-61",
   "jp": "保存料とか自然界にないものを与えたら、\\nサカナの身体に悪いに決まってるもん！",
-  "en": "",
+  "en": "If you give them things that don't exist in nature, like preservatives, it's got to be bad for their bodies!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-63",
   "jp": "そうなのかな？",
-  "en": "",
+  "en": "You think so?",
   "box": "message"
  },
  {
   "id": "ev0033-64",
   "jp": "そうだよ。",
-  "en": "",
+  "en": "I do.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-66",
   "jp": "だからこうして見てるだけ。\\nねっ、これだけでも楽しいでしょ？",
-  "en": "",
+  "en": "So I'm just going to watch them like this. See, isn't this fun enough all by itself?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-69",
   "jp": "うん、かわいいね。\\nそれにキラキラしてて、すごくきれいだ。",
-  "en": "",
+  "en": "Yeah, they're cute. And they're all sparkly. They're really beautiful.",
   "box": "message"
  },
  {
   "id": "ev0033-70",
   "jp": "なんて名前のサカナなんだろうね？",
-  "en": "",
+  "en": "I wonder what kind of fish they are.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-72",
   "jp": "図鑑持ってくればよかったなあ。\\nホテルに置きっぱなしだよ。",
-  "en": "",
+  "en": "I should've brought my field guide. I left it back at the hotel.",
   "box": "message"
  },
  {
   "id": "ev0033-73",
   "jp": "ふふっ、戻ったら調べてみよ？\\nお楽しみを取っておくのも悪くないと思うよ。",
-  "en": "",
+  "en": "Hehe, let's look them up when we get back, okay? It's not so bad to save a treat for later.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-76",
   "jp": "サカナなら水族館の方がよく見られるんじゃない？",
-  "en": "",
+  "en": "If you want to see fish, wouldn't you get a better look at an aquarium?",
   "box": "message"
  },
  {
   "id": "ev0033-77",
   "jp": "水族館は水族館の良さがあるけど‥‥\\nやっぱり自然の海とは違うよ。",
-  "en": "",
+  "en": "Aquariums have their own charm, but... it's just not the same as the real ocean.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-79",
   "jp": "まあ、それはそうなんだけど。",
-  "en": "",
+  "en": "Well, that's true, but still.",
   "box": "message"
  },
  {
   "id": "ev0033-80",
   "jp": "それに、偶然に出会えるって素敵じゃない？",
-  "en": "",
+  "en": "Besides, isn't it wonderful to come across something by chance?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-82",
   "jp": "うん、そう‥‥だね。",
-  "en": "",
+  "en": "Yeah, I guess... it is.",
   "box": "message"
  },
  {
   "id": "ev0033-83",
   "jp": "今日は１日、とっても楽しかったよ。",
-  "en": "",
+  "en": "I had so much fun all day today.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-85",
   "jp": "うん、僕も楽しかったよ。\\nこれから土産を買うんだけど、よかったら‥‥",
-  "en": "",
+  "en": "Yeah, I had fun, too. I'm about to go buy some souvenirs, so if you'd like...",
   "box": "message"
  },
  {
   "id": "ev0033-87",
   "jp": "あっ、涼花ちゃん、ちょっと来てくれるー？",
-  "en": "",
+  "en": "Oh, Suzuka-chan, can you come here a seeec?",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0033-88",
   "jp": "あっ、うん‥‥！",
-  "en": "",
+  "en": "Oh, sure...!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-90",
   "jp": "ごめん、{given}くん。\\nクラスの子が呼んでるから‥‥。",
-  "en": "",
+  "en": "Sorry, {given}-kun. A girl from my class is calling me...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-92",
   "jp": "うん、いいよ。行ってきなよ。",
-  "en": "",
+  "en": "Sure, no problem. Go on.",
   "box": "message"
  },
  {
   "id": "ev0033-93",
   "jp": "うん。じゃあ、またね。",
-  "en": "",
+  "en": "Okay. See you later, then.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0033-97",
   "jp": "（これも涼花のおかげかな‥‥。）",
-  "en": "",
+  "en": "(Maybe I have Suzuka to thank for this, too...)",
   "box": "message"
  },
  {
   "id": "ev0033-213",
   "jp": "餌付けしてみよっか",
-  "en": "",
+  "en": "Let's try feeding them",
   "box": "choice"
  },
  {
   "id": "ev0033-214",
   "jp": "かわいいね",
-  "en": "",
+  "en": "They're cute",
   "box": "choice"
  },
  {
   "id": "ev0033-215",
   "jp": "サカナなら水族館の方が",
-  "en": "",
+  "en": "Fish? Try an aquarium",
   "box": "choice"
  }
 ]

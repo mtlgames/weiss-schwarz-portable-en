@@ -200,7 +200,8 @@ def game_problems(entry, en):
     if entry.get("box") != "card-name":
         called = re.findall(r"(\{(?:given|family)\})(" + "|".join(HONORIFICS) + ")", entry["jp"])
         return [f"{name}{jp} needs {name}{HONORIFICS[jp]}" for name, jp in dict.fromkeys(called)
-                if name + HONORIFICS[jp] not in en]
+                if name + HONORIFICS[jp] not in en
+                and not ("{family}{given}" + jp in entry["jp"] and "{given} {family}" + HONORIFICS[jp] in en)]
     return [f"card effects look for {e!r} in this name" for j, e in name_keys().items()
             if names_key(entry["jp"], j) and e not in en]
 
@@ -301,7 +302,7 @@ def problems(entry, en, terms):
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:
         out.append("escape sequence or tab in the English")
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
-    if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
+    if re.search(r" {3,}", en.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
     want = Counter(t.lower() for t in TOKEN.findall(jp) if not free(t))  # [color 0f] == [color 0F]
     have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))
@@ -678,15 +679,16 @@ def main(argv):
         return check_all(entries, terms_, cmd == "lint")
     if cmd not in ("check", "merge") or not names:
         sys.exit(__doc__)
-    failed = 0
+    failed, passed = 0, {}
     for batch in names:
         bad, rows = check_batch(batch, entries, terms_)
         failed += bool(bad)
+        passed.update({} if bad else rows)
         print(f"{batch}: " + ("OK" if not bad else f"{len(bad)} problems"))
         for line in bad:
             print("  " + line)
-        if cmd == "merge" and not bad:
-            merge(rows, overwrite)
+    if cmd == "merge" and passed:
+        merge(passed, overwrite)
     return 1 if failed else 0
 
 

@@ -2,650 +2,650 @@
  {
   "id": "ev0224-24",
   "jp": "（僕がこんなセレブ感バリバリの場にいていいのか？\\n　なんか、ひとりだけ浮いてる気が‥‥。）",
-  "en": "",
+  "en": "(Is it really okay for me to be somewhere this ritzy? I feel like I'm the only one who sticks out...)",
   "box": "message"
  },
  {
   "id": "ev0224-26",
   "jp": "なに、挙動不審な動きしてるのよ？",
-  "en": "",
+  "en": "Why are you acting so suspiciously?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0224-30",
   "jp": "おどおどキョロキョロしてみっともない。\\nもっとシャキっとしてなさいよ！",
-  "en": "",
+  "en": "All that fidgeting and glancing around is unsightly. Stand up straight!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-32",
   "jp": "それができれば苦労はしないって。\\nこういう場所、慣れてないから居心地が悪くて。",
-  "en": "",
+  "en": "If I could do that, I wouldn't be struggling. I'm not used to places like this, so I just feel out of place.",
   "box": "message"
  },
  {
   "id": "ev0224-33",
   "jp": "‥‥あなた、変わってるわね。",
-  "en": "",
+  "en": "...You're an odd one, aren't you?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-35",
   "jp": "えーえー、庶民ひと筋を貫いてきましたから、\\nここにいる人にはそう感じられて当然でしょーけど。",
-  "en": "",
+  "en": "Yeah, yeah, I've stuck to the path of the commoner all my life, so of course I'd look odd to people here.",
   "box": "message"
  },
  {
   "id": "ev0224-36",
   "jp": "ふふっ‥‥なあに、庶民ひと筋って？\\nそれって貫くものなの？",
-  "en": "",
+  "en": "Hehe... What on earth is 'the path of the commoner'? Is that something you stick to?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-38",
   "jp": "べつに、そうしたかったワケじゃないよ。\\nたまたま生まれた家がそうだっただけでさ‥‥。",
-  "en": "",
+  "en": "It's not like I chose to. I just happened to be born into that kind of family...",
   "box": "message"
  },
  {
   "id": "ev0224-39",
   "jp": "だから、たいした物は渡せないけど。\\n‥‥受け取ってくれるかな、僕からのプレゼント。",
-  "en": "",
+  "en": "So I can't give you anything all that special. ...But will you accept it? My present to you.",
   "box": "message"
  },
  {
   "id": "ev0224-40",
   "jp": "とても暖かそうね。色も私の好きな蓬色で‥‥。\\n‥‥あ、ありがとう‥‥大事にするから。",
-  "en": "",
+  "en": "It looks so warm. And it's mugwort green, a color I love... ...Th-Thank you... I'll take good care of it.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-42",
   "jp": "ははは、気に入ってもらえてよかったよ。\\n（奮発した甲斐があったな。）",
-  "en": "",
+  "en": "Ahaha, I'm glad you like it. (It was worth splurging.)",
   "box": "message"
  },
  {
   "id": "ev0224-43",
   "jp": "これは‥‥コアリクイのぬいぐるみ？",
-  "en": "",
+  "en": "Is this... a stuffed tamandua?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-45",
   "jp": "うん。珍しかったから。",
-  "en": "",
+  "en": "Yeah. It was something you don't see every day.",
   "box": "message"
  },
  {
   "id": "ev0224-46",
   "jp": "そうね、確かに珍しいわね。\\n一応、お礼を言っておくわ、ありがとう。",
-  "en": "",
+  "en": "True, you certainly don't. I suppose I should thank you, so thank you.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-48",
   "jp": "（‥‥あまり受けなかったな。）",
-  "en": "",
+  "en": "(...That didn't go over so well.)",
   "box": "message"
  },
  {
   "id": "ev0224-49",
   "jp": "これは‥‥クリスマスの絵本？\\nえっ、作者は{family}君なの！？",
-  "en": "",
+  "en": "Is this... a Christmas picture book? Wait, the author is you, {family}-kun!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-51",
   "jp": "天珀さんが読んでない本がわからなかったから、\\n世界にひとつしかない本をあげようと思って。",
-  "en": "",
+  "en": "I didn't know which books you hadn't read, Ameku-san, so I figured I'd give you the only copy in the world.",
   "box": "message"
  },
  {
   "id": "ev0224-52",
   "jp": "ふふ、確かにそれなら読んだことはないわね。\\n‥‥ありがとう。読んだら感想文を書くから。",
-  "en": "",
+  "en": "Hehe, it's true, I certainly haven't read this one. ...Thank you. I'll write you a book report when I'm done.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-54",
   "jp": "え‥‥あ、うん‥‥。\\n（感想文はべつにいいんだけど‥‥。）",
-  "en": "",
+  "en": "Huh...? Oh, sure... (I don't really need a book report, though...)",
   "box": "message"
  },
  {
   "id": "ev0224-55",
   "jp": "それはそうと、少し暖房が強くない？",
-  "en": "",
+  "en": "By the way, don't you think the heating is a little strong?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-57",
   "jp": "そうだね。ちょっと外へ出ようか。",
-  "en": "",
+  "en": "Yeah, it is. Let's step outside for a bit.",
   "box": "message"
  },
  {
   "id": "ev0224-60",
   "jp": "ふう、さすがにこの格好だと外は寒いね。",
-  "en": "",
+  "en": "Whew, it really is cold outside, dressed like this.",
   "box": "message"
  },
  {
   "id": "ev0224-61",
   "jp": "もう少し涼んだら中に戻った方がいいわね。",
-  "en": "",
+  "en": "Once we've cooled off a little more, we had better go back in.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-63",
   "jp": "うん。\\n‥‥あっ、流れ星！",
-  "en": "",
+  "en": "Yeah. ...Ah, a shooting star!",
   "box": "message"
  },
  {
   "id": "ev0224-64",
   "jp": "えっ、どこ？",
-  "en": "",
+  "en": "Huh? Where?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-66",
   "jp": "天珀さんの後ろの方。もう消えちゃったけど。",
-  "en": "",
+  "en": "Behind you, Ameku-san. It's already gone, though.",
   "box": "message"
  },
  {
   "id": "ev0224-67",
   "jp": "こぐま座流星群の方角とは違うわね‥‥。\\n本当に流れ星だったの？　見間違いじゃない？",
-  "en": "",
+  "en": "That isn't the direction of the Ursid meteor shower... Was it really a shooting star? Are you sure you weren't seeing things?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-69",
   "jp": "そうかなあ。だとしたらさっきのは、なんだろう？\\n‥‥もしかしたらサンタだったり。",
-  "en": "",
+  "en": "I don't know. If it wasn't, then what was that just now? ...Maybe it was Santa.",
   "box": "message"
  },
  {
   "id": "ev0224-72",
   "jp": "ふふ‥‥まさか、あなたの口からそんなメルヘンが\\n出てくるとは思わなかったわ。",
-  "en": "",
+  "en": "Hehe... I never expected to hear such a fairy tale from you, of all people.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-74",
   "jp": "なんだよ。いいだろ、べつに。",
-  "en": "",
+  "en": "What? There's nothing wrong with that, is there?",
   "box": "message"
  },
  {
   "id": "ev0224-75",
   "jp": "そうね。今日ぐらいは大目に見てあげる。",
-  "en": "",
+  "en": "No. I suppose I'll let it slide, just for today.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-77",
   "jp": "そりゃどーも。",
-  "en": "",
+  "en": "Gee, thanks.",
   "box": "message"
  },
  {
   "id": "ev0224-78",
   "jp": "‥‥で、もしも本当にサンタクロースがいたとしたら\\n{family}君なら何を願うの？",
-  "en": "",
+  "en": "...So, supposing there really were a Santa Claus, what would you wish for, {family}-kun?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-80",
   "jp": "そりゃあ、やっぱりお金かな。\\n現代における万能アイテムみたいなモンだし。",
-  "en": "",
+  "en": "Well, money, I guess. It's basically the all-purpose item of the modern world.",
   "box": "message"
  },
  {
   "id": "ev0224-81",
   "jp": "ふふふ、さっきのメルヘンはどこへ行ったのかしら。",
-  "en": "",
+  "en": "Hehehe, I wonder where that fairy tale from a moment ago went.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-83",
   "jp": "ははは、メルヘンじゃ、おなかは膨れないしね。",
-  "en": "",
+  "en": "Ahaha, well, fairy tales won't fill your stomach.",
   "box": "message"
  },
  {
   "id": "ev0224-84",
   "jp": "うーん‥‥彼女、かな。\\n当分見つかりそうもないからね。",
-  "en": "",
+  "en": "Hmm... a girlfriend, maybe. Doesn't look like I'll be finding one anytime soon.",
   "box": "message"
  },
  {
   "id": "ev0224-85",
   "jp": "それくらい、自分でなんとかしなさいよね！\\nはい、却下！",
-  "en": "",
+  "en": "Manage that much on your own, will you!? Request denied!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-87",
   "jp": "（天珀さんに却下する権利はないと思うんだけど‥‥\\n　まあ、いっか。）",
-  "en": "",
+  "en": "(I don't think you have the right to deny it, Ameku-san... but oh well.)",
   "box": "message"
  },
  {
   "id": "ev0224-88",
   "jp": "そうだなあ、なんでもいいなら超能力かな。",
-  "en": "",
+  "en": "Let's see, if anything goes, then superpowers, I guess.",
   "box": "message"
  },
  {
   "id": "ev0224-89",
   "jp": "超能力？",
-  "en": "",
+  "en": "Superpowers?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-91",
   "jp": "転校初日にさ、西田先生に言われたじゃん。\\nここには異能の子が集められてるって‥‥。",
-  "en": "",
+  "en": "Remember what Nishida-sensei told me on my first day here? That this place gathers kids with a Gift...",
   "box": "message"
  },
  {
   "id": "ev0224-92",
   "jp": "でも、僕にはそんな力があるとは思えない‥‥。\\n今まで自覚したことなんて１度もないし。",
-  "en": "",
+  "en": "But I can't believe I've got a power like that... I've never been aware of one, not even once.",
   "box": "message"
  },
  {
   "id": "ev0224-93",
   "jp": "だから、超能力がほしい。\\nこの学園にいてもいい理由がもっと明確にほしい。",
-  "en": "",
+  "en": "That's why I want superpowers. I want a clearer reason why it's okay for me to be at this academy.",
   "box": "message"
  },
  {
   "id": "ev0224-94",
   "jp": "自分の存在理由か‥‥。",
-  "en": "",
+  "en": "A reason to exist, hm...?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-96",
   "jp": "それで、天珀さんは？",
-  "en": "",
+  "en": "So, what about you, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0224-97",
   "jp": "‥‥私は‥‥健康な身体かな。",
-  "en": "",
+  "en": "...For me... it would be a healthy body.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-99",
   "jp": "健康な身体‥‥。",
-  "en": "",
+  "en": "A healthy body...",
   "box": "message"
  },
  {
   "id": "ev0224-100",
   "jp": "（‥‥そう言えば{kishi}が言ってたっけ。\\n　天珀さんは難病を患ってるって噂があるって。）",
-  "en": "",
+  "en": "(...Come to think of it, {kishi} mentioned a rumor that Ameku-san has a serious illness.)",
   "box": "message"
  },
  {
   "id": "ev0224-101",
   "jp": "（この際だ、思い切って真相を聞いてみよう。）",
-  "en": "",
+  "en": "(Now's my chance. I'll just go ahead and ask her for the truth.)",
   "box": "message"
  },
  {
   "id": "ev0224-102",
   "jp": "‥‥天珀さん。あの噂、本当なの？",
-  "en": "",
+  "en": "...Ameku-san. That rumor... is it true?",
   "box": "message"
  },
  {
   "id": "ev0224-103",
   "jp": "‥‥{family}君の耳にも入ってたんだ。",
-  "en": "",
+  "en": "...So it reached your ears too, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-105",
   "jp": "‥‥‥‥うん。",
-  "en": "",
+  "en": "......Yeah.",
   "box": "message"
  },
  {
   "id": "ev0224-106",
   "jp": "‥‥ええ。",
-  "en": "",
+  "en": "...Yes.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-108",
   "jp": "‥‥聞いたことない？　私が治療法の見つかってない\\n難病を患ってるっていう噂。",
-  "en": "",
+  "en": "...Haven't you heard it? The rumor that I have a serious illness, one with no known cure.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-110",
   "jp": "‥‥‥‥。\\n（軽々しく口に出せる話題じゃないよ‥‥。）",
-  "en": "",
+  "en": "... (That's not something I can just casually bring up...)",
   "box": "message"
  },
  {
   "id": "ev0224-112",
   "jp": "‥‥正しくもあり、間違いでもある‥‥\\nそんな感じの情報ってところかしら。",
-  "en": "",
+  "en": "...It is correct, and it is also mistaken... I suppose you could say it's that sort of information.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-114",
   "jp": "‥‥‥‥。\\n（なんて言ったらいいか、わからない‥‥。）",
-  "en": "",
+  "en": "... (I don't know what to say...)",
   "box": "message"
  },
  {
   "id": "ev0224-115",
   "jp": "今まで、言いたい人は言ってればいいと思って\\n放置してきたけど、あなたには真実を伝えたいの。",
-  "en": "",
+  "en": "I've always left it alone, thinking people could say what they liked. But I want to tell you the truth.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-117",
   "jp": "聞きたくないなら立ち去ってもいいけど‥‥\\nどうする？",
-  "en": "",
+  "en": "If you don't want to hear it, you may walk away... What will you do?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-119",
   "jp": "はあ‥‥僕が立ち去らないことを確信して聞くなんて\\nとんだ策士だよ、天珀さんは。",
-  "en": "",
+  "en": "Sigh... You only asked because you know for sure I won't walk away. You're quite the schemer, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0224-120",
   "jp": "‥‥そうでもないわよ。\\nあなたの行動や思考は、いつも私の想定外だもの。",
-  "en": "",
+  "en": "...Not really. What you do and what you think always defy my calculations.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-122",
   "jp": "えーと‥‥それって褒め言葉？",
-  "en": "",
+  "en": "Umm... is that a compliment?",
   "box": "message"
  },
  {
   "id": "ev0224-123",
   "jp": "少なくとも私の中ではね。",
-  "en": "",
+  "en": "To my mind, at least, it is.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-125",
   "jp": "‥‥じゃあ、教えてくれない。その真実ってヤツ。",
-  "en": "",
+  "en": "...Then would you tell me? This truth of yours.",
   "box": "message"
  },
  {
   "id": "ev0224-127",
   "jp": "まず、私が難病であることは正しい情報よ。ただし、\\nこの学園にいる限り、常人並の健康は維持できるの。",
-  "en": "",
+  "en": "First, it's correct that I have a serious illness. But as long as I'm at this academy, I can stay as healthy as anyone else.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-129",
   "jp": "ここにいる限りって、どういうこと？",
-  "en": "",
+  "en": "As long as you're here? What do you mean?",
   "box": "message"
  },
  {
   "id": "ev0224-130",
   "jp": "私はね‥‥物心ついた時から今まで、学園の敷地から\\n外へ一歩たりとも出たことがないのよ。",
-  "en": "",
+  "en": "You see... from my earliest memory until now, I have never taken a single step outside the academy grounds.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-132",
   "jp": "そう言えば、確かにいつも天珀さんは‥‥。",
-  "en": "",
+  "en": "Now that you mention it, Ameku-san, you really are always...",
   "box": "message"
  },
  {
   "id": "ev0224-133",
   "jp": "研究棟にいる人たちに支えられることで生きている、\\nそんな脆弱な存在‥‥それが私。",
-  "en": "",
+  "en": "I live only because the people in the Research Building support me. That's the kind of fragile being... that I am.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-135",
   "jp": "でもね、私がクイーンになれたら、\\n健康な身体を手に入れられるかもしれないの。",
-  "en": "",
+  "en": "But you know, if I can become Queen, I might be able to have a healthy body.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-137",
   "jp": "クイーンになることを条件に、研究棟に特別研究費を\\n出してくれるっていうスポンサーが現れたから。",
-  "en": "",
+  "en": "A sponsor came forward, offering the Research Building special funding on the condition that I become Queen.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-139",
   "jp": "無論、研究費が出たからって、すぐに研究が進むって\\nわけじゃないけど、今よりも早く進めばきっと‥‥。",
-  "en": "",
+  "en": "Of course, funding doesn't mean the research will advance right away. But if it goes even a little faster, then surely...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-141",
   "jp": "それが君のクイーンを目指す理由なんだね。",
-  "en": "",
+  "en": "So that's your reason for aiming to be Queen.",
   "box": "message"
  },
  {
   "id": "ev0224-143",
   "jp": "病気が治ったら、大学へ行ってもっと勉強したい。\\nそして、将来は研究棟で働いて恩返しがしたいの。",
-  "en": "",
+  "en": "Once I'm cured, I want to go to college and study more. And someday, I want to work in the Research Building and repay them.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-145",
   "jp": "（そっか‥‥ここの敷地内には\\n　大学のキャンパスはないんだっけ‥‥。）",
-  "en": "",
+  "en": "(Oh, right... There's no college campus on the grounds here...)",
   "box": "message"
  },
  {
   "id": "ev0224-146",
   "jp": "クイーンになれる者は学園一の才媛のみ‥‥。\\n簡単な道のりじゃないけど‥‥進むしかないのよ。",
-  "en": "",
+  "en": "Only the most gifted girl in the entire academy can become Queen... It's not an easy road... but I have no choice but to take it.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-148",
   "jp": "大丈夫、天珀さんならきっとなれるよ！",
-  "en": "",
+  "en": "Don't worry, Ameku-san. I'm sure you can do it!",
   "box": "message"
  },
  {
   "id": "ev0224-149",
   "jp": "あなたって、ホント、発言の軽さが水素以上よね。\\nいったい、なにを根拠にそんなことを？",
-  "en": "",
+  "en": "Your remarks really are lighter than hydrogen, aren't they? What evidence could you possibly have for that?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-151",
   "jp": "根拠って言われても困るんだけどさ‥‥。\\nとにかく、僕は応援するから！",
-  "en": "",
+  "en": "I don't know what to say if you ask me for evidence... Anyway, I'm rooting for you!",
   "box": "message"
  },
  {
   "id": "ev0224-154",
   "jp": "じゃあ、もしクイーンになれなかったら、\\n責任取ってもらうからね。",
-  "en": "",
+  "en": "Then if I don't become Queen, I'll expect you to take responsibility.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-156",
   "jp": "せ、責任！？　え、えーと‥‥。\\n今から猛勉強すれば、医者か科学者になれるかな？",
-  "en": "",
+  "en": "R-Responsibility!? U-Umm... If I start studying like crazy now, could I still become a doctor or a scientist?",
   "box": "message"
  },
  {
   "id": "ev0224-158",
   "jp": "ぷぷっ‥‥あはははは！",
-  "en": "",
+  "en": "Pfft... Ahahahaha!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-160",
   "jp": "なんだよ、そんなに大笑いすることないだろ！？\\nこっちは大マジメなんだからさ！",
-  "en": "",
+  "en": "Hey, you don't have to laugh that hard! I'm being dead serious here!",
   "box": "message"
  },
  {
   "id": "ev0224-161",
   "jp": "ふふ‥‥\\nやっぱり、{family}君の思考って想定外よね。",
-  "en": "",
+  "en": "Hehe... The way you think really does defy my calculations, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-163",
   "jp": "‥‥褒め言葉‥‥なんだよね？",
-  "en": "",
+  "en": "...That's a compliment... right?",
   "box": "message"
  },
  {
   "id": "ev0224-164",
   "jp": "さあ、どうかしらね？",
-  "en": "",
+  "en": "Well now, I wonder.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-166",
   "jp": "なんだよ、それ？",
-  "en": "",
+  "en": "What's that supposed to mean?",
   "box": "message"
  },
  {
   "id": "ev0224-168",
   "jp": "じゃあ、中に入って、\\nなにか暖かいものでも飲みましょうか。",
-  "en": "",
+  "en": "Now, shall we go inside and have something warm to drink?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0224-170",
   "jp": "ああ、そうしよう。",
-  "en": "",
+  "en": "Yeah, let's do that.",
   "box": "message"
  },
  {
   "id": "ev0224-171",
   "jp": "（天珀さんとのクリスマスイブは、\\n　こんな感じに楽しく過ぎていった。）",
-  "en": "",
+  "en": "(And that's how my Christmas Eve with Ameku-san went by, just as fun as this.)",
   "box": "message"
  },
  {
   "id": "ev0224-172",
   "jp": "（もしサンタからのプレゼントが本当にあるのなら、\\n　天珀さんにクイーンの座をあげてほしいな。）",
-  "en": "",
+  "en": "(If presents from Santa are real, I hope he gives Ameku-san the Queen's throne.)",
   "box": "message"
  },
  {
   "id": "ev0224-174",
   "jp": "毛糸のマフラーの購入費用\\n￥３０００を出費した",
-  "en": "",
+  "en": "Spent 3000 yen on a woolen scarf",
   "box": "message"
  },
  {
   "id": "ev0224-176",
   "jp": "ぬいぐるみの購入費用\\n￥８０００を出費した",
-  "en": "",
+  "en": "Spent 8000 yen on a stuffed animal",
   "box": "message"
  },
  {
   "id": "ev0224-178",
   "jp": "手作りの絵本の制作費用\\n￥１５００を出費した",
-  "en": "",
+  "en": "Spent 1500 yen on making a picture book",
   "box": "message"
  },
  {
   "id": "ev0224-179",
   "jp": "翠子の{given}への興味が最高になった",
-  "en": "",
+  "en": "Suiko's interest in {given} reached its peak",
   "box": "message"
  },
  {
   "id": "ev0224-266",
   "jp": "毛糸のマフラー　（￥３０００）",
-  "en": "",
+  "en": "Woolen scarf (3000 yen)",
   "box": "choice"
  },
  {
   "id": "ev0224-267",
   "jp": "ぬいぐるみ　（￥８０００）",
-  "en": "",
+  "en": "Stuffed animal (8000 yen)",
   "box": "choice"
  },
  {
   "id": "ev0224-268",
   "jp": "手作りの絵本　（￥１５００）",
-  "en": "",
+  "en": "Handmade picture book (1500 yen)",
   "box": "choice"
  },
  {
   "id": "ev0224-297",
   "jp": "お金",
-  "en": "",
+  "en": "Money",
   "box": "choice"
  },
  {
   "id": "ev0224-298",
   "jp": "彼女",
-  "en": "",
+  "en": "A girlfriend",
   "box": "choice"
  }
 ]

@@ -1,0 +1,347 @@
+# story: title logo and menu, calendar, places, name plates, install/warning/copyright screens
+# Speech bubbles
+10834_AC78	0,81,128,14	0	story_bubble	Weiss	alpha
+10834_AC78	0,97,128,14	0	story_bubble	Schwarz	alpha
+10834_AC78	0,113,128,14	0	story_bubble	Almost there!	alpha
+8257_7D9C4	1,99,54,28	0	story_result	Failure	alpha
+8257_7D9C4	73,99,55,28	0	story_result	Success	alpha
+# Calendar
+155_7D38,8381_53000	10,1,52,30	0	story_month	Apr	alpha
+155_7D38,8381_53000	64,1,62,30	0	story_month	Oct	alpha
+155_7D38,8381_53000	10,33,52,30	0	story_month	May	alpha
+155_7D38,8381_53000	64,33,62,30	0	story_month	Nov	alpha
+155_7D38,8381_53000	10,65,52,30	0	story_month	Jun	alpha
+155_7D38,8381_53000	64,65,62,30	0	story_month	Dec	alpha
+155_7D38,8381_53000	10,97,52,30	0	story_month	Jul	alpha
+155_7D38,8381_53000	64,97,62,30	0	story_month	Jan	alpha
+155_7D38,8381_53000	10,129,52,30	0	story_month	Aug	alpha
+155_7D38,8381_53000	64,129,62,30	0	story_month	Feb	alpha
+155_7D38,8381_53000	10,161,52,30	0	story_month	Sep	alpha
+155_7D38,8381_53000	64,161,62,30	0	story_month	Mar	alpha
+155_7D38,8381_53000	2,192,30,30	0	story_week	W1	alpha
+155_7D38,8381_53000	32,192,32,30	0	story_week	W2	alpha
+155_7D38,8381_53000	64,192,33,30	0	story_week	W3	alpha
+155_7D38,8381_53000	97,192,31,30	0	story_week	W4	alpha
+155_7D38,8381_53000	4,223,52,29	0	story_week	Early	alpha
+155_7D38,8381_53000	66,223,52,29	0	story_week	Late	alpha
+# Place names
+6920_1153B4	0,0,128,16	0	story_place	My Room	#00000000
+6920_1153B4	0,16,128,16	0	story_place	School Store	#00000000
+6920_1153B4	0,32,128,16	0	story_place	Ark Chamber	#00000000
+6920_1153B4	0,48,128,16	0	story_place	Sports Field	#00000000
+6920_1153B4	0,64,128,16	0	story_place	Courtyard	#00000000
+6920_1153B4	0,80,128,16	0	story_place	Gym	#00000000
+6920_1153B4	0,96,128,16	0	story_place	Pool	#00000000
+6920_1153B4	0,112,128,16	0	story_place	Classroom Building	#00000000
+6920_1153B4	0,128,128,16	0	story_place	Library	#00000000
+6920_1153B4	0,144,128,16	0	story_place	Research Building	#00000000
+6920_1153B4	0,160,128,16	0	story_place	Concert Hall	#00000000
+6920_1153B4	0,176,128,16	0	story_place	Art Room	#00000000
+6920_1153B4	0,192,128,16	0	story_place	Cafeteria	#00000000
+6920_2C5D4	0,0,256,32	0	story_placeg	My Room	#00000000
+6920_2C5D4	0,32,256,32	0	story_placeg	School Store	#00000000
+6920_2C5D4	0,64,256,32	0	story_placeg	Ark Chamber	#00000000
+6920_2C5D4	0,96,256,32	0	story_placebl	Sports Field	#00000000
+6920_2C5D4	0,128,256,32	0	story_placebl	Courtyard	#00000000
+6920_2C5D4	0,160,256,32	0	story_placebl	Gym	#00000000
+6920_2C5D4	0,192,256,32	0	story_placebl	Pool	#00000000
+6920_2C5D4	0,224,256,32	0	story_placebl	Classroom Building	#00000000
+6920_2C5D4	0,256,256,32	0	story_placebl	Library	#00000000
+6920_2C5D4	0,288,256,32	0	story_placebl	Research Building	#00000000
+6920_2C5D4	0,320,256,32	0	story_placebl	Concert Hall	#00000000
+6920_2C5D4	0,352,256,32	0	story_placebl	Art Room	#00000000
+6920_2C5D4	0,384,256,32	0	story_placebl	Cafeteria	#00000000
+6920_2C5D4	0,416,256,2	0	story_placebl		#00000000
+# Calendar events
+8381_5B554	0,0,128,24	0	story_event	Golden Week	#00000000
+8381_5B554	0,24,128,24	0	story_event	School Trip	#00000000
+8381_5B554	0,48,128,24	0	story_event	Summer Break	#00000000
+8381_5B554	0,72,128,24	0	story_event	Heat Wave Day	#00000000
+8381_5B554	0,96,128,24	0	story_event	Sports Festival	#00000000
+8381_5B554	0,120,128,24	0	story_event	Culture Festival	#00000000
+8381_5B554	0,144,128,24	0	story_event	Christmas	#00000000
+8381_5B554	0,168,128,24	0	story_event	New Year	#00000000
+8381_5B554	0,192,128,24	0	story_event	Graduation	#00000000
+8381_5B554	0,216,128,24	0	story_event	Valentine's Day	#00000000
+8381_5B554	0,240,128,24	0	story_event	White Day	#00000000
+8381_5B554	0,264,128,24	0	story_event	Student League	#00000000
+8381_5B554	0,288,128,24	0	story_event	Tournament	#00000000
+# Request banners: banner cleared, the two wing ornaments put back from the first banner, then the label
+6739_4445C	13,0,206,32	0	story_request		rows
+6739_4445C	13,32,206,32	0	story_request		rows
+6739_4445C	13,64,206,32	0	story_request		rows
+6739_4445C	13,96,206,32	0	story_request		rows
+6739_4445C	13,128,206,32	0	story_request		rows
+6739_4445C	13,160,206,32	0	story_request		rows
+6739_4445C	13,192,206,32	0	story_request		rows
+6739_4445C	13,224,206,32	0	story_request		rows
+6739_4445C	14,0,26,32	0	story_request		copy:14,0
+6739_4445C	188,0,26,32	0	story_request		copy:188,0
+6739_4445C	14,32,26,32	0	story_request		copy:14,0
+6739_4445C	188,32,26,32	0	story_request		copy:188,0
+6739_4445C	14,64,26,32	0	story_request		copy:14,0
+6739_4445C	188,64,26,32	0	story_request		copy:188,0
+6739_4445C	14,96,26,32	0	story_request		copy:14,0
+6739_4445C	188,96,26,32	0	story_request		copy:188,0
+6739_4445C	14,128,26,32	0	story_request		copy:14,0
+6739_4445C	188,128,26,32	0	story_request		copy:188,0
+6739_4445C	14,160,26,32	0	story_request		copy:14,0
+6739_4445C	188,160,26,32	0	story_request		copy:188,0
+6739_4445C	14,192,26,32	0	story_request		copy:14,0
+6739_4445C	188,192,26,32	0	story_request		copy:188,0
+6739_4445C	14,224,26,32	0	story_request		copy:14,0
+6739_4445C	188,224,26,32	0	story_request		copy:188,0
+6739_4445C	39,0,150,32	0	story_request	Suzuka's Request	none
+6739_4445C	39,32,150,32	0	story_request	Suiko's Request	none
+6739_4445C	39,64,150,32	0	story_request	Minami's Request	none
+6739_4445C	39,96,150,32	0	story_request	Serina's Request	none
+6739_4445C	39,128,150,32	0	story_request	Aria's Request	none
+6739_4445C	39,160,150,32	0	story_request	Nana's Request	none
+6739_4445C	39,192,150,32	0	story_request	Ei's Request	none
+6739_4445C	39,224,150,32	0	story_request	Shio's Request	none
+8257_6EDF8	0,32,32,171	90	story_request	Request Results	rows
+8257_2C294	94,13,20,96	90	story_small	Requests Met	rows
+8257_2C294	94,147,20,68	90	story_small	Rewards	rows
+# Title logos: katakana cleared, the glow blended back
+# the glow beside "Schwarz", redrawn column by column as it fades without the katakana
+332_11184	68,125,1,58	0	story_boost		#ffffffe8
+332_11184	69,125,1,58	0	story_boost		#ffffffc0
+332_11184	70,125,1,58	0	story_boost		#ffffff80
+332_11184	71,125,1,58	0	story_boost		#ffffff48
+332_11184	72,125,1,58	0	story_boost		#ffffff20
+332_11184	73,125,5,58	0	story_boost		#00000000
+332_11184	30,157,9,22	0	story_boost		#00000000
+332_11184	39,157,1,22	0	story_boost		#ffffff30
+332_11184	40,157,1,22	0	story_boost		#ffffff70
+332_11184	41,157,1,22	0	story_boost		#ffffffc0
+8336_39864	62,225,1,105	0	story_boost		#fffffff0
+8336_39864	63,225,1,105	0	story_boost		#ffffffe0
+8336_39864	64,225,1,105	0	story_boost		#ffffffc0
+8336_39864	65,225,1,105	0	story_boost		#ffffff90
+8336_39864	66,225,1,105	0	story_boost		#ffffff60
+8336_39864	67,225,1,105	0	story_boost		#ffffff38
+8336_39864	68,225,1,105	0	story_boost		#ffffff18
+9576_39874	62,225,1,105	0	story_boost		#e1e1e1f0
+9576_39874	63,225,1,105	0	story_boost		#c4c4c4e0
+9576_39874	64,225,1,105	0	story_boost		#909090c0
+9576_39874	65,225,1,105	0	story_boost		#51515190
+9576_39874	66,225,1,105	0	story_boost		#24242460
+9576_39874	67,225,1,105	0	story_boost		#0c0c0c38
+9576_39874	68,225,1,105	0	story_boost		#02020218
+8336_39864,9576_39874	69,225,9,105	0	story_boost		#00000000
+8336_39864,9576_39874	62,330,16,10	0	story_boost		#00000000
+8336_39864	64,359,128,19	0	story_boost	Boost Weiss	alpha
+9576_39874	48,359,160,19	0	story_boost	Boost Schwarz	alpha
+8336_39864,9576_39874	156,427,43,16	0	story_boost		#00000000
+8336_39864,9576_39874	156,493,42,14	0	story_boost		#00000000
+# Title menu
+8336_23C60	48,64,16,128	90	story_titlew	New Game	#00000000
+8336_23C60	32,64,16,128	90	story_titlew	Continue	#00000000
+8336_23C60	16,64,16,128	90	story_titlew	Resume Fight	#00000000
+8336_23C60	0,64,16,128	90	story_titlew	Data Install	#00000000
+9576_23C68	48,64,16,128	90	story_titleb	New Game	#00000000
+9576_23C68	32,64,16,128	90	story_titleb	Continue	#00000000
+9576_23C68	16,64,16,128	90	story_titleb	Resume Fight	#00000000
+9576_23C68	0,64,16,128	90	story_titleb	Data Install	#00000000
+# Side tabs
+10161_9FD84	40,74,18,66	90	story_deck	Deck	rows
+10161_B7EBC	42,66,17,86	90	story_partner	Partner	rows
+10161_C6DAC	20,34,30,202	90	story_status	Edit My Status	rows
+# Status gauges
+155_263CC	6,2,35,20	0	story_hp	Stamina	rows
+155_263CC	84,2,35,20	0	story_luck	Luck	rows
+155_263CC	6,26,35,20	0	story_study	Academics	rows
+155_263CC	84,26,35,20	0	story_charm	Charm	rows
+# Inline icon font
+4740_0	2,2,12,12	0	story_iconw	A	#000000
+4740_0	18,2,12,12	0	story_iconw	C	#000000
+4740_0	34,2,12,12	0	story_iconw	S	#000000
+4740_0	2,34,12,12	0	story_iconw	W	#000000
+4740_0	18,34,12,12	0	story_iconr	R	#000000
+4740_0	34,34,12,12	0	story_icong	G	#000000
+4740_0	50,34,12,12	0	story_iconb	B	#000000
+4740_0	66,34,12,12	0	story_iconk	Bk	#ffffff
+4740_0	82,34,12,12	0	story_iconr	R	#ffffff
+4740_0	98,34,12,12	0	story_icondg	G	#ffffff
+4740_0	114,34,12,12	0	story_iconb	B	#ffffff
+# Name plates
+10161_164300	3,2,26,124	90	story_plate	Suzuka Yukino	alpha
+10161_165800	3,2,26,124	90	story_plate	Suiko Ameku	alpha
+10161_166D00	3,2,26,124	90	story_plate	Minami Shiba	alpha
+10161_168200	3,2,26,124	90	story_plate	Serina Ega	alpha
+10161_169700	3,2,26,124	90	story_plate	Aria Yozuki	alpha
+10161_16AC00	3,2,26,124	90	story_plate	Nana Kureo	alpha
+10161_16C100	3,2,26,124	90	story_plate	Ei Erizawa	alpha
+10161_16D600	3,2,26,124	90	story_plate	Shio Kawato	alpha
+6475_2065C0	0,0,64,16	0	story_platesmall	Suzuka Yukino	#00000000
+6475_2065C0	0,16,64,16	0	story_platesmall	Suiko Ameku	#00000000
+6475_2065C0	0,32,64,16	0	story_platesmall	Minami Shiba	#00000000
+6475_2065C0	0,48,64,16	0	story_platesmall	Serina Ega	#00000000
+6475_2065C0	0,64,64,16	0	story_platesmall	Aria Yozuki	#00000000
+6475_2065C0	0,80,64,16	0	story_platesmall	Nana Kureo	#00000000
+6475_2065C0	0,96,64,16	0	story_platesmall	Ei Erizawa	#00000000
+6475_2065C0	0,112,64,16	0	story_platesmall	Shio Kawato	#00000000
+# Buttons
+10834_8BC70	6,28,20,36	90	story_button	Cancel	alpha
+10161_C0F60	10,40,16,76	90	story_confirm	Confirm	rows
+# Install screens
+10834_428F0	2,30,28,206	90	story_msgc	Installing data.|Do not remove the storage media.	alpha
+10834_9031C	239,2,16,204	90	story_msg	Data install canceled.	alpha
+10834_9031C	239,220,16,212	90	story_msg	Data install complete.	alpha
+10834_9031C	219,2,16,410	90	story_msg	Checking the storage media. Do not remove it.	alpha
+10834_9031C	197,2,16,418	90	story_msg	Installed data was found. Overwrite it?	alpha
+10834_9031C	175,2,16,434	90	story_msg	Saving install data to the storage media speeds up loading.	alpha
+10834_9031C	154,2,16,352	90	story_msg	Data install needs about 700 MB or more of free space.	alpha
+10834_9031C	133,2,16,196	90	story_msg	Perform a data install?	alpha
+10834_9031C	133,206,16,232	90	story_msg	The data install setting is now ON.	alpha
+10834_9031C	107,2,16,320	90	story_msgc	Data install takes some time.	alpha
+10834_9031C	90,2,16,320	90	story_msgc	The battery may run out partway through,	alpha
+10834_9031C	74,2,16,320	90	story_msgc	so running it on the AC adapter is recommended.	alpha
+10834_9031C	47,2,16,330	90	story_msg	An error occurred, so installation was interrupted.	alpha
+10834_9031C	24,2,16,374	90	story_msg	Sleep mode was entered, so installation was interrupted.	alpha
+10834_9031C	4,2,16,34	90	story_msg	Yes	alpha
+10834_9031C	4,52,16,48	90	story_msg	No	alpha
+10834_9031C	4,114,16,30	90	story_msg	OK	alpha
+# Gym banner
+10073_1928	22,136,80,11	0	story_gym	Graduation Ceremony	rows
+# Piracy warning
+8575_98B4	194,24,124,42	0	story_warnhead	Warning	#ffffff
+8575_98B4	40,84,440,24	0	story_warn	Distributing or sharing game software over the Internet	#ffffff
+8575_98B4	40,108,440,24	0	story_warn	without the rights holder's permission is	#ffffff
+8575_98B4	40,132,440,24	0	story_warnred	illegal under Article 113, Paragraph 1 of the Copyright Act.	#ffffff
+8575_98B4	40,156,440,24	0	story_warn	Also, under the amended Copyright Act, since January 2010,	#ffffff
+8575_98B4	40,180,440,24	0	story_warn	knowingly downloading an illegal Internet distribution is	#ffffff
+8575_98B4	40,204,440,24	0	story_warn	no longer treated as copying for private use,	#ffffff
+8575_98B4	40,228,440,24	0	story_warn	and is now against the law.	#ffffff
+8575_98B4	40,252,440,24	0	story_warn	We ask for your understanding and cooperation.	#ffffff
+8575_98B4	100,288,320,34	0	story_warnfoot	No!!! Illegal Copies!!!	#ffffff
+# Copyright screen
+10703_22640	12,9,460,16	0	story_copy	©Kazuma Kamachi/ASCII Media Works/PROJECT-INDEX	#ffffff
+10703_22640	12,25,460,16	0	story_copy	©Kazuma Kamachi/Motoi Fuyukawa/ASCII Media Works/PROJECT-RAILGUN	#ffffff
+10703_22640	12,41,460,16	0	story_copy	©Toshiyuki Kubooka ©NBGI	#ffffff
+10703_22640	12,57,460,16	0	story_copy	©NANOHA StrikerS PROJECT	#ffffff
+10703_22640	12,89,460,16	0	story_copy	©NANOHA A's PROJECT	#ffffff
+10703_22640	12,137,466,16	0	story_copy	©bushiroad All Rights Reserved. illust:Natsuki Tanihara (EDEN'S NOTES)	#ffffff
+10703_22640	12,185,460,16	0	story_copy	©2007,2008,2009 Nagaru Tanigawa, Noizi Ito/SOS Brigade	#ffffff
+10703_22640	12,201,460,16	0	story_copy	©2009,2011 BIGWEST/MACROSS F THE MOVIE PRODUCTION COMMITTEE	#ffffff
+# Board skins: zone names (each column cleared top to bottom first, then lettered)
+6857_200	5,18,11,26	0	story_board		cols
+6857_200	16,13,12,26	0	story_board		cols
+6857_200	30,14,11,18	0	story_board		cols
+6857_200	42,15,12,23	0	story_board		cols
+6857_200	54,14,10,18	0	story_board		cols
+6857_200	6,19,10,25	90	story_b200	Level	none
+6857_200	18,14,10,24	90	story_b200	Clock	none
+6857_200	31,15,10,20	90	story_b200	Deck	none
+6857_200	43,16,10,23	90	story_b200	Stock	none
+6857_200	54,15,10,19	90	story_b200	Hand	none
+6857_2700	2,14,14,30	0	story_board		cols
+6857_2700	16,16,12,32	0	story_board		cols
+6857_2700	30,16,11,18	0	story_board		cols
+6857_2700	42,15,12,23	0	story_board		cols
+6857_2700	54,14,10,18	0	story_board		cols
+6857_2700	6,19,10,25	90	story_b2700	Level	none
+6857_2700	18,14,10,24	90	story_b2700	Clock	none
+6857_2700	31,15,10,20	90	story_b2700	Deck	none
+6857_2700	43,16,10,23	90	story_b2700	Stock	none
+6857_2700	54,15,10,19	90	story_b2700	Hand	none
+6857_4C00	5,16,11,28	0	story_board		cols
+6857_4C00	16,6,12,33	0	story_board		cols
+6857_4C00	30,14,11,18	0	story_board		cols
+6857_4C00	42,8,12,30	0	story_board		cols
+6857_4C00	54,13,10,19	0	story_board		cols
+6857_4C00	6,19,10,25	90	story_b4c00	Level	none
+6857_4C00	18,14,10,24	90	story_b4c00	Clock	none
+6857_4C00	31,15,10,20	90	story_b4c00	Deck	none
+6857_4C00	43,16,10,23	90	story_b4c00	Stock	none
+6857_4C00	54,15,10,19	90	story_b4c00	Hand	none
+6857_7100	5,18,11,26	0	story_board		cols
+6857_7100	16,13,12,26	0	story_board		cols
+6857_7100	30,14,11,18	0	story_board		cols
+6857_7100	42,15,12,23	0	story_board		cols
+6857_7100	54,14,10,18	0	story_board		cols
+6857_7100	6,19,10,25	90	story_b7100	Level	none
+6857_7100	18,14,10,24	90	story_b7100	Clock	none
+6857_7100	31,15,10,20	90	story_b7100	Deck	none
+6857_7100	43,16,10,23	90	story_b7100	Stock	none
+6857_7100	54,15,10,19	90	story_b7100	Hand	none
+6857_9600	5,18,11,26	0	story_board		cols
+6857_9600	16,13,12,26	0	story_board		cols
+6857_9600	30,14,11,24	0	story_board		cols
+6857_9600	42,15,12,23	0	story_board		cols
+6857_9600	54,14,10,18	0	story_board		cols
+6857_9600	6,19,10,25	90	story_b9600	Level	none
+6857_9600	18,14,10,24	90	story_b9600	Clock	none
+6857_9600	31,15,10,20	90	story_b9600	Deck	none
+6857_9600	43,16,10,23	90	story_b9600	Stock	none
+6857_9600	54,15,10,19	90	story_b9600	Hand	none
+6857_BB00	2,14,14,30	0	story_board		cols
+6857_BB00	16,13,12,27	0	story_board		cols
+6857_BB00	30,14,11,20	0	story_board		cols
+6857_BB00	42,15,12,23	0	story_board		cols
+6857_BB00	54,14,10,18	0	story_board		cols
+6857_BB00	6,19,10,25	90	story_bbb00	Level	none
+6857_BB00	18,14,10,24	90	story_bbb00	Clock	none
+6857_BB00	31,15,10,20	90	story_bbb00	Deck	none
+6857_BB00	43,16,10,23	90	story_bbb00	Stock	none
+6857_BB00	54,15,10,19	90	story_bbb00	Hand	none
+6857_E000	2,18,14,27	0	story_board		cols
+6857_E000	16,13,12,26	0	story_board		cols
+6857_E000	30,14,11,25	0	story_board		cols
+6857_E000	42,15,12,23	0	story_board		cols
+6857_E000	54,14,10,18	0	story_board		cols
+6857_E000	6,19,10,25	90	story_be000	Level	none
+6857_E000	18,14,10,24	90	story_be000	Clock	none
+6857_E000	31,15,10,20	90	story_be000	Deck	none
+6857_E000	43,16,10,23	90	story_be000	Stock	none
+6857_E000	54,15,10,19	90	story_be000	Hand	none
+6857_10500	5,18,11,28	0	story_board		cols
+6857_10500	16,13,12,26	0	story_board		cols
+6857_10500	30,14,11,20	0	story_board		cols
+6857_10500	42,15,12,26	0	story_board		cols
+6857_10500	54,14,10,18	0	story_board		cols
+6857_10500	6,19,10,25	90	story_b10500	Level	none
+6857_10500	18,14,10,24	90	story_b10500	Clock	none
+6857_10500	31,15,10,20	90	story_b10500	Deck	none
+6857_10500	43,16,10,23	90	story_b10500	Stock	none
+6857_10500	54,15,10,19	90	story_b10500	Hand	none
+6857_12A00	5,18,11,27	0	story_board		cols
+6857_12A00	16,13,12,26	0	story_board		cols
+6857_12A00	30,14,11,18	0	story_board		cols
+6857_12A00	42,15,12,24	0	story_board		cols
+6857_12A00	54,14,10,18	0	story_board		cols
+6857_12A00	6,19,10,25	90	story_b12a00	Level	none
+6857_12A00	18,14,10,24	90	story_b12a00	Clock	none
+6857_12A00	31,15,10,20	90	story_b12a00	Deck	none
+6857_12A00	43,16,10,23	90	story_b12a00	Stock	none
+6857_12A00	54,15,10,19	90	story_b12a00	Hand	none
+6857_14F00	5,18,11,26	0	story_board		cols
+6857_14F00	16,13,12,28	0	story_board		cols
+6857_14F00	30,14,11,18	0	story_board		cols
+6857_14F00	42,15,12,23	0	story_board		cols
+6857_14F00	54,14,10,18	0	story_board		cols
+6857_14F00	6,19,10,25	90	story_b14f00	Level	none
+6857_14F00	18,14,10,24	90	story_b14f00	Clock	none
+6857_14F00	31,15,10,20	90	story_b14f00	Deck	none
+6857_14F00	43,16,10,23	90	story_b14f00	Stock	none
+6857_14F00	54,15,10,19	90	story_b14f00	Hand	none
+6857_17400	5,18,11,26	0	story_board		cols
+6857_17400	16,13,12,26	0	story_board		cols
+6857_17400	30,14,11,18	0	story_board		cols
+6857_17400	42,15,12,23	0	story_board		cols
+6857_17400	54,14,10,18	0	story_board		cols
+6857_17400	6,19,10,25	90	story_b17400	Level	none
+6857_17400	18,14,10,24	90	story_b17400	Clock	none
+6857_17400	31,15,10,20	90	story_b17400	Deck	none
+6857_17400	43,16,10,23	90	story_b17400	Stock	none
+6857_17400	54,15,10,19	90	story_b17400	Hand	none
+6857_19900	5,18,11,27	0	story_board		cols
+6857_19900	16,13,12,26	0	story_board		cols
+6857_19900	30,14,11,18	0	story_board		cols
+6857_19900	42,15,12,24	0	story_board		cols
+6857_19900	54,14,10,18	0	story_board		cols
+6857_19900	6,19,10,25	90	story_b19900	Level	none
+6857_19900	18,14,10,24	90	story_b19900	Clock	none
+6857_19900	31,15,10,20	90	story_b19900	Deck	none
+6857_19900	43,16,10,23	90	story_b19900	Stock	none
+6857_19900	54,15,10,19	90	story_b19900	Hand	none

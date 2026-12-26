@@ -2,213 +2,213 @@
  {
   "id": "ev0230-32",
   "jp": "（‥‥結局、納得いく理由は聞けなかったな‥‥。\\n　天珀さん、どんな気持ちで見てんだろ‥‥？）",
-  "en": "",
+  "en": "(...In the end, I never got a reason I could accept... I wonder how Ameku-san feels, watching this...?)",
   "box": "message"
  },
  {
   "id": "ev0230-40",
   "jp": "（天珀さんの代わりに立つだけはあるか‥‥。\\n　堂々として、なかなか立派なもんじゃないか。）",
-  "en": "",
+  "en": "(I guess he's earned the right to stand in for Ameku-san... He's got real presence up there. Not bad at all.)",
   "box": "message"
  },
  {
   "id": "ev0230-122",
   "jp": "{kishi}‥‥本当に世界と戦えると思ってるのか？\\n過去の英雄がいた時代とは違うんだぞ！",
-  "en": "",
+  "en": "{kishi}... do you really think you can take on the world? This isn't like the days of those heroes of the past!",
   "box": "message"
  },
  {
   "id": "ev0230-123",
   "jp": "この学園には切り札がある。\\n『レーベニウム』という最凶の切り札がな！",
-  "en": "",
+  "en": "This academy has a trump card. 'Lebenium,' the deadliest trump card of all!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0230-125",
   "jp": "なぜ、お前がそれを！？",
-  "en": "",
+  "en": "How do you know about that!?",
   "box": "message"
  },
  {
   "id": "ev0230-126",
   "jp": "‥‥って、そっか‥‥そうだよな。\\n学園側とつるんでりゃ知ってて当然か。",
-  "en": "",
+  "en": "...Oh, right... Of course. If you're in cahoots with the academy, naturally you'd know.",
   "box": "message"
  },
  {
   "id": "ev0230-127",
   "jp": "だがな、アレはまだ、なんもわかってない。\\n兵器として運用できんのは何年先になるんだろうな？",
-  "en": "",
+  "en": "But nobody understands a thing about that stuff yet. How many years till you can use it as a weapon, I wonder?",
   "box": "message"
  },
  {
   "id": "ev0230-128",
   "jp": "その点なら心配無用よ。アカシック・ライブラリーの\\n扉をこじ開けるだけだから。",
-  "en": "",
+  "en": "No need to worry about that. We'll simply pry open the doors of the Akashic Library.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0230-130",
   "jp": "アカシック・ライブラリー‥‥。",
-  "en": "",
+  "en": "The Akashic Library...",
   "box": "message"
  },
  {
   "id": "ev0230-131",
   "jp": "宇宙のどこかにある巨大な図書館みたいな場所‥‥\\nといったところかしらねェ。",
-  "en": "",
+  "en": "A place like a gigantic library, somewhere in outer space... I suppose you could saaay.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0230-135",
   "jp": "‥‥なにかと思えば、雲をつかむような話じゃん。\\nそんなオカルト図書館、どこにあるってんだよ。",
-  "en": "",
+  "en": "...Here I was wondering what it'd be, and it's a total pipe dream. Where's this occult library supposed to be, huh?",
   "box": "message"
  },
  {
   "id": "ev0230-136",
   "jp": "ところがどっこい、\\n存在すること自体は既に突き止めてるのよねェ。",
-  "en": "",
+  "en": "Well, guess what, hon? We've already confirmed that it does exist, you seee.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0230-138",
   "jp": "マジかよ‥‥？",
-  "en": "",
+  "en": "Seriously...?",
   "box": "message"
  },
  {
   "id": "ev0230-139",
   "jp": "だから、あとは\\nキングの力を手に入れるのみってこと。",
-  "en": "",
+  "en": "So all that's left is to obtain the power of the King.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0230-142",
   "jp": "死にたくないのなら試合放棄という道を選べばいい。\\nまだお前には、その選択肢が残っている。",
-  "en": "",
+  "en": "If you do not wish to die, choose the path of forfeiting the match. That option is still open to you.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0230-144",
   "jp": "どうするかはカップ戦までに決めなさい。\\nわかったわね、{family}{given}君。",
-  "en": "",
+  "en": "Decide what you'll do by the Cup Tournament. Is that clear, {given} {family}-kun?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0230-150",
   "jp": "クイーンになれば‥‥\\n外の世界に出られると信じていたのに‥‥。",
-  "en": "",
+  "en": "I believed that if I became Queen... I could go out into the world outside...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0230-152",
   "jp": "私の命をつなぎ止めていたものが‥‥\\n世界最凶の兵器に利用されるなんて‥‥。",
-  "en": "",
+  "en": "The very thing that has kept me alive... is going to be used for the deadliest weapon in the world...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0230-155",
   "jp": "‥‥天珀さん‥‥僕は戦うよ。",
-  "en": "",
+  "en": "...Ameku-san... I'm going to fight.",
   "box": "message"
  },
  {
   "id": "ev0230-158",
   "jp": "僕がキングにならない限り、\\n{kishi}と西田先生の暴走を止められないし。",
-  "en": "",
+  "en": "Unless I become King, nobody can stop {kishi} and Nishida-sensei from running wild.",
   "box": "message"
  },
  {
   "id": "ev0230-159",
   "jp": "な、なにおバカなこと言ってんのよ！？\\nキングになったら魂が消えて人格を失うのよ！",
-  "en": "",
+  "en": "Wh-What are you saying, you idiot!? If you become King, your soul will vanish, and you'll lose who you are!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0230-161",
   "jp": "そうなったら、あなた自身の手で\\n世界を壊滅させてしまうかもしれないのよ！",
-  "en": "",
+  "en": "And if that happens, you might end up destroying the world with your own hands!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0230-163",
   "jp": "過去の英雄たちだったら、そうなるだろうね。\\nでも、それはクイーンがいなかったから。‥‥違う？",
-  "en": "",
+  "en": "That's how it'd go with the heroes of the past. But that's because they didn't have a Queen. ...Am I wrong?",
   "box": "message"
  },
  {
   "id": "ev0230-166",
   "jp": "天珀さん‥‥僕と一緒に戦ってくれない？",
-  "en": "",
+  "en": "Ameku-san... will you fight alongside me?",
   "box": "message"
  },
  {
   "id": "ev0230-168",
   "jp": "‥‥わかった。それ以外の道は見つからないものね。\\n私も覚悟決めたわ。",
-  "en": "",
+  "en": "...All right. I can't see any other path, after all. I've made up my mind, too.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0230-170",
   "jp": "ありがとう。\\n僕も憑依した奴には決して屈しないから。",
-  "en": "",
+  "en": "Thank you. And I swear I won't give in to whatever possesses me.",
   "box": "message"
  },
  {
   "id": "ev0230-171",
   "jp": "また根拠のないことを言って。",
-  "en": "",
+  "en": "There you go again, saying things with no evidence.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0230-173",
   "jp": "まあ、確かにないけど‥‥\\n今は見えないモノを信じるしかないじゃん。",
-  "en": "",
+  "en": "Well, true, I've got none... but right now, all we can do is believe in what we can't see.",
   "box": "message"
  },
  {
   "id": "ev0230-175",
   "jp": "はあっ、{family}君の思考って、\\nほんと、私の想定外だわ。",
-  "en": "",
+  "en": "Sigh... The way you think honestly defies my calculations, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0230-177",
   "jp": "ははは、サンキュー。",
-  "en": "",
+  "en": "Ahaha, thanks.",
   "box": "message"
  },
  {
   "id": "ev0230-178",
   "jp": "（こうして、カップ戦は\\n　天珀さんとペアを組むことになった。）",
-  "en": "",
+  "en": "(And so it was decided that I'd pair up with Ameku-san for the Cup Tournament.)",
   "box": "message"
  },
  {
   "id": "ev0230-179",
   "jp": "（勝つ自信なんてモノは正直ないけど、\\n　なんとしても勝たなけりゃ‥‥！）",
-  "en": "",
+  "en": "(To be honest, I'm not at all confident we'll win, but we've got to, no matter what...!)",
   "box": "message"
  },
  {
   "id": "ev0230-180",
   "jp": "（天珀さん‥‥君の未来は僕が用意してやるよ。）",
-  "en": "",
+  "en": "(Ameku-san... I'll be the one to give you your future.)",
   "box": "message"
  }
 ]

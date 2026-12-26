@@ -2,312 +2,312 @@
  {
   "id": "ev0035-19",
   "jp": "（ヴァイスシュヴァルツで、\\n　もっと効率よく勝つにはどうしたらいいんだろ？）",
-  "en": "",
+  "en": "(What do I have to do to win at Weiss Schwarz more efficiently?)",
   "box": "message"
  },
  {
   "id": "ev0035-22",
   "jp": "（できるだけ運に頼らなくても済むような状況を\\n　作るには‥‥う～～ん‥‥。）",
-  "en": "",
+  "en": "(To set things up so I don't have to rely on luck any more than I need to... Hmmmm...)",
   "box": "message"
  },
  {
   "id": "ev0035-24",
   "jp": "きゃっ！",
-  "en": "",
+  "en": "Eek!",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0035-26",
   "jp": "ああっ、ごめん！",
-  "en": "",
+  "en": "Aah, sorry!",
   "box": "message"
  },
  {
   "id": "ev0035-28",
   "jp": "あいたたた‥‥。",
-  "en": "",
+  "en": "Ow, ow, ow...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-30",
   "jp": "大丈夫、涼花？　ケガはない？",
-  "en": "",
+  "en": "Are you okay, Suzuka? You're not hurt?",
   "box": "message"
  },
  {
   "id": "ev0035-31",
   "jp": "うん、私は大丈夫みたい。‥‥だけど。",
-  "en": "",
+  "en": "Yeah, I think I'm all right. ...But.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-33",
   "jp": "だけど？",
-  "en": "",
+  "en": "But?",
   "box": "message"
  },
  {
   "id": "ev0035-34",
   "jp": "はあ‥‥購買部にカード買いに行こうと\\n思ってたんだけど、間に合わなかったかあ‥‥。",
-  "en": "",
+  "en": "Haah... I was on my way to the school store to buy some cards, but now I guess I won't make it in time...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-36",
   "jp": "あ‥‥その‥‥。\\n（うう、その購買部からの帰りなんだよな僕‥‥）",
-  "en": "",
+  "en": "Oh... Well, uh... (Ugh, I'm on my way back from that very school store...)",
   "box": "message"
  },
  {
   "id": "ev0035-37",
   "jp": "僕が考え事して歩いてなければ\\n間に合ってたかもしれないのに‥‥ほんっとゴメン！",
-  "en": "",
+  "en": "If I hadn't been walking around lost in thought, you might've made it in time... I'm so, so sorry!",
   "box": "message"
  },
  {
   "id": "ev0035-38",
   "jp": "じゃあねえ‥‥罰として、\\nなにかおごってもらおっかな～{i:ea4f}",
-  "en": "",
+  "en": "Then let's see... Maybe I'll make you treat me to something as your punishment~{i:ea4f}",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-40",
   "jp": "いや、待って‥‥。\\n（さっき買ったばかりの未開封パックがあったぞ。）",
-  "en": "",
+  "en": "No, wait... (I've got an unopened pack I just bought.)",
   "box": "message"
  },
  {
   "id": "ev0035-41",
   "jp": "これじゃ‥‥ダメかな？\\n（自業自得なんだし、しょうがないよな‥‥。）",
-  "en": "",
+  "en": "Would... this do? (I brought this on myself, so I can't complain...)",
   "box": "message"
  },
  {
   "id": "ev0035-42",
   "jp": "え？　いいの？\\nこれ‥‥まだ開けてないのに。",
-  "en": "",
+  "en": "Huh? Are you sure? You haven't even... opened this yet.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-44",
   "jp": "うん。ぶつかったお詫びも込みで‥‥ね？\\nあげるよ。はい、これ。",
-  "en": "",
+  "en": "Yeah. It's also my apology for bumping into you, so... okay? It's yours. Here, take it.",
   "box": "message"
  },
  {
   "id": "ev0035-45",
   "jp": "ありがとう！　大事にするよ！\\nこのカードたち{i:ea4f}",
-  "en": "",
+  "en": "Thank you! I'll take good care of these cards!{i:ea4f}",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-47",
   "jp": "ははは、なにが出るかは分からないけどね。",
-  "en": "",
+  "en": "Hahaha, though there's no telling what you'll get.",
   "box": "message"
  },
  {
   "id": "ev0035-48",
   "jp": "いやあ、言ってみるもんだねえ～。",
-  "en": "",
+  "en": "Wow, it really does pay to ask.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-50",
   "jp": "え？　なにか言った？",
-  "en": "",
+  "en": "Huh? Did you say something?",
   "box": "message"
  },
  {
   "id": "ev0035-51",
   "jp": "ううん、べつに。\\n‥‥あ、ほら、教室へ急ご？",
-  "en": "",
+  "en": "Nope, nothing. ...Oh, come on, shouldn't we hurry to class?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-53",
   "jp": "あ、うん‥‥。",
-  "en": "",
+  "en": "Oh, right...",
   "box": "message"
  },
  {
   "id": "ev0035-54",
   "jp": "やっぱり昔とかわらないなあ‥‥{given}くん。\\nすこしうっかりしてるけど、とっても優しくて‥‥。",
-  "en": "",
+  "en": "You really haven't changed since back then... {given}-kun. A little absentminded, but so very kind...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-56",
   "jp": "え？　なにか言った、涼花？\\nやっぱりどこか痛かった？",
-  "en": "",
+  "en": "Huh? Did you say something, Suzuka? Are you hurt somewhere after all?",
   "box": "message"
  },
  {
   "id": "ev0035-57",
   "jp": "ううん、なんでもないって！\\nそれよりはやくしないと‥‥ねっ♪",
-  "en": "",
+  "en": "No, I said it's nothing! More importantly, we've got to hurry... okay? ♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-60",
   "jp": "（カードのパックをプレゼントか‥‥。\\n　信頼回復の対価と考えりゃ安いもんかな‥‥。）",
-  "en": "",
+  "en": "(So I ended up giving her a pack of cards... I guess it's a small price to pay for winning back her trust...)",
   "box": "message"
  },
  {
   "id": "ev0035-61",
   "jp": "（それにしても、さっき涼花が僕の名前を\\n　つぶやいてたような気がしたんだけど‥‥）",
-  "en": "",
+  "en": "(Still, I could've sworn I heard Suzuka mumble my name just now...)",
   "box": "message"
  },
  {
   "id": "ev0035-62",
   "jp": "（‥‥って、いかんいかん。また考え事してて\\n　誰かにぶつかったらマズいよな。）",
-  "en": "",
+  "en": "(...Whoa, not good. I can't get lost in thought and bump into someone all over again.)",
   "box": "message"
  },
  {
   "id": "ev0035-64",
   "jp": "￥３００を出費した。",
-  "en": "",
+  "en": "You spent 300 yen.",
   "box": "message"
  },
  {
   "id": "ev0035-65",
   "jp": "学力が少し上がった\\n魅力がすごく上がった",
-  "en": "",
+  "en": "Academics rose a little{br}Charm rose a lot",
   "box": "message"
  },
  {
   "id": "ev0035-66",
   "jp": "え～と‥‥。\\n（涼花だし、ここは食べ物をオゴるか。）",
-  "en": "",
+  "en": "Umm... (This is Suzuka we're talking about. I'd better treat her to food.)",
   "box": "message"
  },
  {
   "id": "ev0035-67",
   "jp": "ん？",
-  "en": "",
+  "en": "Hm?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-68",
   "jp": "‥‥じゃあ、特製メロンパン３日間オゴるのはどう？",
-  "en": "",
+  "en": "...Then how about I buy you a special melon bread three days in a row?",
   "box": "message"
  },
  {
   "id": "ev0035-69",
   "jp": "もうひと声！",
-  "en": "",
+  "en": "You can do better than that!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-71",
   "jp": "‥‥じゃあ、５日？",
-  "en": "",
+  "en": "...Five days, then?",
   "box": "message"
  },
  {
   "id": "ev0035-72",
   "jp": "はあ？　聞こえませんなあ。",
-  "en": "",
+  "en": "Hmm? I'm afraid I can't hear you.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-74",
   "jp": "だあーっ、わかったよ、１週間！\\nこれでいいよね！？",
-  "en": "",
+  "en": "Gaaah, all right, a whole week! That's good enough, right!?",
   "box": "message"
  },
  {
   "id": "ev0035-75",
   "jp": "うん、示談成立ね！　えへへ！\\n‥‥いやあ、何事も言ってみるもんだねえ～。",
-  "en": "",
+  "en": "Yep, we have a settlement! Ehehe! ...Wow, it really does pay to ask for things.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-77",
   "jp": "ふふっ。昔とかわらないなあ‥‥{given}くん。 \\nうっかりやさんなところとか、特に。",
-  "en": "",
+  "en": "Hehe. You haven't changed since back then... {given}-kun. Especially how absentminded you are.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-78",
   "jp": "え？　なに涼花？ \\nどうかした？",
-  "en": "",
+  "en": "Huh? What, Suzuka? Is something wrong?",
   "box": "message"
  },
  {
   "id": "ev0035-79",
   "jp": "あー、えっとね、特製メロンパン楽しみだなーって。 \\nそれよりはやくしないと‥‥ねっ♪",
-  "en": "",
+  "en": "Oh, um, I was just saying I can't wait for that special melon bread. More importantly, we've got to hurry... okay? ♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0035-80",
   "jp": "あっ、ああ、そうだね。\\n（もしかして、念押された！？）",
-  "en": "",
+  "en": "O-Oh, yeah, you're right. (Was that a reminder not to forget!?)",
   "box": "message"
  },
  {
   "id": "ev0035-81",
   "jp": "（特製メロンパンを１週間オゴるか‥‥。\\n　信頼回復の対価と考えれば安いもん‥‥かな？）",
-  "en": "",
+  "en": "(A week's worth of special melon bread... It's a small price to pay for winning back her trust... right?)",
   "box": "message"
  },
  {
   "id": "ev0035-82",
   "jp": "（はあ‥‥。もう、考え事しながら歩くのは\\n　やめようっと。‥‥‥‥とほほ。）",
-  "en": "",
+  "en": "(Haah... That's it, no more walking around lost in thought for me. ...Sigh.)",
   "box": "message"
  },
  {
   "id": "ev0035-83",
   "jp": "（あとで確認してみると、\\n　さっき買った未開封のパックが無くなってた‥‥）",
-  "en": "",
+  "en": "(When I checked later, the unopened pack I'd just bought was gone...)",
   "box": "message"
  },
  {
   "id": "ev0035-84",
   "jp": "（ぶつかった時に落としたらしい‥‥\\n　うっかりしすぎだぞ、僕！　‥‥はあ。）",
-  "en": "",
+  "en": "(I must've dropped it when we bumped into each other... How absentminded can I get!? ...Haah.)",
   "box": "message"
  },
  {
   "id": "ev0035-85",
   "jp": "￥１０００を出費した。",
-  "en": "",
+  "en": "You spent 1000 yen.",
   "box": "message"
  },
  {
   "id": "ev0035-175",
   "jp": "さっき買った未開封パックをあげよう",
-  "en": "",
+  "en": "Give her the unopened pack I just bought",
   "box": "choice"
  },
  {
   "id": "ev0035-176",
   "jp": "素直に食べ物をオゴろう",
-  "en": "",
+  "en": "Just treat her to some food",
   "box": "choice"
  }
 ]

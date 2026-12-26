@@ -2,222 +2,222 @@
  {
   "id": "ev0340-19",
   "jp": "柴さん、今、帰り？",
-  "en": "",
+  "en": "Shiba-san, are you heading back now?",
   "box": "message"
  },
  {
   "id": "ev0340-23",
   "jp": "ああ。今し方、剣道部の練習が終わったのでな。",
-  "en": "",
+  "en": "Yes. The kendo club's practice ended just now.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0340-25",
   "jp": "柴さんって、やっぱり剣道部だったんだ。",
-  "en": "",
+  "en": "So you are in the kendo club after all, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0340-26",
   "jp": "やっぱり？",
-  "en": "",
+  "en": "After all?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0340-27",
   "jp": "ほら、竹刀袋みたいなの、\\n普段から持ち歩いているしさ。",
-  "en": "",
+  "en": "I mean, you're always carrying around that thing that looks like a bamboo sword bag.",
   "box": "message"
  },
  {
   "id": "ev0340-28",
   "jp": "確かにそうだが‥‥私は部には所属していないんだ。",
-  "en": "",
+  "en": "That is true, but... I do not belong to the club.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0340-29",
   "jp": "えっ、所属してないのに部活に出てるの？",
-  "en": "",
+  "en": "Huh, you don't belong to it, but you go to practice?",
   "box": "message"
  },
  {
   "id": "ev0340-30",
   "jp": "ああ。指南役という立場でな。",
-  "en": "",
+  "en": "Yes. In the position of instructor.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0340-31",
   "jp": "えーと‥‥指南役って？",
-  "en": "",
+  "en": "Um... What do you mean, instructor?",
   "box": "message"
  },
  {
   "id": "ev0340-32",
   "jp": "まあ、早い話、コーチみたいなものだな。",
-  "en": "",
+  "en": "Well, to put it simply, I am something like a coach.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0340-34",
   "jp": "へえ、なるほどね。",
-  "en": "",
+  "en": "Oh, I see.",
   "box": "message"
  },
  {
   "id": "ev0340-35",
   "jp": "ってことは、かなりの強さなんだね。",
-  "en": "",
+  "en": "So that means you must be really strong.",
   "box": "message"
  },
  {
   "id": "ev0340-36",
   "jp": "いや、私なんて、まだまだ弱い。\\nもっと修行を積まなければな。",
-  "en": "",
+  "en": "No, I am still weak. I must train far more than this.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0340-38",
   "jp": "（柴さんって、ストイックだよな‥‥。）",
-  "en": "",
+  "en": "(Shiba-san sure is stoic...)",
   "box": "message"
  },
  {
   "id": "ev0340-39",
   "jp": "もしかして、剣道部の顧問の代わりをしてるとか？",
-  "en": "",
+  "en": "Are you maybe filling in for the kendo club's faculty advisor?",
   "box": "message"
  },
  {
   "id": "ev0340-40",
   "jp": "あ、いや、そうではない。\\n顧問の先生に頼まれた請負コーチといったところだ。",
-  "en": "",
+  "en": "Ah, no, it is not that. You could say that I am a coach for hire, at the advisor's request.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0340-43",
   "jp": "柴せんぱーい！",
-  "en": "",
+  "en": "Shiba-senpaaai!",
   "box": "message",
   "speaker": "剣道部員たち"
  },
  {
   "id": "ev0340-44",
   "jp": "おや？　どうしたんだ、君たち？",
-  "en": "",
+  "en": "Oh? What is the matter, girls?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0340-46",
   "jp": "柴先輩の木刀、寮までお持ちします！",
-  "en": "",
+  "en": "Shiba-senpai, let me carry your wooden sword to the dorm!",
   "box": "message",
   "speaker": "剣道部員Ａ"
  },
  {
   "id": "ev0340-48",
   "jp": "あっ、ずるーい！　抜け駆けはダメだよ！\\nあたしだってお持ちしたいんだから！",
-  "en": "",
+  "en": "Ah, no faaair! You can't get a head start on us! I want to carry it for her, too!",
   "box": "message",
   "speaker": "剣道部員Ｂ"
  },
  {
   "id": "ev0340-49",
   "jp": "ああ、こらこら。喧嘩は駄目だよ。",
-  "en": "",
+  "en": "Now, now, you two. No fighting.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0340-50",
   "jp": "すみませーん！",
-  "en": "",
+  "en": "We're sorryyy!",
   "box": "message",
   "speaker": "剣道部員たち"
  },
  {
   "id": "ev0340-51",
   "jp": "すごい慕われっぷりだね、柴さん。",
-  "en": "",
+  "en": "Wow, they really look up to you, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0340-52",
   "jp": "あ‥‥いや、まあ‥‥。",
-  "en": "",
+  "en": "Ah... No, well...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0340-53",
   "jp": "柴先輩、寮までご一緒していいですか？",
-  "en": "",
+  "en": "Shiba-senpai, may I walk with you to the dorm?",
   "box": "message",
   "speaker": "剣道部員Ａ"
  },
  {
   "id": "ev0340-54",
   "jp": "是非ともご一緒させてください！",
-  "en": "",
+  "en": "Please, please let me walk with you, too!",
   "box": "message",
   "speaker": "剣道部員Ｂ"
  },
  {
   "id": "ev0340-55",
   "jp": "ああ、それくらいなら構わないよ。",
-  "en": "",
+  "en": "Yes, if that is all, I do not mind.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0340-57",
   "jp": "（ははは‥‥なんか、カヤの外って感じだな。）",
-  "en": "",
+  "en": "(Hahaha... I kinda feel like I've been left out of the loop.)",
   "box": "message"
  },
  {
   "id": "ev0340-58",
   "jp": "（‥‥そして、置いてかれてるし。）",
-  "en": "",
+  "en": "(...And now I've been left behind.)",
   "box": "message"
  },
  {
   "id": "ev0340-59",
   "jp": "（それにしても、後輩にすごい人気だったよな、\\n　柴さん‥‥。）",
-  "en": "",
+  "en": "(Still, Shiba-san's insanely popular with the younger girls...)",
   "box": "message"
  },
  {
   "id": "ev0340-60",
   "jp": "（クールでかっこいい、\\n　憧れのお姉様ってところなんだろうな‥‥。）",
-  "en": "",
+  "en": "(I guess to them, she's the cool, dashing big sister they all long for...)",
   "box": "message"
  },
  {
   "id": "ev0340-147",
   "jp": "指南役って‥‥？",
-  "en": "",
+  "en": "What's an instructor...?",
   "box": "choice"
  },
  {
   "id": "ev0340-148",
   "jp": "かなりの強さなんだね",
-  "en": "",
+  "en": "You must be really strong",
   "box": "choice"
  },
  {
   "id": "ev0340-149",
   "jp": "もしかして顧問なの？",
-  "en": "",
+  "en": "Are you the club's advisor?",
   "box": "choice"
  }
 ]

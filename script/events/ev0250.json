@@ -2,82 +2,82 @@
  {
   "id": "ev0250-20",
   "jp": "（今日は３月１４日。\\n　ホワイトデーだ‥‥。）",
-  "en": "",
+  "en": "(Today's March 14th. White Day...)",
   "box": "message"
  },
  {
   "id": "ev0250-23",
   "jp": "（‥‥衝突した日、厳しいこと言っちまったから、\\n　正直、顔を合わせにくいんだけど‥‥。）",
-  "en": "",
+  "en": "(...I said some harsh things the day we clashed, so honestly, it's kind of hard to face her...)",
   "box": "message"
  },
  {
   "id": "ev0250-24",
   "jp": "（でもま、それはそれ、これはこれだよな。\\n　うまくすれば、仲直りできるかもしれないし。）",
-  "en": "",
+  "en": "(But hey, that's that, and this is this. If it goes well, we might even be able to make up.)",
   "box": "message"
  },
  {
   "id": "ev0250-25",
   "jp": "（とにかく！\\n　アリアのとこに行ってみよう。）",
-  "en": "",
+  "en": "(Anyway! Let's go see Aria.)",
   "box": "message"
  },
  {
   "id": "ev0250-26",
   "jp": "（いたか‥‥。）",
-  "en": "",
+  "en": "(There she is...)",
   "box": "message"
  },
  {
   "id": "ev0250-27",
   "jp": "や、やあ、アリア‥‥。",
-  "en": "",
+  "en": "H-Hey, Aria...",
   "box": "message"
  },
  {
   "id": "ev0250-29",
   "jp": "おお、{given}か。わざわざ、\\nわたしの所まで非礼を詫びに来るとは感心なことだ。",
-  "en": "",
+  "en": "Oh, it is you, {given}. How admirable of you, coming all the way here to apologize for your discourtesy.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0250-31",
   "jp": "そうじゃなくてさ‥‥。\\n‥‥はい、これ。バレンタインのお返し。",
-  "en": "",
+  "en": "That's not it... ...Here, take this. It's to pay you back for Valentine's Day.",
   "box": "message"
  },
  {
   "id": "ev0250-32",
   "jp": "‥‥わたしにか？",
-  "en": "",
+  "en": "...For me?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0250-34",
   "jp": "‥‥借りを作りっぱなしみたいなのはイヤだからさ。\\nだから、キッチリ返したくて。",
-  "en": "",
+  "en": "...I just don't like feeling like I owe you. So I wanted to settle up properly.",
   "box": "message"
  },
  {
   "id": "ev0250-35",
   "jp": "そうか‥‥。では、受け取っておこう。",
-  "en": "",
+  "en": "I see... Then I shall accept it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0250-37",
   "jp": "‥‥これで貸し借りはナシな？",
-  "en": "",
+  "en": "...So now we're even, okay?",
   "box": "message"
  },
  {
   "id": "ev0250-40",
   "jp": "‥‥じゃあ。",
-  "en": "",
+  "en": "...See you.",
   "box": "message"
  },
  {
@@ -91,38 +91,38 @@
  {
   "id": "ev0250-44",
   "jp": "いや、なんでもない‥‥。気にするな。",
-  "en": "",
+  "en": "No, it is nothing... Pay it no mind.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0250-46",
   "jp": "おう‥‥。",
-  "en": "",
+  "en": "Okay...",
   "box": "message"
  },
  {
   "id": "ev0250-47",
   "jp": "（はあ‥‥。\\n　仲直りの雰囲気にはならなかったな‥‥。）",
-  "en": "",
+  "en": "(Haah... That didn't exactly turn into a making-up kind of mood...)",
   "box": "message"
  },
  {
   "id": "ev0250-49",
   "jp": "（‥‥って、呆けててもしょうがないか。\\n　‥‥‥‥。）",
-  "en": "",
+  "en": "(...Well, no use standing around in a daze. ...)",
   "box": "message"
  },
  {
   "id": "ev0250-50",
   "jp": "（こうして、\\n　ホワイトデーは終わっていった‥‥。）",
-  "en": "",
+  "en": "(And so White Day came to an end...)",
   "box": "message"
  },
  {
   "id": "ev0250-52",
   "jp": "学力が上がった\\n幸運が上がった",
-  "en": "",
+  "en": "Academics rose{br}Luck rose",
   "box": "message"
  }
 ]

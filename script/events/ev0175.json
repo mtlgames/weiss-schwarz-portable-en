@@ -2,37 +2,37 @@
  {
   "id": "ev0175-26",
   "jp": "暑いから‥‥涼しげな人がいいな。\\n落ち着いた呉尾先輩に、クールな襟沢先輩‥‥。",
-  "en": "",
+  "en": "In this heat... I want someone with a cool air about them. Like the calm Kureo-senpai, or the ice-cool Erizawa-senpai...",
   "box": "message"
  },
  {
   "id": "ev0175-27",
   "jp": "あと‥‥{kishi}の奴もかな。でもあいつ、\\nクレバーだけど妙にホットな所もあるしなあ‥‥。",
-  "en": "",
+  "en": "And... maybe {kishi}, too. But then, he's clever and all, but he has this weirdly hot-blooded side, too...",
   "box": "message"
  },
  {
   "id": "ev0175-28",
   "jp": "まあ、それはともかくとして‥‥。\\nさてと、誰を誘おうか‥‥？",
-  "en": "",
+  "en": "Well, setting that aside... Now then, who should I invite...?",
   "box": "message"
  },
  {
   "id": "ev0175-103",
   "jp": "呉尾先輩を海に誘おう",
-  "en": "",
+  "en": "Invite Kureo-senpai to the beach",
   "box": "choice"
  },
  {
   "id": "ev0175-104",
   "jp": "襟沢先輩を海に誘おう",
-  "en": "",
+  "en": "Invite Erizawa-senpai to the beach",
   "box": "choice"
  },
  {
   "id": "ev0175-105",
   "jp": "岸を海に誘おう",
-  "en": "",
+  "en": "Invite Kishi to the beach",
   "box": "choice"
  }
 ]

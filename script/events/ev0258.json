@@ -2,134 +2,134 @@
  {
   "id": "ev0258-19",
   "jp": "（今日から３学期か。）",
-  "en": "",
+  "en": "(So the third term starts today.)",
   "box": "message"
  },
  {
   "id": "ev0258-22",
   "jp": "（みんな実家でくつろいできたんだろうな。\\n　リフレッシュした感が漂いまくってるよ。）",
-  "en": "",
+  "en": "(I guess everyone got to relax back home. The whole place is brimming with that refreshed feeling.)",
   "box": "message"
  },
  {
   "id": "ev0258-24",
   "jp": "明けましておめでとうだ、{given}。",
-  "en": "",
+  "en": "A happy new year to you, {given}.",
   "box": "message",
   "speaker": "アリアの声"
  },
  {
   "id": "ev0258-26",
   "jp": "やあ、アリア。明けましておめで‥‥。\\n‥‥って、これはもう済んでるだろ？",
-  "en": "",
+  "en": "Hey, Aria. Happy new y... ...Wait, didn't we already do this?",
   "box": "message"
  },
  {
   "id": "ev0258-30",
   "jp": "ところで、風邪はもう治ったの？\\nあの時はびっくりしたよ。",
-  "en": "",
+  "en": "By the way, is your cold all better? You had me worried back there.",
   "box": "message"
  },
  {
   "id": "ev0258-31",
   "jp": "{given}、さっきから、なにを言っておるのだ？",
-  "en": "",
+  "en": "{given}, what is it you have been talking about?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0258-33",
   "jp": "なにって‥‥。ほら、君がワームホールで僕の部屋に\\n現れて、初日の出を見る約束をして‥‥。",
-  "en": "",
+  "en": "What do you mean, what...? You know, you came to my room by wormhole, and we promised to watch the first sunrise...",
   "box": "message"
  },
  {
   "id": "ev0258-34",
   "jp": "それは、そなたの初夢ではないか？\\nわたしは{given}と約束などしておらぬぞ？",
-  "en": "",
+  "en": "Was that not your first dream of the new year? I have made no promise with you, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0258-36",
   "jp": "ましてや、風邪などひいておらぬ。",
-  "en": "",
+  "en": "Much less have I caught any cold.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0258-38",
   "jp": "そんなバカな！\\n確かに元旦、黒服の古橘川さんが現れて‥‥。",
-  "en": "",
+  "en": "That's crazy! I'm sure of it, on New Year's Day, Kokitsukawa-san showed up in his black suit, and...",
   "box": "message"
  },
  {
   "id": "ev0258-41",
   "jp": "んー、でも夢だったのかな、やっぱり‥‥。",
-  "en": "",
+  "en": "Hmm, but maybe it was a dream after all...",
   "box": "message"
  },
  {
   "id": "ev0258-42",
   "jp": "‥‥いや、夢ではないかもしれぬ。",
-  "en": "",
+  "en": "...No, it may not have been a dream.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0258-45",
   "jp": "‥‥あの人が‥‥\\n強制的に調整を入れてきたのだ‥‥。",
-  "en": "",
+  "en": "...That person... has forced an adjustment on me...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0258-47",
   "jp": "（なんて顔してんだよ、アリア‥‥。\\n　こんな憎悪むき出しの表情、見たことねえ‥‥。）",
-  "en": "",
+  "en": "(Aria... What's with that look on your face...? I've never seen you look so full of hate...)",
   "box": "message"
  },
  {
   "id": "ev0258-48",
   "jp": "とりあえず、落ち着け、アリア。\\nあとで焼き芋おごってやるからさ。",
-  "en": "",
+  "en": "Anyway, just calm down, Aria. I'll buy you a roasted sweet potato later.",
   "box": "message"
  },
  {
   "id": "ev0258-50",
   "jp": "‥‥紅あずま以外は、やだから。",
-  "en": "",
+  "en": "...It has to be Beni Azuma, though.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0258-53",
   "jp": "（ひとまず、焼き芋で怒りの業火は収まったけど、\\n　疑問はなにひとつ解決していないんだよな‥‥。）",
-  "en": "",
+  "en": "(The sweet potato put out the hellfire of her rage for now, but it didn't answer a single one of my questions...)",
   "box": "message"
  },
  {
   "id": "ev0258-54",
   "jp": "（あの日の記憶がアリアの中から消されたような\\n　感じだったけど、ンなことできっこないし‥‥。）",
-  "en": "",
+  "en": "(It was as if that day had been erased from Aria's memory, but there's no way anyone could do that...)",
   "box": "message"
  },
  {
   "id": "ev0258-55",
   "jp": "（それに、『あの人』って、誰なんだろ‥‥？）",
-  "en": "",
+  "en": "(And who is 'that person', anyway...?)",
   "box": "message"
  },
  {
   "id": "ev0258-56",
   "jp": "（はあ‥‥常人の頭じゃ、\\n　わからないことだらけだよ、ったく‥‥。）",
-  "en": "",
+  "en": "(Haah... There's just way too much here for an ordinary brain to figure out...)",
   "box": "message"
  },
  {
   "id": "ev0258-58",
   "jp": "￥５００を出費した。",
-  "en": "",
+  "en": "You spent 500 yen.",
   "box": "message"
  }
 ]
