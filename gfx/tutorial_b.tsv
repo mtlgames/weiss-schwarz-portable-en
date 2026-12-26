@@ -1,0 +1,819 @@
+# more tutorial boards and help pictures; words and styles as in tutorial_a
+# Memory
+2961_1025F8	101,100,1,17	0	tutorial_a_burst		copy:235,100
+2961_1025F8	244,100,1,17	0	tutorial_a_burst		copy:235,100
+2961_1025F8	101,100,144,17	0	tutorial_a_burst		rows
+2961_1025F8	101,117,1,12	0	tutorial_a_burst		copy:99,117
+2961_1025F8	244,117,1,12	0	tutorial_a_burst		copy:99,117
+2961_1025F8	101,117,144,12	0	tutorial_a_burst		rows
+2961_1025F8	135,216,40,23	0	tutorial_a_zone		rows
+2961_1025F8	16,73,32,14	0	tutorial_a_zone		rows
+2961_1025F8	112,261,80,11	0	tutorial_a_zone		rows
+2961_1025F8	398,181,36,19	0	tutorial_a_zone		rows
+2961_1025F8	16,139,83,24	0	tutorial_a_zone		cols
+2961_1025F8	174,23,170,29	0	tutorial_a_call		#fffaf0
+2961_1025F8	172,24,174,27	0	tutorial_a_call		#fffaf0
+2961_1025F8	171,25,176,25	0	tutorial_a_call		#fffaf0
+2961_1025F8	170,27,178,21	0	tutorial_a_call		#fffaf0
+2961_1025F8	213,49,96,27	0	tutorial_a_call		#fffaf0
+2961_1025F8	211,50,100,25	0	tutorial_a_call		#fffaf0
+2961_1025F8	210,51,102,23	0	tutorial_a_call		#fffaf0
+2961_1025F8	209,53,104,19	0	tutorial_a_call		#fffaf0
+2961_1025F8	340,130,143,28	0	tutorial_a_call		#fffaf0
+2961_1025F8	338,131,147,26	0	tutorial_a_call		#fffaf0
+2961_1025F8	337,132,149,24	0	tutorial_a_call		#fffaf0
+2961_1025F8	336,134,151,20	0	tutorial_a_call		#fffaf0
+2961_1025F8	386,154,50,27	0	tutorial_a_call		#fffaf0
+2961_1025F8	384,155,54,25	0	tutorial_a_call		#fffaf0
+2961_1025F8	383,156,56,23	0	tutorial_a_call		#fffaf0
+2961_1025F8	382,158,58,19	0	tutorial_a_call		#fffaf0
+2961_1025F8	222,177,69,31	0	tutorial_a_call		#fffaf0
+2961_1025F8	220,178,73,29	0	tutorial_a_call		#fffaf0
+2961_1025F8	219,179,75,27	0	tutorial_a_call		#fffaf0
+2961_1025F8	218,181,77,23	0	tutorial_a_call		#fffaf0
+2961_1025F8	170,24,178,52	0	tutorial_a_call	If the condition|was met	none
+2961_1025F8	100,100,145,29	0	tutorial_a_burst	Effect Activates!!	none
+2961_1025F8	336,131,151,50	0	tutorial_a_call	Check your|memory	none
+2961_1025F8	215,178,84,30	0	tutorial_a_call	[Memory]	none
+2961_1025F8	122,217,66,22	0	tutorial_a_zone	Back Stage	none
+2961_1025F8	390,184,52,16	0	tutorial_a_zone	Deck	none
+2961_1025F8	17,73,32,14	0	tutorial_a_ph	Phase	none
+2961_1025F8	24,141,70,22	0	tutorial_a_zone	Climax	none
+# Experience
+2961_142B40	45,9,44,26	0	tutorial_a_zone		cols
+2961_142B40	89,9,77,11	0	tutorial_a_zone		cols
+2961_142B40	322,170,1,17	0	tutorial_a_burst		copy:372,170
+2961_142B40	465,170,1,17	0	tutorial_a_burst		copy:372,170
+2961_142B40	322,170,144,17	0	tutorial_a_burst		rows
+2961_142B40	322,187,1,12	0	tutorial_a_burst		copy:469,187
+2961_142B40	465,187,1,12	0	tutorial_a_burst		copy:469,187
+2961_142B40	322,187,144,12	0	tutorial_a_burst		rows
+2961_142B40	206,93,24,6	0	tutorial_a_zone		#c2c2c2
+2961_142B40	204,99,28,12	0	tutorial_a_zone		#c2c2c2
+2961_142B40	214,140,36,21	0	tutorial_a_zone		rows
+2961_142B40	46,71,62,12	0	tutorial_a_zone		rows
+2961_142B40	46,96,51,17	0	tutorial_a_zone		rows
+2961_142B40	18,200,28,18	0	tutorial_a_zone		rows
+2961_142B40	474,176,22,20	0	tutorial_a_zone		rows
+2961_142B40	466,50,30,23	0	tutorial_a_zone		cols
+2961_142B40	93,19,141,30	0	tutorial_a_call		#fffaf0
+2961_142B40	91,20,145,28	0	tutorial_a_call		#fffaf0
+2961_142B40	90,21,147,26	0	tutorial_a_call		#fffaf0
+2961_142B40	89,23,149,22	0	tutorial_a_call		#fffaf0
+2961_142B40	138,45,49,27	0	tutorial_a_call		#fffaf0
+2961_142B40	136,46,53,25	0	tutorial_a_call		#fffaf0
+2961_142B40	135,47,55,23	0	tutorial_a_call		#fffaf0
+2961_142B40	134,49,57,19	0	tutorial_a_call		#fffaf0
+2961_142B40	216,109,174,30	0	tutorial_a_call		#fffaf0
+2961_142B40	214,110,178,28	0	tutorial_a_call		#fffaf0
+2961_142B40	213,111,180,26	0	tutorial_a_call		#fffaf0
+2961_142B40	212,113,182,22	0	tutorial_a_call		#fffaf0
+2961_142B40	255,135,97,28	0	tutorial_a_call		#fffaf0
+2961_142B40	253,136,101,26	0	tutorial_a_call		#fffaf0
+2961_142B40	252,137,103,24	0	tutorial_a_call		#fffaf0
+2961_142B40	251,139,105,20	0	tutorial_a_call		#fffaf0
+2961_142B40	290,46,73,32	0	tutorial_a_call		#fffaf0
+2961_142B40	288,47,77,30	0	tutorial_a_call		#fffaf0
+2961_142B40	287,48,79,28	0	tutorial_a_call		#fffaf0
+2961_142B40	286,50,81,24	0	tutorial_a_call		#fffaf0
+2961_142B40	45,10,46,15	0	tutorial_a_zone	Climax	none
+2961_142B40	89,20,149,50	0	tutorial_a_call	Check your|level	none
+2961_142B40	281,46,91,32	0	tutorial_a_call	[Experience]	none
+2961_142B40	214,110,182,52	0	tutorial_a_call	If the condition|was met	none
+2961_142B40	320,172,148,29	0	tutorial_a_burst	Effect Activates!!	none
+2961_142B40	198,97,42,13	0	tutorial_a_ph	Back Stage	none
+2961_142B40	206,140,46,20	0	tutorial_a_zone	Clock	none
+2961_142B40	48,71,56,12	0	tutorial_a_zone	Level 3	none
+2961_142B40	46,96,54,17	0	tutorial_a_zone	Level 2	none
+2961_142B40	17,202,30,14	0	tutorial_a_ph	Clock	none
+2961_142B40	462,50,34,23	0	tutorial_a_zone	Deck	none
+# Encore
+2961_41620	93,2,34,17	0	tutorial_a_zone		rows
+2961_41620	343,2,34,17	0	tutorial_a_zone		rows
+2961_41620	429,71,40,20	0	tutorial_a_zone		rows
+2961_41620	49,106,42,19	0	tutorial_a_zone		rows
+2961_41620	18,1,22,19	0	tutorial_a_zone		cols
+2961_41620	268,1,18,19	0	tutorial_a_zone		cols
+2961_41620	326,172,1,14	0	tutorial_a_burst		copy:452,172
+2961_41620	462,172,1,14	0	tutorial_a_burst		copy:452,172
+2961_41620	326,172,137,14	0	tutorial_a_burst		rows
+2961_41620	326,186,1,10	0	tutorial_a_burst		copy:466,186
+2961_41620	462,186,1,10	0	tutorial_a_burst		copy:466,186
+2961_41620	326,186,137,10	0	tutorial_a_burst		rows
+2961_41620	326,196,1,2	0	tutorial_a_burst		copy:327,196
+2961_41620	462,196,1,2	0	tutorial_a_burst		copy:327,196
+2961_41620	326,196,137,2	0	tutorial_a_burst		rows
+2961_41620	124,41,91,48	0	tutorial_a_call		#fffaf0
+2961_41620	122,42,95,46	0	tutorial_a_call		#fffaf0
+2961_41620	121,43,97,44	0	tutorial_a_call		#fffaf0
+2961_41620	120,45,99,40	0	tutorial_a_call		#fffaf0
+2961_41620	349,15,129,26	0	tutorial_a_call		#fffaf0
+2961_41620	347,16,133,24	0	tutorial_a_call		#fffaf0
+2961_41620	346,17,135,22	0	tutorial_a_call		#fffaf0
+2961_41620	345,19,137,18	0	tutorial_a_call		#fffaf0
+2961_41620	356,37,111,26	0	tutorial_a_call		#fffaf0
+2961_41620	354,38,115,24	0	tutorial_a_call		#fffaf0
+2961_41620	353,39,117,22	0	tutorial_a_call		#fffaf0
+2961_41620	352,41,119,18	0	tutorial_a_call		#fffaf0
+2961_41620	134,153,112,31	0	tutorial_a_call		#fffaf0
+2961_41620	132,154,116,29	0	tutorial_a_call		#fffaf0
+2961_41620	131,155,118,27	0	tutorial_a_call		#fffaf0
+2961_41620	130,157,120,23	0	tutorial_a_call		#fffaf0
+2961_41620	80,2,62,17	0	tutorial_a_zone	Center Stage	none
+2961_41620	330,2,62,17	0	tutorial_a_zone	Center Stage	none
+2961_41620	120,40,99,49	0	tutorial_a_call	From stage to|waiting room	none
+2961_41620	345,16,137,46	0	tutorial_a_call	Returns to the|stage rested	none
+2961_41620	130,153,120,31	0	tutorial_a_call	[Encore]	none
+2961_41620	322,171,146,29	0	tutorial_a_burst	Play the Ability!	none
+2961_41620	422,71,54,20	0	tutorial_a_zone	Deck	none
+2961_41620	42,107,56,17	0	tutorial_a_zone	Back Stage	none
+# Bond
+2961_81B68	98,0,36,9	0	tutorial_a_zone		rows
+2961_81B68	184,62,22,15	0	tutorial_a_zone		rows
+2961_81B68	430,59,38,19	0	tutorial_a_zone		rows
+2961_81B68	196,158,26,25	0	tutorial_a_zone		copy:197,132
+2961_81B68	92,30,1,27	0	tutorial_a_burst		copy:238,30
+2961_81B68	237,30,1,27	0	tutorial_a_burst		copy:238,30
+2961_81B68	92,30,146,27	0	tutorial_a_burst		rows
+2961_81B68	353,161,1,14	0	tutorial_a_burst		copy:453,161
+2961_81B68	453,161,1,14	0	tutorial_a_burst		copy:453,161
+2961_81B68	353,161,101,14	0	tutorial_a_burst		rows
+2961_81B68	353,175,1,8	0	tutorial_a_burst		copy:433,175
+2961_81B68	453,175,1,8	0	tutorial_a_burst		copy:433,175
+2961_81B68	353,175,101,8	0	tutorial_a_burst		rows
+2961_81B68	365,183,1,21	0	tutorial_a_burst		copy:363,183
+2961_81B68	438,183,1,21	0	tutorial_a_burst		copy:363,183
+2961_81B68	365,183,74,21	0	tutorial_a_burst		rows
+2961_81B68	44,77,44,30	0	tutorial_a_call		#fffaf0
+2961_81B68	42,78,48,28	0	tutorial_a_call		#fffaf0
+2961_81B68	41,79,50,26	0	tutorial_a_call		#fffaf0
+2961_81B68	40,81,52,22	0	tutorial_a_call		#fffaf0
+2961_81B68	83,118,109,71	0	tutorial_a_call		#fffaf0
+2961_81B68	81,119,113,69	0	tutorial_a_call		#fffaf0
+2961_81B68	80,120,115,67	0	tutorial_a_call		#fffaf0
+2961_81B68	79,122,117,63	0	tutorial_a_call		#fffaf0
+2961_81B68	349,0,111,30	0	tutorial_a_call		#fffaf0
+2961_81B68	347,1,115,28	0	tutorial_a_call		#fffaf0
+2961_81B68	346,2,117,26	0	tutorial_a_call		#fffaf0
+2961_81B68	345,4,119,22	0	tutorial_a_call		#fffaf0
+2961_81B68	329,26,153,28	0	tutorial_a_call		#fffaf0
+2961_81B68	327,27,157,26	0	tutorial_a_call		#fffaf0
+2961_81B68	326,28,159,24	0	tutorial_a_call		#fffaf0
+2961_81B68	325,30,161,20	0	tutorial_a_call		#fffaf0
+2961_81B68	92,29,147,29	0	tutorial_a_burst	Play the Ability!	none
+2961_81B68	36,77,60,30	0	tutorial_a_call	[Bond]	none
+2961_81B68	80,119,115,70	0	tutorial_a_call	Play from your|hand and put it|on the stage	none
+2961_81B68	196,157,40,28	0	tutorial_a_zone	Waiting|Room	none
+2961_81B68	325,1,161,52	0	tutorial_a_call	If the specified|card is there	none
+2961_81B68	422,59,56,19	0	tutorial_a_zone	Deck	none
+2961_81B68	348,162,112,43	0	tutorial_a_burst	From waiting room|to your hand!	none
+# Change
+2961_C20B0	51,26,1,26	0	tutorial_a_burst		copy:48,26
+2961_C20B0	123,26,1,26	0	tutorial_a_burst		copy:48,26
+2961_C20B0	51,26,73,26	0	tutorial_a_burst		rows
+2961_C20B0	49,52,1,23	0	tutorial_a_burst		copy:48,52
+2961_C20B0	127,52,1,23	0	tutorial_a_burst		copy:48,52
+2961_C20B0	49,52,79,23	0	tutorial_a_burst		rows
+2961_C20B0	366,130,1,26	0	tutorial_a_burst		copy:472,130
+2961_C20B0	472,130,1,26	0	tutorial_a_burst		copy:472,130
+2961_C20B0	366,130,107,26	0	tutorial_a_burst		rows
+2961_C20B0	363,156,1,25	0	tutorial_a_burst		copy:387,156
+2961_C20B0	474,156,1,25	0	tutorial_a_burst		copy:387,156
+2961_C20B0	363,156,112,25	0	tutorial_a_burst		rows
+2961_C20B0	150,0,16,10	0	tutorial_a_zone		rows
+2961_C20B0	206,0,18,10	0	tutorial_a_zone		rows
+2961_C20B0	314,65,40,22	0	tutorial_a_zone		rows
+2961_C20B0	253,13,143,50	0	tutorial_a_call		#fffaf0
+2961_C20B0	251,14,147,48	0	tutorial_a_call		#fffaf0
+2961_C20B0	250,15,149,46	0	tutorial_a_call		#fffaf0
+2961_C20B0	249,17,151,42	0	tutorial_a_call		#fffaf0
+2961_C20B0	123,101,100,32	0	tutorial_a_call		#fffaf0
+2961_C20B0	121,102,104,30	0	tutorial_a_call		#fffaf0
+2961_C20B0	120,103,106,28	0	tutorial_a_call		#fffaf0
+2961_C20B0	119,105,108,24	0	tutorial_a_call		#fffaf0
+2961_C20B0	46,27,88,48	0	tutorial_a_burst	Play the|Ability!	none
+2961_C20B0	249,14,151,48	0	tutorial_a_call	Put into the waiting|room as a cost	none
+2961_C20B0	306,65,56,22	0	tutorial_a_zone	Deck	none
+2961_C20B0	116,101,114,32	0	tutorial_a_call	[Change]	none
+2961_C20B0	356,133,126,48	0	tutorial_a_burst	From waiting room|to the same slot!	none
+# other tutorial pictures
+3922_4110C	10,0,129,11	0	tutorial_a_zone		#00000000
+3922_4110C	10,32,92,8	0	tutorial_a_zone		#00000000
+3922_4110C	116,32,64,8	0	tutorial_a_zone		copy:200,32
+3922_4110C	10,11,129,21	0	tutorial_a_zone		rows
+3922_4110C	14,2,125,32	0	tutorial_b_title	Turn Flow	none
+3922_4110C	121,36,170,18	0	tutorial_a_zone		rows
+3922_4110C	117,33,178,23	0	tutorial_a_listc	I. Stand Phase	none
+3922_4110C	138,61,170,18	0	tutorial_a_zone		rows
+3922_4110C	134,58,178,23	0	tutorial_a_listc	II. Draw Phase	none
+3922_4110C	155,86,170,18	0	tutorial_a_zone		rows
+3922_4110C	151,83,178,23	0	tutorial_a_listc	III. Clock Phase	none
+3922_4110C	172,112,170,18	0	tutorial_a_zone		rows
+3922_4110C	168,109,178,23	0	tutorial_a_listc	IV. Main Phase	none
+3922_4110C	189,137,170,18	0	tutorial_a_zone		rows
+3922_4110C	185,134,178,23	0	tutorial_a_listc	V. Climax Phase	none
+3922_4110C	207,162,170,18	0	tutorial_a_zone		rows
+3922_4110C	203,159,178,23	0	tutorial_a_listc	VI. Attack Phase	none
+3922_4110C	224,187,170,18	0	tutorial_a_zone		rows
+3922_4110C	220,184,178,23	0	tutorial_a_listc	VII. End Phase	none
+3922_81654	10,0,184,11	0	tutorial_a_zone		#00000000
+3922_81654	10,32,106,8	0	tutorial_a_zone		#00000000
+3922_81654	130,32,62,8	0	tutorial_a_zone		copy:240,32
+3922_81654	10,11,184,21	0	tutorial_a_zone		rows
+3922_81654	14,2,180,32	0	tutorial_b_title	VI. Attack Phase	none
+3922_81654	135,40,196,19	0	tutorial_a_zone		rows
+3922_81654	131,37,204,24	0	tutorial_a_listc	1. Declare Attack Step	none
+3922_81654	154,69,196,19	0	tutorial_a_zone		rows
+3922_81654	150,66,204,24	0	tutorial_a_listc	2. Trigger Step	none
+3922_81654	173,98,196,19	0	tutorial_a_zone		rows
+3922_81654	169,95,204,24	0	tutorial_a_listc	3. Counter Step	none
+3922_81654	192,127,196,19	0	tutorial_a_zone		rows
+3922_81654	188,124,204,24	0	tutorial_a_listc	4. Damage Step	none
+3922_81654	211,156,196,19	0	tutorial_a_zone		rows
+3922_81654	207,153,204,24	0	tutorial_a_listc	5. Battle Step	none
+3922_81654	231,185,196,19	0	tutorial_a_zone		rows
+3922_81654	227,182,204,24	0	tutorial_a_listc	6. Encore Step	none
+3922_BC4	130,14,51,6	0	tutorial_a_zone		rows
+3922_BC4	130,13,51,8	0	tutorial_b_tiny	Stand Phase	none
+3922_BC4	130,21,51,6	0	tutorial_a_zone		rows
+3922_BC4	130,20,51,8	0	tutorial_b_tiny	Draw Phase	none
+3922_BC4	130,28,51,6	0	tutorial_a_zone		rows
+3922_BC4	130,27,51,8	0	tutorial_b_tiny	Clock Phase	none
+3922_BC4	130,35,51,6	0	tutorial_a_zone		rows
+3922_BC4	130,34,51,8	0	tutorial_b_tiny	Main Phase	none
+3922_BC4	130,42,51,6	0	tutorial_a_zone		rows
+3922_BC4	130,41,51,8	0	tutorial_b_tiny	Climax Phase	none
+3922_BC4	130,48,51,6	0	tutorial_a_zone		rows
+3922_BC4	130,47,51,8	0	tutorial_b_tiny	Attack Phase	none
+3922_BC4	130,55,51,6	0	tutorial_a_zone		rows
+3922_BC4	130,54,51,8	0	tutorial_b_tiny	End Phase	none
+3922_BC4	201,50,18,10	0	tutorial_a_zone		rows
+3922_BC4	249,50,18,10	0	tutorial_a_zone		rows
+3922_BC4	297,50,18,10	0	tutorial_a_zone		rows
+3922_BC4	195,43,31,17	0	tutorial_b_tiny	Center|Stage	none
+3922_BC4	242,43,31,17	0	tutorial_b_tiny	Center|Stage	none
+3922_BC4	290,43,31,17	0	tutorial_b_tiny	Center|Stage	none
+3922_BC4	224,106,18,10	0	tutorial_a_zone		rows
+3922_BC4	220,99,27,17	0	tutorial_b_tiny	Back|Stage	none
+3922_BC4	274,106,18,10	0	tutorial_a_zone		rows
+3922_BC4	270,99,27,17	0	tutorial_b_tiny	Back|Stage	none
+3922_BC4	153,70,24,10	0	tutorial_a_zone		rows
+3922_BC4	192,70,13,10	0	tutorial_a_zone		rows
+3922_BC4	153,70,52,10	0	tutorial_b_tiny	Climax	none
+3922_BC4	153,99,22,8	0	tutorial_a_zone		rows
+3922_BC4	153,98,26,9	0	tutorial_b_tiny	Level 3	none
+3922_BC4	153,108,22,8	0	tutorial_a_zone		rows
+3922_BC4	153,107,26,9	0	tutorial_b_tiny	Level 2	none
+3922_BC4	153,118,22,8	0	tutorial_a_zone		rows
+3922_BC4	153,117,26,9	0	tutorial_b_tiny	Level 1	none
+3922_BC4	153,128,22,8	0	tutorial_a_zone		rows
+3922_BC4	153,127,26,9	0	tutorial_b_tiny	Level 0	none
+3922_BC4	120,156,31,10	0	tutorial_a_zone		cols
+3922_BC4	119,156,33,10	0	tutorial_b_tiny	Stock	none
+3922_BC4	215,127,32,10	0	tutorial_a_zone		rows
+3922_BC4	216,127,30,10	0	tutorial_b_tiny	Clock	none
+3922_BC4	348,36,25,9	0	tutorial_a_zone		rows
+3922_BC4	344,36,34,9	0	tutorial_b_tiny	Memory	none
+3922_BC4	343,88,20,10	0	tutorial_a_zone		rows
+3922_BC4	342,88,22,10	0	tutorial_b_tiny	Deck	none
+3922_BC4	342,143,25,11	0	tutorial_a_zone		rows
+3922_BC4	341,139,28,18	0	tutorial_b_tiny	Waiting|Room	none
+5333_41120	38,13,96,35	0	tutorial_a_call		#fffaf0
+5333_41120	36,14,100,33	0	tutorial_a_call		#fffaf0
+5333_41120	35,15,102,31	0	tutorial_a_call		#fffaf0
+5333_41120	34,17,104,27	0	tutorial_a_call		#fffaf0
+5333_41120	34,13,104,35	0	tutorial_b_yellow	Level 0	none
+5333_41120	175,12,84,32	0	tutorial_a_call		#fffaf0
+5333_41120	173,13,88,30	0	tutorial_a_call		#fffaf0
+5333_41120	172,14,90,28	0	tutorial_a_call		#fffaf0
+5333_41120	171,16,92,24	0	tutorial_a_call		#fffaf0
+5333_41120	171,12,92,32	0	tutorial_b_cyan	Level 1	none
+5333_41120	330,6,116,35	0	tutorial_a_call		#fffaf0
+5333_41120	328,7,120,33	0	tutorial_a_call		#fffaf0
+5333_41120	327,8,122,31	0	tutorial_a_call		#fffaf0
+5333_41120	326,10,124,27	0	tutorial_a_call		#fffaf0
+5333_41120	326,6,124,35	0	tutorial_b_red	Level 2, 3	none
+5333_41120	36,175,118,36	0	tutorial_a_call		#fffaf0
+5333_41120	34,176,122,34	0	tutorial_a_call		#fffaf0
+5333_41120	33,177,124,32	0	tutorial_a_call		#fffaf0
+5333_41120	32,179,126,28	0	tutorial_a_call		#fffaf0
+5333_41120	32,175,126,36	0	tutorial_b_yellow	16-19 Cards	none
+5333_41120	177,175,118,36	0	tutorial_a_call		#fffaf0
+5333_41120	175,176,122,34	0	tutorial_a_call		#fffaf0
+5333_41120	174,177,124,32	0	tutorial_a_call		#fffaf0
+5333_41120	173,179,126,28	0	tutorial_a_call		#fffaf0
+5333_41120	173,175,126,36	0	tutorial_b_cyan	11-13 Cards	none
+5333_41120	340,175,118,36	0	tutorial_a_call		#fffaf0
+5333_41120	338,176,122,34	0	tutorial_a_call		#fffaf0
+5333_41120	337,177,124,32	0	tutorial_a_call		#fffaf0
+5333_41120	336,179,126,28	0	tutorial_a_call		#fffaf0
+5333_41120	336,175,126,36	0	tutorial_b_red	10-12 Cards	none
+5333_81668	81,59,83,26	0	tutorial_a_call		#fffaf0
+5333_81668	79,60,87,24	0	tutorial_a_call		#fffaf0
+5333_81668	78,61,89,22	0	tutorial_a_call		#fffaf0
+5333_81668	77,63,91,18	0	tutorial_a_call		#fffaf0
+5333_81668	77,59,91,26	0	tutorial_a_call	Level Zone	none
+5333_81668	219,78,107,27	0	tutorial_a_call		#fffaf0
+5333_81668	217,79,111,25	0	tutorial_a_call		#fffaf0
+5333_81668	216,80,113,23	0	tutorial_a_call		#fffaf0
+5333_81668	215,82,115,19	0	tutorial_a_call		#fffaf0
+5333_81668	215,78,115,27	0	tutorial_a_call	Clock Zone	none
+5333_81668	224,180,37,27	0	tutorial_a_call		#fffaf0
+5333_81668	222,181,41,25	0	tutorial_a_call		#fffaf0
+5333_81668	221,182,43,23	0	tutorial_a_call		#fffaf0
+5333_81668	220,184,45,19	0	tutorial_a_call		#fffaf0
+5333_81668	220,180,45,27	0	tutorial_a_call	Hand	none
+5333_81668	73,3,42,14	0	tutorial_a_zone		rows
+5333_81668	73,2,46,16	0	tutorial_a_zone	Level 1	none
+5333_81668	20,70,57,19	0	tutorial_a_zone		cols
+5333_81668	19,70,58,19	0	tutorial_a_zone	Stock	none
+5333_81668	417,45,45,20	0	tutorial_a_zone		rows
+5333_81668	405,45,69,20	0	tutorial_a_zone	Waiting Room	none
+5333_BD8	70,45,114,39	0	tutorial_a_call		#fffaf0
+5333_BD8	68,46,118,37	0	tutorial_a_call		#fffaf0
+5333_BD8	67,47,120,35	0	tutorial_a_call		#fffaf0
+5333_BD8	66,49,122,31	0	tutorial_a_call		#fffaf0
+5333_BD8	66,45,122,39	0	tutorial_b_red	50 Cards =	none
+5333_BD8	128,107,127,51	0	tutorial_a_call		#fffaf0
+5333_BD8	126,108,131,49	0	tutorial_a_call		#fffaf0
+5333_BD8	125,109,133,47	0	tutorial_a_call		#fffaf0
+5333_BD8	124,111,135,43	0	tutorial_a_call		#fffaf0
+5333_BD8	124,107,135,51	0	tutorial_b_cyan	8 Climax|Cards	none
+5333_BD8	301,85,135,54	0	tutorial_a_call		#fffaf0
+5333_BD8	299,86,139,52	0	tutorial_a_call		#fffaf0
+5333_BD8	298,87,141,50	0	tutorial_a_call		#fffaf0
+5333_BD8	297,89,143,46	0	tutorial_a_call		#fffaf0
+5333_BD8	297,85,143,54	0	tutorial_b_pink	42 Other|Cards	none
+5333_C1BB0	94,45,1,16	0	tutorial_a_burst		copy:103,45
+5333_C1BB0	191,45,1,16	0	tutorial_a_burst		copy:103,45
+5333_C1BB0	94,45,98,16	0	tutorial_a_burst		rows
+5333_C1BB0	94,61,1,1	0	tutorial_a_burst		copy:154,61
+5333_C1BB0	191,61,1,1	0	tutorial_a_burst		copy:154,61
+5333_C1BB0	94,61,98,1	0	tutorial_a_burst		rows
+5333_C1BB0	94,62,1,2	0	tutorial_a_burst		copy:92,62
+5333_C1BB0	191,62,1,2	0	tutorial_a_burst		copy:92,62
+5333_C1BB0	94,62,98,2	0	tutorial_a_burst		rows
+5333_C1BB0	94,64,1,2	0	tutorial_a_burst		copy:93,64
+5333_C1BB0	191,64,1,2	0	tutorial_a_burst		copy:93,64
+5333_C1BB0	94,64,98,2	0	tutorial_a_burst		rows
+5333_C1BB0	94,66,1,2	0	tutorial_a_burst		copy:96,66
+5333_C1BB0	191,66,1,2	0	tutorial_a_burst		copy:96,66
+5333_C1BB0	94,66,98,2	0	tutorial_a_burst		rows
+5333_C1BB0	94,68,1,2	0	tutorial_a_burst		copy:205,68
+5333_C1BB0	191,68,1,2	0	tutorial_a_burst		copy:205,68
+5333_C1BB0	94,68,98,2	0	tutorial_a_burst		rows
+5333_C1BB0	94,70,1,9	0	tutorial_a_burst		copy:91,70
+5333_C1BB0	191,70,1,9	0	tutorial_a_burst		copy:91,70
+5333_C1BB0	94,70,98,9	0	tutorial_a_burst		rows
+5333_C1BB0	94,79,1,7	0	tutorial_a_burst		copy:143,79
+5333_C1BB0	191,79,1,7	0	tutorial_a_burst		copy:143,79
+5333_C1BB0	94,79,98,7	0	tutorial_a_burst		rows
+5333_C1BB0	328,65,1,16	0	tutorial_a_burst		copy:336,65
+5333_C1BB0	424,65,1,16	0	tutorial_a_burst		copy:336,65
+5333_C1BB0	328,65,97,16	0	tutorial_a_burst		rows
+5333_C1BB0	328,81,1,1	0	tutorial_a_burst		copy:387,81
+5333_C1BB0	424,81,1,1	0	tutorial_a_burst		copy:387,81
+5333_C1BB0	328,81,97,1	0	tutorial_a_burst		rows
+5333_C1BB0	328,82,1,2	0	tutorial_a_burst		copy:325,82
+5333_C1BB0	424,82,1,2	0	tutorial_a_burst		copy:325,82
+5333_C1BB0	328,82,97,2	0	tutorial_a_burst		rows
+5333_C1BB0	328,84,1,2	0	tutorial_a_burst		copy:431,84
+5333_C1BB0	424,84,1,2	0	tutorial_a_burst		copy:431,84
+5333_C1BB0	328,84,97,2	0	tutorial_a_burst		rows
+5333_C1BB0	328,86,1,2	0	tutorial_a_burst		copy:329,86
+5333_C1BB0	424,86,1,2	0	tutorial_a_burst		copy:329,86
+5333_C1BB0	328,86,97,2	0	tutorial_a_burst		rows
+5333_C1BB0	328,88,1,2	0	tutorial_a_burst		copy:438,88
+5333_C1BB0	424,88,1,2	0	tutorial_a_burst		copy:438,88
+5333_C1BB0	328,88,97,2	0	tutorial_a_burst		rows
+5333_C1BB0	328,90,1,9	0	tutorial_a_burst		copy:324,90
+5333_C1BB0	424,90,1,9	0	tutorial_a_burst		copy:324,90
+5333_C1BB0	328,90,97,9	0	tutorial_a_burst		rows
+5333_C1BB0	328,99,1,7	0	tutorial_a_burst		copy:376,99
+5333_C1BB0	424,99,1,7	0	tutorial_a_burst		copy:376,99
+5333_C1BB0	328,99,97,7	0	tutorial_a_burst		rows
+5333_C1BB0	92,46,102,38	0	tutorial_a_burst	Level +1|Power +500	none
+5333_C1BB0	325,66,102,38	0	tutorial_a_burst	Level +1|Power +500	none
+5333_C1BB0	338,147,129,26	0	tutorial_a_call		#e8e4e2
+5333_C1BB0	336,148,133,24	0	tutorial_a_call		#e8e4e2
+5333_C1BB0	335,149,135,22	0	tutorial_a_call		#e8e4e2
+5333_C1BB0	334,151,137,18	0	tutorial_a_call		#e8e4e2
+5333_C1BB0	236,172,232,27	0	tutorial_a_call		#e8e4e2
+5333_C1BB0	234,173,236,25	0	tutorial_a_call		#e8e4e2
+5333_C1BB0	233,174,238,23	0	tutorial_a_call		#e8e4e2
+5333_C1BB0	232,176,240,19	0	tutorial_a_call		#e8e4e2
+5333_C1BB0	250,154,64,15	0	tutorial_b_badge		rows
+5333_C1BB0	244,152,76,18	0	tutorial_b_badge	SOS Brigade	none
+5333_C1BB0	334,147,138,26	0	tutorial_a_call	characters all get:	none
+5333_C1BB0	232,172,240,27	0	tutorial_a_burst	Level +1, Power +500	none
+5333_C1BB0	200,9,52,13	0	tutorial_b_badge		rows
+5333_C1BB0	188,7,76,17	0	tutorial_b_badge	SOS Brigade	none
+5333_C1BB0	306,9,52,13	0	tutorial_b_badge		rows
+5333_C1BB0	294,7,76,17	0	tutorial_b_badge	SOS Brigade	none
+5333_C1BB0	17,8,28,13	0	tutorial_a_zone		rows
+5333_C1BB0	17,8,38,13	0	tutorial_a_ph	Phase	none
+5333_C1BB0	17,23,28,13	0	tutorial_a_zone		rows
+5333_C1BB0	17,23,38,13	0	tutorial_a_ph	Phase	none
+5333_C1BB0	17,38,28,13	0	tutorial_a_zone		rows
+5333_C1BB0	17,38,38,13	0	tutorial_a_ph	Phase	none
+5333_C1BB0	17,54,28,13	0	tutorial_a_zone		rows
+5333_C1BB0	17,54,38,13	0	tutorial_a_ph	Phase	none
+5333_C1BB0	17,69,62,13	0	tutorial_a_zone		rows
+5333_C1BB0	17,69,38,13	0	tutorial_a_ph	Phase	none
+5333_C1BB0	17,84,28,13	0	tutorial_a_zone		rows
+5333_C1BB0	17,84,38,13	0	tutorial_a_ph	Phase	none
+5333_C1BB0	17,100,28,13	0	tutorial_a_zone		rows
+5333_C1BB0	17,100,38,13	0	tutorial_a_ph	Phase	none
+5333_C1BB0	105,97,40,15	0	tutorial_a_zone		rows
+5333_C1BB0	94,97,66,15	0	tutorial_a_zone	Center Stage	none
+5333_C1BB0	17,135,108,21	0	tutorial_a_zone		cols
+5333_C1BB0	22,135,100,21	0	tutorial_a_zone	Climax	none
+5333_C1BB0	16,194,42,18	0	tutorial_a_zone		cols
+5333_C1BB0	18,194,44,18	0	tutorial_a_zone	Level 3	none
+5333_C1BB0	16,217,42,18	0	tutorial_a_zone		cols
+5333_C1BB0	18,217,44,18	0	tutorial_a_zone	Level 2	none
+5333_C1BB0	16,238,42,18	0	tutorial_a_zone		cols
+5333_C1BB0	18,238,44,18	0	tutorial_a_zone	Level 1	none
+5333_C1BB0	16,261,42,11	0	tutorial_a_zone		cols
+5333_C1BB0	18,261,44,11	0	tutorial_a_zone	Level 0	none
+5333_C1BB0	262,212,35,20	0	tutorial_a_zone		rows
+5333_C1BB0	247,212,66,20	0	tutorial_a_zone	Back Stage	none
+5333_C1BB0	137,255,68,17	0	tutorial_a_zone		rows
+5333_C1BB0	137,255,68,17	0	tutorial_a_zone	Clock	none
+5333_C1BB0	428,54,52,23	0	tutorial_a_zone		rows
+5333_C1BB0	428,54,52,23	0	tutorial_a_zone	Memory	none
+7128_458	112,26,104,22	0	tutorial_a_call		#101010
+7128_458	110,27,108,20	0	tutorial_a_call		#101010
+7128_458	109,28,110,18	0	tutorial_a_call		#101010
+7128_458	108,30,112,14	0	tutorial_a_call		#101010
+7128_458	108,26,112,22	0	tutorial_b_white	Power 1000	none
+7128_458	117,79,92,23	0	tutorial_a_call		#fffaf0
+7128_458	115,80,96,21	0	tutorial_a_call		#fffaf0
+7128_458	114,81,98,19	0	tutorial_a_call		#fffaf0
+7128_458	113,83,100,15	0	tutorial_a_call		#fffaf0
+7128_458	113,79,100,23	0	tutorial_a_call	Power 0!!	none
+7128_458	185,48,15,16	0	tutorial_a_zone		#a8a8a8
+7128_458	183,50,34,13	0	tutorial_a_zone	Memory	none
+7128_458	164,128,13,15	0	tutorial_a_zone		rows
+7128_458	389,129,30,15	0	tutorial_a_zone		rows
+7128_458	166,129,30,14	0	tutorial_a_zone	Deck	none
+7128_458	388,129,32,14	0	tutorial_a_zone	Deck	none
+7128_458	143,214,42,16	0	tutorial_a_zone		rows
+7128_458	128,214,72,16	0	tutorial_a_zone	Waiting Room	none
+7128_458	286,159,22,16	0	tutorial_a_zone		cols
+7128_458	313,69,34,16	0	tutorial_a_zone		rows
+7128_458	57,142,145,31	0	tutorial_a_call		#fffaf0
+7128_458	55,143,149,29	0	tutorial_a_call		#fffaf0
+7128_458	54,144,151,27	0	tutorial_a_call		#fffaf0
+7128_458	53,146,153,23	0	tutorial_a_call		#fffaf0
+7128_458	27,170,204,29	0	tutorial_a_call		#fffaf0
+7128_458	25,171,208,27	0	tutorial_a_call		#fffaf0
+7128_458	24,172,210,25	0	tutorial_a_call		#fffaf0
+7128_458	23,174,212,21	0	tutorial_a_call		#fffaf0
+7128_458	23,146,212,52	0	tutorial_a_call	The effect takes|its Power into the minus!	none
+7128_458	370,30,96,53	0	tutorial_a_call		#fffaf0
+7128_458	368,31,100,51	0	tutorial_a_call		#fffaf0
+7128_458	367,32,102,49	0	tutorial_a_call		#fffaf0
+7128_458	366,34,104,45	0	tutorial_a_call		#fffaf0
+7128_458	366,30,104,53	0	tutorial_a_call	Sent to the|Waiting Room	none
+7597_458	246,0,249,15	0	tutorial_a_msg		cols
+7597_458	240,1,255,14	0	tutorial_a_msg	Choose the card to declare an attack with	none
+7597_458	331,22,92,16	0	tutorial_a_ph		rows
+7597_458	333,22,92,16	0	tutorial_a_ph	Chihaya, Vocalist	none
+7597_458	372,59,30,15	0	tutorial_b_badge		rows
+7597_458	366,59,42,15	0	tutorial_b_badge	Music	none
+7597_458	201,128,110,15	0	tutorial_b_white		#1c1010
+7597_458	201,128,110,15	0	tutorial_b_white	Direct Attack	none
+7597_458	51,10,68,22	0	tutorial_a_hud		cols
+7597_458	51,10,68,22	0	tutorial_a_ph	Level	none
+7597_458	39,36,44,16	0	tutorial_a_hud		cols
+7597_458	39,36,44,16	0	tutorial_a_ph	Clock	none
+7597_458	46,65,25,15	0	tutorial_a_hud		cols
+7597_458	46,65,25,15	0	tutorial_a_ph	Deck	none
+7597_458	46,89,43,14	0	tutorial_a_hud		cols
+7597_458	46,89,43,14	0	tutorial_a_ph	Stock	none
+7597_458	46,113,25,15	0	tutorial_a_hud		cols
+7597_458	46,113,25,15	0	tutorial_a_ph	Hand	none
+7597_458	46,145,25,15	0	tutorial_a_hud		cols
+7597_458	46,145,25,15	0	tutorial_a_ph	Hand	none
+7597_458	46,168,43,15	0	tutorial_a_hud		cols
+7597_458	46,168,43,15	0	tutorial_a_ph	Stock	none
+7597_458	46,193,25,15	0	tutorial_a_hud		cols
+7597_458	46,193,25,15	0	tutorial_a_ph	Deck	none
+7597_458	39,221,44,16	0	tutorial_a_hud		cols
+7597_458	39,221,44,16	0	tutorial_a_ph	Clock	none
+7597_458	55,243,62,18	0	tutorial_a_hud		cols
+7597_458	55,243,62,18	0	tutorial_a_ph	Level	none
+7597_458	44,259,94,13	0	tutorial_a_hud		rows
+7597_458	44,259,94,13	0	tutorial_a_banner	Attack Phase	none
+7597_458	437,256,25,14	0	tutorial_a_hud		rows
+7597_458	470,256,28,14	0	tutorial_a_hud		rows
+7597_458	434,256,30,14	0	tutorial_a_hud	End	none
+7597_458	468,256,30,14	0	tutorial_a_hud	OK	none
+7607_1D58	49,104,93,52	0	tutorial_a_call		#fffaf0
+7607_1D58	47,105,97,50	0	tutorial_a_call		#fffaf0
+7607_1D58	46,106,99,48	0	tutorial_a_call		#fffaf0
+7607_1D58	45,108,101,44	0	tutorial_a_call		#fffaf0
+7607_1D58	45,104,101,52	0	tutorial_b_red	Exactly|50 Cards	none
+7607_1D58	189,15,193,31	0	tutorial_a_call		#fffaf0
+7607_1D58	187,16,197,29	0	tutorial_a_call		#fffaf0
+7607_1D58	186,17,199,27	0	tutorial_a_call		#fffaf0
+7607_1D58	185,19,201,23	0	tutorial_a_call		#fffaf0
+7607_1D58	185,15,201,31	0	tutorial_b_pink	Cards with the same name:	none
+7607_1D58	362,89,98,37	0	tutorial_a_call		#fffaf0
+7607_1D58	360,90,102,35	0	tutorial_a_call		#fffaf0
+7607_1D58	359,91,104,33	0	tutorial_a_call		#fffaf0
+7607_1D58	358,93,106,29	0	tutorial_a_call		#fffaf0
+7607_1D58	358,89,106,37	0	tutorial_b_pink	Up to 4!	none
+7607_1D58	159,171,168,29	0	tutorial_a_call		#fffaf0
+7607_1D58	157,172,172,27	0	tutorial_a_call		#fffaf0
+7607_1D58	156,173,174,25	0	tutorial_a_call		#fffaf0
+7607_1D58	155,175,176,21	0	tutorial_a_call		#fffaf0
+7607_1D58	155,171,176,29	0	tutorial_b_cyan	Climax cards:	none
+7607_1D58	362,165,98,37	0	tutorial_a_call		#fffaf0
+7607_1D58	360,166,102,35	0	tutorial_a_call		#fffaf0
+7607_1D58	359,167,104,33	0	tutorial_a_call		#fffaf0
+7607_1D58	358,169,106,29	0	tutorial_a_call		#fffaf0
+7607_1D58	358,165,106,37	0	tutorial_b_cyan	Up to 8!	none
+8963_6D8	377,150,1,59	0	tutorial_a_burst		copy:376,150
+8963_6D8	470,150,1,59	0	tutorial_a_burst		copy:376,150
+8963_6D8	377,150,94,59	0	tutorial_a_burst		rows
+8963_6D8	378,156,96,50	0	tutorial_a_burst	Trigger|Check!	none
+8963_6D8	50,31,105,12	0	tutorial_a_zone		rows
+8963_6D8	50,30,105,14	0	tutorial_a_ph	Clock Phase	none
+8963_6D8	50,43,105,12	0	tutorial_a_zone		rows
+8963_6D8	50,42,105,14	0	tutorial_a_ph	Main Phase	none
+8963_6D8	50,55,105,12	0	tutorial_a_zone		rows
+8963_6D8	50,54,105,14	0	tutorial_a_ph	Climax Phase	none
+8963_6D8	50,68,105,12	0	tutorial_a_zone		rows
+8963_6D8	50,67,105,14	0	tutorial_a_ph	Attack Phase	none
+8963_6D8	50,80,105,12	0	tutorial_a_zone		rows
+8963_6D8	50,79,105,14	0	tutorial_a_ph	End Phase	none
+8963_6D8	174,77,32,15	0	tutorial_a_zone		rows
+8963_6D8	340,77,32,15	0	tutorial_a_zone		rows
+8963_6D8	158,77,64,15	0	tutorial_a_zone	Center Stage	none
+8963_6D8	322,77,64,15	0	tutorial_a_zone	Center Stage	none
+8963_6D8	429,46,42,17	0	tutorial_a_zone		rows
+8963_6D8	427,46,46,17	0	tutorial_a_zone	Memory	none
+8963_6D8	216,171,19,19	0	tutorial_a_zone		rows
+8963_6D8	309,171,22,19	0	tutorial_a_zone		rows
+8963_6D8	207,171,28,18	0	tutorial_a_zone	Back	none
+8963_6D8	308,171,30,18	0	tutorial_a_zone	Stage	none
+8963_6D8	98,116,95,14	0	tutorial_a_zone		rows
+8963_6D8	97,152,40,16	0	tutorial_a_zone		rows
+8963_6D8	97,153,42,15	0	tutorial_a_zone	Level 3	none
+8963_6D8	97,172,40,14	0	tutorial_a_zone		rows
+8963_6D8	97,172,42,14	0	tutorial_a_zone	Level 2	none
+8963_6D8	97,189,40,14	0	tutorial_a_zone		rows
+8963_6D8	97,189,42,14	0	tutorial_a_zone	Level 1	none
+8963_6D8	97,205,40,14	0	tutorial_a_zone		rows
+8963_6D8	97,205,42,14	0	tutorial_a_zone	Level 0	none
+8963_6D8	202,203,56,19	0	tutorial_a_zone		rows
+8963_6D8	202,203,56,19	0	tutorial_a_zone	Clock	none
+8963_6D8	47,253,54,17	0	tutorial_a_zone		cols
+8963_6D8	47,253,56,17	0	tutorial_a_zone	Stock	none
+8963_6D8	413,233,44,19	0	tutorial_a_zone		rows
+8963_6D8	400,233,70,19	0	tutorial_a_zone	Waiting Room	none
+8963_6D8	26,2,135,30	0	tutorial_a_call		#fffaf0
+8963_6D8	24,3,139,28	0	tutorial_a_call		#fffaf0
+8963_6D8	23,4,141,26	0	tutorial_a_call		#fffaf0
+8963_6D8	22,6,143,22	0	tutorial_a_call		#fffaf0
+8963_6D8	22,2,143,30	0	tutorial_b_title	Trigger Step	none
+8963_6D8	288,36,79,33	0	tutorial_a_call		#fffaf0
+8963_6D8	286,37,83,31	0	tutorial_a_call		#fffaf0
+8963_6D8	285,38,85,29	0	tutorial_a_call		#fffaf0
+8963_6D8	284,40,87,25	0	tutorial_a_call		#fffaf0
+8963_6D8	284,36,87,33	0	tutorial_b_red	Attack!	none
+8963_6D8	57,90,168,28	0	tutorial_a_call		#fffaf0
+8963_6D8	55,91,172,26	0	tutorial_a_call		#fffaf0
+8963_6D8	54,92,174,24	0	tutorial_a_call		#fffaf0
+8963_6D8	53,94,176,20	0	tutorial_a_call		#fffaf0
+8963_6D8	53,90,176,28	0	tutorial_b_red	To the Stock!	none
+897_40EA0	375,215,110,12	0	tutorial_a_zone		rows
+897_40EA0	413,215,72,12	180	tutorial_a_ph	End Phase	none
+897_40EA0	375,228,110,12	0	tutorial_a_zone		rows
+897_40EA0	413,228,72,12	180	tutorial_a_ph	Attack Phase	none
+897_40EA0	375,241,110,12	0	tutorial_a_zone		rows
+897_40EA0	413,241,72,12	180	tutorial_a_ph	Climax Phase	none
+897_40EA0	137,217,34,16	0	tutorial_a_zone		rows
+897_40EA0	123,217,62,16	180	tutorial_a_zone	Center Stage	none
+897_40EA0	227,217,34,16	0	tutorial_a_zone		rows
+897_40EA0	213,217,62,16	180	tutorial_a_zone	Center Stage	none
+897_40EA0	315,217,34,16	0	tutorial_a_zone		rows
+897_40EA0	301,217,62,16	180	tutorial_a_zone	Center Stage	none
+897_40EA0	24,248,46,10	0	tutorial_a_zone		rows
+897_40EA0	24,246,50,13	180	tutorial_a_zone	Memory	none
+897_40EA0	430,23,54,20	0	tutorial_a_zone		rows
+897_40EA0	430,23,54,20	180	tutorial_a_zone	Stock	none
+897_40EA0	390,96,37,15	0	tutorial_a_zone		rows
+897_40EA0	390,96,38,15	180	tutorial_a_zone	Level 1	none
+897_40EA0	390,116,37,15	0	tutorial_a_zone		rows
+897_40EA0	390,116,38,15	180	tutorial_a_zone	Level 2	none
+897_40EA0	390,135,37,15	0	tutorial_a_zone		rows
+897_40EA0	390,135,38,15	180	tutorial_a_zone	Level 3	none
+897_40EA0	392,178,48,19	0	tutorial_a_zone		rows
+897_40EA0	392,178,48,19	180	tutorial_a_zone	Climax	none
+897_40EA0	165,154,202,49	0	tutorial_a_call		#fffaf0
+897_40EA0	163,155,206,47	0	tutorial_a_call		#fffaf0
+897_40EA0	162,156,208,45	0	tutorial_a_call		#fffaf0
+897_40EA0	161,158,210,41	0	tutorial_a_call		#fffaf0
+897_40EA0	161,154,210,49	0	tutorial_b_red	At most 1 climax card|left in the deck!	none
+897_813E8	75,38,201,51	0	tutorial_a_call		#fffaf0
+897_813E8	73,39,205,49	0	tutorial_a_call		#fffaf0
+897_813E8	72,40,207,47	0	tutorial_a_call		#fffaf0
+897_813E8	71,42,209,43	0	tutorial_a_call		#fffaf0
+897_813E8	71,38,209,51	0	tutorial_b_red	Shuffle with the|climax cards in!	none
+897_813E8	17,15,42,13	0	tutorial_a_zone		rows
+897_813E8	17,15,42,13	0	tutorial_a_ph	Phase	none
+897_813E8	17,29,42,13	0	tutorial_a_zone		rows
+897_813E8	17,29,42,13	0	tutorial_a_ph	Phase	none
+897_813E8	129,17,28,15	0	tutorial_a_zone		rows
+897_813E8	224,17,26,15	0	tutorial_a_zone		rows
+897_813E8	308,17,30,15	0	tutorial_a_zone		rows
+897_813E8	17,0,80,10	0	tutorial_a_zone		rows
+897_813E8	17,8,44,7	0	tutorial_a_zone		rows
+897_813E8	292,17,62,15	0	tutorial_a_zone	Center Stage	none
+897_813E8	169,124,32,18	0	tutorial_a_zone		rows
+897_813E8	153,124,64,18	0	tutorial_a_zone	Back Stage	none
+897_813E8	263,124,32,18	0	tutorial_a_zone		rows
+897_813E8	247,124,64,18	0	tutorial_a_zone	Back Stage	none
+897_813E8	31,54,40,18	0	tutorial_a_zone		rows
+897_813E8	30,54,44,18	0	tutorial_a_zone	Climax	none
+897_813E8	31,106,52,18	0	tutorial_a_zone		rows
+897_813E8	31,106,52,18	0	tutorial_a_zone	Level 3	none
+897_813E8	31,126,52,15	0	tutorial_a_zone		rows
+897_813E8	31,126,52,15	0	tutorial_a_zone	Level 2	none
+897_813E8	31,146,52,15	0	tutorial_a_zone		rows
+897_813E8	31,146,52,15	0	tutorial_a_zone	Level 1	none
+897_813E8	31,164,52,15	0	tutorial_a_zone		rows
+897_813E8	31,164,52,15	0	tutorial_a_zone	Level 0	none
+897_813E8	149,162,15,24	0	tutorial_a_zone		rows
+897_813E8	17,224,18,19	0	tutorial_a_zone		rows
+897_813E8	390,193,48,20	0	tutorial_a_zone		rows
+897_813E8	379,193,70,20	0	tutorial_a_zone	Waiting Room	none
+897_958	375,215,110,12	0	tutorial_a_zone		rows
+897_958	413,215,72,12	180	tutorial_a_ph	End Phase	none
+897_958	375,228,110,12	0	tutorial_a_zone		rows
+897_958	413,228,72,12	180	tutorial_a_ph	Attack Phase	none
+897_958	375,241,110,12	0	tutorial_a_zone		rows
+897_958	413,241,72,12	180	tutorial_a_ph	Climax Phase	none
+897_958	137,217,34,16	0	tutorial_a_zone		rows
+897_958	123,217,62,16	180	tutorial_a_zone	Center Stage	none
+897_958	227,217,34,16	0	tutorial_a_zone		rows
+897_958	213,217,62,16	180	tutorial_a_zone	Center Stage	none
+897_958	315,217,34,16	0	tutorial_a_zone		rows
+897_958	301,217,62,16	180	tutorial_a_zone	Center Stage	none
+897_958	24,248,46,10	0	tutorial_a_zone		rows
+897_958	24,246,50,13	180	tutorial_a_zone	Memory	none
+897_958	430,23,54,20	0	tutorial_a_zone		rows
+897_958	430,23,54,20	180	tutorial_a_zone	Stock	none
+897_958	390,96,50,15	0	tutorial_a_zone		rows
+897_958	392,96,46,15	180	tutorial_a_zone	Level 1	none
+897_958	390,116,50,15	0	tutorial_a_zone		rows
+897_958	392,116,46,15	180	tutorial_a_zone	Level 2	none
+897_958	390,135,50,15	0	tutorial_a_zone		rows
+897_958	392,135,46,15	180	tutorial_a_zone	Level 3	none
+897_958	333,177,100,20	0	tutorial_a_zone		rows
+897_958	333,177,100,20	180	tutorial_a_zone	Climax	none
+9443_40C20	48,3,95,28	0	tutorial_a_call		#fffaf0
+9443_40C20	46,4,99,26	0	tutorial_a_call		#fffaf0
+9443_40C20	45,5,101,24	0	tutorial_a_call		#fffaf0
+9443_40C20	44,7,103,20	0	tutorial_a_call		#fffaf0
+9443_40C20	44,3,103,28	0	tutorial_b_title	Your Turn	none
+9443_40C20	309,3,111,28	0	tutorial_a_call		#fffaf0
+9443_40C20	307,4,115,26	0	tutorial_a_call		#fffaf0
+9443_40C20	306,5,117,24	0	tutorial_a_call		#fffaf0
+9443_40C20	305,7,119,20	0	tutorial_a_call		#fffaf0
+9443_40C20	305,3,119,28	0	tutorial_b_title	Opponent's Turn	none
+9443_40C20	119,58,1,9	0	tutorial_a_burst		copy:217,58
+9443_40C20	244,58,1,9	0	tutorial_a_burst		copy:217,58
+9443_40C20	119,58,126,9	0	tutorial_a_burst		rows
+9443_40C20	119,67,1,1	0	tutorial_a_burst		copy:108,67
+9443_40C20	244,67,1,1	0	tutorial_a_burst		copy:108,67
+9443_40C20	119,67,126,1	0	tutorial_a_burst		rows
+9443_40C20	119,68,1,1	0	tutorial_a_burst		copy:118,68
+9443_40C20	244,68,1,1	0	tutorial_a_burst		copy:118,68
+9443_40C20	119,68,126,1	0	tutorial_a_burst		rows
+9443_40C20	119,69,1,1	0	tutorial_a_burst		copy:119,69
+9443_40C20	244,69,1,1	0	tutorial_a_burst		copy:119,69
+9443_40C20	119,69,126,1	0	tutorial_a_burst		rows
+9443_40C20	119,70,1,1	0	tutorial_a_burst		copy:105,70
+9443_40C20	244,70,1,1	0	tutorial_a_burst		copy:105,70
+9443_40C20	119,70,126,1	0	tutorial_a_burst		rows
+9443_40C20	119,71,1,5	0	tutorial_a_burst		copy:120,71
+9443_40C20	244,71,1,5	0	tutorial_a_burst		copy:120,71
+9443_40C20	119,71,126,5	0	tutorial_a_burst		rows
+9443_40C20	119,76,1,5	0	tutorial_a_burst		copy:134,76
+9443_40C20	244,76,1,5	0	tutorial_a_burst		copy:134,76
+9443_40C20	119,76,126,5	0	tutorial_a_burst		rows
+9443_40C20	117,56,130,27	0	tutorial_b_red	Level Up!	none
+9443_40C20	82,138,79,27	0	tutorial_a_call		#fffaf0
+9443_40C20	80,139,83,25	0	tutorial_a_call		#fffaf0
+9443_40C20	79,140,85,23	0	tutorial_a_call		#fffaf0
+9443_40C20	78,142,87,19	0	tutorial_a_call		#fffaf0
+9443_40C20	78,138,87,27	0	tutorial_a_call	Attack!	none
+9443_40C20	130,173,64,19	0	tutorial_b_white		like:#ffffff,#101010,#000000
+9443_40C20	130,173,64,19	0	tutorial_b_white	Level 0	none
+9443_40C20	379,170,64,19	0	tutorial_b_white		like:#ffffff,#101010,#000000
+9443_40C20	379,170,64,19	0	tutorial_b_white	Level 0	none
+9443_40C20	382,55,1,20	0	tutorial_a_burst		copy:450,55
+9443_40C20	458,55,1,20	0	tutorial_a_burst		copy:450,55
+9443_40C20	382,55,77,20	0	tutorial_a_burst		rows
+9443_40C20	382,75,1,7	0	tutorial_a_burst		copy:426,75
+9443_40C20	458,75,1,7	0	tutorial_a_burst		copy:426,75
+9443_40C20	382,75,77,7	0	tutorial_a_burst		rows
+9443_40C20	382,82,1,12	0	tutorial_a_burst		copy:415,82
+9443_40C20	458,82,1,12	0	tutorial_a_burst		copy:415,82
+9443_40C20	382,82,77,12	0	tutorial_a_burst		rows
+9443_40C20	382,58,78,36	0	tutorial_a_burst	Play|Level 1!	none
+9443_40C20	206,91,49,8	0	tutorial_a_zone		rows
+9443_40C20	206,91,49,8	180	tutorial_b_tiny	End Phase	none
+9443_40C20	206,99,49,8	0	tutorial_a_zone		rows
+9443_40C20	206,99,49,8	180	tutorial_b_tiny	Attack Phase	none
+9443_40C20	206,107,49,8	0	tutorial_a_zone		rows
+9443_40C20	206,107,49,8	180	tutorial_b_tiny	Climax Phase	none
+9443_40C20	206,116,49,8	0	tutorial_a_zone		rows
+9443_40C20	206,116,49,8	180	tutorial_b_tiny	Main Phase	none
+9443_40C20	206,124,49,8	0	tutorial_a_zone		rows
+9443_40C20	206,124,49,8	180	tutorial_b_tiny	Clock Phase	none
+9443_40C20	206,133,49,8	0	tutorial_a_zone		rows
+9443_40C20	206,133,49,8	180	tutorial_b_tiny	Draw Phase	none
+9443_40C20	206,142,49,8	0	tutorial_a_zone		rows
+9443_40C20	206,142,49,8	180	tutorial_b_tiny	Stand Phase	none
+9443_40C20	103,93,31,13	0	tutorial_a_zone		rows
+9443_40C20	99,91,39,16	180	tutorial_b_tiny	Center|Stage	none
+9443_40C20	228,187,27,13	0	tutorial_a_zone		rows
+9443_40C20	225,187,33,12	0	tutorial_b_tiny	Memory	none
+9443_40C20	164,205,23,13	0	tutorial_a_zone		rows
+9443_40C20	160,203,30,17	0	tutorial_b_tiny	Center|Stage	none
+9443_40C20	434,215,14,17	0	tutorial_a_zone		rows
+9443_40C20	65,93,10,13	0	tutorial_a_zone		rows
+9443_40C20	65,205,9,14	0	tutorial_a_zone		rows
+9443_40C20	151,93,17,10	0	tutorial_a_zone		rows
+9443_40C20	212,25,30,12	0	tutorial_a_zone		rows
+9443_40C20	134,30,33,8	0	tutorial_a_zone		rows
+9443_6D8	26,4,140,30	0	tutorial_a_call		#fffaf0
+9443_6D8	24,5,144,28	0	tutorial_a_call		#fffaf0
+9443_6D8	23,6,146,26	0	tutorial_a_call		#fffaf0
+9443_6D8	22,8,148,22	0	tutorial_a_call		#fffaf0
+9443_6D8	22,4,148,30	0	tutorial_b_title	Damage Step	none
+9443_6D8	348,28,1,25	0	tutorial_a_burst		copy:436,28
+9443_6D8	454,28,1,25	0	tutorial_a_burst		copy:436,28
+9443_6D8	348,28,107,25	0	tutorial_a_burst		rows
+9443_6D8	348,53,1,18	0	tutorial_a_burst		copy:369,53
+9443_6D8	454,53,1,18	0	tutorial_a_burst		copy:369,53
+9443_6D8	348,53,107,18	0	tutorial_a_burst		rows
+9443_6D8	343,31,116,40	0	tutorial_a_burst	Canceled on|the 5th card!	none
+9443_6D8	300,114,75,43	0	tutorial_a_call		#fffaf0
+9443_6D8	298,115,79,41	0	tutorial_a_call		#fffaf0
+9443_6D8	297,116,81,39	0	tutorial_a_call		#fffaf0
+9443_6D8	296,118,83,35	0	tutorial_a_call		#fffaf0
+9443_6D8	296,114,83,43	0	tutorial_a_call	Direct|Attack!	none
+9443_6D8	90,126,158,37	0	tutorial_b_green		#ffffffb3
+9443_6D8	90,163,126,33	0	tutorial_b_green		#ffffffb3
+9443_6D8	96,132,150,62	0	tutorial_b_green	Soul 2|Direct Attack +1|Climax +2|Trigger +1	none
+9443_6D8	229,175,1,12	0	tutorial_a_burst		copy:266,175
+9443_6D8	302,175,1,12	0	tutorial_a_burst		copy:266,175
+9443_6D8	229,175,74,12	0	tutorial_a_burst		rows
+9443_6D8	229,187,1,13	0	tutorial_a_burst		copy:246,187
+9443_6D8	302,187,1,13	0	tutorial_a_burst		copy:246,187
+9443_6D8	229,187,74,13	0	tutorial_a_burst		rows
+9443_6D8	227,176,80,23	0	tutorial_a_burst	Soul 6!	none
+# series logos, lettered like 4234_BA670 in setup.tsv
+7607_1137C0	49,31,48,18	0	setup_momo		like:#e60028,#ffffff,#a85058,#d8a0a0
+7607_1137C0	24,31,25,18	0	setup_momo		#bfbfbfd9
+7607_1137C0	24,31,26,9	0	shop_logoblue	Magical Girl	none
+7607_1137C0	24,39,26,9	0	shop_logogold	Lyrical	none
+7607_1137C0	50,31,47,18	0	shop_logored	Nanoha	none
+7607_1137C0	47,71,56,13	0	setup_momo		#bfbfbfd9
+7607_1137C0	42,70,66,14	0	shop_logored	Lyrical Nanoha	none
+7607_1137C0	136,36,80,43	0	setup_momo		#c7c7c7dd
+7607_1137C0	138,37,76,16	0	shop_index	A Certain Magical	none
+7607_1137C0	138,53,76,25	0	shop_indexbig	Index	none
+7607_1137C0	136,90,80,44	0	setup_momo		#c7c7c7dd
+7607_1137C0	138,91,76,16	0	shop_index	A Certain Scientific	none
+7607_1137C0	138,107,76,25	0	shop_railgunbig	Railgun	none
+7607_1137C0	222,20,29,126	0	setup_momo		#bfbfbfd9
+7607_1137C0	223,20,27,128	90	shop_haruhi	The Melancholy of|Haruhi Suzumiya	none
+7607_1137C0	293,21,126,6	0	setup_momo		#4e4e4ed3
+7607_1137C0	303,48,42,3	0	setup_momo		#4e4e4ed3
+7607_1137C0	322,62,58,8	0	setup_momo		#4e4e4ed3
+7607_1137C0	430,81,29,6	0	setup_momo		#4e4e4ed3
+7607_1137C0	408,142,44,5	0	setup_momo		#4e4e4ed3
+7607_1137C0	275,102,102,50	0	setup_momo		#4e4e4ed3
+7607_1137C0	278,107,96,16	0	shop_milky	Detective Opera	none
+7607_1137C0	278,122,96,26	0	shop_milkybig	Milky Holmes	none
+7607_1137C0	24,167,109,34	0	setup_momo		#bfbfbfd9
+7607_1137C0	25,170,42,29	0	shop_kudpink	Kud	none
+7607_1137C0	66,170,66,29	0	shop_kudblue	Wafter	none
+7607_1137C0	212,190,25,4	0	setup_momo		rows
+7607_1137C0	265,164,108,39	0	setup_momo		#4e4e4ed3
+7607_1137C0	300,166,42,34	0	shop_macf	F	none
+7607_1137C0	268,165,60,9	0	shop_macmovie	The Movie	none
+7607_1137C0	266,173,104,17	0	shop_macross	Macross Frontier	none
+7607_1137C0	284,190,86,11	0	shop_macsub	~The False Songstress~	none
+7607_1137C0	379,164,108,39	0	setup_momo		#4e4e4ed3
+7607_1137C0	415,166,42,34	0	shop_macf	F	none
+7607_1137C0	383,165,60,9	0	shop_macmovie	The Movie	none
+7607_1137C0	381,173,104,17	0	shop_macross	Macross Frontier	none
+7607_1137C0	399,190,86,11	0	shop_macsubred	~The Wings of Goodbye~	none

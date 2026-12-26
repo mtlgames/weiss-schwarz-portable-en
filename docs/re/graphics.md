@@ -1,6 +1,7 @@
 # Graphics text
 
-Rows: `docs/re/graphics.tsv` (`sheet, category, keys, japanese`). Keys are those of `gim.py scan` (below); the
+Rows: `docs/re/graphics.tsv` (`sheet, category, keys, japanese`). Keys are those of `gim.py scan` (below), or `png_*` of
+`tools/gfx.py pngs` (disc pictures, save icons); the
 transcriptions come from a sheet review at reduced size, so re-read each texture before redrawing it.
 
 ## Rebuild the sheets
@@ -20,12 +21,16 @@ file index depends on that naming, so phase 4 must reproduce it exactly or re-ma
 ## What holds Japanese
 | Kind | Size | Notes |
 |---|---|---|
-| Cards | 1,147 cards, each in S, M, L (BIN names `XX_W00_000_{S,M,L}`) | name, flavor, ability text, traits printed on the image; climax side panels are sideways. Card names, flavor and abilities are also strings in the EBOOT, so **plan:** generate the English cards from the translated strings with one layout per card type |
+| Cards | 1,147 cards, each in S, M, L (BIN names `XX_W00_000_{S,M,L}`) | name, flavor, ability text, traits printed on the image; climax side panels are sideways. Card names, flavor and abilities are also strings in the EBOOT, so the English ones are generated from the translated strings, one layout per card type. Climax animations (`CLIMAX/<series>/<code>/DEMOCLIMAX.GMO`) hold the card again at double size, or its lower part. Some files have `V1`, `SP`, `SR`, `R` or `S` after the code |
 | UI textures | 518 keys | battle menu, zone labels, phase/step names repeated per theme (often mirrored copies), config and tutorial screenshots, data-install and filter labels, trial-deck lists, name plates, request banners, calendar banners |
 | Background signs | 18 keys | some in faint artist notes, never visible |
 | Disc art | ICON0, PIC0, PIC1, `INSDIR/ICON0.PNG` (both editions) | logo is Latin with small kana subtitle ブーストヴァイス / ブーストシュヴァルツ; install icon says インストールデータ |
 | Save icons | 22 PNGs in two packs (`149c89eb`, `9d22277c`) | same logo |
 | Climax movies | 15 PSMF in VOICE (480x272, 6-20 s) | most end on a card image with its Japanese text |
+
+All of it is drawn in English or listed with a reason in `gfx/kept.tsv`, except the movies (D22 in `docs/decisions.md`):
+UI, signs, disc pictures and save icons from the tables in `gfx/` (`tools/gfx.py`), the cards from their strings
+(`tools/cards.py`: large and medium pictures and the climax animations; 32x32 stays, nothing on it is readable).
 
 Possible placeholders (check in-game before redrawing): the kana grids `3644_1782F8`, `664_1B4BFC`, `671_15EAAC`,
 the card back `5956_8800` with a 仮データ overprint.

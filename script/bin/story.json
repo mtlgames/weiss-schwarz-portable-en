@@ -2,61 +2,61 @@
  {
   "id": "b:d82bce1b.8.3",
   "jp": "{i:ea50}{i:ea51}{i:ea52}{i:ea53}：移動{i:ea56}パラメータ表示切替{i:ea54}決定",
-  "en": "",
+  "en": "{i:ea50}{i:ea51}{i:ea52}{i:ea53}: Move  {i:ea56}Switch Parameter View  {i:ea54}Confirm",
   "box": "messdatainfo"
  },
  {
   "id": "b:d82bce1b.8.4",
   "jp": "ここに移動します。よろしいですか？（時間は経過しません）",
-  "en": "",
+  "en": "Go here? (No time will pass.)",
   "box": "messdatainfo"
  },
  {
   "id": "b:d82bce1b.8.5",
   "jp": "ここに移動します。よろしいですか？",
-  "en": "",
+  "en": "Go here?",
   "box": "messdatainfo"
  },
  {
   "id": "b:d82bce1b.8.6",
   "jp": "はい　移動します",
-  "en": "",
+  "en": "Yes, go",
   "box": "messdatainfo"
  },
  {
   "id": "b:d82bce1b.8.7",
   "jp": "いいえ　移動しません",
-  "en": "",
+  "en": "No, don't go",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.5",
   "jp": "{i:ea56}詳細{i:ea57}表示切替{i:ea54}決定{i:ea55}戻る",
-  "en": "",
+  "en": "{i:ea56}Details  {i:ea57}Switch View  {i:ea54}Confirm  {i:ea55}Back",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.6",
   "jp": "{i:ea56}詳細{i:ea57}表示切替{i:ea54}決定{i:ea55}戻る{i:ea5c}{i:ea5d}検索",
-  "en": "",
+  "en": "{i:ea56}Details  {i:ea57}Switch View  {i:ea54}Confirm  {i:ea55}Back  {i:ea5c}{i:ea5d}Search",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.8",
   "jp": "魔法少女リリカルなのは{br}　　　　　　　　シリーズ",
-  "en": "",
+  "en": "Magical Girl Lyrical Nanoha{br}Series",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.10",
   "jp": "とある魔術の禁書目録{br}とある科学の超電磁砲",
-  "en": "",
+  "en": "A Certain Magical Index{br}A Certain Scientific Railgun",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.11",
   "jp": "AngelBeats!{br}クドわふたー",
-  "en": "",
+  "en": "Angel Beats!{br}Kud Wafter",
   "box": "messdatainfo"
  },
  {
@@ -68,193 +68,193 @@
  {
   "id": "b:5545edf6.371.13",
   "jp": "THE iDOLM@STER{br}　　　　　　シリーズ",
-  "en": "",
+  "en": "THE IDOLM@STER{br}Series",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.14",
   "jp": "探偵オペラ{br}　　ミルキィホームズ",
-  "en": "",
+  "en": "Detective Opera{br}Milky Holmes",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.15",
   "jp": "劇場版マクロスＦ{br}　虚空歌姫　恋離飛翼",
-  "en": "",
+  "en": "Macross Frontier the Movie{br}Songstress/Wings of Goodbye",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.16",
   "jp": "黄色",
-  "en": "",
+  "en": "Yellow",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.17",
   "jp": "緑色",
-  "en": "",
+  "en": "Green",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.18",
   "jp": "赤色",
-  "en": "",
+  "en": "Red",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.19",
   "jp": "青色",
-  "en": "",
+  "en": "Blue",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.20",
   "jp": "コモン/コモンＣＸ",
-  "en": "",
+  "en": "Common/Climax Common",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.21",
   "jp": "アンコモン",
-  "en": "",
+  "en": "Uncommon",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.22",
   "jp": "レア/レアＣＸ",
-  "en": "",
+  "en": "Rare/Climax Rare",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.23",
   "jp": "Ｓレア",
-  "en": "",
+  "en": "Super Rare",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.24",
   "jp": "開封済み",
-  "en": "",
+  "en": "Opened",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.25",
   "jp": "体",
-  "en": "",
+  "en": "Stamina",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.26",
   "jp": "学",
-  "en": "",
+  "en": "Academics",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.27",
   "jp": "幸",
-  "en": "",
+  "en": "Luck",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.28",
   "jp": "魅",
-  "en": "",
+  "en": "Charm",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.29",
   "jp": "信頼Lv",
-  "en": "",
+  "en": "Trust Level",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.30",
   "jp": "攻略数",
-  "en": "",
+  "en": "Routes Cleared",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.32",
   "jp": "CVPを利用して{br}カードを受け取ることができます",
-  "en": "",
+  "en": "You can receive cards{br}by using CVP",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.33",
   "jp": "カードを聖櫃にささげて{br}CVPを得ることができます",
-  "en": "",
+  "en": "You can earn CVP{br}by offering cards to the Ark",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.34",
   "jp": "まだ寄進することができないようです{br}時間を空けてお越しください",
-  "en": "",
+  "en": "It seems you can't donate yet{br}Please come back after some time",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.35",
   "jp": "このカードを拝領しますか？",
-  "en": "",
+  "en": "Receive this card?",
   "box": "messdatainfo"
  },
  {
   "id": "b:5545edf6.371.38",
   "jp": "このカードを寄進しますか？",
-  "en": "",
+  "en": "Donate this card?",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.16",
   "jp": "{i:ea52}{i:ea53}購入数変更{i:ea54}決定{i:ea55}戻る",
-  "en": "",
+  "en": "{i:ea52}{i:ea53}Change Quantity  {i:ea54}Confirm  {i:ea55}Back",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.17",
   "jp": "選択したパックを購入しますか？",
-  "en": "",
+  "en": "Buy the selected packs?",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.21",
   "jp": "{i:ea58}{i:ea59}パック切替{i:ea56}詳細{i:ea55}終了",
-  "en": "",
+  "en": "{i:ea58}{i:ea59}Switch Pack  {i:ea56}Details  {i:ea55}Finish",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.22",
   "jp": "{i:ea58}{i:ea59}タブ切替{i:ea54}決定{i:ea55}戻る",
-  "en": "",
+  "en": "{i:ea58}{i:ea59}Switch Tab  {i:ea54}Confirm  {i:ea55}Back",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.23",
   "jp": "選択したアイテムを購入しますか？",
-  "en": "",
+  "en": "Buy the selected items?",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.24",
   "jp": "前半",
-  "en": "",
+  "en": "Early",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.25",
   "jp": "後半",
-  "en": "",
+  "en": "Late",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.28",
   "jp": "とある魔術の禁書目録/とある科学の超電磁砲",
-  "en": "",
+  "en": "Magical Index / Scientific Railgun",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.29",
   "jp": "Angel Beats!/クドわふたー",
-  "en": "",
+  "en": "Angel Beats!/Kud Wafter",
   "box": "messdatainfo"
  },
  {
@@ -267,103 +267,103 @@
  {
   "id": "b:a8e7fcc8.221.32",
   "jp": "探偵オペラ ミルキィホームズ",
-  "en": "",
+  "en": "Detective Opera Milky Holmes",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.33",
   "jp": "劇場版マクロスF",
-  "en": "",
+  "en": "Macross Frontier the Movie",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.35",
   "jp": "枚数重視",
-  "en": "",
+  "en": "Quantity First",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.36",
   "jp": "内容重視",
-  "en": "",
+  "en": "Quality First",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.39",
   "jp": "設定中",
-  "en": "",
+  "en": "Set",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.40",
   "jp": "未設定",
-  "en": "",
+  "en": "Not Set",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.41",
   "jp": "この条件でカードを出品しますか？",
-  "en": "",
+  "en": "Put up the card on these terms?",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.42",
   "jp": "はい　出品します",
-  "en": "",
+  "en": "Yes, put it up",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.44",
   "jp": "出品を取りやめます",
-  "en": "",
+  "en": "Don't put it up",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.45",
   "jp": "{i:ea50}{i:ea51}上下切替{i:ea56}詳細{i:ea58}{i:ea59}入札切替{i:ea54}{i:ea5b}{i:ea5a}決定{i:ea55}戻る",
-  "en": "",
+  "en": "{i:ea50}{i:ea51}Up/Down  {i:ea56}Details  {i:ea58}{i:ea59}Switch Bid  {i:ea54}{i:ea5b}{i:ea5a}Confirm  {i:ea55}Back",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.46",
   "jp": "この入札とのトレードを確定しますか？",
-  "en": "",
+  "en": "Finalize the trade with this bid?",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.47",
   "jp": "はい　この相手とトレードします",
-  "en": "",
+  "en": "Yes, trade with this person",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.48",
   "jp": "いいえ　トレードしません",
-  "en": "",
+  "en": "No, don't trade",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.49",
   "jp": "出品を取り消します",
-  "en": "",
+  "en": "Cancel the listing",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.50",
   "jp": "ここには入札されていません",
-  "en": "",
+  "en": "There is no bid here",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.51",
   "jp": "トレードを取り消します",
-  "en": "",
+  "en": "Cancel the trade",
   "box": "messdatainfo"
  },
  {
   "id": "b:a8e7fcc8.221.52",
   "jp": "入札を待ちます",
-  "en": "",
+  "en": "Wait for bids",
   "box": "messdatainfo"
  }
 ]

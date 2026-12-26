@@ -2,1087 +2,1087 @@
  {
   "id": "b:2381fee1.25.3",
   "jp": "大会が行われています{br}どちらに参加しますか？",
-  "en": "",
+  "en": "Tournaments are being held.{br}Which one will you enter?",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.4",
   "jp": "学内練習試合",
-  "en": "",
+  "en": "Academy Practice Meet",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.5",
   "jp": "学内ミニトーナメント",
-  "en": "",
+  "en": "Academy Mini Tournament",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.7",
   "jp": "オープン",
-  "en": "",
+  "en": "Open",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.8",
   "jp": "ネオスタンダード",
-  "en": "",
+  "en": "Neo-Standard",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.9",
   "jp": "参加をやめる",
-  "en": "",
+  "en": "Don't Enter",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.10",
   "jp": "初心者",
-  "en": "",
+  "en": "Beginner",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.11",
   "jp": "中級者",
-  "en": "",
+  "en": "Intermediate",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.12",
   "jp": "上級者",
-  "en": "",
+  "en": "Advanced",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.13",
   "jp": "参加をやめますか？",
-  "en": "",
+  "en": "Leave without entering?",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.14",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.15",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.16",
   "jp": "大会に参加します{br}よろしいですか？",
-  "en": "",
+  "en": "You will enter a tournament.{br}Is that OK?",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.17",
   "jp": "{i:ea54}決定{i:ea55}戻る",
-  "en": "",
+  "en": "{i:ea54}Confirm  {i:ea55}Back",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.18",
   "jp": "この大会に参加します{br}よろしいですか？",
-  "en": "",
+  "en": "You will enter this tournament.{br}Is that OK?",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.19",
   "jp": "棄権する",
-  "en": "",
+  "en": "Withdraw",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.20",
   "jp": "棄権しますか？",
-  "en": "",
+  "en": "Withdraw?",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.21",
   "jp": "この大会の決勝に参加します{br}よろしいですか？",
-  "en": "",
+  "en": "You will play in the final of this tournament. Is that OK?",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.22",
   "jp": "Wサイド限定",
-  "en": "",
+  "en": "Weiss Side Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.23",
   "jp": "Sサイド限定",
-  "en": "",
+  "en": "Schwarz Side Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.24",
   "jp": "タイトル限定：なのは",
-  "en": "",
+  "en": "Nanoha Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.25",
   "jp": "タイトル限定：ハルヒ",
-  "en": "",
+  "en": "Haruhi Suzumiya Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.26",
   "jp": "タイトル限定：禁書＆電磁",
-  "en": "",
+  "en": "Index & Railgun Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.27",
   "jp": "タイトル限定：AB&クド",
-  "en": "",
+  "en": "AB & Kud Wafter Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.28",
   "jp": "タイトル限定：iM@S",
-  "en": "",
+  "en": "THE IDOLM@STER Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.29",
   "jp": "タイトル限定：Fate",
-  "en": "",
+  "en": "Fate Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.30",
   "jp": "タイトル限定：ミルキィ",
-  "en": "",
+  "en": "Milky Holmes Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.31",
   "jp": "タイトル限定：マクロスＦ",
-  "en": "",
+  "en": "Macross Frontier Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.32",
   "jp": "タイトル限定：バンナム",
-  "en": "",
+  "en": "Bandai Namco Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.33",
   "jp": "佐藤",
-  "en": "",
+  "en": "Sato",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.34",
   "jp": "鈴木",
-  "en": "",
+  "en": "Suzuki",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.35",
   "jp": "高橋",
-  "en": "",
+  "en": "Takahashi",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.36",
   "jp": "田中",
-  "en": "",
+  "en": "Tanaka",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.37",
   "jp": "渡辺",
-  "en": "",
+  "en": "Watanabe",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.38",
   "jp": "伊藤",
-  "en": "",
+  "en": "Ito",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.39",
   "jp": "山本",
-  "en": "",
+  "en": "Yamamoto",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.40",
   "jp": "中村",
-  "en": "",
+  "en": "Nakamura",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.41",
   "jp": "小林",
-  "en": "",
+  "en": "Kobayashi",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.42",
   "jp": "斎藤",
-  "en": "",
+  "en": "Saito",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.43",
   "jp": "エースキラー",
-  "en": "",
+  "en": "Ace Killer",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.44",
   "jp": "マジシャン",
-  "en": "",
+  "en": "Magician",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.45",
   "jp": "光速の",
-  "en": "",
+  "en": "Lightspeed",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.46",
   "jp": "漆黒の",
-  "en": "",
+  "en": "Jet-Black",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.47",
   "jp": "敵か味方か",
-  "en": "",
+  "en": "Friend or Foe",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.48",
   "jp": "謎の",
-  "en": "",
+  "en": "Mysterious",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.49",
   "jp": "彷徨える",
-  "en": "",
+  "en": "Wandering",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.50",
   "jp": "堕天使",
-  "en": "",
+  "en": "Fallen Angel",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.51",
   "jp": "神に愛されし",
-  "en": "",
+  "en": "God's Beloved",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.52",
   "jp": "暗黒の破壊神",
-  "en": "",
+  "en": "God of Ruin",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.53",
   "jp": "近衛",
-  "en": "",
+  "en": "Konoe",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.54",
   "jp": "九条",
-  "en": "",
+  "en": "Kujo",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.55",
   "jp": "三条",
-  "en": "",
+  "en": "Sanjo",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.56",
   "jp": "一条",
-  "en": "",
+  "en": "Ichijo",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.57",
   "jp": "鷹司",
-  "en": "",
+  "en": "Takatsukasa",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.58",
   "jp": "久我",
-  "en": "",
+  "en": "Koga",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.59",
   "jp": "西園寺",
-  "en": "",
+  "en": "Saionji",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.60",
   "jp": "徳大寺",
-  "en": "",
+  "en": "Tokudaiji",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.61",
   "jp": "花山院",
-  "en": "",
+  "en": "Kazanin",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.62",
   "jp": "大御門",
-  "en": "",
+  "en": "Omikado",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.64",
   "jp": "萌",
-  "en": "",
+  "en": "Moe",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.65",
   "jp": "優花",
-  "en": "",
+  "en": "Yuka",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.66",
   "jp": "健太",
-  "en": "",
+  "en": "Kenta",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.67",
   "jp": "康平",
-  "en": "",
+  "en": "Kohei",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.68",
   "jp": "拓海",
-  "en": "",
+  "en": "Takumi",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.69",
   "jp": "達也",
-  "en": "",
+  "en": "Tatsuya",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.70",
   "jp": "直人",
-  "en": "",
+  "en": "Naoto",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.71",
   "jp": "翼",
-  "en": "",
+  "en": "Tsubasa",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.72",
   "jp": "翔太",
-  "en": "",
+  "en": "Shota",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.73",
   "jp": "十六夜",
-  "en": "",
+  "en": "Izayoi",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.74",
   "jp": "檻姫",
-  "en": "",
+  "en": "Orihime",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.75",
   "jp": "輪廻",
-  "en": "",
+  "en": "Rinne",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.76",
   "jp": "神威",
-  "en": "",
+  "en": "Kamui",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.77",
   "jp": "疾風",
-  "en": "",
+  "en": "Hayate",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.78",
   "jp": "白銀",
-  "en": "",
+  "en": "Hakugin",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.79",
   "jp": "樹仁亜",
-  "en": "",
+  "en": "Junia",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.80",
   "jp": "刹羅",
-  "en": "",
+  "en": "Setsura",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.81",
   "jp": "飛影",
-  "en": "",
+  "en": "Hiei",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.82",
   "jp": "夜舞刀",
-  "en": "",
+  "en": "Yamato",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.83",
   "jp": "薫子",
-  "en": "",
+  "en": "Kaoruko",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.84",
   "jp": "桜子",
-  "en": "",
+  "en": "Yoko",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.85",
   "jp": "理子",
-  "en": "",
+  "en": "Riko",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.86",
   "jp": "一秀",
-  "en": "",
+  "en": "Isshu",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.87",
   "jp": "恵悟",
-  "en": "",
+  "en": "Keigo",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.88",
   "jp": "司誠",
-  "en": "",
+  "en": "Shisei",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.89",
   "jp": "将明",
-  "en": "",
+  "en": "Masaaki",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.90",
   "jp": "掌悟",
-  "en": "",
+  "en": "Shogo",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.91",
   "jp": "聡太朗",
-  "en": "",
+  "en": "Sotaro",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.92",
   "jp": "帯刀",
-  "en": "",
+  "en": "Taito",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.95",
   "jp": "「スタンダード」「サイド限定」「ネオスタンダード」「タイトル限定」{br}いずれかの構築条件を満たすデッキを使用できます。",
-  "en": "",
+  "en": "Decks may follow any of these construction rules:{br}Standard, Side-Limited, Neo-Standard or Title-Limited.",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.96",
   "jp": "「ネオスタンダード」の構築条件を満たすデッキを使用できます。{br}タイトルの指定はありません。",
-  "en": "",
+  "en": "You can use a deck that meets the Neo-Standard deck building rules.{br}No title is specified.",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.97",
   "jp": "指定された「ヴァイスサイド」「シュヴァルツサイド」いずれかの{br}「サイド限定」の構築条件を満たすデッキを使用できます。",
-  "en": "",
+  "en": "Use a deck that meets the Side-Limited construction rules{br}for the specified side, Weiss or Schwarz.",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.98",
   "jp": "指定されたタイトルの{br}「タイトル限定」の構築条件を満たすデッキを使用できます。",
-  "en": "",
+  "en": "Use a deck that meets the Title-Limited construction rules{br}for the specified title.",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.99",
   "jp": "賞金",
-  "en": "",
+  "en": "Prize",
   "box": "messdatainfo"
  },
  {
   "id": "b:2381fee1.25.100",
   "jp": "を獲得した！",
-  "en": "",
+  "en": " earned!",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.3",
   "jp": "…他",
-  "en": "",
+  "en": "...etc.",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.4",
   "jp": "タイトル",
-  "en": "",
+  "en": "Title",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.5",
   "jp": "カラー",
-  "en": "",
+  "en": "Color",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.6",
   "jp": "種類",
-  "en": "",
+  "en": "Type",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.7",
   "jp": "コスト",
-  "en": "",
+  "en": "Cost",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.8",
   "jp": "ソウル",
-  "en": "",
+  "en": "Soul",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.9",
   "jp": "能力",
-  "en": "",
+  "en": "Ability",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.10",
   "jp": "レア度",
-  "en": "",
+  "en": "Rarity",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.11",
   "jp": "トリガー",
-  "en": "",
+  "en": "Trigger",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.12",
   "jp": "カウンター",
-  "en": "",
+  "en": "Counter",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.13",
   "jp": "レベル",
-  "en": "",
+  "en": "Level",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.14",
   "jp": "特徴",
-  "en": "",
+  "en": "Trait",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.15",
   "jp": "{i:ea58}{i:ea59}カテゴリ切替{i:ea56}カテゴリクリア{i:ea57}検索クリア{i:ea5c}{i:ea5d}検索開始",
-  "en": "",
+  "en": "{i:ea58}{i:ea59}Switch Category  {i:ea56}Clear Category  {i:ea57}Clear Search  {i:ea5c}{i:ea5d}Start Search",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.16",
   "jp": "{i:ea56}詳細{i:ea57}表示切替{i:ea55}戻る{i:ea5c}{i:ea5d}検索",
-  "en": "",
+  "en": "{i:ea56}Details  {i:ea57}Switch View  {i:ea55}Back  {i:ea5c}{i:ea5d}Search",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.17",
   "jp": "魔法少女リリカルなのは（ＮＡ、ＮＳ）の{br}カード収集率が１００％になりました！{br}【ボイスセット：高町なのは　獲得】",
-  "en": "",
+  "en": "Magical Girl Lyrical Nanoha (NA, NS):{br}Card collection rate has reached 100%!{br}[Voice Set acquired: Nanoha Takamachi]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.18",
   "jp": "魔法少女リリカルなのは（ＮＡ）の{br}カード収集率が１００％になりました！{br}【ボイスセット：フェイト　獲得】",
-  "en": "",
+  "en": "Magical Girl Lyrical Nanoha (NA):{br}Card collection rate has reached 100%!{br}[Voice Set acquired: Fate]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.19",
   "jp": "魔法少女リリカルなのは（ＮＳ）の{br}カード収集率が１００％になりました！{br}【ボイスセット：八神はやて　獲得】",
-  "en": "",
+  "en": "Magical Girl Lyrical Nanoha (NS):{br}Card collection rate has reached 100%!{br}[Voice Set acquired: Hayate Yagami]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.20",
   "jp": "魔法少女リリカルなのは（Ｎ１）の{br}カード収集率が１００％になりました！{br}【ボイスセット：クロノ　獲得】",
-  "en": "",
+  "en": "Magical Girl Lyrical Nanoha (N1):{br}Card collection rate has reached 100%!{br}[Voice Set acquired: Chrono]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.21",
   "jp": "魔法少女リリカルなのは（ＮＳ）の{br}カード収集率が９０％を超えました！{br}【ボイスセット：キャロ　獲得】",
-  "en": "",
+  "en": "Magical Girl Lyrical Nanoha (NS):{br}Card collection rate has passed 90%!{br}[Voice Set acquired: Caro]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.22",
   "jp": "魔法少女リリカルなのは（ＮＡ）の{br}カード収集率が９０％を超えました！{br}【ボイスセット：シグナム　獲得】",
-  "en": "",
+  "en": "Magical Girl Lyrical Nanoha (NA):{br}Card collection rate has passed 90%!{br}[Voice Set acquired: Signum]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.23",
   "jp": "魔法少女リリカルなのは（ＮＳ）の{br}カード収集率が８０％を超えました！{br}【ボイスセット：シャマル　獲得】",
-  "en": "",
+  "en": "Magical Girl Lyrical Nanoha (NS):{br}Card collection rate has passed 80%!{br}[Voice Set acquired: Shamal]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.24",
   "jp": "魔法少女リリカルなのは（ＮＡ）の{br}カード収集率が８０％を超えました！{br}【ボイスセット：ヴィータ　獲得】",
-  "en": "",
+  "en": "Magical Girl Lyrical Nanoha (NA):{br}Card collection rate has passed 80%!{br}[Voice Set acquired: Vita]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.25",
   "jp": "涼宮ハルヒの憂鬱（ＳＹ）の{br}カード収集率が１００％になりました！{br}【ボイスセット：涼宮ハルヒ　獲得】",
-  "en": "",
+  "en": "The Melancholy of Haruhi Suzumiya (SY):{br}Card collection rate has reached 100%!{br}[Voice Set acquired: Haruhi Suzumiya]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.26",
   "jp": "涼宮ハルヒの憂鬱（ＳＹ）の{br}カード収集率が９０％を超えました！{br}【ボイスセット：長門有希　獲得】",
-  "en": "",
+  "en": "The Melancholy of Haruhi Suzumiya (SY):{br}Card collection rate has passed 90%!{br}[Voice Set acquired: Yuki Nagato]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.27",
   "jp": "涼宮ハルヒの憂鬱（ＳＹ）の{br}カード収集率が８０％を超えました！{br}【ボイスセット：朝比奈みくる　獲得】",
-  "en": "",
+  "en": "The Melancholy of Haruhi Suzumiya (SY):{br}Card collection rate has passed 80%!{br}[Voice Set acquired: Mikuru Asahina]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.28",
   "jp": "涼宮ハルヒの憂鬱（ＳＹ）の{br}カード収集率が７０％を超えました！{br}【ボイスセット：キョン　獲得】",
-  "en": "",
+  "en": "The Melancholy of Haruhi Suzumiya (SY):{br}Card collection rate has passed 70%!{br}[Voice Set acquired: Kyon]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.29",
   "jp": "涼宮ハルヒの憂鬱（ＳＹ）の{br}カード収集率が６０％を超えました！{br}【ボイスセット：古泉一樹　獲得】",
-  "en": "",
+  "en": "The Melancholy of Haruhi Suzumiya (SY):{br}Card collection rate has passed 60%!{br}[Voice Set acquired: Itsuki Koizumi]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.30",
   "jp": "とある魔術の禁書目録（ＩＤ）の{br}カード収集率が１００％になりました！{br}【ボイスセット：インデックス　獲得】",
-  "en": "",
+  "en": "A Certain Magical Index (ID):{br}Card collection rate has reached 100%!{br}[Voice Set acquired: Index]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.31",
   "jp": "とある魔術の禁書目録（ＩＤ）の{br}カード収集率が９０％を超えました！{br}【ボイスセット：上条当麻　獲得】",
-  "en": "",
+  "en": "A Certain Magical Index (ID):{br}Card collection rate has passed 90%!{br}[Voice Set acquired: Toma Kamijo]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.32",
   "jp": "とある魔術の禁書目録（ＩＤ）の{br}カード収集率が８０％を超えました！{br}【ボイスセット：一方通行　獲得】",
-  "en": "",
+  "en": "A Certain Magical Index (ID):{br}Card collection rate has passed 80%!{br}[Voice Set acquired: Accelerator]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.33",
   "jp": "とある科学の超電磁砲（ＲＧ）の{br}カード収集率が１００％になりました！{br}【ボイスセット：御坂美琴　獲得】",
-  "en": "",
+  "en": "A Certain Scientific Railgun (RG):{br}Card collection rate has reached 100%!{br}[Voice Set acquired: Mikoto Misaka]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.34",
   "jp": "とある科学の超電磁砲（ＲＧ）の{br}カード収集率が９０％を超えました！{br}【ボイスセット：白井黒子　獲得】",
-  "en": "",
+  "en": "A Certain Scientific Railgun (RG):{br}Card collection rate has passed 90%!{br}[Voice Set acquired: Kuroko Shirai]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.35",
   "jp": "とある科学の超電磁砲（ＲＧ）の{br}カード収集率が８０％を超えました！{br}【ボイスセット：初春飾利　獲得】",
-  "en": "",
+  "en": "A Certain Scientific Railgun (RG):{br}Card collection rate has passed 80%!{br}[Voice Set acquired: Kazari Uiharu]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.36",
   "jp": "とある科学の超電磁砲（ＲＧ）の{br}カード収集率が７０％を超えました！{br}【ボイスセット：佐天涙子　獲得】",
-  "en": "",
+  "en": "A Certain Scientific Railgun (RG):{br}Card collection rate has passed 70%!{br}[Voice Set acquired: Ruiko Saten]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.37",
   "jp": "Ａｎｇｅｌ　Ｂｅａｔｓ！（ＡＢ）の{br}カード収集率が１００％になりました！{br}【ボイスセット：仲村ゆり　獲得】",
-  "en": "",
+  "en": "Angel Beats! (AB):{br}Card collection rate has reached 100%!{br}[Voice Set acquired: Yuri Nakamura]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.38",
   "jp": "Ａｎｇｅｌ　Ｂｅａｔｓ！（ＡＢ）の{br}カード収集率が９０％を超えました！{br}【ボイスセット：立華かなで　獲得】",
-  "en": "",
+  "en": "Angel Beats! (AB):{br}Card collection rate has passed 90%!{br}[Voice Set acquired: Kanade Tachibana]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.39",
   "jp": "Ａｎｇｅｌ　Ｂｅａｔｓ！（ＡＢ）の{br}カード収集率が８０％を超えました！{br}【ボイスセット：音無結弦　獲得】",
-  "en": "",
+  "en": "Angel Beats! (AB):{br}Card collection rate has passed 80%!{br}[Voice Set acquired: Yuzuru Otonashi]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.40",
   "jp": "Ａｎｇｅｌ　Ｂｅａｔｓ！（ＡＢ）の{br}カード収集率が７０％を超えました！{br}【ボイスセット：ユイ　獲得】",
-  "en": "",
+  "en": "Angel Beats! (AB):{br}Card collection rate has passed 70%!{br}[Voice Set acquired: Yui]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.41",
   "jp": "クドわふたー（ＫＷ）の{br}カード収集率が１００％になりました！{br}【ボイスセット：能美クドリャフカ　獲得】",
-  "en": "",
+  "en": "Kud Wafter (KW):{br}Card collection rate has reached 100%!{br}[Voice Set acquired: Kudryavka Noumi]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.42",
   "jp": "クドわふたー（ＫＷ）の{br}カード収集率が９０％を超えました！{br}【ボイスセット：氷室憂希　獲得】",
-  "en": "",
+  "en": "Kud Wafter (KW):{br}Card collection rate has passed 90%!{br}[Voice Set acquired: Yuuki Himuro]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.43",
   "jp": "クドわふたー（ＫＷ）の{br}カード収集率が８０％を超えました！{br}【ボイスセット：有月椎菜　獲得】",
-  "en": "",
+  "en": "Kud Wafter (KW):{br}Card collection rate has passed 80%!{br}[Voice Set acquired: Shiina Arizuki]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.44",
   "jp": "ＴＨＥ　ｉＤＯＬＭ＠ＳＴＥＲ（ＩＭ）の{br}カード収集率が１００％になりました！{br}【ボイスセット：天海春香　獲得】",
-  "en": "",
+  "en": "THE IDOLM@STER (IM):{br}Card collection rate has reached 100%!{br}[Voice Set acquired: Haruka Amami]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.45",
   "jp": "ＴＨＥ　ｉＤＯＬＭ＠ＳＴＥＲ（ＩＭ）の{br}青のカード収集率が１００％になりました！{br}【ボイスセット：如月千早　獲得】",
-  "en": "",
+  "en": "THE IDOLM@STER (IM):{br}Blue card collection rate has reached 100%!{br}[Voice Set acquired: Chihaya Kisaragi]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.46",
   "jp": "ＴＨＥ　ｉＤＯＬＭ＠ＳＴＥＲ（ＩＭ）の{br}黄のカード収集率が１００％になりました！{br}【ボイスセット：双海亜美・真美　獲得】",
-  "en": "",
+  "en": "THE IDOLM@STER (IM):{br}Yellow card collection rate has reached 100%!{br}[Voice Set acquired: Ami & Mami Futami]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.47",
   "jp": "ＴＨＥ　ｉＤＯＬＭ＠ＳＴＥＲ（ＩＭ）の{br}緑のカード収集率が９０％を超えました！{br}【ボイスセット：星井美希　獲得】",
-  "en": "",
+  "en": "THE IDOLM@STER (IM):{br}Green card collection rate has passed 90%!{br}[Voice Set acquired: Miki Hoshii]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.48",
   "jp": "ＴＨＥ　ｉＤＯＬＭ＠ＳＴＥＲ（ＩＭ）の{br}赤のカード収集率が１００％になりました！{br}【ボイスセット：高槻やよい　獲得】",
-  "en": "",
+  "en": "THE IDOLM@STER (IM):{br}Red card collection rate has reached 100%!{br}[Voice Set acquired: Yayoi Takatsuki]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.49",
   "jp": "ＴＨＥ　ｉＤＯＬＭ＠ＳＴＥＲ（ＩＭ）の{br}黄のカード収集率が９０％を超えました！{br}【ボイスセット：萩原雪歩　獲得】",
-  "en": "",
+  "en": "THE IDOLM@STER (IM):{br}Yellow card collection rate has passed 90%!{br}[Voice Set acquired: Yukiho Hagiwara]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.50",
   "jp": "ＴＨＥ　ｉＤＯＬＭ＠ＳＴＥＲ（ＩＭ）の{br}青のカード収集率が８０％を超えました！{br}【ボイスセット：秋月律子　獲得】",
-  "en": "",
+  "en": "THE IDOLM@STER (IM):{br}Blue card collection rate has passed 80%!{br}[Voice Set acquired: Ritsuko Akizuki]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.51",
   "jp": "ＴＨＥ　ｉＤＯＬＭ＠ＳＴＥＲ（ＩＭ）の{br}緑のカード収集率が１００％になりました！{br}【ボイスセット：我那覇響　獲得】",
-  "en": "",
+  "en": "THE IDOLM@STER (IM):{br}Green card collection rate has reached 100%!{br}[Voice Set acquired: Hibiki Ganaha]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.52",
   "jp": "ＴＨＥ　ｉＤＯＬＭ＠ＳＴＥＲ（ＩＭ）の{br}赤のカード収集率が９０％を超えました！{br}【ボイスセット：菊地真　獲得】",
-  "en": "",
+  "en": "THE IDOLM@STER (IM):{br}Red card collection rate has passed 90%!{br}[Voice Set acquired: Makoto Kikuchi]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.53",
   "jp": "ＴＨＥ　ｉＤＯＬＭ＠ＳＴＥＲ（ＩＭ）の{br}黄のカード収集率が８０％を超えました！{br}【ボイスセット：水瀬伊織　獲得】",
-  "en": "",
+  "en": "THE IDOLM@STER (IM):{br}Yellow card collection rate has passed 80%!{br}[Voice Set acquired: Iori Minase]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.54",
   "jp": "ＴＨＥ　ｉＤＯＬＭ＠ＳＴＥＲ（ＩＭ）の{br}緑のカード収集率が８０％を超えました！{br}【ボイスセット：四条貴音　獲得】",
-  "en": "",
+  "en": "THE IDOLM@STER (IM):{br}Green card collection rate has passed 80%!{br}[Voice Set acquired: Takane Shijou]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.55",
   "jp": "ＴＨＥ　ｉＤＯＬＭ＠ＳＴＥＲ（ＩＭ）の{br}青のカード収集率が９０％を超えました！{br}【ボイスセット：三浦あずさ　獲得】",
-  "en": "",
+  "en": "THE IDOLM@STER (IM):{br}Blue card collection rate has passed 90%!{br}[Voice Set acquired: Azusa Miura]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.56",
   "jp": "ＴＨＥ　ｉＤＯＬＭ＠ＳＴＥＲ（ＩＭ）の{br}青のカード収集率が７０％を超えました！{br}【ボイスセット：水谷絵理　獲得】",
-  "en": "",
+  "en": "THE IDOLM@STER (IM):{br}Blue card collection rate has passed 70%!{br}[Voice Set acquired: Eri Mizutani]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.57",
   "jp": "ＴＨＥ　ｉＤＯＬＭ＠ＳＴＥＲ（ＩＭ）の{br}赤のカード収集率が８０％を超えました！{br}【ボイスセット：日高愛　獲得】",
-  "en": "",
+  "en": "THE IDOLM@STER (IM):{br}Red card collection rate has passed 80%!{br}[Voice Set acquired: Ai Hidaka]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.58",
   "jp": "ＴＨＥ　ｉＤＯＬＭ＠ＳＴＥＲ（ＩＭ）の{br}緑のカード収集率が７０％を超えました！{br}【ボイスセット：秋月涼　獲得】",
-  "en": "",
+  "en": "THE IDOLM@STER (IM):{br}Green card collection rate has passed 70%!{br}[Voice Set acquired: Ryo Akizuki]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.59",
   "jp": "Ｆａｔｅ（ＦＳ、ＦＨ）の{br}カード収集率が１００％になりました！{br}【ボイスセット：セイバー　獲得】",
-  "en": "",
+  "en": "Fate (FS, FH):{br}Card collection rate has reached 100%!{br}[Voice Set acquired: Saber]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.60",
   "jp": "Ｆａｔｅ（ＦＳ）の{br}カード収集率が１００％になりました！{br}【ボイスセット：遠坂凜　獲得】",
-  "en": "",
+  "en": "Fate (FS):{br}Card collection rate has reached 100%!{br}[Voice Set acquired: Rin Tohsaka]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.61",
   "jp": "Ｆａｔｅ（ＦＳ）の{br}カード収集率が９０％を超えました！{br}【ボイスセット：衛宮士郎　獲得】",
-  "en": "",
+  "en": "Fate (FS):{br}Card collection rate has passed 90%!{br}[Voice Set acquired: Shirou Emiya]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.62",
   "jp": "Ｆａｔｅ（ＦＳ）の{br}カード収集率が８０％を超えました！{br}【ボイスセット：アーチャー　獲得】",
-  "en": "",
+  "en": "Fate (FS):{br}Card collection rate has passed 80%!{br}[Voice Set acquired: Archer]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.63",
   "jp": "Ｆａｔｅ（ＦＳ）の{br}カード収集率が７０％を超えました！{br}【ボイスセット：間桐桜　獲得】",
-  "en": "",
+  "en": "Fate (FS):{br}Card collection rate has passed 70%!{br}[Voice Set acquired: Sakura Matou]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.64",
   "jp": "探偵オペラ　ミルキィホームズ（ＭＫ）の{br}カード収集率が１００％になりました！{br}【ボイスセット：シャロ　獲得】",
-  "en": "",
+  "en": "Detective Opera Milky Holmes (MK):{br}Card collection rate has reached 100%!{br}[Voice Set acquired: Sharo]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.65",
   "jp": "探偵オペラ　ミルキィホームズ（ＭＫ）の{br}カード収集率が９０％を超えました！{br}【ボイスセット：コーデリア　獲得】",
-  "en": "",
+  "en": "Detective Opera Milky Holmes (MK):{br}Card collection rate has passed 90%!{br}[Voice Set acquired: Cordelia]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.66",
   "jp": "探偵オペラ　ミルキィホームズ（ＭＫ）の{br}カード収集率が８０％を超えました！{br}【ボイスセット：ネロ　獲得】",
-  "en": "",
+  "en": "Detective Opera Milky Holmes (MK):{br}Card collection rate has passed 80%!{br}[Voice Set acquired: Nero]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.67",
   "jp": "探偵オペラ　ミルキィホームズ（ＭＫ）の{br}カード収集率が７０％を超えました！{br}【ボイスセット：エリー　獲得】",
-  "en": "",
+  "en": "Detective Opera Milky Holmes (MK):{br}Card collection rate has passed 70%!{br}[Voice Set acquired: Elly]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.68",
   "jp": "探偵オペラ　ミルキィホームズ（ＭＫ）の{br}カード収集率が６０％を超えました！{br}【ボイスセット：小林オペラ　獲得】",
-  "en": "",
+  "en": "Detective Opera Milky Holmes (MK):{br}Card collection rate has passed 60%!{br}[Voice Set acquired: Opera Kobayashi]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.69",
   "jp": "劇場版マクロスＦ（ＭＦ）の{br}カード収集率が１００％になりました！{br}【ボイスセット：ランカ・リー　獲得】",
-  "en": "",
+  "en": "Macross Frontier the Movie (MF):{br}Card collection rate has reached 100%!{br}[Voice Set acquired: Ranka Lee]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.70",
   "jp": "劇場版マクロスＦ（ＭＦ）の{br}カード収集率が９０％を超えました！{br}【ボイスセット：シェリル・ノーム　獲得】",
-  "en": "",
+  "en": "Macross Frontier the Movie (MF):{br}Card collection rate has passed 90%!{br}[Voice Set acquired: Sheryl Nome]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.71",
   "jp": "劇場版マクロスＦ（ＭＦ）の{br}カード収集率が８０％を超えました！{br}【ボイスセット：クラン・クラン　獲得】",
-  "en": "",
+  "en": "Macross Frontier the Movie (MF):{br}Card collection rate has passed 80%!{br}[Voice Set acquired: Klan Klang]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.72",
   "jp": "劇場版マクロスＦ（ＭＦ）の{br}カード収集率が７０％を超えました！{br}【ボイスセット：早乙女アルト　獲得】",
-  "en": "",
+  "en": "Macross Frontier the Movie (MF):{br}Card collection rate has passed 70%!{br}[Voice Set acquired: Alto Saotome]",
   "box": "messdatainfo"
  },
  {
   "id": "b:82daedab.227.73",
   "jp": "劇場版マクロスＦ（ＭＦ）の{br}カード収集率が６０％を超えました！{br}【ボイスセット：ミハエル・ブラン　獲得】",
-  "en": "",
+  "en": "Macross Frontier the Movie (MF):{br}Card collection rate has passed 60%!{br}[Voice Set acquired: Michael Blanc]",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.3",
   "jp": "苗字",
-  "en": "",
+  "en": "Family Name",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.4",
   "jp": "名前",
-  "en": "",
+  "en": "Given Name",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.5",
   "jp": "選択すると氏名（苗字）を入力します。{br}必須項目です。必ず入力してください。",
-  "en": "",
+  "en": "Select this to enter your family name.{br}It is required, so be sure to enter one.",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.6",
   "jp": "選択すると氏名（名前）を入力します。{br}必須項目です。必ず入力してください。",
-  "en": "",
+  "en": "Select this to enter your given name.{br}It is required, so be sure to enter one.",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.7",
   "jp": "初期デッキを選択します。",
-  "en": "",
+  "en": "Choose your Starter Deck.",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.8",
   "jp": "容姿を選択します。",
-  "en": "",
+  "en": "Choose your appearance.",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.9",
   "jp": "キャラの能力で高レベルのキャラをすばやくプレイ！{br}ファイトの序盤から相手を圧倒しよう！",
-  "en": "",
+  "en": "Use character abilities to play high-level characters fast!{br}Overwhelm your opponent from the start of the fight!",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.10",
   "jp": "色々な方法で控え室のキャラを呼び出す事ができる！{br}強力効果を持つキャラを確実に舞台に登場させよう！",
-  "en": "",
+  "en": "Call characters out of the waiting room in all sorts of ways!{br}Make sure characters with powerful effects reach the stage!",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.11",
   "jp": "多彩なキャラ能力が魅力！{br}状況に応じて能力を使い分け勝利をつかめ！",
-  "en": "",
+  "en": "A wide variety of character abilities is the appeal here!{br}Use the right ability for each situation and seize victory!",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.12",
   "jp": "思い出を増やす事でキャラが強くなる！{br}積極的に思い出を増やしてファイトを有利にしよう！",
-  "en": "",
+  "en": "Your characters get stronger as your memory grows!{br}Keep adding to your memory to turn the fight your way!",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.13",
   "jp": "味方をサポートする能力を持つキャラが満載！{br}能力を駆使してあらゆる状況にも対応しよう！",
-  "en": "",
+  "en": "Packed with characters whose abilities support their allies!{br}Make full use of them and be ready for any situation!",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.14",
   "jp": "高レベルのキャラを序盤から出す手段が豊富！{br}キャラの能力を活かして、相手を一掃しよう！",
-  "en": "",
+  "en": "Plenty of ways to bring out high-level characters early!{br}Put their abilities to work and sweep your opponent away!",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.15",
   "jp": "好きなキャラを手札にどんどん集められる！{br}サポート効果を持つキャラを集めて万全の体制に！",
-  "en": "",
+  "en": "Keep gathering the characters you like into your hand!{br}Collect the ones with support effects and be fully prepared!",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.16",
   "jp": "パワーをアップできるキャラが盛りだくさん！{br}優秀なサポートキャラも併せ、パワーで圧倒しよう！",
-  "en": "",
+  "en": "Loads of characters that can raise power!{br}Add some excellent support characters and win by sheer power!",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.17",
   "jp": "容姿を選んでください。{br}（{i:ea52}{i:ea53}容姿選択{i:ea50}{i:ea51}カラー選択）",
-  "en": "",
+  "en": "Choose your appearance.{br}({i:ea52}{i:ea53}Choose appearance  {i:ea50}{i:ea51}Choose color)",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.18",
   "jp": "{i:ea54}決定{i:ea5b}{i:ea5a}設定終了",
-  "en": "",
+  "en": "{i:ea54}Confirm  {i:ea5b}{i:ea5a}Finish Setup",
   "box": "messdatainfo"
  },
  {
@@ -1095,55 +1095,55 @@
  {
   "id": "b:8bea4a2f.27.21",
   "jp": "この設定内容で決定してよろしいですか？",
-  "en": "",
+  "en": "Confirm these settings?",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.22",
   "jp": "はい　この内容で決定します",
-  "en": "",
+  "en": "Yes, confirm these settings",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.23",
   "jp": "いいえ　設定を続けます",
-  "en": "",
+  "en": "No, keep editing",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.24",
   "jp": "苗字を入力してください",
-  "en": "",
+  "en": "Enter your family name",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.25",
   "jp": "名前を入力してください",
-  "en": "",
+  "en": "Enter your given name",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.27",
   "jp": "体験版のプレイありがとうございます！{br}体験版ボーナスを獲得しました！",
-  "en": "",
+  "en": "Thank you for playing the trial version!{br}You got the trial version bonus!",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.28",
   "jp": "回目のクリアおめでとうございます！{br}データの一部を引きついで次の周回をプレイすることができます",
-  "en": "",
+  "en": " playthrough(s) complete! Congratulations!{br}You can carry over some of your data into your next playthrough",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.29",
   "jp": "周回プレイボーナス！！",
-  "en": "",
+  "en": "New Playthrough Bonus!!",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.30",
   "jp": " を獲得した！",
-  "en": "",
+  "en": " acquired!",
   "box": "messdatainfo"
  },
  {
@@ -1155,73 +1155,73 @@
  {
   "id": "b:8bea4a2f.27.33",
   "jp": "クリアしたパートナーの特別なカードを獲得した！",
-  "en": "",
+  "en": "You got special cards of the partner whose story you cleared!",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.34",
   "jp": "スリーブを獲得した！",
-  "en": "",
+  "en": "You got card sleeves!",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.35",
   "jp": "デッキホルダーを獲得した！",
-  "en": "",
+  "en": "You got a deck holder!",
   "box": "messdatainfo"
  },
  {
   "id": "b:8bea4a2f.27.36",
   "jp": "スキンを獲得した！",
-  "en": "",
+  "en": "You got a skin!",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.3",
   "jp": "{i:ea57}ボックス名変更{i:ea56}デッキ操作メニュー{i:ea54}デッキ編集メニュー{i:ea55}やめる",
-  "en": "",
+  "en": "{i:ea57}Rename Box  {i:ea56}Deck Options  {i:ea54}Edit Deck Menu  {i:ea55}Cancel",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.4",
   "jp": "{i:ea54}決定{i:ea55}やめる",
-  "en": "",
+  "en": "{i:ea54}Confirm  {i:ea55}Cancel",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.5",
   "jp": "{i:ea56}詳細{i:ea57}表示切替{i:ea54}カード追加{i:ea55}カード除去{i:ea5c}{i:ea5d}検索{i:ea5b}{i:ea5a}終了",
-  "en": "",
+  "en": "{i:ea56}Details {i:ea57}Switch View {i:ea54}Add Card {i:ea55}Remove Card {i:ea5c}{i:ea5d}Search {i:ea5b}{i:ea5a}Finish",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.6",
   "jp": "デッキを入れ替える{br}　デッキをコピーする{br}　デッキを消去する{br}　やめる",
-  "en": "",
+  "en": "Swap decks{br}　Copy deck{br}　Erase deck{br}　Cancel",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.7",
   "jp": "このデッキは編集できません！",
-  "en": "",
+  "en": "This deck can't be edited!",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.8",
   "jp": "デッキを編集する{br}　デッキ名を変更する{br}　デッキホルダーを変更する{br}　やめる",
-  "en": "",
+  "en": "Edit deck{br}　Rename deck{br}　Change deck holder{br}　Cancel",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.9",
   "jp": "選択したデッキを入れ替えてよろしいですか？{br}　はい　デッキを入れ替えます{br}　いいえ　デッキを入れ替えません{br}　デッキの入れ替えをやめる",
-  "en": "",
+  "en": "Swap the selected decks?{br}　Yes, swap the decks{br}　No, don't swap the decks{br}　Stop swapping decks",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.10",
   "jp": "選択したデッキをコピーしてよろしいですか？{br}　はい　デッキをコピーします{br}　いいえ　デッキをコピーしません{br}　デッキのコピーをやめる",
-  "en": "",
+  "en": "Copy the selected deck?{br}　Yes, copy the deck{br}　No, don't copy the deck{br}　Stop copying decks",
   "box": "messdatainfo"
  },
  {
@@ -1239,998 +1239,998 @@
  {
   "id": "b:c60bc77b.319.13",
   "jp": "デッキの編集を終了しますか？{br}　はい　デッキを保存して終了します{br}　いいえ　デッキ編集を続けます{br}　デッキを保存せずに終了します",
-  "en": "",
+  "en": "Finish editing the deck?{br}　Yes, save the deck and finish{br}　No, keep editing the deck{br}　Finish without saving the deck",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.14",
   "jp": "デッキを保存しました",
-  "en": "",
+  "en": "Deck saved",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.15",
   "jp": "デッキが50枚ではありません",
-  "en": "",
+  "en": "The deck doesn't have 50 cards",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.16",
   "jp": "クライマックスカードは８枚までしか{br}入れることはできません",
-  "en": "",
+  "en": "You can only put in{br}up to 8 climax cards",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.17",
   "jp": "ボックス",
-  "en": "",
+  "en": "Box",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.18",
   "jp": "空デッキ",
-  "en": "",
+  "en": "Empty Deck",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.19",
   "jp": "新規デッキ",
-  "en": "",
+  "en": "New Deck",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.20",
   "jp": "スタンダード",
-  "en": "",
+  "en": "Standard",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.21",
   "jp": "サイド限定",
-  "en": "",
+  "en": "Side Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.23",
   "jp": "選択したデッキを消去してよろしいですか？{br}　はい　デッキを消去します{br}　いいえ　デッキを消去しません",
-  "en": "",
+  "en": "Erase the selected deck?{br}　Yes, erase the deck{br}　No, don't erase the deck",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.25",
   "jp": "デッキが作成されていないので、設定できません",
-  "en": "",
+  "en": "No deck has been made here, so this can't be set",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.26",
   "jp": "デッキ名を入力してください",
-  "en": "",
+  "en": "Enter a deck name",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.27",
   "jp": "ボックス名を入力してください",
-  "en": "",
+  "en": "Enter a box name",
   "box": "messdatainfo"
  },
  {
   "id": "b:c60bc77b.319.28",
   "jp": "タイトル限定",
-  "en": "",
+  "en": "Title Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.3",
   "jp": "デッキを選択する{br}　デッキ内容を確認する{br}　やめる",
-  "en": "",
+  "en": "Choose this deck{br}　View this deck's contents{br}　Cancel",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.4",
   "jp": "このデッキは枚数が足りないか{br}ファイトルールに合っていないため{br}選択できません",
-  "en": "",
+  "en": "This deck can't be chosen: it doesn't have{br}enough cards, or it doesn't meet{br}the fight's rules",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.6",
   "jp": "{i:ea56}詳細{i:ea57}表示切替{i:ea55}確認終了",
-  "en": "",
+  "en": "{i:ea56}Details  {i:ea57}Switch View  {i:ea55}Finish Viewing",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.7",
   "jp": "この子をパートナーに指定しますか？{br}　はい　指定します{br}　いいえ　選び直します",
-  "en": "",
+  "en": "Make this girl your partner?{br}　Yes, choose her{br}　No, choose again",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.8",
   "jp": "パートナーを選んでください",
-  "en": "",
+  "en": "Choose a partner",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.9",
   "jp": "{i:ea57}パートナーなし{i:ea54}決定{i:ea55}戻る",
-  "en": "",
+  "en": "{i:ea57}No Partner  {i:ea54}Confirm  {i:ea55}Back",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.10",
   "jp": "パートナーなしでファイトしますか？{br}　はい　パートナーは選びません{br}　いいえ　選び直します",
-  "en": "",
+  "en": "Fight without a partner?{br}　Yes, don't choose a partner{br}　No, choose again",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.11",
   "jp": "ファイトで使用するデッキを選んでください",
-  "en": "",
+  "en": "Choose the deck to use in the fight",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.13",
   "jp": "パートナーを選びます",
-  "en": "",
+  "en": "Choose a partner",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.14",
   "jp": "デッキを選びます",
-  "en": "",
+  "en": "Choose a deck",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.15",
   "jp": "この設定でよろしいですか？",
-  "en": "",
+  "en": "Are these settings OK?",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.16",
   "jp": "パートナーは選択できません",
-  "en": "",
+  "en": "You can't choose a partner",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.19",
   "jp": "ヴァイスサイド限定",
-  "en": "",
+  "en": "Weiss Side Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.20",
   "jp": "シュヴァルツサイド限定",
-  "en": "",
+  "en": "Schwarz Side Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.21",
   "jp": "魔法少女リリカルなのは",
-  "en": "",
+  "en": "Magical Girl Lyrical Nanoha",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.23",
   "jp": "とある魔術の禁書目録／とある科学の超電磁砲",
-  "en": "",
+  "en": "Magical Index / Scientific Railgun",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.24",
   "jp": "Angel Beats!／クドわふたー",
-  "en": "",
+  "en": "Angel Beats!/Kud Wafter",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.25",
   "jp": "THE iDOLM＠STER",
-  "en": "THE iDOLM@STER",
+  "en": "THE IDOLM@STER",
   "box": "messdatainfo",
-  "status": "auto"
+  "status": "done"
  },
  {
   "id": "b:d24d7f85.300.27",
   "jp": "探偵オペラ　ミルキィホームズ",
-  "en": "",
+  "en": "Detective Opera Milky Holmes",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.28",
   "jp": "劇場版マクロスＦ",
-  "en": "",
+  "en": "Macross Frontier the Movie",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.29",
   "jp": "バンダイナムコ",
-  "en": "",
+  "en": "Bandai Namco",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.30",
   "jp": "バトルを開始します{br}よろしいですか？",
-  "en": "",
+  "en": "The battle will begin.{br}Is that OK?",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.33",
   "jp": "相手の決定を待っています",
-  "en": "",
+  "en": "Waiting for your opponent to confirm",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.34",
   "jp": "準備完了！",
-  "en": "",
+  "en": "Ready!",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.35",
   "jp": "相手の設定を待っています",
-  "en": "",
+  "en": "Waiting for your opponent to finish setup",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.36",
   "jp": "通信プレイを終了します{br}よろしいですか？",
-  "en": "",
+  "en": "Multiplayer will end.{br}Is that OK?",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.37",
   "jp": "キャンセルされました{br}通信を終了します",
-  "en": "",
+  "en": "Canceled.{br}Ending the connection",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.38",
   "jp": "終了",
-  "en": "",
+  "en": "End",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.39",
   "jp": "通信を切断しています",
-  "en": "",
+  "en": "Disconnecting",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.40",
   "jp": "通信相手のプロフィールを{br}リストに登録しますか？",
-  "en": "",
+  "en": "Add the other player's{br}profile to your list?",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.41",
   "jp": "プロフィールを{br}新規登録しました",
-  "en": "",
+  "en": "The profile was{br}newly registered",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.42",
   "jp": "登録されている{br}プロフィールを更新しました",
-  "en": "",
+  "en": "The registered profile{br}was updated",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.43",
   "jp": "リストがいっぱいです{br}登録できませんでした",
-  "en": "",
+  "en": "The list is full.{br}Could not register it",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.44",
   "jp": "完了",
-  "en": "",
+  "en": "Done",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.45",
   "jp": "選択できるデッキがないので{br}初期デッキを用意しました",
-  "en": "",
+  "en": "There was no deck you could choose,{br}so a Starter Deck was prepared",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.46",
   "jp": "仮",
-  "en": "",
+  "en": "Temp",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.47",
   "jp": "特別",
-  "en": "",
+  "en": "Special",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.300.48",
   "jp": "初期デッキ",
-  "en": "",
+  "en": "Starter Deck",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.3",
   "jp": "{i:ea54}決定{i:ea5b}{i:ea5a}コンフィグ",
-  "en": "",
+  "en": "{i:ea54}Confirm  {i:ea5b}{i:ea5a}Settings",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.4",
   "jp": "雪乃涼花（ゆきの・すずか）　２年３組（同学年）{br}転校初日に偶然再会した幼なじみ。　明るくて親切な{br}ところは昔と全然変わってないなぁ♪",
-  "en": "",
+  "en": "Suzuka Yukino, Class 2-3 (same year){br}The childhood friend I ran into by chance on my first day here. She's still as cheerful and kind as she always was♪",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.5",
   "jp": "天珀翠子（あめく・すいこ）　２年２組（同級生）{br}真面目でルールに厳しい、頼れるクラスの委員長。{br}やたらとボクに厳しいのは気のせいでしょうか‥‥？",
-  "en": "",
+  "en": "Suiko Ameku, Class 2-2 (classmate){br}Our dependable class rep, serious and strict about the rules. Is it just me, or is she awfully strict with me in particular...?",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.6",
   "jp": "柴美波（しば・みなみ）　２年２組（同級生）{br}『選ばれた巫女』ゆえ、男子との接触は厳禁との事。{br}スポーツ万能で剣の達人。　女子からの人気は絶大！",
-  "en": "",
+  "en": "Minami Shiba, Class 2-2 (classmate){br}A 'chosen shrine maiden', so contact with boys is forbidden. Great at any sport and a master of the sword. The girls adore her!",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.7",
   "jp": "江賀瀬利奈（えが・せりな）　１年１組（下級生）{br}ロシアから来た留学生。　金髪碧眼でナイスバディ！{br}なのに色々と行動が残念‥‥。",
-  "en": "",
+  "en": "Serina Ega, Class 1-1 (lower year){br}An exchange student from Russia. Blond hair, blue eyes, picture-perfect!{br}Then she opens her mouth...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.8",
   "jp": "夜月アリア（よづき・ありあ）　１年１組（下級生）{br}オカルトと発明の天才（天災？）少女。　いきなり{br}「運命の人」と呼ばれた時はびっくりしたなぁ。",
-  "en": "",
+  "en": "Aria Yozuki, Class 1-1 (lower year){br}A natural at the occult and inventing. (Or a natural disaster?){br}Calling me her \"destined one\" sure threw me!",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.9",
   "jp": "呉尾菜々（くれお・なな）　３年５組（上級生）{br}いつも珍しいペットを連れている。　超お嬢様らしい。{br}ちょっと影のある笑顔が、なぜか気になってしまう。",
-  "en": "",
+  "en": "Nana Kureo, Class 3-5 (upper year){br}Always has her rare pets with her. A super-rich young lady, they say. Something about her slightly shadowed smile stays with me.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.10",
   "jp": "襟沢英（えりざわ・えい）　３年７組（上級生）{br}ケンカが強く他校の不良にも恐れられているらしい。{br}あのヘッドホン、実は音楽好きなのだろうか？",
-  "en": "",
+  "en": "Ei Erizawa, Class 3-7 (upper year){br}A strong fighter, feared even by delinquents from other schools, I hear. Those headphones... Does she actually like music?",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.11",
   "jp": "しお　？？？{br}中庭でつい昼寝したときに、夢に現れた女の子。{br}とにかくヴァイスシュヴァルツが大好きみたいだ。",
-  "en": "",
+  "en": "Shio, ???{br}A girl who appeared in my dream when I dozed off in the courtyard. She really seems to love Weiss Schwarz.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.14",
   "jp": "（今日は、気まぐれな両親の元に生まれたことを、{br}　感謝もしくは悔やむことになる、運命の日だ。）{page}（祈るような気持ちで仕送りの金額を確認すると、{br}　￥５０００　が入金されていた。）{page}（ちぇ、ツイてないなあ‥‥。）",
-  "en": "",
+  "en": "(Today is the fateful day when I'll either be grateful for being born to such fickle parents, or regret it.){page}(I checked the amount of my allowance as if in prayer, and 5000 yen had been deposited.){page}(Tch, just my luck...)",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.15",
   "jp": "（今日は、気まぐれな両親の元に生まれたことを、{br}　感謝もしくは悔やむことになる、運命の日だ。）{page}（祈るような気持ちで仕送りの金額を確認すると、{br}　￥８０００　が入金されていた。）{page}（ホッ、いつも通りの金額だった。）",
-  "en": "",
+  "en": "(Today is the fateful day when I'll either be grateful for being born to such fickle parents, or regret it.){page}(I checked the amount of my allowance as if in prayer, and 8000 yen had been deposited.){page}(Phew, it's the usual amount.)",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.16",
   "jp": "（今日は、気まぐれな両親の元に生まれたことを、{br}　感謝もしくは悔やむことになる、運命の日だ。）{page}（祈るような気持ちで仕送りの金額を確認すると、{br}　￥１００００　が入金されていた。）{page}（おおっ、ラッキー！）",
-  "en": "",
+  "en": "(Today is the fateful day when I'll either be grateful for being born to such fickle parents, or regret it.){page}(I checked the amount of my allowance as if in prayer, and 10000 yen had been deposited.){page}(Whoa, lucky!)",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.17",
   "jp": "涼花は食べ物が大好きだ。　だから何でも食べ物に{br}例える微笑ましい癖がある。　料理上手だし、将来は{br}絶対良いお嫁さんになれるよ。",
-  "en": "",
+  "en": "Suzuka loves food. So she has this endearing habit of comparing everything to it. She's a good cook, too. She'll definitely make a great wife someday.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.18",
   "jp": "幼なじみだけあって、涼花と話してるとついつい{br}思い出話で盛り上がってしまう。{br}そんなとき、たまに感じる違和感は何だろう‥‥？",
-  "en": "",
+  "en": "Being childhood friends, Suzuka and I always end up having a great time talking about old memories. So what's that odd feeling I get now and then when we do...?",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.19",
   "jp": "明るくて元気な涼花にも悩みはあるのかな？{br}もしそうなら、力になってあげたい。{br}昔みたいに何でも相談してくれればいいんだよ。",
-  "en": "",
+  "en": "Does Suzuka have worries too, cheerful and lively as she is? If so, I want to help. You can talk to me about anything, just like in the old days.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.20",
   "jp": "いつも明るかった涼花の暗い表情は放っておけない。{br}悩みがあったら僕に打ち明けて欲しいんだ。{br}これからは一緒に頑張ろう！",
-  "en": "",
+  "en": "Suzuka was always so cheerful. I can't ignore that gloomy look on her face. If something's troubling you, I want you to tell me. From now on, let's do our best together!",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.21",
   "jp": "涼花は誰にでも優しい。　僕と仲良くしてくれるのも{br}あくまで「幼なじみ」だからに過ぎない。{br}勘違いしないようにしなきゃ‥‥。",
-  "en": "",
+  "en": "Suzuka is kind to everybody. She's only friendly with me because we're \"childhood friends\", and nothing more. I'd better not get the wrong idea...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.22",
   "jp": "天珀さんは何故か僕に厳しい。{br}でもそれ以上に自分に厳しいんだよな。{br}肩の力を抜いてる姿が全く想像できないよ‥‥。",
-  "en": "",
+  "en": "For some reason, Ameku-san is strict with me. But she's even stricter with herself. I can't picture her relaxing at all...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.23",
   "jp": "天珀さんは相変わらず僕に厳しい。　しかしそんな{br}彼女にも意外な一面がある事に僕は気付いてしまった。{br}どうやら少々世間知らずなところがあるみたいだ。",
-  "en": "",
+  "en": "Ameku-san is as strict with me as ever. But I've noticed that even she has an unexpected side. It seems she's a little naive about the ways of the world.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.24",
   "jp": "天珀さんは誰よりも自分に厳しい。{br}誰よりも真剣にクイーンを目指しているその姿に、{br}自分もがんばらなきゃ！って励まされるよ。",
-  "en": "",
+  "en": "Ameku-san is stricter with herself than anyone. Seeing her aim for Queen more seriously than anyone else pushes me to do my best, too!",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.25",
   "jp": "真面目でお堅い天珀さん。　危なっかしい面は僕の{br}柔軟なポジティブ思考でサポートするよ。{br}「柔よく剛を制す」とも言うし一緒に頑張ろう！",
-  "en": "",
+  "en": "Serious, straitlaced Ameku-san. Where she's on shaky ground, my flexible positive thinking will back her up. They do say \"soft overcomes hard\", so let's do our best together!",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.26",
   "jp": "天珀さんは誰にでも厳しい。　僕を叱ってくれるのも{br}あくまで「叱り甲斐のある同級生」だからに過ぎない。{br}出来るだけ目を付けられないようにしなきゃ‥‥。",
-  "en": "",
+  "en": "Ameku-san is strict with everybody. She only scolds me because I'm \"a classmate worth scolding\", and nothing more. I'd better try not to catch her eye...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.27",
   "jp": "柴さんってクールでかっこよいんだけど‥‥。{br}もしかしたら密かにロマンチストなのかも？{br}時おり、顔を赤らめて空想に浸っているようだし。",
-  "en": "",
+  "en": "Shiba-san is so cool and collected, but... could she secretly be a romantic? Sometimes she blushes and seems to be lost in a daydream.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.28",
   "jp": "結構、柴さんとは仲良くなれた気がするな。{br}物事に対する真摯な姿勢、見習わなきゃな。{br}しかし、あの妄想癖はどうにかならないもんかなあ。",
-  "en": "",
+  "en": "I feel like Shiba-san and I have gotten pretty close. I should learn from how earnest she is about everything. But can't something be done about that wild imagination of hers?",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.29",
   "jp": "日々、巫女と剣の修行に打ち込んでいるみたいだ。{br}初めて会った時に比べて、かなり打ち解けたよなあ。{br}最近、柴さんファンの女の子達の視線が痛いよ‥‥。",
-  "en": "",
+  "en": "She seems to devote every day to her shrine maiden and sword training. She's opened up a lot since we first met. Lately, the glares from the girls who are Shiba-san fans hurt...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.30",
   "jp": "前にも増して厳しい修行に打ち込む柴さん。{br}最近、少し悩みがあるようだけど、大丈夫かな。{br}何とかして柴さんの力になってあげたい！",
-  "en": "",
+  "en": "Shiba-san is throwing herself into even harsher training than before. Something seems to be troubling her a little lately. Is she okay? I want to help her somehow!",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.31",
   "jp": "男子との接触を本当に避けているようだ。{br}うっかり手でも触れたらシャレにならないな。{br}「触らぬ神にたたりなし」っと。",
-  "en": "",
+  "en": "She really avoids contact with boys.{br}If I even brush her hand, I'm toast.{br}Better let sleeping gods lie.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.32",
   "jp": "江賀さんのオタク知識には日本人でも太刀打ちできない。{br}「怖いもの見たさ」で、江賀さんのブログを一度見て{br}みたいものだ。　‥‥いや、見ない方が身のためか？",
-  "en": "",
+  "en": "Even Japanese people are no match for Ega-san's otaku knowledge. I'd like to see her blog once, out of morbid curiosity. ...Or would I be better off not looking?",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.33",
   "jp": "コテコテの、それも非常にジャンルの偏った文科系{br}である江賀さんだが、実はとても足が速い。{br}どんな体育会系の生徒でもかなわないんじゃないかな？",
-  "en": "",
+  "en": "Ega-san's a die-hard geek with very niche tastes.{br}But man, can she run!{br}I bet even our best athletes can't beat her.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.34",
   "jp": "学園のあちこちでカメラを持った江賀さんを見かける。{br}ブログの取材に熱心なのはいいけど、最近は個人情報の{br}取り扱いとか気を付けないと面倒なことになるよ。",
-  "en": "",
+  "en": "I see Ega-san all over the academy with her camera. It's great that she's so keen on material for her blog, but be careful with people's personal information these days, or there'll be trouble.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.35",
   "jp": "人並み外れた情報収集力と俊足を、特定の分野に{br}活用している江賀さん。　僕もなんとか{br}置いて行かれないようにがんばらないとね。",
-  "en": "",
+  "en": "Ega-san can dig up info and run like the wind.{br}All for one very specific interest...{br}I'd better hustle to keep up!",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.36",
   "jp": "江賀さんはどうもつかみどころが無い。　仲良くなった{br}気がするが、あくまで「留学生と転校生の親近感」か。{br}ブログのネタにされないように気を付けなきゃ‥‥。",
-  "en": "",
+  "en": "Ega-san is hard to pin down. I feel like we're friends, but maybe it's only the kinship of \"an exchange student and a transfer student\". I'd better not become material for her blog...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.37",
   "jp": "アリアはものすごい知性の持ち主なんだそうだ。{br}天啓とかとんでもグッズに唖然とすることが多いけど、{br}特別な体験をしていることには間違いないよな。",
-  "en": "",
+  "en": "They say Aria has an amazing intellect. Her revelations from heaven and Preposterous Gadgets often leave me speechless, but there's no doubt I'm having a special experience.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.38",
   "jp": "アリアの強引さやとんでもぶりにも段々と慣れてきた。{br}天啓によると僕は彼女の「運命の人」らしいのだが、{br}保護者的存在になってる気がしないでもない‥‥。",
-  "en": "",
+  "en": "I've slowly gotten used to how pushy and preposterous Aria is. According to the revelations from heaven, I'm her \"destined one\", but I can't help feeling I'm turning into her guardian...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.39",
   "jp": "最近アリアのアタックが日増しに強烈になってきた。{br}天才の発想と行動力が生み出す破壊力はハンパない。{br}でもあの子に甘えられたら正直悪い気はしないよな。",
-  "en": "",
+  "en": "Lately, Aria's advances get more intense by the day. The destructive power of a genius's ideas and drive is no joke. But honestly, it doesn't feel bad when she's all sweet with me.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.40",
   "jp": "時々僕が見たことのない表情を浮かべるアリア。{br}何か力になってあげたいんだけど。{br}僕がアリアの傍にいてあげないとな‥‥。",
-  "en": "",
+  "en": "Sometimes Aria wears an expression I've never seen before. I want to help her somehow. I need to be there by her side...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.41",
   "jp": "「運命の人」と慕ってくれるのは嬉しいけれど‥‥。{br}アリアのペースに巻き込まれると、大変なんだよな。{br}さすがに僕の身がもたないよ‥‥。",
-  "en": "",
+  "en": "I'm happy that she adores me as her \"destined one\", but... it's rough once I get swept up in Aria's pace. My body really can't take it...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.42",
   "jp": "あまり友達がいないみたいで、よくペットと話している。{br}なぜか呉尾先輩と会った日にトラブルに遭う気がする。{br}でも‥‥まさか、そんなことないよな。",
-  "en": "",
+  "en": "She doesn't seem to have many friends, and she often talks to her pets. For some reason, I feel like I run into trouble on days I meet Kureo-senpai. But... no, that can't be it.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.43",
   "jp": "呉尾先輩とは、結構仲良くなったんじゃないかな。{br}最近たまに笑顔を見せてくれるようになったし。{br}でも‥‥何だか不幸がエスカレートしている？",
-  "en": "",
+  "en": "I think Kureo-senpai and I have become pretty good friends. Lately she even smiles at me now and then. But... is my bad luck somehow escalating?",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.44",
   "jp": "一人ぼっちで寂しそうだった呉尾先輩も明るくなってきた。{br}ペットたちも僕のことを認めてくれている気がする。{br}‥‥不運なトラブルになんか負けないぞ。",
-  "en": "",
+  "en": "Kureo-senpai seemed so lonely all by herself, but she's cheering up. I feel like her pets are starting to accept me, too. ...I won't let some unlucky trouble beat me.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.45",
   "jp": "呉尾先輩とはとても仲良くなった。もちろん、{br}２匹のペットたちとも。不幸なんて吹き飛ばして{br}いつまでもみんなで笑いあえたら楽しいだろうな。",
-  "en": "",
+  "en": "Kureo-senpai and I have become very good friends. The same goes for her two pets, of course. It'd be fun if we could blow the bad luck away and all laugh together forever.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.46",
   "jp": "関わると不幸になるってどういうことだろう？{br}僕と喋るのを避けているようにも思える。{br}もしかして僕、空気読めてない？",
-  "en": "",
+  "en": "What does she mean, getting involved with her brings bad luck? It also seems like she's avoiding talking to me. Am I failing to read the room, by any chance?",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.47",
   "jp": "襟沢先輩はまさに孤高の一匹狼って感じだな。{br}群れるのが嫌いで一人でいることが多いみたいだし。{br}よく音楽堂でギターの練習をしているようだ。",
-  "en": "",
+  "en": "Erizawa-senpai is the very picture of a lone wolf. She hates running with a pack and seems to be alone a lot. She often practices guitar in the Concert Hall.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.48",
   "jp": "真剣に音楽に打ち込んでる姿がかっこいいな。{br}運動神経が抜群だし、勉強もできるみたいだけど、{br}なぜだか学園に対する反発心が強いようだ。",
-  "en": "",
+  "en": "She looks so cool when she's absorbed in her music. She's super athletic, and she seems to do well in her studies, too, but for some reason she's very defiant toward the academy.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.49",
   "jp": "群れるのは嫌いだと言っているけれど、{br}襟沢先輩とは結構仲良くさせてもらっていると思う。{br}本当は一人でいるの寂しいんじゃないかな。",
-  "en": "",
+  "en": "She says she hates running with a pack, but I think Erizawa-senpai lets me be pretty good friends with her. Maybe she's actually lonely on her own.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.50",
   "jp": "襟沢先輩はクールな一匹狼だけどそれだけじゃない。{br}燃える情熱を内に秘めている人だ。僕はそんな{br}先輩の隣に立つに相応しい男になりたい‥‥！",
-  "en": "",
+  "en": "Erizawa-senpai is a cool lone wolf, but that's not all she is. She keeps a burning passion inside. I want to become a man worthy of standing beside her...!",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.51",
   "jp": "群れるのが嫌いと言っていたし、{br}あまり近づかないほうが良いのかな‥‥。{br}ケンカもロックも僕には似合わないってことか。",
-  "en": "",
+  "en": "She did say she hates running with a pack, so maybe I shouldn't get too close to her... I guess neither fighting nor rock suits me.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.52",
   "jp": "河遠史緒（かわとお・しお）　２年３組（同学年）{br}転校初日にカツサンドを巡って知り合った女の子。{br}とにかくヴァイスシュヴァルツが大好きみたいだ。",
-  "en": "",
+  "en": "Shio Kawato, Class 2-3 (same year){br}A girl I met over a cutlet sandwich on my first day here. She really seems to love Weiss Schwarz.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.53",
   "jp": "史緒ちゃんはカードゲームが大好きだ。{br}なのに、なかなかカードファイトで勝てないらしい。{br}いつかカードと両想いになれる日が来るといいね。",
-  "en": "",
+  "en": "Shio-chan loves card games. And yet she hardly ever wins a Card Fight, from what I hear. I hope the day comes when the cards love her back.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.54",
   "jp": "史緒ちゃんはカードゲームが大好きだ。　カードが{br}好き過ぎて、食費をカード購入に充ててしまう事が{br}あるとの噂も‥‥。　ダメだよ、食事はとらなきゃ。",
-  "en": "",
+  "en": "Shio-chan loves card games. Rumor has it she loves cards so much that she sometimes spends her food money on them... You can't do that. You have to eat.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.55",
   "jp": "史緒ちゃんはカードゲームが大好きだ。　「好きこそ{br}ものの上手なれ」とも言うし、誰にも負けないカード{br}ゲーム愛で、目指せヴァイスシュヴァルツの伝道師！",
-  "en": "",
+  "en": "Shio-chan loves card games. They do say you get good at the things you love, so with a love of card games second to none, aim to be an evangelist of Weiss Schwarz!",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.56",
   "jp": "史緒ちゃんはカードゲームが大好きだ。{br}カードゲームしてる時の持久力は本当に凄いね。{br}僕もそれに負けないように頑張ってついて行くよ！",
-  "en": "",
+  "en": "Shio-chan loves card games. Her stamina when she's playing them is really something. I'll do my best to keep up with her, too!",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.57",
   "jp": "史緒ちゃんはカードゲームが大好きだ。　でも{br}僕はあくまでカードゲームの対戦相手に過ぎない。{br}いつまでたってもテーブルの向こうの存在なのかな。",
-  "en": "",
+  "en": "Shio-chan loves card games.{br}But to her, I'm just an opponent.{br}Will I always be just the guy across the table from her?",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.58",
   "jp": "{i:ea58}{i:ea59}種類切り替え{i:ea54}決定{i:ea55}戻る",
-  "en": "",
+  "en": "{i:ea58}{i:ea59}Switch Type  {i:ea54}Confirm  {i:ea55}Back",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.60",
   "jp": "あれ！　今月ヤケに大盤振る舞いじゃないか？{br}もしかして、宝くじでも当たったのかな？",
-  "en": "",
+  "en": "Huh!? Aren't they being awfully generous this month? Did they win the lottery or something?",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.61",
   "jp": "５月の大型連休です。 {br}独りで過ごすより、誰かを誘ってみたら？{br}特別な出来事が起きるかも‥‥",
-  "en": "",
+  "en": "The long holiday in May.{br}Why not invite someone instead of spending it alone?{br}Something special might happen...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.62",
   "jp": "２年生の修学旅行。　行先は沖縄です。{br}学校の皆と一緒に思いっきり楽しもう！{br}特別な出来事が起きるかも‥‥",
-  "en": "",
+  "en": "The second-years' school trip. The destination is Okinawa.{br}Have all the fun you can with everyone from school!{br}Something special might happen...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.63",
   "jp": "この日から８月末までは夏休みです。{br}普段出来ないことにチャレンジしてみたら？{br}特別な出来事が起きるかも‥‥",
-  "en": "",
+  "en": "Summer break runs from this day to the end of August.{br}Why not try something you can't usually do?{br}Something special might happen...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.64",
   "jp": "猛暑が予想されます。体調管理に注意！{br}海水浴に出向く際には熱射病に気をつけて！{br}特別な出来事が起きるかも‥‥",
-  "en": "",
+  "en": "Intense heat is expected. Take care of your health!{br}Watch out for heatstroke if you go swimming in the sea!{br}Something special might happen...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.65",
   "jp": "日頃鍛えた体力の見せどころです。{br}あなたの活躍が誰かの目に触れて、{br}特別な出来事が起きるかも‥‥",
-  "en": "",
+  "en": "Time to show off the stamina you've built up day by day.{br}Someone might notice how well you do, and{br}something special might happen...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.66",
   "jp": "学外からの来客があります。{br}文化祭を思いっきり楽しんでください。{br}特別な出来事が起きるかも‥‥",
-  "en": "",
+  "en": "Visitors will come from outside the academy.{br}Enjoy the Culture Festival to the fullest.{br}Something special might happen...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.67",
   "jp": "特設会場でパーティーが開催されます。{br}聖夜を特別なひとと過ごすのもよいですね。{br}特別な出来事が起きるかも‥‥",
-  "en": "",
+  "en": "A party will be held at a special venue.{br}Spending the holy night with someone special would be nice, too.{br}Something special might happen...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.68",
   "jp": "一年の計は元旦にあり。{br}初日の出や初詣、年始はイベントが沢山です。{br}特別な出来事が起きるかも‥‥",
-  "en": "",
+  "en": "Plan the year on New Year's Day.{br}First sunrise, first shrine visit of the year, and more!{br}Something special might happen...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.69",
   "jp": "築いてきた信頼がチョコとして結実する。{br}この一日はゲタ箱でドラマが生まれます。{br}男としての真価が問われる日です。",
-  "en": "",
+  "en": "The trust you have built bears fruit as chocolate.{br}On this one day, dramas unfold at the shoe lockers.{br}It is a day that tests your true worth as a man.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.70",
   "jp": "基本は３倍返し？{br}日頃の感謝を形に込めてプレゼントしましょう。{br}男の度量が問われる日です。",
-  "en": "",
+  "en": "Is the rule to give back three times as much?{br}Turn your everyday gratitude into a present.{br}It is a day that tests your generosity as a man.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.71",
   "jp": "卒業生の門出を祝いましょう。{br}きっと胸に響く感動が待っています！{br}特別な出来事が起きるかも‥‥",
-  "en": "",
+  "en": "Celebrate the graduates as they set out.{br}A heart-stirring moment is sure to await you!{br}Something special might happen...",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.72",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}練習試合とは言え、貴重な実戦の場です。{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}They may be practice matches, but it's valuable real experience.{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.73",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｓサイド限定／Ｂ：ＡＢクド限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Schwarz Side Only, B: Angel Beats! & Kud Wafter Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.74",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｓサイド限定／Ｂ：Ｆａｔｅ限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Schwarz Side Only, B: Fate Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.75",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｓサイド限定／Ｂ：アイマス限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Schwarz Side Only, B: THE IDOLM@STER Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.76",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｓサイド限定／Ｂ：なのは限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Schwarz Side Only, B: Magical Girl Lyrical Nanoha Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.77",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｓサイド限定／Ｂ：ハルヒ限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Schwarz Side Only, B: Haruhi Suzumiya Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.78",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｓサイド限定／Ｂ：バンナム限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Schwarz Side Only, B: Bandai Namco Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.79",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｓサイド限定／Ｂ：マクロスＦ限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Schwarz Side Only, B: Macross Frontier Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.80",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｓサイド限定／Ｂ：ミルキィ限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Schwarz Side Only, B: Milky Holmes Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.81",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｓサイド限定／Ｂ：禁書電磁限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard. Get your deck ready!{br}\"Mini Tournament\" A: Schwarz Side Only{br}B: A Certain Magical Index & A Certain Scientific Railgun Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.82",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｗサイド限定／Ｂ：ＡＢクド限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Weiss Side Only, B: Angel Beats! & Kud Wafter Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.83",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｗサイド限定／Ｂ：Ｆａｔｅ限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Weiss Side Only, B: Fate Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.84",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｗサイド限定／Ｂ：アイマス限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Weiss Side Only, B: THE IDOLM@STER Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.85",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｗサイド限定／Ｂ：なのは限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Weiss Side Only, B: Magical Girl Lyrical Nanoha Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.86",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｗサイド限定／Ｂ：ハルヒ限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Weiss Side Only, B: Haruhi Suzumiya Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.87",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｗサイド限定／Ｂ：バンナム限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Weiss Side Only, B: Bandai Namco Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.88",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｗサイド限定／Ｂ：マクロスＦ限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Weiss Side Only, B: Macross Frontier Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.89",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｗサイド限定／Ｂ：ミルキィ限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Weiss Side Only, B: Milky Holmes Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.90",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：Ｗサイド限定／Ｂ：禁書電磁限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard. Get your deck ready!{br}\"Mini Tournament\" A: Weiss Side Only{br}B: A Certain Magical Index & A Certain Scientific Railgun Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.91",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：オープン／Ｂ：Ｆａｔｅ限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Open, B: Fate Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.92",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：オープン／Ｂ：ネオスタン{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Open, B: Neo-Standard{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.93",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：オープン／Ｂ：ハルヒ限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Open, B: The Melancholy of Haruhi Suzumiya Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.94",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：オープン／Ｂ：ミルキィ限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Open, B: Detective Opera Milky Holmes Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.95",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：オープン／Ｂ：禁書電磁限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard. Get your deck ready!{br}\"Mini Tournament\" A: Open{br}B: A Certain Magical Index & A Certain Scientific Railgun Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.96",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：ネオスタン／Ｂ：ＡＢクド限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Neo-Standard, B: Angel Beats! & Kud Wafter Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.97",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：ネオスタン／Ｂ：Ｆａｔｅ限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Neo-Standard, B: Fate Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.98",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：ネオスタン／Ｂ：アイマス限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Neo-Standard, B: THE IDOLM@STER Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.99",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：ネオスタン／Ｂ：なのは限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Neo-Standard, B: Magical Girl Lyrical Nanoha Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.100",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：ネオスタン／Ｂ：マクロスＦ限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Neo-Standard, B: Macross Frontier Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.101",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：ネオスタン／Ｂ：ミルキィ限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}\"Mini Tournament\" A: Neo-Standard, B: Detective Opera Milky Holmes Only{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.102",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}「ミニトーナメント」Ａ：ネオスタン／Ｂ：禁書電磁限定{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard. Get your deck ready!{br}\"Mini Tournament\" A: Neo-Standard{br}B: A Certain Magical Index & A Certain Scientific Railgun Only",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.103",
   "jp": "「カップ戦」：オープン{br}一年間の努力の成果を見せる日です。{br}デッキの準備をお忘れなく。",
-  "en": "",
+  "en": "\"Cup Tournament\": Open{br}The day to show the results of a whole year's effort.{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.104",
   "jp": "タイトルに戻りますか？（データは保存されません）",
-  "en": "",
+  "en": "Return to the title screen? (Your data won't be saved.)",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.105",
   "jp": "はい　タイトルに戻ります",
-  "en": "",
+  "en": "Yes, return to the title screen",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.106",
   "jp": "いいえ　ゲームを続けます",
-  "en": "",
+  "en": "No, continue the game",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.107",
   "jp": "{i:ea56}削除{i:ea54}決定{i:ea55}戻る",
-  "en": "",
+  "en": "{i:ea56}Delete  {i:ea54}Confirm  {i:ea55}Back",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.108",
   "jp": "プロフィールリストからこのプロフィールを削除しますか？",
-  "en": "",
+  "en": "Delete this profile from the Profile List?",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.109",
   "jp": "はい　削除します",
-  "en": "",
+  "en": "Yes, delete it",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.110",
   "jp": "いいえ　削除しません",
-  "en": "",
+  "en": "No, don't delete it",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.111",
   "jp": "チュートリアル７（パートナー編）が追加されました",
-  "en": "",
+  "en": "Tutorial 7 (Partners) has been added",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.112",
   "jp": "雪乃 涼花",
-  "en": "",
+  "en": "Suzuka Yukino",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.113",
   "jp": "天珀 翠子",
-  "en": "",
+  "en": "Suiko Ameku",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.114",
   "jp": "柴 美波",
-  "en": "",
+  "en": "Minami Shiba",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.115",
   "jp": "江賀 瀬利奈",
-  "en": "",
+  "en": "Serina Ega",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.116",
   "jp": "夜月 アリア",
-  "en": "",
+  "en": "Aria Yozuki",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.117",
   "jp": "呉尾 菜々",
-  "en": "",
+  "en": "Nana Kureo",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.118",
   "jp": "襟沢 英",
-  "en": "",
+  "en": "Ei Erizawa",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.119",
   "jp": "河遠 史緒",
-  "en": "",
+  "en": "Shio Kawato",
   "box": "messdatainfo"
  },
  {
@@ -2243,163 +2243,163 @@
  {
   "id": "b:ef05b056.64.3",
   "jp": "「スタンダード」の{br}構築条件を満たすデッキを{br}使用する相手を選択します",
-  "en": "",
+  "en": "Choose an opponent whose deck meets the Standard deck building rules",
   "box": "messdatainfo"
  },
  {
   "id": "b:ef05b056.64.4",
   "jp": "「ネオスタンダード」の{br}構築条件を満たすデッキを{br}使用する相手を選択します",
-  "en": "",
+  "en": "Choose an opponent whose deck meets the Neo-Standard deck building rules",
   "box": "messdatainfo"
  },
  {
   "id": "b:ef05b056.64.5",
   "jp": "「ヴァイスサイド限定」の{br}構築条件を満たすデッキを{br}使用する相手を選択します",
-  "en": "",
+  "en": "Choose an opponent whose deck meets the Weiss Side Only deck building rules",
   "box": "messdatainfo"
  },
  {
   "id": "b:ef05b056.64.6",
   "jp": "「シュヴァルツサイド限定」の{br}構築条件を満たすデッキを{br}使用する相手を選択します",
-  "en": "",
+  "en": "Choose an opponent whose deck meets the Schwarz Side Only deck building rules",
   "box": "messdatainfo"
  },
  {
   "id": "b:ef05b056.64.17",
   "jp": "このデッキと対戦します{br}よろしいですか？",
-  "en": "",
+  "en": "You will play against this deck.{br}Is that OK?",
   "box": "messdatainfo"
  },
  {
   "id": "b:ef05b056.64.20",
   "jp": "フリーバトル",
-  "en": "",
+  "en": "Free Fight",
   "box": "messdatainfo"
  },
  {
   "id": "b:ef05b056.64.21",
   "jp": "「タイトル限定」の{br}構築条件を満たすデッキを{br}使用する相手を選択します",
-  "en": "",
+  "en": "Choose an opponent whose deck meets the Title Only deck building rules",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.3",
   "jp": "１０年ぶりに再会した主人公の幼なじみ。{br}上がりやすいパラメータ：幸運、魅力",
-  "en": "",
+  "en": "The hero's childhood friend, reunited after 10 years.{br}Parameters that rise easily: Luck, Charm",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.4",
   "jp": "２月２日生まれ{page}Ｏ型{page}２年３組",
-  "en": "",
+  "en": "Born February 2{page}Type O{page}Class 2-3",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.5",
   "jp": "真面目で厳しい主人公のクラスの委員長。{br}上がりやすいパラメータ：学力",
-  "en": "",
+  "en": "The serious, strict class rep of the hero's class.{br}Parameter that rises easily: Academics",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.6",
   "jp": "３月２５日生まれ{page}Ａ型{page}２年２組",
-  "en": "",
+  "en": "Born March 25{page}Type A{page}Class 2-2",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.7",
   "jp": "巫女のため男子との接触をさける剣の達人。{br}上がりやすいパラメータ：体力",
-  "en": "",
+  "en": "This shrine maiden sword master avoids touching boys.{br}Parameter that rises easily: Stamina",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.8",
   "jp": "５月５日生まれ{page}Ａ型{page}２年２組",
-  "en": "",
+  "en": "Born May 5{page}Type A{page}Class 2-2",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.9",
   "jp": "特殊な趣味をもつロシアから来た留学生。{br}上がりやすいパラメータ：体力、魅力",
-  "en": "",
+  "en": "An exchange student from Russia with peculiar tastes.{br}Parameters that rise easily: Stamina, Charm",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.10",
   "jp": "９月１１日生まれ{page}Ｂ型{page}１年１組",
-  "en": "",
+  "en": "Born September 11{page}Type B{page}Class 1-1",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.11",
   "jp": "天啓により主人公を運命の人と呼ぶ少女。{br}上がりやすいパラメータ：学力、幸運",
-  "en": "",
+  "en": "Revelation from heaven, she says: he's her destined one.{br}Parameters that rise easily: Academics, Luck",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.12",
   "jp": "１０月３日生まれ{page}ＡＢ型{page}１年１組",
-  "en": "",
+  "en": "Born October 3{page}Type AB{page}Class 1-1",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.13",
   "jp": "常にペットを連れた控えめな性格のお嬢様。{br}上がりやすいパラメータ：学力、魅力",
-  "en": "",
+  "en": "A reserved young lady who always has her pets with her.{br}Parameters that rise easily: Academics, Charm",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.14",
   "jp": "１２月２９日生まれ{page}Ｂ型{page}３年５組",
-  "en": "",
+  "en": "Born December 29{page}Type B{page}Class 3-5",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.15",
   "jp": "群れるのを嫌う一匹狼だが音楽好きらしい。{br}上がりやすいパラメータ：体力、魅力",
-  "en": "",
+  "en": "A lone wolf who hates packs but seems to like music.{br}Parameters that rise easily: Stamina, Charm",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.16",
   "jp": "８月１日生まれ{page}Ｏ型{page}３年７組",
-  "en": "",
+  "en": "Born August 1{page}Type O{page}Class 3-7",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.17",
   "jp": "いつでもどこでも「カードゲーム、しよ♪」{br}上がりやすいパラメータ：幸運、魅力",
-  "en": "",
+  "en": "Anytime, anywhere: \"Let's play a card game♪\"{br}Parameters that rise easily: Luck, Charm",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.18",
   "jp": "６月２８日生まれ{page}Ｏ型{page}２年３組",
-  "en": "",
+  "en": "Born June 28{page}Type O{page}Class 2-3",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.19",
   "jp": "主人公の同級生。　何かと主人公の世話を{br}焼いてくれる、友達思いのイイ奴。",
-  "en": "",
+  "en": "The hero's classmate. A good guy who cares about his friends and is always looking out for the hero.",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.20",
   "jp": "１１月２６日生まれ{page}Ａ型{page}２年２組",
-  "en": "",
+  "en": "Born November 26{page}Type A{page}Class 2-2",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.21",
   "jp": "主人公のクラスを担任する美人教師。{br}性格は大ざっぱだが、生徒から人気がある。",
-  "en": "",
+  "en": "The beautiful homeroom teacher of the hero's class.{br}Not one for details, but popular with the students.",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.22",
   "jp": "３月１９日生まれ{page}Ｂ型{page}数学",
-  "en": "",
+  "en": "Born March 19{page}Type B{page}Math",
   "box": "messdatainfo"
  },
  {
@@ -2412,307 +2412,307 @@
  {
   "id": "b:cb1c14a1.140.32",
   "jp": "岸 麻雄",
-  "en": "",
+  "en": "Asao Kishi",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.140.33",
   "jp": "西田 韋子",
-  "en": "",
+  "en": "Iko Nishida",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.141.4",
   "jp": "ストーリーに登場するキャラクターたちの、{br}秘密（？）のプロフィール。",
-  "en": "",
+  "en": "The secret (?) profiles of the characters{br}who appear in the story.",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.141.5",
   "jp": "ドキドキのイベント一枚絵をもう一度じっくり{br}見ることができるアルバムです。",
-  "en": "",
+  "en": "An album where you can take another good, long look{br}at the heart-pounding event illustrations.",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.141.6",
   "jp": "オープニング・エンディングイベントを{br}思い出そのままに再現。",
-  "en": "",
+  "en": "Relive the opening and ending events{br}just as you remember them.",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.141.9",
   "jp": "オープニング",
-  "en": "",
+  "en": "Opening",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.141.10",
   "jp": "涼花エンディング",
-  "en": "",
+  "en": "Suzuka Ending",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.141.11",
   "jp": "翠子エンディング",
-  "en": "",
+  "en": "Suiko Ending",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.141.12",
   "jp": "美波エンディング",
-  "en": "",
+  "en": "Minami Ending",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.141.13",
   "jp": "瀬利奈エンディング",
-  "en": "",
+  "en": "Serina Ending",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.141.14",
   "jp": "アリアエンディング",
-  "en": "",
+  "en": "Aria Ending",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.141.15",
   "jp": "菜々エンディング",
-  "en": "",
+  "en": "Nana Ending",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.141.16",
   "jp": "英エンディング",
-  "en": "",
+  "en": "Ei Ending",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.141.17",
   "jp": "史緒エンディング",
-  "en": "",
+  "en": "Shio Ending",
   "box": "messdatainfo"
  },
  {
   "id": "b:cb1c14a1.141.18",
   "jp": "岸エンディング",
-  "en": "",
+  "en": "Kishi Ending",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.3",
   "jp": "相手を探す",
-  "en": "",
+  "en": "Find a player",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.6",
   "jp": "周りで通信相手を募集している親機を検索します",
-  "en": "",
+  "en": "Search nearby for hosts that are looking for players",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.7",
   "jp": "親機となってファイトのルールを設定して{br}通信相手を募集します",
-  "en": "",
+  "en": "Become the host, set the fight rules and look for players",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.8",
   "jp": "親機となってトレードの相手を募集します",
-  "en": "",
+  "en": "Become the host and look for someone to trade with",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.9",
   "jp": "デッキ編集を行います",
-  "en": "",
+  "en": "Edit your decks",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.10",
   "jp": "スタンダードのルールで{br}対戦相手を募集します",
-  "en": "",
+  "en": "Look for an opponent{br}under the Standard rules",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.11",
   "jp": "ネオスタンダードのルールで{br}対戦相手を募集します",
-  "en": "",
+  "en": "Look for an opponent{br}under the Neo-Standard rules",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.12",
   "jp": "シュヴァルツサイド限定ルールで{br}対戦相手を募集します",
-  "en": "",
+  "en": "Look for an opponent{br}under the Schwarz Side Only rules",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.13",
   "jp": "ヴァイスサイド限定ルールで{br}対戦相手を募集します",
-  "en": "",
+  "en": "Look for an opponent{br}under the Weiss Side Only rules",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.14",
   "jp": "タイトルを選んで{br}タイトル限定のルールで{br}対戦相手を募集します",
-  "en": "",
+  "en": "Choose a title and{br}look for an opponent{br}under the Title Only rules",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.24",
   "jp": "このルールで募集します{br}よろしいですか？",
-  "en": "",
+  "en": "Look for players under these rules. Is that OK?",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.27",
   "jp": "子機の接続を待っています・・・　{i:ea55}戻る",
-  "en": "",
+  "en": "Waiting for another player to connect...  {i:ea55}Back",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.28",
   "jp": "通信が切断されました",
-  "en": "",
+  "en": "The connection was lost",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.30",
   "jp": "通信を開始します{br}よろしいですか？",
-  "en": "",
+  "en": "The connection will start.{br}Is that OK?",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.31",
   "jp": "通信をキャンセルします{br}よろしいですか？",
-  "en": "",
+  "en": "The connection will be canceled.{br}Is that OK?",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.32",
   "jp": "この相手と通信します{br}よろしいですか？",
-  "en": "",
+  "en": "Connect with this player.{br}Is that OK?",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c28a3f1.1.33",
   "jp": "親機の承認を待っています・・・　{i:ea55}戻る",
-  "en": "",
+  "en": "Waiting for the host's approval...  {i:ea55}Back",
   "box": "messdatainfo"
  },
  {
   "id": "b:6b559367.227.16",
   "jp": "{i:ea58}{i:ea59}選択切替{i:ea56}詳細{i:ea54}カード追加{i:ea55}カード除去{i:ea5c}{i:ea5d}検索{i:ea5b}{i:ea5a}終了",
-  "en": "",
+  "en": "{i:ea58}{i:ea59}Switch {i:ea56}Details {i:ea54}Add Card {i:ea55}Remove Card {i:ea5c}{i:ea5d}Search {i:ea5b}{i:ea5a}Finish",
   "box": "messdatainfo"
  },
  {
   "id": "b:6b559367.227.17",
   "jp": "トレードをキャンセルして{br}通信を終了しますか？",
-  "en": "",
+  "en": "Cancel the trade and{br}end the connection?",
   "box": "messdatainfo"
  },
  {
   "id": "b:6b559367.227.20",
   "jp": "{i:ea50}{i:ea51}上下切替{i:ea56}詳細{i:ea54}{i:ea5b}{i:ea5a}決定{i:ea55}戻る",
-  "en": "",
+  "en": "{i:ea50}{i:ea51}Up/Down  {i:ea56}Details  {i:ea54}{i:ea5b}{i:ea5a}Confirm  {i:ea55}Back",
   "box": "messdatainfo"
  },
  {
   "id": "b:6b559367.227.21",
   "jp": "トレードを開始しますか？",
-  "en": "",
+  "en": "Start the trade?",
   "box": "messdatainfo"
  },
  {
   "id": "b:6b559367.227.23",
   "jp": "トレードを終了しますか？",
-  "en": "",
+  "en": "End the trade?",
   "box": "messdatainfo"
  },
  {
   "id": "b:fa813827.38.12",
   "jp": "完敗したため　ごほうびを４個没収！",
-  "en": "",
+  "en": "Total defeat: 4 Rewards confiscated!",
   "box": "messdatainfo"
  },
  {
   "id": "b:fa813827.38.13",
   "jp": "大敗したため　ごほうびを３個没収！",
-  "en": "",
+  "en": "Heavy defeat: 3 Rewards confiscated!",
   "box": "messdatainfo"
  },
  {
   "id": "b:fa813827.38.14",
   "jp": "敗北したため　ごほうびを２個没収！",
-  "en": "",
+  "en": "Defeat: 2 Rewards confiscated!",
   "box": "messdatainfo"
  },
  {
   "id": "b:fa813827.38.15",
   "jp": "惜敗したため　ごほうびを１個没収！",
-  "en": "",
+  "en": "Narrow defeat: 1 Reward confiscated!",
   "box": "messdatainfo"
  },
  {
   "id": "b:fa813827.38.16",
   "jp": "トクベツなおねがい　成功！",
-  "en": "",
+  "en": "Special Request: Success!",
   "box": "messdatainfo"
  },
  {
   "id": "b:fa813827.38.17",
   "jp": "トクベツなおねがい　失敗・・・",
-  "en": "",
+  "en": "Special Request: Failure...",
   "box": "messdatainfo"
  },
  {
   "id": "b:fa813827.38.18",
   "jp": "パートナーのあなたへの興味が変化した！",
-  "en": "",
+  "en": "Your partner's interest in you has changed!",
   "box": "messdatainfo"
  },
  {
   "id": "b:fa813827.38.19",
   "jp": "を獲得！",
-  "en": "",
+  "en": " acquired!",
   "box": "messdatainfo"
  },
  {
   "id": "b:fa813827.38.22",
   "jp": "信頼度が上がった！",
-  "en": "",
+  "en": "Trust rose!",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c7b45.17.4",
   "jp": "８連勝達成！！",
-  "en": "",
+  "en": "8 Wins in a Row!!",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c7b45.17.7",
   "jp": "を獲得した！！",
-  "en": "",
+  "en": " acquired!!",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c73e8bd.13.4",
   "jp": "チュートリアルを始めてよろしいですか？",
-  "en": "",
+  "en": "Start the tutorial?",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c73e8bd.13.5",
   "jp": "はい　チュートリアルを始めます",
-  "en": "",
+  "en": "Yes, start the tutorial",
   "box": "messdatainfo"
  },
  {
   "id": "b:1c73e8bd.13.6",
   "jp": "いいえ　選択し直します",
-  "en": "",
+  "en": "No, choose again",
   "box": "messdatainfo"
  }
 ]

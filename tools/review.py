@@ -4,11 +4,15 @@
       work/review/<name>.txt (pairs), <name>.md (report), fix_<name>.tsv (its Critical and Important fixes)
   review.py story [CHAPTER...]                the story pass, for chapters without a current verdict
   review.py apply NAME...                     writes the fixes that pass batches.py, prints the others
+  review.py recheck CHAPTER...                after the fixes and `batches.py chapters`: are its findings solved? writes
+                                              work/qa/story/verdicts/<chapter>.tsv (a chapter that was ok at once:
+                                              `qa_gate.py verdict`)
   review.py minors                            files the Minor notes in docs/polish.md
 """
 import re
 import subprocess
 import sys
+import threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -16,6 +20,10 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.append(str(ROOT / "tools"))
 from skill import SKILL  # noqa: E402
 
+sys.path.append(str(Path(SKILL) / "scripts"))
+import qa_gate  # noqa: E402
+
+ONE_AT_A_TIME = threading.Lock()
 AGENT = "codex"
 REVIEW, STORY = ROOT / "work/review", ROOT / "work/qa/story"
 FIXES = """
@@ -27,6 +35,14 @@ the glossary's words, {given}/{family} with their honorific, and stay under 135 
 id<TAB>English
 ```
 If there are none, leave the block empty. List Minor issues as `- id - note` lines under Minor, at most 12.
+"""
+RECHECK = """# Re-check of a story review
+You reviewed one chapter of a Japanese to English fan translation of a PSP card game. The findings below were then
+fixed. For each Critical and Important finding decide from the current lines (`>> id | speaker | JP` / `EN`) whether the
+problem is gone; another wording than the suggested one counts when it solves the problem, and a speaker label that is
+wrong in the Japanese original stays. Judge only these findings and errors the fixes brought in; no new wishes.
+Report: `### Issues` with `#### Critical` and `#### Important` (`- id - what is still wrong`; "None." if nothing), then
+`### Assessment` and on the next line `ok` (all solved) or `issue`, with one sentence why.
 """
 
 
@@ -78,6 +94,29 @@ def story_review(name):
     return name, ask("\n\n".join(parts), STORY / "reports" / f"{name}.md")
 
 
+def recheck(name):
+    """A second look, at the chapter's Critical and Important findings only; writes its verdict: fixed or issue."""
+    report = read(STORY / "reports" / f"{name}.md")
+    found = re.search(r"### Issues.*?(?=#### Minor|### Assessment)", report, re.S)[0]
+    lines = re.findall(r"^>> .*\n   .*$", read(STORY / "chapters" / f"{name}.txt"), re.M)
+    ids = [line.split(" | ")[0][3:] for line in lines]
+    wanted = set(re.findall(r"[a-z]+\d*[:-][\w.]+(?:-\d+)?", found))
+    near = {n for i, key in enumerate(ids) if key in wanted for n in range(i - 5, i + 6)}
+    shown = "\n".join(line for i, line in enumerate(lines) if i in near)
+    out = STORY / "reports" / f"{name}.recheck.md"
+    said = ask("\n\n".join([RECHECK, FIXES, "# glossary.md\n" + read("glossary.md"),
+                            f"# The findings on {name}\n" + found, "# The lines now\n" + shown]), out)
+    verdict = re.search(r"### Assessment\s*\n+\W*(ok|issue)\b\W*(.*)", read(out), re.I) if out.exists() else None
+    if verdict and not said.startswith("FAILED"):
+        word = "fixed" if verdict[1].lower() == "ok" else "issue"
+        path = STORY / "verdicts" / f"{name}.tsv"
+        path.parent.mkdir(exist_ok=True)
+        with ONE_AT_A_TIME:  # the gate keeps the verdicts' times in one file
+            path.write_text(f"{name}\t{word}\t{verdict[2].strip()}\n", encoding="utf-8", newline="\n")
+            qa_gate.forget_time(str(path))  # else a verdict with the same words as the last one counts as that one
+    return name, said
+
+
 def minors():
     """Files the reports' Minor notes in docs/polish.md, each once."""
     polish = ROOT / "docs/polish.md"
@@ -119,7 +158,7 @@ def main(argv):
         return apply(argv[1:])
     if argv[0] == "minors":
         return minors()
-    job = {"batches": batch_review, "story": story_review}[argv[0]]
+    job = {"batches": batch_review, "story": story_review, "recheck": recheck}[argv[0]]
     with ThreadPoolExecutor(3) as pool:
         bad = 0
         for name, result in pool.map(job, argv[1:]):

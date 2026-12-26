@@ -27,3 +27,9 @@
   PPSSPP doesn't check the block table, so prove the writer by recomputing the original's table byte for byte
   (weiss-schwarz-portable `tools/pgd.py`).
 - translation.md: names with no furigana can be heard: extract the voice line, run whisper with a hiragana `initial_prompt` ("ぜんぶ ひらがなで かきます ..."); it settled 焔花 = Honoka, 龍峯 = Tatsumine, 河遠 = Kawato.
+- translation.md: run `qa_gate.py init` on the story chapters right after the last text change and before the verdicts:
+  init stamps changed chapters with the current time, so older verdicts stop counting.
+- translation.md: `batches.py merge` skips a whole batch for one bad line and says so only in its output; compare the
+  number of entries without English with zero before calling the text done (two batches were missed for a while here).
+- graphics.md: the survey must list the disc pictures (ICON0, PIC0, PIC1, install icon) and save icons beside the game's
+  textures; a check that reads only texture rows calls the graphics done without them.

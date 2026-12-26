@@ -537,14 +537,14 @@
  {
   "id": "ev0384-144",
   "jp": "ありがとう！\\n{given}くんのおかげで元通りだよ！",
-  "en": "Thank you! They're back the way they were, all thanks to you, {given}-kun!",
+  "en": "Thank you! Everything's back the way it was, thanks to you, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-146",
   "jp": "元通り？",
-  "en": "Back the way they were?",
+  "en": "Back the way it was?",
   "box": "message"
  },
  {

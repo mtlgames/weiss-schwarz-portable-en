@@ -252,3 +252,28 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - しよみくじ -> Let's-Play Fortune (凄吉 / 超吉 / 特吉 / しよ吉 -> Awesome / Super / Special / Let's-Play Luck); 神デッキ -> god-tier deck; 「嫁」カード -> 'waifu' cards; キラカード -> shiny cards; リフレッシュダメージ -> refresh damage; 反省文 -> letter of apology; ヴァイスシュヴァルツ学 -> Weiss Schwarz Studies
 - マヘス -> Maahes; 学園動物園 -> academy zoo; 生物部 -> Biology Club; 医療班 -> medical team; ガキガキ君 -> Gakigaki-kun; ラプサンスーチョン -> Lapsang souchong; 幸せを３倍にするチカラ -> the power to triple happiness; 能美クドリャフカ -> Kudryavka Noumi; クラン・クラン -> Klan Klang; クロノ・ハラオウン -> Chrono Harlaown
 - 竜鐘狼道 -> Rodo Ryugane; 『ドラゴパラノイア』 -> 'Drago Paranoia'; 竜狼真決拳 -> True Dragon-Wolf Fist; 『剛拳レインボーグラップ』 -> 'Mighty Fist Rainbow Grapple'; 忍法・火遁の術 -> Ninja Art: Fire Style; 神回 -> god episode; 時代劇 -> samurai drama; 秋のコミ祭 -> Fall ComiFest; 勿体無い妖怪 -> Waste-Not Yokai
+- Gallery and records: 配置コンボ -> Position Combo; キャラクター紹介 -> Character Profiles; イラストアルバム -> Illustration Album; 思い出 (gallery) -> Memories; キャラクターメイク -> Character Creation; 転校手続き -> Transfer Procedures; 結果発表 -> Results; 褒賞CVP -> Reward CVP; 賞金 -> Prize; フィニッシュカード -> Finishing Card; タイトル愛 / カード愛 -> Title Love / Card Love; カードファイト持久力 / 瞬発力 -> Card Fight Stamina / Card Fight Burst Power; 学生証 / 教員証 -> Student ID / Faculty ID; 演出 -> Effects; 所持金 -> Funds; 小計 -> Subtotal
+- Tutorial boards: 第N講座 -> Lesson N; 永続 / 起動 / 自動能力 -> Continuous / Activated / Automatic Ability; ごほうびアイコン -> Reward Icons; フィーバーゾーン -> Fever Zone; 謎ボックス -> Mystery Box; 信頼度プラス -> Trust Plus; トドメのみ -> Finisher Only. Requests drawn there: "Place a card this Clock Phase", "Place any character this Main Phase", "Don't place a climax card"
+- Rules: 枠 -> slot; 領域 -> zone; レスト / スタンド / リバース状態 -> Rest / Stand / Reverse state; トリガーチェック -> trigger check; マーカー置場 -> marker area; 解決領域 -> Resolution Zone; スタンダード / サイド限定 / ネオスタンダード / タイトル限定構築 -> Standard / Side-Limited / Neo-Standard / Title-Limited construction; 特例カード -> special exception cards; ＥＭゲージ -> EM Gauge; アドホック通信対戦 -> Ad Hoc Fight
+- Items and menus: デッキホルダー黄 -> Deck Holder: Yellow; ヴァイス・黄パック -> Weiss Yellow Pack; 〜トライアル -> X Trial; ＴＤ改 -> TD Custom; 赤単 -> Mono-Red; ゲコ太 -> Gekota; 表示切替 -> Switch View; コモンＣＸ / レアＣＸ -> Climax Common / Climax Rare; 攻略数 -> Routes Cleared; 棄権する -> Withdraw; 中断データ -> Suspended Fight; 親機 -> host; 周回プレイボーナス -> New Playthrough Bonus
+| スキン | Skin | | | Item names |
+| スリーブ | Sleeves / sleeve | | | Item names |
+| Xボイス１ | X Voice 1 | | | |
+| ボイスセット | voice set | | | |
+| 金銀キャンペーン | Gold & Silver Campaign | | | |
+| パーフェクトサン | Perfect Sun | | | |
+| ミッシングムーン | Missing Moon | | | |
+| ワンダリングスター | Wandering Star | | | |
+| アンリエット・ミステール | Henriette Mystere | | | |
+| 清貧なる騎士の誉れ | Humble Knight's Honor | | | |
+| 勤勉なる騎士の誉れ | Diligent Knight's Honor | | | |
+| 高潔なる騎士の誉れ | Noble Knight's Honor | | | |
+| 幸運なる騎士の誉れ | Lucky Knight's Honor | | | |
+| 強運なる騎士の誉れ | Very Lucky Knight's Honor | | | |
+| 盛運なる騎士の誉れ | Supremely Lucky Knight's Honor | | | |
+| 御神札 | Talisman | | | |
+| 正体不明の歌姫 | Mystery Songstress | | | |
+| ミスコンテストのごほうび | Beauty Pageant Reward | | | |
+| 無限の剣製 | Infinite Creation of Swords | | | Climax name; the other climax is titled Unlimited Blade Works in the original |
+| コンフィグ | Settings | | | Menu word, in texts and pictures |
+| アタック宣言ステップ | Declare Attack Step | | | |

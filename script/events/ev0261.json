@@ -263,7 +263,7 @@
  {
   "id": "ev0261-86",
   "jp": "わたしの好きな{given}と菜々を\\n永遠に生かすことだって出来るのだ！",
-  "en": "I could even let the ones I love, you and Nana, live forever, {given}!",
+  "en": "I could keep the two people I love alive forever, {given}! You and Nana!",
   "box": "message",
   "speaker": "アリア"
  },
@@ -322,7 +322,7 @@
  {
   "id": "ev0261-101",
   "jp": "開発ナンバー、Ｇ－１０００。\\n『Ｇ線』とも読めるゆえ、アリアと名付けられた。",
-  "en": "My development number is G-1000. In Japanese, 'sen' means both 'thousand' and 'string.' Hence, Aria on the G String.",
+  "en": "My development number, G-1000, sounds like 'G string' in Japanese. So I was named Aria after 'Air on the G String'.",
   "box": "message",
   "speaker": "アリア"
  },
@@ -614,7 +614,7 @@
  {
   "id": "ev0261-177",
   "jp": "人ってのはね、生まれてなってるものじゃなく、\\n生まれてから、なっていくものなんだ。",
-  "en": "See, a human isn't something you are because you were born. It's something you become, after you're born.",
+  "en": "We're not born human, Aria. We become human, little by little, as we grow up.",
   "box": "message"
  },
  {

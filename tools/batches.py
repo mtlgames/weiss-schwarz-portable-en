@@ -283,8 +283,23 @@ def glossary():
     return rows
 
 
+@functools.cache
+def exceptions():
+    """{id: [start of a problem that is meant]} from script/exceptions.tsv (id, problem, reason)."""
+    out = {}
+    path = SCRIPT / "exceptions.tsv"
+    for ident, problem, reason in read_tsv(path) if path.exists() else []:
+        out.setdefault(ident, []).append(problem)
+    return out
+
+
 def problems(entry, en, terms):
-    """Every rule, on one line of English."""
+    """Every rule, on one line of English, less the exceptions."""
+    meant = exceptions().get(entry.get("id"), [])
+    return [p for p in rule_problems(entry, en, terms) if not any(p.startswith(m) for m in meant)]
+
+
+def rule_problems(entry, en, terms):
     jp = entry["jp"]
     if not en.strip():
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank

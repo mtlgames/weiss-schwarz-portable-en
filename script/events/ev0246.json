@@ -8,10 +8,10 @@
  {
   "id": "ev0246-23",
   "jp": "Ａｒｅ　ｙｏｕ　ｓｕｒｅ　ｔｈａｔ\\nｉｎｆｏｒｍａｔｉｏｎ？",
-  "en": "Are you sure that\\ninformation?",
+  "en": "Are you sure that information is correct?",
   "box": "message",
   "speaker": "？？？",
-  "status": "auto"
+  "status": "done"
  },
  {
   "id": "ev0246-25",

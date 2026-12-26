@@ -643,7 +643,7 @@
  {
   "id": "ev0335-232",
   "jp": "あやつが何故、わたしを{given}に\\nつきまとわせたか、ずっと考えておったが‥‥",
-  "en": "I have long been pondering why he made me follow you about, {given}...",
+  "en": "Ever since he told me, I have been pondering why he made me follow you about, {given}...",
   "box": "message",
   "speaker": "アリア"
  },
@@ -825,7 +825,7 @@
  {
   "id": "ev0335-277",
   "jp": "フフ‥‥やっとそう呼んでくれたな。",
-  "en": "Heh heh... At last, you have called me that.",
+  "en": "Ah... At last, you have called me Mama.",
   "box": "message",
   "speaker": "夜月マリ"
  },

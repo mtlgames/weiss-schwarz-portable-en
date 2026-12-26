@@ -29,7 +29,7 @@ def repo(tmp_path, monkeypatch):
     for name, value in {"ROOT": tmp_path, "TL": tmp_path / "work/tl", "SCRIPT": tmp_path / "script",
                         "GLOSSARY": tmp_path / "glossary.md"}.items():
         monkeypatch.setattr(batches, name, value)
-    caches = batches.name_keys, batches.traits, batches.card_names  # a test may replace the names
+    caches = batches.name_keys, batches.traits, batches.card_names, batches.exceptions  # a test may replace the names
     for cached in caches:
         cached.cache_clear()
     yield tmp_path
@@ -95,6 +95,16 @@ def test_batches_follow_the_chapters(repo):
     (repo / "docs/synopsis.md").write_text("## One\nscripts: b.json\n\n## Two\nscripts: a.json\n", encoding="utf-8")
     batches.main(["split"])
     assert [[r[0] for r in batches.read_tsv(p)][:1] for p in batches.existing()] == [["b"], ["a"], ["e:1"]]
+
+
+def test_an_exception_lifts_one_problem_of_one_line(repo):
+    batches.merge({"e:1": "Sakura"}, False)
+    (repo / "script/exceptions.tsv").write_text("e:2\tcard effects look for\ta reason\n", encoding="utf-8")
+    assert problems("e:2", "Miss Matou") == []
+    assert "unencodable" in problems("e:2", "Matou\u00e9")[0]
+    batches.exceptions.cache_clear()
+    (repo / "script/exceptions.tsv").write_text("e:3\tcard effects look for\ta reason\n", encoding="utf-8")
+    assert problems("e:2", "Miss Matou") != []
 
 
 def test_dialogue_fits_two_rows(repo):

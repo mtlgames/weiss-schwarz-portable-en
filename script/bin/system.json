@@ -2,85 +2,85 @@
  {
   "id": "b:de226342.0.4",
   "jp": "セーブデータ",
-  "en": "",
+  "en": "Save Data",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.5",
   "jp": "名前：○○○○○○　○○○○○○　○○月○週前半{br}所持金：＄○○○○○○　所持ＣＶＰ：○○○○○○{br}パートナー：天珀　翠子　信頼度Ｌｖ：○{br}総プレイ時間：○○:○○:○○",
-  "en": "",
+  "en": "Name: OOOOOO OOOOOO OO Mo O Wk Early{br}Funds: $OOOOOO CVP: OOOOOO{br}Partner: Suiko Ameku Trust Lv: O{br}Total Play Time: OO:OO:OO",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.6",
   "jp": "中断データ：",
-  "en": "",
+  "en": "Suspended Fight:　",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.7",
   "jp": "クリアデータ",
-  "en": "",
+  "en": "Clear Data",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.8",
   "jp": "体験版セーブデータの説明",
-  "en": "",
+  "en": "About the trial version's save data",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.9",
   "jp": "セーブデータを削除して、空き容量を確保しますか？",
-  "en": "",
+  "en": "Delete save data to free up space?",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.10",
   "jp": "セーブを続けますか？",
-  "en": "",
+  "en": "Continue saving?",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.11",
   "jp": "セーブを中止しますか？",
-  "en": "",
+  "en": "Cancel saving?",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.12",
   "jp": "ロードを中止しますか？",
-  "en": "",
+  "en": "Cancel loading?",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.13",
   "jp": "削除を中止しますか？",
-  "en": "",
+  "en": "Cancel deleting?",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.15",
   "jp": "体験版セーブデータ",
-  "en": "",
+  "en": "Trial Version Save Data",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.16",
   "jp": "名前：",
-  "en": "",
+  "en": "Name:　",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.17",
   "jp": "月",
-  "en": "",
+  "en": " (Month)　",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.18",
   "jp": "週",
-  "en": "",
+  "en": " (Week)　",
   "box": "messdatainfo"
  },
  {
@@ -93,37 +93,37 @@
  {
   "id": "b:de226342.0.22",
   "jp": "信頼度{i:ea5e}：",
-  "en": "",
+  "en": "Trust {i:ea5e}:　",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.23",
   "jp": "総プレイ時間",
-  "en": "",
+  "en": "Total Play Time",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.35",
   "jp": "クリア回数：",
-  "en": "",
+  "en": "Times Cleared:　",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.36",
   "jp": "追加データの読込みに失敗しました。{br}追加データを確認して下さい。",
-  "en": "",
+  "en": "Failed to load the additional data.{br}Please check the additional data.",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.37",
   "jp": "追加データの認証に失敗しました。{br}もう一度ダウンロードしてください。",
-  "en": "",
+  "en": "Failed to authenticate the additional data.{br}Please download it again.",
   "box": "messdatainfo"
  },
  {
   "id": "b:de226342.0.38",
   "jp": "追加データの読込みに失敗しました。{br}読込み中に記憶メディアが抜かれました。",
-  "en": "",
+  "en": "Failed to load the additional data.{br}The storage media was removed while loading.",
   "box": "messdatainfo"
  }
 ]

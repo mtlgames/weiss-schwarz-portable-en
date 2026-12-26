@@ -150,7 +150,7 @@
  {
   "id": "ev0364-53",
   "jp": "‥‥私、負けず嫌いでしつこいって\\nレッテルが貼られちゃってて、誘っても断られるの。",
-  "en": "...I've been labeled a sore loser who never knows when to quit, so even when I ask people, they turn me down.",
+  "en": "...People say I hate losing and never know when to quit, so they turn me down whenever I ask them to play.",
   "box": "message",
   "speaker": "史緒"
  },
@@ -163,7 +163,7 @@
  {
   "id": "ev0364-55",
   "jp": "だから、{given}君‥‥。\\nカードゲーム‥‥しよ？",
-  "en": "So, {given}-kun... Wanna play... a card game?",
+  "en": "So, {given}-kun... Let's play... a card game?",
   "box": "message",
   "speaker": "史緒"
  },
@@ -182,7 +182,7 @@
  {
   "id": "ev0364-59",
   "jp": "（負けず嫌いでしつこい‥‥か。）",
-  "en": "(A sore loser who never knows when to quit... huh?)",
+  "en": "(She hates losing and never knows when to quit... huh?)",
   "box": "message"
  },
  {

@@ -32,475 +32,475 @@
  {
   "id": "b:c52c1222.274.3",
   "jp": "これで決定してよろしいですか？",
-  "en": "",
+  "en": "Confirm this choice?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.274.4",
   "jp": "はい　決定します",
-  "en": "",
+  "en": "Yes, confirm",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.274.5",
   "jp": "いいえ　選び直します",
-  "en": "",
+  "en": "No, choose again",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.274.6",
   "jp": "すでに配置されているカードが{br}控え室に置かれますがよろしいですか？",
-  "en": "",
+  "en": "The card already placed there{br}will go to the waiting room. Is that OK?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.274.7",
   "jp": "はい　カードを配置します",
-  "en": "",
+  "en": "Yes, place the card",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.274.8",
   "jp": "いいえ　舞台を選び直します",
-  "en": "",
+  "en": "No, choose another stage slot",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.274.9",
   "jp": "フェイズを終了してよろしいですか？",
-  "en": "",
+  "en": "End this phase?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.274.10",
   "jp": "はい　フェイズを終了します",
-  "en": "",
+  "en": "Yes, end the phase",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.274.11",
   "jp": "いいえ　フェイズを続けます",
-  "en": "",
+  "en": "No, continue the phase",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.274.12",
   "jp": "ギブアップしますか？",
-  "en": "",
+  "en": "Give up?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.274.13",
   "jp": "はい　ギブアップします",
-  "en": "",
+  "en": "Yes, give up",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.274.14",
   "jp": "いいえ　ギブアップしません",
-  "en": "",
+  "en": "No, don't give up",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.3",
   "jp": "先攻・後攻を決めます",
-  "en": "",
+  "en": "Deciding who goes first",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.4",
   "jp": "山札からカードをドローします",
-  "en": "",
+  "en": "Drawing cards from the deck",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.5",
   "jp": "手札から控え室に置くカードを選んでください",
-  "en": "",
+  "en": "Choose cards from your hand to put into the waiting room",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.6",
   "jp": "相手が控え室に送るカードを選んでいます",
-  "en": "",
+  "en": "Your opponent is choosing cards to put into the waiting room",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.7",
   "jp": "舞台のキャラを{i:ea45}します",
-  "en": "",
+  "en": "{i:ea45} the characters on the stage",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.8",
   "jp": "手札からクロックに置くカードを選んでください",
-  "en": "",
+  "en": "Choose a card from your hand to put into your clock",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.9",
   "jp": "相手がクロックに置くカードを選んでいます",
-  "en": "",
+  "en": "Your opponent is choosing a card to put into the clock",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.10",
   "jp": "手札からプレイするカードを選んでください",
-  "en": "",
+  "en": "Choose a card from your hand to play",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.11",
   "jp": "相手がプレイするカードを選んでいます",
-  "en": "",
+  "en": "Your opponent is choosing a card to play",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.12",
   "jp": "キャラを配置する枠を選んでください",
-  "en": "",
+  "en": "Choose a slot to place the character in",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.13",
   "jp": "相手がキャラを配置する枠を選んでいます",
-  "en": "",
+  "en": "Your opponent is choosing a slot to place a character in",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.14",
   "jp": "手札からクライマックスを選んでください",
-  "en": "",
+  "en": "Choose a climax from your hand",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.15",
   "jp": "相手がクライマックスを選んでいます",
-  "en": "",
+  "en": "Your opponent is choosing a climax",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.16",
   "jp": "アタック宣言をするキャラを選んでください",
-  "en": "",
+  "en": "Choose a character to declare an attack with",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.17",
   "jp": "相手がアタック宣言をするキャラを選んでいます",
-  "en": "",
+  "en": "Your opponent is choosing a character to declare an attack with",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.18",
   "jp": "山札の一番上のカードをトリガーチェックします",
-  "en": "",
+  "en": "Trigger checking the top card of the deck",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.19",
   "jp": "相手が手札からプレイするカードを選んでいます",
-  "en": "",
+  "en": "Your opponent is choosing a card from their hand to play",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.20",
   "jp": "ダメージをチェックします",
-  "en": "",
+  "en": "Checking damage",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.21",
   "jp": "キャラ同士のバトルが発生しました",
-  "en": "",
+  "en": "A battle between characters has begun",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.22",
   "jp": "アンコールを行うか選んでください",
-  "en": "",
+  "en": "Choose whether to encore",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.23",
   "jp": "相手がアンコールを行うか選んでいます",
-  "en": "",
+  "en": "Your opponent is choosing whether to encore",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.24",
   "jp": "ターンを終了します",
-  "en": "",
+  "en": "Ending the turn",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.25",
   "jp": "レベル置場に置くカードを選んでください",
-  "en": "",
+  "en": "Choose a card to put into your level zone",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.26",
   "jp": "相手がレベルアップしました",
-  "en": "",
+  "en": "Your opponent leveled up",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.27",
   "jp": "リフレッシュが発生しました",
-  "en": "",
+  "en": "A refresh has occurred",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.28",
   "jp": "メッセージ",
-  "en": "",
+  "en": "Message",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.29",
   "jp": "{i:ea54}決定",
-  "en": "",
+  "en": "{i:ea54}Confirm",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.30",
   "jp": "{i:ea55}やめる",
-  "en": "",
+  "en": "{i:ea55}Cancel",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.31",
   "jp": "{i:ea55}戻る",
-  "en": "",
+  "en": "{i:ea55}Back",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.32",
   "jp": "{i:ea56}詳細",
-  "en": "",
+  "en": "{i:ea56}Details",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.33",
   "jp": "{i:ea57}終了",
-  "en": "",
+  "en": "{i:ea57}Finish",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.34",
   "jp": "{i:ea57}やめる",
-  "en": "",
+  "en": "{i:ea57}Cancel",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.35",
   "jp": "{i:ea57}戻る",
-  "en": "",
+  "en": "{i:ea57}Back",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.36",
   "jp": "{i:ea5c}{i:ea5d}中断",
-  "en": "",
+  "en": "{i:ea5c}{i:ea5d}Pause",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.37",
   "jp": "{i:ea54}選択",
-  "en": "",
+  "en": "{i:ea54}Select",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.38",
   "jp": "{i:ea55}閉じる",
-  "en": "",
+  "en": "{i:ea55}Close",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.39",
   "jp": "{i:ea55}終了",
-  "en": "",
+  "en": "{i:ea55}Finish",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.40",
   "jp": "キャラの入れ替え先を選んでください",
-  "en": "",
+  "en": "Choose a slot for the character swap",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.41",
   "jp": "相手がカードを入れ替えています",
-  "en": "",
+  "en": "Your opponent is swapping cards",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.42",
   "jp": "実行する効果を選んでください",
-  "en": "",
+  "en": "Choose an effect to use",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.43",
   "jp": "相手が実行する効果を選んでいます",
-  "en": "",
+  "en": "Your opponent is choosing an effect to use",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.44",
   "jp": "相手が手札から控え室に置くカードを選んでいます",
-  "en": "",
+  "en": "Your opponent is choosing cards from their hand to put into the waiting room",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.45",
   "jp": "{i:ea59}選択切替",
-  "en": "",
+  "en": "{i:ea59}Switch",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.46",
   "jp": "効果の対象を選んでください",
-  "en": "",
+  "en": "Choose a target for the effect",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.47",
   "jp": "相手が効果の対象を選んでいます",
-  "en": "",
+  "en": "Your opponent is choosing a target for the effect",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.48",
   "jp": "カードを確認したら終了してください",
-  "en": "",
+  "en": "Finish once you have checked the cards",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.4",
   "jp": "舞台",
-  "en": "",
+  "en": "Stage",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.5",
   "jp": "手札",
-  "en": "",
+  "en": "Hand",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.6",
   "jp": "控え室",
-  "en": "",
+  "en": "Waiting Room",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.7",
   "jp": "思い出置場",
-  "en": "",
+  "en": "Memory",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.8",
   "jp": "山札",
-  "en": "",
+  "en": "Deck",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.9",
   "jp": "ストック置場",
-  "en": "",
+  "en": "Stock",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.10",
   "jp": "クライマックス置場",
-  "en": "",
+  "en": "Climax Area",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.11",
   "jp": "クロック置場",
-  "en": "",
+  "en": "Clock",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.12",
   "jp": "レベル置場",
-  "en": "",
+  "en": "Level",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.13",
   "jp": "解決領域",
-  "en": "",
+  "en": "Resolution Zone",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.14",
   "jp": "マーカー置場",
-  "en": "",
+  "en": "Marker Area",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.17",
   "jp": "あなたのターン",
-  "en": "",
+  "en": "Your Turn",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.18",
   "jp": "相手のターン",
-  "en": "",
+  "en": "Opponent's Turn",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.19",
   "jp": "おねがいされていません",
-  "en": "",
+  "en": "There is no Request",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.20",
   "jp": "スタンドフェイズ",
-  "en": "",
+  "en": "Stand Phase",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.21",
   "jp": "ドローフェイズ",
-  "en": "",
+  "en": "Draw Phase",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.22",
   "jp": "クロックフェイズ",
-  "en": "",
+  "en": "Clock Phase",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.23",
   "jp": "メインフェイズ",
-  "en": "",
+  "en": "Main Phase",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.24",
   "jp": "クライマックスフェイズ",
-  "en": "",
+  "en": "Climax Phase",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.25",
   "jp": "アタックフェイズ",
-  "en": "",
+  "en": "Attack Phase",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.276.26",
   "jp": "エンドフェイズ",
-  "en": "",
+  "en": "End Phase",
   "box": "messdatainfo"
  },
  {
@@ -513,439 +513,439 @@
  {
   "id": "b:c52c1222.276.28",
   "jp": "ターン",
-  "en": "",
+  "en": "Turn",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.3",
   "jp": "カードを置く場所を選んでください",
-  "en": "",
+  "en": "Choose where to put the card",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.4",
   "jp": "山札の上に置く",
-  "en": "",
+  "en": "Put it on top of the deck",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.5",
   "jp": "控え室に置く",
-  "en": "",
+  "en": "Put it into the waiting room",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.6",
   "jp": "山札のカードをストックに置きますか？",
-  "en": "",
+  "en": "Put a card from your deck into your stock?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.7",
   "jp": "はい　ストックに置きます",
-  "en": "",
+  "en": "Yes, put it into my stock",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.8",
   "jp": "いいえ　置きません",
-  "en": "",
+  "en": "No, don't put it there",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.9",
   "jp": "山札からカードを引きますか？",
-  "en": "",
+  "en": "Draw a card from your deck?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.10",
   "jp": "はい　引きます",
-  "en": "",
+  "en": "Yes, draw",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.11",
   "jp": "いいえ　引きません",
-  "en": "",
+  "en": "No, don't draw",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.12",
   "jp": "控え室のキャラを１枚手札に戻しますか？",
-  "en": "",
+  "en": "Return 1 character from your waiting room to your hand?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.13",
   "jp": "はい　戻します",
-  "en": "",
+  "en": "Yes, return it",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.14",
   "jp": "いいえ　戻しません",
-  "en": "",
+  "en": "No, don't return it",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.15",
   "jp": "相手のキャラを選び手札に戻しますか？",
-  "en": "",
+  "en": "Choose one of your opponent's characters and return it to their hand?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.16",
   "jp": "はい　相手のキャラを選びます",
-  "en": "",
+  "en": "Yes, choose an opponent's character",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.17",
   "jp": "いいえ　相手のキャラを選びません",
-  "en": "",
+  "en": "No, don't choose an opponent's character",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.18",
   "jp": "効果の対象を山札の上に置きますか？",
-  "en": "",
+  "en": "Put the target of the effect on top of the deck?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.19",
   "jp": "はい　山札の上に置きます",
-  "en": "",
+  "en": "Yes, put it on top of the deck",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.20",
   "jp": "山札のカードをクロック置き場に置きますか？",
-  "en": "",
+  "en": "Put a card from the deck into the clock?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.21",
   "jp": "はい　クロック置き場に置きます",
-  "en": "",
+  "en": "Yes, put it into the clock",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.22",
   "jp": "このカードを手札に戻しますか？",
-  "en": "",
+  "en": "Return this card to your hand?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.23",
   "jp": "相手の控え室のカードを山札の上に置きますか？",
-  "en": "",
+  "en": "Put a card from your opponent's waiting room on top of the deck?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.24",
   "jp": "効果の対象をストックに置きますか？",
-  "en": "",
+  "en": "Put the target of the effect into the stock?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.25",
   "jp": "クロックのカードを控え室に置きますか？",
-  "en": "",
+  "en": "Put a card from the clock into the waiting room?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.26",
   "jp": "はい　控え室に置きます",
-  "en": "",
+  "en": "Yes, put it into the waiting room",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.27",
   "jp": "いいえ　控え室に置きません",
-  "en": "",
+  "en": "No, don't put it into the waiting room",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.28",
   "jp": "山札のカードをマーカーに置きますか？",
-  "en": "",
+  "en": "Place a card from your deck as a marker?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.29",
   "jp": "はい　マーカーに置きます",
-  "en": "",
+  "en": "Yes, make it a marker",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.30",
   "jp": "このカードがいた枠に{i:ea46}して置きますか？",
-  "en": "",
+  "en": "Put it {i:ea46} in the slot this card was in?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.31",
   "jp": "はい　置きます",
-  "en": "",
+  "en": "Yes, put it there",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.32",
   "jp": "いいえ　このカードを思い出にします",
-  "en": "",
+  "en": "No, put this card into memory",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.33",
   "jp": "相手の後列のキャラにフロントアタックしますか？",
-  "en": "",
+  "en": "Front Attack a character in your opponent's back stage?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.34",
   "jp": "はい　後列のキャラにフロントアタックします",
-  "en": "",
+  "en": "Yes, Front Attack a character in the back stage",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.35",
   "jp": "いいえ　しません",
-  "en": "",
+  "en": "No, don't",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.36",
   "jp": "このカードを思い出にしますか？",
-  "en": "",
+  "en": "Put this card into your memory?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.37",
   "jp": "はい　思い出にします",
-  "en": "",
+  "en": "Yes, put it into memory",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.38",
   "jp": "いいえ　思い出にしません",
-  "en": "",
+  "en": "No, don't put it into memory",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.39",
   "jp": "クロック置場のカード名に「スバル」を含むキャラを手札に戻しますか？",
-  "en": "",
+  "en": "Return a character with \"Subaru\" in its card name from your clock to your hand?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.40",
   "jp": "バトル相手を思い出に置きますか？",
-  "en": "",
+  "en": "Put the battle opponent into memory?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.41",
   "jp": "はい　思い出に置きます",
-  "en": "",
+  "en": "Yes, put it into memory",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.42",
   "jp": "クライマックスをストック置場に置きますか？",
-  "en": "",
+  "en": "Put the climax into your stock?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.43",
   "jp": "自分のキャラを控え室に置きますか？",
-  "en": "",
+  "en": "Put one of your characters into the waiting room?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.44",
   "jp": "バトル相手を{i:ea47}しますか？",
-  "en": "",
+  "en": "{i:ea47} the battle opponent?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.45",
   "jp": "はい　{i:ea47}します",
-  "en": "",
+  "en": "Yes, {i:ea47} it",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.46",
   "jp": "相手にダメージを与えますか？",
-  "en": "",
+  "en": "Deal damage to your opponent?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.47",
   "jp": "はい　与えます",
-  "en": "",
+  "en": "Yes, deal damage",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.48",
   "jp": "いいえ　与えません",
-  "en": "",
+  "en": "No, don't deal damage",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.49",
   "jp": "対象のキャラを山札の下に置きますか？",
-  "en": "",
+  "en": "Put the target character on the bottom of the deck?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.50",
   "jp": "対象のキャラをストック置き場に置きますか？",
-  "en": "",
+  "en": "Put the target character into the stock?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.51",
   "jp": "選択できる対象がありません",
-  "en": "",
+  "en": "There is no target to choose",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.52",
   "jp": "手札の《音楽》のキャラを控え室に置きますか？",
-  "en": "",
+  "en": "Put a <<Music>> character from your hand into the waiting room?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.53",
   "jp": "相手のキャラすべてを思い出にしますか？",
-  "en": "",
+  "en": "Put all of your opponent's characters into memory?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.54",
   "jp": "クロック置場のレベル2以下のキャラを舞台に置きますか？",
-  "en": "",
+  "en": "Put a level 2 or lower character from your clock on the stage?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.55",
   "jp": "対象のキャラを前列の空いている枠に動かしますか？",
-  "en": "",
+  "en": "Move the target character to an empty slot in the center stage?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.56",
   "jp": "はい　動かします",
-  "en": "",
+  "en": "Yes, move it",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.57",
   "jp": "いいえ　動かしません",
-  "en": "",
+  "en": "No, don't move it",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.58",
   "jp": "山札の上か下、どちらに置きますか？",
-  "en": "",
+  "en": "Put it on the top or the bottom of the deck?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.59",
   "jp": "山札の下に置く",
-  "en": "",
+  "en": "Put it on the bottom of the deck",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.60",
   "jp": "どちらの舞台のキャラを選びますか？",
-  "en": "",
+  "en": "Choose a character from which stage?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.61",
   "jp": "自分の舞台",
-  "en": "",
+  "en": "Your stage",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.62",
   "jp": "相手の舞台",
-  "en": "",
+  "en": "Your opponent's stage",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.63",
   "jp": "手札に加えるカードを選んで下さい",
-  "en": "",
+  "en": "Choose cards to put into your hand",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.64",
   "jp": "２枚のカードを手札に加える",
-  "en": "",
+  "en": "Put 2 cards into my hand",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.65",
   "jp": "３枚のカードを手札に加える",
-  "en": "",
+  "en": "Put 3 cards into my hand",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.66",
   "jp": "対象のカードをクロック置場から手札に戻しますか？",
-  "en": "",
+  "en": "Return the target card from the clock to the hand?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.67",
   "jp": "相手のストックのカードを控え室に置きますか？",
-  "en": "",
+  "en": "Put a card from your opponent's stock into the waiting room?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.68",
   "jp": "控え室の《死》のキャラを2枚まで手札に戻しますか？",
-  "en": "",
+  "en": "Return up to 2 <<Death>> characters from your waiting room to your hand?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.69",
   "jp": "控え室の《超能力》のキャラをストック置場に置きますか？",
-  "en": "",
+  "en": "Put a <<Psychic>> character from your waiting room into your stock?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.70",
   "jp": "効果がありませんでした",
-  "en": "",
+  "en": "There was no effect",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.71",
   "jp": "コストを支払いますか？",
-  "en": "",
+  "en": "Pay the cost?",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.72",
   "jp": "はい　コストを支払います",
-  "en": "",
+  "en": "Yes, pay the cost",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.73",
   "jp": "いいえ　コストを支払いません",
-  "en": "",
+  "en": "No, don't pay the cost",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.74",
   "jp": "バトル中のキャラを山札の下に置きますか？",
-  "en": "",
+  "en": "Put the character in battle on the bottom of the deck?",
   "box": "messdatainfo"
  }
 ]

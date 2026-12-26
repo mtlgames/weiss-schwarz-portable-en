@@ -3253,7 +3253,7 @@
  {
   "id": "e:1126c8",
   "jp": "だってあたしは、ありがとうをあなたに言いに来たんだから",
-  "en": "Because I came here to say thank you to you.",
+  "en": "Because I came here to thank you.",
   "box": "card-flavor",
   "card": "AB/W11-002"
  },
@@ -4192,7 +4192,7 @@
  {
   "id": "e:113b80",
   "jp": "『俺はちゃんと、生きがいを持って生きていたんだ。{br}生きる意味は、すぐそばにあったんだ…』",
-  "en": "'I really did live with something to live for. The meaning of my life was right beside me...'",
+  "en": "'I really did have something to live for.{br}What gave my life meaning was right there beside me...'",
   "box": "card-flavor",
   "card": "AB/W11-075"
  },
@@ -5782,7 +5782,7 @@
  {
   "id": "e:1161ec",
   "jp": "ママ、いい子",
-  "en": "There, There, Mama",
+  "en": "Good Girl, Mama",
   "box": "card-name",
   "card": "NS/W04-072"
  },
@@ -7750,7 +7750,7 @@
  {
   "id": "e:119110",
   "jp": "黒子「これからは二人で一緒に{br}一人前になってくださいます？」",
-  "en": "Kuroko: \"From now on, the two of us together... Will you become a full-fledged member with me?\"",
+  "en": "Kuroko: \"From now on, shall we work together{br}to become first-rate members of Judgment?\"",
   "box": "card-flavor",
   "card": "RG/W10-104"
  },
@@ -12560,7 +12560,7 @@
  {
   "id": "e:1208e0",
   "jp": "無限の剣製",
-  "en": "Unlimited Blade Works",
+  "en": "Infinite Creation of Swords",
   "box": "card-name",
   "card": "FS/S03-025"
  },
@@ -15577,7 +15577,7 @@
  {
   "id": "e:124fa4",
   "jp": "意地っ張りアリサ",
-  "en": "Arisa, Stubborn Girl",
+  "en": "Alisa, Stubborn Girl",
   "box": "card-name",
   "card": "N1/WE06-11"
  },
@@ -15647,7 +15647,7 @@
  {
   "id": "e:12514c",
   "jp": "アリサ・バニングス",
-  "en": "Arisa Bannings",
+  "en": "Alisa Bannings",
   "box": "card-name",
   "card": "N1/WE06-16"
  },
@@ -15703,7 +15703,7 @@
  {
   "id": "e:1252c0",
   "jp": "全力全開なのは",
-  "en": "Nanoha, Full Power",
+  "en": "Nanoha, Full Strength, Full Power",
   "box": "card-name",
   "card": "N1/WE06-20"
  },
@@ -15724,7 +15724,7 @@
  {
   "id": "e:12533c",
   "jp": "フェイト・なのは「せーーーのっ！」",
-  "en": "Fate & Nanoha: \"Ready, set...!\"",
+  "en": "Fate & Nanoha: \"One, two... THREE!\"",
   "box": "card-flavor",
   "card": "N1/WE06-21"
  },
@@ -15787,7 +15787,7 @@
  {
   "id": "e:125514",
   "jp": "受けてみて…これが私の、全力全開ッッッ！！",
-  "en": "Take this... This is my full powerrr!!",
+  "en": "Take this... Full strength... full powerrr!!",
   "box": "card-flavor",
   "card": "N1/WE06-27"
  },

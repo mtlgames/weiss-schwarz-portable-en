@@ -80,7 +80,7 @@
 4250_40EC0	2,264,176,24	0	tutorial_a_list	6.12 Shortcuts to Victory 1	alpha
 4250_40EC0	2,288,176,24	0	tutorial_a_list	6.13 Shortcuts to Victory 2	alpha
 4250_40EC0	2,312,176,24	0	tutorial_a_list	6.14 Shortcuts to Victory 3	alpha
-4250_40EC0	2,336,176,24	0	tutorial_a_list	6.15 Config	alpha
+4250_40EC0	2,336,176,24	0	tutorial_a_list	6.15 Settings	alpha
 # reward labels
 8097_C3588	42,12,70,28	0	tutorial_a_reward	Item	alpha
 8097_C3588	42,59,68,29	0	tutorial_a_reward	Money	alpha
@@ -91,7 +91,7 @@
 8097_C3588	160,170,90,30	0	tutorial_a_reward	Mystery Box	alpha
 # config screenshot
 656_458	82,2,96,20	0	shop_pause		rows
-656_458	68,2,124,21	0	shop_pause	Config	none
+656_458	68,2,124,21	0	shop_pause	Settings	none
 656_458	78,40,112,17	0	shop_opt		#bfbfbf
 656_458	65,57,125,142	0	shop_opt		#bfbfbf
 656_458	78,52,112,2	0	shop_opt		#959595
@@ -139,7 +139,7 @@
 507_2F70	78,160,18,34	0	shop_pause		copy:78,0
 507_2F70	161,160,23,34	0	shop_pause		copy:161,0
 507_2F70	96,160,65,34	0	shop_pause		#00000000
-507_2F70	60,166,136,32	0	tutorial_a_title	Config	none
+507_2F70	60,166,136,32	0	tutorial_a_title	Settings	none
 507_2F70	74,217,108,21	0	shop_pausesmall		rows
 507_2F70	50,220,156,19	0	shop_pausesmall	Game Speed	none
 507_2F70	50,238,156,19	0	shop_pausesmall		alpha
@@ -332,11 +332,11 @@
 10261_40C20	62,27,276,25	0	tutorial_a_call	The top card goes to your clock	none
 10261_40C20	204,119,122,28	0	tutorial_a_burst		rows
 10261_40C20	204,119,122,28	0	tutorial_a_burst	Shuffle	none
-10261_40C20	76,6,36,19	0	tutorial_a_zone		rows
+10261_40C20	76,0,36,26	0	tutorial_a_zone		rows
 10261_40C20	62,6,66,19	0	tutorial_a_zone	Center Stage	none
-10261_40C20	176,6,36,19	0	tutorial_a_zone		rows
+10261_40C20	176,0,36,26	0	tutorial_a_zone		rows
 10261_40C20	162,6,66,19	0	tutorial_a_zone	Center Stage	none
-10261_40C20	276,6,36,19	0	tutorial_a_zone		rows
+10261_40C20	276,0,36,26	0	tutorial_a_zone		rows
 10261_40C20	262,6,66,19	0	tutorial_a_zone	Center Stage	none
 10261_40C20	16,49,75,19	0	tutorial_a_zone		rows
 10261_40C20	16,49,75,19	0	tutorial_a_zone	Climax	none
@@ -344,12 +344,13 @@
 10261_40C20	364,198,50,23	0	tutorial_a_zone		rows
 10261_40C20	354,198,70,23	0	tutorial_a_zone	Waiting Room	none
 # Alarm
+11211_518E8	0,0,76,8	0	tutorial_a_ph		#101010
 11211_518E8	0,8,68,11	0	tutorial_a_ph	End Phase	rows
-11211_518E8	139,3,34,15	0	tutorial_a_zone		rows
+11211_518E8	139,0,34,19	0	tutorial_a_zone		rows
 11211_518E8	124,3,64,15	0	tutorial_a_zone	Center Stage	none
-11211_518E8	231,3,34,15	0	tutorial_a_zone		rows
+11211_518E8	231,0,34,19	0	tutorial_a_zone		rows
 11211_518E8	216,3,64,15	0	tutorial_a_zone	Center Stage	none
-11211_518E8	322,3,34,15	0	tutorial_a_zone		rows
+11211_518E8	322,0,34,19	0	tutorial_a_zone		rows
 11211_518E8	307,3,64,15	0	tutorial_a_zone	Center Stage	none
 11211_518E8	50,38,102,19	0	tutorial_a_zone		rows
 11211_518E8	50,38,102,19	0	tutorial_a_zone	Climax	none
@@ -360,7 +361,6 @@
 11211_518E8	0,201,54,19	0	tutorial_a_zone	Stock	rows
 11211_518E8	411,72,32,19	0	tutorial_a_zone	Deck	rows
 11211_518E8	403,176,48,18	0	tutorial_a_zone		rows
-11211_518E8	395,176,64,18	0	tutorial_a_zone	Waiting Room	none
 11211_518E8	180,113,34,16	0	tutorial_a_zone		rows
 11211_518E8	278,113,34,16	0	tutorial_a_zone		rows
 11211_518E8	180,74,140,27	0	tutorial_a_burst		rows
@@ -370,11 +370,12 @@
 11211_518E8	102,176,126,22	0	tutorial_a_call		#fffaf0
 11211_518E8	101,178,128,18	0	tutorial_a_call		#fffaf0
 11211_518E8	101,174,128,26	0	tutorial_a_call	[Alarm]	none
-11211_518E8	329,133,154,48	0	tutorial_a_call		#fffaf0
-11211_518E8	327,134,158,46	0	tutorial_a_call		#fffaf0
-11211_518E8	326,135,160,44	0	tutorial_a_call		#fffaf0
-11211_518E8	325,137,162,40	0	tutorial_a_call		#fffaf0
-11211_518E8	325,133,162,48	0	tutorial_a_call	While it is on top|of your clock	none
+11211_518E8	329,132,154,46	0	tutorial_a_call		#fffaf0
+11211_518E8	327,133,158,44	0	tutorial_a_call		#fffaf0
+11211_518E8	326,134,160,42	0	tutorial_a_call		#fffaf0
+11211_518E8	325,136,162,38	0	tutorial_a_call		#fffaf0
+11211_518E8	325,132,162,46	0	tutorial_a_call	While it is on top|of your clock	none
+11211_518E8	395,178,64,17	0	tutorial_a_zone	Waiting Room	none
 # Brainstorm
 1488_40EA0	88,8,156,46	0	tutorial_a_call		#fffaf0
 1488_40EA0	86,9,160,44	0	tutorial_a_call		#fffaf0
@@ -455,6 +456,10 @@
 1488_813E8	333,0,84,9	0	tutorial_a_zone		rows
 1488_813E8	400,28,60,18	0	tutorial_a_zone		rows
 1488_813E8	329,181,22,16	0	tutorial_a_zone		rows
+# cut-off panel labels at the bottom edge and under the Power plate
+1488_813E8	192,264,40,8	0	tutorial_a_zone		rows
+1488_813E8	296,264,40,8	0	tutorial_a_zone		rows
+1488_813E8	236,28,34,9	0	tutorial_a_zone		rows
 # markers
 2640_40EA0	188,38,142,26	0	tutorial_a_call		#fffaf0
 2640_40EA0	186,39,146,24	0	tutorial_a_call		#fffaf0
@@ -466,7 +471,7 @@
 2640_40EA0	185,145,148,46	0	tutorial_a_call		#fffaf0
 2640_40EA0	184,147,150,42	0	tutorial_a_call		#fffaf0
 2640_40EA0	184,143,150,50	0	tutorial_a_call	Its markers move|to the same slot	none
-2640_40EA0	238,104,36,19	0	tutorial_a_zone		rows
+2640_40EA0	238,101,36,24	0	tutorial_a_zone		rows
 2640_40EA0	226,104,60,19	0	tutorial_a_zone	Center Stage	none
 2640_40EA0	182,236,38,19	0	tutorial_a_zone		rows
 2640_40EA0	169,236,64,19	0	tutorial_a_zone	Back Stage	none
@@ -535,8 +540,15 @@
 # refresh happens
 10261_6D8	343,2,152,16	0	tutorial_a_msg		rows
 10261_6D8	330,2,164,16	0	tutorial_a_msg	The deck has been refreshed	none
-10261_6D8	32,118,310,35	0	tutorial_a_refresh		like:#c8ffd0,#80c088,#487850,#284830,#102818
-10261_6D8	342,118,154,35	0	tutorial_a_refresh		rows
+10261_6D8	32,119,464,1	0	tutorial_a_refresh		#70a878
+10261_6D8	32,120,464,2	0	tutorial_a_refresh		#406848
+10261_6D8	32,122,464,3	0	tutorial_a_refresh		#284830
+10261_6D8	32,125,464,6	0	tutorial_a_refresh		#1c3424
+10261_6D8	32,131,464,6	0	tutorial_a_refresh		#1c3424
+10261_6D8	32,137,464,12	0	tutorial_a_refresh		#183020
+10261_6D8	32,149,464,2	0	tutorial_a_refresh		#284830
+10261_6D8	32,151,464,1	0	tutorial_a_refresh		#406848
+10261_6D8	32,152,464,1	0	tutorial_a_refresh		#70a878
 10261_6D8	150,119,220,32	0	tutorial_a_refresh	Refresh!!	none
 10261_6D8	56,13,40,15	0	tutorial_a_hud	Level	cols
 10261_6D8	39,37,43,14	0	tutorial_a_hud	Clock	cols

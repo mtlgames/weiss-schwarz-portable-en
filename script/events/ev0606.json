@@ -145,7 +145,7 @@
  {
   "id": "ev0606-49",
   "jp": "さあさあ、つべこべ言わずに、\\n{given}くんもスリーブ装着装着！",
-  "en": "Come on, come on, no complaining! Put your sleeves on, {given}-kun, on, on!",
+  "en": "Come on, come on, no complaining! Sleeve up those cards, {given}-kun! Go, go!",
   "box": "message",
   "speaker": "史緒"
  },
@@ -198,7 +198,7 @@
  {
   "id": "ev0606-60",
   "jp": "（なんだかんだ言って、\\n　こーゆーのがリア充ってことなのかもな。）",
-  "en": "(Say what you will, maybe this is what they mean by living life to the fullest.)",
+  "en": "(Huh. Maybe this is what it's like to be one of those guys with an actual love life.)",
   "box": "message"
  }
 ]

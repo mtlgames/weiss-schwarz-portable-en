@@ -1,0 +1,1283 @@
+# Polish: Minor review notes
+
+- [ ] ev0021-44 - “A set Weiss Schwarz regulation” sounds bureaucratic for Kishi. Coordinate a more conversational rendering with ev0023-32 and ev0023-36.
+- [ ] ev0021-61 - Kishi's response to the girlfriend comparison would sound more natural as “Yeah, that's pretty much the idea.”
+- [ ] ev0071-34 - “That makes me happy” is unusually neutral for Aria. “That pleases me greatly!” would preserve her distinctive register.
+- [ ] ev0095-54 - “Squint” loses the suspicious, accusatory quality of Shio's stare.
+- [ ] ev0139-19 - “Fighting tournament” briefly suggests physical combat. “Card Fight tournament” would keep the terminology clear.
+- [ ] ev0140-46 - “I swear it on my vow” is redundant and distracts from the 'true friends' callback.
+- [ ] ev0165-31 - “Our second-year summer” sounds translated. “The last day of summer break in our second year” is more idiomatic.
+- [ ] ev0219-104 - “Head back to the dorm” would reinforce the earlier explanation that his family left him behind.
+- [ ] ev0223-42 - “This instinctive feeling of disgust” is unusually clinical for the hero's comic aside.
+- [ ] ev0231-39 - Consider matching ev0070-41's wording more closely to reinforce Aria's repeated declaration about Nana.
+- [ ] ev0234-42 - Calling December “the month teachers run” would make Serina's misunderstanding easier to follow even on branches that skip the explanation.
+- [ ] ev0400-58 - “Whispers reaching my eardrums” is stiff for the hero's closing complaint.
+- [ ] ev0401-51 - “I'm so glad we're on the same wavelength, man!” would sound more like Kishi, although the existing phrasing helps the misunderstanding.
+- [ ] ev0534-32 - “I won't feel easy” would read more naturally as “I won't feel at ease.”
+- [ ] ev0534-69 - Nishida's teasing approval could be livelier with “Ooh, I like that attitude! A little ambition never hurt anyone♪”
+- [ ] ev0621-26 - Shio unusually uses `{family}-kun`. The Japanese does too, so retain the supplied tag.
+- [ ] ev0626-34 - Minami unusually uses `{given}-kun`. Again, this matches the Japanese and should be retained.
+- [ ] ev0695-58 - “We do have the groundwork for it” sounds oddly technical for a teenager talking about childhood friendship. “Well, we've got some history together... I guess.”
+- [ ] ev0697-51 - “We're in danger of a situation” weakens the hero's mounting panic. “If she actually can, we could be in serious trouble...!”
+- [ ] ev0700-47 - Reverse the quoted sounds to make Serina's leap from Suiko's repeated “You” to the rapper's “YO” easier to follow. “...‘You’... ‘YO’...!?”
+- [ ] ev0826-18 - Use “track team” consistently with the glossary and ev0883-21.
+- [ ] ev0862-21 - “Today I started an independent research project” better accommodates the closing admission that he still needs to set a goal.
+- [ ] ev0875-22 - “It's barely more than a few musical ideas scribbled down” sounds more natural than “a score on the level of an idea memo.”
+- [ ] ev0911-26 - “Such a great form of gentle exercise!” would sharpen the accidental slight to the tai chi club's martial pride. Echo “gentle exercise” in ev0911-28.
+- [ ] ev0012-25 - Use the glossary's “disinfecting shower” for consistency.
+- [ ] ev0012-106 - The thought that Suzuka is pretty hardly warrants his frantic self-rebuke in the next line. Let him catch himself considering flirting after all.
+- [ ] ev0029-48 - “I thought you'd bite a little harder” sounds unnatural. “I thought you'd be a little more interested...” better conveys her disappointment.
+- [ ] ev0032-51 - “You're good at petting” sounds awkward. “You've got quite a touch!” keeps Suzuka encouraging and cheerful.
+- [ ] ev0032-56 - Keep “hesitated to touch it” here so the explicit claim that he was frightened comes later at ev0032-81.
+- [ ] ev0039-66 - “Imprint you on my brain” sounds overly clinical for the hero. “How could I not grow up thinking you were some kind of superhuman?” flows better.
+- [ ] ev0042-63 - “She sure has gotten big” is ambiguous in the swimsuit scene. “She sure has grown up” fits the childhood comparison.
+- [ ] ev0042-117 - “Mister, my turn next!” avoids an unintended double meaning.
+- [ ] ev0049-33 - Use the glossary's “mental training” instead of “image training.”
+- [ ] ev0049-34 - Match the preceding correction with “M-Mental training!?”
+- [ ] ev0053-46 - “That's summarizing it too much” sounds mechanical. “You're leaving out all the good parts, {given}-kun!” gives Suzuka's food tangent a livelier punchline.
+- [ ] ev0063-132 - “You remembered, well done” sounds stiff. “You remembered! Good boy, good boy.” better suits her teasing.
+- [ ] ev0063-145 - “Just as fun as this” is an awkward closing phrase for an otherwise tender Christmas scene.
+- [ ] ev0065-103 - “Will be told as that of a hero” blunts Kishi's grandiose declaration. “The world will remember Asao Kishi as a hero for all eternity!” has more force.
+- [ ] ev0099-41 - “These right-brained airheads” sounds more contemptuous than the hero's affectionate exasperation warrants.
+- [ ] ev0099-73 - “That airhead's slip-up” again feels unnecessarily harsh during their mutual embarrassment.
+- [ ] ev0102-80 - “This image of a prince that's been growing inside me” distracts from her wistful confession. “I've spent years imagining what my prince would be like” sounds more natural.
+- [ ] ev0105-47 - “The you of today” feels conspicuously translated. “But now I think you're ready to hear the truth” preserves the change in trust.
+- [ ] ev0108-92 - “Played the part of her” is awkward at an important confession. “Pretended to be her” would read more naturally.
+- [ ] ev0108-126 - Use the established wording “the battle that will decide the King” for consistency.
+- [ ] ev0151-106 - “Nope, not yet...” is slightly breezy for the hero's desperate return to consciousness. “No... Not yet...” would carry more weight.
+- [ ] ev0384-154 - The trailing “so......” leaves Suzuka's gratitude syntactically stranded. “It means... so much to me... More than you know...” would preserve her hesitation.
+- [ ] ev0413-30 - “...Oh, okay.” loses some of the hero's deadpan annoyance. Try “...Oh, really.”
+- [ ] ev0422-39 - “Since you were at the center” interrupts Suzuka's playful tactical analysis.
+- [ ] ev0427-41 - “One of the types I can't stand” sounds harsher and less conversational than Suzuka's usual delivery.
+- [ ] ev0430-44 - The repeated “embarrassed” obscures the shift from bashfulness to embarrassment at having taken her compliment seriously.
+- [ ] ev0532-93 - “To lead your field as a leader” is redundant.
+- [ ] ev0643-62 - “Keep getting along” sounds distant after her admission about closing the ten-year gap. Consider “I hope we can stay close... {given}-kun.”
+- [ ] ev0644-46 - “She sees Suzuka's skills as a rival's” makes the pastry-chef punchline unnecessarily difficult to follow.
+- [ ] ev0651-44 - “Since first thing in the morning” suggests his heart was already pounding before Suzuka's confession. “And it's only morning...” would preserve the timing.
+- [ ] ev0652-42 - “Please... and thank you” sounds slightly rehearsed during an otherwise beautifully hesitant exchange.
+- [ ] ev0147-89 - “You're greedy” sounds harsher than the hero's amused teasing about Suiko's ambition. Consider “You sure want it all!”
+- [ ] ev0158-40 - “A miniature model of how money flows” sounds academic for the hero's dry aside. “The rich get richer, in a nutshell” would land faster.
+- [ ] ev0179-42 - “No right of refusal whatsoever” feels unusually legalistic for his indignant protest.
+- [ ] ev0193-65 - “Give me back my feelings of gratitude” is awkward. “Then hand it back! All ten boxes of my gratitude!” would sharpen the joke.
+- [ ] ev0197-96 - “There wasn't one bit of what you want in that conclusion” is cumbersome during his emotional challenge.
+- [ ] ev0197-117 - Give “World Heritage Site” a clearer subject to strengthen the escalation from the national treasure joke at ev0143-39.
+- [ ] ev0198-84 - “Think positive!” would better reproduce the hero borrowing Suiko's characteristic imperative.
+- [ ] ev0201-67 - “Husband-and-wife routine” would sound more natural than “married couple's comedy act.” Update ev0201-70 alongside it.
+- [ ] ev0204-107 - Drop “all” from “defy all my calculations” to preserve the exact recurring phrase.
+- [ ] ev0214-103 - “I'll do it with the intention of conquering this weakness” is excessively cumbersome even for Suiko's earnest declaration.
+- [ ] ev0225-38 - “Do you want to see my face that little?” makes her affectionate accusation difficult to parse. “Are you that eager to be rid of me?” would read more naturally.
+- [ ] ev0230-150 - “Go out into the world outside” is redundant. “Finally see the outside world” would also echo ev0220-107 and ev0225-26.
+- [ ] ev0348-53 - “Choose my path by my own will” sounds unusually stiff for the hero. Try “I want to choose my own path in life, you know...”
+- [ ] ev0348-55 - Echo the revised wording with “...Choose your own path in life...” to preserve Suiko's thoughtful repetition.
+- [ ] ev0348-71 - “Finding the fifth side of a perfect square” preserves the geometry but could connect the joke more directly to her personality with “I guess even a square like Ameku-san has a fifth side...?”
+- [ ] ev0354-65 - “I'll spread some false information!” sounds overly clinical for the hero's desperate improvisation. “I'll bluff my way through this!” would sound more spontaneous.
+- [ ] ev0354-235 - Match the corresponding choice to the revised bluff wording.
+- [ ] ev0615-44 - “You're getting slack” is awkward American English. “You're slacking off” better suits her reprimand.
+- [ ] ev0707-30 - “Getting slightly fat” sounds harsher than Suiko's measured observation. “You've put on a little weight lately, haven't you?” would preserve her clinical directness.
+- [ ] ev0720-41 - The repeated “strong” makes Suiko's otherwise knowledgeable singing advice sound clumsy. “Give the loud passages plenty of power. After all, you're singing to be heard.”
+- [ ] ev0722-31 - “Too bad” sounds dismissive immediately after Suiko's hesitant invitation. “Aw, I'd love to, but I've got an errand to run for the modern Japanese teacher.” better anticipates his disappointment.
+- [ ] ev0735-44 - “A slapdash guy” sounds unnatural in the hero's thoughts. “She thinks I'm pretty careless, too” would land more naturally.
+- [ ] ev0742-34 - “Along a different vector” is excessively literal. “On a separate note, I simply cannot forgive people who cut corners when they clean.”
+- [ ] ev0940-21 - “An ominous feeling crossed the heart of every single person” loses the hero's dry comic timing. “One look at that smile, and the whole class knew we were in trouble...” would sharpen the setup.
+- [ ] ev0083-69 - Naming King Midas would help English readers recognize the barber's secret and understand the hole-digging callback at ev0086-62.
+- [ ] ev0086-41 - “These super girly poetry...” is grammatically awkward even as interrupted speech. Try “...These really girly books of poetry...”
+- [ ] ev0087-85 - “My face went pale blue” sounds unusually literal. Consider “I turned blue with horror” to preserve the escalating color joke.
+- [ ] ev0089-73 - Use the glossary's “spirit power” for 霊力.
+- [ ] ev0090-93 - “Let's laugh about it together” suggests finding the ordeal funny afterward. “Then let's share a laugh” better conveys their promised happiness.
+- [ ] ev0090-99 - Use “spirit power” here as well, preserving the connection to the Christmas measurement.
+- [ ] ev0092-173 - “A single bud of the invasion, nipped” is cumbersome for dramatic superhero narration. Try “Yet they had merely nipped one invasion attempt in the bud.”
+- [ ] ev0093-117 - “Finish line” would sound more natural than “goal” in a relay.
+- [ ] ev0161-75 - “Spend an enjoyable time together with everyone” is excessively stiff for this vulnerable admission. “I, too, wish I could join everyone and have some fun” would retain her formality.
+- [ ] ev0161-81 - Use “spirit power” for the measurement.
+- [ ] ev0161-83 - Echo “Spirit power?” to match Minami's preceding line.
+- [ ] ev0286-64 - “And there an opening is born” sounds translated. “Protective gear breeds complacency, and complacency leaves an opening” keeps her martial register and the later opening-in-her-heart joke.
+- [ ] ev0311-25 - “Your mission... I couldn't... help you... fulfill...” sounds awkward even allowing for interrupted breathing. Move “your mission” toward the end.
+- [ ] ev0321-31 - The nested rhetorical question blunts Minami's opening challenge. “Laughable! Without a human body to borrow, you are powerless! How dare you boast!?”
+- [ ] ev0321-158 - “Do not talk so big!” sounds unusually juvenile for Held Seelen. “Spare me your boasts, human!” better suits his contempt.
+- [ ] ev0321-170 - Consider “Fate never runs from us” for 運命 to distinguish it from the inherited 宿命 consistently rendered as “destiny.”
+- [ ] ev0341-33 - “I shall accept only the thought” is overly literal. “I appreciate the thought” preserves her courteous refusal.
+- [ ] ev0344-20 - “There's nobody here y...” reads like a truncated string. “There's nobody here ye...” makes the interruption clearer.
+- [ ] ev0441-27 - “I witnessed a seriously mysterious sight” is stiff for Kishi. “Man, I saw something really weird at the Culture Festival.”
+- [ ] ev0476-27 - “Any traits to look for?” sounds like card terminology. “Anything distinctive about it?” fits the missing phone.
+- [ ] ev0479-33 - “Class duty menu” should be “class duty checklist” or “list of class duties.”
+- [ ] ev0484-36 - Ending with “A brawny farmhand, a nobleman's daughter, and a forbidden...” would let both the hero's romance guess and Minami's improvised box story complete the setup naturally.
+- [ ] ev0485-44 - “Practice menu” should be “training routine.”
+- [ ] ev0485-45 - Likewise, “my own everyday training menu” should be “my usual training routine.”
+- [ ] ev0015-27 - “Depending on your answer, even if it's you” sounds translated. Give the hero a more natural, unfinished threat.
+- [ ] ev0015-105 - “Toilet, toilet” is less natural for an American teenager than “Bathroom, bathroom...!”
+- [ ] ev0018-125 - Replace the comma splice after “anywhere” with a period.
+- [ ] ev0034-119 - “I'm your first!?” has an unintended double meaning. Specify her first nonfamily contact.
+- [ ] ev0034-126 - Consider naming the broken lighter explicitly, since the preceding conversation focused on the phone.
+- [ ] ev0043-87 - “Bourgeois families” sounds unusually academic for the hero. “Rich families” would suit his aside better.
+- [ ] ev0043-118 - “The bad luck of us two” is awkward. “Our bad luck” is sufficient.
+- [ ] ev0057-69 - Use the glossary's “ICU” for 集中治療室.
+- [ ] ev0057-82 - Likewise, use “the ICU” in Nana's recollection.
+- [ ] ev0058-58 - “I'm afraid so...” would make Nana's resigned agreement clearer than the isolated “No...”
+- [ ] ev0059-86 - Frame the deliberately awkward motto as a quotation to preserve both the glossary wording and the subsequent grammar joke.
+- [ ] ev0067-113 - Nishida's explanation could use a slightly more casually cruel delivery to match her established voice and the trailing icon.
+- [ ] ev0077-59 - “I wonder just how harsh it was” leaves the source of the supposed criticism unclear. Consider “(Just how badly did he tell her off...?)”
+- [ ] ev0078-23 - “Get to the library by hallway” is awkward. “Get to the library without going outside” better sets up the covered-walkway callback.
+- [ ] ev0322-160 - “Pure-hearted” misses some of Nana's affectionate teasing. “Such a shy, innocent boy” better connects to their earlier finger-touching scene.
+- [ ] ev0322-188 - “We protected... the peace of the world” is stiff even for Nana. “We saved the world... didn't we...?” would sound more spontaneous.
+- [ ] ev0322-217 - “Give them something for all that cheering” sounds transactional. Suggest “Why don't you acknowledge all those cheers?”
+- [ ] ev0507-35 - Use “poor in spirit” to echo Alexandros's earlier insult at ev0075-55.
+- [ ] ev0507-37 - Match the preceding insult with “You are not poor in spirit at all, {family}-kun.”
+- [ ] ev0510-37 - “Honest-to-goodness young lady” underplays the wealth contrast behind the horse and missing-wallet jokes. Consider “Senpai really was born with a silver spoon in her mouth.”
+- [ ] ev0519-47 - “My hand slipped on a spike” can suggest a physical spike. “My aim was off when I spiked the ball...” makes the volleyball mishap clearer.
+- [ ] ev0098-68 - “I bet my whole youth on swimming” sounds translated. Keep the betting metaphor for Ei's comeback, but try “I staked my whole youth on swimming...”
+- [ ] ev0101-35 - “A solid foundation for my music career” sounds unusually corporate for Ei, even when addressing a teacher.
+- [ ] ev0109-93 - Clarify that training a suitable vessel is unprecedented, since Ei has just named several historical vessels.
+- [ ] ev0109-137 - “That obsession of his bore fruit” and “got to where it was just about to be published” slow the buildup to her father's betrayal.
+- [ ] ev0109-237 - “Taste that kinda sadness” sounds uncharacteristically literary. Echo the heartbreak wording from ev0101-70.
+- [ ] ev0111-38 - “Thanks to that” makes three years apart sound like the reason for her success. “I've done pretty well for myself on the indie scene since then” reads more naturally.
+- [ ] ev0112-105 - “Will be told as that of a hero” is cumbersome even for Kishi's grandiose register. Try “The world will hail Asao Kishi as a hero for all eternity.”
+- [ ] ev0113-102 - Use “jump in” for 飛び入り, matching the glossary and Summer Fest terminology.
+- [ ] ev0113-118 - Likewise, replace “as a walk-on” with “jumped in” to preserve the parallel between her two festival appearances.
+- [ ] ev0117-104 - “Garbage” would set up the recurring “gaaarbage guys” nickname more directly than “trash.” Adjust ev0117-106 to match.
+- [ ] ev0118-44 - “Christmas Special Live” reads like untranslated concert advertising. “Ei Erizawa's Christmas Special” would sound more natural.
+- [ ] ev0153-32 - The flat symbol ♭ has become a musical note. Restore it if the font supports it.
+- [ ] ev0299-36 - “Some CDs I recommend” sounds unusually formal for Ei. “Some CDs I think you'll dig” fits better.
+- [ ] ev0300-35 - “Keepin' my voice in shape” would strengthen the connection between the cough drops and Aria's later warning about Ei's throat.
+- [ ] ev0303-61 - “What I didn't know at the time was the fury of” is cumbersome for the hero's mock-dramatic narration.
+- [ ] ev0327-62 - “The way you give it off” sounds pedestrian for Held Seelen. “Such fury is wasted on a human” would retain his contempt.
+- [ ] ev0327-122 - Give Ei's reluctant admission that she needs help a proper opening ellipsis and pause instead of “....Sorry”.
+- [ ] ev0327-242 - “Pretty comfy” risks making the hero's brush with oblivion sound frivolous. “It actually felt pretty good” preserves his casual delivery.
+- [ ] ev0327-321 - Replace the literal tilde after “old bean” with drawn-out letters per the punctuation ruling.
+- [ ] ev0554-29 - “Can't go down a rank” sounds like a game mechanic. “Can't go back to the cheap stuff” better suits Ei's enthusiasm for audio equipment.
+- [ ] ev0558-19 - “~~...” leaves the Japanese sound notation untranslated. A low “Grrrr...” would establish her mood.
+- [ ] ev0572-41 - “Shall we get started?” is unusually genteel for Ei. “All right, ready to start?” fits her teaching voice.
+- [ ] ev0235-39 - “At last, we finally meet” doubles the same emphasis. Keep the hero's quotation at ev0235-44 synchronized if polished.
+- [ ] ev0242-23 - Use the glossary's “Lunch B.”
+- [ ] ev0247-42 - The hero's moral objection would land more cleanly as “Besides, I don't want to live longer by stealing time from someone else's life.”
+- [ ] ev0251-34 - “How much opportunity we are losing” sounds translated. “What this delay is costing us” would sharpen Aria's reprimand.
+- [ ] ev0254-41 - The repeated “you know” sounds conversationally generic for Aria, even allowing for her insistence.
+- [ ] ev0257-84 - “Stop talking to yourself forever” is unnatural. “Enough muttering to yourself” would preserve the impatient cat voice.
+- [ ] ev0261-93 - “For this 'human shape' which that person created” makes the transition into her confession unnecessarily difficult to follow.
+- [ ] ev0261-137 - “Forced duty and mission upon me” could echo the birthday outburst more directly with “forced all those duties on me.”
+- [ ] ev0261-156 - Use “science and the occult.”
+- [ ] ev0262-134 - The reversed “riches to rags” idiom works, though “Was that the whole joke!?” would sound more natural than explicitly calling it a pun.
+- [ ] ev0264-39 - Use the glossary's “letter of apology.”
+- [ ] ev0264-51 - “More than half of it was, in fact, of my own will” makes Aria's shy confession overly clinical. “More than half the time, it was because I wanted to...” would soften it.
+- [ ] ev0277-165 - “Here we disperse” sounds like dismissing an assembly. “Here we must part for today” better suits her reluctant farewell.
+- [ ] ev0297-78 - Use singular “barrier” to match Nana undoing it at ev0335-119 and Aria thanking her at ev0335-298.
+- [ ] ev0297-97 - “I don't think it's a pity one bit” weakens the hero's defiant comeback. Try “Well, I'm not sorry in the slightest, {kishi}.”
+- [ ] ev0335-97 - “Carve out your own future” would make the verbal connection to Aria's despair at ev0335-109 more immediate.
+- [ ] ev0335-105 - Repeating “fading away” for both consciousness and self would restore the Japanese escalation.
+- [ ] ev0335-212 - “The charging of that power has already been completed” sounds bureaucratic at the moment Aria springs her trap.
+- [ ] ev0335-286 - “Youuuuu!!” would distinguish Held Seelen's furious outburst from the hero's “you bastard” two lines later.
+- [ ] ev0371-43 - “I was praised!” sounds detached for Aria's delighted childish outburst. “You praised me!” would feel more spontaneous.
+- [ ] ev0390-61 - Use the glossary's “letter of apology” for 反省文.
+- [ ] ev0658-49 - “That side of her seems so precarious” is unusually abstract for the hero's affectionate concern.
+- [ ] ev0663-48 - "Give me back my happy feelings" sounds childish even for the hero's exaggerated reaction. Consider "Give me back that warm, fuzzy feeling!!"
+- [ ] ev0663-52 - "My thinking was getting pulled" makes the closing realization unnecessarily cumbersome.
+- [ ] ev0665-43 - Remove "too." The earlier revelation was conspicuously vague, making the sudden specificity surprising.
+- [ ] ev0665-56 - The narration switches from present to past tense within the same thought.
+- [ ] ev0666-57 - Use single quotation marks around 'this time' to match the glossary's punctuation convention.
+- [ ] ev0669-51 - "No. Good!" is an awkward emphatic refusal. "No. Way!" would land better.
+- [ ] ev0670-56 - Replace the trailing tilde with drawn-out letters, as specified in the glossary. The same applies at ev0670-73 and ev0670-111.
+- [ ] ev0671-34 - "That is the kind of most wonderful dream it was" interrupts the romantic setup. Consider "...And that was my most wonderful dream."
+- [ ] ev0674-34 - "Go do yakisoba bread together" is awkward. "How about a little yakisoba bread date, then?" would preserve the playfulness, though "date" makes the implication slightly more explicit.
+- [ ] ev0674-72 - "Every last bread" should be "every kind of bread."
+- [ ] ev0716-29 - "I am detecting with my crystal ball as I go" sounds incomplete. Consider "I am conducting a search with the aid of my crystal ball."
+- [ ] ev0717-29 - "Some 3 papers" reads unnaturally. "I shall be presenting three papers myself" preserves Aria's casual confidence.
+- [ ] ev0233-24 - Capitalize “Summer ComiFest” consistently with the glossary and later scenes.
+- [ ] ev0233-27 - “I can hardly wait” reads more naturally, even in Serina's exuberant register.
+- [ ] ev0233-47 - “A Russian just shot down my pun...” avoids explicitly calling the English rhyme a Japanese pun.
+- [ ] ev0246-27 - Check the literal `\n` against the project's dialogue formatting conventions.
+- [ ] ev0252-47 - “So that thing actually does something...?” would reinforce the accessory reveal.
+- [ ] ev0260-45 - “Then switch to Ability Cancelers! They're designed for the Gifted!” would sound more like an urgent command.
+- [ ] ev0268-138 - Use the glossary's exact “The battle that will decide the King.”
+- [ ] ev0271-43 - “I've been wantin' a figure of this hero!!” avoids the unintended ambiguity of “this hero's figure.”
+- [ ] ev0275-137 - “Please... answer me...” would convey the frightened plea more effectively than “meee.”
+- [ ] ev0275-195 - “And I'm...!” would tighten the alternating superhero declaration.
+- [ ] ev0287-72 - “You're an angel up in heaven, {given}-san!” would give the hero's “I'm not dead yet” a clearer setup.
+- [ ] ev0295-187 - “That's why they sent you here just late enough to miss the physical exams...” would sharpen the callback to Kishi's April joke.
+- [ ] ev0328-68 - “Sorry, when you went to the trouble of suggesting it” is an awkward apology. “Sorry. I know you went out of your way to suggest it.”
+- [ ] ev0334-25 - “Really runnin' for real” sounds inadvertently repetitive. “I'm just wonderin' if they're really givin' it their all...”
+- [ ] ev0334-55 - “Pointlessly faaast” is stiff for the hero's startled reaction. “Wh-Why's she so ridiculously faaast!!”
+- [ ] ev0750-27 - “There's no life in the ends of her sentences” would land better as “(Even her usual verbal tics sound exhausted...)”
+- [ ] ev0753-27 - The dangling comma between strings of ellipses looks like a formatting error. Preserve the indistinct muttering.
+- [ ] ev0754-36 - “Trigger some kind of weird plot flag” is opaque. Consider making the implication of addressing people in the sky a little clearer.
+- [ ] ev0766-42 - “The releases ... are concentrated in this month” sounds unusually bureaucratic for Serina's passionate complaint.
+- [ ] ev0772-41 - “What the things you like... are like” distracts from the hero's shy admission. “You know... what it is you love so much about those shows, {eg}...”
+- [ ] ev0778-31 - Restore the glossary's “first shrine visit of the year” and shorten the surrounding wording.
+- [ ] ev0779-28 - Restore “first shrine visit of the year” here as well, preserving the winter-break callback.
+- [ ] ev0781-37 - Check the explicit `\n` and restore the opening six-dot pause. The hero's silence matters here.
+- [ ] ev0785-31 - “Ya do have the gift” risks suggesting the supernatural Gift terminology where Serina is teasing him about his talent for guessing.
+- [ ] ev0016-93 - “They appear” clashes with the singular ghost setup and subsequent “It appeared.” Use “Something shows up here...”
+- [ ] ev0019-114 - “What they call, as it were” sounds unusually scholarly for Shio. Try “Ooh! So you two are what they call childhood friends!?”
+- [ ] ev0097-87 - “Mm-hmm” reads as agreement. A quiet “Mm-hehe...” would better foreshadow Nishida's satisfaction at ev0135-94.
+- [ ] ev0123-51 - Restore the callback to the hero questioning his manhood at ev0123-47 with “Yeah! Now that's a man!”
+- [ ] ev0126-87 - “Life counseling corner” sounds translated. “An impromptu advice session” fits the hero's aside.
+- [ ] ev0130-79 - “I'm a man, too” awkwardly implies Shio is one. Try “I've got my pride as a man!”
+- [ ] ev0133-106 - “Let's keep at it, Shio-chan!” would reinforce his promise to help her improve.
+- [ ] ev0136-57 - “As super weak as that” is awkward. “Fleecing someone who's that weak!” keeps the classmates' dismissive tone.
+- [ ] ev0137-62 - Use “How is she that much taller...?” to establish the adapted height joke consistently.
+- [ ] ev0144-126 - “Nothing that carefree” weakens the sudden return to alarm. Try “I don't think that's anything to celebrate... If it were, why would everyone have collapsed?”
+- [ ] ev0154-114 - “Everyone's stares really sting...” would give Shio's sunburn complaint on the next line a stronger verbal setup.
+- [ ] ev0296-49 - “The acclaimed weakest player” sounds awkward. “Famous for being the weakest player” would make Kishi's sarcasm clearer.
+- [ ] ev0332-167 - “So, that being the case” is unusually formal for the hero's newly recovered, cocky battle voice.
+- [ ] ev0332-236 - “What satisfied sleeping faces” sounds unnatural for Nana. “They look so content in their sleep” would suit her gentleness.
+- [ ] ev0356-36 - “Tied up in your own values” sounds abstract for Shio. “Too set in your ways” would keep her advice accessible.
+- [ ] ev0591-27 - “That's the spot for a comeback” reads like commentary on translation mechanics. “Okay, even she knows that was ridiculous” would land more naturally.
+- [ ] ev0592-19 - The unfinished “do you ever” repeats unnecessarily at the beginning of ev0592-22.
+- [ ] ev0598-44 - “(Gulp) goes my throat” makes Serina's playful self-narration awkward. “(Gulp!) And here I am, watchin' in suspense!” would flow better.
+- [ ] ev0611-30 - “Totally different from always” is unnatural. “Today's nothing like usual!” retains her emphatic denial.
+- [ ] ev0611-36 - Match the preceding correction with “Shio-chan really was nothing like her usual self today.”
+- [ ] ev0612-39 - “It is tooo♪” can momentarily read as agreement with the accusation. “It is too fair♪” makes her playful contradiction explicit.
+- [ ] ev0625-43 - The imitation of Suiko would be sharper as “As Ameku-san would say, 'Pay attention to your deck count!'”
+- [ ] ev0635-33 - “All humanity are card game buddies” sounds grammatically distracting. “All of humanity's one big group of card game buddies!” keeps Shio's grandiose proverb.
+- [ ] n:ev0269-73 - “Boy of the Couple” sounds unnatural. Use “Boyfriend.”
+- [ ] n:ev0269-78 - Likewise, use “Girlfriend” for the matching speaker.
+- [ ] n:ev0286-35 - Expand “Univ.” to “University” under the glossary’s no-abbreviations ruling.
+- [ ] n:ev0295-66 - “Mysterious Voice's Owner” is awkward. “Source of the Mysterious Voice” preserves the anonymity.
+- [ ] e:10ca08 - Match the tutorial wording, “Place a card this Clock Phase.”
+- [ ] e:10ca7c - Match the tutorial wording, “Place any character this Main Phase.”
+- [ ] e:10ce60 - “Don't get hit by a Damage Cancel” sounds unnatural. Consider “Don't let your opponent cancel any damage this Attack Phase.”
+- [ ] b:5545edf6.371.15 - Restore “The False Songstress” and “The Wings of Goodbye” to match the credits and glossary. Flag any width problem separately.
+- [ ] b:a8e7fcc8.221.28 - Restore “A Certain Magical Index / A Certain Scientific Railgun” to match the collection screen and credits.
+- [ ] b:de226342.0.7 - “Clear Data” can suggest deletion alongside the save management prompts. “Completed Game Data” would distinguish it more clearly.
+- [ ] b:2381fee1.25.21 - Restore `{br}` before “Is that OK?” to match the other tournament confirmations.
+- [ ] b:2381fee1.25.27 - Expand “AB” to “Angel Beats!” to match the calendar entries and glossary.
+- [ ] b:d24d7f85.300.23 - Both series names are abbreviated despite their full names appearing elsewhere.
+- [ ] b:d24d7f85.301.14 - The repeated allowance setup through .16 is cumbersome. “Today's the day I find out if having such fickle parents is a blessing or a curse” would give the joke a quicker rhythm.
+- [ ] b:d24d7f85.301.25 - “My flexible positive thinking” and “soft overcomes hard” sound translated. A willow-and-oak proverb could preserve the contrast between their personalities.
+- [ ] b:d24d7f85.301.29 - “The glares from the girls who are Shiba-san fans hurt” would land better as “Shiba-san's fangirls have been glaring daggers at me lately...”
+- [ ] b:d24d7f85.301.41 - “My body really can't take it” sounds unnecessarily suggestive. “I'll wear myself out at this rate...” fits the established tone.
+- [ ] b:d24d7f85.301.44 - “Some unlucky trouble” is awkward. “I won't let a little bad luck get the better of me” keeps the hero's resolve.
+- [ ] b:d24d7f85.301.49 - “Lets me be pretty good friends with her” makes their growing friendship sound oddly contractual. “I think Erizawa-senpai and I have gotten pretty close” reads more naturally.
+- [ ] b:cb1c14a1.140.15 - Use “hates running with a pack” to preserve Ei's recurring expression across her profiles.
+- [ ] b:316c4d80.2.25 - “And next, and next...” sounds mechanical. “Next up, next up...” better captures Shiyoko's enthusiasm.
+- [ ] b:52bd73a1.2.29 - “No matter what the last condition, color, says” is cumbersome. “You can ignore the color condition!” keeps her explanation brisk.
+- [ ] b:8fb292d3.2.62 - “You can't use the card” sounds contradictory when .65 demonstrates its usefulness. “You can't play that card for the rest of the game” would clarify the distinction.
+- [ ] b:8fb292d3.2.88 - The Backup instructions appear after Lesson 3's closing remarks in both languages. Verify that the game displays this entry immediately after .68, where its opening “though” belongs.
+- [ ] b:951f0fe3.2.35 - “Let's try it!” loses the explicit choice between the two abilities just introduced. “Let's try the activated ability first!” would improve the transition.
+- [ ] b:951f0fe3.2.45 - The repeated “abilities” and lengthy comparison make Shiyoko sound unusually textbook-like. Shorten the explanation of the trade-off.
+- [ ] b:4810ee91.2.13 - “This is finally the last tutorial that I'll be explaining” sounds relieved. “This is our last lesson together...” better prepares her wistful farewell.
+- [ ] b:4810ee91.2.29 - “Stand your characters in the Rest state back up” is awkward. “Bring your characters from the Rest state back to the Stand state!” reads more naturally.
+- [ ] b:4d9a67b8.2.12 - “Climax effects” could mean gameplay effects after Lesson 3's demonstration. “Climax animations” would distinguish the presentation setting.
+- [ ] b:ef9ef69c.0.205 - Serina repeats “pardner” across both lines. Opening with “Might I trouble you with a Special Request, good sir?” would make her sudden cowboy turn funnier.
+- [ ] b:ef9ef69c.0.349 - Ei's “What should I pick” sounds unusually neutral. “What'll it be...” better suits her lazy drawl.
+- [ ] b:4801729b.89.4 - Expand “Op.” to “Operation” to follow the glossary's abbreviation ruling.
+- [ ] b:4801729b.111.4 - Standardize “iM@S” to “THE IDOLM@STER” here and at .113.4, matching the Trial deck.
+- [ ] b:14ef4ee1.0.45 - Standardize THE IDOLM@STER deck holder names across all four colors.
+- [ ] b:14ef4ee1.0.69 - Restore “Deck Holder” here and at .71 to match the red and blue Macross Frontier variants.
+- [ ] b:7c6d1018.0.153 - Change the stat label “Money” to “Funds” here and at .163, matching the surrounding rewards.
+- [ ] e:10e8a8 - “Researching the history of the past” is unnecessarily repetitive.
+- [ ] e:10eed4 - “Includeddd” stretches an awkward consonant. Move the drawl to “easy.”
+- [ ] e:10fb0c - “With my singing of” sounds unusually stiff for Iori's confident flirtation.
+- [ ] e:110d64 - “Broken the 3 mark” obscures the joke about Makoto's wonderfully modest milestone.
+- [ ] e:11218c - “Watch my future” feels literal and distant for Chihaya's earnest appeal.
+- [ ] e:114328 - “Eggzotic” introduces an unexplained egg joke into Kud's deliberately childish pronunciation.
+- [ ] e:114784 - Beginning with “Fate” makes the narration easy to mistake for a reference to Fate Testarossa.
+- [ ] e:11b588 - Standardize “Xmas Party” with the other Christmas Party card titles.
+- [ ] e:11f710 - “This is the time... I always... wanted...” could express Fate's longing more naturally. Restore the single quotation marks, too.
+- [ ] e:121ef4 - Consider echoing “All the World's Evils” from e:11c964 more closely.
+- [ ] e:1259e0 - “Turned into” followed by “transformed” blurs the distinction between performing as a Valkyrie and demonstrating its transformation.
+- [ ] e:125b54 - The Japanese question mark is intentional, but check against the binding Shiyoko catchphrase punctuation.
+- [ ] a:8 - Nested double quotation marks make `"Yagami Family" Signum` difficult to read. This recurs throughout the chapter. Use distinct outer and inner quotation marks.
+- [ ] a:93 - Specify “their deck” when returning an opponent's card, consistently with a:37. Similar ambiguity recurs in other deck-placement effects.
+- [ ] a:178 - Use “2 or more copies of "Detour"” for natural English. The same construction recurs at a:444 and a:735.
+- [ ] a:533 - The Japanese name condition 涼 can also occur in names romanized as Suzumiya or Suzuka. Check eligible cards before restricting the displayed condition to “Ryo.” The same concern applies to a:548.
+- [ ] a:654 - Change “put them in separate slots” to “put each chosen character in a separate slot” to clarify the repeated selection.
+- [ ] a:709 - “If there is at most 1 climax in your waiting room” reads more naturally.
+- [ ] a:914 - Specify “your opponent's deck” for the first placement to distinguish it from the subsequent search of your own deck.
+- [ ] ev0014-87 - The introductory phrase makes “contact” the grammatical shrine maiden. Consider “'As a chosen shrine maiden, I lose my purity and power if I touch a boy.'”
+- [ ] ev0021-19 - “Puts Weiss Schwarz to use” sounds unnecessarily mechanical for the tournament introduction.
+- [ ] ev0021-29 - “Man, you're stiff as a board. That's not like you.” would sound more like Kishi.
+- [ ] ev0021-44 - “Under a set Weiss Schwarz regulation” is a calque. Prefer “under a specific set of Weiss Schwarz rules.”
+- [ ] ev0023-32 - Match the revised terminology in ev0021-44 with “those 'specific rules' you mentioned.”
+- [ ] ev0023-36 - “Don't you dare miss it” sounds threatening for friendly advice. Prefer “Make sure you check it, okay?”
+- [ ] ev0041-20 - Specify “28 degrees Celsius” on first mention to avoid confusion for American readers.
+- [ ] ev0070-89 - “Let us enjoy a leisurely time” is stiff even for Aria. “Let the three of us sit and chat at our leisure.” preserves her register.
+- [ ] ev0071-81 - “Nope” is unusually casual for the hero reassuring a senior. “Of course we aren't.” fits better.
+- [ ] ev0095-54 - 「ジト目」 conveys a suspicious stare. “Don't give me that look...” captures it better than “squint.”
+- [ ] ev0103-53 - 「はあっ？　ジャンケンだあ？」 has more incredulous drawl than the translation conveys. Consider “Haaah? Rock-paper-scissors!?”
+- [ ] ev0139-19 - “Fighting tournament” suggests physical combat. “End-of-year Card Fight tournament” would make the event clearer.
+- [ ] ev0219-61 - 北東に位置する is more precisely "northeast of the academy" than "on the northeast side of the academy."
+- [ ] ev0222-38 - "A serious comeback?" sounds translated. "Whoa, you're actually lecturing me?" better suits Kishi's teasing.
+- [ ] ev0222-51 - "Exactly what I'm completely missing" is redundant. Try "You've got what I lack most, {kishi}."
+- [ ] ev0222-56 - "School life" and "run through it full tilt" make the reflective narration feel stiff.
+- [ ] ev0222-60 - "In my youth" sounds retrospective for a teenager still attending school.
+- [ ] ev0223-42 - "What is this instinctive feeling of disgust?" is clinical for a comic aside. Try "(Why does that make me cringe so hard?)"
+- [ ] ev0223-67 - "A men's festival" sounds unnatural. Kishi could say "No way I'm missing out on a festival for guys!"
+- [ ] ev0223-69 - "What's he so particular about?" would read more naturally as "(Why's he so hung up on this...?)"
+- [ ] ev0228-70 - "Getting caught in a water accident" is awkward. Try "having an accident out at sea."
+- [ ] ev0234-21 - "Before I knew it, there's" mixes tenses. Try "(Whoa, there's only a month left in the year already...)"
+- [ ] ev0263-169 - "I put the luck she possesses to the test" is unnecessarily wordy even for the King candidate. "I put her luck to the test" retains his cold delivery.
+- [ ] ev0263-188 - The final rhetorical question loses some force. "You learned that from those heroes of justice, didn't you!?" would restore the appeal to Serina.
+- [ ] ev0330-71 - “Cake set at the cafe terrace” sounds translated. Try “tea and cake at the cafe.”
+- [ ] ev0358-53 - “A power that has nothing to do with that” is vague. Specify that the power arises independently of the mother's mitochondria.
+- [ ] ev0358-77 - “She totally out-argued you!” would land more naturally as “She totally won that argument!”
+- [ ] ev0398-57 - “Grow into a bigger person” is stiff. Try “grow as a person.”
+- [ ] ev0398-65 - “Sow the seeds of some crazy rumor” is unusually literary for the hero's panicked aside.
+- [ ] ev0400-19 - “Top-level” is another literal rendering of レベル高い. “Top-notch” works better here.
+- [ ] ev0400-58 - “Whispers reaching my eardrums” feels clinical. Try “With all that whispering coming at me from every direction...”
+- [ ] ev0401-37 - “That solid friendship between men” sounds stiff for Kishi. Try “The bond between those two guys.”
+- [ ] ev0418-24 - “Their sense for gags” is unnatural. Try “Their comic timing is unreal!”
+- [ ] ev0533-40 - “Another text” followed by an unfamiliar address suggests “another email” would be clearer. Keep ev0533-18 and ev0533-52 consistent.
+- [ ] ev0534-32 - Change “I won't feel easy” to “I won't feel at ease.”
+- [ ] ev0534-69 - “I don't dislike it one bit” is a stiff rendering of Nishida's teasing understatement. Try “I could get used to that attitude♪”
+- [ ] ev0534-79 - “Come to think of it, I think” is repetitive. Try “Oh, aren't those the points you get for winning Card Fights...?”
+- [ ] ev0534-81 - “A 'knight's honor' turned into numbers” reads awkwardly. Try “They measure a knight's honor in points.”
+- [ ] ev0534-95 - Clarify that the donation returns less CVP than receiving that same card costs.
+- [ ] ev0535-27 - The inverted narration sounds translated. Try “And today, a boy transferred into its high school division...”
+- [ ] ev0595-27 - Preserve Shio's drawn-out よ～ with “I've got tooons of friends♪”
+- [ ] ev0597-47 - “Training is no ordinary training” is repetitive. Try “Shiba-san's training is seriously intense, you know.”
+- [ ] ev0621-30 - 「一年の計は元旦にあり」 is a genuine proverb about beginning the year. “Start the year as you mean to go on!” would connect more naturally to the invitation.
+- [ ] ev0629-37 - “Nearsighted” and “field of view” sound overly literal. Try “You tend to plan too little in advance, so try to see the bigger picture.”
+- [ ] ev0630-40 - 「暑苦しい」 conveys overwhelming intensity. “That competitive streak of yours... It's a bit much, but I don't hate it” better captures Ei's grudging admiration.
+- [ ] ev0672-48 - “Fatally different” is a calque of 致命的に違う. Try “Maybe there's one big difference that'd rule Aria out.”
+- [ ] ev0695-58 - “We do have the groundwork for it” sounds clinical for childhood friends. Try “Well, we've got a lot of history... I guess.”
+- [ ] ev0697-82 - Normalize the seven consecutive periods to the glossary's ellipsis.
+- [ ] ev0700-45 - “Deeply reflect on that” is awkward. “You REALLY need to reflect on that!” would give Suiko's final command more punch.
+- [ ] ev0700-59 - 「再現っすよ～」 could be more explicit with “You just reenacted his do-or-die triple YO♪”
+- [ ] ev0706-24 - “Nothing's going on between them” can imply romance. “I hope nothing's happened...” better conveys his apprehension.
+- [ ] ev0706-25 - “Hey, Ameku-san, {eg}. Hello.” sounds redundant in English.
+- [ ] ev0706-33 - “Book report homework” could simply be “book report.”
+- [ ] ev0706-55 - The detached “That device” sounds unnatural. “That little device is far more capable than it looks...” flows better.
+- [ ] ev0724-45 - “I didn't expect it” and “more than I'd imagined” unnecessarily repeat the same thought.
+- [ ] ev0758-60 - “Two commentators with expert-level knowledge” is stiff for the hero's internal narration. “My two resident experts” would be livelier.
+- [ ] ev0769-48 - The two declarative sentences ending in question marks make Satomi's teasing sound uncertain.
+- [ ] ev0812-21 - 「ステージが気になり」 concerns the performance. “I was too distracted by what was happening onstage” is more natural.
+- [ ] ev0827-22 - “Both I and the people I was teaching” is cumbersome. “The new members and I were all nervous” reads more smoothly.
+- [ ] ev0851-22 - “Everything to do with the water” is vague. “The water systems” is more idiomatic.
+- [ ] ev0858-21 - “The tension of being looked at as a model” is cumbersome. Try “Being a model and having all eyes on me was quite a rush.”
+- [ ] ev0859-21 - “Not sparing a glance at my classmates, busy with self-study like me” sounds overly literary for the hero.
+- [ ] ev0860-21 - “I lost out to the loneliness of being on my own” could become “I got so lonely studying by myself.”
+- [ ] ev0862-24 - “All sorts of other things, methods included” reads like a literal translation. “A whole range of other skills and techniques” flows better.
+- [ ] ev0869-28 - “Support the free ideas of researchers!” would sound more convincing as “Give researchers the freedom to explore new ideas!”
+- [ ] ev0871-21 - Avoid “the many halls in the Concert Hall.” Try “the different rooms in the Concert Hall.”
+- [ ] ev0873-23 - “Every last corner of the audience seats” would be more natural as “even the back row of the auditorium.”
+- [ ] ev0875-22 - “A score on the level of an idea memo” is stiff. Try “It's really just a few musical ideas jotted down on paper.”
+- [ ] ev0889-22 - Consider “martial arts” for 武道 instead of the unexplained “budo.”
+- [ ] ev0892-25 - The unexpected casual っす ending could come through more strongly with “Yep, I've got a looong way to go before I get that ideal 'body that never tires'!”
+- [ ] ev0897-23 - “A precious chance” sounds translated. “A rare chance” is more idiomatic.
+- [ ] ev0915-23 - “The impression was so intense that I knew at once” leaves the object unclear. Try “That senpai stood out so much I knew right away who it was.”
+- [ ] ev0012-57 - “Since I got into this school” suggests a conventional admission process. “I'm the only one who came back, since I'm going to school here now” better fits his unexpected transfer.
+- [ ] ev0012-81 - “As happy-go-lucky as ever” already conveys that he hasn't changed. Drop the redundant second sentence.
+- [ ] ev0012-125 - Use single quotation marks for 『好きなゲーム・アニメ』 per the punctuation map. The same correction applies to the quoted tutorial terms in ev0012-137 through ev0012-162.
+- [ ] ev0012-150 - “That's all there is to know about decks” overstates 「説明は以上」. “That's it for my explanation of decks” leaves room for later instruction.
+- [ ] ev0012-169 - “Milk cocoa” sounds translated. “The one that's the color of hot chocolate” keeps Suzuka's food comparison.
+- [ ] ev0020-40 - “You took care over every single one” sounds stiff. “You put so much care into every single one” reads more naturally.
+- [ ] ev0020-55 - “Isn't that a pretty half-hearted opinion?” sounds mechanical. “Gee, don't sound too excited!” gives Suzuka a more natural reproach.
+- [ ] ev0029-48 - “Bite a little harder” is an awkward rendering of 「食いついてくる」. Try “I thought you'd be a little more interested...”
+- [ ] ev0029-55 - 「覚える」 implies memorizing the periodic table. “Everyone memorizes the periodic table in elementary school, right?” sharpens the joke.
+- [ ] ev0032-51 - “You're good at petting” sounds awkward without an object. “It's purring! You've got the magic touch.”
+- [ ] ev0032-84 - “Remember it right!” sounds unnatural and loses the drawn-out plea. Try “Come ooon, think back!”
+- [ ] ev0035-38 - Replace the literal tilde with drawn-out vowels. “Hmm... Maybe I'll make you treat me to something as punishment, okaaaay?{i:ea4f}”
+- [ ] ev0035-68 - “A special melon bread” sounds awkward. Use “some special melon bread” or “a piece of special melon bread.”
+- [ ] ev0037-33 - Use single quotation marks around 'Nagoya Bowl' per the 『』 punctuation ruling.
+- [ ] ev0039-66 - “Imprint you on my brain as some kind of flawless superhuman” is overly literal. Try “How could I not grow up thinking you were some kind of perfect superhuman?”
+- [ ] ev0039-193 - “A bad subject” sounds unnatural. Try “So there's something you're bad at.”
+- [ ] ev0040-79 - American English takes “an herbivore.”
+- [ ] ev0042-63 - “She sure has grown up” better conveys the passage of ten years and avoids an unintended emphasis on physical size.
+- [ ] ev0042-117 - “Me next, mister!” sounds more natural for an excited child.
+- [ ] ev0045-41 - “My sleepiness was blown away” is a calque. Try “That little chat with Suzuka woke me right up... I think.”
+- [ ] ev0049-33 - “Image training” is Japanese English. “I was just practicing in my head...” would sound more natural.
+- [ ] ev0049-34 - Match the preceding suggestion with “P-Practicing in your head!?”
+- [ ] ev0050-19 - “Lunch is eaten” sounds mechanical. Try “Okay, I've finished lunch. What should I do with the rest of my break?”
+- [ ] ev0051-43 - “Winning luck” is awkward. Try “Between you and me, rumor has it they're delicious AND they bring you luck in matches...”
+- [ ] ev0051-57 - "The recreation and the original, both" reads stiffly. Try "(I'd love to try both versions, the original and the recreation.)"
+- [ ] ev0052-41 - 「ゲットなりー♪」 deserves a more playful victory cry. Try "And there's my snack for todaaay! ♪ Hehe!"
+- [ ] ev0052-55 - "Drawn to her as a girl" sounds awkward. Try "I guess I'm not all that interested in her romantically."
+- [ ] ev0052-70 - "Enjoy the feeling of snacking on the go" is labored. Try "(She shared her donut from Shiba-san on the way home. It felt like we'd stopped for a snack together.)"
+- [ ] ev0053-46 - "That's summarizing it too much" is a calque. Try "You're oversimplifying it, {given}-kun!"
+- [ ] ev0055-35 - Suzuka sounds unusually formal. Try "Just imagine how much better you'd feel with a trump card like this in your deck!"
+- [ ] ev0061-80 - "The ten-year gap between us" could suggest an age difference. Try "(It was almost like we'd never spent those ten years apart.)"
+- [ ] ev0062-83 - "A traditional performing art" sounds academic for the hero's aside. Try "(Come on, this feels like a traditional theater performance.)"
+- [ ] ev0062-100 - 「シャンパーニュ・ロゼ」 would read more naturally as "Pink Champagne" in the prize name.
+- [ ] ev0063-75 - "I reek of commoner" is an awkward literal rendering. Try "I'm a commoner through and through."
+- [ ] ev0063-78 - 「人いきれ」 specifically refers to the stuffy heat of a crowd. Try "Maybe it's just too hot and stuffy in here with all these people."
+- [ ] ev0063-145 - "Went by, just as fun as this" is unnatural. Try "(And that's how Suzuka and I spent our first Christmas Eve together in ten years. We had a great time.)"
+- [ ] ev0064-102 - “It's like the way you come across, or something” is cumbersome. Try “There's just something different about you...”
+- [ ] ev0065-23 - “Today is graduation day for Shirokuro Academy's high school division” sounds more natural.
+- [ ] ev0065-103 - “The name of Asao Kishi will be told” is an awkward collocation. Try “The name Asao Kishi will live on forever among the great heroes of history!”
+- [ ] ev0065-110 - “The owner's heart” sounds mechanical even for Nishida. “The host's heart” would make the possession clearer.
+- [ ] ev0066-32 - “Permission to leave campus for three” sounds like a reservation. Try “I got permission for all three of us to leave campus.”
+- [ ] ev0066-54 - 「双子でも」 means “even though you're twins.” “Even for twins” introduces a slightly different comparison.
+- [ ] ev0066-62 - “What kind of no-way-out question” is stiff. Try “How am I supposed to answer thaaat!?”
+- [ ] ev0102-80 - “An image of a prince that's been growing inside me” is distractingly literal. Try “Part of me's always been chasing after this prince I've built up in my imagination.”
+- [ ] ev0102-84 - “What kind of image is it, this prince of yours?” would flow better as “So, what's this prince of yours like?”
+- [ ] ev0105-47 - “The you of today” is a conspicuous calque. Try “But now I think you're ready to hear the truth.”
+- [ ] ev0105-91 - “Seeing you with a face like that” risks sounding insulting. “Seeing you look so upset” better conveys his concern.
+- [ ] ev0108-92 - “Played the part of her” is unnatural. Try “And that was the first time I ever pretended to be my sister...”
+- [ ] ev0121-44 - “One of your good points” sounds translated. Suzuka would sound warmer saying “That's one thing I really like about you, {given}-kun.”
+- [ ] ev0121-73 - “Comforting mode” is awkward. “So that's why you went into cheer-me-up mode, {given}-kun?” keeps the playful metaphor.
+- [ ] ev0150-29 - “A heart that wants to protect somebody” is stiff for the hero. “Maybe you just never wanted to protect anyone badly enough.”
+- [ ] ev0151-68 - Make the sealing step explicit to clarify the two uses of “out.” “We'll combine our powers... pull it out of {given}-kun's body... and seal it away for good...”
+- [ ] ev0151-110 - “What you would bark at me” sounds unnatural even for Held Seelen. “And here I wondered what nonsense you would spout. Fuhahaha... How laughable.”
+- [ ] ev0151-148 - “Marry rich with the King” is awkward. “So much for marrying the King and living the good liiife” better conveys Nishida's mercenary humor.
+- [ ] ev0378-35 - “Then I'll gratefully dig in” is overly literal. “Thanks! I'll dig right in.”
+- [ ] ev0378-39 - “Off to the courtyard, at a dash!” sounds stiff. “Time to make a dash for the courtyard!”
+- [ ] ev0384-86 - “Hurry?” is an unnatural invitation. “Let's hurry, okay?” Also applies to ev0384-135.
+- [ ] ev0384-130 - “Aria's reading” is more idiomatic than “Aria's fortune” for a divination about a lost object. Carry that through ev0384-131 and ev0384-138.
+- [ ] ev0385-40 - “Removed from the Queen candidates” reads awkwardly. “I'll lose my status as a Queen candidate... right?”
+- [ ] ev0388-26 - “Stumbling over every other note” grammatically appears to describe the hero. “I remember hearing you stumble over every other note from your house.”
+- [ ] ev0406-26 - 「もっと活躍したかった」 would sound more personal as “I would've liked a little more time to shine, though...”
+- [ ] ev0407-31 - “Confident in your talent” sounds stiff for Suzuka's teasing. Try “Think you've got a way with words, {given}-kun?”
+- [ ] ev0408-29 - 「遠慮なく」 is accepting an offer. “Really? Then I'll take it, thanks!” is more natural.
+- [ ] ev0408-39 - “Mm-hmm” sounds like agreement. “Ahem! A-heeem...” better conveys Suiko's increasingly pointed throat-clearing.
+- [ ] ev0409-26 - “A survival battle like that” is a calque. Try “If you survived that free-for-all, you're entering for sure, right?”
+- [ ] ev0411-34 - “Guaranteed to be able to relax” is unnecessarily cumbersome. Try “And on the bench beside it, you're practically guaranteed some peace and quiet♪”
+- [ ] ev0413-30 - 「あっそ」 is dismissive. “...Oh, really.” would carry more of the hero's irritation.
+- [ ] ev0414-25 - “The great me” sounds translated. Suzuka's mock swagger would land better with “Nobody can beat yours truly!”
+- [ ] ev0415-36 - The joke about switching goals could be snappier. “Heeey, weren't you supposed to be doing your best at the singing?”
+- [ ] ev0416-44 - “Faced with that spell of a mere two words” is awkward. Try “(That two-word spell instantly sent an icy chill down both our spines.)”
+- [ ] ev0422-49 - “She may not look it” risks sounding like an insult about Suiko's appearance. “She may act all stern, but she's actually really cute, you know?” fits the conversation better.
+- [ ] ev0424-54 - Preserve Suzuka's drawn-out 「私も～」 with “Ahaha, me tooo!”
+- [ ] ev0426-37 - "Have charisma to spare, with guys and girls alike" is slightly stiff. Try "Somebody like that would have guys and girls alike falling for him."
+- [ ] ev0427-41 - "One of the types I can't stand" is a calque. "You know, I really can't stand people with bad luck" flows better.
+- [ ] ev0428-45 - Nine consecutive periods are excessive for the doubled Japanese ellipsis. Use "... ...Really?"
+- [ ] ev0430-44 - "Now I'm embarrassed that I was embarrassed" obscures the difference between feeling flattered and feeling foolish. Try "(Now I feel stupid for getting all flustered.)"
+- [ ] ev0430-47 - "Those five great late novels" is awkward. Try "Dostoevsky's last five masterpieces are seriously tough opponents."
+- [ ] ev0431-45 - "That's the basics!" would read more naturally as "That's rule number one!"
+- [ ] ev0433-56 - "Your memories got prettied up and rewritten" sounds translated. Try "Maybe you've been remembering things a little too fondly?"
+- [ ] ev0532-64 - "Give away & Wanted" is an unnatural bulletin board heading. Try "Free & Wanted."
+- [ ] ev0532-73 - Use "2 conditions" to follow the rules-text digit convention.
+- [ ] ev0532-78 - Use "4 bids" to follow the rules-text digit convention.
+- [ ] ev0532-93 - "To lead your field as a leader" is redundant. Try "If you're going to lead your field, you need to know how things really work on the ground."
+- [ ] ev0642-43 - "I'll have you eat some" sounds unnecessarily commanding for Suzuka. Try "Then you can try some another time, when you're feeling better."
+- [ ] ev0643-60 - “Close it ... The ten years of distance” is awkward. Try “I mean... I want to bridge those ten years between us, even if it's just a little...”
+- [ ] ev0643-62 - “Keep getting along... from now on, too” is redundant and stiff for this tender moment. Try “I hope we'll stay close... {given}-kun.”
+- [ ] ev0644-26 - “Where are you playing away?” sounds British. “So where do you play your away games?” preserves the sports joke.
+- [ ] ev0644-34 - “A creative world all their own” is an awkward rendering of 独創的な世界観. Try “She's like a genius pastry chef whose sweets take you to a whole new world.”
+- [ ] ev0644-37 - “Feel a strange gaze on me” sounds translated. Try “Sometimes I get this weird feeling someone's watching me.”
+- [ ] ev0644-46 - “She sees Suzuka's skills as a rival's” blunts the punchline. Try “She's secretly a pastry chef and thinks Suzuka's giving her a run for her money... Yeah, right!”
+- [ ] ev0645-34 - “Looks might fall apart” sounds unusually harsh. “Looks might fade” is more idiomatic.
+- [ ] ev0647-22 - “Fresh, newly stocked material” sounds like inventory. Try “I'd cooked up some fresh material for today's lunchtime talk show, too.”
+- [ ] ev0647-39 - “There's what the teachers think of her” is cumbersome. Try “I think I was right to say no, considering how the teachers would see her, but maybe I should've heard her out...?”
+- [ ] ev0651-36 - “I get anxious lately” has an unnatural tense. Try “...Lately, I've been getting anxious whenever you're not around, {given}-kun...”
+- [ ] ev0651-44 - 朝から expresses surprise at getting so flustered this early. Try “(...M-Man... It's barely morning and my heart's already... pounding like crazy...)”
+- [ ] ev0653-54 - “Went on to take on” is repetitive. Try “(And so, with renewed determination, I entered the Cup Tournament.)”
+- [ ] ev0143-39 - 「国宝級に気難しい」 would land better as "(If being difficult were an art, she'd be a national treasure...)"
+- [ ] ev0143-57 - The novel title loses the collective appearance at court implied by 「列参」. Consider 'The True Story of the Eighty-Eight Courtiers' Assembly'.
+- [ ] ev0143-89 - “Then how come you've got something to look for?” is awkward. Try "Then how come you even have to look?"
+- [ ] ev0145-70 - “I'm neither!” doesn't quite follow Kishi's two differently worded accusations. "Wrong on both counts!" makes a sharper retort.
+- [ ] ev0145-87 - Preserve the callback with "I said you're wrong on both counts!"
+- [ ] ev0145-103 - “Handle that information with extreme care” sounds unusually bureaucratic for Kishi. Try "Just be real careful who you tell, all right?"
+- [ ] ev0147-92 - 「気が早いなあ」 teases Suiko for getting ahead of herself. "Getting a little ahead of yourself, aren't you?" conveys that more clearly.
+- [ ] ev0158-40 - 「縮図」 is figurative. Replace “a miniature model” with "(So that's how the rich get richer...)"
+- [ ] ev0162-59 - The literal stepping imagery is awkward. Try "(Oh, man, I made her mad again. Is there anything that doesn't set Ameku-san off?)"
+- [ ] ev0179-42 - “No right of refusal whatsoever” sounds stiff for the hero's outburst. Try "Of course I am! You didn't even give me a choice!"
+- [ ] ev0184-29 - 「特別メニュー」 refers to the meal itself here. "It's a special meal they make just for me."
+- [ ] ev0185-47 - Restore the glossary's `!?` punctuation for Suiko's exasperated 「言ったんですけど！？」.
+- [ ] ev0188-49 - “How sloppy can you get!?” sounds slightly unnatural for a teenager criticizing an arbitrary decision. Consider “She's just making this up as she goes!?”
+- [ ] ev0188-75 - 「僕なんか」 conveys self-deprecation. “Why did she pick someone like me...?” would capture it more directly.
+- [ ] ev0189-34 - “My conscience is hurting” is a calque. Consider “I do feel a little guilty.”
+- [ ] ev0192-56 - “I wouldn't say nothing” is ambiguous. Consider “It does have something to do with me.”
+- [ ] ev0193-36 - “Upsy-daisy” sounds overly childish for helping a seriously ill classmate. Consider “There we go...”
+- [ ] ev0193-65 - 「感謝の気持ち」 refers humorously to her gift. “Then give me back my token of thanks!” keeps the joke more naturally.
+- [ ] ev0194-39 - “That performance just now was mine, one hundred percent genuine!” sounds translated. Consider “I was the one playing just now! I assure you!”
+- [ ] ev0195-56 - “Five pages, on report paper” is awkward American English. Consider “I expect a five-page report.”
+- [ ] ev0196-39 - “Your nutritional balance is a shambles” is stilted even for Suiko. Consider “The results prove that your diet is seriously unbalanced.”
+- [ ] ev0197-76 - “Bought and brought here” creates an unfortunate rhyme during a painful revelation. Consider “And that's why the academy bought me...”
+- [ ] ev0197-96 - “There wasn't one bit of what you want in that conclusion!” is cumbersome. Consider “You left your own feelings out of that conclusion completely!”
+- [ ] ev0201-57 - “Don't call them niche!” sounds unnatural as an angry comeback. “What's so weird about my tastes!?” would land better with a corresponding adjustment to ev0201-55.
+- [ ] ev0204-83 - The detached “this power of mine” sounds translated. Try “Huh, is that right? That's news to me. So that's my power.”
+- [ ] ev0204-107 - Use “Honestly, you really do defy my calculations...” to preserve the established catchphrase exactly.
+- [ ] ev0204-109 - “With all my body and soul” is awkward. Try “Then I'll back you up with every ounce of strength I have! Haaah!!!”
+- [ ] ev0204-155 - The Japanese leaves number implicit. Consider “the hero's soul” for continuity with ev0204-117 and Held Seelen's singular narration, unless the wider story establishes multiple souls.
+- [ ] ev0209-33 - “Don't greet me in a way that leaves me no idea what to pick on first” is cumbersome. Try “Argh! Where do I even start with a greeting like that!?”
+- [ ] ev0209-66 - “Sales had apparently beaten a normal day's” reads awkwardly. Try “sales were apparently higher than usual.”
+- [ ] ev0209-85 - The shift from “I” to “you dummy” makes the self-rebuke sound addressed to someone else. Try “(...Wait, I forgot to buy cards! What an idiot!)”
+- [ ] ev0214-22 - “It's an emergency escape” sounds mechanical. Try “Time to make an emergency escape from this steam bath!”
+- [ ] ev0214-77 - Nine consecutive periods exceed the punctuation mapping. Use “That? ......!?”
+- [ ] ev0214-103 - “I'll do it with the intention of conquering” is unnecessarily cumbersome even for Suiko. Try “...All right. I shall do my utmost to overcome this weakness.”
+- [ ] ev0221-54 - “Excuse me for not suiting it” copies the Japanese construction. Try “W-Well, excuse me for getting sentimental.”
+- [ ] ev0224-133 - “That's the kind of fragile being... that I am” feels overly literal. Try “I owe my life to the people in the Research Building. That's how fragile I really am...”
+- [ ] ev0224-151 - “I don't know what to say if you ask me for evidence” sounds translated. Try “Well, when you put me on the spot like that... Anyway, I'm rooting for you!”
+- [ ] ev0224-171 - “Went by, just as fun as this” is awkward. Try “(And that's how I spent a really fun Christmas Eve with Ameku-san.)”
+- [ ] ev0225-21 - Simplify the crowded subject to “(Ameku-san, {kishi}, the others and I all made it through Shirokuro Academy and graduated...)”
+- [ ] ev0225-32 - “Isn't that amazing enough?” sounds faintly reproachful. “That's quite an achievement in itself, wouldn't you say?” better conveys her praise.
+- [ ] ev0225-38 - “Do you want to see my face that little?” is a calque. Try “Are you that reluctant to see me?”
+- [ ] ev0225-60 - “Explore uncharted territory! ...Just kidding.” makes Suiko's mock command more idiomatic while keeping the playful double meaning.
+- [ ] ev0225-68 - “Won ourselves a time of peace” is unnecessarily stiff. Try “(And so we finally had some peace.)”
+- [ ] ev0229-27 - “Commoner-style New Year's” sounds mechanical. Try “(We're ordinary people! Can't we ring in the new year like ordinary people!?)”
+- [ ] ev0229-73 - “Ameku quality” and “world standard” make the joke cumbersome. Try “Your standards are sky-high, Ameku-san. A 50 from you has to be world-class.”
+- [ ] ev0230-142 - “Choose the path of forfeiting the match” weakens Kishi's cold delivery. Try “If you do not wish to die, forfeit the match. You still have that choice.”
+- [ ] ev0230-150 - “Go out into the world outside” repeats itself. Try “I believed that if I became Queen... I'd finally get to see the outside world...”
+- [ ] ev0346-19 - “The mysterious building, the Research Building” reads awkwardly. Try “(So this is the mysterious Research Building...)”
+- [ ] ev0347-45 - Smooth the interrupted question to “Wait... Ameku-san, was that your stomach growling just now--”
+- [ ] ev0348-33 - “I'd hardly call it observing. I was just looking at them.” sounds less translated.
+- [ ] ev0348-53 - “I want to choose my own path, you know...” removes the redundant “by my own will.”
+- [ ] ev0348-55 - Echo the preceding wording with “...Choose your own path, hm...”
+- [ ] ev0348-71 - 「四角四面」 also means rigidly conventional. “(Who knew a square like her could have a fifth side...?)” makes both halves of the pun explicit.
+- [ ] ev0351-35 - Restore Suiko's deliberately drawn-out imitation with “And would this certain scaaary somebody be me?”
+- [ ] ev0354-65 - “(I know! I'll bluff them! That ought to...)” better suits the hero's improvised rescue.
+- [ ] ev0354-84 - 「女子寮の手前まで」 means just short of the dorm. Consider “Let me walk you most of the way to the girls' dorm.”
+- [ ] ev0362-39 - “I'll have to keep what I heard today to myself.” avoids the awkward literal sealing metaphor.
+- [ ] ev0363-34 - “Please, please go out with me!” captures the earnest plea. “By all means” usually grants permission.
+- [ ] ev0615-44 - “You're slacking.” is more idiomatic than “You're getting slack” and echoes the established glossary wording.
+- [ ] ev0687-37 - “(Sorry... That's a tall order. I always get the urge to slack off.)” avoids the unnatural “slacking bug.”
+- [ ] ev0691-32 - “That is why it occurred to me that this might help” is unnecessarily convoluted. Try “So I thought a suitable workbook might help, and I picked one out for you.”
+- [ ] ev0692-32 - “The station just before that one the fastest” is difficult to parse. Try “Then... the 10:26 rapid train should be the quickest way to get to the stop before yours.”
+- [ ] ev0692-37 - “All the transportation in the area, without omission” sounds translated. “Every local transit route and schedule” retains Suiko's precision.
+- [ ] ev0693-40 - “Cooked through thoroughly” is redundant. Use “cooked all the way through.”
+- [ ] ev0693-45 - The subject of “can't help but strike me” is awkward. Try “Personally, I find meat and vegetables grilled any old way rather simplistic as a dish.”
+- [ ] ev0698-43 - “Attention to harmony” sounds unnatural for the hero. “I like how you made everything match” better suits his voice.
+- [ ] ev0699-33 - “Nobody would normally notice there” is incomplete English. Try “Who'd normally think to look back there?”
+- [ ] ev0701-33 - “Sudden joint pool cleaning declaration” is a cumbersome noun pileup. Try “(So why did Ameku-san suddenly announce we'd be cleaning the pool together? Here's what happened.)”
+- [ ] ev0705-32 - “Swallowed up by the mood” is a calque. “Get carried away by all the excitement” is more natural.
+- [ ] ev0707-30 - 「やや太ってきている」 means he's put on a little weight. “Getting slightly fat” makes Suiko sound unnecessarily insulting.
+- [ ] ev0708-54 - “On the particular condition that it be with someone else” sounds overly legalistic even for Suiko. Try “Yes. I particularly wanted to share the experience with someone.”
+- [ ] ev0720-41 - The repeated “strong” and “strong side” sound mechanical. Try “The louder passages, however, need real power. After all, your voice has to carry to the audience.”
+- [ ] ev0720-67 - Make the hero's imitation of Suiko's 要 commands more recognizable. `(Improve your singing! ...Yeah, that about sums it up!)`
+- [ ] ev0721-63 - “I confirmed them from here as well” sounds clinical even for Suiko. “Yes, I saw both of them from here as well.”
+- [ ] ev0721-74 - The detached “That I got to see” fragment interrupts a tender admission. “Ameku-san... I'm, well... really happy I got to see such a beautiful night sky with you, too.”
+- [ ] ev0722-63 - “Accept it this instant! That it isn't like that!” reads awkwardly even in a fluster. “{family}-kun, believe me this instant! It's nothing like that!”
+- [ ] ev0723-39 - “I was made to listen to her explanation on and on” is stiff for the hero. `(She went on and on, and there went my whole afternoon...)`
+- [ ] ev0725-32 - Stretch the vowel instead of the final consonant in “buildinggg.” “Heeey! No running in the halls!!”
+- [ ] ev0726-35 - “The stamina to be a Knight without shame” is a calque. “Developing stamina worthy of a Knight is the ambition of every student at this academy, after all...”
+- [ ] ev0727-44 - “Painful poem” suggests the poem itself is painful. `(I just want to get this whole poem business over with so I can enjoy the Culture Festival...)`
+- [ ] ev0728-29 - “High quality to look at” is unnatural. `(Well, Shiba-san's poem certainly looked impressive... Her handwriting's beautiful.)`
+- [ ] ev0732-37 - Sharpen Suiko's command to “Overhaul your entire lifestyle!”
+- [ ] ev0735-36 - “An easygoing lightness” is overly literal. `(I always thought that laid-back attitude made him easy to talk to...)`
+- [ ] ev0739-41 - “More moving your hands” is unnatural. “Less chatter, more work!”
+- [ ] ev0739-52 - “To the very last” sounds unusually solemn for helping with chores. Try “By the time I finished helping Ameku-san with all her work, the sun had gone down...”
+- [ ] ev0739-54 - “I swore firmly in my heart” is a stiff calque. Try “I made a solemn vow to myself.”
+- [ ] ev0740-36 - “Then show it to me. That book.” sounds unnecessarily fragmented. Try “Then let me see that book.”
+- [ ] ev0740-49 - “I was made painfully aware” is rather formal for the hero. Try “(That really drove home just how different our worlds are...)”
+- [ ] ev0741-38 - “That's an assessment I can agree with” sounds more like Suiko than the hero. Try “(Huh... Now that she mentions it, she's got a point.)”
+- [ ] ev0742-34 - 「別ベクトルで」 means in a different respect. “Along a different vector” is an awkward literal rendering. Try “On a separate note, I simply cannot forgive people who cut corners when they clean.”
+- [ ] ev0742-38 - “How much quality” is unnatural. Try “(Just how spotless does she want it!?)”
+- [ ] ev0743-26 - “Don't neglect to be careful” is cumbersome. Suiko could say “Be sure to remain vigilant.”
+- [ ] ev0744-45 - “Overwhelmingly lacking in the determination” is unwieldy. Try “You lack the resolve to earn the respect of others. By a considerable margin. Also...”
+- [ ] ev0760-25 - “Do the installing” sounds mechanical. Try “Boys, please climb onto the step stools and set up the equipment. Girls, please pass it up to them.”
+- [ ] ev0760-38 - “What little goodwill I had just got rejected” obscures the hero's dry joke. Try “Huh...? Uh... sure. (So much for trying to be considerate for once...)”
+- [ ] ev0940-21 - “An ominous feeling crossed the heart” is a conspicuous calque. Try “(One look at that smile, and every last one of us had a bad feeling...)”
+- [ ] ev0092-132 - “Won over the hearts of girls” is cumbersome. Try “she won over those girls in a heartbeat.”
+- [ ] ev0092-173 - “A single bud of the invasion, nipped” is an awkward literal metaphor. Try “Yet only one of the invaders' plots had been foiled.”
+- [ ] ev0092-189 - “Especially the sword action!” would sound more natural as “Especially that swordplay!”
+- [ ] ev0093-87 - “In that half-shambles of a discussion” is unnatural. Try “after all that fumbling around.”
+- [ ] ev0093-90 - “Even Shiba-san's speed” is clearer than “even Shiba-san's legs.”
+- [ ] ev0093-117 - ゴール in a relay is the “finish line.”
+- [ ] ev0161-75 - “If I am to speak my true feelings” is excessively stiff even for Minami. Try “To tell the truth, I too would like to celebrate with everyone.”
+- [ ] ev0161-111 - “Do you not have some good idea?” reads like a calque. Try “Have you any suggestions?”
+- [ ] ev0163-118 - “Such an unsightly state” sounds overly physical. Try “You even had to witness my disgrace...”
+- [ ] ev0164-162 - “The demon uproar” is awkward. Try “That incident with the demons last week... was that your doing!?”
+- [ ] ev0164-179 - “You can't put a price on justice!” makes the comeback to Nishida's “cheap” more forceful.
+- [ ] ev0173-96 - “If only I could, how good that would be...” is unnatural. “If only it were that simple...” preserves the wistfulness.
+- [ ] ev0173-121 - 「はっ！」 is a startled realization. "Hah!" sounds triumphant, and the inverted syntax is unnecessarily stiff. Try "Girls' problems...? Wait! I just told a boy things I have never told anyone else...!?"
+- [ ] ev0178-60 - 「日々の修練が認められたみたい」 would flow better as "Thank you... It pleases me to know that my daily training shows..."
+- [ ] ev0178-85 - Drop "around here" from "Should we call it a day around here?"
+- [ ] ev0178-89 - 「念写」 has a cleaner comic payoff as "(...Maybe I'll try projecting that image onto film with my mind when I get back to my room...)"
+- [ ] ev0183-66 - 「スパッと諦める」 means dropping the idea immediately. "Make a clean break" sounds like ending a relationship. Try "I'll drop it right now..."
+- [ ] ev0183-85 - 「機能美」 is awkward as "the beauty of its function." Try "Fufu, I chose it for its practical elegance."
+- [ ] ev0205-27 - 「他の子たちと約束」 is more naturally "I have already made plans with some other girls."
+- [ ] ev0216-28 - 「準優勝とかは意味がない」 would sound more like Nishida as "Who cares about second place? We're winning this!"
+- [ ] ev0216-85 - Replace the comma splice with "(Yes! He passed someone! We're in 3rd!)"
+- [ ] ev0283-32 - "It has come about that I am to appear" is excessively elaborate even for Minami. Try "I have been asked to fill in for the kendo club in a practice match against another school... Haah..."
+- [ ] ev0286-64 - 「隙が生まれる」 would read more naturally as "Protective gear breeds complacency, and complacency leaves openings."
+- [ ] ev0291-68 - Kishi's cold taunt could be sharper as "Precisely. Too bad you will not win by default, {family}."
+- [ ] ev0321-31 - The long embedded clause blunts Minami's insult. “Laughable! You dare speak so when you cannot even act without borrowing a human body!?”
+- [ ] ev0321-112 - “Tsukumogami spirit” is redundant and inconsistent with the subsequent uses of “tsukumogami.”
+- [ ] ev0321-138 - “Are you, who are speaking with me now” sounds translated. Try “...Is this conversation with you... merely a trick of my mind...?”
+- [ ] ev0321-158 - “Do not talk so big!” sounds too colloquial for Held Seelen. “Spare me your boasting, human!”
+- [ ] ev0321-232 - “Because it's now, of all times” is awkward. “...That's exactly why I have to say it now.”
+- [ ] ev0337-42 - “There's all kinds of subjects ... aren't there?” mixes grammatical number. “You've got all kinds of things to draw right here in the art room, right?”
+- [ ] ev0340-57 - “Left out of the loop” suggests missing information. “I kinda feel like the odd man out” better sets up the next line.
+- [ ] ev0341-33 - “I shall accept only the thought” is overly literal. “I appreciate the offer, but I must decline.”
+- [ ] ev0342-78 - “A gap between the image and the real you” sounds analytical for the hero's teasing. “I thought it'd be fun if you had a secret sweet tooth.”
+- [ ] ev0344-41 - “Rest my head” suggests lying down. “Clear my head” better conveys mental relaxation.
+- [ ] ev0345-39 - “They've got me surrounded before I knew it” mixes tenses. “They surrounded me before I even noticed...”
+- [ ] ev0345-43 - “Depending on the facts and on your answer” is stiff even for this affected speaker. “Choose your words carefully! We may never forgive you!”
+- [ ] ev0345-69 - “You have been put to terrible trouble” is stiff even for Minami. Try “I have caused you a great deal of trouble, {family}-kun... Forgive me...”
+- [ ] ev0345-82 - “All I saw was you trip...” sounds more natural in American English.
+- [ ] ev0345-179 - “We just sit next to each other” better conveys assigned neighboring seats.
+- [ ] ev0349-36 - “Now I have dampened your spirits as well” suits Minami better than “made you gloomy.”
+- [ ] ev0352-44 - “But I hope to surpass him someday” avoids calling her father a goal.
+- [ ] ev0392-26 - “Remain ever on guard” is more idiomatic than “live with my mind on guard.”
+- [ ] ev0392-29 - “Why not use it as motivation to approach each day with greater discipline?” retains her martial register.
+- [ ] ev0396-26 - “Would you explain it to me?” fits a single homework problem better than “would you teach me?”
+- [ ] ev0445-24 - “Like it or not, we've only got one year left” is a more natural equivalent of 泣いても笑っても.
+- [ ] ev0465-31 - “How to win an animal's affection, for instance...” avoids the awkward repetition of “one.”
+- [ ] ev0466-30 - “It is a matter that does not concern boys...” reads more naturally.
+- [ ] ev0476-27 - “Anything distinctive about it?” fits a missing phone better than the card-game-flavored “Any traits to look for?”
+- [ ] ev0477-34 - “Office lady” is a Japanese English calque. Use “office worker.”
+- [ ] ev0478-40 - “I think better of you now” sounds condescending. “You have earned my respect” better conveys 見直したよ.
+- [ ] ev0478-48 - “A meeting to run together as training” is cumbersome. Try “We would be meeting strictly for training.”
+- [ ] ev0479-30 - 泣きつかれて means they pleaded with her. “Came to me in tears” unnecessarily makes the tears literal.
+- [ ] ev0479-33 - “Class duty menu” should be “class duty checklist.”
+- [ ] ev0483-49 - “Some 8 sets” sounds unnatural. Use “about 8 sets.”
+- [ ] ev0484-27 - “Little presence ... this little” makes the accidental insult awkward. Try “I knew you were easy to overlook, but I never imagined you were this elusive...”
+- [ ] ev0484-37 - “Fall into a forbidden love” reads awkwardly. Try “It's a forbidden romance, right!?”
+- [ ] ev0485-44 - Replace “practice menu” with “training routine.”
+- [ ] ev0485-45 - Replace “everyday training menu” with “usual training routine.”
+- [ ] ev0486-37 - “The one I'm foster parent to” is stilted. Try “Yeah. It's Shigechiyo, the one I'm fostering.”
+- [ ] ev0487-38 - “The air around Shiba-san is stretched tight” is overly literal. Try “I can feel the tension in the air around Shiba-san.”
+- [ ] ev0011-42 - “Hit by such astronomically bad odds” sounds unnatural. Try “I've never had such astronomically bad luck before.”
+- [ ] ev0011-62 - The negative tag sounds awkward with “have yet to.” Prefer “Oh, I haven't introduced myself yet, have I?”
+- [ ] ev0011-104 - “Get along from here on” reads like a calque. “I hope we can be friends, senpai” sounds warmer.
+- [ ] ev0013-35 - “Am I going to be all right?” misses the hero's dry self-directed jab slightly. Try “Am I losing it?”
+- [ ] ev0015-27 - “Depending on your answer, even if it's you, I'll...” is awkward. Try “You'd better have a good explanation, or even you won't get away with...”
+- [ ] ev0015-73 - “Turn a blind eye to the cuteness part” is cumbersome. Try “Let's overlook the lack of cuteness this once.”
+- [ ] ev0015-105 - “Urgh, toilet, toilet...!” sounds translated. “Urgh, bathroom! Where's the bathroom...!?” reads more naturally in American English.
+- [ ] ev0017-42 - “For whom?” sounds unusually stiff for the hero. “Who's it for?” better fits his everyday politeness.
+- [ ] ev0018-125 - Comma splice after “anywhere.” Use “Yes. I would know that face anywhere. It is Hatmehit. Thank you, Hatmehit.”
+- [ ] ev0025-77 - “Running out of lunch break” is awkward. Try “Lunch break's almost over as it is...”
+- [ ] ev0025-104 - “Adding one Aria” sounds mechanical. Try “Even with Aria helping, there's no way we'd finish all this!”
+- [ ] ev0031-22 - Simplify the redundant phrasing to “This might be the one day of the year the academy actually opens its doors to the public.”
+- [ ] ev0031-57 - "Apples are a very familiar fruit to me" sounds translated. Try "I've always been very fond of apples. We always have some at home." Avoid implying fondness if retaining the precise meaning.
+- [ ] ev0031-66 - The food is delicious, while the stall has a reputation for serving it. Try "I bet this stall's famous for its food."
+- [ ] ev0031-117 - "Goes down as a page in her memories" is a calque. Try "(But hey, if she'll remember me when she looks back on today, I guess it was worth it.)"
+- [ ] ev0034-50 - "Ask you for two requests" is awkward. Try "Could you get two copies of the request to leave campus...?"
+- [ ] ev0034-57 - "A sudden heavy snow hit us as the final blow" sounds mechanical. Try "Then, just to top things off, it started snowing like crazy."
+- [ ] ev0034-119 - "I'm your first!?" introduces an avoidable double entendre. "Wait, I'm the first friend you've added!?" keeps the focus on her phone.
+- [ ] ev0043-33 - "First of all, phone, phone" is stiff. Try "Now, where's my phone...?"
+- [ ] ev0043-87 - "Bourgeois families" sounds academic for the hero. "Rich families" better conveys his casual assumption about Nana's upbringing.
+- [ ] ev0043-118 - "The bad luck of us two" is unnatural. Try "(But our bad luck wasn't about to let us off that easily...)"
+- [ ] ev0044-57 - "They're being awfully rough about it" understates the hero's panicked colloquial 「めっちゃ手荒い」. Try "They're really roughing me up here...!?"
+- [ ] ev0057-44 - "Some ghost that haunts people from behind" overexplains 背後霊. Try "Ptolemaios is hardly a ghost lurking over my shoulder!"
+- [ ] ev0057-64 - "What an impact" sounds clinical immediately after the fall. Try "(God, that hurt... It feels like my whole body's... been smashed to pieces...)"
+- [ ] ev0057-79 - “And are you all right now yourself?” has awkward word order. Try “Um... And how are you feeling now?”
+- [ ] ev0058-36 - “Boycotted me” sounds translated. “The others in my group refused to work with me” is more natural.
+- [ ] ev0058-94 - “It's gonna come out” sounds mechanical. “I'm gonna wet myself...” lands the bathroom joke more naturally.
+- [ ] ev0058-121 - Retain the relieved, drawn-out よぉ with “For a while there, I thought we were doooomed...”
+- [ ] ev0059-82 - “You're the one who shouldn't underestimate me” is a stiff rendering of 先輩こそ. Try “Give me a little more credit, senpai!”
+- [ ] ev0059-86 - “In life, stubbornest wins!” keeps the deliberately mangled maxim and sets up Nana's repetition more cleanly.
+- [ ] ev0060-79 - “Was one of the very first class of students” reads awkwardly. Try “was in the academy's very first class.”
+- [ ] ev0060-107 - 昭和５０年代初頭 begins in 1975. “By the mid-1970s” is a closer approximation.
+- [ ] ev0060-135 - “Take everything that is left of the price” is cumbersome. Try “seize the rest of what I owe.”
+- [ ] ev0067-104 - “Once in centuries” is unnatural. Try “once every few centuries, if that.”
+- [ ] ev0068-50 - “Did my foot just... go... whoops...?” obscures the slipping sensation. Try “!? (Did my foot just... sliiip...?)”
+- [ ] ev0069-30 - “Cat strap” could suggest a pet accessory. “Cat phone strap” makes the lost item immediately clear.
+- [ ] ev0069-129 - “More importantly” sounds unnecessarily abrupt for Nana's gentle attempt to change the subject. Try “Anyway, shall we be going soon?”
+- [ ] ev0069-134 - The nested “if I think about what happens if” is cumbersome. Try “But what if she doesn't make it? I'd better not get my hopes up...”
+- [ ] ev0072-23 - “The level at a super-elite prep school” sounds translated. Try “Damn, these elite prep schools sure set the bar high...”
+- [ ] ev0072-33 - Singular “Cauliflower” sounds more natural for the vegetable joke. Match ev0072-159 if changed.
+- [ ] ev0072-52 - “Blossoms bloom nestled together” is redundant. Try “little white flowers huddled together.”
+- [ ] ev0074-51 - Nana's philosophical quotation would flow better as “What matters is how fully you live, not how long you live?”
+- [ ] ev0075-48 - “Your cheeks just lift up by themselves” is overly literal. Try “It's like you can't help smiling.”
+- [ ] ev0076-63 - “Seriously, insanely bad” feels labored even for the hero's panic. Try “Oh man, I'm seriously screwed!”
+- [ ] ev0077-25 - “Built it to look nostalgic on purpose” is a calque. Try “I heard they deliberately gave it an old-fashioned look.”
+- [ ] ev0078-23 - “Get to the library by hallway” is unnatural. Try “You can't even get to the library without going outside...”
+- [ ] ev0079-43 - “You mustn't tell him not to underestimate” is a clumsy double negative. Quoting Ptolemaios directly would give his reprimand more punch.
+- [ ] ev0079-46 - “I made a decent stepping stone” sounds translated. Try “(Well, at least I gave her something to work with?)”
+- [ ] ev0081-43 - “Such honest eyes” sounds translated. Consider “Please don't look at me so earnestly...”
+- [ ] ev0081-49 - “They both say they felt so cozy they started getting sleepy” flows more naturally.
+- [ ] ev0081-68 - 「やがった」 adds irritation. “The damn lid came down before I even touched it...!?” restores it.
+- [ ] ev0082-19 - “A Knight must never run out of things to talk about” makes the maxim more idiomatic.
+- [ ] ev0082-40 - “Every one of the books on it here” is cumbersome. Consider “every book on Madagascar in this library.”
+- [ ] ev0232-32 - “It is thanks to you for giving us” mixes grammatical constructions. Consider “You gave us a reason to come here, {family}-kun. Thank you very much.”
+- [ ] ev0232-85 - “The one precious place” sounds unnatural. Consider “the only place in Japan where it blooms.”
+- [ ] ev0293-75 - Nishida's “Surely you haven't failed to notice” sounds unusually stiff. “You do realize that, don't yooou?” better suits her teasing delivery.
+- [ ] ev0322-57 - 「蟷螂の斧」 specifically evokes a praying mantis challenging a chariot. Naming the mantis would sharpen the image.
+- [ ] ev0322-104 - Aria's 「檜舞台」 would sound more natural as “How could I possibly miss your moment of glory, yours and {given}'s?”
+- [ ] ev0322-188 - “We kept the world safe, didn't we...?” is more natural than “protected the peace of the world.”
+- [ ] ev0449-32 - Fix the comma splice with “Whoa, whoa! (There's water on the floor! I'm slipping...!)”
+- [ ] ev0504-41 - “A broken TV really hurts” sounds literal. Try “Man, losing my TV would be a serious blow...!”
+- [ ] ev0506-45 - “Is it Alexandros's smell?” is awkward. Try “Ugh, did I pick up Alexandros's scent?”
+- [ ] ev0509-26 - “We suddenly got a test tomorrow” has an awkward tense. Try “We just found out we've got a test tomorrow.”
+- [ ] ev0509-33 - “This school really does work at a high level” sounds translated. Try “Man, they really set the bar high at this school.”
+- [ ] ev0510-24 - “Not very good at moving about” suggests impaired mobility. “I am not particularly athletic” better conveys Nana's modesty.
+- [ ] ev0510-37 - “Young lady” undersells お嬢様 here. “Senpai really is a rich girl through and through” makes the class distinction clearer.
+- [ ] ev0512-22 - “Herro” risks sounding like an accent caricature. “Heffo” better suggests a mouth full of ice pop.
+- [ ] ev0517-34 - “They were too many for me” is stiff. Try “There were far too many for me alone.”
+- [ ] ev0519-45 - “Don't get mad, me!” is an awkward rendering of the self-directed aside. Try “Easy there! Keep your cool!”
+- [ ] ev0519-47 - “My hand slipped on a spike” is ambiguous. Try “I misjudged my spike...”
+- [ ] ev0522-48 - “Something so confusing” is vague. Try “It's my fault for having something that looks so much like food.”
+- [ ] ev0526-47 - “Let myself go” has unintended connotations. Try “It has been so long since I let myself have such fun...”
+- [ ] ev0527-44 - “The senpai I've been longing for” sounds overly literary. Try “the senpai I've got a crush on.”
+- [ ] ev0527-45 - The deliberately ironic punchline could be snappier. “(Even doubled over with a stomachache in the restroom, I was still shaking with emotion...)”
+- [ ] ev0536-23 - “What kind of person is your type” is redundant. Try “What's your type, Kureo-senpai?”
+- [ ] ev0539-32 - “Borrows the help of others” is an awkward calque even for Ptolemaios's pompous register. Try “'One must study without relying on others.'”
+- [ ] ev0540-28 - “If you like, want to” is awkward. Try “Oh, I know, senpai. Would you like to go buy some cards together?”
+- [ ] ev0541-26 - The negative construction is unnecessarily cumbersome. Try “Let me see... I am not terribly fond of winter...”
+- [ ] ev0544-39 - “Spend a very elegant break” sounds translated. Try “(And so Kureo-senpai treated me to tea. What an elegant way to spend a break.)”
+- [ ] ev0546-35 - The quoted warning has a comma splice. Use “'Stay away from him! What if you catch his cold?' Alexandros, I shall be fine.”
+- [ ] ev0548-23 - “Good work to you as well” sounds unnatural. Try “You worked hard today too, {family}-kun.”
+- [ ] ev0548-34 - Restore 描いて explicitly so the pets' request is clear. “Yes, yes, I understand. I shall draw you both looking very handsome.”
+- [ ] ev0098-25 - “A real prize idiot” sounds awkward. “A real first-class idiot” lands more cleanly.
+- [ ] ev0098-47 - “Added fuel to the fire” is the more idiomatic American expression.
+- [ ] ev0098-59 - 「エラい人、焚きつけちまった」 would land better as “I might've picked the wrong guy to rile up!”
+- [ ] ev0098-68 - “I bet my whole youth on swimming” is stiff. “I gave the best years of my life to swimming” keeps the captain's melodrama.
+- [ ] ev0098-88 - “Mr. Student Guidance, Nintoku-senseiii” is cumbersome. “Well, if it ain't Nintoku-senseiii from Student Guidance” keeps Ei's mockery.
+- [ ] ev0100-27 - “I'm writin' out some music” sounds more natural than “I'm writin' down a score.”
+- [ ] ev0100-64 - “What's a Queen supposed to be, then?” would sharpen Ei's challenge.
+- [ ] ev0101-28 - “Fatal” sounds overly literal here. “Your lousy behavior and lack of popularity rule you out” better suits Nishida's teasing cruelty.
+- [ ] ev0107-32 - “Goin' all the way home to sleep now is kinda eh” reads awkwardly. “Didn't feel like draggin' myself all the way home just to sleep” suits Ei.
+- [ ] ev0109-22 - “Run a lot of long-distance” needs a noun. Try “do a lot of distance running.”
+- [ ] ev0109-137 - “He finally got to where it was just about to be published” is unnecessarily wordy. “He was finally on the verge of publishing it” is clearer.
+- [ ] ev0109-188 - 「表向きの理由」 would sound more natural as “the reason I let people see.”
+- [ ] ev0109-227 - “Doin' the job of a leader of society too” is cumbersome. Try “lead society and protect the barrier at the same time.”
+- [ ] ev0109-234 - “To have your whole life end just protecting a barrier” sounds like dying on duty. “To spend your whole life doing nothing but protecting a barrier...” is clearer.
+- [ ] ev0111-24 - “Took the path of studying music” is a calque. Try “she went to England to study music.”
+- [ ] ev0111-68 - The confession would flow better as “Someone who won't let me see her face, even though I'm dying to...”
+- [ ] ev0111-76 - “Our feelings for each other got through” sounds mechanical. Try “we finally told each other how we felt.”
+- [ ] ev0112-29 - “I'm nothing but worries” is unnatural. Try “all I can do is worry.”
+- [ ] ev0112-105 - Give Kishi's boast more grandeur with “For all eternity, the world shall remember Asao Kishi as a hero.”
+- [ ] ev0112-116 - “The 'True Queen' is no more use” would sound more like Ei as “ya don't need the 'True Queen' anymore.”
+- [ ] ev0113-108 - 「その手があるな」 means there's an option she hadn't considered. “Oh, that could work” sounds more natural.
+- [ ] ev0113-119 - “Showing off a skill in a whole different league” is awkward. Try “Just the intro was enough to prove senpai was in a whole different league.”
+- [ ] ev0116-36 - “An athletic elite” sounds clinical for the hero. Try “a bunch of star athletes.”
+- [ ] ev0118-44 - “Christmas Special Live” reads like untranslated Japanese promotional English. “Ei Erizawa's Special Christmas Concert” is more idiomatic.
+- [ ] ev0118-119 - “Headed out into the town at Christmas” is awkward. Try “headed out into town for a little Christmas date.”
+- [ ] ev0120-30 - “Hahn?” looks like a name. “Huh? Spit it out.” suits Ei.
+- [ ] ev0122-27 - 「イメージ」 refers to the intended sound. “If ya know how ya want it to sound, it ain't all that hard.”
+- [ ] ev0122-29 - “Too many images” sounds visual. “Too many ideas” fits the musical context.
+- [ ] ev0122-52 - “You're with this one too” is unnatural. Try “So ya like this one better too, {p1}.”
+- [ ] ev0122-57 - “The image is comin' together!” would sound more natural as “Yeah, I can hear it all comin' together!”
+- [ ] ev0146-55 - “Just open it already” is unusually impatient toward a senior. “Come on, senpai, open it up.”
+- [ ] ev0148-104 - “Crushed that many enemies” reads too literally. Preserve the exaggerated triumph with “She silenced that whole hostile crowd with just one phrase!”
+- [ ] ev0148-112 - Emphasize the celebrity recognition in 「あのＥｉ」 with “I can't believe THE Ei showed up here...!”
+- [ ] ev0148-138 - “It was bad for my heart” is a calque. “My heart could barely take it...” captures his anxiety. Match ev0148-331.
+- [ ] ev0153-91 - “An insanely murderous schedule” is cumbersome. “That's one killer schedule!” preserves the setup for the death joke.
+- [ ] ev0289-41 - “Hit her funny bone” suggests bumping her elbow. Try “(...Looks like that really cracked her up.)”
+- [ ] ev0294-29 - 「はっ！」 is a startled realization. “Huh!?” would read more naturally than “Hah!”
+- [ ] ev0294-70 - 「そっスねえ」 is casual. “Yeah, sure would. ...Well, let's get going!” better matches the hero's register.
+- [ ] ev0298-46 - “Hahn?” is an awkward rendering of Ei's aggressive grunt. Try “Huh?”
+- [ ] ev0299-22 - “The piano's a high hurdle” sounds translated. Try “The piano's pretty intimidating.”
+- [ ] ev0299-33 - “Just find their way into your ears” is overly literal. Try “Ya can't help hearin' the stuff they play all the time.”
+- [ ] ev0299-43 - “I'm only doing it for my own fun” would flow better as “I'm just doing it for fun.”
+- [ ] ev0299-50 - “What instrument would be good to learn from here” sounds unnatural. Try “what instrument I should start with.”
+- [ ] ev0301-49 - 「寄生した」 specifically describes a parasite. “An ancient parasite living in her stomach” would sharpen the absurd premise.
+- [ ] ev0303-61 - “What I didn't know at the time was the fury of” is stilted. Try “Little did I know how furious Erizawa-senpai would be when she found herself locked in the Concert Hall.”
+- [ ] ev0304-33 - “Take proper breaks during break time” is repetitive. Try “You should actually rest during breaks.”
+- [ ] ev0307-62 - Use “Huh?” for Ei's challenging 「あン？」 here too.
+- [ ] ev0327-104 - “Kahah...!” risks sounding like laughter during the strangling scene. “Gahk...!” conveys choking more clearly.
+- [ ] ev0327-215 - “We can hardly hold Held Seelen back much longer, I'm afraid...” flows more naturally.
+- [ ] ev0327-242 - “Pretty comfy” sounds overly cozy for the experience of losing consciousness and approaching death. Consider “It actually felt pretty good.”
+- [ ] ev0327-261 - “Turn senpai's song into the power to smash you to dust” gives the hero's threat more punch.
+- [ ] ev0327-307 - “And yet you were the very first one here...” sounds more naturally teasing for Nana.
+- [ ] ev0327-321 - Replace the literal tilde with a drawn-out vowel per the punctuation ruling. “Ooh, a capital notion, old beeean♪”
+- [ ] ev0455-35 - “Enjoying Erizawa-senpai's amazing performance up close” is smoother than “amazing playing from up close.”
+- [ ] ev0457-35 - “Killer riff” sounds more natural for Ei's guitar inspiration than “killer phrase.”
+- [ ] ev0457-36 - Match the preceding musical wording with “A riff, huh...”
+- [ ] ev0469-32 - “The paper band around the book” avoids the distracting musical meaning of “cover band.”
+- [ ] ev0469-40 - “Spend some time outdoors in the courtyard” reads more naturally than “go play with nature.”
+- [ ] ev0554-29 - “Once ya hear bass like this, there's no goin' back” avoids the literal “go down a rank.”
+- [ ] ev0556-37 - Preserve Ei's exaggerated exasperation in 「だーかーらー」 with “Will ya just liiisten, pal!”
+- [ ] ev0564-34 - Replace the four periods with the standard ellipsis. “...Thank you very much.”
+- [ ] ev0565-26 - “I can't come up with a single decent riff” would sound more like a frustrated guitarist.
+- [ ] ev0565-31 - “The more time passes, the more I wonder if I got it right” reads more naturally.
+- [ ] ev0566-36 - “I had to sing for my music practical the other day” would streamline the setup.
+- [ ] ev0567-49 - “Hey, way to go, me!” makes the self-congratulation more natural.
+- [ ] ev0568-27 - 「何すか？　このＣＤ。」 is more naturally “What's this CD, senpai?”
+- [ ] ev0572-41 - “So, ready to get started?” suits Ei better than “shall we.”
+- [ ] ev0574-38 - “Just my luck...” better captures the rueful トホホ than “Sob, sob.”
+- [ ] ev0579-32 - Normalize the four periods to an ellipsis.
+- [ ] ev0584-27 - “Enjoy my school days” is more idiomatic than “have a bright school life.”
+- [ ] ev0586-29 - “Ya take out your own trash. Goes without sayin', right?” makes Ei's principle clearer.
+- [ ] ev0864-22 - “But when it came to speaking English, I quickly hit the limits of studying on my own...” avoids the awkward “and only that.”
+- [ ] ev0235-29 - “Does this class have a person” sounds translated. “Is there a student here by the name of {given} {family}?” retains Aria's formality.
+- [ ] ev0235-39 - “At last, we finally meet” is redundant. Use “At last, we meet!” and match ev0235-44.
+- [ ] ev0235-108 - “That was some disaster you ran into” is stiff for Kishi. Try “Man, talk about bad luck, {p2}.”
+- [ ] ev0241-61 - “Don't wanna” captures the childish sulk but breaks Aria's no-contractions rule. A petulant “No!” works.
+- [ ] ev0241-75 - “That was a blind spot” is a calque. “I had overlooked that...” sounds more like Aria.
+- [ ] ev0242-84 - “A very strong power spot” is awkward. Consider “a place of immense spiritual power” and adjust ev0242-86 and ev0242-96 consistently.
+- [ ] ev0244-25 - “Four yakisoba breads” sounds unnatural. “Four pieces of yakisoba bread” preserves the glossary wording.
+- [ ] ev0244-63 - “I was just wanting” is awkward. “I have been wanting a new deck of tarot cards!”
+- [ ] ev0247-34 - “Condemned criminals on death row” is redundant, and “infused it” lacks a clear destination. Try “I took a little time from every death row inmate in the world and infused it into the chocolate.”
+- [ ] ev0247-42 - “Stealing it from other people's lives” has an unclear referent. “I don't want to live longer by taking years off someone else's life.”
+- [ ] ev0250-24 - “That's that, and this is this” is a conspicuous calque. “But hey, our fight's got nothing to do with White Day.”
+- [ ] ev0250-47 - “A making-up kind of mood” is unnatural. “(Sigh... So much for making up with her...)”
+- [ ] ev0253-69 - Preserve the comically casual 「んスけど」 with “Uh, hate to butt in, but we're not getting anywhere here...”
+- [ ] ev0253-110 - “A thing of this level” is a calque. Aria would sound more natural saying “Such a trifle is no trouble at all.”
+- [ ] ev0253-157 - “Seeing a guy manly enough to really make a clean break” is cumbersome. Try “(I gotta admit, the way he just lets go and moves on like that makes me a little jealous.)”
+- [ ] ev0254-41 - Aria is addressing the hero directly. “I tailored them to your constitution, {given}!” reads more naturally.
+- [ ] ev0254-72 - “Made with a commitment to natural ingredients” sounds like advertising copy. “Made with carefully selected natural ingredients” flows better.
+- [ ] ev0254-99 - “Struck from the public academic world” is unnatural. “Mainstream academia has all but erased my existence” better conveys 「表の学会では抹殺されておる」.
+- [ ] ev0257-84 - “Stop talking to yourself forever” is awkward. Try “Enough talking to yourself! Pamper Aria like you always do, meow.”
+- [ ] ev0258-36 - “Much less have I caught any cold” is stiff even for Aria. Try “And I certainly have not caught a cold.”
+- [ ] ev0259-20 - “Within tolerance” sounds unusually technical for the hero. “Good enough” suits his morning self-check.
+- [ ] ev0261-122 - “Double as a test of delayed aging” is awkward. Try “What is more, I am also being used as a test subject for delayed aging.”
+- [ ] ev0261-177 - The emotional centerpiece deserves a cleaner delivery. Try “See, you're not born human. You become human as you grow.”
+- [ ] ev0262-28 - The quoted hiragana 「まいぞうきん」 may set up a later homophone joke. Check the continuation before settling on “buried riches.”
+- [ ] ev0262-134 - “Riches to rags” is a workable adaptation of the 埋蔵金／マイ雑巾 joke. “(...From riches to rags!? Isn't that supposed to go the other way around!?)” would land more naturally.
+- [ ] ev0264-22 - “One big hooray, for starters” sounds translated. Try “(I made it to the next grade without a hitch, so that's a big win already.)”
+- [ ] ev0264-32 - “3000-meter-class mountain” is overly technical for the hero's outburst. Use “a 3000-meter mountain.”
+- [ ] ev0264-51 - “More than half of it was, in fact, of my own will” is cumbersome even for Aria. Try “I must confess, {given}, I followed you about mostly because I wanted to...”
+- [ ] ev0265-165 - “Everybody's ignoring what I want way too much here” reads awkwardly. Try “(Does anybody here care what I want...?)”
+- [ ] ev0266-51 - “I haven't said my greeting yet” is a calque. Try “Oh, right! I haven't wished you a happy New Year yet.”
+- [ ] ev0266-139 - “Hospitalized on short notice” sounds like a scheduling inconvenience. “Had to be rushed to the hospital” better conveys 急遽.
+- [ ] ev0267-73 - “Do you not understand that, even though you are in high school?” could be sharper as “You are in high school and still do not know that?”
+- [ ] ev0267-135 - Drop “the” before the title 100 Fun Nursery Rhymes.
+- [ ] ev0269-33 - “A tiny handful of time out of a whole life” is unnatural. Try “a mere moment in the span of a lifetime.”
+- [ ] ev0269-46 - The House of Fortunes is “run by” the Fortune-Telling Club.
+- [ ] ev0269-133 - “A total guardian” sounds unnatural. Try “(...Wow, I really do sound like her guardian.)”
+- [ ] ev0270-32 - “Second place and all that is worthless” is clunky. “Second place means nothing, okaaay!?” keeps Nishida's drawl.
+- [ ] ev0270-64 - “A great quantity of charms is needed” sounds bureaucratic even for Aria. Try “We shall need a great many charms to change that fate.”
+- [ ] ev0270-80 - “If we can win, I'd like us to win” is repetitive. Try “Well, I wouldn't go that far, but it'd sure be nice to win.”
+- [ ] ev0270-195 - 「勝たせたい」 emphasizes helping his class win. “I want my class to win, no matter what” better matches the ensuing dialogue.
+- [ ] ev0277-87 - “A lady whom the grown-up style suits” is stiff. Try “In 10 years, I shall be quite the lady, and that grown-up look shall suit me perfectly.”
+- [ ] ev0277-165 - “Here we disperse for today” sounds like a military dismissal. “I am loath to part, but let us call it a day. Until tomorrow, then.”
+- [ ] ev0279-39 - Crabs generally “pick at” someone in English. Use the same wording for the callback in ev0279-48.
+- [ ] ev0281-59 - “Going to the trouble of a souvenir” is unnatural. Try “I am most grateful that you went to the trouble of buying me a souvenir.”
+- [ ] ev0281-79 - 「こんな所で」 means in this situation. “C'mon, man, quit looking for a silver lining here.”
+- [ ] ev0297-65 - “Become losers together” sounds schoolyard-ish for Kishi's cold King-candidate register. “Then go down in defeat together, hand in hand.”
+- [ ] ev0335-168 - “Put it into a temporary dormancy” reads awkwardly. “You have merely absorbed {given}'s soul and rendered it temporarily dormant.”
+- [ ] ev0335-212 - “The charging of that power has already been completed” buries Aria's triumphant reveal. “And while I kept you talking, we finished gathering all the power we need.”
+- [ ] ev0336-27 - 「お呼びでない？」 is closer to “Oh, you don't need me here?” than asking about an invitation. Keep the repeated setup in ev0336-32.
+- [ ] ev0336-40 - “I believe that Aria is sure to rescue her” doubles up on certainty. “I know Aria can save her” reads more naturally.
+- [ ] ev0371-20 - “Two classes in a row in other rooms” is awkward. Try “Having to switch classrooms twice in a row is rough.”
+- [ ] ev0371-41 - 「頼まれることが違う」 would sound more like the hero as “Guess people ask some pretty crazy things of a super genius...” Apply the same wording to ev0371-53.
+- [ ] ev0372-41 - Simplify the nested construction to “An astonishing truth sometimes lies hidden in the strange events of folktales.”
+- [ ] ev0372-73 - “A fitting amount of time” sounds translated. “It will take quite some time” captures the intended delay.
+- [ ] ev0374-51 - Restore the drawn-out disbelief in 「心～～っ！？」 with “Inanimate things have heaaarts!?” Also applies to ev0374-52.
+- [ ] ev0374-54 - “Vouch for your life” is an unusual collocation. “I can guarantee your life, if nothing else” better sets up the resurrection joke.
+- [ ] ev0376-36 - 「超科学技術の結晶」 would read better as “the pinnacle of technology far beyond modern science.”
+- [ ] ev0376-52 - “This smell that's whetting my appetite” sounds overly formal for the hero. Try “What's that smell!? It's making me hungry!”
+- [ ] ev0376-55 - “Any number of bowls of rice” dampens his enthusiasm. Try “I could polish off bowl after bowl of rice with this stuff!!”
+- [ ] ev0377-26 - The opening modifier has no grammatical subject. Try “If one reads it with the creation of artificial life in mind, it is quite profound.”
+- [ ] ev0397-34 - “What about it are you going to tell me?” sounds unnatural. Try “Umm... What are you going to tell me about my future?”
+- [ ] ev0397-40 - Give the hero a sharper aside with “(What's with the pitying look?)”
+- [ ] ev0589-27 - “It is okay, of course!” sounds oddly neutral for Aria's enthusiastic acceptance. Try “Of course I accept!”
+- [ ] ev0640-23 - “It is no matter of whether it existed” is a calque. Try “Its existence is hardly in question. It is a branch of science.”
+- [ ] ev0640-30 - “You, too, must understand just how much that signifies?” would flow better as “Surely even you grasp the significance of that?”
+- [ ] ev0650-36 - “One seriously great person” undersells the joke. Try “(That girl must be a saint to stay friends with Aria.)”
+- [ ] ev0656-27 - Simplify the double negative to “How could I possibly keep such a thing from my destined one? Here.”
+- [ ] ev0658-49 - “That side of her seems so precarious” is too stiff for the hero. Try “(She may be a genius, but when she gets like that, I worry too much to leave her alone.)”
+- [ ] ev0659-32 - “Forces that act between matter” is awkward. Use “the four fundamental forces of nature.”
+- [ ] ev0660-25 - Preserve the gardening metaphor more naturally with “(I've got to pitch in and help this wholesome streak of hers grow!)”
+- [ ] ev0663-48 - “Give me back my happy feelings” blunts the outburst. Try “(G-Give me back that warm, fuzzy feeling!!)” 
+- [ ] ev0663-52 - Replace the literal “My thinking was getting pulled” with “(...Whoa, hold on! I was starting to think waaay too much like Aria there!)”
+- [ ] ev0666-57 - Use single quotes around 'this time' for 『今回は』.
+- [ ] ev0667-62 - “Three people's worth of splashing” is awkward. Try “it sounded like there were three of us swimming.”
+- [ ] ev0668-41 - Aria is addressing him directly. “My own palm... bears lines that counter those ill omens of yours, {given}...” reads more naturally.
+- [ ] ev0669-35 - “A mountain of the shrines and temples I love” is overly literal. Try “countless shrines and temples, which I adore.”
+- [ ] ev0669-51 - “No. Good!” sounds translated. “No. Way!” gives ダ・メ！ a more natural emphatic rhythm.
+- [ ] ev0670-56 - Replace the trailing tilde with a drawn-out vowel, such as “Geez, I've been waiting foreveeer!”
+- [ ] ev0670-73 - Replace the trailing tilde with drawn-out speech. “Ahhh, to be young!”
+- [ ] ev0670-111 - Replace the trailing tilde with a drawn-out vowel, consistent with the punctuation ruling.
+- [ ] ev0671-34 - “That is the kind of most wonderful dream it was” is unnatural even for Aria. Try “...Such was my dream. A most wonderful dream indeed.”
+- [ ] ev0673-83 - “Teach me to swim” suggests a beginner despite the close race. “Coach me” would fit better.
+- [ ] ev0674-34 - “Go do yakisoba bread together” is a conspicuous calque. Try “Yeah! How about we do lunch together, then? Yakisoba bread for two?”
+- [ ] ev0674-72 - “Every last bread” is awkward. Try “every kind of bread they sell here.”
+- [ ] ev0676-88 - “Any more than that, and even if it is you” is cumbersome. Try “Say another word and even you shall not escape my...”
+- [ ] ev0678-36 - “Find it fun to hear about” sounds translated. Try “If you enjoyed yourself, then hearing of it brings me joy as well.”
+- [ ] ev0678-41 - “Missed {given}'s gallant figure” would read more naturally as “missed seeing {given} in all his glory.”
+- [ ] ev0679-30 - The dangling “Aria?” makes the thought sound addressed to her. Try “(What did Aria come here for...?)”
+- [ ] ev0683-31 - “Deny it with theory” is a calque. Try “However much I try to reason it away, I cannot suppress this feeling...”
+- [ ] ev0684-30 - “Let's keep getting along” is stiff. Try “Here's to another great year together, Aria.”
+- [ ] ev0686-32 - “Refreshing myself” would sound more natural as “clearing my head.”
+- [ ] ev0686-37 - “There goes my refreshing mood” could be “So much for feeling relaxed...”
+- [ ] ev0694-34 - Replace the literal tilde with a drawn-out vowel, as in “Oh! Gee, what a shaaame!”
+- [ ] ev0704-29 - The second sentence is a fragment. Try “Wh-What happened to get you so angry, Aria?”
+- [ ] ev0716-29 - “I am detecting with my crystal ball as I go” sounds unnatural. Try “I am conducting a search, using my crystal ball to scan the skies.”
+- [ ] ev0717-29 - “Some 3 papers” sounds awkward. Aria's casual understatement would work as “Today I, too, shall be presenting a mere three papers.”
+- [ ] ev0191-43 - “Guards with military-grade gear” would sound more natural than “guards here with gear like an army's.”
+- [ ] ev0191-54 - 「マトモ」 contrasts her competent teaching with her eccentric conduct. “And she's actually such a good teacher, too...” lands better.
+- [ ] ev0191-111 - “Wanna head back, then?” better suits the hero's casual invitation.
+- [ ] ev0233-27 - “I can hardly wait, meow♪” avoids an unnecessary double negative.
+- [ ] ev0233-51 - “Which of these two circles should I hit first to save time...?” sounds more like someone planning a convention route.
+- [ ] ev0237-47 - “By your leave, I shall take my leave” repeats the same word awkwardly. “I'm off for a quick run, so I bid thee farewell!” retains the register switch.
+- [ ] ev0238-54 - “We'll get through this, {eg}!” better conveys solidarity than the generic “Let's do our best.”
+- [ ] ev0243-35 - “A real knockout” sounds more like Kishi than “a top-class beauty.”
+- [ ] ev0243-45 - 「８割強」 means slightly over 80 percent. “Over 80 percent of the guys” is more precise.
+- [ ] ev0243-96 - 「江戸っ子」 could become “What's with the Cockney accent?” to answer the specific English dialect chosen in the preceding line.
+- [ ] ev0252-47 - Normalize the six consecutive periods to the glossary's three-dot ellipsis.
+- [ ] ev0255-56 - 「説明がましかった」 means overly elaborate or explanatory. “Guess that was kinda long-winded, huh?” fits better than “preachy.”
+- [ ] ev0256-55 - "Character bento" would be more immediately understandable than "chara-ben."
+- [ ] ev0260-45 - "For use against the Gifted" sounds like an equipment manual in the middle of a shouted command.
+- [ ] ev0260-74 - "Calm down, me!!" is a calque. "Get a grip!!" would sound more natural.
+- [ ] ev0268-28 - "High-alert individual" is awkward. Consider "someone to keep a close eye on."
+- [ ] ev0268-78 - "Underground class" could suggest a basement classroom. "Secret training class" better conveys the clandestine program.
+- [ ] ev0268-95 - "One single piece of a real self" is cumbersome at the climax of Serina's confession.
+- [ ] ev0268-147 - "The Cup Tournament that's right in front of us" would read more naturally as "the upcoming Cup Tournament."
+- [ ] ev0271-28 - Replace the comma splice after "for you" with a period.
+- [ ] ev0271-43 - "A figure of this hero" makes the collectible clearer than "this hero's figure."
+- [ ] ev0274-53 - "Final boss" is the more familiar gaming expression for ラスボス.
+- [ ] ev0275-184 - "Thus is yet another new power added to me!" is strained even for Held Seelen. Consider "Yet another power is mine!"
+- [ ] ev0275-246 - The crowd's drawn-out ぜー！ and ぞー！！ deserve a little more exuberance in English.
+- [ ] ev0276-104 - “That makes showing you around worth it” sounds slightly stiff. Try “Glad I could show you around.”
+- [ ] ev0278-53 - “Is this... ripe mangoes?” has awkward number agreement. Try “Are these... ripe mangoes?”
+- [ ] ev0278-90 - “Is her family home in Siberia?” sounds formal for Kishi. Try “Is she from Siberia or something?”
+- [ ] ev0278-99 - “An incense” sounds unnatural even in mock-archaic speech. “Incense that vanquishes those accursed mosquitoes!” flows better.
+- [ ] ev0282-65 - The hero's 「誰スか？」 briefly echoes Serina's casual speech. “(...Who's that, anyhow?)” would give it more personality.
+- [ ] ev0284-47 - “Really makes an impact” sounds like a review. “(Whoa!? That swimsuit of {eg}'s sure caught me off guard...)” fits his embarrassment better.
+- [ ] ev0284-84 - “A regular cute girl” is awkward. Try “(She'd be really cute if she weren't such an otaku...)”
+- [ ] ev0287-29 - “It hasn't threatened the second-to-last class” is stiff. Try “They haven't even come close to catching the class in second-to-last place.”
+- [ ] ev0288-60 - “THIS IS A FIRE!” sounds unnatural for an alarm. “FIRE! FIRE!” preserves the repetition and mechanical delivery.
+- [ ] ev0288-90 - “That's really high quality” sounds like a product assessment. “You really nailed it, {eg}!” better conveys the compliment.
+- [ ] ev0290-109 - “It's a matchin' outfit with mine” is awkward. Try “We're gonna wear matchin' outfits, ya know♪”
+- [ ] ev0292-39 - “Your father's family's place” is cumbersome. Try “With relatives on your dad's side or something?”
+- [ ] ev0295-153 - “I know all sorts of things, you see, from the information” is unnecessarily cumbersome. Try “Oh, I learned all sorts of things from that other spy, the one who cracked under questioning.”
+- [ ] ev0295-171 - “They went dragging the fighting on and on” reads awkwardly. Try “They kept right on fighting even after the war was over...”
+- [ ] ev0295-187 - “At a time that avoided the physical exams” sounds mechanical. Try “That's why they timed your arrival as an exchange student to miss the physical exams... Did you knooow?”
+- [ ] ev0295-217 - “I fight by my own will” would sound more decisive as “From now on, I fight on my own terms!”
+- [ ] ev0295-226 - “Smash the ambitions of evil” is a stiff rendering of the superhero declaration. Try “As one of the Queen candidates, I'll crush their evil ambitions!”
+- [ ] ev0323-47 - 「マジレス」 has an internet-savvy flavor. “Didn't expect ya to give me an actual serious answer!” would better suit Serina.
+- [ ] ev0324-36 - “Minor ones” sounds unnatural for magazines. “Obscure ones” conveys the contrast with mainstream publications.
+- [ ] ev0324-52 - Simplify the narration to “(By the time {eg} was done, she'd filled out 12 whole book request forms.)”
+- [ ] ev0325-22 - “I say, grumbling” sounds like a stage direction. Try “(...And here I am heading to the Concert Hall anyway, grumbling all the way...)”
+- [ ] ev0325-47 - “Escaping-from-reality air” is clunky. Try “Well, you kinda gave off that 'anything but reality' vibe. ...So, what's up?”
+- [ ] ev0326-49 - The chemical-formula deadpan could land faster as “Huh? ...Well, it's still H2O, I guess...”
+- [ ] ev0328-68 - “Sorry, when you went to the trouble of suggesting it” is an awkward fragment. Try “Sorry. I know you went out of your way to suggest it.”
+- [ ] ev0334-25 - “Really runnin' for real” is repetitive. Try “givin' it everything they've got.”
+- [ ] ev0334-35 - 調整法 is about preparing or pacing themselves during practice. “Getting in shape” sounds more long-term.
+- [ ] ev0334-55 - “Pointlessly faaast” is a literal rendering of ムダに速えーっ. “Why's she so ridiculously faaast!?” lands better.
+- [ ] ev0339-34 - “Genuine homegrown technique” sounds awkward. “Learn the real thing straight from the source” flows better.
+- [ ] ev0745-47 - “Pretty minor in Japan” sounds translated. Try “pretty obscure in Japan.”
+- [ ] ev0751-25 - An anime is “set” somewhere. “This place was the stage for that one anime” reads like a calque.
+- [ ] ev0752-27 - 自由課題 means an open-ended assignment. “Free project” is ambiguous.
+- [ ] ev0753-27 - The comma stranded between ellipses is distracting. Preserve the indistinct muttering with simpler punctuation.
+- [ ] ev0753-47 - “An underclassman” conveys 後輩 more clearly than “a junior” in American school English.
+- [ ] ev0754-36 - “Trigger some kind of weird plot flag” is stiff. Consider “Isn't that a pretty ominous flag for those fans...?”
+- [ ] ev0757-46 - “Let's classical swim” is difficult to parse even as playful Serina speech. Try “Let's get classical, swimmin' style♪”
+- [ ] ev0761-34 - “Oh, not only I, but fans...” is cumbersome even for mock-dramatic narration. “Fans all across Japan had been waiting for that episode just as eagerly as I had...” reads more smoothly.
+- [ ] ev0761-51 - “The one key station” sounds like translated broadcasting jargon. “It only airs on one channel” reads more naturally.
+- [ ] ev0762-24 - “Doing some kind of action moves” is redundant. Try “going through what looks like a martial arts routine.”
+- [ ] ev0762-26 - “Paying your respects” evokes condolences. “Paying tribute to” better captures リスペクトしてる.
+- [ ] ev0762-33 - 動きまくり emphasizes how much movement there was, whereas “smoothly animated” emphasizes fluidity.
+- [ ] ev0763-35 - “In real time by default” is clunky. “Watchin' it live is my default setting” keeps the otaku register.
+- [ ] ev0765-26 - “You too” is an awkward response to “Fancy meetin' you here.” Try “I could say the same to you, {eg}.”
+- [ ] ev0765-52 - The proverb sounds overly literal. “Kindness isn't for other people” would preserve the ambiguity behind Serina's misunderstanding.
+- [ ] ev0766-42 - “The releases ... are concentrated in this month” sounds bureaucratic. Try “All the figures I want are comin' out this month!”
+- [ ] ev0767-74 - “I spent a fun and worthwhile time after school” is a calque. Try “It turned out to be a pretty fun afternoon, and I learned something, too.”
+- [ ] ev0771-37 - “Half by force” is unnatural. “Practically against my will” suits the hero's dry aside.
+- [ ] ev0772-41 - “What the things you like... are like” is cumbersome even for a hesitant confession. Try “I wanted to understand... the things you're into, {eg}...”
+- [ ] ev0772-54 - Use single quotes around 'dragged me in' to match the glossary's 『』 punctuation rule.
+- [ ] ev0775-29 - “How high the level is at this academy” sounds translated. Try “how tough the competition is here.”
+- [ ] ev0776-23 - “Getting them ready” and “on the preparations” are redundant.
+- [ ] ev0777-31 - 「早とちり」 is jumping to conclusions. “I jumped to a terrible conclusion” sounds disproportionately grave.
+- [ ] ev0777-32 - Separate the excited seven-fists announcement from the show title to give the reveal more punch.
+- [ ] ev0779-19 - “My next class, the lab one” is awkward. Try “my next lab class.”
+- [ ] ev0780-48 - “Put my heart into attending graduation” is stiff. Try “I'll have to give them a proper send-off at graduation.”
+- [ ] ev0781-28 - “Act as natural as possible, natural” would read better as “Just act natural... Act natural...”
+- [ ] ev0783-38 - “Told me on and on” should be “went on and on about.”
+- [ ] ev0787-43 - The opening modifier makes her mouth the subject doing the drinking. Try `(After {eg} drank a ton of water, her mouth finally stopped burning...)`
+- [ ] ev0788-40 - “Recommended me a superhero show” and “in the morning on days off” are awkward. Try “recommended a weekend morning superhero show to me.”
+- [ ] ev0794-22 - 「ボリューム」 here means portion size. “Taste, portion size, and price” is more idiomatic.
+- [ ] ev0794-43 - “Has been explosively born” is an awkward rendering of 「爆誕」. Try “And just like that, a brand-new blog topic bursts onto the scene, by thunder!”
+- [ ] ev0016-42 - “My top pick of all my top picks” sounds labored. Try “It's my absolute number one pick.”
+- [ ] ev0016-60 - “Milk cocoa” is an awkward literal rendering. “Milky hot chocolate” would sound more natural in the food comparison.
+- [ ] ev0016-61 - Match the revised drink name in ev0016-60.
+- [ ] ev0016-93 - “They appear” sounds translated and introduces a plural that becomes singular in the punchline. Try “Thing is... something shows up in here.”
+- [ ] ev0016-95 - Match the preceding revision with “Shows up? What does?”
+- [ ] ev0016-117 - “See? It showed up, didn't it?” would make Kishi's callback more conversational.
+- [ ] ev0016-121 - “There's nothing in the design that doesn't need to be there” is cumbersome. Try “They kept the design simple, with no unnecessary extras.”
+- [ ] ev0016-186 - “WS is the teaching material” sounds textbook-stiff for Kishi. Try “And apparently, they use WS to teach us.”
+- [ ] ev0016-241 - The sudden playful っス could come through more strongly with “Whoa, we're playin' a match already!?”
+- [ ] ev0019-114 - “What they call, as it were” feels excessively formal even for Shio's deliberately roundabout phrasing.
+- [ ] ev0096-58 - The rough 「置けねーな」 would sound more convincing as “Picking on the weak? Some man he is.”
+- [ ] ev0097-77 - “I lost again agaaain!” reads like an accidental duplication. Try “Hauuuuu... I lost yet agaaain!”
+- [ ] ev0123-54 - 「暑くて熱い対戦」 would land more naturally as “our heated match began... in every sense of the word.”
+- [ ] ev0123-68 - “I-I can too keep fighting!” has awkward emphasis. Try “I-I can too!”
+- [ ] ev0123-70 - 「んじゃあ」 is casual. “Then how about we go all the way today?” better matches the hero's voice.
+- [ ] ev0126-22 - Use “My class, Class 2-2,” to retain the established class designation.
+- [ ] ev0126-33 - “Congratulations on winning to you, too” is awkward. Try “Congrats on the win, Shio-chan. You too!”
+- [ ] ev0126-87 - 「人生相談コーナー」 is a comic advice-column comparison. “Somehow I ended up playing advice columnist” reads more naturally.
+- [ ] ev0130-53 - 「単位、おかしくない？」 would be punchier as “...Since when do we measure that in days?”
+- [ ] ev0130-71 - “Seats in front of Weiss” sounds unnatural for a tabletop game. Try “Except for bathroom breaks, we never left the table.”
+- [ ] ev0130-79 - “I'm a man, too” creates an odd implied comparison with Shio. Try “I've got my pride as a man!”
+- [ ] ev0133-105 - 「対戦した回数も、涙した回数も」 counts matches and tears separately. “How many matches she's played, how many times she's cried” preserves the parallelism.
+- [ ] ev0135-48 - “People on the academy's side” is a calque. “Only academy staff know about it” is clearer.
+- [ ] ev0136-57 - “A girl who's as super weak as that” is awkward. Try “Fleecing a girl who's that bad at the game.”
+- [ ] ev0137-34 - “Haha, same here, then!” sounds more conversational.
+- [ ] ev0137-42 - Replace the literal tilde with a drawn-out vowel, as in “ya knooow♪”
+- [ ] ev0137-62 - “How is she that much taller...?” would establish the harmless height adaptation consistently from the outset.
+- [ ] ev0137-82 - “I got to see the difference in glorious 3D!” gives the visual gag more punch.
+- [ ] ev0137-93 - “Even the star athletes can't beat me in the pool!” suits the hero's triumphant inner voice.
+- [ ] ev0142-39 - “(Wow, this conversation's going nowhere...)” reads more naturally.
+- [ ] ev0142-64 - “Well... everyone really went all out, that's for sure.” Avoid the stiff quality assessment.
+- [ ] ev0144-126 - “I don't think it's that simple... Otherwise, everyone wouldn't be like this.” Preserve the hero's growing alarm.
+- [ ] ev0144-164 - “She deserves credit for helping us quite a bit this time” avoids the awkward “helped us no small amount.”
+- [ ] ev0154-67 - “Then let's play something I recommend!” sounds more natural than “play my recommendation.”
+- [ ] ev0208-38 - “Thanks so much, Shio-chan. That really makes me happy.” Give the Valentine's exchange a little more warmth.
+- [ ] ev0226-99 - “I can't believe we had to turn back because I got carsick.” More idiomatic American English.
+- [ ] ev0296-34 - “Let's put everything we've worked on together to the test!” reads more naturally than “give it everything the two of us have built up.”
+- [ ] ev0296-49 - “The acclaimed weakest player” is awkward sarcasm. Try “She's famous for being the weakest player in the high school division.”
+- [ ] ev0319-54 - “Nishida... -sensei...” leaves the hyphen stranded. Consider “Nishida-sensei...” if the pause can be moved.
+- [ ] ev0332-61 - The same stranded hyphen appears in “Shio... -chan...”
+- [ ] ev0332-70 - 「私の大切な人」 could carry more emotional weight with “He means the world to me!”
+- [ ] ev0332-96 - “You think you're getting off that easy?” sounds more natural than “What kinda soft talk is that?”
+- [ ] ev0332-99 - “I shall have you begging for mercy soon enough” better suits Held Seelen's lofty register than “crying uncle.”
+- [ ] ev0332-236 - Replace “What satisfied sleeping faces” with Nana's gentler “They look so content in their sleep.”
+- [ ] ev0353-48 - “If people keep reading into what she says in her sleep” would streamline the repeated sleep-talk gag.
+- [ ] ev0355-50 - “Want me to show you a trick for shuffling?” avoids the awkward “If you're okay with me.”
+- [ ] ev0356-36 - “If you're too set in your ways, you might miss some really good advice!” sounds more like Shio.
+- [ ] ev0365-51 - “Dun dun DUUUN!! I lost...!!” would give 「ずかびーん」 a more recognizable comic sound effect than “Super shoooock!!”
+- [ ] ev0365-65 - 「勿体なかった」 would sound more natural as “Maybe I should've made that last longer than a day...” Apply the same wording to ev0365-83.
+- [ ] ev0367-43 - “Or rather” feels stiff for the hero's aside. Try “...Wait, is Shio-chan actually terrible at this?”
+- [ ] ev0367-51 - 「耳を寄せて」 asks him to lean closer for a whisper. “Lend me your ear” sounds like an invitation to listen to a speech.
+- [ ] ev0368-27 - “I could learn a thing or two from how active she is” is awkward. Try “I could take a lesson from her get-up-and-go.”
+- [ ] ev0369-34 - 「喉越し」 describes how the food goes down. “Forget taste, smell and how it goes down... She's skipping the stomach, too?”
+- [ ] ev0369-52 - “A commoner's iron stomach” would sound more natural than “I'm equipped with the stomach of a commoner.”
+- [ ] ev0369-56 - “W-Was this what cake is supposed to feel like!?” mixes tenses awkwardly. Try “W-Wait, is cake supposed to feel like this!?”
+- [ ] ev0370-67 - “Just going on regretting it” is cumbersome. Try “But there's no point beating yourself up over it, right?”
+- [ ] ev0590-27 - “As sudden and full of power as always” sounds translated. Try “Whoa, coming on strong out of nowhere, as usual!”
+- [ ] ev0591-27 - “That's the spot for a comeback” is a literal rendering of the comedy terminology. Try “Right, glad you caught that yourself.”
+- [ ] ev0598-44 - “(Gulp) goes my throat” is awkward even as mock narration. Try “Gulp! Here I am, watching in suspense.”
+- [ ] ev0603-44 - “A fierce survival race” is a calque. “The struggle for survival starts right here in the elementary school division” reads more naturally. Echo that wording in ev0603-45.
+- [ ] ev0605-34 - 「余裕はナッシング！」 has a deliberately goofy English borrowing. Try “...But I've got exactly ZERO time for that!”
+- [ ] ev0606-33 - “Revenge match” is awkward and prematurely specifies a match. Try “Let's get our revenge at the pool♪”
+- [ ] ev0606-40 - “A clear and hard material” reads like a product specification. Try “They're clear and rigid, so my precious shiny cards won't ever curl up again!”
+- [ ] ev0606-44 - 「舞台を広げる」 means expanding the places where cards can be played. “Just where does she plan to take card games next...?” flows better.
+- [ ] ev0608-36 - “To the karaoke box, let's go!” has unnatural word order. Try “Let's hit the karaoke box!”
+- [ ] ev0609-34 - Preserve the repeated 凄く wordplay with “get an awesome urge to play card games, an awesome urge to build a new deck,”
+- [ ] ev0609-35 - Continue the same construction with “an awesome urge to enter a tournament, and an awesome urge to have fun with everybody.”
+- [ ] ev0610-42 - “Secret popular spot” is a calque. Try “This place is pretty popular with people in the know!”
+- [ ] ev0611-30 - “Totally different from always” sounds unnatural. Try “No! This time it's completely different!”
+- [ ] ev0611-36 - Match the earlier correction with “(Shio-chan really was different today. You could almost see her fighting spirit.)”
+- [ ] ev0620-29 - “When you say New Year's, you say New Year's money” sounds translated. Try “You know the best thing about New Year's? New Year's money♪”
+- [ ] ev0635-33 - “All humanity are card game buddies” is grammatically awkward. Try “'The whole world's one big circle of card game buddies!' ...Just kiddiiing♪”
+- [ ] e:10c4d8 - “Loading of install data will stop” is stiff. Prefer “The game will stop loading install data.” Apply consistently to e:10c524, e:10c598 and e:10c5ec.
+- [ ] e:10ce60 - “Don't get hit by a Damage Cancel” sounds awkward and obscures whose damage is canceled. Prefer “Don't let your opponent cancel any damage in this Attack Phase.”
+- [ ] staffroll-65 - 「制作プロデューサー」 becomes the redundant “Production Producer.” “Development Producer” reads more naturally.
+- [ ] n:ev0017-87 - “Boys' Water Polo Player” is slightly awkward. “Boys' Water Polo Club Member” better conveys 部員.
+- [ ] n:ev0073-23 - “Cafeteria Man's Voice” reads awkwardly. Consider “Man's Voice in the Cafeteria.”
+- [ ] n:ev0220-65 - “Stall Boy” sounds like an occupation. “Boy at the Stall” fits the school festival setting.
+- [ ] n:ev0269-73 - “Boy of the Couple” is a literal calque. Prefer “Boyfriend.”
+- [ ] n:ev0269-78 - Likewise, prefer “Girlfriend” over “Girl of the Couple.”
+- [ ] n:ev0295-66 - “Mysterious Voice's Owner” is unnatural. Prefer “Source of the Mysterious Voice.”
+- [ ] b:c52c1222.275.18 - “Trigger checking” is awkward. Prefer “Performing a trigger check on the top card of the deck.”
+- [ ] b:c52c1222.275.22 - Capitalize the named ability in “Choose whether to use Encore.”
+- [ ] b:c52c1222.275.23 - Likewise, “Your opponent is choosing whether to use Encore.”
+- [ ] b:c52c1222.275.27 - “A refresh has occurred” sounds mechanical. “The deck has been refreshed” reads more naturally.
+- [ ] b:c52c1222.275.36 - Consider “Suspend” for 中断 to match “Suspended Fight,” provided this opens the suspension menu.
+- [ ] b:c52c1222.275.45 - “Switch Selection” conveys 選択切替 more clearly than “Switch.”
+- [ ] b:c52c1222.276.19 - “No active Request” is a more natural status label.
+- [ ] b:c52c1222.277.16 - “Yes, choose one of their characters” avoids the awkward possessive.
+- [ ] b:c52c1222.277.17 - Likewise, “No, don't choose one of their characters.”
+- [ ] b:c52c1222.277.60 - “Whose stage do you want to choose a character from?” avoids the inverted question.
+- [ ] b:5545edf6.371.34 - “Please come back later” is more idiomatic than “Please come back after some time.”
+- [ ] staffroll-69 - “All the Staff Who Helped Playtest” reads more naturally than “All the Staff Who Joined the Test Play.”
+- [ ] b:2381fee1.25.21 - Restore the source break before “Is that OK?” for consistency with neighboring confirmations.
+- [ ] b:2381fee1.25.61 - Consider Kazan'in for 花山院 to mark the syllable boundary.
+- [ ] b:2381fee1.25.86 - Verify 一秀 against any available reading. Kazuhide is a plausible alternative to Isshu.
+- [ ] b:2381fee1.25.92 - Verify 帯刀. Tatewaki is a particularly plausible reading given the surrounding aristocratic names.
+- [ ] b:2381fee1.25.96 - “Neo-Standard construction rules” would match the glossary more closely.
+- [ ] b:8bea4a2f.27.11 - “A wide variety of character abilities is the appeal here!” reads like a literal translation. Try “This deck shines with its variety of character abilities!”
+- [ ] b:8bea4a2f.27.15 - “Fill your hand with your favorite characters!” is livelier and more natural.
+- [ ] b:c60bc77b.319.16 - “Your deck can contain{br}up to 8 climax cards” removes redundant limit wording.
+- [ ] b:d24d7f85.300.41 - “New profile{br}added to your list” is more natural than “was newly registered.”
+- [ ] b:d24d7f85.301.9 - “There's something about the sadness behind her smile that stays with me” better conveys 影のある笑顔.
+- [ ] b:d24d7f85.301.14–16 - “I said a little prayer and checked my allowance” would sound more like the teenage narrator than “as if in prayer.”
+- [ ] b:d24d7f85.301.18 - “Suzuka and I grew up together, so we always get carried away reminiscing” removes the stiff opening.
+- [ ] b:d24d7f85.301.20 - The abrupt switch from “Suzuka” to “you” could be smoother with “I wish she'd tell me what's bothering her.”
+- [ ] b:d24d7f85.301.23 - “A little sheltered” sounds more like the hero than “a little naive about the ways of the world.”
+- [ ] b:d24d7f85.301.25 - “My flexible positive thinking” is stiff. Try “I'll back her up with a little optimism and a willingness to bend.”
+- [ ] b:d24d7f85.301.29 - “Those girls who adore Shiba-san have been glaring daggers at me lately...” would sharpen the comic aside.
+- [ ] b:d24d7f85.301.34 - The switch to an imperative makes the addressee unclear. Try “She'd better be careful with people's personal information, though.”
+- [ ] b:d24d7f85.301.35 - “Speedy legs” and “certain specific fields” sound translated. Try “her incredible speed and knack for digging up information.”
+- [ ] b:d24d7f85.301.41 - “Once Aria gets me going at her speed” would read more naturally than “swept up in Aria's pace.”
+- [ ] b:d24d7f85.301.44 - “I won't let a little bad luck get me down” is more idiomatic than “some unlucky trouble.”
+- [ ] b:d24d7f85.301.49 - “I think Erizawa-senpai and I have gotten pretty close” avoids the awkward “lets me be pretty good friends with her.”
+- [ ] b:d24d7f85.301.67 - “Christmas Eve” is more natural in this romantic calendar notice than “the holy night.”
+- [ ] b:d24d7f85.301.72 - “Even practice matches give you valuable experience” resolves the clumsy “they may be ... but it's” construction.
+- [ ] b:cb1c14a1.140.5 - “The hero's serious, strict class rep” avoids repeating “class.”
+- [ ] b:316c4d80.2.25 - “And next, and next...” sounds translated. Try “Next up, next up...”
+- [ ] b:316c4d80.2.35 - Normalize “Pant, pant......” to “Pant, pant...”
+- [ ] b:316c4d80.2.38 - “Pay lots of costs” is awkward. Try “you'll often need plenty of stock to pay costs.”
+- [ ] b:52bd73a1.2.26 - Simplify the condition to “You need at least as many cards in your stock as the character's cost.”
+- [ ] b:52bd73a1.2.29 - “No matter what the last condition, color, says” is cumbersome. Try “You can ignore the color condition when playing them!”
+- [ ] b:8fb292d3.2.32 - “In the stock zone as stock” is redundant. Try “The card you checked goes face down into your stock.”
+- [ ] b:8fb292d3.2.36 - Clarify the damage procedure with “Your opponent flips over 1 card from their deck for each point of damage and puts those cards in their clock.”
+- [ ] b:951f0fe3.2.20 - “Keeps having its effect the whole time” is unnecessarily wordy. Try “stays in effect as long as its conditions are met.”
+- [ ] b:951f0fe3.2.39 - “Oh, but!” sounds unfinished in English. Try “Oh, wait!”
+- [ ] b:951f0fe3.2.43 - Normalize “Encore......?” to “Encore...?”
+- [ ] b:4810ee91.2.26 - “Game start, at last!” is a stock calque. Try “At last, let's get started!”
+- [ ] b:4810ee91.2.27 - “Take it in turns to act” sounds British. Use “take turns” for American English.
+- [ ] b:4810ee91.2.45 - 「実践あるのみ」 would sound more enthusiastic and game-specific as “Now get out there and play!”
+- [ ] b:1b517b93.2.18 - Use “1 at a time” to follow the digits rule for instructional text.
+- [ ] b:1b517b93.2.27 - “Pay the costs and meet the conditions” is more idiomatic than “meet the costs and conditions.”
+- [ ] b:1b517b93.2.30 - “The effects used during this turn basically end here” is clumsy. Prefer “Most effects from this turn expire now, except for continuous abilities.”
+- [ ] b:a58fa4c0.2.12 - “Whatever the game was processing” sounds like software documentation. Prefer “Play pauses as soon as your deck runs out.”
+- [ ] b:bf2239f0.2.13 - “Keeps having its effect the whole time” is redundant. Prefer “remains in effect as long as its conditions are met.”
+- [ ] b:622dd882.2.14 - Avoid “When a player plays this ability.” Use “When you activate this ability.”
+- [ ] b:e9a83db1.2.14 - “Through the effect of some card” reads awkwardly. Prefer “thanks to a card effect.”
+- [ ] b:34e6c4a9.2.14 - “From the time your own level is 0” reads literally. Prefer “You can play level 0 cards right from the start.”
+- [ ] b:5737fa88.2.12 - “Remember where cards go, and keep them in mind” is repetitive. Prefer “Keep track of where each card goes.”
+- [ ] b:4d9a67b8.2.12 - Clarify 「クライマックス演出」 as “climax visual effects” to distinguish animations from gameplay effects.
+- [ ] b:f6ce31c2.2.16 - Capitalize “Reward Icons” consistently with the tutorial-board glossary.
+- [ ] b:62bc795b.1.6 - “About 700MB or more” is cumbersome. Prefer “Data Install requires at least 700 MB of free space.”
+- [ ] b:ef9ef69c.0.39 - “How about a Request like this?” would sound more conversational as “How about this Request?”
+- [ ] b:ef9ef69c.0.96 - “This much is only normal” sounds translated. Consider “Surely this much is standard?”
+- [ ] b:ef9ef69c.0.144 - Minami's double negative is unnecessarily heavy. Consider “Only if you can, though it should be within your abilities.”
+- [ ] b:ef9ef69c.0.246 - Aria's 「のぅ」 could carry more elderly-sage flavor with “Hmm? A touch too simple, perhaps?”
+- [ ] b:ef9ef69c.0.326 - 「心の片隅にでも」 is more naturally “...please, just keep it in mind...”
+- [ ] b:ef9ef69c.0.350 - Ei's 「悪かねーだろ」 could use a rougher delivery. “How's that? Ain't bad, right?”
+- [ ] b:4801729b.32.4 - “Don't Underestimate Men!” is a more idiomatic challenge than “Don't Underrate Men!”
+- [ ] b:4801729b.45.4 - “Fit and Sporty Girls” reads more smoothly than “Healthy Sporty Girls.”
+- [ ] b:4801729b.97.4 - “Two Songstresses in Harmony” avoids the redundancy of “Two Singing Songstresses.”
+- [ ] b:4801729b.129.4 - “Eggzotic” introduces an egg pun absent from the childish hiragana spelling. Consider “A Very Exotic Deck.”
+- [ ] b:14ef4ee1.0.10 - The repeated holder description's “Perfect sorting!” sounds mechanical. “Keep your decks perfectly organized!” would make a more natural sales pitch.
+- [ ] b:7c6d1018.0.19 - “An undying classic, popular in every day and age” is redundant. Try “Carbs stuffed inside carbs! An all-time favorite!”
+- [ ] b:7c6d1018.0.21 - “Refuels your energy” is awkward. Try “Restores energy, builds muscle, and helps you burn fat!”
+- [ ] b:7c6d1018.0.32 - 定期健診 includes the idea of a routine checkup. Consider “Research Building Special Routine Checkup.”
+- [ ] b:7c6d1018.0.62 - “The exam student's bible” reads like a calque. Try “The test taker's bible.”
+- [ ] b:7c6d1018.0.68 - “Test your vocabulary and flashes of insight” is unnatural. Try “Put your vocabulary and quick thinking to the test!”
+- [ ] b:7c6d1018.0.76 - “A high-performance notepad backed by trust” sounds translated. Try “A stylish, feature-packed notepad you can count on.”
+- [ ] b:7c6d1018.0.86 - “Brings winning luck” is awkward. Try “They say it helps you win, too!”
+- [ ] b:7c6d1018.0.96 - “Beat it, and are you the world's strongest?” would flow better as “If you beat it, does that make you the best in the world?”
+- [ ] b:7c6d1018.0.115 - “Fresh & Clean Mouth Gum” sounds unnatural. Try “Fresh Breath Gum.”
+- [ ] b:7c6d1018.0.124 - “The most basic of basics for expression” and “hone the sense” are calques. Try “Sketching is the foundation of artistic expression! Learn to bring your ideas to life!”
+- [ ] b:7c6d1018.0.129 - “Mystery Songstress's Handwritten Score” would make the musical nature of 五線紙 clearer.
+- [ ] b:7c6d1018.0.188 - “A cosplay suit of Santa” would read more naturally as “Dress up as Santa, every kid's favorite!”
+- [ ] e:10dfd0 - End “Can't you see Fate's overwhelmed” with a question mark.
+- [ ] e:10e8a8 - “Researching the history of the past” is redundant. “Researching history is my clan's specialty, after all.”
+- [ ] e:10ebf0 - The device's existing English and the Japanese gloss disagree. Consider making the spoken encouragement match the gloss.
+- [ ] e:10eed4 - “Includeddd” is an unnatural drawl. Stretch a vowel instead, as in “I'll take it niiice and easy.”
+- [ ] e:10f430 - “Begun to live out quiet days” sounds translated. “Our days had begun to settle into a peaceful routine” reads more naturally.
+- [ ] e:10fb0c - “With my singing of” is stiff for Iori. “Just wait till I sing 'Memories of Us Two' for you. I'll steal your heart♪”
+- [ ] e:10fcc0 - Stretch the vowel in “iiit” instead of the final consonant in “ittt.”
+- [ ] e:110d64 - “Broken the 3 mark” is awkward. “I've finally passed the 3-fan-letter mark!”
+- [ ] e:111db8 - “Walking Organizer” sounds like a mobile stationery product. “Ritsuko, Always in Charge” better conveys her personality.
+- [ ] e:11218c - “Watch me from behind” sounds unintentionally awkward. “Please stay behind me and watch how far I go...” would preserve the sentiment.
+- [ ] e:112270 - “Spayce” looks like a typo without conveying the childish hiragana. “It's a space shuuuttle!” would communicate excitement more naturally.
+- [ ] e:1126c8 - “Say thank you to you” is unnecessarily cumbersome. “Because I came here to thank you.”
+- [ ] e:11287c - “You there” sounds like a summons. “You... You do realize I'm God, don't you?” better conveys Naoi's offended arrogance.
+- [ ] e:11335c - “A New Look” is more idiomatic than “Image Change.”
+- [ ] e:113b80 - “I really did live with something to live for” is cumbersome. Consider “I really did have something to live for.”
+- [ ] e:113d40 - “But I rather like that scaredy-cat side of you, too” conveys the affectionate understatement more naturally.
+- [ ] e:113f8c - “You're the reason I dress up, Riki, you know?” reads more naturally.
+- [ ] e:113ff0 - “Even now, she's putting her whole heart into what she can do” avoids stacked adverbs.
+- [ ] e:114158 - Restore the drawn-out pleading at the end of A-chan-senpai's complaint.
+- [ ] e:114644 - “Ahhh, nothing beats fresh air” avoids the literal Japanese expression about air tasting good.
+- [ ] e:114a40 - Restore the opening hesitation before Nanoha's promise.
+- [ ] e:115bc0 - 「いきまーすっ！」 merits an enthusiastic “Here I gooo!”
+- [ ] e:1168c0 - “I'll take over from here... I'll fly everyone myself!” sounds less mechanical.
+- [ ] e:116dc0 - “Just leave it aaall to me!” preserves Uiharu's drawn-out confidence.
+- [ ] e:117660 - “I'm saying ... here” sounds translated. “I asked if you waited looong! Don't ignore me, dammiiit!” lands more naturally.
+- [ ] e:117bd8 - 「倒れていては」 reads awkwardly as “were the one collapsed.” Try “if you were out cold when your friend woke up.”
+- [ ] e:118084 - 「正義は決して曲げない」 sounds more idiomatic as “never to compromise my sense of justice.”
+- [ ] e:118474 - “The Power That No Power Works On” is cumbersome. Consider “Toma, Whose Power Makes Other Powers Useless.”
+- [ ] e:119110 - 「二人で一緒に一人前に」 would flow better as “Will you work with me so we can both become full-fledged members?”
+- [ ] e:119250 - “Someone gave me those words” is a calque. “Hearing those words gave me the strength to keep going as an idol” is warmer.
+- [ ] e:1194e4 - “Build up your experience and effort” is an unnatural collocation. Try “Keep working hard and gaining experience.”
+- [ ] e:119de0 - 「ひとりじゃ見られない夢」 becomes a repetitive “see a dream ... see alone.” Consider “Together, we can dream bigger than either of us could alone.”
+- [ ] e:119e64 - “Keep the nuance soft” sounds technical and translated. “Keep the volume up, but your tone gentle” preserves Eri's advice.
+- [ ] e:11a2a4 - 「自分のチカラで」 means through her own efforts. “I'll finish this song all on my own!” sounds more natural.
+- [ ] e:11a9fc - 「許可を」 is an elliptical request. “...Requesting permission.” better conveys Nagato's clipped delivery.
+- [ ] e:11c508 - “King of the Waterside” is awkward. Consider “Saber, King by the Water.”
+- [ ] e:11c750 - “From here on we play like crazy” sounds stiff for Rin's excited 「遊びまくるわよー！」. Try “Get ready! We're gonna have some serious fun!”
+- [ ] e:11cb90 - “Go on being fooled by me” is awkward. “Just keep falling for my tricks” reads more naturally.
+- [ ] e:11d294 - Eighteen periods are visually excessive. A single ellipsis or two would convey the pause.
+- [ ] e:11d4b8 - “A Night to Say Good Night” is repetitive. Consider “Goodnight, Sleep Tight.”
+- [ ] e:11db40 - “You're only Alto!” is a literal rendering of 「アルトのくせに！」. “Who do you think you are, Alto!?” carries her indignation better.
+- [ ] e:11dd58 - “A Life Burned to the End” is awkward. Consider “A Life Burned Out.”
+- [ ] e:11df50 - “The Queen's singing voice!” is redundant. “It's the Queen's voice!” is cleaner.
+- [ ] e:11f710 - Fate's internal quotation uses 『』 in Japanese. Use single quotation marks under the punctuation ruling.
+- [ ] e:11f838 - Stretching “Sissyyy” makes the glossary name harder to recognize. “Shopping with Sissy, huhhh?{i:ea5e}” preserves the drawl.
+- [ ] e:11fc18 - “Please do not look this way so much!” feels translated. “Please stop staring at me!” better conveys Saber's embarrassment.
+- [ ] e:1204cc - “The hot water really sinks in” is a calque of 「体に沁み入ります」. “The hot water warms me to the bone” is more natural.
+- [ ] e:120788 - “I ask of you. Are you my Master?” sounds incomplete. “Tell me. Are you my Master?” preserves the solemn register.
+- [ ] e:1218f8 - Restore Illya's drawn-out encouragement with “Good luuuck!”
+- [ ] e:121950 - “U-Um, would you like to have lunch with us...!” avoids the doubled conditional.
+- [ ] e:121dec - “Wow! Shirou, look! It's snowing!” sounds more spontaneous than “it's snow, snow!”
+- [ ] e:121ef4 - “To rid this world of all evil” gives the solemn declaration a more natural cadence than “the abolition of all the evils of this world.”
+- [ ] e:121fe4 - “Houseguests at the Emiya Residence” avoids the repetitive “Houseguests of the Emiya Home.”
+- [ ] e:1220f8 - “The world is perfectly at peace.” suits Koizumi's measured delivery.
+- [ ] e:123bdc - “Let's revisit the crime scenes and gather some information too!” avoids the awkward placement of “so far.”
+- [ ] e:124328 - “With my Toys, Direct Hack, I can hack electronic devices just by touching them.” avoids the distracting “My Toys is.”
+- [ ] e:1246d4 - “You can leave that much to me.” reads more naturally than “Leave this much of the support to me.”
+- [ ] e:124e30 - “So... to start being my true self... I'll say goodbye to the person I've been!” makes Fate's emotional declaration less mechanical.
+- [ ] e:1258f4 - “Milky Holmes is on the case!” gives the announcement a livelier English equivalent.
+- [ ] e:125fc0 - “An RPG About Discovering Why You Were Born” reads more naturally as a promotional tagline.
+- [ ] a:44 - “When the next damage dealt by the attacking character that triggered this card is canceled” is cumbersome. Consider “When the next instance of damage from the attacking character that triggered this card is canceled.”
+- [ ] a:46 - “The level 3 or higher battle opponent of another of your characters” is awkward. Consider “When another of your characters' level 3 or higher battle opponent becomes {i:ea47}”.
+- [ ] a:96 - Move “in your waiting room” before “with 'Vita' in the card name” to avoid the stacked prepositional phrases.
+- [ ] a:169 - Split the sentence after "reveal your deck" to make the change of actor clearer.
+- [ ] a:178 - 「『寄り道』が2枚以上」 reads more naturally as `2 or more copies of "Detour"`.
+- [ ] a:197 - Move "in front of this card" immediately after "characters" so the lengthy Encore text does not obscure the positional requirement.
+- [ ] a:201 - 「自分の『水瀬 伊織』を1枚」 reads more naturally as `choose 1 of your "Iori Minase" cards`.
+- [ ] a:222 - Split the sentence before "choose 1 character facing this card" to eliminate the comma splice.
+- [ ] a:266 - Use `up to 2 copies of "Kanade, Reason to Fight"` for smoother plural grammar.
+- [ ] a:337 - Move “in your clock” before “with 'Nanoha' in the card name” for clearer attachment.
+- [ ] a:343 - Likewise, use “choose 1 character in your clock with "Subaru" in the card name.”
+- [ ] a:345 - Adjacent double quotation marks make both nested card titles difficult to read.
+- [ ] a:365 - “Choose 1 of your "Nanoha & Fate" cards” reads more naturally.
+- [ ] a:413 - Nested double quotation marks make the Bond target difficult to parse.
+- [ ] a:425 - “Cannot use the {i:ea42} abilities of characters on the stage” reads more naturally.
+- [ ] a:444 - Use “2 or more copies of "Misaka's Little Sister"” to resolve the awkward plural construction.
+- [ ] a:447 - Nested double quotation marks obscure the Change target.
+- [ ] a:456 - Nested double quotation marks make the Bond target difficult to parse. Consider a consistent typography convention for quoted epithets inside card references.
+- [ ] a:463 - “Character or character with” reads awkwardly. Consider “up to 1 character that is either <<Judgment>> or has "Saten" in the card name.”
+- [ ] a:515 - “Index the Nun” reads naturally, though “Index, the Nun” would follow the glossary's title punctuation more closely.
+- [ ] a:537 - “Highest-level other character” is cumbersome. Consider “the highest level among your other characters with "Ai" in the card name x500.”
+- [ ] a:539 - “This card cannot make a front attack” reads more naturally.
+- [ ] a:553 - “Another of your "Eri, a Little Bit Mysterious"” needs a noun for smoother English. Consider “one of your other cards named "Eri, a Little Bit Mysterious".”
+- [ ] a:554 - Moving “until end of turn” before both bonuses would clarify that the duration applies to both.
+- [ ] a:600 - Nested double quotes make `"The "Usual" Kyon"` difficult to parse. Use single quotes around the inner epithet.
+- [ ] a:614 - The repeated “when” makes the trigger awkward. Use “When this card triggers, if the next damage dealt by your character during this battle is canceled, deal 1 damage to your opponent.”
+- [ ] a:654 - “Choose up to 1 ... and put them in separate slots” has an awkward singular-to-plural transition. Use “put the chosen characters in separate slots on the stage.”
+- [ ] a:658 - The consecutive double quotes around the Three Card titles are difficult to read. Use single quotes for the inner epithets consistently with a:600.
+- [ ] a:689 - “Cannot use the {i:ea42} of characters” reads awkwardly. Use “cannot use the {i:ea42} abilities of characters on the stage.”
+- [ ] a:700 - “You may instead choose ... and this card front attacks” shifts grammatical subjects awkwardly. Use “you may instead have this card front attack 1 of your opponent's characters in the back stage as the defending character.”
+- [ ] a:702 - Apply the same wording as a:700 to the standalone ability.
+- [ ] a:731 - Move “in your waiting room” before “with 'Saber' in the card name” for clearer modifier placement.
+- [ ] a:746 - “Is a <<Demon>> character” reads more naturally than “is <<Demon>>.”
+- [ ] a:799 - Nested double quotation marks around `"Song Is Magic" Ranka` are visually confusing. Consider single quotation marks for the inner title.
+- [ ] a:811 - The same nested quotation issue occurs with `"Song Is a Living Prayer" Sheryl`. Adding “cards” after the quoted name would also improve the grammar.
+- [ ] a:814 - “When this card makes a direct attack” reads more naturally than “When this card direct attacks.”
+- [ ] a:861 - “Is a <<Magic>> character” reads more naturally than “is <<Magic>>.”
+- [ ] a:866 - The stacked modifiers are awkward. Prefer “Choose up to 1 character in your hand with "Saber" in the card name and a level equal to or lower than your level +1, and put it in any slot on the stage.”
+- [ ] a:909 - 「佐々木 小次郎」を1枚 - The singular quoted name reads awkwardly after “1 of your.” Use `1 of your "Kojiro Sasaki" cards`.
+- [ ] a:951 - 「エンドレスエイト」の枚数 - “The number of ‘Endless Eight’” reads awkwardly. Use `the number of copies of "Endless Eight" in your memory x1000`.
+- [ ] a:960 - （そうでないなら元に戻す） - “Otherwise, put it back” is accurate but differs from the prescribed template `(If not, put it back)`.
+- [ ] a:987 - あなたの手札が相手の手札より少ないなら - Simplify the comparison to `if you have fewer cards in your hand than your opponent does`.
+- [ ] a:1046 - “When your character direct attacks” reads awkwardly. Consider “When one of your characters makes a direct attack”.
+- [ ] a:1047 - The consecutive opening quotation marks around the Sheryl card name are visually confusing. Consider distinguishing nested quotations consistently across batches.
+- [ ] a:1083 - 「アタックする時」 describes an alternative attack declaration. “When declaring an attack with this card” would distinguish it more clearly from the usual attack trigger.
+- [ ] a:1091 - Move “in your waiting room” before “with ‘Gil’ in the card name” for smoother reading.
+
+## Reviewers asked for more than the box holds (Important; needs a wider box, or rule it out)
+
+- [ ] ev0895-23 - now "(Swimming, water polo, platform diving, springboard diving, synchro... The pool is just right for an out-of-shape guy like me!)" - wanted "(Swimming, water polo, platform diving, springboard diving, synchronized swimming... Just the place for an out-of-shape guy like me!)"
+- [ ] ev0372-60 - now "With paranormal science, which surpasses science, I wish to solve my endless questions one by one and make them my own." - wanted "With paranormal science, I wish to go beyond ordinary science, answer my endless questions one by one and make that knowledge my own."
+- [ ] n:ev0286-35 - now "Hamakura Univ. High Captain" - wanted "Hamakura University High School Captain"
+- [ ] b:5545edf6.371.15 - now "Macross Frontier the Movie{br}Songstress/Wings of Goodbye" - wanted "Macross Frontier the Movie{br}The False Songstress/The Wings of Goodbye"
+- [ ] b:a8e7fcc8.221.28 - now "Magical Index / Scientific Railgun" - wanted "A Certain Magical Index/A Certain Scientific Railgun"
+- [ ] b:de226342.0.5 - now "Name: OOOOOO OOOOOO OO Mo O Wk Early{br}Funds: $OOOOOO CVP: OOOOOO{br}Partner: Suiko Ameku Trust Lv: O{br}Total Play Time: OO:OO:OO" - wanted "Name: OOOOOO OOOOOO OO (Month) O (Week) Early{br}Funds: $OOOOOO CVP: OOOOOO{br}Partner: Suiko Ameku Trust Level: O{br}Total Play Time: OO:OO:OO"
+- [ ] b:2381fee1.25.24 - now "Nanoha Only" - wanted "Magical Girl Lyrical Nanoha Only"
+- [ ] b:2381fee1.25.25 - now "Haruhi Suzumiya Only" - wanted "The Melancholy of Haruhi Suzumiya Only"
+- [ ] b:2381fee1.25.26 - now "Index & Railgun Only" - wanted "A Certain Magical Index & A Certain Scientific Railgun Only"
+- [ ] b:2381fee1.25.27 - now "AB & Kud Wafter Only" - wanted "Angel Beats! & Kud Wafter Only"
+- [ ] b:2381fee1.25.30 - now "Milky Holmes Only" - wanted "Detective Opera Milky Holmes Only"
+- [ ] b:2381fee1.25.52 - now "God of Ruin" - wanted "Dark God of Destruction"
+- [ ] b:2381fee1.25.84 - now "Yoko" - wanted "Sakurako"
+- [ ] b:d24d7f85.300.23 - now "Magical Index / Scientific Railgun" - wanted "A Certain Magical Index / A Certain Scientific Railgun"
+- [ ] b:d24d7f85.300.46 - now "Temp" - wanted "Temporary"
+- [ ] b:d24d7f85.301.77 - now ""Practice Meet" A: Open, B: Neo-Standard{br}"Mini Tournament" A: Schwarz Side Only, B: Haruhi Suzumiya Only{br}Don't forget to get your deck ready." - wanted ""Practice Meet" A: Open, B: Neo-Standard{br}"Mini Tournament" A: Schwarz Side Only, B: The Melancholy of Haruhi Suzumiya Only{br}Don't forget to get your deck ready."
+- [ ] b:d24d7f85.301.80 - now ""Practice Meet" A: Open, B: Neo-Standard{br}"Mini Tournament" A: Schwarz Side Only, B: Milky Holmes Only{br}Don't forget to get your deck ready." - wanted ""Practice Meet" A: Open, B: Neo-Standard{br}"Mini Tournament" A: Schwarz Side Only, B: Detective Opera Milky Holmes Only{br}Don't forget to get your deck ready."
+- [ ] b:d24d7f85.301.86 - now ""Practice Meet" A: Open, B: Neo-Standard{br}"Mini Tournament" A: Weiss Side Only, B: Haruhi Suzumiya Only{br}Don't forget to get your deck ready." - wanted ""Practice Meet" A: Open, B: Neo-Standard{br}"Mini Tournament" A: Weiss Side Only, B: The Melancholy of Haruhi Suzumiya Only{br}Don't forget to get your deck ready."
+- [ ] b:d24d7f85.301.89 - now ""Practice Meet" A: Open, B: Neo-Standard{br}"Mini Tournament" A: Weiss Side Only, B: Milky Holmes Only{br}Don't forget to get your deck ready." - wanted ""Practice Meet" A: Open, B: Neo-Standard{br}"Mini Tournament" A: Weiss Side Only, B: Detective Opera Milky Holmes Only{br}Don't forget to get your deck ready."
+- [ ] b:cb1c14a1.140.11 - now "Revelation from heaven, she says: he's her destined one.{br}Parameters that rise easily: Academics, Luck" - wanted "She calls the hero her destined one after a revelation from heaven.{br}Parameters that rise easily: Academics, Luck"
+- [ ] b:cb1c14a1.140.15 - now "A lone wolf who hates packs but seems to like music.{br}Parameters that rise easily: Stamina, Charm" - wanted "A lone wolf who hates running with a pack but seems to like music.{br}Parameters that rise easily: Stamina, Charm"
+- [ ] b:ef9ef69c.0.285 - now "I have saved this Request for just such an occasion..." - wanted "I have been saving this Request for just the right moment..."
+- [ ] b:ef9ef69c.2.50 - now "Reverse opposing characters 5+ times" - wanted "Reverse opposing characters 5 or more times"
+- [ ] b:ef9ef69c.2.62 - now "Reverse opposing characters 7+ times" - wanted "Reverse opposing characters 7 or more times"
+- [ ] b:ef9ef69c.2.74 - now "Reverse opposing characters 10+ times" - wanted "Reverse opposing characters 10 or more times"
+- [ ] b:4801729b.3.4 - now "AB & Kud Trial" - wanted "Angel Beats! & Kud Wafter Trial"
+- [ ] b:4801729b.28.4 - now "Glasses Girls Are Treasures" - wanted "Girls in Glasses Are Humanity's Treasure"
+- [ ] b:4801729b.55.4 - now "Spacetime President Nagato" - wanted "Super Dimension Student Council President Nagato"
+- [ ] b:4801729b.89.4 - now "Afterlife Battlefront Op." - wanted "Afterlife Battlefront Operation"
+- [ ] b:4801729b.107.4 - now "City's Strongest & Sisters" - wanted "Academy City's Strongest & the Sisters"
+- [ ] b:4801729b.108.4 - now "AB & Kud TD Custom" - wanted "Angel Beats! & Kud Wafter TD Custom"
+- [ ] b:4801729b.111.4 - now "THE IDOLM@STER Custom" - wanted "THE IDOLM@STER TD Custom"
+- [ ] b:4801729b.113.4 - now "iM@S Best Singer" - wanted "THE IDOLM@STER Best Singer"
+- [ ] b:4801729b.131.4 - now "Jewels & Iron Heroic Spirit" - wanted "Jewel Magic & the Heroic Spirit of Wrought Iron"
+- [ ] b:14ef4ee1.0.45 - now "THE IDOLM@STER Holder: Yellow" - wanted "THE IDOLM@STER Deck Holder: Yellow"
+- [ ] b:14ef4ee1.0.47 - now "THE IDOLM@STER Holder: Green" - wanted "THE IDOLM@STER Deck Holder: Green"
+- [ ] b:14ef4ee1.0.51 - now "THE IDOLM@STER Holder: Blue" - wanted "THE IDOLM@STER Deck Holder: Blue"
+- [ ] b:14ef4ee1.0.69 - now "Macross Frontier Holder: Yellow" - wanted "Macross Frontier Deck Holder: Yellow"
+- [ ] b:14ef4ee1.0.71 - now "Macross Frontier Holder: Green" - wanted "Macross Frontier Deck Holder: Green"
+- [ ] b:14ef4ee1.2.14 - now "Haruhi Suzumiya Skin" - wanted "The Melancholy of Haruhi Suzumiya Skin"
+- [ ] b:14ef4ee1.3.13 - now "Nanoha Sleeves 1" - wanted "Magical Girl Lyrical Nanoha Sleeves 1"
+- [ ] b:14ef4ee1.3.15 - now "Nanoha Sleeves 2" - wanted "Magical Girl Lyrical Nanoha Sleeves 2"
+- [ ] b:14ef4ee1.3.17 - now "Nanoha Sleeves 3" - wanted "Magical Girl Lyrical Nanoha Sleeves 3"
+- [ ] b:14ef4ee1.3.19 - now "Haruhi Sleeves 1" - wanted "The Melancholy of Haruhi Suzumiya Sleeves 1"
+- [ ] b:14ef4ee1.3.21 - now "Haruhi Sleeves 2" - wanted "The Melancholy of Haruhi Suzumiya Sleeves 2"
+- [ ] b:14ef4ee1.3.23 - now "Haruhi Sleeves 3" - wanted "The Melancholy of Haruhi Suzumiya Sleeves 3"
+- [ ] b:14ef4ee1.3.29 - now "Scientific Railgun Sleeves 1" - wanted "A Certain Scientific Railgun Sleeves 1"
+- [ ] b:14ef4ee1.3.31 - now "Scientific Railgun Sleeves 2" - wanted "A Certain Scientific Railgun Sleeves 2"
+- [ ] b:14ef4ee1.4.29 - now "Haruhi Suzumiya Voice 1" - wanted "The Melancholy of Haruhi Suzumiya Voice 1"
+- [ ] b:14ef4ee1.4.31 - now "Haruhi Suzumiya Voice 2" - wanted "The Melancholy of Haruhi Suzumiya Voice 2"
+- [ ] b:14ef4ee1.4.33 - now "Haruhi Suzumiya Voice 3" - wanted "The Melancholy of Haruhi Suzumiya Voice 3"
+- [ ] b:14ef4ee1.4.35 - now "Haruhi Suzumiya Voice 4" - wanted "The Melancholy of Haruhi Suzumiya Voice 4"
+- [ ] b:14ef4ee1.4.37 - now "Haruhi Suzumiya Voice 5" - wanted "The Melancholy of Haruhi Suzumiya Voice 5"
+- [ ] b:7c6d1018.0.33 - now "World-class full checkup at the academy's Research Building!{br}[Stamina ?, Academics ↑↑↑,{br}Other ↑↑]" - wanted "Experience world-class care!{br}Full checkup at Shirokuro{br}Academy's Research Building!{br}[Stamina ?, Academics ↑↑↑, Other ↑↑]"
+- [ ] b:7c6d1018.0.60 - now "A must in the academy's elementary school division, right after your ABCs and times tables!{br}[Academics ↑]" - wanted "Required in Shirokuro Academy's{br}elementary school division! Learn it{br}after your ABCs and times tables!{br}[Academics ↑]"
+- [ ] b:7c6d1018.0.128 - now "A host of Renoir's works, alive to the last brushstroke!{br}[Charm ↑↑↑, Academics ↑↑,{br}Other ↑]" - wanted "Renoir's paintings, reproduced{br}in all their vitality, down to{br}the last brushstroke!{br}[Charm ↑↑↑, Academics ↑↑, Other ↑]"
+- [ ] b:7c6d1018.0.153 - now "An unusual sum from home, sent without warning. Did the family come into some extra cash?{br}[Funds ↑↑↑]" - wanted "An unusual sum from home,{br}sent without warning. Did the family{br}come into some extra cash?{br}[Funds ↑↑↑]"
+- [ ] b:7c6d1018.0.163 - now "Raw stone with crystals of a color and shape you've never seen. You sense a faint pulse...{br}[Funds ?, CVP ?]" - wanted "Raw stone with crystals of a{br}color and shape you've never seen.{br}You sense a faint pulse...{br}[Funds ?, CVP ?]"
+- [ ] b:7c6d1018.0.170 - now "Shirokuro Academy Merit Medal" - wanted "Shirokuro Academy Special Merit Medal"
+- [ ] b:7c6d1018.0.178 - now "Shirokuro Academy Honor Medal" - wanted "Shirokuro Academy Special Honor Medal"
+- [ ] e:10ee34 - now ""Overseer" Will of the Book of Darkness" - wanted ""Control Personality" Will of the Book of Darkness"
+- [ ] e:113e68 - now "A-chan-senpai, Home Ec Club President" - wanted "A-chan-senpai, Home Economics Club President"
+- [ ] e:1163c0 - now "Guardian Knight Shamal & Beast Zafira" - wanted "Shamal, Guardian Knight & Zafira, Guardian Beast"
+- [ ] e:11747c - now "Komoe, the Totally Childlike Adult Teacher" - wanted "Komoe, Adult Teacher Who Looks Like a Little Girl"
+- [ ] e:1181c4 - now ""Invincible Electric Princess" Mikoto" - wanted ""Peerless, Invincible Electric Princess" Mikoto"
+- [ ] e:11b588 - now "Tsuruya-san & Mikuru at the Xmas Party" - wanted "Tsuruya-san & Mikuru at the Christmas Party"
+- [ ] e:125190 - now "Lindy, TSAB Admiral" - wanted "Lindy, Admiral of the Time-Space Administration Bureau"

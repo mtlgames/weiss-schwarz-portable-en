@@ -62,7 +62,7 @@
  {
   "id": "ev0395-34",
   "jp": "（あのアグレッシブ・パワーは\\n　どこから来るんだろ？）",
-  "en": "(Where does she get that aggressive power from?)",
+  "en": "(Where does she get all that energy?)",
   "box": "message"
  },
  {
@@ -75,14 +75,14 @@
  {
   "id": "ev0395-37",
   "jp": "はい、毎度っ！",
-  "en": "Okay, thanks for coming back!",
+  "en": "Much obliged, as always!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0395-38",
   "jp": "（ま、毎度！？\\n　もしかして史緒ちゃん、いつもやってんの？）",
-  "en": "(C-Coming back!? Does Shio-chan do this all the time?)",
+  "en": "(A-As always!? Does Shio-chan do this all the time?)",
   "box": "message"
  }
 ]

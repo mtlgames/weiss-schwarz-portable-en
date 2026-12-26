@@ -137,10 +137,10 @@
 10486_234A34	2,209,254,16	0	shop_list	Quality First	alpha
 # fight pause menu
 5957_138540	20,1,96,22	0	shop_pause	Pause	#00000000
-5957_138540	16,24,100,23	0	shop_pause	Config	#00000000
+5957_138540	16,24,100,23	0	shop_pause	Settings	#00000000
 5957_138540	140,0,104,16	0	shop_pausesmall	Return to Fight	#00000000
 5957_138540	140,16,104,16	0	shop_pausesmall	Check Partner	#00000000
-5957_138540	140,32,104,16	0	shop_pausesmall	Config	#00000000
+5957_138540	140,32,104,16	0	shop_pausesmall	Settings	#00000000
 5957_138540	140,48,104,18	0	shop_pausesmall	Give Up	#00000000
 5957_138540	108,97,136,190	0	shop_pausesmall		#bfbfbf
 5957_138540	108,108,136,1	0	shop_pausesmall		#a2a2a2
@@ -157,7 +157,7 @@
 5957_138540	108,269,136,1	0	shop_pausesmall		#9d9d9d
 5957_138540	108,97,136,15	0	shop_opthead	Fight Speed	none
 5957_138540	108,129,136,15	0	shop_opthead	Climax Settings	none
-5957_138540	108,161,136,15	0	shop_opthead	Placement Combo Settings	none
+5957_138540	108,161,136,15	0	shop_opthead	Position Combo Settings	none
 5957_138540	108,193,136,15	0	shop_opthead	Button Input on Damage	none
 5957_138540	108,225,136,15	0	shop_opthead	Fight Voice Settings	none
 5957_138540	108,257,136,15	0	shop_opthead	Data Install	none

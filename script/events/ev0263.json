@@ -328,7 +328,7 @@
  {
   "id": "ev0263-103",
   "jp": "（よし、このまま階段を下りてけば、\\n　{eg}のいる地下まで行けるはず！）",
-  "en": "(All right, if I keep going down these stairs, I should make it to the basement where {eg} is!)",
+  "en": "(All right, I just need to find the stairs down to the basement where {eg} is!)",
   "box": "message"
  },
  {
@@ -733,7 +733,7 @@
  {
   "id": "ev0263-188",
   "jp": "ふざけんな！　救う価値のない人間なんていない！\\n正義のヒーローから学んできた君ならわかんだろ！？",
-  "en": "Don't give me that! There's no such thing as a person not worth saving! You learned from heroes of justice, so you know that!",
+  "en": "Don't give me that! Everyone's worth saving! Isn't that what all those superheroes taught you!?",
   "box": "message"
  },
  {
@@ -778,7 +778,7 @@
  {
   "id": "ev0263-200",
   "jp": "（こうして{eg}さんは、\\n　特例という形で学園に復帰することになった。）",
-  "en": "(And so {eg}-san was allowed to return to the academy as a special exception.)",
+  "en": "(And so {eg} was allowed to return to the academy as a special exception.)",
   "box": "message"
  },
  {

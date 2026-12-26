@@ -1,0 +1,43 @@
+# the disc's pictures and the save icons (`gfx.py pngs`); in the 144x80 icons the readings over "Schwarz" and after
+# "Portable" are smudges of 3 px and stay
+png_weiss_PIC0	196,68,98,12	0	disc_boost		cols
+png_weiss_PIC0	247,122,38,13	0	disc_boost		cols
+png_weiss_PIC0	36,119,93,15	0	disc_boost	Boost Weiss	rows
+png_schwarz_PIC0	196,68,98,12	0	disc_boost		cols
+png_schwarz_PIC0	247,122,38,13	0	disc_boost		cols
+png_schwarz_PIC0	30,119,109,15	0	disc_boost	Boost Schwarz	rows
+png_weiss_save_2B3C0	289,103,123,12	0	disc_boost		cols
+png_weiss_save_2B3C0	352,167,47,12	0	disc_boost		cols
+png_weiss_save_2B3C0	96,164,111,17	0	disc_boost	Boost Weiss	inpaint
+png_schwarz_save_2B3C0	289,103,123,12	0	disc_boost		cols
+png_schwarz_save_2B3C0	352,167,47,12	0	disc_boost		cols
+png_schwarz_save_2B3C0	88,164,132,17	0	disc_boost	Boost Schwarz	inpaint
+png_weiss_PIC1	289,103,123,12	0	disc_boost		cols
+png_weiss_PIC1	352,167,47,12	0	disc_boost		cols
+png_weiss_PIC1	96,164,111,17	0	disc_faintw	Boost Weiss	inpaint
+png_schwarz_PIC1	289,103,123,12	0	disc_boost		cols
+png_schwarz_PIC1	352,167,47,12	0	disc_boost		cols
+png_schwarz_PIC1	88,164,132,17	0	disc_faints	Boost Schwarz	inpaint
+png_weiss_ICON0	25,43,39,9	0	disc_icon	Boost Weiss	rows
+png_schwarz_ICON0	21,43,46,9	0	disc_icon	Boost Schwarz	rows
+png_install	10,49,124,18	0	disc_install	Install Data	cols
+png_weiss_save_115C0	9,31,33,8	0	disc_icon	Boost Weiss	rows
+png_schwarz_save_115C0	7,31,38,8	0	disc_icon	Boost Schwarz	rows
+png_weiss_save_15AC0	9,31,33,8	0	disc_icon	Boost Weiss	rows
+png_schwarz_save_15AC0	7,31,38,8	0	disc_icon	Boost Schwarz	rows
+png_weiss_save_19FC0	9,31,33,8	0	disc_icon	Boost Weiss	rows
+png_schwarz_save_19FC0	7,31,38,8	0	disc_icon	Boost Schwarz	rows
+png_weiss_save_1C0	9,31,33,8	0	disc_icon	Boost Weiss	rows
+png_schwarz_save_1C0	7,31,38,8	0	disc_icon	Boost Schwarz	rows
+png_weiss_save_1E4C0	9,31,33,8	0	disc_icon	Boost Weiss	rows
+png_schwarz_save_1E4C0	7,31,38,8	0	disc_icon	Boost Schwarz	rows
+png_weiss_save_229C0	9,31,33,8	0	disc_icon	Boost Weiss	rows
+png_schwarz_save_229C0	7,31,38,8	0	disc_icon	Boost Schwarz	rows
+png_weiss_save_26EC0	9,31,33,8	0	disc_icon	Boost Weiss	rows
+png_schwarz_save_26EC0	7,31,38,8	0	disc_icon	Boost Schwarz	rows
+png_weiss_save_46C0	9,31,33,8	0	disc_icon	Boost Weiss	rows
+png_schwarz_save_46C0	7,31,38,8	0	disc_icon	Boost Schwarz	rows
+png_weiss_save_8BC0	9,31,33,8	0	disc_icon	Boost Weiss	rows
+png_schwarz_save_8BC0	7,31,38,8	0	disc_icon	Boost Schwarz	rows
+png_weiss_save_D0C0	9,31,33,8	0	disc_icon	Boost Weiss	rows
+png_schwarz_save_D0C0	7,31,38,8	0	disc_icon	Boost Schwarz	rows

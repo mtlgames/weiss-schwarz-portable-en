@@ -14,6 +14,7 @@ gfx/kept.tsv:  key  reason   (textures that stay as they are)
   gfx.py draw GROUP...    work/gfx/en/<key>.png and work/gfx/cmp/<key>.png (Japanese left, English right, 2x)
   gfx.py boxes KEY        where the drawn things of a texture lie (x,y,w,h), for the rect column
   gfx.py grid KEY [ZOOM]  the texture enlarged with a coordinate grid: work/gfx/grid/<key>.png
+  gfx.py pngs             unpacks the disc pictures and save icons, keys png_* (once, before drawing group `disc`)
   gfx.py check            every surveyed ui and sign texture is drawn or kept, every label fits
 """
 import functools
@@ -34,6 +35,7 @@ import gim  # noqa: E402
 GFX, WORK, FONTS = ROOT / "gfx", ROOT / "work/gfx", ROOT / "fonts"
 SS = 4  # letters are drawn at four times the size and reduced
 MIN_XSCALE = 0.62
+SAVE_ICONS = {"weiss": "9d22277c", "schwarz": "149c89eb"}  # packs in work/unpacked
 
 
 def table(path, columns):
@@ -58,6 +60,8 @@ def styles():
 @functools.cache
 def texture(key):
     """The original picture; copy it before drawing on it."""
+    if key.startswith("png_"):
+        return Image.open(WORK / "png" / f"{key}.png").convert("RGBA")
     data = (ROOT / f"work/gim/{key}.gim").read_bytes()
     w, h, rows = gim.to_rgba(data, gim.parse(data)[0])
     return Image.frombytes("RGBA", (w, h), b"".join(rows))
@@ -279,12 +283,29 @@ def draw(group):
     return images, bad
 
 
+def pngs():
+    """Unpacks the disc pictures and the save icons to work/gfx/png/png_<name>.png."""
+    import brp
+    found = {}
+    for edition in ("weiss", "schwarz"):
+        for name in ("ICON0", "PIC0", "PIC1"):
+            found[f"{edition}_{name}"] = brp.read_disc(edition, f"/PSP_GAME/{name}.PNG")
+        pack = (ROOT / f"work/unpacked/{SAVE_ICONS[edition]}.dat").read_bytes()
+        for m in re.finditer(rb"\x89PNG\r\n\x1a\n", pack):
+            found[f"{edition}_save_{m.start():X}"] = pack[m.start():pack.index(b"IEND", m.start()) + 8]
+    found["install"] = brp.read_disc("weiss", "/PSP_GAME/INSDIR/ICON0.PNG")
+    (WORK / "png").mkdir(parents=True, exist_ok=True)
+    for name, data in found.items():
+        (WORK / "png" / f"png_{name}.png").write_bytes(data)
+    print(f"{len(found)} pictures")
+
+
 def survey():
     """Keys of the survey that need English or a reason."""
     keys = []
     for line in (ROOT / "docs/re/graphics.tsv").read_text(encoding="utf-8").splitlines()[1:]:
         _, category, cell, _ = line.split("\t")
-        if category in ("ui", "sign"):
+        if category in ("ui", "sign", "png"):
             keys += re.split("[ ,]+", cell)
     return list(dict.fromkeys(keys))
 
@@ -354,6 +375,8 @@ def main(argv):
         (WORK / "grid").mkdir(parents=True, exist_ok=True)
         im.convert("RGB").save(WORK / "grid" / f"{args[0]}.png")
         return 0
+    if what == "pngs":
+        return pngs()
     return check() if what == "check" else 2
 
 

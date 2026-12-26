@@ -2,1825 +2,1825 @@
  {
   "id": "b:316c4d80.2.12",
   "jp": "それでは、はじめましょーっ！",
-  "en": "",
+  "en": "All right, let's get started!",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.13",
   "jp": "このチュートリアルをやれば {br}ヴァイスシュヴァルツのことが {br}たちどころにわかっちゃうから",
-  "en": "",
+  "en": "Do this tutorial, and you'll know all about Weiss Schwarz in no time flat,",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.14",
   "jp": "私に、どーーんとまかせちゃってっ！{page}まずは、チュートリアル第１講座 {br}ヴァイスシュヴァルツの基本編、だよっ",
-  "en": "",
+  "en": "so just leave eeeverything to me!{page}First up is Tutorial Lesson 1:{br}Weiss Schwarz Basics!",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.15",
   "jp": "ヴァイスシュヴァルツは{br}色々な作品のキャラクターや名シーンを再現した {br}カッコイィーーっ…カードで {page}２人のプレイヤーが激しく楽しく{hl}ファイト{/hl}する {br}トレーディングカードゲームだよ",
-  "en": "",
+  "en": "Weiss Schwarz has super cooool cards that recreate the characters and famous scenes of all kinds of series,{page}and it's a trading card game where 2 players have a fierce and fun {hl}fight{/hl} with them!",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.16",
   "jp": "削除",
-  "en": "",
+  "en": "Deleted",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.17",
   "jp": "{hl}キャラ{/hl}というカードで相手に{hl}アタック{/hl}して{br}{hl}７ダメージ{/hl}与えると相手が{hl}１レベルアップ{/hl}！{page}どんどんダメージを与えていって{br}相手を{hl}レベル４{/hl}にすると…",
-  "en": "",
+  "en": "You {hl}attack{/hl} your opponent with cards called {hl}characters{/hl}. Deal {hl}7 damage{/hl}, and your opponent goes {hl}up 1 level{/hl}!{page}Keep on dealing damage, and when you bring your opponent to {hl}level 4{/hl}...",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.18",
   "jp": "やったー！大勝利ー！{page}というわけ",
-  "en": "",
+  "en": "Hooray! A huge victory!{page}And that's how it works.",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.19",
   "jp": "ゲームで使うカードは{br}{hl}キャラ{/hl}、{hl}イベント{/hl}、{hl}クライマックス{/hl}、{br}の３種類",
-  "en": "",
+  "en": "The game uses 3 types of cards: {hl}characters{/hl}, {hl}events{/hl} and {hl}climaxes{/hl}.",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.20",
   "jp": "キャラは舞台でいろんな能力を発揮したり、{br}相手にアタックしてダメージを与えるの",
-  "en": "",
+  "en": "Characters use all kinds of abilities on the stage, and attack your opponent to deal damage.",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.21",
   "jp": "イベントはゲーム中に{br}使いきりで効果を発揮する{br}とっても便利なカード",
-  "en": "",
+  "en": "Events are super handy cards. You use them once during the game for their effect, and then they're spent.",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.22",
   "jp": "クライマックスは{br}たった１枚でゲームの流れを変えちゃう{br}とーっても強い効果があるカードだよ！",
-  "en": "",
+  "en": "Climaxes have suuuper strong effects. Just one of them can change the flow of the whole game!",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.23",
   "jp": "キャラ、イベント、クライマックス",
-  "en": "",
+  "en": "Characters, events, climaxes...",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.24",
   "jp": "いろいろなカードを使って、{br}ゲームに勝っちゃおーっ",
-  "en": "",
+  "en": "Use all sorts of cards, and let's win this game!",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.25",
   "jp": "つづいてつづいて…{page}{hl}ゲームの領域{/hl}について説明しちゃうよ",
-  "en": "",
+  "en": "And next, and next...{page}I'll tell you about the {hl}zones of the game{/hl}!",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.26",
   "jp": "ここは{hl}舞台{/hl}{page}舞台はキャラが置かれる領域で{br}前３つの{hl}枠{/hl}を{hl}前列{/hl}、{br}後ろ２つの枠を{hl}後列{/hl}っていうの",
-  "en": "",
+  "en": "This is the {hl}stage{/hl}.{page}The stage is the zone where characters are placed. The 3 {hl}slots{/hl} in front are called the {hl}center stage{/hl}, and the 2 slots behind them are the {hl}back stage{/hl}.",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.27",
   "jp": "前列に置いてあるキャラは{br}相手にアタックしたり{br}正面の相手のキャラと{hl}バトル{/hl}したりするよ！",
-  "en": "",
+  "en": "Characters in the center stage attack your opponent, and {hl}battle{/hl} the opponent's characters facing them!",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.28",
   "jp": "後列に置いてあるキャラは{br}直接バトルをしないで、前列のキャラを応援したり、{br}特別な能力を発揮したりするの",
-  "en": "",
+  "en": "Characters in the back stage don't battle directly. They support the characters in the center stage, or use special abilities.",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.29",
   "jp": "ここは{hl}山札{/hl}{page}自分の{hl}デッキ{/hl}が山札として{br}{hl}裏向き{/hl}に置かれる領域だよ{page}山札のカードは特殊な時以外は{br}ゲーム中に中身を見ることはできないから{br}気をつけてね",
-  "en": "",
+  "en": "This is the {hl}deck{/hl}.{page}It's the zone where the {hl}deck{/hl} you built is placed {hl}face down{/hl}.{page}Except in special cases, you can't look at the cards in it during the game, so watch out for that!",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.30",
   "jp": "{hl}クロック置場{/hl}と",
-  "en": "",
+  "en": "This is the {hl}clock{/hl}, and...",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.31",
   "jp": "{hl}レベル置場{/hl}だよ",
-  "en": "",
+  "en": "this is the {hl}level zone{/hl}!",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.32",
   "jp": "クロック置場は{br}自分の{hl}クロック{/hl}をあらわすカードが{br}置かれていくの{page}クロックはダメージを受けると増えていって…",
-  "en": "",
+  "en": "The cards that make up your {hl}clock{/hl} are placed in the clock zone.{page}Your clock grows whenever you take damage...",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.33",
   "jp": "クロックが{hl}７枚{/hl}になるとレベルアップ！",
-  "en": "",
+  "en": "And when your clock reaches {hl}7 cards{/hl}, you level up!",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.34",
   "jp": "クロック置場に置かれてたカードの中から１枚を選ぶと{br}レベル置場に置かれちゃいます{page}レベル置場のカードが{hl}４枚{/hl}になると…",
-  "en": "",
+  "en": "You choose 1 of the cards in your clock, and it gets placed in your level zone.{page}And when there are {hl}4 cards{/hl} in your level zone...",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.35",
   "jp": "ズガビーン！{br}レベル４になって、ゲームに負けちゃうよー！{page}はぁはぁ……",
-  "en": "",
+  "en": "KABOOOM! You're at level 4, and you lose the game!{page}Pant, pant......",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.36",
   "jp": "コホン…{page}気をとりなおして…",
-  "en": "",
+  "en": "Ahem...{page}Let me pull myself together...",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.37",
   "jp": "ここは{hl}ストック置場{/hl}{page}自分の{hl}ストック{/hl}をあらわすカードが{br}{hl}裏向き{/hl}で置かれる領域だよ{page}ゲーム中はここに置かれたカードは{br}中身を見ることはできないからね",
-  "en": "",
+  "en": "This is the {hl}stock zone{/hl}.{page}It's the zone where the cards that make up your {hl}stock{/hl} are placed {hl}face down{/hl}.{page}You can't look at the cards placed here during the game, okay?",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.38",
   "jp": "カードは順番に上に重ねて置かれていって{br}最後に置いたカードから{hl}コスト{/hl}として使われるよ{page}ストックは自分のキャラがアタックした時や{br}カードの効果で増やすことができるよ{page}ゲームの後半にはたくさんコストが{br}必要になることが多いから",
-  "en": "",
+  "en": "Cards are stacked here one on top of the other, and the last one placed is the first one used to pay a {hl}cost{/hl}.{page}Your stock grows when your characters attack, or through card effects.{page}In the second half of the game, you'll often need to pay lots of costs,",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.39",
   "jp": "ゲームの序盤からガンガンアタックして{br}ストックをたくさん貯めておこうね！",
-  "en": "",
+  "en": "so attack like crazy from early in the game, and save up plenty of stock!",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.40",
   "jp": "最後は、ここ{br}{hl}手札{/hl}だよ{page}自分の手札はいつでも見ることが{br}できるんだけど{page}相手の手札を見ることはできないよ",
-  "en": "",
+  "en": "And last of all, this is your {hl}hand{/hl}!{page}You can look at your own hand whenever you like,{page}but you can't look at your opponent's hand.",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.41",
   "jp": "これがヴァイスシュヴァルツで使う{br}ゲームの領域だよ",
-  "en": "",
+  "en": "And those are the zones you use in a game of Weiss Schwarz!",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.42",
   "jp": "反対向きになってるけど{br}相手にも全く同じゲームの領域があるからね",
-  "en": "",
+  "en": "Your opponent has exactly the same zones, too, just facing the other way.",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.43",
   "jp": "今回説明した領域のカードの枚数は{br}画面の左側を見れば{br}自分のも相手のも、ひと目でわかるよ",
-  "en": "",
+  "en": "Look at the left side of the screen, and you can see at a glance how many cards are in the zones we just covered, both yours and your opponent's.",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.44",
   "jp": "ゲームの状況をいつも把握しておくことが{br}勝利への近道というわけだね！",
-  "en": "",
+  "en": "Always keep track of how the game is going. That's your shortcut to victory!",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.45",
   "jp": "さてさて、チュートリアル第１講座は{br}これで終わりだよ{page}実は、今回説明した他にも{br}ゲームの領域はあるんだけど…{page}それはまた後の講座で説明するね！",
-  "en": "",
+  "en": "Well then, that's the end of Tutorial Lesson 1!{page}Actually, the game has other zones besides the ones we covered today...{page}but I'll tell you about those in a later lesson!",
   "box": "tutorial1message"
  },
  {
   "id": "b:316c4d80.2.46",
   "jp": "次も一緒にお勉強、しよ！",
-  "en": "",
+  "en": "Let's study together again next time!",
   "box": "tutorial1message"
  },
  {
   "id": "b:52bd73a1.2.12",
   "jp": "チュートリアル第２講座{br}キャラのプレイ編、始まりまーすっ！",
-  "en": "",
+  "en": "Tutorial Lesson 2, Playing Characters, starts nooow!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.13",
   "jp": "今回もいっしょに、{br}お勉強、しよ！",
-  "en": "",
+  "en": "Let's study together this time, too!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.14",
   "jp": "ヴァイスシュヴァルツでは{br}カードや能力を使うことを{hl}プレイ{/hl}するって言うんだよ{page}だからキャラをプレイするっていうことは、{br}手札のキャラを舞台に置くってことなの",
-  "en": "",
+  "en": "In Weiss Schwarz, using a card or an ability is called {hl}playing{/hl} it.{page}So playing a character means placing a character from your hand on the stage.",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.15",
   "jp": "それじゃさっそく、キャラをプレイして{br}舞台に置いて、みよ！",
-  "en": "",
+  "en": "All right, let's play a character and place it on the stage right away!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.16",
   "jp": "ガイドが表示されるキャラを{i:ea66}方向キー{/hl}で選んで{br}{i:ea66}○ボタン{/hl}を押してね",
-  "en": "",
+  "en": "Choose the character marked by the guide with the {i:ea66}directional buttons{/hl}, and press the {i:ea66}○ button{/hl}!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.17",
   "jp": "次はキャラを置く舞台の枠を選ぶよ{page}ガイドが表示される枠を{i:ea66}方向キー{/hl}で選んで{br}{i:ea66}○ボタン{/hl}を押してね",
-  "en": "",
+  "en": "Next, you choose the slot on the stage where the character goes.{page}Choose the slot marked by the guide with the {i:ea66}directional buttons{/hl}, and press the {i:ea66}○ button{/hl}!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.18",
   "jp": "キャラが舞台に置かれたねっ！",
-  "en": "",
+  "en": "The character is on the stage!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.19",
   "jp": "それじゃこの調子で{br}もう一度キャラをプレイして、みよ！",
-  "en": "",
+  "en": "Okay, keep it up, and let's play another character!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.20",
   "jp": "よくできましたーっ！{page}もうキャラのプレイはお手の物だねっ",
-  "en": "",
+  "en": "Well done!{page}Playing characters is a piece of cake for you now!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.21",
   "jp": "つづけてキャラをプレイしたいんだけど{page}なんだか手札のキャラが暗くなっていて、{br}プレイできないみたい…だね？",
-  "en": "",
+  "en": "You'd probably like to go on and play another character,{page}but the characters in your hand have gone dark, and it looks like you can't play them... right?",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.22",
   "jp": "実はキャラにはそれぞれ、{hl}レベル{/hl}、{hl}コスト{/hl}、{hl}色{/hl}、{br}３つの条件が設定されていて、{br}プレイするためには、その条件を満たす必要があるの{page}今手札にあるキャラは条件を満たしてないから、{br}プレイできないというわけ{page}じゃあ、それをどこで確認するかというと…",
-  "en": "",
+  "en": "You see, each character has 3 conditions: its {hl}level{/hl}, its {hl}cost{/hl} and its {hl}color{/hl}. To play it, you have to meet those conditions.{page}The characters in your hand now don't meet them, so you can't play them.{page}So, where do you check the conditions? Well...",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.23",
   "jp": "ここっ！{br}ここに、ちゅうもーくっ！",
-  "en": "",
+  "en": "Here! Look right heeere!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.24",
   "jp": "カーソルを合わせてるカードの情報は{br}ここに表示されるから、覚えておいてね",
-  "en": "",
+  "en": "Info on the card under your cursor is shown here, so keep that in mind!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.25",
   "jp": "それじゃ、{br}キャラをプレイする条件を説明するねっ{page}条件その１{br}自分のレベルが、プレイするキャラの{br}レベル以上であること",
-  "en": "",
+  "en": "Now I'll explain the conditions for playing a character!{page}Condition 1:{br}Your level must be equal to or higher than the level of the character you're playing.",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.26",
   "jp": "条件その２{br}コストに書かれてる数字以上の枚数のカードが{br}ストック置場にあること",
-  "en": "",
+  "en": "Condition 2:{br}Your stock must have at least as many cards as the number written as the cost.",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.27",
   "jp": "条件その３{br}同じ色のカードが、クロック置場かレベル置場に{br}置かれていること",
-  "en": "",
+  "en": "Condition 3:{br}A card of the same color must be in your clock or your level zone.",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.28",
   "jp": "この３つの条件が揃わないと、{br}キャラをプレイすることはできないから{br}気をつけてね！",
-  "en": "",
+  "en": "You can't play a character unless all 3 of these conditions are met, so watch out for that!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.29",
   "jp": "あ、でも、{br}さっきプレイしたレベル０のキャラは例外で{br}最後の色の条件は関係なくプレイできるよ{page}覚えておいてねっ",
-  "en": "",
+  "en": "Oh, but level 0 characters, like the ones you played just now, are an exception. You can play them no matter what the last condition, color, says.{page}Keep that in mind, okay?",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.30",
   "jp": "ではでは、ここでは特別に{br}レベルを２まで一気にあげちゃいましょーっ！",
-  "en": "",
+  "en": "Now then, just for this lesson, let's shoot your level all the way up to 2!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.31",
   "jp": "レベル置場に青と緑のカードが置かれて{br}レベルも２にアップ！{page}ストック置場のカードも{br}おまけして３枚にしておいたよ{page}条件が揃ったからカードが明るくなって、{br}プレイできるようになったねっ",
-  "en": "",
+  "en": "A blue card and a green card were placed in your level zone, and you're up to level 2!{page}I threw in a little extra, too, and made it 3 cards in your stock.{page}The conditions are met, so the cards lit up, and now you can play them!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.32",
   "jp": "それじゃさっそく{br}プレイして、みよ！{page}キャラを{i:ea66}方向キー{/hl}で選んで{br}{i:ea66}○ボタン{/hl}を押してね",
-  "en": "",
+  "en": "So let's play one right away!{page}Choose a character with the {i:ea66}directional buttons{/hl}, and press the {i:ea66}○ button{/hl}!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.33",
   "jp": "次は舞台の枠を選ぶよ{page}ガイドが表示される枠を{i:ea66}方向キー{/hl}で選んで{br}{i:ea66}○ボタン{/hl}を押してね",
-  "en": "",
+  "en": "Next, choose a slot on the stage.{page}Choose the slot marked by the guide with the {i:ea66}directional buttons{/hl}, and press the {i:ea66}○ button{/hl}!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.34",
   "jp": "キャラが舞台に置かれる時に、{br}ストック置場からコストが支払われたね{page}あ、そうそう{br}ストック置場からコストとして支払われたカードは{br}{hl}控え室{/hl}っていう領域に置かれるんだけど、{page}ここで控え室について説明しておくねっ",
-  "en": "",
+  "en": "When the character was placed on the stage, its cost was paid from your stock.{page}Oh, that's right! Cards paid from your stock as a cost are placed in a zone called the {hl}waiting room{/hl}.{page}Let me tell you about the waiting room while we're here!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.35",
   "jp": "控え室は今回みたいに、{br}出番の終わったカードが置かれる領域だよ{page}控え室に置かれたカードは見たくなったら、{br}ゲーム中に、いつでも確認できるからね",
-  "en": "",
+  "en": "The waiting room is the zone for cards that have done their job, just like this time.{page}If you want to see the cards in the waiting room, you can check them at any time during the game!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.36",
   "jp": "じゃあ、まだ、ストックは残ってるし、{br}最後にキャラをプレイしちゃおっ",
-  "en": "",
+  "en": "Okay, you still have some stock left, so let's play one last character!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.37",
   "jp": "プレイするキャラを選んでね",
-  "en": "",
+  "en": "Choose the character to play!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.38",
   "jp": "あっ、今回は、もうキャラが置かれている枠を{br}選んで、みよっ",
-  "en": "",
+  "en": "Oh, this time, let's choose a slot that already has a character in it!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.39",
   "jp": "こんな感じで、先に置かれてるキャラを{br}新しくプレイしたキャラに置きかえることもできるよ",
-  "en": "",
+  "en": "Just like this, you can also replace a character that's already there with the one you just played.",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.40",
   "jp": "でも、もともとその枠に置かれてたキャラは{br}控え室に置かれちゃうから、{br}気をつけてねーっ！",
-  "en": "",
+  "en": "But the character that was in that slot before goes to the waiting room, so watch out for that!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.41",
   "jp": "ところで、舞台に置かれたキャラは{br}好きな枠に移動することもできるから、{br}実際にやって、みよ{page}ガイドが表示されるキャラを{br}{i:ea66}方向キー{/hl}で選んで、{i:ea66}○ボタン{/hl}を押してね",
-  "en": "",
+  "en": "By the way, you can also move the characters on your stage to any slot you like, so let's try it out!{page}Choose the character marked by the guide with the {i:ea66}directional buttons{/hl}, and press the {i:ea66}○ button{/hl}!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.42",
   "jp": "次に移動先の枠を選択するよ{page}ガイドが表示された枠を{br}{i:ea66}方向キー{/hl}で選んで、{i:ea66}○ボタン{/hl}を押してね",
-  "en": "",
+  "en": "Next, you choose the slot to move to.{page}Choose the slot marked by the guide with the {i:ea66}directional buttons{/hl}, and press the {i:ea66}○ button{/hl}!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.43",
   "jp": "キャラが移動したよっ{page}もし、キャラが置かれてる枠を移動先に選んだ場合は{br}キャラ同士を入れ替えることもできるから{br}覚えておいてね",
-  "en": "",
+  "en": "The character moved!{page}And if you choose a slot that already has a character in it, the two characters swap places, so keep that in mind!",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.44",
   "jp": "これで、{br}チュートリアル第２講座は終わりっ{page}今回は手札のキャラのプレイと、{br}舞台に置かれたキャラの移動を勉強したよ",
-  "en": "",
+  "en": "And that's the end of Tutorial Lesson 2!{page}This time, we studied playing characters from your hand, and moving characters on the stage.",
   "box": "tutorial2message"
  },
  {
   "id": "b:52bd73a1.2.45",
   "jp": "もし、忘れちゃったり{br}わからなくなっちゃったりしても大丈夫！{page}いつでも、このチュートリアルを{br}復習しにきてね！",
-  "en": "",
+  "en": "If you forget something, or something stops making sense, don't worry!{page}Come back and review this tutorial any time!",
   "box": "tutorial2message"
  },
  {
   "id": "b:8fb292d3.2.12",
   "jp": "いよいよ中盤戦！{page}チュートリアル第３講座{br}アタック編はじめるよーっ！",
-  "en": "",
+  "en": "We're finally halfway there!{page}It's time for Tutorial Lesson 3:{br}Attacking!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.13",
   "jp": "ヴァイスシュヴァルツではキャラで{hl}アタック{/hl}して、{br}相手にダメージを与えて、{hl}レベル４{/hl}にできれば{br}勝ちなのは、もう知ってるよね",
-  "en": "",
+  "en": "In Weiss Schwarz, you {hl}attack{/hl} with your characters to damage your opponent, and if you bring your opponent to {hl}level 4{/hl}, you win. But you know that already, right?",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.14",
   "jp": "アタックを制する者は{br}ヴァイスシュヴァルツを制すっ！{page}アタックはヴァイスシュヴァルツの{br}最重要項目ということだねっ",
-  "en": "",
+  "en": "Whoever masters attacking masters Weiss Schwarz!{page}In other words, attacking is the most important part of Weiss Schwarz!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.15",
   "jp": "今回のチュートリアルは{br}ちょっと長くて大変だけど",
-  "en": "",
+  "en": "This tutorial is a bit long and tough,",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.16",
   "jp": "一緒にがんばって、{br}アタックをマスター、しよっ！",
-  "en": "",
+  "en": "but let's do our best together and master attacking!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.17",
   "jp": "{hl}アタックフェイズ{/hl}{br}キャラでアタックするフェイズだよ{page}アタックフェイズには、{br}いくつかステップがあって{br}まず、{hl}アタック宣言ステップ{/hl}からはじまるからね",
-  "en": "",
+  "en": "This is the {hl}Attack Phase{/hl}, the phase where you attack with your characters!{page}The Attack Phase has several steps, and it starts with the {hl}Declare Attack Step{/hl}.",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.18",
   "jp": "アタック宣言ステップでは、{br}舞台の前列からアタックするキャラを選択するよ{page}後列のキャラはアタックすることができないから、{br}気をつけてね",
-  "en": "",
+  "en": "In the Declare Attack Step, you choose a character in your center stage to attack with.{page}Characters in the back stage can't attack, so watch out for that!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.19",
   "jp": "さて、これからアタックをしていくんだけど、{br}アタックするキャラの情報は{br}しっかり見ておかないとねっ",
-  "en": "",
+  "en": "Now, we're about to attack, but first you need to take a good look at the info on the attacking character!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.20",
   "jp": "このキャラの{hl}レベル{/hl}だよ{page}レベルは０だね",
-  "en": "",
+  "en": "This is the character's {hl}level{/hl}.{page}Its level is 0.",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.21",
   "jp": "これが{hl}パワー{/hl}、{br}パワーは３０００だね{page}アタックをして相手のキャラとバトルになった時、{br}このパワーが大きい方がバトルに勝つよ",
-  "en": "",
+  "en": "This is its {hl}power{/hl}. Its power is 3000.{page}When you attack and battle an opponent's character, the one with the higher power wins the battle!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.22",
   "jp": "これは{hl}ソウル{/hl}、{br}ソウルは１だね{page}アタックした時、{br}このキャラのソウルの分だけ、{br}相手にダメージを与えられるよ",
-  "en": "",
+  "en": "This is its {hl}soul{/hl}. Its soul is 1.{page}When it attacks, it deals damage to your opponent equal to its soul!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.23",
   "jp": "あと、{br}カーソルを合わせているキャラの詳しい情報は、{br}ここに表示されるからね",
-  "en": "",
+  "en": "Also, detailed info on the character under your cursor is shown here, okay?",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.24",
   "jp": "今、説明したキャラの情報は{br}アタックする時とっても大事だから、{br}よーく確認してねっ！",
-  "en": "",
+  "en": "The character info I just explained is really important when you attack, so check it veeery carefully!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.25",
   "jp": "それじゃさっそく{br}アタックして、みよっ！",
-  "en": "",
+  "en": "All right, let's attack right away!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.26",
   "jp": "正面に相手のキャラがいる場合は{br}{hl}フロントアタック{/hl}か{hl}サイドアタック{/hl}の{br}どちらかを選ぶんだよ{page}{i:ea66}Ｒボタン{/hl}でアタックを選んで{br}{i:ea66}○ボタン{/hl}で決定できるんだけど{page}ここではまず、{br}フロントアタックを選択してね",
-  "en": "",
+  "en": "When an opponent's character is facing yours, you choose either a {hl}Front Attack{/hl} or a {hl}Side Attack{/hl}.{page}You pick the attack with the {i:ea66}R button{/hl} and confirm it with the {i:ea66}○ button{/hl}.{page}For now, start by choosing Front Attack!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.27",
   "jp": "アタック宣言をしたキャラは{br}こんな風に横向きの{hl}レスト状態{/hl}になって",
-  "en": "",
+  "en": "A character that has declared an attack turns sideways like this, into the {hl}Rest state{/hl}.",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.28",
   "jp": "いよいよアタックがはじまるよっ{br}ドキドキしちゃうねっ！",
-  "en": "",
+  "en": "Now the attack really begins! My heart's pounding!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.29",
   "jp": "{hl}トリガーステップ{/hl}では山札から{br}カードが１枚めくられて{br}{hl}トリガーアイコン{/hl}をチェックするよ",
-  "en": "",
+  "en": "In the {hl}Trigger Step{/hl}, 1 card is flipped over from your deck, and its {hl}trigger icon{/hl} is checked.",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.30",
   "jp": "あっ{br}ソウルのマークが出たねっ！",
-  "en": "",
+  "en": "Oh! We got a soul icon!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.31",
   "jp": "このマークがトリガーチェックで出ると、{br}アタックしてるキャラにソウルがプラス１されるよ{page}トリガーアイコンには{br}ソウルのマークの他にも色々種類があって、{br}それぞれ違った効果があるんだよ",
-  "en": "",
+  "en": "When this icon comes up in the trigger check, the attacking character gets +1 soul!{page}There are lots of other trigger icons besides the soul icon, and each one has a different effect.",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.32",
   "jp": "チェックしたカードはストックとして{br}ストック置場に{hl}裏向き{/hl}で置かれるよ",
-  "en": "",
+  "en": "The card you checked is placed {hl}face down{/hl} in the stock zone as stock.",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.33",
   "jp": "{hl}カウンターステップ{/hl}では{br}フロントアタックされたプレイヤーが{page}手札のカードをプレイして、{br}アタックされてるキャラを助けることができるよ{page}カウンターステップのことは{br}このあと、相手のターンの時に{br}詳しく説明するから、ちょっと待っててね",
-  "en": "",
+  "en": "In the {hl}Counter Step{/hl},{br}a player facing a Front Attack{page}can play a card from hand{br}to help their character!{page}I'll explain{br}on your{br}opponent's turn!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.34",
   "jp": "{hl}ダメージステップ{/hl}では、{br}アタックしたキャラのソウルの分だけ{br}相手にダメージを与えるよ{page}今回アタックしたキャラのソウルは１{page}さっきのトリガーステップで{br}ソウルのマークが出たからプラス１",
-  "en": "",
+  "en": "In the {hl}Damage Step{/hl}, you deal damage to your opponent equal to the attacking character's soul.{page}The character that attacked this time has 1 soul.{page}And a soul icon came up in the Trigger Step just now, so that's +1.",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.35",
   "jp": "あわせてソウルは２だから、{br}相手に２ダメージ与えるわけだねっ",
-  "en": "",
+  "en": "Together that makes 2 soul, so you deal 2 damage to your opponent!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.36",
   "jp": "ダメージの分だけ山札からカードがめくられて、{br}開かれたカードはクロック置場に置かれるよ",
-  "en": "",
+  "en": "Cards are flipped over from the deck, as many as the damage dealt, and the revealed cards are placed in the clock.",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.37",
   "jp": "そして{hl}バトルステップ{/hl}{br}いよいよ相手のキャラとバトルだよっ",
-  "en": "",
+  "en": "And then comes the {hl}Battle Step{/hl}! Now you finally battle your opponent's character!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.38",
   "jp": "バトルはキャラ同士のパワーを比べて、{br}パワーの低いほうのキャラが{br}逆向きの{hl}リバース状態{/hl}になるんだけど…{page}こちらのパワーは３０００{br}相手のパワーは３０００だから…",
-  "en": "",
+  "en": "In a battle, the two characters' power is compared, and the one with the lower power is turned upside down, into the {hl}Reverse state{/hl}...{page}Your power is 3000, and your opponent's power is 3000, so...",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.39",
   "jp": "今回みたいにパワーが同じ場合は{br}両方のキャラがリバース状態になっちゃうから{br}覚えておいてね{page}これでひとつのアタックが終わったよ",
-  "en": "",
+  "en": "When the power is the same, like this time, both characters end up in the Reverse state, so keep that in mind!{page}And that's the end of one attack.",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.40",
   "jp": "気を取り直して、{br}次のキャラでアタック、しよっ",
-  "en": "",
+  "en": "Let's shake it off and attack with the next character!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.41",
   "jp": "つぎは、このキャラでアタックしたいんだけど…",
-  "en": "",
+  "en": "Next, you'd like to attack with this character, but...",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.42",
   "jp": "相手のパワーがこちらと同じ３０００だから、{br}フロントアタックすると{br}さっきと同じようになっちゃうっ",
-  "en": "",
+  "en": "Your opponent's power is 3000, the same as yours, so a Front Attack would end just like the last one!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.43",
   "jp": "こういう時は…",
-  "en": "",
+  "en": "At times like this...",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.44",
   "jp": "バトルを避けながらアタックできる{br}サイドアタックがあるよっ{page}{i:ea66}Ｒボタン{/hl}でサイドアタックを選んで{br}{i:ea66}○ボタン{/hl}で決定してね",
-  "en": "",
+  "en": "there's the Side Attack, which lets you attack while avoiding the battle!{page}Pick Side Attack with the {i:ea66}R button{/hl}, and confirm it with the {i:ea66}○ button{/hl}!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.45",
   "jp": "トリガーアイコンが無い場合は{br}何も起こらないよ{page}残念…",
-  "en": "",
+  "en": "If there's no trigger icon, nothing happens.{page}Too bad...",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.46",
   "jp": "ここで注意っ{page}サイドアタックではバトルが起こらないから{br}カウンターステップは無いの{page}だからトリガーステップの次は{br}いきなりダメージステップだよ",
-  "en": "",
+  "en": "Now, watch out here!{page}A Side Attack doesn't lead to a battle, so there's no Counter Step.{page}That means the Trigger Step is followed straight away by the Damage Step!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.47",
   "jp": "サイドアタックではアタックしたキャラのソウルが{br}相手のキャラのレベルの分だけ減少するの",
-  "en": "",
+  "en": "In a Side Attack, the attacking character's soul drops by the level of the opponent's character.",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.48",
   "jp": "だから、相手のキャラのレベルによっては{br}ソウルが０以下になっちゃうこともあるから{br}覚えておいてねっ",
-  "en": "",
+  "en": "So, depending on the level of your opponent's character, your soul might even drop to 0 or less. Keep that in mind, okay?",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.49",
   "jp": "でも今回は相手のキャラはレベルが０だから{br}ソウルの減少は無し{page}だからソウルは１のままで、{br}相手に１ダメージ与えられるよっ{br}よかったーっ！",
-  "en": "",
+  "en": "But this time, your opponent's character is level 0, so your soul doesn't drop.{page}It stays at 1, so you can deal 1 damage to your opponent! Phew, what a relief!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.50",
   "jp": "バトルが起こらないから、{br}これでアタックは終わりっ{page}よーしっ{br}この調子で最後に残ったキャラも{br}アタックしちゃおっ",
-  "en": "",
+  "en": "There's no battle, so that's the end of this attack!{page}All right! Let's keep it up and attack with the last character, too!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.51",
   "jp": "正面に相手のキャラがいない時は{br}必ず{hl}ダイレクトアタック{/hl}になるよ{page}ダイレクトアタックでは{br}なんとソウルがプラス１されるよ{page}{i:ea66}○ボタン{/hl}を押してアタック、しよっ！",
-  "en": "",
+  "en": "When there's no opponent's character facing yours, it's always a {hl}Direct Attack{/hl}!{page}And guess what? A Direct Attack gives you +1 soul!{page}Press the {i:ea66}○ button{/hl}, and let's attack!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.52",
   "jp": "ソウルマークが２つ！{page}ソウルマークが２つの場合は{br}キャラのソウルがプラス２されるよっ{page}これでソウルは４になって{br}大ダメージのチャンスっ！",
-  "en": "",
+  "en": "2 soul icons!{page}With 2 soul icons, the character gets +2 soul!{page}That makes 4 soul, so this is your chance for big damage!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.53",
   "jp": "ダイレクトアタックもサイドアタックと同じように{br}カウンターステップは無いから{br}すぐにダメージステップに進むよっ",
-  "en": "",
+  "en": "A Direct Attack has no Counter Step, just like a Side Attack, so we go right on to the Damage Step!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.55",
   "jp": "やったーっ！{page}クロック置場のカードが７枚になったから{br}相手はレベルアップしたよっ！",
-  "en": "",
+  "en": "Hooraaay!{page}There are 7 cards in your opponent's clock, so they leveled up!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.56",
   "jp": "さてさて、{page}これで舞台の前列のキャラは{br}みんなアタックしたから、{br}もうアタックはできないね{page}アタックできるキャラがいなくなると{br}自動的に{hl}アンコールステップ{/hl}に進むよ",
-  "en": "",
+  "en": "Well now,{page}all the characters in your center stage have attacked, so you can't attack anymore.{page}When you run out of characters that can attack, you automatically go on to the {hl}Encore Step{/hl}.",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.57",
   "jp": "アンコールステップでは{br}バトルに負けてリバース状態になったキャラが{br}控え室に置かれるんだけど{page}ここで、控え室に置かれたキャラを{br}もう一度舞台に戻す{hl}アンコール{/hl}ができるよ{page}でも、アンコールについては、{br}また後で説明するから{page}ここでは{i:ea66}□ボタン{/hl}を押して、{br}アンコールステップを終了してね",
-  "en": "",
+  "en": "In the Encore Step, characters that lost a battle and are in the Reverse state are put into the waiting room.{page}At this point, you can bring a character that was put into the waiting room back to the stage with an {hl}Encore{/hl}!{page}But I'll explain Encore later,{page}so for now, press the {i:ea66}□ button{/hl} to finish the Encore Step!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.58",
   "jp": "これでアタックフェイズは終わり{br}{hl}エンドフェイズ{/hl}になって…{page}こちらのターンは終了だよっ",
-  "en": "",
+  "en": "That's the end of the Attack Phase. Now it's the {hl}End Phase{/hl}...{page}and your turn is over!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.59",
   "jp": "次からは、いよいよ相手のターン{page}うう…緊張してきたよ…",
-  "en": "",
+  "en": "Next up, it's finally your opponent's turn!{page}Urgh... I'm getting nervous...",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.60",
   "jp": "あーっ！　いきなりそんなーっ！{page}クロック置場のカードが７枚になったから{br}こちらもレベルアップしちゃったよーっ",
-  "en": "",
+  "en": "Aaah! No way! Right off the bat!?{page}There are 7 cards in your clock, so you leveled up, too!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.61",
   "jp": "レベルアップした場合は、{br}クロック置場のカードからレベル置場に{br}置くカードを選ばなくちゃいけないの",
-  "en": "",
+  "en": "When you level up, you have to choose a card in your clock to place in your level zone.",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.62",
   "jp": "でも、ここで注意っ{page}レベル置場に置いたカードは{br}ゲーム中に使えなくなっちゃうから{br}気をつけてねっ",
-  "en": "",
+  "en": "But watch out here!{page}You can't use the card you place in your level zone for the rest of the game, so be careful!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.63",
   "jp": "ここではガイドが表示された{br}カードを{i:ea66}方向キー{/hl}で選んで{br}{i:ea66}○ボタン{/hl}を押してね",
-  "en": "",
+  "en": "For now, choose the card marked by the guide with the {i:ea66}directional buttons{/hl}, and press the {i:ea66}○ button{/hl}!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.64",
   "jp": "カウンターステップでは{br}手札のカウンターアイコンがついた{br}キャラの能力やイベントを{hl}１度だけ{/hl}プレイして{page}アタックされているキャラを{br}助けることができるよ{page}ここではカウンターアイコンのついた{br}イベントをプレイしようと思うんだけど{page}プレイするためにはキャラのプレイと同じように{br}{hl}レベル{/hl}、{hl}コスト{/hl}、{hl}色{/hl}の３つの条件を{br}満たさなくちゃいけないの{page}色の条件はクロック置場かレベル置場に{br}同じ色のカードが置かれてることだったよね",
-  "en": "",
+  "en": "In the Counter Step, you can play a character ability or an event with the counter icon from your hand, {hl}just once{/hl},{page}to help the character being attacked!{page}Here, we're going to play an event with the counter icon,{page}but to play it, you have to meet the 3 conditions of {hl}level{/hl}, {hl}cost{/hl} and {hl}color{/hl}, just like when you play a character.{page}The color condition was having a card of the same color in your clock or your level zone, remember?",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.65",
   "jp": "レベルアップの時に選んだカードが{br}ここで役に立つわけだねっ{page}それじゃ、{br}ガイドが表示されたイベントを選んで、{br}{i:ea66}○ボタン{/hl}で決定{page}そのあとはアタックされているキャラを{br}選んで{i:ea66}○ボタン{/hl}でチェックをつけて、{br}{i:ea66}□ボタン{/hl}を押してね",
-  "en": "",
+  "en": "So this is where the card you chose when you leveled up comes in handy!{page}Okay, choose the event marked by the guide, and confirm it with the {i:ea66}○ button{/hl}.{page}After that, choose the character being attacked, check it with the {i:ea66}○ button{/hl}, and press the {i:ea66}□ button{/hl}!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.66",
   "jp": "イベントの効果でキャラがパワーアップっ{br}バトルに勝ったよっ！",
-  "en": "",
+  "en": "The event's effect powered up your character! You won the battle!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.67",
   "jp": "じゃあ今度はカウンターアイコンのついた{br}キャラの能力をプレイしてみるよ{page}カウンターステップではイベントの他に、{br}{hl}助太刀{/hl}っていうキャラの{hl}起動能力{/hl}をプレイできるの{page}起動能力をプレイする条件は{br}キャラの情報に表示されてるから{br}よく確認してね",
-  "en": "",
+  "en": "Now let's try playing a character ability with the counter icon!{page}Besides events, in the Counter Step you can play a character's {hl}activated ability{/hl} called {hl}Backup{/hl}!{page}The conditions for playing an activated ability are shown in the character's info, so check them carefully!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.68",
   "jp": "キャラの能力をプレイする場合は、{br}色の条件は満たさなくてもいいんだけど",
-  "en": "",
+  "en": "When you play a character's ability, you don't have to meet the color condition.",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.69",
   "jp": "おおっ！　{hl}ダメージキャンセル{/hl}っ！{page}ダメージステップで山札からカードが{br}めくられてる途中にクライマックスが出ると{page}なんとそこで{br}ダメージがキャンセルされちゃうっ！",
-  "en": "",
+  "en": "Ooh! A {hl}Damage Cancel{/hl}!{page}If a climax comes up while cards are being flipped over from your deck in the Damage Step,{page}guess what? The damage is canceled right there!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.70",
   "jp": "めくられたカードはクロック置場じゃなく、{br}控え室に置かれるよ{page}やったねーっ！",
-  "en": "",
+  "en": "The flipped cards go to the waiting room instead of your clock.{page}Yaaay!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.71",
   "jp": "再びこちらのターン、{br}メインフェイズだよ{page}手札のキャラは１枚、{br}プレイして舞台においちゃおーっ",
-  "en": "",
+  "en": "It's your turn again, and this is the Main Phase!{page}You have 1 character in your hand, so let's play it and place it on the stage!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.72",
   "jp": "バッチリだねっ！{page}それじゃ、{i:ea66}□ボタン{/hl}を押して{br}メインフェイズを終了してね",
-  "en": "",
+  "en": "Perfect!{page}Now press the {i:ea66}□ button{/hl} to finish the Main Phase!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.73",
   "jp": "{hl}クライマックスフェイズ{/hl}では{br}手札のクライマックスをプレイすることができるよ{page}クライマックスをプレイするには、{br}クロック置場かレベル置場に同じ色の{br}カードが置かれてる必要があるんだけど{page}条件は大丈夫みたいだから{br}さっそくプレイして、みよっ",
-  "en": "",
+  "en": "In the {hl}Climax Phase{/hl}, you can play a climax from your hand!{page}To play a climax, a card of the same color has to be in your clock or your level zone.{page}It looks like you meet the condition, so let's play it right away!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.74",
   "jp": "クライマックスの効果で{br}舞台のキャラがみんな強くなったよっ！{page}今回はクライマックスの効果が{br}発揮されただけだったけど、{br}本番ではスゴイことが起こるから…{page}お楽しみにねっ！{page}それじゃアタックして、いこっ！",
-  "en": "",
+  "en": "The climax's effect made all the characters on your stage stronger!{page}This time you only got the climax's effect, but in a real fight, something AMAZING happens...{page}so look forward to it!{page}Okay, let's go and attack!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.75",
   "jp": "ここでは、フロントアタックを選んでね",
-  "en": "",
+  "en": "For this one, choose Front Attack!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.76",
   "jp": "がーーんっ！{page}パワーは勝ってたのに、{br}カウンターステップでカードをプレイされて{br}バトルで相手のキャラに負けちゃった…{page}もしアタック宣言ステップで{br}パワーが勝っていても、気を抜けないわけだね",
-  "en": "",
+  "en": "Oh nooo!{page}Your power was higher, but your opponent played a card in the Counter Step, and you lost the battle to their character...{page}So even if your power is higher in the Declare Attack Step, you can't let your guard down!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.77",
   "jp": "よしっ{page}気を取り直して、{br}残りのキャラもアタックして、いこっ",
-  "en": "",
+  "en": "Okay!{page}Let's shake it off, and attack with the characters you have left, too!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.78",
   "jp": "大ダメージのチャンスだねっ",
-  "en": "",
+  "en": "Here's your chance for big damage!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.79",
   "jp": "ああっ！！{br}今度はキャンセルされちゃったっ！{page}あーあ…",
-  "en": "",
+  "en": "Aaah!!{br}This time the damage got canceled!{page}Awww...",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.80",
   "jp": "そうっ{page}こんな風に大ダメージを与えるチャンスでも{br}相手にキャンセルされちゃうこともあるよっ{page}ファイトは何が起こるか分からないねっ{page}それじゃ、最後のキャラも{br}アタックしちゃおっ！",
-  "en": "",
+  "en": "That's right!{page}Even when you have a chance to deal big damage, like now, your opponent might cancel it!{page}You never know what will happen in a fight!{page}Okay, let's attack with the last character, too!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.81",
   "jp": "アンコールステップ、だよっ{page}キャラが舞台から控え室に置かれた時{br}ストック置場からカードを３枚{br}コストとして控え室に置くことで{page}そのキャラが直前に置かれていた枠に{br}レスト状態で戻すことができるんだけど{page}これを自動能力{hl}アンコール{/hl}っていうの",
-  "en": "",
+  "en": "It's the Encore Step!{page}When a character is put into the waiting room from the stage, you can put 3 cards from your stock into the waiting room as a cost,{page}and return that character in the Rest state to the slot it was just in.{page}This is an automatic ability called {hl}Encore{/hl}!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.82",
   "jp": "それじゃアンコールして、みよっ{br}{i:ea66}○ボタン{/hl}を押してね",
-  "en": "",
+  "en": "All right, let's try an Encore! Press the {i:ea66}○ button{/hl}!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.83",
   "jp": "アンコールでキャラが元の枠に戻ったね{page}アンコールができるのは{br}アンコールステップだけじゃなくて{page}キャラが舞台から控え室に置かれた時なら{br}いつでもアンコールすることができるよ{br}覚えておいてねっ",
-  "en": "",
+  "en": "The Encore brought the character back to its slot!{page}And you can Encore at other times, not just in the Encore Step.{page}Whenever a character is put into the waiting room from the stage, you can Encore it. Keep that in mind!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.84",
   "jp": "これでエンドフェイズ{br}こちらのターンが終了だよ",
-  "en": "",
+  "en": "Now it's the End Phase, and your turn is over!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.85",
   "jp": "第３講座ではアタックしながら、{br}アタックに関係する色々なことを勉強したよ",
-  "en": "",
+  "en": "In Lesson 3, we attacked, and studied all kinds of things about attacking along the way!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.86",
   "jp": "とても長かったけど{br}これでチュートリアル第３講座は終了だよっ{page}アタックはもうこれで、バッチリっ！",
-  "en": "",
+  "en": "It was really long, but that's the end of Tutorial Lesson 3!{page}Now you've got attacking down pat!",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.87",
   "jp": "アタックが分かれば、{br}もう十分ヴァイスシュヴァルツで{br}ファイトできると思うけど{page}もっとうまくファイトできるように、{br}残りのチュートリアル、もう少しがんばってねっ",
-  "en": "",
+  "en": "Once you understand attacking, I think you're more than ready to fight in Weiss Schwarz,{page}but to fight even better, hang in there a little longer and do the rest of the tutorial, okay?",
   "box": "tutorial3message"
  },
  {
   "id": "b:8fb292d3.2.88",
   "jp": "助太刀は特別で、自分のレベルが{br}条件として表示されているレベル以上じゃないと{br}プレイできないから気をつけてねっ{page}それじゃ、{br}ガイドが表示されたキャラを選んで、{br}{i:ea66}○ボタン{/hl}で決定{page}そのあとはアタックされているキャラを{br}選んで{i:ea66}○ボタン{/hl}でチェックをつけて、{br}{i:ea66}□ボタン{/hl}を押してね",
-  "en": "",
+  "en": "Backup is special, though. You can't play it unless your level is equal to or higher than the level shown as its condition, so watch out for that!{page}Okay, choose the character marked by the guide, and confirm it with the {i:ea66}○ button{/hl}.{page}After that, choose the character being attacked, check it with the {i:ea66}○ button{/hl}, and press the {i:ea66}□ button{/hl}!",
   "box": "tutorial3message"
  },
  {
   "id": "b:951f0fe3.2.12",
   "jp": "チュートリアルもいよいよ佳境っ{page}チュートリアル第４講座{br}イベントとキャラの能力編はじめるねっ",
-  "en": "",
+  "en": "The tutorial is finally getting to the best part!{page}Let's start Tutorial Lesson 4:{br}Events and Character Abilities!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.13",
   "jp": "まずはイベントのプレイから説明するよっ",
-  "en": "",
+  "en": "First, I'll explain how to play events!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.14",
   "jp": "イベントはここに書かれている効果を{br}使いきりで発揮するカードだよ{page}カウンターステップ以外では{br}このメインフェイズでプレイすることができるの{page}キャラをプレイする時と同じで、{br}{hl}レベル{/hl}、{hl}コスト{/hl}、{hl}色{/hl}の３つの条件を満たす{br}必要があるから気をつけてね",
-  "en": "",
+  "en": "Events are cards you use once for the effect written here.{page}Apart from the Counter Step, you can play them here in the Main Phase.{page}Just like when you play a character, you have to meet the 3 conditions of {hl}level{/hl}, {hl}cost{/hl} and {hl}color{/hl}, so watch out for that!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.15",
   "jp": "それじゃさっそく、{br}イベントをプレイして、みよっ{page}ガイドが表示されたイベントを{br}{i:ea66}方向キー{/hl}で選んで、{i:ea66}○ボタン{/hl}を押してね",
-  "en": "",
+  "en": "All right, let's play an event right away!{page}Choose the event marked by the guide with the {i:ea66}directional buttons{/hl}, and press the {i:ea66}○ button{/hl}!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.16",
   "jp": "効果を発揮したイベントは{br}特に指定が無い場合は、控え室に置かれるよ",
-  "en": "",
+  "en": "Once an event has had its effect, it goes to the waiting room, unless it says otherwise.",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.17",
   "jp": "イベントのプレイはこれだけっ{br}簡単でしょ？{page}イベントの効果は{br}他にもいっぱいあるから{br}色々なイベントを試してみてね",
-  "en": "",
+  "en": "And that's all there is to playing events! Easy, right?{page}There are lots and lots of other event effects, so try out all kinds of events!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.18",
   "jp": "それじゃつづいて、{br}キャラの能力を説明するね",
-  "en": "",
+  "en": "Okay, next I'll explain character abilities!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.19",
   "jp": "まずはじめは、このキャラ",
-  "en": "",
+  "en": "Let's start with this character.",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.20",
   "jp": "このキャラは{hl}応援{/hl}という能力を持ってるよ{page}応援は、そのキャラを舞台の後列に置くことで{br}前にいるキャラに効果を発揮する能力{page}{i:ea41}は{hl}永続能力{/hl}を表していて、{br}条件を満たしている限り、{br}ずっと効果を発揮しつづける能力ということだよ",
-  "en": "",
+  "en": "This character has an ability called {hl}Assist{/hl}.{page}Assist is an ability that affects the characters in front when you place this character in the back stage.{page}{i:ea41} stands for a {hl}continuous ability{/hl}, an ability that keeps having its effect the whole time, as long as its conditions are met.",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.21",
   "jp": "それじゃいつも通り、{br}キャラをプレイして舞台に置いちゃってねっ",
-  "en": "",
+  "en": "Okay, play the character and place it on the stage, the same as always!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.22",
   "jp": "キャラの能力が発揮されて、{br}前のキャラのパワーがアップしたねっ",
-  "en": "",
+  "en": "The character's ability took effect, and the power of the characters in front of it went up!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.23",
   "jp": "今回は応援の能力を持つキャラを{br}後列の左側に置いたから{page}応援の効果を受けるキャラは",
-  "en": "",
+  "en": "This time, we placed the character with Assist on the left side of the back stage,{page}so the characters that get the Assist effect are",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.24",
   "jp": "前列の左側と真ん中の枠に置かれた{br}キャラになるよ{page}それじゃつづいて、{br}同じ能力を持ったキャラを{br}プレイして、みよっ",
-  "en": "",
+  "en": "the ones in the left and middle slots of the center stage!{page}Okay, next, let's play another character with the same ability!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.25",
   "jp": "今回は後列の右側に置いたから{br}応援の効果を受けるキャラは",
-  "en": "",
+  "en": "This time, we placed it on the right side of the back stage, so the characters that get the Assist effect are",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.26",
   "jp": "前列の右側と真ん中の枠に置かれた{br}キャラになるね",
-  "en": "",
+  "en": "the ones in the right and middle slots of the center stage!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.27",
   "jp": "ここで注目なのは、{br}前列の真ん中に置かれたキャラは{br}後列の両方の枠の応援の効果が受けられるということ",
-  "en": "",
+  "en": "The thing to notice here is that the character in the middle of the center stage gets the Assist effect from both slots of the back stage!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.28",
   "jp": "どのキャラを前列の真ん中に置くか{br}よく考えなくちゃいけないねっ",
-  "en": "",
+  "en": "So you have to think hard about which character to place in the middle of the center stage!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.29",
   "jp": "それじゃ今度は舞台に置かれてる{br}キャラの能力をプレイして、みよっ",
-  "en": "",
+  "en": "Okay, now let's play the ability of a character on the stage!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.30",
   "jp": "まずはガイドが表示されるキャラに{br}カーソルを合わせて、能力を確認だね",
-  "en": "",
+  "en": "First, move the cursor to the character marked by the guide, and check its abilities.",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.31",
   "jp": "このキャラは{hl}アンコール{/hl}という能力を持っているよ{page}アンコールは、そのキャラが舞台から{br}控え室に置かれた時、{page}コストを支払うとレスト状態で{br}舞台に戻ることができる能力だよ{page}{i:ea40}は{hl}自動能力{/hl}を表していて、{br}特定の条件が起こった時に{br}自動的に発動する能力ということだよ",
-  "en": "",
+  "en": "This character has an ability called {hl}Encore{/hl}!{page}With Encore, when the character is put into the waiting room from the stage,{page}you can pay a cost to return it to the stage in the Rest state.{page}{i:ea40} stands for an {hl}automatic ability{/hl}, an ability that activates automatically when certain conditions occur.",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.32",
   "jp": "第３講座アタック編でやってみた{br}アンコールと同じ能力なんだけど{page}支払うコストが{br}キャラの能力によって違うんだよ",
-  "en": "",
+  "en": "It's the same ability as the Encore we tried in Lesson 3, Attacking,{page}but the cost you pay is different, depending on the character's ability.",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.33",
   "jp": "それから、もうひとつ{page}{i:ea42}は{hl}起動能力{/hl}を表していて、{br}条件やコストを満たすことで{br}能力を発揮するよ",
-  "en": "",
+  "en": "And there's one more thing!{page}{i:ea42} stands for an {hl}activated ability{/hl}, which takes effect when you meet its conditions and pay its cost.",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.34",
   "jp": "そう、{br}このキャラは自動能力のアンコールと{br}起動能力を持ってるんだねっ{page}このキャラみたいに、{br}複数の能力を持ったキャラは{br}他にもたくさんあるよ",
-  "en": "",
+  "en": "That's right! This character has the automatic ability Encore, and an activated ability, too!{page}There are lots of other characters with more than one ability, just like this one!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.35",
   "jp": "まずは、起動能力からプレイして、みよっ{page}{i:ea66}Ｒボタン{/hl}で{hl}起動能力を選ぶ{/hl}を選んで{br}{i:ea66}○ボタン{/hl}で決定{page}そのあと、能力をプレイするためのコストとして{br}レストさせるキャラを舞台から選んで{br}{i:ea66}○ボタン{/hl}でチェックをつけて、{i:ea66}□ボタン{/hl}を押してね",
-  "en": "",
+  "en": "Let's try it!{page}Use {i:ea66}R{/hl} to pick {hl}Choose Activated Ability{/hl}.{br}Press {i:ea66}○{/hl}.{page}For the cost,{br}pick a character on stage to rest.{br}Mark it with {i:ea66}○{/hl}, then press {i:ea66}□{/hl}!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.36",
   "jp": "起動能力でキャラがパワーアップしたよっ！{page}ゲームの状況を見ながら、{br}必要な時は今回みたいに起動能力をプレイしてねっ",
-  "en": "",
+  "en": "The activated ability powered up your character!{page}Keep an eye on how the game is going, and when you need them, play activated abilities just like this!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.37",
   "jp": "今度はこのキャラの自動能力、{br}アンコールをプレイしたいんだけど{page}ちょっと準備がいるから、{br}メインフェイズを終了して{br}一気にエンドフェイズまで飛ばしちゃうね",
-  "en": "",
+  "en": "Next, I'd like to play this character's automatic ability, Encore,{page}but we need to set things up a bit first, so I'll end the Main Phase and skip us all the way ahead to the End Phase!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.38",
   "jp": "イベントの効果や起動能力の効果など、{br}このターン中に発揮された効果は基本的に{br}エンドフェイズで終わりになるよ{page}期間が特別に決められていない限り{br}次のターンに持ち越すことはできないから{br}注意してねっ",
-  "en": "",
+  "en": "Effects that you used during this turn, like the effects of events and activated abilities, basically end in the End Phase.{page}Unless they say how long they last, you can't carry them over to the next turn, so be careful!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.39",
   "jp": "あ、でもっ{page}永続能力だけは条件を満たしていれば{br}ずっと効果がつづくよっ",
-  "en": "",
+  "en": "Oh, but!{page}Continuous abilities are the exception. As long as their conditions are met, their effects keep on going!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.40",
   "jp": "手札が無いからカウンターステップでは{br}何もできないね",
-  "en": "",
+  "en": "You have no cards in your hand, so there's nothing you can do in the Counter Step.",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.41",
   "jp": "{i:ea66}□ボタン{/hl}でカウンターステップを{br}終了してね",
-  "en": "",
+  "en": "Finish the Counter Step with the {i:ea66}□ button{/hl}!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.42",
   "jp": "普通のアンコールはストック置場から{br}コストとしてカードを３枚置くんだったよね{page}ということは…",
-  "en": "",
+  "en": "For a normal Encore, you pay 3 cards from your stock as the cost, remember?{page}And that means...",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.43",
   "jp": "今、ストック置場のカードは２枚しかないから、{br}アンコールできない……っ？",
-  "en": "",
+  "en": "You only have 2 cards in your stock now, so you can't Encore......?",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.44",
   "jp": "でも大丈夫っ{page}このキャラの自動能力のアンコールは、{br}ストックを２枚控え室に置くだけで{br}プレイできるよっ！",
-  "en": "",
+  "en": "But don't worry!{page}To play this character's automatic ability Encore, you only have to put 2 cards from your stock into the waiting room!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.45",
   "jp": "これで第４講座{br}イベントとキャラの能力編は終了だよ{page}イベントやキャラの能力は{br}とっても強力で心強いんだけど、{br}能力のプレイにコストが必要だったり、{page}能力を持ったキャラは{br}能力を持ってないキャラに比べて{page}パワーが低かったり、{br}プレイするコストが高かったりするの",
-  "en": "",
+  "en": "And that's the end of Lesson 4, Events and Character Abilities!{page}Events and character abilities are really strong and really reassuring to have, but some abilities have a cost to play,{page}and compared to characters without abilities, characters with abilities{page}might have lower power, or a higher cost to play.",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.46",
   "jp": "だから、色々なカードを{br}バランスよく使いこなすことが{br}勝利への近道といえるわけだねっ",
-  "en": "",
+  "en": "So making good, balanced use of all kinds of cards is your shortcut to victory!",
   "box": "tutorial4message"
  },
  {
   "id": "b:951f0fe3.2.47",
   "jp": "イベントやキャラの能力は、{br}今回説明した以外にもたくさんあるから{page}色々試してみてねっ",
-  "en": "",
+  "en": "There are lots more events and character abilities besides the ones I explained,{page}so try out all sorts of them!",
   "box": "tutorial4message"
  },
  {
   "id": "b:4810ee91.2.12",
   "jp": "チュートリアル第５講座 {br}スタートとファイトの流れ編 {br}はじめるよーっ！",
-  "en": "",
+  "en": "Let's start Tutorial Lesson 5:{br}Setup and Fight Flow!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.13",
   "jp": "私が説明するチュートリアルも{br}いよいよ、これで最後{page}ちょっとさびしいけど、 {br}元気ださなきゃ、だね",
-  "en": "",
+  "en": "This is finally the last tutorial that I'll be explaining.{page}I'm a little sad, but I've got to cheer up!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.14",
   "jp": "それじゃ{br}まずは{hl}ファイトの準備{/hl}からっ！",
-  "en": "",
+  "en": "Okay, let's begin with {hl}setting up the fight{/hl}!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.15",
   "jp": "自分の{hl}デッキ{/hl}が山札に{br}シャッフルされてからセットされるよ{page}デッキに入れられるカードの枚数はちょうど{hl}５０枚{/hl}",
-  "en": "",
+  "en": "Your {hl}deck{/hl} is shuffled and set in the deck zone.{page}The number of cards in your deck has to be exactly {hl}50{/hl}.",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.16",
   "jp": "これより多くても少なくても{br}ダメだからね",
-  "en": "",
+  "en": "No more and no less, okay?",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.17",
   "jp": "同じ名前のカードは{hl}４枚{/hl}まで、{br}クライマックスは合計で{hl}８枚{/hl}まで{br}入れることができるよ",
-  "en": "",
+  "en": "You can put in up to {hl}4{/hl} cards with the same name, and up to {hl}8{/hl} climaxes in all.",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.18",
   "jp": "それじゃ、{hl}先攻{/hl}・{hl}後攻{/hl}を決めちゃおーっ！",
-  "en": "",
+  "en": "Now, let's decide who goes {hl}first{/hl} and who goes {hl}second{/hl}!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.19",
   "jp": "こちらが先攻だね",
-  "en": "",
+  "en": "You go first!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.20",
   "jp": "先攻・後攻が決まったら、{br}それぞれ{hl}５枚{/hl}のカードが山札から{br}手札に引かれるよ",
-  "en": "",
+  "en": "Once that's decided, each player draws {hl}5{/hl} cards from their deck into their hand.",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.21",
   "jp": "ここで、先攻、後攻の順番で{br}手札の入れ替えが{hl}１度だけ{/hl}できるよ{page}まず手札からいらないカードを{br}{hl}５枚まで{/hl}選ぶと{page}選んだカードは控え室に置かれて、{br}代わりに{hl}同じ枚数だけ{/hl}山札からカードが引かれるの{page}いらないカードが無い場合は{br}カードを選ばずに{i:ea66}□ボタン{/hl}を押すと{br}スキップすることができるんだけど",
-  "en": "",
+  "en": "Now, starting with the player going first, each player can exchange cards in their hand, {hl}just once{/hl}.{page}Choose {hl}up to 5{/hl} cards in your hand that you don't need,{page}and they're put into the waiting room, and you draw {hl}the same number{/hl} of cards from your deck instead.{page}If there are no cards you want to get rid of, you can press the {i:ea66}□ button{/hl} without choosing any to skip this.",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.22",
   "jp": "ここではレベル０以外のカードを{br}全部選んで、みよっ{page}{i:ea66}方向キー{/hl}でカーソルを動かして{br}{i:ea66}○ボタン{/hl}でカードにチェックがつくよ{page}チェックされたカードが{br}控え室に置かれるからね",
-  "en": "",
+  "en": "For now, let's choose all the cards that aren't level 0!{page}Move the cursor with the {i:ea66}directional buttons{/hl}, and check cards with the {i:ea66}○ button{/hl}.{page}The checked cards will be put into the waiting room.",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.23",
   "jp": "いらないカードに全部チェックをつけたら{br}{i:ea66}□ボタン{/hl}を押してね",
-  "en": "",
+  "en": "When you've checked all the cards you don't need, press the {i:ea66}□ button{/hl}!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.24",
   "jp": "これが最初の手札だよ{page}次は後攻の相手が同じように、{br}手札の入れ替えをして…",
-  "en": "",
+  "en": "This is your starting hand!{page}Next, your opponent, who goes second, exchanges cards the same way...",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.25",
   "jp": "これでゲームの準備ができたよ",
-  "en": "",
+  "en": "And now the game is all set up!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.26",
   "jp": "いよいよゲームスタートっ！",
-  "en": "",
+  "en": "Game start, at last!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.27",
   "jp": "ヴァイスシュヴァルツは{br}自分が行動する順番と相手が行動する順番が{br}交互にまわってくるんだけど{page}この順番のことを{hl}ターン{/hl}っていうの",
-  "en": "",
+  "en": "In Weiss Schwarz, you and your opponent take it in turns to act.{page}Each player's time to act is called a {hl}turn{/hl}!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.28",
   "jp": "今は先攻のこちらのターンだよ",
-  "en": "",
+  "en": "You went first, so it's your turn now!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.29",
   "jp": "{hl}スタンドフェイズ{/hl}は{br}レスト状態になっているキャラを{br}スタンド状態に起こすフェイズだよ",
-  "en": "",
+  "en": "The {hl}Stand Phase{/hl} is the phase where you stand your characters in the Rest state back up, into the Stand state.",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.30",
   "jp": "{hl}ドローフェイズ{/hl}では{br}山札からカードが１枚引かれて{br}手札に加わるよ",
-  "en": "",
+  "en": "In the {hl}Draw Phase{/hl}, you draw 1 card from your deck and add it to your hand!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.31",
   "jp": "{hl}クロックフェイズ{/hl}では手札を{hl}１枚{/hl}選んで、{br}クロック置場にカードを置くことができるよ{page}そうすると…",
-  "en": "",
+  "en": "In the {hl}Clock Phase{/hl}, you can choose {hl}1{/hl} card in your hand and place it in your clock!{page}And when you do...",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.32",
   "jp": "なんと、山札からカードが{hl}２枚{/hl}引かれて{br}手札に加わるよっ{page}もちろん、クロック置場のカードを{br}増やしたくない場合は{i:ea66}□ボタン{/hl}で{br}スキップすることもできるからね",
-  "en": "",
+  "en": "Guess what? You draw {hl}2{/hl} cards from your deck and add them to your hand!{page}Of course, if you don't want more cards in your clock, you can skip this with the {i:ea66}□ button{/hl}.",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.33",
   "jp": "ここでは、{br}カードを１枚選んで、みよっ{page}クロック置場に置くカードに{br}{i:ea66}○ボタン{/hl}でチェックをつけて、{br}{i:ea66}□ボタン{/hl}を押してね",
-  "en": "",
+  "en": "For now, let's choose 1 card!{page}Check the card to place in your clock with the {i:ea66}○ button{/hl}, and press the {i:ea66}□ button{/hl}!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.34",
   "jp": "クロック置場にカードを置くということは {br}その分レベルアップに近づくということだけど…",
-  "en": "",
+  "en": "Placing a card in your clock means you're that much closer to leveling up, but...",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.35",
   "jp": "カードを２枚引くことができるから{br}可能性が広がるよねっ",
-  "en": "",
+  "en": "you get to draw 2 cards, so you have more possibilities!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.36",
   "jp": "もう、すっかりおなじみの{br}{hl}メインフェイズ{/hl}だよ{page}メインフェイズでは{page}{hl}キャラをプレイ{/hl}、{hl}イベントをプレイ{/hl}、{br}{hl}キャラの起動能力をプレイ{/hl}、{hl}キャラを移動する{/hl}",
-  "en": "",
+  "en": "This is the {hl}Main Phase{/hl}. You know it well by now!{page}In the Main Phase, you can{page}{hl}play characters{/hl}, {hl}play events{/hl}, {hl}play characters' activated abilities{/hl} and {hl}move characters{/hl}.",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.37",
   "jp": "この４つの行動を、コストと条件を満たせるなら、{br}{hl}好きな回数{/hl}、{hl}好きな順番{/hl}ですることができるよっ{page}やりたいことが終わったら、{br}{i:ea66}□ボタン{/hl}でメインフェイズを終了してね",
-  "en": "",
+  "en": "You can do these 4 things {hl}as many times{/hl} as you like, in {hl}any order{/hl} you like, as long as you can meet the costs and conditions!{page}When you've done everything you want to, finish the Main Phase with the {i:ea66}□ button{/hl}!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.38",
   "jp": "{hl}クライマックスフェイズ{/hl}では{br}手札のクライマックスを１枚だけ{br}プレイすることができるよ{page}クライマックスをプレイしない場合は{br}{i:ea66}□ボタン{/hl}でクライマックスフェイズを終了してね",
-  "en": "",
+  "en": "In the {hl}Climax Phase{/hl}, you can play just 1 climax from your hand!{page}If you're not playing a climax, finish the Climax Phase with the {i:ea66}□ button{/hl}!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.39",
   "jp": "そして、{hl}アタックフェイズ{/hl}だよ{page}舞台の前列に置かれてる{br}スタンド状態のキャラでアタックして{br}相手にダメージを与えることができるんだったよね",
-  "en": "",
+  "en": "And then, it's the {hl}Attack Phase{/hl}!{page}You can attack with characters in your center stage that are in the Stand state, and deal damage to your opponent, remember?",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.40",
   "jp": "ただし、先攻の１ターン目だけは {br}{hl}１回{/hl}しかアタックすることができないから{br}気をつけてねっ{page}もし、アタックしない場合は{br}{i:ea66}□ボタン{/hl}でアタックフェイズを終了してね",
-  "en": "",
+  "en": "But on the first turn of the player going first, you can only attack {hl}once{/hl}, so watch out for that!{page}If you're not attacking, finish the Attack Phase with the {i:ea66}□ button{/hl}!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.41",
   "jp": "最後に{hl}エンドフェイズ{/hl}だよ{page}もし、ここで手札が{hl}７枚を超えている場合{/hl}は{br}控え室に置くカードを選んで{br}手札を{hl}７枚{/hl}にするよ{page}あと、クライマックス置場に{br}クライマックスが置かれている場合は{br}ここで控え室に置かれて{page}同時にこのターン中に発揮された効果は、{br}永続能力以外は、基本的にここで終了するからね",
-  "en": "",
+  "en": "Last of all is the {hl}End Phase{/hl}!{page}If you have {hl}more than 7 cards{/hl} in your hand here, you choose cards to put into the waiting room until you have {hl}7{/hl}.{page}Also, if there's a climax in your climax area, it's put into the waiting room now,{page}and at the same time, the effects used during this turn basically end here, except for continuous abilities.",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.42",
   "jp": "エンドフェイズが終了すると{br}次は相手のターン{page}相手のターンもスタンドフェイズからはじまって、{br}エンドフェイズまで、まったく同じ流れで進むよ",
-  "en": "",
+  "en": "When the End Phase is over, it's your opponent's turn.{page}Your opponent's turn goes exactly the same way, from the Stand Phase to the End Phase!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.43",
   "jp": "こうして交互にターンの進行をくり返して{br}ゲームの勝敗が決まるんだねっ",
-  "en": "",
+  "en": "You keep taking turns like this until the game is won or lost!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.44",
   "jp": "これで、チュートリアル第５講座は終わりだよ{page}第１講座から第５講座まで勉強してきたけど",
-  "en": "",
+  "en": "And that's the end of Tutorial Lesson 5!{page}You've studied all the way from Lesson 1 to Lesson 5,",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.45",
   "jp": "これで基本はバッチリっ{br}あとは実践あるのみ、だよっ！",
-  "en": "",
+  "en": "so you've got the basics down pat! All that's left is to go out and practice!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.46",
   "jp": "もし、さらに細かいルールや{br}ゲームのヒントを知りたかったら、{page}チュートリアル{br}{hl}その他のルール編{/hl}をやってみてね{page}もちろん、まだよくわからなかったり、{br}忘れちゃったりした時は",
-  "en": "",
+  "en": "If you'd like to know more detailed rules, or get hints for the game,{page}try the tutorial's {hl}Other Rules{/hl} lesson!{page}And of course, if something still isn't clear, or you forget something,",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.47",
   "jp": "このチュートリアルは何度でも復習できるから{br}いつでも見に来てねっ",
-  "en": "",
+  "en": "you can review this tutorial as many times as you like, so come and see it whenever you want!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.48",
   "jp": "じゃあねっ、ばいばーいっ！",
-  "en": "",
+  "en": "See you! Bye-byeee!",
   "box": "tutorial5message"
  },
  {
   "id": "b:1b517b93.2.12",
   "jp": "ここでは、ゲームの領域と{br}ターンの流れについて説明します",
-  "en": "",
+  "en": "This lesson explains the zones of the game and the flow of a turn.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.13",
   "jp": "ゲームの領域",
-  "en": "",
+  "en": "Zones of the Game",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.14",
   "jp": "１．山札{br}自分のデッキが裏向きで置かれる領域です",
-  "en": "",
+  "en": "1. Deck{br}The zone where your deck is placed face down.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.15",
   "jp": "２．舞台{br}プレイした自分のキャラを置く領域です{br}前３つを前列、後ろ２つを後列と呼びます",
-  "en": "",
+  "en": "2. Stage{br}The zone for the characters you play. The 3 slots in front are the center stage, and the 2 behind them are the back stage.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.16",
   "jp": "３．クロック置場{br}自分のクロックを表すカードが{br}置かれる領域です{page}クロック置場のカードは相手のアタックによって{br}ダメージを受ける度に増えていきます",
-  "en": "",
+  "en": "3. Clock{br}The zone where the cards that make up your clock are placed.{page}The number of cards in your clock grows each time you take damage from your opponent's attacks.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.17",
   "jp": "４．レベル置場{br}クロック置場のカードが７枚になると{br}その中からカードを１枚選びます{page}選んだカードはレベル置場に置かれ、{br}レベル置場のカードが４枚になるとレベル４となり{br}ゲームに敗北します",
-  "en": "",
+  "en": "4. Level Zone{br}When there are 7 cards in your clock, you choose 1 of them.{page}The card you choose is placed in your level zone. When there are 4 cards in your level zone, you are at level 4, and you lose the game.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.18",
   "jp": "５．ストック置場{br}自分のストックを表すカードが{br}裏向きで置かれる領域です{page}ここに置かれたカードは{br}上から１枚ずつコストとして使用されます",
-  "en": "",
+  "en": "5. Stock{br}The zone where the cards that make up your stock are placed face down.{page}The cards placed here are used to pay costs, one at a time from the top.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.19",
   "jp": "６．控え室{br}出番が終わったカードが置かれる領域です",
-  "en": "",
+  "en": "6. Waiting Room{br}The zone where cards that have done their job are placed.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.20",
   "jp": "７．クライマックス置場{br}プレイしたクライマックスが置かれる領域です",
-  "en": "",
+  "en": "7. Climax Area{br}The zone where the climax you play is placed.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.21",
   "jp": "８．手札{br}自分がプレイすることができるカードの領域です{br}ゲームの最初は手札５枚でスタートします",
-  "en": "",
+  "en": "8. Hand{br}The zone for the cards you can play. You start the game with 5 cards in your hand.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.22",
   "jp": "９．思い出置場{br}ゲーム中、特に指示があった場合に{br}カードが置かれる領域です{page}この領域にカードが置かれることを{br}思い出にすると言います",
-  "en": "",
+  "en": "9. Memory{br}The zone where cards are placed during the game when you are specifically told to do so.{page}Placing a card in this zone is called putting it into your memory.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.23",
   "jp": "ターンの流れ",
-  "en": "",
+  "en": "Flow of a Turn",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.24",
   "jp": "Ｉ．スタンドフェイズ{br}前のターンでレスト状態になっているキャラを{br}スタンド状態に戻します",
-  "en": "",
+  "en": "I. Stand Phase{br}Your characters that were in the Rest state from the previous turn return to the Stand state.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.25",
   "jp": "ＩＩ．ドローフェイズ{br}山札からカードを１枚手札に加えます",
-  "en": "",
+  "en": "II. Draw Phase{br}You add 1 card from your deck to your hand.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.26",
   "jp": "ＩＩＩ．クロックフェイズ{br}手札からカードを１枚選びクロック置場に置くことで{br}山札からカードを２枚手札に加えることができます",
-  "en": "",
+  "en": "III. Clock Phase{br}By choosing 1 card in your hand and placing it in your clock, you can add 2 cards from your deck to your hand.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.27",
   "jp": "ＩＶ．メインフェイズ{br}キャラをプレイ、イベントをプレイ、{br}キャラの起動能力をプレイ、キャラを動かす{page}この４つの行動をコストと条件を満たす限り{br}好きな回数、好きな順番で行うことができます",
-  "en": "",
+  "en": "IV. Main Phase{br}Play characters, play events, play characters' activated abilities, and move characters.{page}You can do these 4 things as many times as you like, in any order you like, as long as you meet the costs and conditions.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.28",
   "jp": "Ｖ．クライマックスフェイズ{br}手札のクライマックスを１枚だけ{br}プレイすることができます",
-  "en": "",
+  "en": "V. Climax Phase{br}You can play just 1 climax from your hand.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.29",
   "jp": "ＶＩ．アタックフェイズ{br}舞台の前列に置かれているスタンド状態のキャラで{br}アタックして相手にダメージを与えることができます{page}前列のスタンド状態のキャラの数だけアタックでき、{br}アタックする度に１～５のステップを繰り返して、{br}最後に６のアンコールステップを１回行います",
-  "en": "",
+  "en": "VI. Attack Phase{br}You can attack with characters in your center stage that are in the Stand state, and deal damage to your opponent.{page}You can attack once for each character in your center stage in the Stand state. Repeat steps 1 to 5 for each attack, and at the end carry out step 6, the Encore Step, once.",
   "box": "tutorial601message"
  },
  {
   "id": "b:1b517b93.2.30",
   "jp": "ＶＩＩ．エンドフェイズ{br}ここで手札が７枚を超えている場合は{br}控え室に送るカードを選択して手札を７枚にします{page}このターンでクライマックスを{br}プレイした場合は、ここで控え室に送られ、{page}同時に、このターン中に発揮された効果は{br}永続能力を除いて、基本的にここで終了します{br}エンドフェイズが終了すると次は相手のターンです",
-  "en": "",
+  "en": "VII. End Phase{br}If you have more than 7 cards in your hand here, choose cards to put into the waiting room until you have 7.{page}If you played a climax this turn, it is put into the waiting room now,{page}and at the same time, the effects used during this turn basically end here, except for continuous abilities. When the End Phase is over, it is your opponent's turn.",
   "box": "tutorial601message"
  },
  {
   "id": "b:788045b2.2.12",
   "jp": "マーカー置場はゲーム中に発生する特定の効果で{br}カードが置かれる領域です{page}舞台の５つの枠と１対１で対応した{br}５つのマーカー置場があり、{page}カードが置かれる場合は、その枠に置かれた{br}キャラの下に裏向きで置かれます{page}ゲーム中に内容を確認したり、{br}順番を変えることはできません{page}この領域にさらにカードが置かれる場合は、{br}上に重ねて置かれ、{page}カードを取り除く場合は{br}最後に置かれたカードから順番に取り除かれます",
-  "en": "",
+  "en": "The marker areas are zones where cards are placed by certain effects that occur during the game.{page}There are 5 marker areas, one for each of the 5 slots on the stage.{page}When a card is placed in a marker area, it goes face down under the character in that slot.{page}During the game, you cannot look at these cards or change their order.{page}If more cards are placed in the area, they are stacked on top,{page}and when cards are removed, they are removed in order, starting with the last one placed.",
   "box": "tutorial602message"
  },
  {
   "id": "b:788045b2.2.13",
   "jp": "枠に置かれているキャラが他の枠に移動する場合、{br}マーカー置場のカードも{br}キャラの移動先の枠に移動します",
-  "en": "",
+  "en": "If the character in a slot moves to another slot, the cards in its marker area move with it to the new slot.",
   "box": "tutorial602message"
  },
  {
   "id": "b:788045b2.2.14",
   "jp": "ただし、キャラが控え室など、{br}舞台以外の領域に移動した場合は、{br}マーカー置場のカードは全て控え室に送られます",
-  "en": "",
+  "en": "However, if the character moves to a zone other than the stage, such as the waiting room, all the cards in its marker area are put into the waiting room.",
   "box": "tutorial602message"
  },
  {
   "id": "b:a58fa4c0.2.12",
   "jp": "ゲームを進めていくと、{br}カードが引かれる時やダメージを受けた時に{br}山札が無くなることがあります{page}その場合はリフレッシュが発生し、{br}山札が無くなった時点で{br}ゲームの処理は一時中断されます",
-  "en": "",
+  "en": "As the game goes on, your deck may run out when you draw cards or take damage.{page}When that happens, a Refresh occurs, and whatever the game was processing is paused at the moment the deck ran out.",
   "box": "tutorial603message"
  },
  {
   "id": "b:a58fa4c0.2.13",
   "jp": "控え室のカードがシャッフルされ、{br}新たな山札として置かれます{br}その後、中断していたゲームの処理を行います{page}処理の完了後、リフレッシュのペナルティとして{br}山札の上から１枚がクロック置場に置かれます{page}ただし、これはダメージではないので、{br}このカードがクライマックスだったとしても{br}ダメージキャンセルは起こりません{page}もし、山札と控え室にカードが{br}１枚も無い状態になった場合は{br}ゲームに敗北します",
-  "en": "",
+  "en": "The cards in your waiting room are shuffled and placed as your new deck. After that, the game picks up where it was paused.{page}Once that is done, the top card of your deck is placed in your clock as the Refresh penalty.{page}However, this is not damage, so even if the card is a climax, there is no Damage Cancel.{page}If there are no cards left in either your deck or your waiting room, you lose the game.",
   "box": "tutorial603message"
  },
  {
   "id": "b:bf2239f0.2.12",
   "jp": "能力は、永続能力、起動能力、自動能力の{br}３種類に分けられます",
-  "en": "",
+  "en": "Abilities are divided into 3 types: continuous abilities, activated abilities and automatic abilities.",
   "box": "tutorial604message"
  },
  {
   "id": "b:bf2239f0.2.13",
   "jp": "ここでは３つの能力のうちのひとつ{br}永続能力について説明します{page}永続能力は条件を満たす限り、{br}ずっと効果を発揮し続ける能力を意味しています{page}代表的な能力のキーワードとして、{br}応援、アラーム、記憶、経験があります",
-  "en": "",
+  "en": "This lesson explains one of the 3 types, continuous abilities.{page}A continuous ability is one that keeps having its effect the whole time, as long as its conditions are met.{page}Typical ability keywords are Assist, Alarm, Memory and Experience.",
   "box": "tutorial604message"
  },
  {
   "id": "b:bf2239f0.2.14",
   "jp": "１．応援{br}そのキャラを舞台の後列に置くことで{br}前にいるキャラに指定された効果を発揮する能力です{page}応援の能力は置かれた枠の前、{br}前列のふたつの枠に効果を発揮します{page}前列の中央の枠に置かれたキャラは{br}後列の左右に置かれたキャラの両方から{br}応援の効果を受けることができます",
-  "en": "",
+  "en": "1. Assist{br}An ability that has the given effect on the characters in front when you place this character in the back stage.{page}Assist affects the 2 slots of the center stage in front of the slot the character is in.{page}A character in the middle slot of the center stage can get the Assist effects of the characters on both the left and right of the back stage.",
   "box": "tutorial604message"
  },
  {
   "id": "b:bf2239f0.2.15",
   "jp": "２．アラーム{br}そのキャラがクロック置場の{br}１番上に置かれていることを条件のひとつとして{page}指定された効果を発揮する能力です{page}他に条件が指定されている場合は{br}その条件を併せて満たすことで、{br}指定された効果を発揮します",
-  "en": "",
+  "en": "2. Alarm{br}An ability with the condition that this character is the top card of your clock.{page}When it is, the ability has the given effect.{page}If other conditions are given, they must be met as well for the ability to have the given effect.",
   "box": "tutorial604message"
  },
  {
   "id": "b:bf2239f0.2.16",
   "jp": "３．記憶{br}思い出置場に置かれているカードの内容や枚数を{br}条件として指定された効果を発揮する能力です{page}そのカード自身が思い出置場に存在することにより、{br}能力を発揮する場合もあります",
-  "en": "",
+  "en": "3. Memory{br}An ability that has the given effect depending on which cards, or how many, are in your memory.{page}Some of these abilities take effect because the card itself is in your memory.",
   "box": "tutorial604message"
  },
  {
   "id": "b:bf2239f0.2.17",
   "jp": "４．経験{br}レベル置場に置かれているカードの内容を{br}条件として指定された効果を発揮する能力です",
-  "en": "",
+  "en": "4. Experience{br}An ability that has the given effect depending on which cards are in your level zone.",
   "box": "tutorial604message"
  },
  {
   "id": "b:622dd882.2.12",
   "jp": "ここでは、永続能力、起動能力、自動能力の{br}３種類の能力のうちのひとつ",
-  "en": "",
+  "en": "Of the 3 types of abilities, continuous, activated and automatic,",
   "box": "tutorial605message"
  },
  {
   "id": "b:622dd882.2.13",
   "jp": "起動能力について説明します{page}起動能力は条件やコストを満たすことで{br}プレイヤーが自らプレイできる能力を意味します{page}代表的な能力のキーワードとして、{br}集中、助太刀があります",
-  "en": "",
+  "en": "this lesson explains activated abilities.{page}An activated ability is one that players can play themselves by meeting its conditions and paying its cost.{page}Typical ability keywords are Brainstorm and Backup.",
   "box": "tutorial605message"
  },
  {
   "id": "b:622dd882.2.14",
   "jp": "１．集中{br}プレイヤーがこの能力をプレイすることで山札から{br}指定された枚数のカードが控え室に置かれます{page}この時、控え室に置かれたカードの内容により、{br}指定された効果を発揮します",
-  "en": "",
+  "en": "1. Brainstorm{br}When a player plays this ability, the given number of cards is put into the waiting room from the deck.{page}The ability then has the given effect, depending on which cards were put into the waiting room.",
   "box": "tutorial605message"
  },
  {
   "id": "b:622dd882.2.15",
   "jp": "２．助太刀{br}相手のターンのカウンターステップでそのキャラが{br}手札にある時のみ、プレイできる能力です{page}この能力をプレイすることで{br}フロントアタックされているキャラに{br}指定された効果を発揮することができます",
-  "en": "",
+  "en": "2. Backup{br}An ability you can only play in the Counter Step of your opponent's turn, while this character is in your hand.{page}Playing this ability has the given effect on your character that is being attacked with a Front Attack.",
   "box": "tutorial605message"
  },
  {
   "id": "b:01fce6a3.2.13",
   "jp": "自動能力について説明します{page}自動能力は特定の条件が発生した時に、{br}自動的に発揮される能力を意味しています{page}代表的な能力のキーワードとして、{br}アンコール、絆、チェンジ、記憶、経験があります",
-  "en": "",
+  "en": "This lesson explains automatic abilities.{page}An automatic ability is one that takes effect automatically when certain conditions occur.{page}Typical ability keywords are Encore, Bond, Change, Memory and Experience.",
   "box": "tutorial606message"
  },
  {
   "id": "b:01fce6a3.2.14",
   "jp": "１．アンコール{br}この能力を持つキャラが舞台から控え室に送られた時、{br}自動的に発揮される能力です{page}指定されたコストを支払うことで、{br}そのキャラを元に置かれていた舞台の枠に{br}レスト状態で戻すことができます",
-  "en": "",
+  "en": "1. Encore{br}An ability that takes effect automatically when a character with this ability is put into the waiting room from the stage.{page}By paying the given cost, you can return the character in the Rest state to the slot on the stage it was in.",
   "box": "tutorial606message"
  },
  {
   "id": "b:01fce6a3.2.15",
   "jp": "２．絆{br}この能力を持つキャラを手札からプレイして、{br}舞台に置いた時、自動的に発揮される能力です{page}指定されたコストを支払うことで、{br}特定のカードを控え室から手札に戻すことができます",
-  "en": "",
+  "en": "2. Bond{br}An ability that takes effect automatically when a character with it is played from your hand and placed on the stage.{page}By paying the given cost, you can return a certain card from your waiting room to your hand.",
   "box": "tutorial606message"
  },
  {
   "id": "b:01fce6a3.2.16",
   "jp": "３．チェンジ{br}指定された条件が発生した場合に{br}自動的に発揮される能力です{page}コストとしてそのキャラ自身を指定された領域に{br}送ることで、元いた領域に特定のキャラを{br}置くことができます{page}ただし、別のコストが必要な場合もあります",
-  "en": "",
+  "en": "3. Change{br}An ability that takes effect automatically when the given conditions occur.{page}By sending the character itself to the given zone as the cost, you can place a certain character in the zone it was in.{page}However, there may be other costs as well.",
   "box": "tutorial606message"
  },
  {
   "id": "b:01fce6a3.2.17",
   "jp": "４．記憶{br}思い出置場に置かれているカードの内容や枚数を{br}条件として指定された効果を発揮する能力です{page}永続能力での記憶とは異なり、{br}指定された条件が発生した時のみ、{br}能力を発揮することができます",
-  "en": "",
+  "en": "4. Memory{br}An ability that has the given effect depending on which cards, or how many, are in your memory.{page}Unlike Memory as a continuous ability, it can only take effect when the given conditions occur.",
   "box": "tutorial606message"
  },
  {
   "id": "b:01fce6a3.2.18",
   "jp": "５．経験{br}レベル置場に置かれているカードの内容を{br}条件として指定された効果を発揮する能力です{page}永続能力での経験とは異なり、{br}指定された条件が発生した時のみ、{br}能力を発揮することができます",
-  "en": "",
+  "en": "5. Experience{br}An ability that has the given effect depending on which cards are in your level zone.{page}Unlike Experience as a continuous ability, it can only take effect when the given conditions occur.",
   "box": "tutorial606message"
  },
  {
   "id": "b:dcf307d1.2.12",
   "jp": "ファイト中に何らかの能力や効果によって、{br}舞台に置かれたキャラのパワーが０以下になった場合、{br}そのキャラは控え室に送られます{page}舞台から控え室に送られたことになりますので、{br}この時、コストを支払うことにより{br}アンコールすることもできます",
-  "en": "",
+  "en": "If some ability or effect lowers the power of a character on the stage to 0 or less during a fight, that character is put into the waiting room.{page}This counts as being put into the waiting room from the stage, so you can also pay the cost to Encore the character at this time.",
   "box": "tutorial607message"
  },
  {
   "id": "b:34a7dcc3.2.12",
   "jp": "１．アイコンなし{br}何も発生しません",
-  "en": "",
+  "en": "1. No Icon{br}Nothing happens.",
   "box": "tutorial608message"
  },
  {
   "id": "b:34a7dcc3.2.13",
   "jp": "２．ソウルアイコン{br}このターン中、今アタックしているキャラのソウルを{br}ソウルアイコンの数だけプラスします{page}この効果は強制ですので、{br}ソウルは必ずプラスされます",
-  "en": "",
+  "en": "2. Soul Icon{br}The character that is attacking now gets +1 soul for each soul icon until the end of the turn.{page}This effect is mandatory, so the soul is always added.",
   "box": "tutorial608message"
  },
  {
   "id": "b:34a7dcc3.2.14",
   "jp": "３．リターンアイコン{br}相手の舞台のキャラを１枚選び、{br}相手の手札に戻すことができます{page}ただし、正面の相手のキャラを戻しても、{br}アタック宣言は終了しているので{br}ダイレクトアタックにはなりません",
-  "en": "",
+  "en": "3. Return Icon{br}You can choose 1 character on your opponent's stage and return it to your opponent's hand.{page}However, even if you return the opponent's character facing yours, the attack has already been declared, so it does not become a Direct Attack.",
   "box": "tutorial608message"
  },
  {
   "id": "b:34a7dcc3.2.15",
   "jp": "４．プールアイコン{br}山札の１番上のカード１枚を、{br}ストック置場に置くことができます",
-  "en": "",
+  "en": "4. Pool Icon{br}You can place the top card of your deck in your stock.",
   "box": "tutorial608message"
  },
  {
   "id": "b:34a7dcc3.2.16",
   "jp": "５．カムバックアイコン{br}自分の控え室にあるキャラを１枚選び、{br}手札に戻すことができます",
-  "en": "",
+  "en": "5. Comeback Icon{br}You can choose 1 character in your waiting room and return it to your hand.",
   "box": "tutorial608message"
  },
  {
   "id": "b:34a7dcc3.2.17",
   "jp": "６．ドローアイコン{br}山札からカードを１枚引くことができます",
-  "en": "",
+  "en": "6. Draw Icon{br}You can draw 1 card from your deck.",
   "box": "tutorial608message"
  },
  {
   "id": "b:34a7dcc3.2.18",
   "jp": "７．ショットアイコン{br}アタックしているキャラに、このターン中、{br}このキャラが次に与えるダメージがキャンセルされた時{page}相手に１ダメージを与えるという{br}自動能力を与えます{page}ただし、この自動能力が与えられた後、{br}何らかの理由により、このキャラが{br}ダメージステップより前に相手にダメージを与えた場合{page}自動能力の効果はそのダメージに反映されるため、{br}ダメージステップでのダメージがキャンセルされても{br}この自動能力は効果を発揮しません",
-  "en": "",
+  "en": "7. Shot Icon{br}This turn, the attacking character gains this automatic ability: If the next damage this character deals is canceled,{page}deal 1 damage to your opponent.{page}However, if this character deals damage to your opponent{br}after gaining this ability but before the Damage Step,{br}the ability applies to that damage.{page}It then has no effect even if the damage{br}dealt during the Damage Step{br}is canceled.",
   "box": "tutorial608message"
  },
  {
   "id": "b:34a7dcc3.2.19",
   "jp": "８．トレジャーアイコン{br}このカード自身が手札に戻されます{page}その後、山札の１番上のカード１枚を、{br}ストック置場に置くことができます",
-  "en": "",
+  "en": "8. Treasure Icon{br}This card itself returns to your hand.{page}After that, you can place the top card of your deck in your stock.",
   "box": "tutorial608message"
  },
  {
   "id": "b:e9a83db1.2.12",
   "jp": "特徴はキャラのみが持つ情報で、{br}ルール上では特に意味を持ちませんが{br}他の能力や効果によって参照されることがあります",
-  "en": "",
+  "en": "Traits are information that only characters have. They mean nothing in particular under the rules, but other abilities and effects may refer to them.",
   "box": "tutorial609message"
  },
  {
   "id": "b:e9a83db1.2.13",
   "jp": "テキスト中で特に情報種別の指定なく{br}≪≫でくくって指定されている場合は{br}その特徴を持つカードが参照されます",
-  "en": "",
+  "en": "When a card's text gives something in << >> without saying what kind of information it is, it refers to cards with that trait.",
   "box": "tutorial609message"
  },
  {
   "id": "b:e9a83db1.2.14",
   "jp": "特徴の数に制限はなく、{br}いずれかのカードの効果によって{br}キャラが３つ以上の特徴を持つこともあります",
-  "en": "",
+  "en": "There is no limit to the number of traits, and a character may even have 3 or more through the effect of some card.",
   "box": "tutorial609message"
  },
  {
   "id": "b:e9e925db.2.12",
   "jp": "デッキに入れられるカードの枚数はちょうど５０枚{br}これより多くても少なくてもいけません{page}同じカード名のカードは{br}ひとつのデッキに４枚まで{page}また、クライマックスはひとつのデッキに{br}８枚まで入れることができます{page}ただし、デッキに入れることができる枚数が{br}通常とは異なるカードもあります",
-  "en": "",
+  "en": "The number of cards in a deck must be exactly 50. No more and no less.{page}You can put up to 4 cards with the same card name in one deck,{page}and up to 8 climaxes in one deck.{page}However, for some cards, the number you can put in a deck is different from usual.",
   "box": "tutorial610message"
  },
  {
   "id": "b:e9e925db.2.14",
   "jp": "また、デッキには、{br}スタンダード構築、サイド限定構築、{br}ネオスタンダード構築、タイトル限定構築{page}以上、４つの構築条件があります{br}それぞれ、使用できるカードの種類が異なり、{br}参加できる大会形式も異なります",
-  "en": "",
+  "en": "There are also 4 deck construction formats:{br}Standard, Side-Limited, Neo-Standard and Title-Limited construction.{page}Each one allows different types of cards, and lets you enter different types of tournaments.",
   "box": "tutorial610message"
  },
  {
   "id": "b:e9e925db.2.15",
   "jp": "１．スタンダード構築{br}全てのカードを使用できる構築です",
-  "en": "",
+  "en": "1. Standard Construction{br}You can use all cards.",
   "box": "tutorial610message"
  },
  {
   "id": "b:e9e925db.2.16",
   "jp": "２．サイド限定構築{br}ヴァイスサイドかシュヴァルツサイドいずれかの{br}サイドのカードのみを使用できる構築です",
-  "en": "",
+  "en": "2. Side-Limited Construction{br}You can only use cards from one side, either the Weiss Side or the Schwarz Side.",
   "box": "tutorial610message"
  },
  {
   "id": "b:e9e925db.2.17",
   "jp": "ヴァイスサイドのカードのみを使用した場合は{br}ヴァイスサイド限定構築となり",
-  "en": "",
+  "en": "If you use only Weiss Side cards,{br}the format is Weiss Side-Limited construction,",
   "box": "tutorial610message"
  },
  {
   "id": "b:e9e925db.2.18",
   "jp": "シュヴァルツサイドのカードのみを使用した場合は{br}シュヴァルツサイド限定構築となります",
-  "en": "",
+  "en": "and if you use only Schwarz Side cards,{br}the format is Schwarz Side-Limited construction.",
   "box": "tutorial610message"
  },
  {
   "id": "b:e9e925db.2.19",
   "jp": "３．ネオスタンダード構築{br}タイトルをひとつ選び、選択したタイトルの{br}カードのみを使用できる構築です{page}ただし、次のカードは特例カードとして、{br}ネオスタンダード構築においては、{br}複数のタイトルのデッキに使用することができます",
-  "en": "",
+  "en": "3. Neo-Standard Construction{br}Choose 1 title. You can only use cards{br}from that title.{page}However, the following special exception cards{br}can be used in Neo-Standard decks{br}for several different titles.",
   "box": "tutorial610message"
  },
  {
   "id": "b:e9e925db.2.20",
   "jp": "・カードゲーム大好き！ しよ子",
-  "en": "",
+  "en": "- Shiyoko, I Love Card Games!",
   "box": "tutorial610message"
  },
  {
   "id": "b:e9e925db.2.21",
   "jp": "・応援しよ子",
-  "en": "",
+  "en": "- Shiyoko, Cheering You On",
   "box": "tutorial610message"
  },
  {
   "id": "b:e9e925db.2.22",
   "jp": "・バンダイナムコカード",
-  "en": "",
+  "en": "- Bandai Namco cards",
   "box": "tutorial610message"
  },
  {
   "id": "b:e9e925db.2.23",
   "jp": "４．タイトル限定構築{br}大会により指定されたタイトルの{br}カードのみを使用できる構築です{page}タイトル限定構築では、先ほど説明した{br}特例カードは使用することができないので{br}注意してください",
-  "en": "",
+  "en": "4. Title-Limited Construction{br}You can only use cards from the title specified by the tournament.{page}Please note that in Title-Limited construction, you cannot use the special exception cards explained earlier.",
   "box": "tutorial610message"
  },
  {
   "id": "b:34e6c4a9.2.12",
   "jp": "１．クライマックスは８枚入れる{br}クライマックスは手札からプレイして{br}強力な効果を発揮するだけではなく{page}トリガーアイコンに強力な物が多く、{br}ダメージを受けて山札から開かれた時には{br}ダメージキャンセルも期待できます{page}クライマックスは５０枚のデッキのうち{br}８枚まで入れることができるので、{br}必ず８枚デッキに入れるようにしましょう",
-  "en": "",
+  "en": "1. Put in 8 Climaxes{br}Climaxes do more than give you a powerful effect when you play them from your hand.{page}Many of them have powerful trigger icons, and when they are revealed from your deck as you take damage, you can hope for a Damage Cancel.{page}You can put up to 8 climaxes in your 50-card deck, so always make sure to put in all 8.",
   "box": "tutorial611message"
  },
  {
   "id": "b:34e6c4a9.2.13",
   "jp": "２．レベルごとの枚数バランスに注意する{br}５０枚のデッキのうち、各レベルのカードを{br}何枚ずつ入れるかがとても重要です",
-  "en": "",
+  "en": "2. Mind the Balance of Levels{br}How many cards of each level you put in your 50-card deck is very important.",
   "box": "tutorial611message"
  },
  {
   "id": "b:34e6c4a9.2.14",
   "jp": "レベル０のカード…１６～１９枚{br}レベル０のカードはプレイヤーのレベルが{br}０の時からプレイすることができます{page}レベル０のカードがデッキの中に少ないと{br}ゲームの序盤に何もできないことが{br}たびたび起こってしまうかもしれません",
-  "en": "",
+  "en": "Level 0 cards... 16 to 19{br}You can play level 0 cards from the time your own level is 0.{page}If there are too few level 0 cards in your deck, you may often find that you can't do anything early in the game.",
   "box": "tutorial611message"
  },
  {
   "id": "b:34e6c4a9.2.15",
   "jp": "レベル１のカード…１１～１３枚{br}ゲームの中盤でとても重要になる{br}レベルのカードです{page}お互いのプレイヤーのレベルが１の時の攻防は{br}ゲームの勝敗に大きく影響します",
-  "en": "",
+  "en": "Level 1 cards... 11 to 13{br}Cards of this level become very important in the middle of the game.{page}The battle while both players are at level 1 has a big influence on who wins the game.",
   "box": "tutorial611message"
  },
  {
   "id": "b:34e6c4a9.2.16",
   "jp": "レベル２、３のカード…１０～１２枚{br}強力な効果を持っているカードが多く{br}ゲームの終盤の戦局を左右します{page}ただし、これらのカードをたくさんデッキに入れても{br}ゲームの序盤はプレイできないので、{br}注意が必要なカードでもあります",
-  "en": "",
+  "en": "Level 2 and 3 cards... 10 to 12{br}Many of these cards have powerful effects, and they decide how things go late in the game.{page}However, even if you put lots of them in your deck, you can't play them early in the game, so be careful with these cards.",
   "box": "tutorial611message"
  },
  {
   "id": "b:34e6c4a9.2.17",
   "jp": "３．デッキに入れる色をしぼる{br}クライマックスやレベル１以上のカードは{br}色の制限を受けます{page}プレイするためには、クロック置場やレベル置場に{br}同じ色のカードが置かれている必要があります{page}ゲームに慣れるまではデッキに入れる色は{br}２色までにしておいた方が良いでしょう",
-  "en": "",
+  "en": "3. Narrow Down Your Deck's Colors{br}Climaxes and cards of level 1 or higher are restricted by color.{page}To play them, there must be a card of the same color in your clock or your level zone.{page}Until you get used to the game, it is best to keep your deck to 2 colors at most.",
   "box": "tutorial611message"
  },
  {
   "id": "b:34e6c4a9.2.18",
   "jp": "４．シナジー（相乗効果）を活用する{br}カードの能力にはキャラの特徴や{br}カードの名前を指定して効果を発揮したり{page}特定のクライマックスのプレイで強力な効果を{br}発揮するものがあります{page}これらの効果を上手にデッキに組み込めれば、{br}大きな戦力となってくれます",
-  "en": "",
+  "en": "4. Make Use of Synergy{br}Some card abilities specify a character's trait{br}or a card's name as a condition for their effects,{page}while others have powerful effects{br}when you play a particular climax.{page}Build these effects into your deck wisely,{br}and they'll give you a big advantage.",
   "box": "tutorial611message"
  },
  {
   "id": "b:5737fa88.2.12",
   "jp": "カードの行方を覚えて、意識しましょう{page}自分のカードはもちろんですが、{br}相手のカードの行方も覚えるように意識しましょう",
-  "en": "",
+  "en": "Remember where cards go, and keep them in mind.{page}That means your own cards, of course, but try to remember where your opponent's cards go, too.",
   "box": "tutorial612message"
  },
  {
   "id": "b:5737fa88.2.13",
   "jp": "特にクライマックスの行方は重要です{page}相手のストックや控え室に{br}クライマックスが多く置かれている時は、{br}山札に含まれるクライマックスが少なくなり{page}ダメージキャンセルが起きる確率が低くなるので、{br}大ダメージを狙って積極的に攻撃するチャンスです",
-  "en": "",
+  "en": "Where the climaxes go is especially important.{page}When there are many climaxes in your opponent's stock or waiting room, there are fewer climaxes left in their deck.{page}That lowers the chance of a Damage Cancel, so it is your chance to attack aggressively and aim for big damage.",
   "box": "tutorial612message"
  },
  {
   "id": "b:5737fa88.2.14",
   "jp": "自分の山札の残りのカードが少なくなり{br}山札のリフレッシュが目前なら{br}手札にあるクライマックスを積極的に使用しましょう{page}ストックにクライマックスが置かれていることが{br}分かっている場合はコストとして支払って{br}控え室へ送りましょう{page}控え室にクライマックスを置いておかないと、{br}自分の山札の中にクライマックスが少なくなり、{page}結果として、ダメージをキャンセルする確率が{br}下がってしまいます",
-  "en": "",
+  "en": "When there are few cards left in your deck and a deck Refresh is just around the corner, use the climaxes in your hand freely.{page}If you know there is a climax in your stock, pay it as a cost and send it to the waiting room.{page}If you don't get climaxes into your waiting room, there will be few climaxes in your deck,{page}and as a result, your chance of canceling damage goes down.",
   "box": "tutorial612message"
  },
  {
   "id": "b:8a381bfa.2.12",
   "jp": "ストック置場に置かれるストックは{br}主にキャラがアタックした時、{br}トリガーチェックによって増やすことができます{page}自分のキャラが正面の相手のキャラより{br}パワーが大きい場合は積極的にアタックして、{br}ストックを溜めていきましょう{page}相手のキャラの方がパワーが大きい場合でも、{br}サイドアタックをすれば、{br}大きなダメージは期待できませんが{page}相手キャラとのバトルを回避して{br}ストックを増やすことができます",
-  "en": "",
+  "en": "The main way to add to your stock is the trigger check when your characters attack.{page}When your character has more power than the opponent's character facing it, attack aggressively and build up your stock.{page}Even when your opponent's character has more power, you can use a Side Attack. You can't expect big damage,{page}but you can avoid a battle with your opponent's character and still add to your stock.",
   "box": "tutorial613message"
  },
  {
   "id": "b:8a381bfa.2.13",
   "jp": "そうした積み重ねによって、{br}ゲームの終盤にレベル２や３の強力なカードを{br}プレイすることができるようになります",
-  "en": "",
+  "en": "If you keep building it up like this, you will be able to play powerful level 2 and 3 cards late in the game.",
   "box": "tutorial613message"
  },
  {
   "id": "b:909586ca.2.12",
   "jp": "ゲームの終盤は特に、{br}相手に与えるダメージを調節しましょう{page}例えば相手がレベル３でクロックが５や６の時、{br}相手に大ダメージを与える必要はありません{page}大ダメージを与えて山札からカードが多く開かれた場合、{br}クライマックスによってダメージが{br}キャンセルされてしまう確率が高まります{page}もう一息で相手に勝てる時は、{br}無理にクライマックスをプレイして、{br}ソウルをアップしたりしないことも重要です",
-  "en": "",
+  "en": "Late in the game especially, control how much damage you deal to your opponent.{page}For example, if your opponent is at level 3 with 5 or 6 clock, there is no need to deal big damage to them.{page}If you deal big damage and many cards are revealed from the deck, the chance goes up that a climax will cancel the damage.{page}When you are one step away from winning, it is also important not to force things by playing a climax and raising your soul.",
   "box": "tutorial614message"
  },
  {
   "id": "b:909586ca.2.13",
   "jp": "あなたのアタックで相手がレベル１になった場合、{br}次の相手のターンで相手は今よりも強いカードを{br}プレイしてくるかもしれません{page}もちろん状況にもよりますが、{br}無理なアタックで相手をレベルアップさせずに{page}次の自分のターンで有利な展開に{br}持ち込むことも重要です",
-  "en": "",
+  "en": "If your attack brings your opponent to level 1,{br}they may be able to play stronger cards{br}on their next turn.{page}Depending on the situation, it may be better to hold back{br}and keep your opponent from leveling up,{page}so you can gain the advantage{br}on your next turn.",
   "box": "tutorial614message"
  },
  {
   "id": "b:4d9a67b8.2.12",
   "jp": "１．ファイトスピード{br}ファイトが進むスピードを設定します{page}２．クライマックス設定{br}クライマックス演出のオン／オフを設定します{page}３．ダメージ時ボタン入力{br}ダメージを受けた際、山札から{br}カードをめくる動作を○ボタンで行います{page}４．ファイトボイス設定{br}ファイト中に再生される{br}ボイスのオン／オフを設定します{page}５．データインストール{br}インストールされたデータを使用して{br}ロードを高速化します{page}ＯＮにする場合は、{br}あらかじめゲームデータのインストールを{br}行う必要があります",
-  "en": "",
+  "en": "1. Fight Speed{br}Sets how fast fights proceed.{page}2. Climax Settings{br}Turns the climax effects on or off.{page}3. Button Input on Damage{br}When you take damage, you flip over the cards from your deck with the ○ button.{page}4. Fight Voice Settings{br}Turns the voices played during fights on or off.{page}5. Data Install{br}Uses installed data to load faster.{page}To turn this ON, you need to install the game data first.",
   "box": "tutorial615message"
  },
  {
   "id": "b:f6ce31c2.2.12",
   "jp": "ゲーム中は{hl2}パートナー{/hl2}である女の子から{br}様々な指示が出されます{br}これを、{hl2}おねがい{/hl2}といいます{page}おねがいを達成することで、{br}{hl2}ごほうび{/hl2}がもらえたり、{br}パートナーとの関係を深めることができます{page}パートナーを選択していない場合、{br}おねがいは発生しません{page}また、{hl2}フリーファイト{/hl2}や{hl2}アドホック通信対戦{/hl2}では{br}パートナーを選択していても、{br}おねがいは発生しません",
-  "en": "",
+  "en": "During the game, the girl who is your {hl2}partner{/hl2} gives you various instructions. These are called {hl2}Requests{/hl2}.{page}When you meet a Request, you can get {hl2}Rewards{/hl2} and grow closer to your partner.{page}If you have not chosen a partner, no Requests occur.{page}In {hl2}Free Fights{/hl2} and {hl2}Ad Hoc Fights{/hl2}, no Requests occur either, even if you have chosen a partner.",
   "box": "tutorial7message"
  },
  {
   "id": "b:f6ce31c2.2.13",
   "jp": "おねがいには{br}{hl2}トクベツなおねがい{/hl2}、{hl2}おねがい{/hl2}の２種類があります{page}１．トクベツなおねがい{br}１ゲームを通して達成を目指すおねがいです{page}トクベツなおねがいの結果は{br}ゲームの終了後に判定されます{page}トクベツなおねがいはゲーム開始時に必ず発生し、{br}必ず受けることになります{page}女の子への返答の内容によって、{br}達成時のごほうびや失敗時のペナルティが変化します",
-  "en": "",
+  "en": "There are 2 types of Requests: {hl2}Special Requests{/hl2} and {hl2}Requests{/hl2}.{page}1. Special Requests{br}Requests you aim to meet over the course of one whole game.{page}The result of a Special Request is decided after the game ends.{page}A Special Request always occurs at the start of the game, and you always have to accept it.{page}Depending on how you answer the girl, the Reward for meeting it and the penalty for failing it change.",
   "box": "tutorial7message"
  },
  {
   "id": "b:f6ce31c2.2.14",
   "jp": "２．おねがい{br}ゲーム中に突然出されるおねがいです{br}おねがいが発生すると、{hl2}アイコン{/hl2}が表示されます{page}ここで{i:ea62}Ｌボタン{/hl2}を押すと、{br}おねがいを受けることができます{page}おねがいの難易度は星の数で表示されているので、{br}おねがいを受けたくない場合は{br}無視することもできます{page}無視することでのペナルティはありません",
-  "en": "",
+  "en": "2. Requests{br}Requests made suddenly during the game. When a Request occurs, an {hl2}icon{/hl2} is shown.{page}Press the {i:ea62}L button{/hl2} at this point to accept the Request.{page}The difficulty of a Request is shown by the number of stars, so if you don't want to accept it, you can ignore it.{page}There is no penalty for ignoring it.",
   "box": "tutorial7message"
  },
  {
   "id": "b:f6ce31c2.2.15",
   "jp": "おねがいでは、おねがいを受けたフェイズや{br}ステップの間に達成する目標が示されます{page}指示にそった行動ができれば{hl2}おねがい達成{/hl2}、{br}できなければ{hl2}失敗{/hl2}となります",
-  "en": "",
+  "en": "A Request gives you a goal to meet during the phase{br}or step in which you accepted it.{page}If you follow the instructions, the result is {hl2}Requests Met{/hl2}.{br}Otherwise, the result is {hl2}Failed{/hl2}.",
   "box": "tutorial7message"
  },
  {
   "id": "b:f6ce31c2.2.16",
   "jp": "ゲーム中におねがいを達成することで{br}{hl2}ＥＭゲージ{/hl2}の{hl2}メーター{/hl2}が増加します{page}ＥＭゲージ上には{hl2}ごほうびアイコン{/hl2}が配置され{br}メーターが通過することで{br}ごほうびを獲得できます",
-  "en": "",
+  "en": "Meeting Requests during the game raises the {hl2}meter{/hl2} on the {hl2}EM Gauge{/hl2}.{page}There are {hl2}Reward icons{/hl2} placed along the EM Gauge, and when the meter passes one, you get the Reward.",
   "box": "tutorial7message"
  },
  {
   "id": "b:f6ce31c2.2.17",
   "jp": "おねがいに失敗すると{br}メーターは減ってしまいますが、{br}主人公の{hl2}パラメータ{/hl2}が少しだけ上昇します{page}メーターが減少する際に{br}ごほうびアイコンを通過しても{br}ごほうびを獲得することができます",
-  "en": "",
+  "en": "If you fail a Request, the meter drops, but the hero's {hl2}parameters{/hl2} rise just a little.{page}Even if the meter passes a Reward icon as it drops, you still get the Reward.",
   "box": "tutorial7message"
  },
  {
   "id": "b:f6ce31c2.2.18",
   "jp": "獲得したごほうびの詳しい内容は{br}ゲーム終了後に確認することができますが、{page}もし、ゲームに負けてしまった場合は{br}ごほうびがいくつか消えてしまうことがあります",
-  "en": "",
+  "en": "You can check the details of the Rewards you got after the game ends,{page}but if you lose the game, some of your Rewards may disappear.",
   "box": "tutorial7message"
  },
  {
   "id": "b:f6ce31c2.2.19",
   "jp": "おねがいを{hl2}３連続以上{/hl2}で達成すると{br}{hl2}フィーバー{/hl2}が発生する場合があります{page}フィーバー中は{hl2}フィーバーゾーン{/hl2}に{br}新たなごほうびアイコンが追加されます{page}ゲージの最大までメーターが上がると{br}アイテムの前まで戻るため、{br}連続獲得のチャンスとなります{page}おねがいを失敗するとフィーバーは終了します",
-  "en": "",
+  "en": "If you meet {hl2}3 or more{/hl2} Requests in a row, a {hl2}Fever{/hl2} may occur.{page}During a Fever, new Reward icons are added in the {hl2}Fever Zone{/hl2}.{page}When the meter reaches the top of the gauge, it goes back to just before the items, so this is your chance to get Rewards one after another.{page}The Fever ends if you fail a Request.",
   "box": "tutorial7message"
  }
 ]

@@ -225,7 +225,7 @@
  {
   "id": "n:ev0058-73",
   "jp": "体育教師",
-  "en": "P.E. Teacher",
+  "en": "Physical Education Teacher",
   "box": "name"
  },
  {
@@ -333,7 +333,7 @@
  {
   "id": "n:ev0089-27",
   "jp": "校内放送",
-  "en": "School PA System",
+  "en": "School Announcement",
   "box": "name"
  },
  {
@@ -381,7 +381,7 @@
  {
   "id": "n:ev0098-25",
   "jp": "水泳部男子",
-  "en": "Swim Team Boy",
+  "en": "Swim Club Boy",
   "box": "name"
  },
  {
@@ -429,7 +429,7 @@
  {
   "id": "n:ev0102-42",
   "jp": "シジュウカラの鳴き声",
-  "en": "Titmouse's Song",
+  "en": "Japanese Tit's Song",
   "box": "name"
  },
  {
@@ -789,19 +789,19 @@
  {
   "id": "n:ev0260-55",
   "jp": "テレビの中の漫才師Ａ",
-  "en": "TV Comedian A",
+  "en": "Comedian A on Television",
   "box": "name"
  },
  {
   "id": "n:ev0260-57",
   "jp": "テレビの中の漫才師Ｂ",
-  "en": "TV Comedian B",
+  "en": "Comedian B on Television",
   "box": "name"
  },
  {
   "id": "n:ev0260-60",
   "jp": "テレビの中の観客",
-  "en": "TV Audience",
+  "en": "Studio Audience",
   "box": "name"
  },
  {
@@ -855,7 +855,7 @@
  {
   "id": "n:ev0266-28",
   "jp": "テレビの中の人",
-  "en": "Person on TV",
+  "en": "Person on Television",
   "box": "name"
  },
  {
@@ -1185,7 +1185,7 @@
  {
   "id": "n:ev0556-27",
   "jp": "空手部主将",
-  "en": "Karate Club Captain",
+  "en": "Captain of the Karate Club",
   "box": "name"
  },
  {
