@@ -2,212 +2,212 @@
  {
   "id": "ev0483-21",
   "jp": "うー、さむ。\\n（あまりの寒さに目が覚めちゃったよ。）",
-  "en": "",
+  "en": "Ugh, it's cold. (It's so freezing that it woke me up...)",
   "box": "message"
  },
  {
   "id": "ev0483-24",
   "jp": "（‥‥早いけど、学校行ってみるかな。）",
-  "en": "",
+  "en": "(...It's early, but maybe I'll head to school.)",
   "box": "message"
  },
  {
   "id": "ev0483-25",
   "jp": "（柴さん‥‥いるかな？）",
-  "en": "",
+  "en": "(I wonder... if Shiba-san's here?)",
   "box": "message"
  },
  {
   "id": "ev0483-26",
   "jp": "寒すぎる！\\n（早くも後悔だよ。布団に潜ってりゃよかったな。）",
-  "en": "",
+  "en": "It's way too cold! (I regret this already. I should've stayed under the covers.)",
   "box": "message"
  },
  {
   "id": "ev0483-31",
   "jp": "登校してるんじゃないかな、と思ってたんだ！",
-  "en": "",
+  "en": "I had a feeling you'd be at school already!",
   "box": "message"
  },
  {
   "id": "ev0483-33",
   "jp": "どうしたの？　元気ないみたいだけど。",
-  "en": "",
+  "en": "What's wrong? You don't seem like yourself.",
   "box": "message"
  },
  {
   "id": "ev0483-34",
   "jp": "最近、稽古に身が入らなくてな。",
-  "en": "",
+  "en": "Of late, I cannot put my heart into my training.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0483-36",
   "jp": "このままでは駄目だと焦れば焦るほど、\\n雑念が入り込んで太刀筋が揺らぐんだ。",
-  "en": "",
+  "en": "The more I fret that I cannot go on like this, the more idle thoughts creep in and make my blade waver.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0483-37",
   "jp": "怠惰な人間に成り下がってしまうような気がしてね。",
-  "en": "",
+  "en": "I feel as though I am about to sink into a life of idleness.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0483-38",
   "jp": "‥‥柴さん。",
-  "en": "",
+  "en": "...Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0483-39",
   "jp": "すまなかった。\\n愚痴など聞きたくないよな。",
-  "en": "",
+  "en": "I am sorry. You cannot wish to hear me grumble.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0483-40",
   "jp": "‥‥怠惰でもいいんじゃないかな。",
-  "en": "",
+  "en": "...Maybe being idle is okay.",
   "box": "message"
  },
  {
   "id": "ev0483-41",
   "jp": "な、何を言っているんだ！",
-  "en": "",
+  "en": "Wh-What are you saying!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0483-42",
   "jp": "怠けたっていいと思うよ。今日ぐらいは。\\n柴さん、頑張りすぎだもの。",
-  "en": "",
+  "en": "I think it's okay to be lazy. Just for today. You push yourself too hard, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0483-44",
   "jp": "怠けるって言葉は良くないか！　‥‥そうだなあ。\\nあっ、リフレッシュだよ！　リフレッシュ！",
-  "en": "",
+  "en": "Okay, maybe 'lazy' isn't the best word! ...Let's see. Oh, I know! You're recharging! Recharging!",
   "box": "message"
  },
  {
   "id": "ev0483-45",
   "jp": "よし！　１０分後にプールに集合。\\n僕は水着を取ってくるから！",
-  "en": "",
+  "en": "All right! Meet me at the pool in 10 minutes. I'll go get my swimsuit!",
   "box": "message"
  },
  {
   "id": "ev0483-46",
   "jp": "ちょっと！　待ってくれ！\\n{family}君！",
-  "en": "",
+  "en": "Hold on! Please wait! {family}-kun!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0483-47",
   "jp": "来たね！　柴さん。",
-  "en": "",
+  "en": "You came, Shiba-san!",
   "box": "message"
  },
  {
   "id": "ev0483-48",
   "jp": "寒中水泳というのは気合を入れるのに適しているが、\\nこの学校のプールでは暖かすぎるんじゃないか？",
-  "en": "",
+  "en": "Midwinter swimming is a fine way to rouse the spirit, but is the pool at this school not too warm for it?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0483-49",
   "jp": "まあ、５０ｍを８セットほどこなせば、\\n私のこの浮ついた気分も晴れるかもしれないな。",
-  "en": "",
+  "en": "Well, if I do some 8 sets of 50 meters, perhaps these restless feelings of mine will clear.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0483-50",
   "jp": "何言ってるんだよ！　柴さん。\\n今日はそんな頑張っちゃいけないよ！",
-  "en": "",
+  "en": "What are you talking about, Shiba-san? You're not allowed to work that hard today!",
   "box": "message"
  },
  {
   "id": "ev0483-51",
   "jp": "じゃ、じゃあ、何をするんだ？",
-  "en": "",
+  "en": "Th-Then what are we to do?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0483-52",
   "jp": "確かに‥‥これは気持ちいいな。",
-  "en": "",
+  "en": "Indeed... This does feel good.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0483-53",
   "jp": "赤ちゃんって、\\nこんな感じでお母さんの中にいるのかもね。",
-  "en": "",
+  "en": "Maybe this is what it's like for a baby inside its mom.",
   "box": "message"
  },
  {
   "id": "ev0483-54",
   "jp": "そうかもしれない。",
-  "en": "",
+  "en": "Perhaps it is.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0483-55",
   "jp": "頑張らないで、なーんにも考えないで、\\nただ浮かんでいるってのもいいもんでしょ。",
-  "en": "",
+  "en": "Not trying hard, not thinking about anything at aaall, just floating. It's pretty nice, isn't it?",
   "box": "message"
  },
  {
   "id": "ev0483-58",
   "jp": "ふう、極楽。極楽。",
-  "en": "",
+  "en": "Ahh, this is heaven. Pure heaven.",
   "box": "message"
  },
  {
   "id": "ev0483-59",
   "jp": "何？　柴さん。",
-  "en": "",
+  "en": "What is it, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0483-60",
   "jp": "ありがとうな。",
-  "en": "",
+  "en": "Thank you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0483-62",
   "jp": "どういたしまして。\\n明日から頑張って！",
-  "en": "",
+  "en": "You're welcome. Go give it your all starting tomorrow!",
   "box": "message"
  },
  {
   "id": "ev0483-63",
   "jp": "やばい！　あと５分でホームルームだよ！",
-  "en": "",
+  "en": "Oh, crap! Homeroom's in 5 minutes!",
   "box": "message"
  },
  {
   "id": "ev0483-64",
   "jp": "何！　そんな時間なのか！？",
-  "en": "",
+  "en": "What!? Is it that late already!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0483-66",
   "jp": "遅刻したら、天珀さんに怒られる！",
-  "en": "",
+  "en": "If we're late, Ameku-san's going to be mad at us!",
   "box": "message"
  }
 ]

@@ -2,136 +2,136 @@
  {
   "id": "ev0789-23",
   "jp": "あ、{given}さん、どもっす。",
-  "en": "",
+  "en": "Oh, {given}-san, hey there.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0789-25",
   "jp": "ところで、小耳にはさんだんですが\\n{given}さんと涼花先輩は幼馴染だそうで。",
-  "en": "",
+  "en": "By the way, {given}-san, a li'l bird told me that you and Suzuka-senpai are childhood friends.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0789-26",
   "jp": "うん、そうだよ。",
-  "en": "",
+  "en": "Yeah, we are.",
   "box": "message"
  },
  {
   "id": "ev0789-27",
   "jp": "おお、それはイイっすねえ～。",
-  "en": "",
+  "en": "Ooh, that's sooo nice.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0789-28",
   "jp": "‥‥って言っても、僕がこの町から引っ越したせいで\\n１０年間のブランクはあるけどね。",
-  "en": "",
+  "en": "...Well, I moved away from this town, so there's a 10-year gap in there, though.",
   "box": "message"
  },
  {
   "id": "ev0789-29",
   "jp": "なんと！　幼馴染な上に運命の再会イベントまで\\n経験済とは、これはすごかですタイ！",
-  "en": "",
+  "en": "What!? Childhood friends, and you've already experienced the fateful reunion event, too? That's somethin' else, y'all!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0789-30",
   "jp": "（イ、イベント‥‥？）",
-  "en": "",
+  "en": "(E-Event...?)",
   "box": "message"
  },
  {
   "id": "ev0789-31",
   "jp": "でもま、本当に会った時は驚いたよ。\\n最初はお互いに気付けなかったからね。",
-  "en": "",
+  "en": "But yeah, I was really surprised when we met. At first, neither of us recognized the other.",
   "box": "message"
  },
  {
   "id": "ev0789-32",
   "jp": "シチュエーションといい、展開といい、\\nなんという王道ヒロインパターン！",
-  "en": "",
+  "en": "The situation, the way it played out... Talk about your classic heroine pattern!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0789-33",
   "jp": "いやあ、そんなこともあるもんなんだなあ～。\\n事実はアニメよりも奇なり、なんだねえ～。",
-  "en": "",
+  "en": "Well, well, so things like that really do happen. Truth is stranger than anime, isn't iiit?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0789-34",
   "jp": "でも最近の傾向として、幼馴染ヒロインは\\n色々と立場が危うくなりがちだから要注意っすよ！",
-  "en": "",
+  "en": "But lately, childhood-friend heroines tend to end up on shaky ground in all sorts of ways, so ya better watch out!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0789-35",
   "jp": "（な、なにを言っているんだろ、{eg}。）",
-  "en": "",
+  "en": "(Wh-What is {eg} talking about?)",
   "box": "message"
  },
  {
   "id": "ev0789-36",
   "jp": "でも、出会いといったら{eg}と\\n初めて会った時もインパクトあったと思うけど。",
-  "en": "",
+  "en": "But speaking of meeting people, the first time I met you made quite an impact too, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0789-37",
   "jp": "おお、そうでありましたなあ！\\nあれもまた転校生ヒロインとしては黄金パターン！",
-  "en": "",
+  "en": "Ooh, so it did, so it did! That, too, was a golden pattern for a transfer-student heroine!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0789-38",
   "jp": "（自分で言っちゃうんだ、\\n　ヒロインとか黄金パターンって。）",
-  "en": "",
+  "en": "(She's calling herself a heroine, and a golden pattern at that.)",
   "box": "message"
  },
  {
   "id": "ev0789-39",
   "jp": "でも、最大の鉄板展開である曲がり角でゴツーン！\\nといけなかったのは、残念無念だったナリなあ。",
-  "en": "",
+  "en": "But 'tis a cryin' shame we couldn't do the greatest surefire scene of all: bumpin' into each other on a corner, bonk!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0789-41",
   "jp": "いやいや、普通に出会おうよ、そこは。",
-  "en": "",
+  "en": "No, no, let's just meet the normal way for that one.",
   "box": "message"
  },
  {
   "id": "ev0789-42",
   "jp": "（‥‥とまあこんな感じで、やや思考がどこかに\\n　引っ張られ気味だった{eg}と話した。）",
-  "en": "",
+  "en": "(...And that's how my talk with {eg} went. Something seemed to be pulling her train of thought off somewhere.)",
   "box": "message"
  },
  {
   "id": "ev0789-43",
   "jp": "（しまいには、転校初日にパンをくわえながら\\n　歩いとけば‥‥的なこと言ってたし。）",
-  "en": "",
+  "en": "(By the end, she was saying stuff like, \"If only I'd walked around with bread in my mouth on my first day...\")",
   "box": "message"
  },
  {
   "id": "ev0789-44",
   "jp": "（でもそれしてたら、多分‥‥僕じゃなくて\\n　天珀さんあたりとイベント発生してたって。）",
-  "en": "",
+  "en": "(But if she'd done that, I bet she would've triggered an event with... not me, but somebody like Ameku-san.)",
   "box": "message"
  },
  {
   "id": "ev0789-45",
   "jp": "（悪い意味でさ‥‥。）",
-  "en": "",
+  "en": "(And not in a good way...)",
   "box": "message"
  }
 ]

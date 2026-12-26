@@ -2,86 +2,86 @@
  {
   "id": "ev0507-19",
   "jp": "呉尾先輩、おはようございます。",
-  "en": "",
+  "en": "Good morning, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0507-23",
   "jp": "あら、おはようございます。{family}君。",
-  "en": "",
+  "en": "Oh, good morning, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0507-27",
   "jp": "うふっ。\\nプトレマイオスもおはようと挨拶していますわ。",
-  "en": "",
+  "en": "Ufu. Ptolemaios says good morning, too.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0507-29",
   "jp": "えっと、プトレマイオスはカメレオン君ですよね。\\n鳴き声がないのによくわかりますね。",
-  "en": "",
+  "en": "Um, Ptolemaios is the chameleon, right? He doesn't make any sound, so I'm amazed you can tell.",
   "box": "message"
  },
  {
   "id": "ev0507-30",
   "jp": "あら？　わからないんですか？\\nほら、こんなに楽しそうな顔をしていますよ。",
-  "en": "",
+  "en": "Oh? Can't you tell? Look, see what a cheerful face he is making.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0507-31",
   "jp": "そ、そうですか‥‥。\\n（は虫類特有の無表情なんですけど。）",
-  "en": "",
+  "en": "O-Oh, I see... (All I see is your typical blank reptile face.)",
   "box": "message"
  },
  {
   "id": "ev0507-33",
   "jp": "こ、こら。プトレマイオス！\\n{family}君に失礼でしょう？",
-  "en": "",
+  "en": "N-Now, Ptolemaios! That is rude to {family}-kun!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0507-34",
   "jp": "プトレマイオスは何と？\\n（い、今、喋ってたんだ‥‥。）",
-  "en": "",
+  "en": "What did Ptolemaios say? (S-So he was talking just now...)",
   "box": "message"
  },
  {
   "id": "ev0507-35",
   "jp": "心の貧しい者には、私の言葉は響かない。\\nそう言っています。",
-  "en": "",
+  "en": "'My words do not reach those who are poor of heart.' That is what he says.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0507-36",
   "jp": "（先輩も代弁してくれるんなら、\\n　少しオブラートに包んでくれればいいのに‥‥。）",
-  "en": "",
+  "en": "(If you're going to speak for him, senpai, you could at least sugarcoat it a little...)",
   "box": "message"
  },
  {
   "id": "ev0507-37",
   "jp": "{family}君は心が貧しくなんかありませんよ。\\nきっとこの子の声が聞こえるようになりますから。",
-  "en": "",
+  "en": "You are not poor of heart at all, {family}-kun. One day, you will be able to hear him too, I am sure of it.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0507-39",
   "jp": "それでは、プトレマイオスの食事の時間なので、\\n私はこれで失礼しますね。ごきげんよう。",
-  "en": "",
+  "en": "Well then, it is time for Ptolemaios to eat, so I shall be going. Good day to you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0507-41",
   "jp": "（先輩と仲良くなるためには、\\n　動物たちに認められなきゃな。ハードル高いよ。）",
-  "en": "",
+  "en": "(If I want to get closer to senpai, I need her animals' approval first. That's a high bar.)",
   "box": "message"
  }
 ]

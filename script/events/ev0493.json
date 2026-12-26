@@ -2,118 +2,118 @@
  {
   "id": "ev0493-23",
   "jp": "{family}君じゃないか。\\n私に何か用か？",
-  "en": "",
+  "en": "Why, it is {family}-kun. Did you want something from me?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0493-25",
   "jp": "柴さん、今度剣道を教えてくれないかな？",
-  "en": "",
+  "en": "Shiba-san, could you teach me kendo sometime?",
   "box": "message"
  },
  {
   "id": "ev0493-26",
   "jp": "別に構わないが。\\n急にどうしたんだ？",
-  "en": "",
+  "en": "I do not mind. But what has brought this on?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0493-27",
   "jp": "体育の授業で剣道が始まったろ？",
-  "en": "",
+  "en": "We've started doing kendo in P.E., right?",
   "box": "message"
  },
  {
   "id": "ev0493-28",
   "jp": "仁徳先生に『なんだ、そのへっぴり腰は！』って、\\nいつも怒鳴られてるから恥ずかしくて‥‥。",
-  "en": "",
+  "en": "Nintoku-sensei's always yelling at me, 'What kind of wobbly stance is that!?' It's embarrassing...",
   "box": "message"
  },
  {
   "id": "ev0493-29",
   "jp": "確かに君の構えは、\\nお世辞にも様になっているとは言い難いな。",
-  "en": "",
+  "en": "It is true that, even to flatter you, I could not call your stance a proper one.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0493-30",
   "jp": "ハハ。\\n柴さんもそう思ってたんだ‥‥。",
-  "en": "",
+  "en": "Haha. So you thought so, too, Shiba-san...",
   "box": "message"
  },
  {
   "id": "ev0493-31",
   "jp": "わかった。\\nその向上心に敬意を表して、教えてあげよう。",
-  "en": "",
+  "en": "Very well. Out of respect for your desire to improve, I shall teach you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0493-32",
   "jp": "本当！？\\nありがとう、柴さん。",
-  "en": "",
+  "en": "Really!? Thank you, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0493-33",
   "jp": "では、明朝５時に体育館で。",
-  "en": "",
+  "en": "Then be at the gym tomorrow morning at 5.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0493-34",
   "jp": "えっ！？　５時？",
-  "en": "",
+  "en": "What!? 5?",
   "box": "message"
  },
  {
   "id": "ev0493-35",
   "jp": "どうした？\\n何か用事でもあるのか？",
-  "en": "",
+  "en": "What is the matter? Do you have some prior engagement?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0493-36",
   "jp": "いや‥‥。\\nちょっと早すぎないかい？",
-  "en": "",
+  "en": "No... Isn't that a little too early?",
   "box": "message"
  },
  {
   "id": "ev0493-37",
   "jp": "もし生半可な気持ちで稽古をするつもりだったら、\\nお断りするぞ。",
-  "en": "",
+  "en": "If you mean to train with a halfhearted attitude, then I refuse.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0493-38",
   "jp": "言っておくが、私の指導は生易しいものではないぞ。\\n初心者の君でも、容赦なく打ち込みにいくからな。",
-  "en": "",
+  "en": "Let me tell you, my instruction is not gentle. You may be a beginner, but I will come at you without mercy.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0493-39",
   "jp": "う‥‥。\\n柴さん、ちょっと考えさせて。",
-  "en": "",
+  "en": "Urk... Shiba-san, let me think about it for a bit.",
   "box": "message"
  },
  {
   "id": "ev0493-40",
   "jp": "稽古に臨む覚悟が出来たなら、\\n遠慮なく言ってくれ。",
-  "en": "",
+  "en": "When you are resolved to face the training, tell me so without hesitation.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0493-41",
   "jp": "体育の成績のために、\\n病院送りになったら割に合わないよな‥‥。",
-  "en": "",
+  "en": "Ending up in the hospital for the sake of my P.E. grade wouldn't be worth it...",
   "box": "message"
  }
 ]

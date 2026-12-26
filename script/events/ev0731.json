@@ -2,92 +2,92 @@
  {
   "id": "ev0731-18",
   "jp": "あ、天珀さんこんにちは。",
-  "en": "",
+  "en": "Oh, hello, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0731-24",
   "jp": "どうしたの？　その台車に山積みの本は？",
-  "en": "",
+  "en": "What's going on? What are all those books piled up on that cart?",
   "box": "message"
  },
  {
   "id": "ev0731-25",
   "jp": "ああ、これですか。図書委員の子の手伝いで３年生の\\n先輩がたから、未返却の本を回収してきたんです。",
-  "en": "",
+  "en": "Oh, these? I'm helping a girl on the library committee. We've been collecting unreturned books from the third-years.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0731-26",
   "jp": "なるほどね。\\n卒業前に返してもらわないと困るしね。",
-  "en": "",
+  "en": "I see. It'd be a problem if they didn't give them back before graduation.",
   "box": "message"
  },
  {
   "id": "ev0731-27",
   "jp": "ええ、先輩がたも卒業を間近に控え、いそがしくて\\n借りたのを忘れている人も多いみたいなのよ。",
-  "en": "",
+  "en": "Yes. With graduation so close, our seniors are busy, and many seem to have forgotten they even checked these books out.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0731-29",
   "jp": "へえ。そこは自分で返却しないなんてだらしない！\\nって怒るわけじゃあないんだ。",
-  "en": "",
+  "en": "Huh. So you're not going to get mad and say, 'Not returning them yourself is just sloppy!'",
   "box": "message"
  },
  {
   "id": "ev0731-30",
   "jp": "その気持ちは、無いと言えば嘘になるわね。\\nでも、先輩がたの立場も分かるつもりよ？",
-  "en": "",
+  "en": "I'd be lying if I said I didn't feel that way. But I'd like to think I understand our seniors' position, too, you know?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0731-31",
   "jp": "卒業に向けて色々と準備や心構えもあるでしょう、\\nだからせめて雑務くらいは肩代わりしようってね。",
-  "en": "",
+  "en": "They must have a lot to prepare for graduation, mentally as well. So I thought I'd at least take the odd jobs off their hands.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0731-32",
   "jp": "あくまで、この時期限定ですけど。",
-  "en": "",
+  "en": "Strictly at this time of year only, mind you.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0731-33",
   "jp": "（やっぱり、期間限定の特別処置なんだ‥‥。）",
-  "en": "",
+  "en": "(I knew it. It's a special, limited-time-only measure...)",
   "box": "message"
  },
  {
   "id": "ev0731-35",
   "jp": "翠子さーん！　こっちの山の整理も手伝ってーっ！",
-  "en": "",
+  "en": "Suiko-saaan! Come help us sort this pile over here, tooo!",
   "box": "message",
   "speaker": "女子生徒の声"
  },
  {
   "id": "ev0731-36",
   "jp": "ええ、わかったわ。\\n‥‥では、私は仕事があるので、これで。",
-  "en": "",
+  "en": "Yes, all right. ...Well, I have work to do, so if you'll excuse me.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0731-38",
   "jp": "（うわ‥‥\\n　あっちには本の塔がそびえ立ってるよ‥‥。）",
-  "en": "",
+  "en": "(Whoa... There's a tower of books looming over there...)",
   "box": "message"
  },
  {
   "id": "ev0731-39",
   "jp": "（これだけの巨大図書館だと、借りられてる本の量も\\n　シャレにならないなあ。頑張れ天珀さんたち！）",
-  "en": "",
+  "en": "(With a library this gigantic, the number of books on loan is no joke, either. Hang in there, Ameku-san and company!)",
   "box": "message"
  }
 ]

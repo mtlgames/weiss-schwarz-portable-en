@@ -2,328 +2,328 @@
  {
   "id": "ev0059-20",
   "jp": "今日もプトレマイオスのひなたぼっこですか？\\nこのところ、ほぼ毎日ですね、昼休みは。",
-  "en": "",
+  "en": "Is Ptolemaios sunbathing again today? You've been here almost every lunch break lately.",
   "box": "message"
  },
  {
   "id": "ev0059-24",
   "jp": "はい。\\nここは、彼にとって天国のような場所ですからね。",
-  "en": "",
+  "en": "Yes. This place is like heaven to him, you see.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-28",
   "jp": "うふふ、今の聞きました？　あんな歓喜の声を\\n上げるなんて、よほど気持ちいいのね。",
-  "en": "",
+  "en": "Ufufu, did you hear that just now? To cry out with such joy, he must feel ever so good.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-30",
   "jp": "はい‥‥。\\n（先輩がそう言うんだから、間違いないんだろう。）",
-  "en": "",
+  "en": "Yeah... (If she says so, then it's got to be true.)",
   "box": "message"
  },
  {
   "id": "ev0059-31",
   "jp": "そういえば、今まで聞いたことなかったですけど、\\n先輩がクイーンを目指す理由って、なんなんです？",
-  "en": "",
+  "en": "Come to think of it, I've never asked you this before, but why are you aiming to be Queen, senpai?",
   "box": "message"
  },
  {
   "id": "ev0059-34",
   "jp": "あ、ほら、獣医さんになりたいとか‥‥\\nなにか叶えたい夢とかあるんですか？",
-  "en": "",
+  "en": "Ah, you know, like wanting to be a vet... Do you have some dream you want to make come true?",
   "box": "message"
  },
  {
   "id": "ev0059-35",
   "jp": "‥‥特にそういうんじゃないんですけど、\\n子どもの頃、大お婆様からよく聞かされていて‥‥。",
-  "en": "",
+  "en": "...It is not anything like that, really. But when I was a child, Great-Grandmother would often tell me...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-37",
   "jp": "なにを聞かされてたんです？",
-  "en": "",
+  "en": "What did she tell you?",
   "box": "message"
  },
  {
   "id": "ev0059-38",
   "jp": "クイーンになれば、自分の周りの人たちを\\nみんな幸せにできるって教えてもらったんです‥‥。",
-  "en": "",
+  "en": "She taught me that if I became Queen, I could make everyone around me happy...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-40",
   "jp": "そうなれば、人間の友達がたくさんできるかも！\\n‥‥そう思ったんです。",
-  "en": "",
+  "en": "And then I might make lots and lots of human friends! ...That is what I thought.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-42",
   "jp": "そうだったんですか‥‥。",
-  "en": "",
+  "en": "So that's why...",
   "box": "message"
  },
  {
   "id": "ev0059-43",
   "jp": "でも、多ければいいってものじゃないですよね。\\n‥‥だから、今のままでも私は‥‥",
-  "en": "",
+  "en": "But having many is not what matters, is it? ...So even if things stay as they are now, I...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-45",
   "jp": "きゃーーっ！！",
-  "en": "",
+  "en": "Kyaaah!!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-47",
   "jp": "危ないっ！！",
-  "en": "",
+  "en": "Look out!!",
   "box": "message"
  },
  {
   "id": "ev0059-48",
   "jp": "んっ‥‥んん‥‥。",
-  "en": "",
+  "en": "Mm... Mmm...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-50",
   "jp": "‥‥っ！？\\nしっかりしてください、{family}君！！",
-  "en": "",
+  "en": "...!? Please, hold on, {family}-kun!!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-52",
   "jp": "はあ、はあ‥‥。\\nケガは‥‥ないっスか、先輩‥‥？",
-  "en": "",
+  "en": "Haah, haah... Are you... hurt, senpai...?",
   "box": "message"
  },
  {
   "id": "ev0059-53",
   "jp": "私は大丈夫です！\\nでも、{family}君の腕に破片が‥‥。",
-  "en": "",
+  "en": "I am all right! But, {family}-kun, there are shards of glass in your arm...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-55",
   "jp": "こ、これぐらい‥‥ぐうっ‥‥！！",
-  "en": "",
+  "en": "Th-This is nothing... Guh...!!",
   "box": "message"
  },
  {
   "id": "ev0059-56",
   "jp": "無理に抜いてはだめです！　とにかく保健室‥‥\\nいえ、研究棟の医療室へ行きましょう！",
-  "en": "",
+  "en": "You mustn't force them out! We must get you to the infirmary... No, to the medical room in the Research Building!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-58",
   "jp": "（研究棟にある医療室は、\\n　一切の生徒の立ち入りを禁止している場所だ。）",
-  "en": "",
+  "en": "(The medical room in the Research Building is strictly off-limits to all students.)",
   "box": "message"
  },
  {
   "id": "ev0059-59",
   "jp": "（しかし、保健室では対応できないケガや病気のうち\\n　緊急性が高い場合には開放されるらしい。）",
-  "en": "",
+  "en": "(But I hear they open it up for urgent injuries and illnesses that the infirmary can't handle.)",
   "box": "message"
  },
  {
   "id": "ev0059-60",
   "jp": "（まあ、要するに、そんだけ深い傷だったわけだ。\\n　今回も‥‥。）",
-  "en": "",
+  "en": "(Well, in short, that's how deep the wound was. This time, too...)",
   "box": "message"
  },
  {
   "id": "ev0059-61",
   "jp": "（傷口の縫合やら、なんやらで、\\n　研究棟からやっと解放されたのは夕方だった。）",
-  "en": "",
+  "en": "(What with getting stitched up and everything else, it was evening by the time they let me out of the Research Building.)",
   "box": "message"
  },
  {
   "id": "ev0059-62",
   "jp": "（先生に事故の原因を尋ねると、\\n　一個の野球ボールを手渡された。）",
-  "en": "",
+  "en": "(When I asked a teacher what had caused the accident, he handed me a single baseball.)",
   "box": "message"
  },
  {
   "id": "ev0059-63",
   "jp": "（隣の野球場から放たれた超特大の場外ホームランが\\n　プールの天井を突き破ったのだそうだ‥‥。）",
-  "en": "",
+  "en": "(Someone at the baseball field next door had hit a monster home run out of the park, and it smashed through the pool's roof...)",
   "box": "message"
  },
  {
   "id": "ev0059-64",
   "jp": "ごめんなさい！\\n私を庇ったばかりに、こんなことに‥‥。",
-  "en": "",
+  "en": "I am so sorry! This happened to you because you were protecting me...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-66",
   "jp": "なに言ってるんですか、先輩。\\nクイーンを守るのがナイトの使命じゃないですか！",
-  "en": "",
+  "en": "What are you talking about, senpai? Protecting the Queen is a Knight's mission!",
   "box": "message"
  },
  {
   "id": "ev0059-67",
   "jp": "‥‥クイーンなんて、私にはとても無理です。\\n人望もありませんし、リーダーシップも執れません。",
-  "en": "",
+  "en": "...I could never be Queen. No one looks up to me, and I am not able to lead anyone.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-69",
   "jp": "{family}君に守られる価値なんて、\\n微塵も持たない女なんです‥‥。",
-  "en": "",
+  "en": "I am not worthy of your protection, {family}-kun. Not in the slightest...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-71",
   "jp": "そんなことは‥‥。",
-  "en": "",
+  "en": "That's not...",
   "box": "message"
  },
  {
   "id": "ev0059-72",
   "jp": "‥‥お願いです。\\nこれ以上、私に構わないでください！",
-  "en": "",
+  "en": "...I beg of you. Please, have nothing more to do with me!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-74",
   "jp": "ええっ！？　ちょっと待ってくださいよ‥‥。",
-  "en": "",
+  "en": "Whaaat!? Hey, wait a second...",
   "box": "message"
  },
  {
   "id": "ev0059-75",
   "jp": "このまま不幸がエスカレートしたら、\\n今度こそ、あなたが死んでしまいます！",
-  "en": "",
+  "en": "If the misfortune keeps escalating like this, next time you really will die!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-77",
   "jp": "だから、私とは縁を切ってください！",
-  "en": "",
+  "en": "So please, cut all ties with me!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-79",
   "jp": "僕は別れる気なんて、これっぽっちもないですよ。",
-  "en": "",
+  "en": "I don't have the slightest intention of splitting up with you.",
   "box": "message"
  },
  {
   "id": "ev0059-80",
   "jp": "あなた、私の話を聞いてなかったんですか！？",
-  "en": "",
+  "en": "Were you not listening to a word I said!?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-82",
   "jp": "先輩こそ、僕を舐めないでください！",
-  "en": "",
+  "en": "You're the one who shouldn't underestimate me, senpai!",
   "box": "message"
  },
  {
   "id": "ev0059-84",
   "jp": "大丈夫ですよ。僕はこの程度で死にゃあしません。\\nこう見えても意外とタフなんですから。",
-  "en": "",
+  "en": "It's all right. Something like this isn't going to kill me. I'm tougher than I look, you know.",
   "box": "message"
  },
  {
   "id": "ev0059-85",
   "jp": "だから、呉尾先輩。\\n先輩も決してクイーンへの道を諦めないでください。",
-  "en": "",
+  "en": "So, Kureo-senpai, please don't you ever give up on becoming Queen, either.",
   "box": "message"
  },
  {
   "id": "ev0059-86",
   "jp": "人生、しぶといモン勝ちっスよ！",
-  "en": "",
+  "en": "Life's all about stubbornest wins!",
   "box": "message"
  },
  {
   "id": "ev0059-87",
   "jp": "‥‥しぶといモン勝ち‥‥？",
-  "en": "",
+  "en": "...Stubbornest wins...?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-89",
   "jp": "うふふ‥‥意味はよくわかりませんが、\\nなんとなく元気が出る言葉ですね‥‥。",
-  "en": "",
+  "en": "Ufufu... I do not quite know what it means, but somehow, those words cheer me up...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-91",
   "jp": "ははは‥‥。\\n（もっと国語を勉強しとこっかな‥‥。）",
-  "en": "",
+  "en": "Hahaha... (Maybe I should study my grammar a bit more...)",
   "box": "message"
  },
  {
   "id": "ev0059-92",
   "jp": "わかりました。\\n私も最後の最後まで諦めませんからね！",
-  "en": "",
+  "en": "I understand. Then I shall not give up either, not until the very, very end!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0059-94",
   "jp": "その意気です！",
-  "en": "",
+  "en": "That's the spirit!",
   "box": "message"
  },
  {
   "id": "ev0059-95",
   "jp": "（なにはともあれ、\\n　呉尾先輩が立ち直ってくれて本当によかった。）",
-  "en": "",
+  "en": "(Whatever else happened, I'm really glad Kureo-senpai is back on her feet.)",
   "box": "message"
  },
  {
   "id": "ev0059-96",
   "jp": "（そう考えると、この傷が勲章に思えてくるから\\n　不思議だよな‥‥。）",
-  "en": "",
+  "en": "(When I think of it that way, this wound starts to feel like a medal of honor. Funny how that works...)",
   "box": "message"
  },
  {
   "id": "ev0059-97",
   "jp": "（さて、今日はまだ早いけど寝るかな。\\n　医者からも早く寝るよう言われたし‥‥。）",
-  "en": "",
+  "en": "(Well, it's still early, but maybe I'll turn in for today. The doctor told me to get to bed early, too...)",
   "box": "message"
  },
  {
   "id": "ev0059-98",
   "jp": "（んじゃ、おやすみなさい‥‥。）",
-  "en": "",
+  "en": "(Okay then, good night...)",
   "box": "message"
  },
  {
   "id": "ev0059-99",
   "jp": "（翌日、クラスのパパラッチにより、修羅場報道が\\n　流されるとは、この時はまだ知る由もなかった。）",
-  "en": "",
+  "en": "(Little did I know that the next day, our class paparazzi would be spreading the scoop on our \"lovers' quarrel.\")",
   "box": "message"
  }
 ]

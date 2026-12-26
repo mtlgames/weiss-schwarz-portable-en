@@ -2,130 +2,130 @@
  {
   "id": "ev0704-19",
   "jp": "（はあ、今日は疲れたなあ。\\n　さっさと帰るとしますか。）",
-  "en": "",
+  "en": "(Haah, I'm tired today. Guess I'll hurry on home.)",
   "box": "message"
  },
  {
   "id": "ev0704-22",
   "jp": "（あ、あれはアリア‥‥。\\n　でも、どうしたんだろ？　機嫌でも悪いのかな。）",
-  "en": "",
+  "en": "(Oh, that's Aria... What's the matter, though? Is she in a bad mood or something?)",
   "box": "message"
  },
  {
   "id": "ev0704-23",
   "jp": "（でも、素通りするのもあれだし‥‥\\n　ちょっと声かけていこう。）",
-  "en": "",
+  "en": "(It wouldn't feel right to just walk past her, though... I'll go say something.)",
   "box": "message"
  },
  {
   "id": "ev0704-26",
   "jp": "おお、{given}か。\\nわたしは今、実に虫の居所が悪いのだ。",
-  "en": "",
+  "en": "Ooh, {given}. I am in a truly foul mood at the moment.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0704-28",
   "jp": "（自分で言ってくれた‥‥。）",
-  "en": "",
+  "en": "(She told me herself...)",
   "box": "message"
  },
  {
   "id": "ev0704-29",
   "jp": "ど、どうしたの？\\nアリアがそこまで怒ってるってさ。",
-  "en": "",
+  "en": "Wh-What happened? To make you that angry, Aria.",
   "box": "message"
  },
  {
   "id": "ev0704-30",
   "jp": "先程、一冊の本を読んだのだ。",
-  "en": "",
+  "en": "Earlier, I read a certain book.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0704-31",
   "jp": "その著者の大学教授とやらが、オカルトは非科学的で\\n信ずるに値しないものだと決めつけておった！",
-  "en": "",
+  "en": "The author, some university professor or other, declared the occult to be unscientific and unworthy of belief!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0704-32",
   "jp": "さらに！　その証明と称して、自らの偏狭な思考に\\n基づいた、結果前提の実験を例示などして！",
-  "en": "",
+  "en": "What is more! His so-called proof was a set of experiments that assumed his own narrow-minded conclusion from the outset!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0704-33",
   "jp": "（なるほど‥‥アリアが怒るわけだ。）",
-  "en": "",
+  "en": "(I see... No wonder Aria's angry.)",
   "box": "message"
  },
  {
   "id": "ev0704-34",
   "jp": "そちらの方こそ、世の中の真実に目を向けられない\\n愚か者でしかないと気づけずにな！",
-  "en": "",
+  "en": "All without realizing that he himself is nothing but a fool who cannot face the truths of this world!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0704-35",
   "jp": "{given}もそう思わぬか？",
-  "en": "",
+  "en": "Do you not think so too, {given}?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0704-36",
   "jp": "ま、まあ‥‥全否定は極端だよね‥‥。\\n（アリア、君もね‥‥。）",
-  "en": "",
+  "en": "W-Well... Rejecting it completely is kind of extreme, I guess... (Aria, so are you...)",
   "box": "message"
  },
  {
   "id": "ev0704-37",
   "jp": "うむ、そうであろう、そうであろう。",
-  "en": "",
+  "en": "Mm, is it not? Is it not?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0704-38",
   "jp": "{given}に聞いてもらって、\\nわたしの虫もすこし治まったのだ。",
-  "en": "",
+  "en": "Now that you have heard me out, {given}, my foul mood has lifted a little.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0704-39",
   "jp": "では、これにて失礼させてもらうぞ。",
-  "en": "",
+  "en": "Then with that, I shall take my leave.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0704-41",
   "jp": "うん。じゃあまたね、アリア。",
-  "en": "",
+  "en": "Okay. See you later, Aria.",
   "box": "message"
  },
  {
   "id": "ev0704-44",
   "jp": "（アリアにとってオカルトは\\n　相当大切なものなんだろう。）",
-  "en": "",
+  "en": "(I guess the occult is really important to Aria.)",
   "box": "message"
  },
  {
   "id": "ev0704-45",
   "jp": "（それを否定する存在は、彼女にとって\\n　許せないんだろうなあ‥‥。）",
-  "en": "",
+  "en": "(And she just can't forgive anyone who denies it...)",
   "box": "message"
  },
  {
   "id": "ev0704-46",
   "jp": "（さて、僕もカラスが鳴くから帰ろっかな。\\n　って、こういうのもオカルトに含まれるのかな？）",
-  "en": "",
+  "en": "(Well, the crows are calling, so it's time to go home. Wait, does that count as the occult, too?)",
   "box": "message"
  }
 ]

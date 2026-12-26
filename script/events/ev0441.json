@@ -2,153 +2,153 @@
  {
   "id": "ev0441-20",
   "jp": "ふーー、食った、食った！\\nごちそうさまっと！",
-  "en": "",
+  "en": "Whew, I'm stuffed, I'm stuffed! Thanks for the meal!",
   "box": "message"
  },
  {
   "id": "ev0441-24",
   "jp": "なあなあ、ちょっと聞いてくれよ。",
-  "en": "",
+  "en": "Hey, hey, listen to this for a sec.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0441-26",
   "jp": "ん？　どうしたんだよ！",
-  "en": "",
+  "en": "Hm? What's up?",
   "box": "message"
  },
  {
   "id": "ev0441-27",
   "jp": "この前の文化祭でさ、\\nどうも不可思議な光景を目撃したんだよ。",
-  "en": "",
+  "en": "At the Culture Festival the other day, I witnessed a seriously mysterious sight.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0441-28",
   "jp": "大勢の女子たちがな、\\n物凄い勢いで誰かを追いかけていたんだよ。",
-  "en": "",
+  "en": "There was this huge crowd of girls chasing somebody, and man, were they going at it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0441-29",
   "jp": "スペインの牛追い祭りか！　ってぐらいなんだぜ？",
-  "en": "",
+  "en": "It was like, what is this, the running of the bulls in Spain!?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0441-30",
   "jp": "文化祭でか？\\nそんな催し物あったっけ？",
-  "en": "",
+  "en": "At the Culture Festival? Was there an event like that?",
   "box": "message"
  },
  {
   "id": "ev0441-31",
   "jp": "いや、なかったはずだ。文化祭のスケジュールは\\nバッチリ頭に叩き込んでいたからな。",
-  "en": "",
+  "en": "Nope, there shouldn't have been. I had the whole Culture Festival schedule drilled into my head.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0441-32",
   "jp": "気になって仕方がなくなった俺は、\\n女子達の大群を掻き分けて先頭に出てみたんだ。",
-  "en": "",
+  "en": "I just had to know, so I pushed my way through the horde of girls and got out in front.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0441-33",
   "jp": "好奇心旺盛だなあ。",
-  "en": "",
+  "en": "You're one curious guy.",
   "box": "message"
  },
  {
   "id": "ev0441-34",
   "jp": "ヒジ鉄食らうわ、足は踏まれるわで散々だったよ。\\n‥‥まあ、そんなことはどうでもいいんだ。",
-  "en": "",
+  "en": "I got elbowed, I got my feet stepped on, it was brutal. ...Well, never mind that part.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0441-35",
   "jp": "先頭に出てみると、\\n猛スピードでダッシュしている女子の姿があった。",
-  "en": "",
+  "en": "When I got to the front, there was a girl dashing along at breakneck speed.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0441-36",
   "jp": "彼女たちが追いかけていたのは、\\n柴さんだったんだよ。お前の隣席の柴美波。",
-  "en": "",
+  "en": "The one they were all chasing was Shiba-san. Minami Shiba, who sits right next to you.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0441-37",
   "jp": "確かに、それはミステリーだな。",
-  "en": "",
+  "en": "Okay, that is a mystery.",
   "box": "message"
  },
  {
   "id": "ev0441-39",
   "jp": "丁度いいところに！\\nおい{p2}、柴さんに聞いてみろよ？",
-  "en": "",
+  "en": "Perfect timing! Hey, {p2}, why don't you ask Shiba-san?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0441-40",
   "jp": "あ、ああ。わかった。",
-  "en": "",
+  "en": "Y-Yeah. Okay.",
   "box": "message"
  },
  {
   "id": "ev0441-42",
   "jp": "どうしたんだ？二人とも。\\n私の顔に何かついているか？",
-  "en": "",
+  "en": "What is the matter, you two? Is there something on my face?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0441-44",
   "jp": "あのさ、柴さん。\\nちょっと聞きたいことがあるんだけど。",
-  "en": "",
+  "en": "Hey, Shiba-san. There's something I'd like to ask you.",
   "box": "message"
  },
  {
   "id": "ev0441-45",
   "jp": "何だ？",
-  "en": "",
+  "en": "What is it?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0441-46",
   "jp": "文化祭で女子の大群に追われてたって\\n話を聞いたんだけど、本当？",
-  "en": "",
+  "en": "I heard you were being chased by a horde of girls at the Culture Festival. Is that true?",
   "box": "message"
  },
  {
   "id": "ev0441-49",
   "jp": "すまないが、\\n聞かなかったことにしておいてくれ‥‥。",
-  "en": "",
+  "en": "I am sorry, but please pretend that you never heard of it...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0441-51",
   "jp": "‥‥{p2}よ。\\n今ぐらいのスピードだったんだぜ‥‥。",
-  "en": "",
+  "en": "...{p2}, my friend. That's about how fast she was going that day...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0441-53",
   "jp": "（‥‥柴さんに文化祭で何があったんだろうか？\\n　き、気になる！）",
-  "en": "",
+  "en": "(...What on earth happened to Shiba-san at the Culture Festival? I-I've got to know!)",
   "box": "message"
  }
 ]

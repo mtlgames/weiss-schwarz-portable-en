@@ -2,115 +2,115 @@
  {
   "id": "ev0518-22",
   "jp": "（ここか。\\n　呉尾先輩、やっぱり一人でランチか‥‥。）",
-  "en": "",
+  "en": "(So this is where she is. Kureo-senpai's having lunch by herself again...)",
   "box": "message"
  },
  {
   "id": "ev0518-25",
   "jp": "呉尾先輩、お昼をご一緒させてもらえませんか？",
-  "en": "",
+  "en": "Kureo-senpai, can I join you for lunch?",
   "box": "message"
  },
  {
   "id": "ev0518-27",
   "jp": "あっ、{family}君。\\nでも私と食べたら、きっとあなたに迷惑が‥‥。",
-  "en": "",
+  "en": "Ah, {family}-kun. But if you eat with me, I am sure to cause you trouble...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0518-29",
   "jp": "そんなことないですって、先輩！\\n一人で食べるより、きっと楽しいですよ！",
-  "en": "",
+  "en": "You won't, senpai, really! It's got to be more fun than eating alone!",
   "box": "message"
  },
  {
   "id": "ev0518-31",
   "jp": "ほら、アレクサンドロスを見てください。\\n僕の焼きそばパンを狙っていますよ？",
-  "en": "",
+  "en": "Look at Alexandros here. See how he's eyeing my yakisoba bread?",
   "box": "message"
  },
  {
   "id": "ev0518-32",
   "jp": "えっ！？\\nこ、こら、アレクサンドロス。",
-  "en": "",
+  "en": "Oh!? N-Now, Alexandros.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0518-33",
   "jp": "そう思いまして‥‥ジャジャーン！\\n焼きそばパンをもう一つ持って参りました。",
-  "en": "",
+  "en": "I had a feeling this would happen, so... ta-daaa! I brought along a second yakisoba bread.",
   "box": "message"
  },
  {
   "id": "ev0518-34",
   "jp": "ほらよ、アレクサンドロス。",
-  "en": "",
+  "en": "Here you go, Alexandros.",
   "box": "message"
  },
  {
   "id": "ev0518-35",
   "jp": "あ、アレクサンドロスったら！\\nプトレマイオスまで！",
-  "en": "",
+  "en": "G-Goodness, Alexandros! And you too, Ptolemaios!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0518-36",
   "jp": "ハハハ。両肩にふたりが乗って、\\n先輩の気分が少しわかりましたよ。",
-  "en": "",
+  "en": "Hahaha. With these two riding on my shoulders, I think I know a little of how you feel, senpai.",
   "box": "message"
  },
  {
   "id": "ev0518-41",
   "jp": "うふっ。\\n二人ともあなたの肩が心地よいと言っていますわ。",
-  "en": "",
+  "en": "Ufu. They both say that your shoulders are very comfortable.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0518-43",
   "jp": "そうですか！\\nよーしよし！お前らイイ奴だなあ。",
-  "en": "",
+  "en": "Oh yeah? There, there! You two are good guys, you know that?",
   "box": "message"
  },
  {
   "id": "ev0518-44",
   "jp": "（昼休みは動物たちとじゃれ合って過ごした。\\n　そして、教室に戻ってくると‥‥。）",
-  "en": "",
+  "en": "(I spent lunch break playing around with the animals. And then, when I got back to the classroom...)",
   "box": "message"
  },
  {
   "id": "ev0518-46",
   "jp": "よーお！　{p2}。\\nどこ行ってたんだよ？",
-  "en": "",
+  "en": "Heyyy, {p2}. Where've you been?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0518-47",
   "jp": "おう、{kishi}か？",
-  "en": "",
+  "en": "Oh, hey, {kishi}.",
   "box": "message"
  },
  {
   "id": "ev0518-48",
   "jp": "あれ？　お前の肩に触ったら何か手についたぞ？\\nクンクン‥‥。わっ！　くっせぇ！",
-  "en": "",
+  "en": "Huh? I touched your shoulder and got something on my hand. *Sniff, sniff*... Whoa! That reeks!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0518-49",
   "jp": "えっ？　マジで？\\n僕の肩に何かついてる？　‥‥ああっ！",
-  "en": "",
+  "en": "Huh? For real? Is there something on my shoulder? ...Aaah!",
   "box": "message"
  },
  {
   "id": "ev0518-50",
   "jp": "フンだらけじゃねえかー！\\nおいおい、マジ勘弁してくれよー！",
-  "en": "",
+  "en": "You've got poop all over you! Hey, man, seriously, give me a break!",
   "box": "message",
   "speaker": "岸"
  }

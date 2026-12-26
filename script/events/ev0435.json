@@ -2,46 +2,46 @@
  {
   "id": "ev0435-21",
   "jp": "あ、天珀さん。\\nなにしてたの？",
-  "en": "",
+  "en": "Oh, Ameku-san. What were you doing?",
   "box": "message"
  },
  {
   "id": "ev0435-23",
   "jp": "あら{family}君、こんにちは。\\n本の整理をしていたのよ。",
-  "en": "",
+  "en": "Oh, {family}-kun, hello. I was putting the books in order.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0435-25",
   "jp": "そっか‥‥\\nじゃあ、僕も手伝おうか？",
-  "en": "",
+  "en": "I see... Want me to help, then?",
   "box": "message"
  },
  {
   "id": "ev0435-26",
   "jp": "ええ。手伝ってくれるのなら助かるわ。\\nじゃあまず、そこに積んである本から‥‥",
-  "en": "",
+  "en": "Yes. It would be a great help if you did. Then first of all, start with the books stacked over there...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0435-28",
   "jp": "じゃあ‥‥次はあっちの山を‥‥。",
-  "en": "",
+  "en": "Then... next is that pile over there...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0435-30",
   "jp": "‥‥‥‥。\\n（まだあるのか‥‥。）",
-  "en": "",
+  "en": "...... (There's still more...?)",
   "box": "message"
  },
  {
   "id": "ev0435-31",
   "jp": "（‥‥と、天珀さんの本の整理を\\n　手伝って過ごした午後だった。）",
-  "en": "",
+  "en": "(...And so I spent the afternoon helping Ameku-san put the books in order.)",
   "box": "message"
  }
 ]

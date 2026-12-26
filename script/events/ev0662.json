@@ -2,123 +2,123 @@
  {
   "id": "ev0662-20",
   "jp": "（今日はここで食べようかな、焼きそばパン‥‥。）",
-  "en": "",
+  "en": "(Maybe I'll eat here today. Time for my yakisoba bread...)",
   "box": "message"
  },
  {
   "id": "ev0662-24",
   "jp": "待つのだ、{given}よ！",
-  "en": "",
+  "en": "Wait, {given}!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0662-26",
   "jp": "うわあっ！　あ、アリアどうしたの一体！？",
-  "en": "",
+  "en": "Whoa! A-Aria, what on earth is the matter!?",
   "box": "message"
  },
  {
   "id": "ev0662-27",
   "jp": "今日その方角を向いて食事をするのは、\\n凶相であるそうだ。",
-  "en": "",
+  "en": "It is said that to take a meal facing that direction today is an ill omen.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0662-28",
   "jp": "ええっ、そうなの！？",
-  "en": "",
+  "en": "What, really!?",
   "box": "message"
  },
  {
   "id": "ev0662-29",
   "jp": "こちらを向いて食べれば、\\n凶相を吉に転ずることができるぞ。",
-  "en": "",
+  "en": "If you face this way when you eat, you can turn the ill omen into good fortune.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0662-30",
   "jp": "食べるなら、こっちを向いて食べるのだ。",
-  "en": "",
+  "en": "If you are going to eat, face this way and eat.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0662-31",
   "jp": "（壁なんですけど‥‥。まあ、アリアが\\n　親切で言ってくれてるんだし、いっか。）",
-  "en": "",
+  "en": "(That's a wall, though... Well, Aria's only saying it to be nice, so why not?)",
   "box": "message"
  },
  {
   "id": "ev0662-32",
   "jp": "サンキュー、アリア。\\nじゃあ、こっち向いて食べるからね。",
-  "en": "",
+  "en": "Thanks, Aria. Okay, I'll face this way and eat, then.",
   "box": "message"
  },
  {
   "id": "ev0662-33",
   "jp": "うむ、是非そうするのだ。",
-  "en": "",
+  "en": "Mm, by all means, do so.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0662-34",
   "jp": "ところでアリア、その凶相とやらは\\nやっぱり天啓絡みだったりする？",
-  "en": "",
+  "en": "By the way, Aria, does this ill omen have something to do with a revelation from heaven, too?",
   "box": "message"
  },
  {
   "id": "ev0662-35",
   "jp": "その通りなのだ。天啓が{given}の\\n危機を知らせてくれたのだぞ。",
-  "en": "",
+  "en": "That is exactly right. A revelation from heaven informed me that you were in peril, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0662-36",
   "jp": "へえ～、なら天啓には感謝しないと、\\nもちろん、それを知らせてくれたアリアにもね。",
-  "en": "",
+  "en": "Huh, then I should be thankful to that revelation. And to you, of course, Aria, for telling me.",
   "box": "message"
  },
  {
   "id": "ev0662-37",
   "jp": "う、うむ。運命の人であるそなたが無事であれば、\\nわたしはそれで満足なのだ。",
-  "en": "",
+  "en": "M-Mm. So long as you, my destined one, are safe, I am satisfied with that.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0662-39",
   "jp": "ははは、それは嬉しいな。",
-  "en": "",
+  "en": "Hahaha, that makes me happy.",
   "box": "message"
  },
  {
   "id": "ev0662-40",
   "jp": "わたしも同感なのだ！",
-  "en": "",
+  "en": "I feel the same!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0662-41",
   "jp": "（とまあ、こんな経緯で壁の方を向きながら\\n　焼きそばパンを食べた。）",
-  "en": "",
+  "en": "(And, well, that's how I ended up eating my yakisoba bread while facing the wall.)",
   "box": "message"
  },
  {
   "id": "ev0662-42",
   "jp": "（しかし天啓か‥‥オカルトなモノだけど\\n　有効利用できれば便利なのかも知れないな。）",
-  "en": "",
+  "en": "(But revelations from heaven, huh...? They're occult stuff, but they might be handy if you could put them to good use.)",
   "box": "message"
  },
  {
   "id": "ev0662-43",
   "jp": "（そんな天啓を常に受けられるなんて、\\n　アリアは頭がいい以外にもすごいんだなあ。）",
-  "en": "",
+  "en": "(And Aria can receive those revelations all the time. She's amazing even apart from being smart, huh...)",
   "box": "message"
  }
 ]

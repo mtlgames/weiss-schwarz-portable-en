@@ -2,110 +2,110 @@
  {
   "id": "ev0774-19",
   "jp": "（もうすぐ体育祭か‥‥。この学園のことだから\\n　さぞやハイレベルなんだろうな。）",
-  "en": "",
+  "en": "(The Sports Festival's almost here... Knowing this academy, I bet the level's going to be sky-high.)",
   "box": "message"
  },
  {
   "id": "ev0774-22",
   "jp": "（だから少しでもクラスに貢献できるように\\n　走りこんで体力つけとかなくちゃな！）",
-  "en": "",
+  "en": "(So I need to do some running and build up my stamina, so I can help out my class at least a little!)",
   "box": "message"
  },
  {
   "id": "ev0774-24",
   "jp": "あ、こんにちはっす♪",
-  "en": "",
+  "en": "Oh, hello there♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0774-26",
   "jp": "ああ、こんにちは。もしかして、\\n{eg}も体育祭に向けてトレーニング？",
-  "en": "",
+  "en": "Oh, hello. Are you training for the Sports Festival too, {eg}?",
   "box": "message"
  },
  {
   "id": "ev0774-27",
   "jp": "ええ、まあ‥‥\\nだいたい、そんな感じですにゃ♪",
-  "en": "",
+  "en": "Yeah, well... More or less, meow♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0774-28",
   "jp": "へえ。じゃあ活躍期待してもいいのかな？",
-  "en": "",
+  "en": "Wow. Then can I expect great things from you?",
   "box": "message"
  },
  {
   "id": "ev0774-29",
   "jp": "か、活躍ですとな？　それはまあなんと言うか‥‥\\nフタを開けるまでわからんってヤツですわいな。",
-  "en": "",
+  "en": "G-Great things, ye say? Well, how to put it... Ye never can tell till the lid comes off, that's what it is.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0774-30",
   "jp": "この学園には、スポーツに優れた猛者が\\nあまたにひしめいておるからのう‥‥！",
-  "en": "",
+  "en": "For this academy be crawlin' with mighty warriors who excel at sports, ye see...!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0774-31",
   "jp": "まあ、それもそっか。",
-  "en": "",
+  "en": "Well, I guess that's true.",
   "box": "message"
  },
  {
   "id": "ev0774-32",
   "jp": "（さしもの{eg}も、\\n　この学園のエリートたちには苦戦するのかな？）",
-  "en": "",
+  "en": "(So even {eg} might have a hard time against this academy's elites?)",
   "box": "message"
  },
  {
   "id": "ev0774-33",
   "jp": "そういう{given}さんは、\\n活躍できそうっすか？",
-  "en": "",
+  "en": "What about you, {given}-san? Think you'll do great things?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0774-34",
   "jp": "いや、その自信がないから\\nいまさら走りこみなんてしてるわけで。",
-  "en": "",
+  "en": "No, I'm not confident I will, and that's why I'm out here running at this late stage.",
   "box": "message"
  },
  {
   "id": "ev0774-35",
   "jp": "なるほどなるほど。\\nでも出番は拝見させてもらおうかな。",
-  "en": "",
+  "en": "I see, I see. But maybe I'll come and watch when it's your turn.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0774-36",
   "jp": "ははは、なら無様なところは見せられないなあ。",
-  "en": "",
+  "en": "Hahaha, then I can't let you see me make a fool of myself.",
   "box": "message"
  },
  {
   "id": "ev0774-37",
   "jp": "その意気や良し！　でござる。\\n‥‥では私は、これにてドロン仕りますっす。",
-  "en": "",
+  "en": "That's the spirit, good sir! ...And now, I shall hereby vanish in a puff of smoke.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0774-39",
   "jp": "うん。お互いに頑張ろうね。",
-  "en": "",
+  "en": "Yeah. Let's both do our best.",
   "box": "message"
  },
  {
   "id": "ev0774-40",
   "jp": "（これはますます遅れを取る事ができなくなったぞ。\\n　予定よりも走る量を増やしてみるかな。）",
-  "en": "",
+  "en": "(Now I really can't afford to fall behind. Maybe I'll run even more than I planned.)",
   "box": "message"
  }
 ]

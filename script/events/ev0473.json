@@ -2,66 +2,66 @@
  {
   "id": "ev0473-19",
   "jp": "柴さん、おはよう。",
-  "en": "",
+  "en": "Good morning, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0473-23",
   "jp": "ああ、おはよう。{family}君。",
-  "en": "",
+  "en": "Ah, good morning, {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0473-25",
   "jp": "{family}君。\\n昨日の古典の解答は見事だったな。",
-  "en": "",
+  "en": "{family}-kun. The answer you gave in classics yesterday was splendid.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0473-26",
   "jp": "いやいや、たまたまだよ。",
-  "en": "",
+  "en": "Nah, I just got lucky.",
   "box": "message"
  },
  {
   "id": "ev0473-27",
   "jp": "柴さんこそ抜き打ちテストの結果、\\n９８点でしょ！？　すごいよ！",
-  "en": "",
+  "en": "What about you, Shiba-san? You got 98 points on the pop quiz, right!? That's amazing!",
   "box": "message"
  },
  {
   "id": "ev0473-28",
   "jp": "あ、ありがとう。",
-  "en": "",
+  "en": "Th-Thank you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0473-29",
   "jp": "柴さんって文武両道だよね。\\n尊敬するよ。",
-  "en": "",
+  "en": "You're great at both studies and sports, Shiba-san. I really respect that.",
   "box": "message"
  },
  {
   "id": "ev0473-30",
   "jp": "しかし、ケアレスミスをしてしまった。\\n自戒しなければと思っているよ。",
-  "en": "",
+  "en": "However, I made a careless mistake. I must take myself to task for it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0473-32",
   "jp": "こういった不注意は、\\n剣術の技にも影響を及ぼすからな。",
-  "en": "",
+  "en": "Such inattention will affect my swordsmanship as well.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0473-35",
   "jp": "（柴さんって、本当にストイックなんだなあ）",
-  "en": "",
+  "en": "(Shiba-san really is hard on herself.)",
   "box": "message"
  }
 ]

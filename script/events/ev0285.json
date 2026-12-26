@@ -2,45 +2,45 @@
  {
   "id": "ev0285-22",
   "jp": "おはよう、{eg}。\\n今、朝食、終わったの？",
-  "en": "",
+  "en": "Good morning, {eg}. Did you just finish breakfast?",
   "box": "message"
  },
  {
   "id": "ev0285-32",
   "jp": "あっちゃあ～～。\\n今日はこれから友達と買い物の約束したアルよ。",
-  "en": "",
+  "en": "Ohhh nooo. Today I already make promise, go shopping with friend, yes.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0285-34",
   "jp": "そうなんだ‥‥。\\nじゃあ、しょうがないね‥‥。",
-  "en": "",
+  "en": "Oh, I see... Well, that can't be helped, then...",
   "box": "message"
  },
  {
   "id": "ev0285-35",
   "jp": "ほんと、申し訳ない。\\nまた今度誘ってくんなまし‥‥。",
-  "en": "",
+  "en": "I'm really sorry. Pray grace me with another invitation someday, kind sir...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0285-37",
   "jp": "あ‥‥うん。じゃあ、またね‥‥。",
-  "en": "",
+  "en": "Oh... sure. See you later, then...",
   "box": "message"
  },
  {
   "id": "ev0285-38",
   "jp": "（うーん‥‥当てが外れたな‥‥。）",
-  "en": "",
+  "en": "(Hmm... That didn't go the way I'd hoped...)",
   "box": "message"
  },
  {
   "id": "ev0285-39",
   "jp": "（ひとりで海ってのも空しいし、\\n　今日は部屋でダラダラするかな‥‥。）",
-  "en": "",
+  "en": "(Going to the beach by myself would just be sad. Maybe I'll laze around in my room today...)",
   "box": "message"
  }
 ]

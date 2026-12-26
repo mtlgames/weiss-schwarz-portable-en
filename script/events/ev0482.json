@@ -2,98 +2,98 @@
  {
   "id": "ev0482-19",
   "jp": "あれ？　柴さん、珍しいね。\\nファッション誌なんて読んじゃって。",
-  "en": "",
+  "en": "Huh? That's unusual, Shiba-san. You're reading a fashion magazine?",
   "box": "message"
  },
  {
   "id": "ev0482-23",
   "jp": "なっ！　{family}君、違うぞ。\\nこれは私のではないんだ！",
-  "en": "",
+  "en": "Wha-! {family}-kun, you are mistaken. This is not mine!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0482-25",
   "jp": "剣道部の後輩が部室に置き忘れていたので、\\n今から届けに行こうと思っていたんだ。",
-  "en": "",
+  "en": "A younger student in the kendo club left it behind in the clubroom, and I was just on my way to return it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0482-26",
   "jp": "で、ちょっと中を覗いていたんだね！",
-  "en": "",
+  "en": "And you were taking a little peek inside, right?",
   "box": "message"
  },
  {
   "id": "ev0482-27",
   "jp": "なっ！",
-  "en": "",
+  "en": "Wha-!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0482-29",
   "jp": "ごめん、ごめん。\\nそういえば、柴さんは普段はどんな服を着ているの？",
-  "en": "",
+  "en": "Sorry, sorry. By the way, what kind of clothes do you usually wear, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0482-30",
   "jp": "私か？\\nあまり華美な服装は避けているのだが‥‥。",
-  "en": "",
+  "en": "I? I tend to avoid anything too showy...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0482-31",
   "jp": "じゃあ、あまりこういう可愛い服は着ないの？",
-  "en": "",
+  "en": "So you don't really wear cute clothes like these?",
   "box": "message"
  },
  {
   "id": "ev0482-32",
   "jp": "き、着るはずないだろう！\\nこんな装飾が過ぎる服など！",
-  "en": "",
+  "en": "O-Of course I do not! Not clothes with such excessive frills!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0482-33",
   "jp": "結構、似合うと思うんだけどなあ。",
-  "en": "",
+  "en": "I think they'd look pretty good on you, though.",
   "box": "message"
  },
  {
   "id": "ev0482-34",
   "jp": "そ、そうか？\\nあ、ありがとう‥‥。",
-  "en": "",
+  "en": "D-Do you? Th-Thank you...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0482-35",
   "jp": "僕のファッションセンスなんて、\\nアテにならないかもしれないけどね！",
-  "en": "",
+  "en": "Then again, my fashion sense might not be all that reliable!",
   "box": "message"
  },
  {
   "id": "ev0482-36",
   "jp": "では、私はこの雑誌を返しに行ってくるから‥‥。",
-  "en": "",
+  "en": "Well then, I shall go and return this magazine...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0482-38",
   "jp": "うん、わかった。じゃあね。",
-  "en": "",
+  "en": "Okay, got it. See you.",
   "box": "message"
  },
  {
   "id": "ev0482-39",
   "jp": "（柴さんもやっぱり年頃の女の子なんだなあ。）",
-  "en": "",
+  "en": "(I guess Shiba-san's like any other girl her age after all.)",
   "box": "message"
  }
 ]

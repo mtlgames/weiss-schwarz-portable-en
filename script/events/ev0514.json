@@ -2,123 +2,123 @@
  {
   "id": "ev0514-20",
   "jp": "（あれ？　呉尾先輩だ。\\n　スコップなんて持ってどうしたんだろう？）",
-  "en": "",
+  "en": "(Huh? It's Kureo-senpai. What's she doing with a shovel?)",
   "box": "message"
  },
  {
   "id": "ev0514-23",
   "jp": "（なんか悲しそうだったな‥‥。\\n　放課後に様子を見に行ってみるか。）",
-  "en": "",
+  "en": "(She looked kind of sad... I'll go check on her after school.)",
   "box": "message"
  },
  {
   "id": "ev0514-24",
   "jp": "（はー、今日も一日お疲れさまっと。\\n　ちょっと呉尾先輩を探してみるか‥‥。）",
-  "en": "",
+  "en": "(Phew, that's another day done. Now, let's go look for Kureo-senpai...)",
   "box": "message"
  },
  {
   "id": "ev0514-26",
   "jp": "よいっしょ。",
-  "en": "",
+  "en": "Heave-ho.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0514-27",
   "jp": "よいっしょ。　よいっしょ。",
-  "en": "",
+  "en": "Heave-ho. Heave-ho.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0514-28",
   "jp": "（いた！　呉尾先輩だ。\\n　スコップで地面に穴を掘っているのか？）",
-  "en": "",
+  "en": "(There she is! Kureo-senpai's digging a hole in the ground with that shovel?)",
   "box": "message"
  },
  {
   "id": "ev0514-29",
   "jp": "呉尾先輩？",
-  "en": "",
+  "en": "Kureo-senpai?",
   "box": "message"
  },
  {
   "id": "ev0514-32",
   "jp": "地面に穴を掘ったりして、どうしたんですか？",
-  "en": "",
+  "en": "Why are you digging a hole in the ground?",
   "box": "message"
  },
  {
   "id": "ev0514-33",
   "jp": "お墓を作ってあげているんです。\\nほら、そこにいる‥‥。",
-  "en": "",
+  "en": "I am making a grave. For the little one over there...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0514-34",
   "jp": "野兎ですか。",
-  "en": "",
+  "en": "A wild rabbit?",
   "box": "message"
  },
  {
   "id": "ev0514-35",
   "jp": "学園の敷地に迷い込んで、\\nそのまま亡くなってしまったらしいんです。",
-  "en": "",
+  "en": "It seems she strayed onto the academy grounds and passed away here.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0514-36",
   "jp": "可哀想だからとむらってあげたくて、\\n埋めてお墓を作ってあげようと思ったんです。",
-  "en": "",
+  "en": "I felt so sorry for her that I wanted to give her a proper burial and make her a grave.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0514-37",
   "jp": "でもなかなか上手くいかなくて‥‥。",
-  "en": "",
+  "en": "But I am having such trouble with it...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0514-38",
   "jp": "先輩、スコップを貸してください。",
-  "en": "",
+  "en": "Senpai, please lend me the shovel.",
   "box": "message"
  },
  {
   "id": "ev0514-39",
   "jp": "えっ、でも‥‥。",
-  "en": "",
+  "en": "Oh, but...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0514-40",
   "jp": "手伝います！\\n任せてください、男ですから！",
-  "en": "",
+  "en": "I'll help! Leave it to me. I'm a guy, after all!",
   "box": "message"
  },
  {
   "id": "ev0514-41",
   "jp": "ふー、出来ました。\\nこんな感じですかね。",
-  "en": "",
+  "en": "Phew, all done. How does this look?",
   "box": "message"
  },
  {
   "id": "ev0514-42",
   "jp": "ありがとうございます。とても立派なお墓です。\\nきっと彼女も喜びます‥‥。",
-  "en": "",
+  "en": "Thank you very much. It is a splendid grave. I am sure she is pleased, too...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0514-44",
   "jp": "黙とうしましょうか？",
-  "en": "",
+  "en": "Should we have a moment of silence?",
   "box": "message"
  },
  {
@@ -131,40 +131,40 @@
  {
   "id": "ev0514-48",
   "jp": "{family}君は、優しいですね。",
-  "en": "",
+  "en": "You are so kind, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0514-49",
   "jp": "そんなことないですよ。\\n‥‥僕は、先輩の優しさに感銘を受けたんです。",
-  "en": "",
+  "en": "No, I'm not. ...It's your kindness that moved me, senpai.",
   "box": "message"
  },
  {
   "id": "ev0514-50",
   "jp": "そんな！\\n‥‥私なんて‥‥あなたに比べたら。",
-  "en": "",
+  "en": "Goodness, no! ...I am nothing... compared to you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0514-54",
   "jp": "いてーー！\\n（ムカデに噛まれたみたいだ。）",
-  "en": "",
+  "en": "OWWW! (I think a centipede just bit me.)",
   "box": "message"
  },
  {
   "id": "ev0514-55",
   "jp": "早く保健室に行かないと！",
-  "en": "",
+  "en": "We must get you to the infirmary at once!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0514-56",
   "jp": "（とほほ‥‥。せっかくイイ雰囲気だったのに。）",
-  "en": "",
+  "en": "(Aww, man... And just when the mood was getting so nice, too.)",
   "box": "message"
  }
 ]

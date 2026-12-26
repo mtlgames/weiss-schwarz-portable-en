@@ -2,94 +2,94 @@
  {
   "id": "ev0634-23",
   "jp": "{given}くん、\\n今日も一日おつかれさま～♪",
-  "en": "",
+  "en": "{given}-kun, good work again todaaay♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0634-25",
   "jp": "ちょっと聞きたいんだけどさ、\\n史緒ちゃんの好きなタイプってどんな人？",
-  "en": "",
+  "en": "There's something I wanted to ask. What kind of person is your type, Shio-chan?",
   "box": "message"
  },
  {
   "id": "ev0634-26",
   "jp": "うふふ、いきなり来たね！　\\n{given}くん、お得意のハラスメント発言！",
-  "en": "",
+  "en": "Ufufu, there it is! One of your trademark harassing remarks, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0634-27",
   "jp": "なんだよ、史緒ちゃん！　僕、お得意のって！？\\n（そ、そんなにしてるのか、自分‥‥！？）",
-  "en": "",
+  "en": "What do you mean, my trademark, Shio-chan!? (D-Do I really do it that much...!?)",
   "box": "message"
  },
  {
   "id": "ev0634-28",
   "jp": "胸に手を当てて、よーく思い出してご覧なさい。",
-  "en": "",
+  "en": "Put your hand on your heart, and think back veeery carefully.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0634-30",
   "jp": "って、本当に胸に手を当てちゃったじゃないか！\\n別に他意はないんだよ。ふと気になっただけ。",
-  "en": "",
+  "en": "Hey, I actually put my hand on my heart! I didn't mean anything by it. I was just curious.",
   "box": "message"
  },
  {
   "id": "ev0634-31",
   "jp": "好きなタイプか～。\\n恥ずかしいよ、{given}くん。",
-  "en": "",
+  "en": "My type, huuuh. That's embarrassing, {given}-kun.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0634-32",
   "jp": "いいじゃん。\\n教えてよ、お願い！",
-  "en": "",
+  "en": "Come on. Tell me, please!",
   "box": "message"
  },
  {
   "id": "ev0634-33",
   "jp": "わかったよ。\\n特別に教えてあげる。",
-  "en": "",
+  "en": "Okay. I'll tell you, just this once.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0634-34",
   "jp": "‥‥‥‥えーとね。",
-  "en": "",
+  "en": "....Well, let's see.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0634-35",
   "jp": "カードゲームをしてて楽しいひとがいいな。",
-  "en": "",
+  "en": "I'd like somebody who's fun to play card games with.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0634-36",
   "jp": "というかカードゲームは誰とやっても楽しいから、\\nみ～んな大好きだよ♪",
-  "en": "",
+  "en": "Actually, card games are fun no matter who I play with, so I love eeeverybody♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0634-37",
   "jp": "そんな感じ！\\n‥‥じゃあ、私は用事があるから行くね！",
-  "en": "",
+  "en": "Something like that! ...Okay, I've got something to do, so I'm going now!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0634-39",
   "jp": "（‥‥史緒ちゃんに上手くあしらわれちゃったよ。）",
-  "en": "",
+  "en": "(...Shio-chan dodged that one pretty neatly.)",
   "box": "message"
  }
 ]

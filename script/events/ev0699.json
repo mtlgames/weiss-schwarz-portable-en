@@ -2,196 +2,196 @@
  {
   "id": "ev0699-19",
   "jp": "{family}君！\\nどういう事ですか、一体！？",
-  "en": "",
+  "en": "{family}-kun! What is the meaning of this!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0699-23",
   "jp": "え‥‥どういうことって‥‥なにが？\\n（なんか出遭い頭に雷落ちてきたよ！？）",
-  "en": "",
+  "en": "Huh...? The meaning of... what? (I just ran into her, and I'm already getting chewed out!?)",
   "box": "message"
  },
  {
   "id": "ev0699-25",
   "jp": "どうしたもこうしたもありません！\\n要やり直し！",
-  "en": "",
+  "en": "Don't you 'what' me! Do it over!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0699-26",
   "jp": "う‥‥。\\n（大体の事情は察した‥‥。）",
-  "en": "",
+  "en": "Ugh... (I think I've got a pretty good idea what this is about...)",
   "box": "message"
  },
  {
   "id": "ev0699-27",
   "jp": "あなたの担当箇所の清掃ですが、\\nまだ汚れが残っているじゃないの！",
-  "en": "",
+  "en": "It's about the area you were assigned to clean. There is still dirt left there!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0699-28",
   "jp": "黒くこびりついたのと、\\n物影に隠れた部分が！",
-  "en": "",
+  "en": "The black bits caked on, and the parts hidden out of sight!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0699-29",
   "jp": "今すぐに！　戻って再清掃して下さい！",
-  "en": "",
+  "en": "Go back right now! And clean it again!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0699-30",
   "jp": "ゴメン、物影ってどの部分？\\nまったく気付かなかったんだけど。",
-  "en": "",
+  "en": "Sorry, which part's hidden out of sight? I didn't notice it at all.",
   "box": "message"
  },
  {
   "id": "ev0699-31",
   "jp": "私には一瞬で分かりましたけど。\\nゴミ箱の裏側です！",
-  "en": "",
+  "en": "It took me but a moment to see it. Behind the trash can!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0699-33",
   "jp": "そこは普通気付かないって。",
-  "en": "",
+  "en": "Nobody would normally notice there.",
   "box": "message"
  },
  {
   "id": "ev0699-34",
   "jp": "なら{family}君の\\n集中力が足りていないのです。",
-  "en": "",
+  "en": "Then you are not concentrating hard enough, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0699-35",
   "jp": "殺人現場を捜索する、科学特捜班の鑑識のように、\\nち密かつ精魂を込めて掃除をするように！",
-  "en": "",
+  "en": "Clean as meticulously as a forensic investigator searching a murder scene, and put your heart and soul into it!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0699-36",
   "jp": "んな無茶な‥‥。",
-  "en": "",
+  "en": "That's asking way too much...",
   "box": "message"
  },
  {
   "id": "ev0699-37",
   "jp": "例えるなら、あなたの怠慢で事件の重要な証拠が\\n闇に消えてしまいそうだったのと同然だったのよ！",
-  "en": "",
+  "en": "To put it another way, it's as if crucial evidence in the case had nearly vanished into darkness through your negligence!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0699-38",
   "jp": "（僕、そんなスーパー鑑識並の\\n　集中力は持ち合わせてないよ。）",
-  "en": "",
+  "en": "(I don't come equipped with super-forensics levels of concentration.)",
   "box": "message"
  },
  {
   "id": "ev0699-39",
   "jp": "あと、黒い汚れについてですけれど‥‥",
-  "en": "",
+  "en": "Also, regarding the black stains...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0699-40",
   "jp": "‥‥でもさ、あの黒い汚れって\\nどう見ても特殊な薬品が必要だったよ？",
-  "en": "",
+  "en": "...But listen, those black stains obviously needed some kind of special chemical.",
   "box": "message"
  },
  {
   "id": "ev0699-41",
   "jp": "生徒による日課の掃除時間では、\\nさすがに手が出ないって。",
-  "en": "",
+  "en": "There's no way students can deal with that during the daily cleaning time.",
   "box": "message"
  },
  {
   "id": "ev0699-42",
   "jp": "なら、研究棟の薬品庫へ取りに行けばいいじゃない！\\n必ず汚れを落とす成分の物が有るはずです。",
-  "en": "",
+  "en": "Then go and get some from the chemical storeroom in the Research Building! They must have something that removes stains.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0699-43",
   "jp": "でも‥‥頼み辛いよ‥‥それ。",
-  "en": "",
+  "en": "But... that's kind of hard to ask for...",
   "box": "message"
  },
  {
   "id": "ev0699-44",
   "jp": "そういう事なら、いいでしょう。\\n私が一緒に取りに行ってあげる。",
-  "en": "",
+  "en": "If that is the problem, very well. I will go and get it with you.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0699-45",
   "jp": "え‥‥？\\nそれは助かるけど‥‥いいの？",
-  "en": "",
+  "en": "Huh...? That'd be a big help, but... are you sure?",
   "box": "message"
  },
  {
   "id": "ev0699-46",
   "jp": "学園の美化のためです。\\nこちらも多少の労苦は覚悟の上です。",
-  "en": "",
+  "en": "It is for the beautification of the academy. I am prepared to go to a little trouble for it myself.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0699-48",
   "jp": "では、薬品庫に行きましょうか。",
-  "en": "",
+  "en": "Now, shall we go to the chemical storeroom?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0699-50",
   "jp": "（そんなこんなで、研究棟の薬品庫で\\n　薬品をもらい、再清掃に向かった。）",
-  "en": "",
+  "en": "(So we got the chemicals from the chemical storeroom in the Research Building and headed back to clean again.)",
   "box": "message"
  },
  {
   "id": "ev0699-51",
   "jp": "（そして、天珀さんと一緒に掃除をして、さっきとは\\n　比べ物にならない程の結果を生み出せた。）",
-  "en": "",
+  "en": "(Then I cleaned together with Ameku-san, and the results were so good you couldn't even compare them to before.)",
   "box": "message"
  },
  {
   "id": "ev0699-52",
   "jp": "（しかし‥‥掃除のためにここまでできちゃう\\n　天珀さん‥‥やっぱりすごいよ。）",
-  "en": "",
+  "en": "(Still... going this far just for the sake of cleaning... Ameku-san really is something else.)",
   "box": "message"
  },
  {
   "id": "ev0699-53",
   "jp": "（それに、天珀さんも満足そうな顔も見れたし、\\n　今回はこれでよかったかな‥‥。）",
-  "en": "",
+  "en": "(Besides, I got to see Ameku-san looking satisfied, too, so I guess it all worked out this time...)",
   "box": "message"
  },
  {
   "id": "ev0699-54",
   "jp": "では、次回は別の場所にあった\\n汚れをとる薬品を借りに行きましょうか。",
-  "en": "",
+  "en": "Now then, next time, shall we go and borrow a chemical that removes the stains I found in another spot?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0699-55",
   "jp": "（ええ～っ！？　まだ続くのこの流れ！）",
-  "en": "",
+  "en": "(Whaaat!? This is still going!?)",
   "box": "message"
  }
 ]

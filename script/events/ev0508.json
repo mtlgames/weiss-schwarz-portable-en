@@ -2,96 +2,96 @@
  {
   "id": "ev0508-19",
   "jp": "（あれ？　呉尾先輩だ。\\n　お昼休みにこんなところでランチかな。）",
-  "en": "",
+  "en": "(Huh? It's Kureo-senpai. Is she having her lunch way out here?)",
   "box": "message"
  },
  {
   "id": "ev0508-22",
   "jp": "（一人で昼食なんて寂しくないのかな‥‥。\\n　ちょっと声を掛けてみるか。）",
-  "en": "",
+  "en": "(Doesn't she get lonely, eating lunch all by herself...? Maybe I'll go say hi.)",
   "box": "message"
  },
  {
   "id": "ev0508-23",
   "jp": "呉尾先輩、お昼ご飯ですか？",
-  "en": "",
+  "en": "Are you having lunch, Kureo-senpai?",
   "box": "message"
  },
  {
   "id": "ev0508-25",
   "jp": "あら、{family}君。\\nどうしてこんなところに？",
-  "en": "",
+  "en": "Oh, {family}-kun. What are you doing out here?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0508-27",
   "jp": "焼きそばパンをゲットして、\\n今から教室に戻るところだったんです。",
-  "en": "",
+  "en": "I got my hands on some yakisoba bread, and I was just heading back to the classroom.",
   "box": "message"
  },
  {
   "id": "ev0508-28",
   "jp": "でも先輩がお一人なら‥‥。\\nよければお昼を一緒に食べませんか？",
-  "en": "",
+  "en": "But if you're by yourself, senpai... would you like to have lunch together?",
   "box": "message"
  },
  {
   "id": "ev0508-29",
   "jp": "いえ、あの‥‥私は。",
-  "en": "",
+  "en": "No, um... I...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0508-31",
   "jp": "‥‥私は一人で大丈夫ですから。",
-  "en": "",
+  "en": "...I am fine by myself.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0508-33",
   "jp": "そうですか。",
-  "en": "",
+  "en": "Oh, okay.",
   "box": "message"
  },
  {
   "id": "ev0508-34",
   "jp": "あの‥‥{family}君。\\nお気遣い、ありがとうございます。",
-  "en": "",
+  "en": "Um... {family}-kun. Thank you for your concern.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0508-36",
   "jp": "では、私はこれで。",
-  "en": "",
+  "en": "Well then, I must be going.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0508-37",
   "jp": "お邪魔してすみませんでした。",
-  "en": "",
+  "en": "I'm sorry I bothered you.",
   "box": "message"
  },
  {
   "id": "ev0508-38",
   "jp": "（先輩って結構、一人きりのことが多いけど‥‥。\\n　寂しくないのかなあ。）",
-  "en": "",
+  "en": "(Senpai's alone an awful lot of the time... Doesn't she get lonely?)",
   "box": "message"
  },
  {
   "id": "ev0508-39",
   "jp": "（あれ？　僕の焼きそばパンはどこだ！？）",
-  "en": "",
+  "en": "(Huh? Where'd my yakisoba bread go!?)",
   "box": "message"
  },
  {
   "id": "ev0508-40",
   "jp": "（あーー！\\n　サルのアレクサンドロスに盗まれたんだ！）",
-  "en": "",
+  "en": "(Aaah! That monkey Alexandros stole it!)",
   "box": "message"
  }
 ]

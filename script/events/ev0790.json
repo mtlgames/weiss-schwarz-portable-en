@@ -2,100 +2,100 @@
  {
   "id": "ev0790-24",
   "jp": "{given}さん、どもどもっすよ～♪",
-  "en": "",
+  "en": "{given}-san, hey, hey there♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0790-26",
   "jp": "あ、今日はずいぶんと機嫌がいいね。",
-  "en": "",
+  "en": "Oh, you're in a really good mood today.",
   "box": "message"
  },
  {
   "id": "ev0790-27",
   "jp": "ええ♪　ネットでよきものを教えてもらい、\\nそれを検索してたところっすから！",
-  "en": "",
+  "en": "Yup♪ Somebody online told me about a wondrous thing, and I was just searchin' for it!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0790-28",
   "jp": "それ、どんなものなの？\\nよければ教えてよ。",
-  "en": "",
+  "en": "What sort of thing is it? Tell me, if you don't mind.",
   "box": "message"
  },
  {
   "id": "ev0790-29",
   "jp": "モチのロンでありんすよ♪\\n見てみてつかーさい、これっす♪",
-  "en": "",
+  "en": "You betcha, darlin'♪ Lookie, lookie here, this is it♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0790-31",
   "jp": "えーと、どれどれ‥‥\\nあ、これは雪うさぎだね。",
-  "en": "",
+  "en": "Umm, let's see... Oh, that's a snow rabbit.",
   "box": "message"
  },
  {
   "id": "ev0790-32",
   "jp": "そうっす。これまた、なんとも日本的な\\n可愛らしさに満ちておりますもんで‥‥。",
-  "en": "",
+  "en": "Yup. They're just brimmin' with a cuteness that's oh so very Japanese, ya see...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0790-33",
   "jp": "色々な画像を見てたワケなんすよね。",
-  "en": "",
+  "en": "So I was lookin' at all sorts of pictures of 'em.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0790-34",
   "jp": "確かにかわいいよね、雪うさぎって。\\nでも、日本的って‥‥？",
-  "en": "",
+  "en": "Snow rabbits sure are cute. But what do you mean, Japanese...?",
   "box": "message"
  },
  {
   "id": "ev0790-35",
   "jp": "小さく出しゃばらず、ひっそりと佇んでるのが\\nまさにそう！　って感じなんだよ。",
-  "en": "",
+  "en": "They're small and don't try to stand out, just sittin' there quietly. That's exactly what makes me go \"That's it!\"",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0790-36",
   "jp": "それでいてこの存在感と、\\nシンプルながらも洗練された完成形！",
-  "en": "",
+  "en": "And yet they've got such presence, and a finished form that's simple but so refined!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0790-37",
   "jp": "いやあ、雪が降った時には\\n是非とも私も作ってみたいなあ‥‥しみじみ。",
-  "en": "",
+  "en": "Ahh, when it snows, I'd sure love to make one myself... It warms the heart.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0790-38",
   "jp": "うん、小道の脇とかにふといると\\nほっこりしちゃうよね。",
-  "en": "",
+  "en": "Yeah, when you happen to spot one by the side of a path, it gives you a warm, fuzzy feeling.",
   "box": "message"
  },
  {
   "id": "ev0790-39",
   "jp": "完全に同意っす！",
-  "en": "",
+  "en": "I agree completely!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0790-41",
   "jp": "（‥‥と、{eg}と一緒に\\n　雪うさぎの話題で盛り上がった。）",
-  "en": "",
+  "en": "(...And so {eg} and I had a great time talking about snow rabbits.)",
   "box": "message"
  }
 ]

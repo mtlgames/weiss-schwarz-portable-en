@@ -2,97 +2,97 @@
  {
   "id": "ev0513-19",
   "jp": "お疲れさまです、呉尾先輩。",
-  "en": "",
+  "en": "Hello, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0513-23",
   "jp": "あっ、{family}君ですか‥‥。",
-  "en": "",
+  "en": "Ah, {family}-kun. It is you...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0513-25",
   "jp": "だんだんと暑くなってきましたね。\\n先輩も気をつけてくださいね。",
-  "en": "",
+  "en": "It's really starting to get hot, isn't it? Take care of yourself, senpai.",
   "box": "message"
  },
  {
   "id": "ev0513-27",
   "jp": "先輩？\\n‥‥どうしたんですか？",
-  "en": "",
+  "en": "Senpai? ...What's wrong?",
   "box": "message"
  },
  {
   "id": "ev0513-28",
   "jp": "あの、{family}君。",
-  "en": "",
+  "en": "Um, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0513-31",
   "jp": "私、あなたにご迷惑をかけていないか心配です。",
-  "en": "",
+  "en": "I am worried that I may be causing you trouble.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0513-32",
   "jp": "この前の私と関わると不幸になるって話ですか？\\n何言ってるんですか！　大丈夫ですって。",
-  "en": "",
+  "en": "You mean what you told me before, that people around you end up unhappy? Come on! I'm fine, really.",
   "box": "message"
  },
  {
   "id": "ev0513-34",
   "jp": "もしその話が本当だったとしたら、\\nその分、幸運になるよう努力しますよ！",
-  "en": "",
+  "en": "And even if it did turn out to be true, I'd just work that much harder to be lucky!",
   "box": "message"
  },
  {
   "id": "ev0513-35",
   "jp": "でも、どうやって？",
-  "en": "",
+  "en": "But how would you do that?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0513-36",
   "jp": "そうだなあ‥‥。",
-  "en": "",
+  "en": "Let's see...",
   "box": "message"
  },
  {
   "id": "ev0513-37",
   "jp": "図書館で風水の本を読み漁りますし、\\n中庭で四葉のクローバーを探してみます！",
-  "en": "",
+  "en": "I'll read every feng shui book in the library, and I'll go hunting for four-leaf clovers in the courtyard!",
   "box": "message"
  },
  {
   "id": "ev0513-38",
   "jp": "{p1}君は、とても強い方なんですね。",
-  "en": "",
+  "en": "You are a very strong person, {p1}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0513-39",
   "jp": "そんなことないですよ。\\nちゃらんぽらんで楽天家ってだけですよ。",
-  "en": "",
+  "en": "No, I'm really not. I'm just a happy-go-lucky slacker, that's all.",
   "box": "message"
  },
  {
   "id": "ev0513-41",
   "jp": "うふっ。\\nプトレマイオスもその通りだと言っていますわ。",
-  "en": "",
+  "en": "Ufu. Ptolemaios says that you are quite right about that.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0513-43",
   "jp": "（うぐっ！‥‥動物に言われると、\\n　何かすごく馬鹿にされた気分がするなあ。）",
-  "en": "",
+  "en": "(Urk! ...When an animal says it, I feel like I'm really being made fun of.)",
   "box": "message"
  }
 ]

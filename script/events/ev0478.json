@@ -2,141 +2,141 @@
  {
   "id": "ev0478-20",
   "jp": "うーーーん！",
-  "en": "",
+  "en": "Nnnnngh!",
   "box": "message"
  },
  {
   "id": "ev0478-23",
   "jp": "（まだこんな時間か‥‥。）",
-  "en": "",
+  "en": "(It's still this early...?)",
   "box": "message"
  },
  {
   "id": "ev0478-24",
   "jp": "（いい天気だし、自主練でもしに行こう。）",
-  "en": "",
+  "en": "(The weather's nice. I think I'll go do some training on my own.)",
   "box": "message"
  },
  {
   "id": "ev0478-28",
   "jp": "あっ、柴さん。おはよう。\\n柴さんも今来たところ？",
-  "en": "",
+  "en": "Oh, Shiba-san. Good morning. Did you just get here, too?",
   "box": "message"
  },
  {
   "id": "ev0478-29",
   "jp": "ああ。今朝はランニングでもしようかと思ってね。",
-  "en": "",
+  "en": "Yes. I thought I would go for a run this morning.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0478-30",
   "jp": "実は僕もなんだ。\\nもしよかったら一緒に走らない？",
-  "en": "",
+  "en": "Actually, me too. If you like, want to run together?",
   "box": "message"
  },
  {
   "id": "ev0478-31",
   "jp": "別に構わないが。",
-  "en": "",
+  "en": "I do not mind.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0478-33",
   "jp": "ハアッ！　ハアッ！　ハアッ！",
-  "en": "",
+  "en": "Hahh! Hahh! Hahh!",
   "box": "message"
  },
  {
   "id": "ev0478-34",
   "jp": "大丈夫か？　{family}君。\\n私はもう３周するつもりだが。",
-  "en": "",
+  "en": "Are you all right, {family}-kun? I intend to run 3 more laps.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0478-36",
   "jp": "（まじっすか！　‥‥さすがだなあ、柴さん。\\n　つーかスタミナ底なしだな‥‥。）",
-  "en": "",
+  "en": "(For real!? ...That's Shiba-san for you. I mean, her stamina's bottomless...)",
   "box": "message"
  },
  {
   "id": "ev0478-37",
   "jp": "あまり無理するなよ。",
-  "en": "",
+  "en": "Do not push yourself too hard.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0478-38",
   "jp": "無理なんて全然してないよ！\\n僕もあと３周するつもりだったから！",
-  "en": "",
+  "en": "I'm not pushing myself at all! I was planning on 3 more laps, too!",
   "box": "message"
  },
  {
   "id": "ev0478-39",
   "jp": "（女子の前でかっこ悪い所は見せられないもんな。）",
-  "en": "",
+  "en": "(I can't let a girl see me looking lame.)",
   "box": "message"
  },
  {
   "id": "ev0478-40",
   "jp": "案外、持久力があるんだな。\\n見直したよ。",
-  "en": "",
+  "en": "You have more endurance than I expected. I think better of you now.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0478-42",
   "jp": "はあ‥‥はあ‥‥。\\nそうかな。ありがとう。",
-  "en": "",
+  "en": "Haah... haah... You think so? Thanks.",
   "box": "message"
  },
  {
   "id": "ev0478-43",
   "jp": "でも、柴さんすごいよ。\\n食らいつくのが精一杯だったもの。",
-  "en": "",
+  "en": "But you're the amazing one, Shiba-san. It was all I could do to keep up.",
   "box": "message"
  },
  {
   "id": "ev0478-44",
   "jp": "一人で走ることばかりだったから、\\n新鮮だったよ。",
-  "en": "",
+  "en": "I have always run alone, so this was a fresh experience.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0478-45",
   "jp": "僕も楽しかったよ。",
-  "en": "",
+  "en": "I had fun, too.",
   "box": "message"
  },
  {
   "id": "ev0478-46",
   "jp": "また機会があれば、一緒に走ろう。",
-  "en": "",
+  "en": "If we have another chance, let us run together again.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0478-48",
   "jp": "か、勘違いするなよ。\\nただ鍛錬として一緒に走るだけの会合だからな。",
-  "en": "",
+  "en": "D-Do not get the wrong idea. It is purely a meeting to run together as training.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0478-49",
   "jp": "（とっても清々しい時間を過ごしたけれど、\\n　あまりの疲れに午前中の授業は爆睡だった。）",
-  "en": "",
+  "en": "(It was a really refreshing time, but I was so worn out that I slept like a log through all my morning classes.)",
   "box": "message"
  },
  {
   "id": "ev0478-50",
   "jp": "（天珀さんに注意されたのは言うまでもない。）",
-  "en": "",
+  "en": "(Needless to say, I got a warning from Ameku-san.)",
   "box": "message"
  }
 ]

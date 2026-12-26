@@ -2,135 +2,135 @@
  {
   "id": "ev0711-24",
   "jp": "（アリア‥‥熱心に水晶玉越しに\\n　同じ場所を見続けてるけど‥‥。）",
-  "en": "",
+  "en": "(Aria... She keeps staring intently at the same spot through her crystal ball...)",
   "box": "message"
  },
  {
   "id": "ev0711-25",
   "jp": "（別になにも無いよな？　あそこって‥‥。）",
-  "en": "",
+  "en": "(There's nothing special over there... right?)",
   "box": "message"
  },
  {
   "id": "ev0711-26",
   "jp": "やあ、アリア。\\n水晶玉を覗き込んでどうしたの？",
-  "en": "",
+  "en": "Hey, Aria. What are you peering into your crystal ball for?",
   "box": "message"
  },
  {
   "id": "ev0711-27",
   "jp": "おお、丁度よいところにきたな。\\n今すぐ見せたいものがあるのだ。",
-  "en": "",
+  "en": "Ooh, you have come at just the right time. There is something I want to show you at once.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0711-29",
   "jp": "見せたいもの？　なんなのそれ？\\n特に変わったものは無い気が‥‥。",
-  "en": "",
+  "en": "Something to show me? What is it? I don't really see anything unusual...",
   "box": "message"
  },
  {
   "id": "ev0711-30",
   "jp": "そうか、{given}には見えないか。\\nまあ、仕方あるまい。",
-  "en": "",
+  "en": "I see, so you cannot see it, {given}. Well, I suppose it cannot be helped.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0711-31",
   "jp": "（なーんか、嫌な予感が‥‥。）",
-  "en": "",
+  "en": "(Somehow, I've got a bad feeling about this...)",
   "box": "message"
  },
  {
   "id": "ev0711-32",
   "jp": "先程よりずっと、『彼』を見ていたのだ。",
-  "en": "",
+  "en": "I have been watching 'him' for quite some time now.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0711-33",
   "jp": "ほら、そこなのだ。\\n確かにそこにいるのだぞ？",
-  "en": "",
+  "en": "Look, right there. He is most certainly there, you know?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0711-34",
   "jp": "えっ！？\\n（‥‥誰もいないんですけど‥‥。）",
-  "en": "",
+  "en": "Huh!? (...There's nobody there, though...)",
   "box": "message"
  },
  {
   "id": "ev0711-35",
   "jp": "‥‥え‥‥と‥‥。",
-  "en": "",
+  "en": "...Uh... um...",
   "box": "message"
  },
  {
   "id": "ev0711-36",
   "jp": "（だ、誰もいないんですけどおおおっ！！？）",
-  "en": "",
+  "en": "(Th-There's nobody theeeere!!?)",
   "box": "message"
  },
  {
   "id": "ev0711-37",
   "jp": "おお、そうだそうだ。この水晶玉を通して見れば\\n{given}にも『彼』が見えるはずだ。",
-  "en": "",
+  "en": "Ooh, that is right. If you look through this crystal ball, {given}, you too should be able to see 'him'.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0711-38",
   "jp": "さあさあ、覗いてみるのだ。\\nはやく見てほしいのだ。",
-  "en": "",
+  "en": "Come, come, take a peek. I want you to see him, quickly.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0711-40",
   "jp": "うっ‥‥ぐ‥‥・。",
-  "en": "",
+  "en": "Ugh... Urk...",
   "box": "message"
  },
  {
   "id": "ev0711-41",
   "jp": "‥‥‥？\\nどうしたのだ、照れているのか？",
-  "en": "",
+  "en": "...? What is the matter? Are you being bashful?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0711-42",
   "jp": "ごっ、ごめんアリア！\\nきゅ、急用が天啓で、たった今閃いて思い出した！",
-  "en": "",
+  "en": "S-Sorry, Aria! A-A revelation from heaven just reminded me that I've got some urgent business!",
   "box": "message"
  },
  {
   "id": "ev0711-43",
   "jp": "そ、そそ、それじゃあっ！",
-  "en": "",
+  "en": "S-S-So, see ya!",
   "box": "message"
  },
  {
   "id": "ev0711-44",
   "jp": "ま、待つのだ！　どこへいくのだ！",
-  "en": "",
+  "en": "W-Wait! Where are you going!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0711-46",
   "jp": "（はあはあ‥‥。）",
-  "en": "",
+  "en": "(Haah, haah...)",
   "box": "message"
  },
  {
   "id": "ev0711-47",
   "jp": "（アリアの場合、シャレにならないよな。\\n　こういうオススメって‥‥。）",
-  "en": "",
+  "en": "(With Aria, it's never just a joke. When she recommends something like that...)",
   "box": "message"
  }
 ]

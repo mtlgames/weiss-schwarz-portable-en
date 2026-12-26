@@ -2,98 +2,98 @@
  {
   "id": "ev0615-21",
   "jp": "史緒ちゃん、久しぶりだね。",
-  "en": "",
+  "en": "Shio-chan, long time no see.",
   "box": "message"
  },
  {
   "id": "ev0615-25",
   "jp": "あ。　{family}くん。\\nいい夏休みだった？",
-  "en": "",
+  "en": "Oh. {family}-kun! Did you have a good summer break?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0615-27",
   "jp": "まあ、ぼちぼちだったよ。\\nでも、もっと休みが欲しかったなあ。",
-  "en": "",
+  "en": "Eh, it was so-so, I guess. I could've used more time off, though.",
   "box": "message"
  },
  {
   "id": "ev0615-28",
   "jp": "新学期になるの早すぎだよね。",
-  "en": "",
+  "en": "The new term came way too soon, didn't it?",
   "box": "message"
  },
  {
   "id": "ev0615-29",
   "jp": "ところで、新学期と言えばさ‥‥{given}くん♪",
-  "en": "",
+  "en": "By the way, speaking of the new term... {given}-kun♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0615-30",
   "jp": "なんだい、史緒ちゃん？",
-  "en": "",
+  "en": "What is it, Shio-chan?",
   "box": "message"
  },
  {
   "id": "ev0615-33",
   "jp": "ええっ！　早速ですか！？",
-  "en": "",
+  "en": "Whaaat!? Right off the bat!?",
   "box": "message"
  },
  {
   "id": "ev0615-34",
   "jp": "そうだよー。当然でしょ♪。",
-  "en": "",
+  "en": "That's riiight! Of course♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0615-36",
   "jp": "はいそこ！　いつまで夏休み気分なの！",
-  "en": "",
+  "en": "You there! How long are you going to act as if it's still summer break!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0615-38",
   "jp": "新学期と言えば課題提出に決まってるでしょ！",
-  "en": "",
+  "en": "A new term means handing in your assignments, obviously!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0615-39",
   "jp": "要提出！　私がまとめて先生に提出します。\\n{family}君！　ちゃんと出来てるの！？",
-  "en": "",
+  "en": "Hand them in! I'll collect them all and submit them to our teacher. {family}-kun! Have you finished yours properly!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0615-40",
   "jp": "えっと‥‥すみません。\\nあと一つだけやり残した課題がありまして‥‥。",
-  "en": "",
+  "en": "Umm... I'm sorry. There's just one assignment I still haven't finished...",
   "box": "message"
  },
  {
   "id": "ev0615-41",
   "jp": "なんですってえ！\\n{family}君、それは本当なの？",
-  "en": "",
+  "en": "What did you say!? {family}-kun, is that true?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0615-43",
   "jp": "ごめんなさい、天珀さん‥‥。",
-  "en": "",
+  "en": "I'm sorry, Ameku-san...",
   "box": "message"
  },
  {
   "id": "ev0615-44",
   "jp": "たるんでますね。\\nそれに比べて、河遠さんはきっと‥‥。",
-  "en": "",
+  "en": "You're getting slack. Kawato-san, on the other hand, has surely...",
   "box": "message",
   "speaker": "翠子"
  },
@@ -108,21 +108,21 @@
  {
   "id": "ev0615-46",
   "jp": "あら、いつの間に？　河遠さん、急用かしら？\\nまあ、いいわ‥‥。",
-  "en": "",
+  "en": "Oh, when did she...? Did Kawato-san have some urgent business? Well, never mind...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0615-47",
   "jp": "さて、{family}君。課題についての釈明を\\nたっぷり聞かせてもらおうかしら？",
-  "en": "",
+  "en": "Now then, {family}-kun. Shall I hear your explanation about that assignment, at great length?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0615-48",
   "jp": "（史緒ちゃんめ！　うまく逃げやがったな！）",
-  "en": "",
+  "en": "(Darn you, Shio-chan! You made a clean getaway!)",
   "box": "message"
  }
 ]

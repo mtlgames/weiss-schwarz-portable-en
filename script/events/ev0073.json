@@ -2,182 +2,182 @@
  {
   "id": "ev0073-19",
   "jp": "（さて、今日のお昼は、なににしよっかなあ？）",
-  "en": "",
+  "en": "(Now then, what should I have for lunch today?)",
   "box": "message"
  },
  {
   "id": "ev0073-23",
   "jp": "いやあ‥‥ほんと、困るんだよね、\\nここに動物を連れて来られるとさあ。",
-  "en": "",
+  "en": "Look... It's a real problem for us, you know, when people bring animals in here.",
   "box": "message",
   "speaker": "食堂の男性の声"
  },
  {
   "id": "ev0073-25",
   "jp": "すみませんでした‥‥。",
-  "en": "",
+  "en": "I am very sorry...",
   "box": "message",
   "speaker": "菜々の声"
  },
  {
   "id": "ev0073-29",
   "jp": "あ‥‥{family}君‥‥。",
-  "en": "",
+  "en": "Ah... {family}-kun...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0073-30",
   "jp": "衛生上、ああ言われるのは仕方ないですよ。",
-  "en": "",
+  "en": "It's a hygiene thing, so I guess they've got no choice but to say that.",
   "box": "message"
  },
  {
   "id": "ev0073-31",
   "jp": "‥‥そうですね。\\n今まで言われなかったものですから、つい‥‥。",
-  "en": "",
+  "en": "...You are right. No one had ever said anything until now, so I just...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0073-35",
   "jp": "まあ、アレクサンドロスったら、\\n動物差別だ、なんて言ってはいけませんよ。",
-  "en": "",
+  "en": "Oh my, Alexandros. You mustn't call it discrimination against animals.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0073-36",
   "jp": "ちょっと厳しいですよね‥‥。\\n僕が掛け合ってきますよ。",
-  "en": "",
+  "en": "That's a little harsh, isn't it...? I'll go and talk to them.",
   "box": "message"
  },
  {
   "id": "ev0073-37",
   "jp": "あっ、いえ、いいんです。動物の体毛とかが\\n食べ物に入ったら、やはり問題でしょうし‥‥。",
-  "en": "",
+  "en": "Oh, no, please don't. It really would be a problem if animal hair got into the food...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0073-39",
   "jp": "キュ‥‥。",
-  "en": "",
+  "en": "Eeep...",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0073-40",
   "jp": "アレクサンドロスったら、\\nそんなに責任を感じなくてもいいんですよ。",
-  "en": "",
+  "en": "Oh, Alexandros, you needn't feel so responsible.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0073-41",
   "jp": "えーと‥‥今までは一緒でもＯＫだったんですか？",
-  "en": "",
+  "en": "Um... So until now, it was okay to have them with you?",
   "box": "message"
  },
  {
   "id": "ev0073-42",
   "jp": "ええ。校則には特にそのような記述はありませんし。\\n‥‥でも、新しい料理人の方は厳しいみたいで‥‥。",
-  "en": "",
+  "en": "Yes. There is nothing about it in the school rules. ...But the new cook seems to be quite strict...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0073-44",
   "jp": "今日のところはともかく、\\nあとで学園側の窓口に嘆願書でも出しましょう。",
-  "en": "",
+  "en": "Let's leave it for today, but later on, why don't we hand in a petition at the academy office?",
   "box": "message"
  },
  {
   "id": "ev0073-45",
   "jp": "そうですね‥‥。この子たちはおとなしいですし、\\n他の人の迷惑にはならないと思いますからね。",
-  "en": "",
+  "en": "Yes, let's... They are both such quiet little ones, so I do not think they would bother anyone.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0073-46",
   "jp": "え？　ええ‥‥まあ‥‥。\\n（カツサンド事件は忘却の彼方っスか？）",
-  "en": "",
+  "en": "Huh? Yeah... I guess... (Has the cutlet sandwich incident been lost to the mists of time?)",
   "box": "message"
  },
  {
   "id": "ev0073-47",
   "jp": "とりあえず、今日はパンってことにしませんか？\\n中庭で食べれば、誰にも文句は言われないですし。",
-  "en": "",
+  "en": "For now, why don't we go with bread today? If we eat in the courtyard, nobody can complain.",
   "box": "message"
  },
  {
   "id": "ev0073-48",
   "jp": "お気遣い、ありがとうございます。\\nたまにはパン食もいいかもしれませんね。",
-  "en": "",
+  "en": "Thank you for being so thoughtful. Bread might make a nice change once in a while.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0073-50",
   "jp": "じゃあ、僕が買ってきますから、先輩は先に‥‥",
-  "en": "",
+  "en": "Okay, I'll go and buy some, so you go on ahead, senpai...",
   "box": "message"
  },
  {
   "id": "ev0073-52",
   "jp": "きゃっ、危ない！",
-  "en": "",
+  "en": "Eek, look out!",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0073-54",
   "jp": "（その時僕の目には、スローモーションで\\n　熱々のうどんが逆さに飛んでくる姿が映った。）",
-  "en": "",
+  "en": "(In that moment, I saw it in slow motion: a bowl of piping hot udon, flying toward me upside down.)",
   "box": "message"
  },
  {
   "id": "ev0073-55",
   "jp": "あちゃちちちっ！！！！\\n（う、うどんが頭に‥‥！！！！）",
-  "en": "",
+  "en": "Owowow, hot, hot, hot!!!! (U-Udon, all over my head...!!!!)",
   "box": "message"
  },
  {
   "id": "ev0073-56",
   "jp": "ご、ごめんなさい！　私が足を滑らせたせいで！",
-  "en": "",
+  "en": "I-I'm so sorry! It's all because I slipped!",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0073-57",
   "jp": "（幸い、手当が早かったから大事にならなかったけど\\n　この日から数日、頭皮のヒリヒリは続いた。）",
-  "en": "",
+  "en": "(Luckily, I got treated right away, so it was nothing serious. But my scalp went on stinging for days after that.)",
   "box": "message"
  },
  {
   "id": "ev0073-58",
   "jp": "（うう‥‥ツイてねー‥‥。）",
-  "en": "",
+  "en": "(Ugh... I've got no luck at all...)",
   "box": "message"
  },
  {
   "id": "ev0073-146",
   "jp": "仕方ないですよ‥‥",
-  "en": "",
+  "en": "They've got no choice...",
   "box": "choice"
  },
  {
   "id": "ev0073-147",
   "jp": "僕が掛け合ってきますよ",
-  "en": "",
+  "en": "I'll go and talk to them",
   "box": "choice"
  },
  {
   "id": "ev0073-148",
   "jp": "今まではＯＫだった？",
-  "en": "",
+  "en": "So it was okay until now?",
   "box": "choice"
  }
 ]

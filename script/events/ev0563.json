@@ -2,86 +2,86 @@
  {
   "id": "ev0563-19",
   "jp": "襟沢先輩、何してるんですか？",
-  "en": "",
+  "en": "Erizawa-senpai, what are you doing?",
   "box": "message"
  },
  {
   "id": "ev0563-23",
   "jp": "よお、{p1}。",
-  "en": "",
+  "en": "Yo, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0563-25",
   "jp": "ギターのメンテをしてたんだよ。\\n大切に扱ってやんねえと。",
-  "en": "",
+  "en": "Just doin' some maintenance on my guitar. Gotta treat her with care.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0563-26",
   "jp": "‥‥コイツはあたしの相棒だからな。",
-  "en": "",
+  "en": "...She's my partner, after all.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0563-27",
   "jp": "そのギターって、年季入ってますよね。",
-  "en": "",
+  "en": "That guitar has really been around, hasn't it?",
   "box": "message"
  },
  {
   "id": "ev0563-28",
   "jp": "まあな。\\n結構なビンテージものなんだよ。",
-  "en": "",
+  "en": "Yeah. She's a pretty serious vintage piece.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0563-29",
   "jp": "高かったんじゃないですか？",
-  "en": "",
+  "en": "Wasn't it expensive?",
   "box": "message"
  },
  {
   "id": "ev0563-30",
   "jp": "高校生に買える代物じゃねえな。\\n‥‥親父のさ。",
-  "en": "",
+  "en": "It ain't somethin' a high schooler can buy. ...It was my old man's.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0563-31",
   "jp": "先輩のお父さん、音楽やってたんですか？",
-  "en": "",
+  "en": "Your father was a musician, senpai?",
   "box": "message"
  },
  {
   "id": "ev0563-32",
   "jp": "時々、弾いてたな‥‥。",
-  "en": "",
+  "en": "He used to play now and then...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0563-33",
   "jp": "やべっ。もうこんな時間か。\\nお前も急いで教室、戻った方がいいんじゃねえか。",
-  "en": "",
+  "en": "Crap. Is it that late already? You better hurry back to your classroom, too.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0563-34",
   "jp": "そうですね。\\n話しこんじゃってすみませんでした。",
-  "en": "",
+  "en": "You're right. Sorry for keeping you talking so long.",
   "box": "message"
  },
  {
   "id": "ev0563-35",
   "jp": "（時々、弾いてた‥‥か‥‥。\\n　‥‥何だか先輩、悲しそうだったな。）",
-  "en": "",
+  "en": "(He used to play now and then... huh... ...Senpai looked kind of sad.)",
   "box": "message"
  }
 ]

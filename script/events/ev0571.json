@@ -2,111 +2,111 @@
  {
   "id": "ev0571-19",
   "jp": "‥‥ああ、先輩。\\nお疲れ様です。",
-  "en": "",
+  "en": "...Oh, senpai. Hello.",
   "box": "message"
  },
  {
   "id": "ev0571-23",
   "jp": "ん？　どうした、{p1}？",
-  "en": "",
+  "en": "Hm? What's wrong, {p1}?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0571-25",
   "jp": "いやあ、先輩ももうすぐ卒業じゃないですか。\\n先輩と知り合ってから、随分経つんだなあと思って。",
-  "en": "",
+  "en": "Well, you're graduating soon, aren't you, senpai? I was thinking how long it's been since I got to know you.",
   "box": "message"
  },
  {
   "id": "ev0571-26",
   "jp": "先輩と初めて会った時のこと思い出してたんです。\\n結構、衝撃的な出会いだったんですよ。",
-  "en": "",
+  "en": "I was remembering the first time we met. It was a pretty shocking encounter, you know.",
   "box": "message"
  },
  {
   "id": "ev0571-27",
   "jp": "ん？　そんな衝撃的だった？",
-  "en": "",
+  "en": "Hm? Was it that shockin'?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0571-28",
   "jp": "衝撃的ですよ！　他校の不良に絡まれて、\\nいきなり『襟沢英を出せ！』でしたからね。",
-  "en": "",
+  "en": "It sure was! Punks from another school picked a fight with me, and out of nowhere it was 'Bring out Ei Erizawa!'",
   "box": "message"
  },
  {
   "id": "ev0571-29",
   "jp": "ははは、そうだったのか。",
-  "en": "",
+  "en": "Hahaha, so that's what happened.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0571-30",
   "jp": "初めて会った時の僕の印象ってどうでしたか？",
-  "en": "",
+  "en": "What was your impression of me when we first met?",
   "box": "message"
  },
  {
   "id": "ev0571-31",
   "jp": "印象ねえ。",
-  "en": "",
+  "en": "My impression, huh.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0571-32",
   "jp": "ヘナチョコで何も考えてなさそうで、\\nどこにでもいるフツーの奴。そんな感じかな。",
-  "en": "",
+  "en": "A wimp who didn't look like he had a thought in his head, the kinda ordinary guy ya find anywhere. Somethin' like that.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0571-33",
   "jp": "ははは、手厳しいですね。\\n今はどうですか？",
-  "en": "",
+  "en": "Hahaha, that's harsh. What about now?",
   "box": "message"
  },
  {
   "id": "ev0571-34",
   "jp": "言わせんのか？",
-  "en": "",
+  "en": "You're gonna make me say it?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0571-35",
   "jp": "よければ是非。",
-  "en": "",
+  "en": "If you don't mind, please do.",
   "box": "message"
  },
  {
   "id": "ev0571-36",
   "jp": "まあ、案外、スジ通す奴なんだなと思ったよ。",
-  "en": "",
+  "en": "Well, I figured you're a guy who does right by people, more than I'd have thought.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0571-37",
   "jp": "そうすか。",
-  "en": "",
+  "en": "You think so?",
   "box": "message"
  },
  {
   "id": "ev0571-38",
   "jp": "スジ通す奴は嫌いじゃない。",
-  "en": "",
+  "en": "I don't hate guys who do right by people.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0571-42",
   "jp": "（うおーー！\\n　今の言葉でご飯３杯はイケるぜぇ！）",
-  "en": "",
+  "en": "(Whooooa! I could live off that compliment for three days!)",
   "box": "message"
  }
 ]

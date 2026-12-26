@@ -107,7 +107,7 @@
  {
   "id": "ev0260-51",
   "jp": "これならイケる‥‥\\nくらえ！　足元がガラ空きだ！",
-  "en": "We can do this... Take that! Your legs are wide open!",
+  "en": "We can do this... Take that! You forgot to guard your feet!",
   "box": "message",
   "speaker": "警備員Ｂ"
  },
@@ -434,7 +434,7 @@
  {
   "id": "ev0260-133",
   "jp": "‥‥そんな所に夜、行くわけないじゃないデスか。",
-  "en": "...There is no way I would go to such the place at night.",
+  "en": "...There is absolutely no way I would go there at night. None whatsoever.",
   "box": "message",
   "speaker": "瀬利奈"
  },

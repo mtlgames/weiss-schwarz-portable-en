@@ -2,130 +2,130 @@
  {
   "id": "ev0432-18",
   "jp": "（このカードを入れるべきか‥‥\\n　それとも、これを入れるべきか‥‥。）",
-  "en": "",
+  "en": "(Should I put in this card...? Or should I put in this one...?)",
   "box": "message"
  },
  {
   "id": "ev0432-21",
   "jp": "（いやいや、それよりこのカードを‥‥。）",
-  "en": "",
+  "en": "(No, no, this card would be even better...)",
   "box": "message"
  },
  {
   "id": "ev0432-23",
   "jp": "あっ、危ない！",
-  "en": "",
+  "en": "Ah, watch out!",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0432-25",
   "jp": "えっ‥‥？　おわっ！！",
-  "en": "",
+  "en": "Huh...? Whoa!!",
   "box": "message"
  },
  {
   "id": "ev0432-26",
   "jp": "いてててて‥‥。\\n（死角にゴミ箱があったのか‥‥。）",
-  "en": "",
+  "en": "Ow, ow, ow... (There was a trash can in my blind spot...)",
   "box": "message"
  },
  {
   "id": "ev0432-28",
   "jp": "大丈夫！？\\nずいぶんハデに転んだけど、ケガはない？",
-  "en": "",
+  "en": "Are you okay!? That was quite a fall. You're not hurt, are you?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0432-30",
   "jp": "うん、大丈夫みたいだよ。",
-  "en": "",
+  "en": "Yeah, I think I'm okay.",
   "box": "message"
  },
  {
   "id": "ev0432-31",
   "jp": "よかったあ。\\nでも、どうしたの？　転んじゃうなんて。",
-  "en": "",
+  "en": "Thank goodness. But what happened? How did you end up falling?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0432-33",
   "jp": "ああ、ちょっと考え事して歩いてたから‥‥。",
-  "en": "",
+  "en": "Oh, I was thinking about something while I was walking...",
   "box": "message"
  },
  {
   "id": "ev0432-34",
   "jp": "考え事？",
-  "en": "",
+  "en": "Thinking about something?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0432-35",
   "jp": "デッキについて、ちょっとね。",
-  "en": "",
+  "en": "Just about my deck.",
   "box": "message"
  },
  {
   "id": "ev0432-37",
   "jp": "デッキ構築は難しいよね。レベルやコストが\\n高いカードばかりだと活躍できないし。",
-  "en": "",
+  "en": "Building a deck is hard, isn't it? If it's all high-level, high-cost cards, they never get to do anything.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0432-38",
   "jp": "狙いすぎると逆に使いにくくなったりするよね。",
-  "en": "",
+  "en": "And if you try to get too clever, it just ends up harder to use.",
   "box": "message"
  },
  {
   "id": "ev0432-39",
   "jp": "じゃあ、転んでもタダでは起きないってことで\\n今日は構築する際のアドバイスをあげるね。",
-  "en": "",
+  "en": "Then let's make sure you get something out of that fall! Today I'll give you some advice on building decks.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0432-41",
   "jp": "レベル０のカードは１６～２０枚の間、その中でも\\n前線で戦えるカードは１０枚以上ほしいところ。",
-  "en": "",
+  "en": "You want between 16 and 20 level 0 cards, and at least 10 of those should be able to fight on the front line.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0432-42",
   "jp": "それから、レベル３のカードはあまり積まないこと。\\nそしてクライマックスは８枚しっかり積もう。",
-  "en": "",
+  "en": "Next, don't put in too many level 3 cards. And make sure you put in all 8 climaxes.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0432-43",
   "jp": "‥‥とまあ、基本的にはこんな感じかな。",
-  "en": "",
+  "en": "...And, well, those are pretty much the basics.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0432-44",
   "jp": "なるほどね。\\nありがとう、涼花。",
-  "en": "",
+  "en": "I see. Thanks, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0432-47",
   "jp": "（それにしても、思いがけない形で\\n　デッキ構築のコツが聞けたなあ。）",
-  "en": "",
+  "en": "(I sure didn't expect to pick up deck-building tips that way.)",
   "box": "message"
  },
  {
   "id": "ev0432-48",
   "jp": "（よし、アドバイスを元に構築してみるか。）",
-  "en": "",
+  "en": "(All right, let's try building one with her advice.)",
   "box": "message"
  }
 ]

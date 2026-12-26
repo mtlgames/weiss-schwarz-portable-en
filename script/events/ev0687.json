@@ -2,107 +2,107 @@
  {
   "id": "ev0687-19",
   "jp": "{family}君、少しいいかしら？",
-  "en": "",
+  "en": "{family}-kun, may I have a moment?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0687-23",
   "jp": "うん、別にいいけど‥‥\\n天珀さん、なにか用かい。",
-  "en": "",
+  "en": "Sure, I don't mind... Did you need something, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0687-25",
   "jp": "では、単刀直入に聞きますけど、\\nこの学園の授業にはちゃんとついて来れてるかしら？",
-  "en": "",
+  "en": "Then I will ask you point-blank. Are you managing to keep up with the classes at this academy?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0687-26",
   "jp": "（本当にストレートかつ明確だぞ。）",
-  "en": "",
+  "en": "(That really is straight and to the point.)",
   "box": "message"
  },
  {
   "id": "ev0687-27",
   "jp": "う～ん、そうだなあ。正直な話、以前いた学校よりも\\nレベルがかなり高くて、なんとかって感じかな。",
-  "en": "",
+  "en": "Hmm, let me see. Honestly, the level's a lot higher than at my old school, so I'm just barely getting by, I guess.",
   "box": "message"
  },
  {
   "id": "ev0687-28",
   "jp": "そうですか。いまの時期に\\nそうなっていると、後々厳しいですね‥‥。",
-  "en": "",
+  "en": "I see. If that is how things stand at this time of year, it will be hard on you later...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0687-29",
   "jp": "ならば、提言します！",
-  "en": "",
+  "en": "In that case, I have a proposal!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0687-30",
   "jp": "要学習！",
-  "en": "",
+  "en": "Study diligently!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0687-32",
   "jp": "いま遅れが出てしまうと、それが段々と積み重なり、\\n最終的に決定的な差となってしまう恐れがあります。",
-  "en": "",
+  "en": "If you fall behind now, it will gradually build up, and there is a risk that in the end the gap will become decisive.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0687-34",
   "jp": "そうならないためにも、{family}君には\\n今から授業以外にも、勉強をする事を勧めます。",
-  "en": "",
+  "en": "To keep that from happening, {family}-kun, I recommend that you start studying outside of class as well, beginning now.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0687-35",
   "jp": "そうですね‥‥放課後、勉強に適した場所で\\n学力を高めるのがいいでしょう。",
-  "en": "",
+  "en": "Let me see... After school, you should find a suitable place to study and raise your Academics.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0687-36",
   "jp": "自室で自習‥‥ができるのであれば、\\nその限りではありませんが。",
-  "en": "",
+  "en": "If you are capable of studying by yourself in your own room... then that need not apply, however.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0687-37",
   "jp": "（すいません‥‥それは難しいです。\\n　サボりの虫が騒いでしまって。）",
-  "en": "",
+  "en": "(Sorry... That's a tall order. The slacking bug starts acting up on me.)",
   "box": "message"
  },
  {
   "id": "ev0687-38",
   "jp": "私からの話は以上です。\\n時間を取らせてしまったわね、それじゃ。",
-  "en": "",
+  "en": "That is all I have to say. I'm sorry to have taken up your time. Goodbye.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0687-41",
   "jp": "（確かに天珀さんの言う通り、この学園のレベルに\\n　食らいつくには自習は必須かもな。）",
-  "en": "",
+  "en": "(Ameku-san's right. If I want to hang on at this academy's level, studying on my own may be a must.)",
   "box": "message"
  },
  {
   "id": "ev0687-42",
   "jp": "（それにこれは天珀さんなりの親切心なんだろうし。\\n　ところどころ、えらくトゲトゲしいけど。）",
-  "en": "",
+  "en": "(Besides, I'm sure this is Ameku-san's own way of being kind. Even if it's awfully prickly in places.)",
   "box": "message"
  }
 ]

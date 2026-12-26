@@ -2,75 +2,75 @@
  {
   "id": "ev0505-19",
   "jp": "（あれは‥‥確か。\\n　呉尾先輩だな。）",
-  "en": "",
+  "en": "(Isn't that...? Yeah, it's Kureo-senpai.)",
   "box": "message"
  },
  {
   "id": "ev0505-22",
   "jp": "（傍らにティーカップを置いて、\\n　昼下がりの読書を楽しんでいるみたいだ。）",
-  "en": "",
+  "en": "(She's got a teacup at her side, and it looks like she's enjoying an early afternoon with a book.)",
   "box": "message"
  },
  {
   "id": "ev0505-23",
   "jp": "（邪魔しちゃ悪いし、\\n　声を掛けるのはよしておこう。）",
-  "en": "",
+  "en": "(I don't want to bother her, so I'd better not say anything.)",
   "box": "message"
  },
  {
   "id": "ev0505-24",
   "jp": "（深窓の令嬢って表現がピッタリだな。）",
-  "en": "",
+  "en": "(She's the very picture of a sheltered young lady.)",
   "box": "message"
  },
  {
   "id": "ev0505-25",
   "jp": "（庶民街道まっしぐらの僕とは、\\n　住む世界が全く違っていそうだな‥‥。）",
-  "en": "",
+  "en": "(And here I am, as common as they come. It's like we live in two completely different worlds...)",
   "box": "message"
  },
  {
   "id": "ev0505-26",
   "jp": "（あの優雅でおしとやかな立ち振る舞い。\\n　とっても魅力的だなあ。見入っちゃうよ‥‥。）",
-  "en": "",
+  "en": "(She's so elegant and graceful in everything she does. She's really charming. I could watch her forever...)",
   "box": "message"
  },
  {
   "id": "ev0505-27",
   "jp": "あいたっ！",
-  "en": "",
+  "en": "Ow!",
   "box": "message"
  },
  {
   "id": "ev0505-28",
   "jp": "（いってー！　顔面直撃‥‥。\\n　こんなところにポールなんてあったっけ！？）",
-  "en": "",
+  "en": "(Owww! Right in the face... Since when is there a pole here!?)",
   "box": "message"
  },
  {
   "id": "ev0505-30",
   "jp": "あら、大丈夫ですか？　{p1}君。",
-  "en": "",
+  "en": "Oh my, are you all right, {p1}-kun?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0505-32",
   "jp": "いやー、ははは。\\nボケーっとしていたら、柱にぶつかっちゃいました！",
-  "en": "",
+  "en": "Oh, hahaha. I was spacing out and walked right into a pole!",
   "box": "message"
  },
  {
   "id": "ev0505-35",
   "jp": "こら、アレクサンドロス。\\n見かけ通りのボケっぷり、だなんて失礼ですよ。",
-  "en": "",
+  "en": "Now, Alexandros. It is rude to say that he is every bit as dopey as he looks.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0505-36",
   "jp": "（うう、サルに馬鹿にされた。\\n　先輩に恥ずかしい所を見られちゃったな‥‥。）",
-  "en": "",
+  "en": "(Ugh, made fun of by a monkey. And I embarrassed myself in front of senpai...)",
   "box": "message"
  }
 ]

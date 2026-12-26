@@ -2,145 +2,145 @@
  {
   "id": "ev0485-21",
   "jp": "{family}君！",
-  "en": "",
+  "en": "{family}-kun!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0485-25",
   "jp": "柴さん、どうしたの？",
-  "en": "",
+  "en": "What is it, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0485-27",
   "jp": "さっきの体育の無様な姿は何だ！？",
-  "en": "",
+  "en": "What was that disgraceful display in P.E. just now!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0485-29",
   "jp": "そんなこと言われたって。\\n僕、剣道は初めてだし。",
-  "en": "",
+  "en": "What do you want me to say? It was my first time doing kendo.",
   "box": "message"
  },
  {
   "id": "ev0485-30",
   "jp": "剣の達人の柴さんから見たら僕の腕なんて、\\n赤子同然だよ‥‥。",
-  "en": "",
+  "en": "To a master of the sword like you, Shiba-san, I must look like a newborn baby out there...",
   "box": "message"
  },
  {
   "id": "ev0485-31",
   "jp": "はあ‥‥情けない。",
-  "en": "",
+  "en": "Haah... How pathetic.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0485-32",
   "jp": "そんなこと言われても、僕だって頑張ってるんだよ。",
-  "en": "",
+  "en": "You can say that all you like, but I'm trying my best here, too.",
   "box": "message"
  },
  {
   "id": "ev0485-33",
   "jp": "わ、私が指南してやる‥‥。",
-  "en": "",
+  "en": "I-I shall instruct you...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0485-35",
   "jp": "私が君に剣の振り方を指南してやると言ったんだ。",
-  "en": "",
+  "en": "I said that I shall instruct you in how to swing a sword.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0485-36",
   "jp": "へ、変な勘違いをするんじゃないぞ。\\n君が不憫に思えて仕方がないだけだからな！",
-  "en": "",
+  "en": "D-Do not get any strange ideas. It is only that I cannot help but feel sorry for you!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0485-37",
   "jp": "‥‥明朝、５時に体育館に集合だ。",
-  "en": "",
+  "en": "...Be at the gym tomorrow morning at 5.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0485-38",
   "jp": "（うー、眠い。まだ日も出てないじゃないか‥‥。\\n　でも、柴さんを怒らせたら恐いし、行くか。）",
-  "en": "",
+  "en": "(Ugh, I'm sleepy. The sun's not even up yet... But Shiba-san's scary when she's mad, so I'd better go.)",
   "box": "message"
  },
  {
   "id": "ev0485-39",
   "jp": "{family}君、遅いぞ！",
-  "en": "",
+  "en": "{family}-kun, you are late!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0485-40",
   "jp": "ごめんよ、柴さん‥‥。",
-  "en": "",
+  "en": "Sorry, Shiba-san...",
   "box": "message"
  },
  {
   "id": "ev0485-41",
   "jp": "早速、素振り１０００回！",
-  "en": "",
+  "en": "We begin at once. 1000 practice swings!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0485-42",
   "jp": "１０００回っすか！？",
-  "en": "",
+  "en": "1000 of them!?",
   "box": "message"
  },
  {
   "id": "ev0485-43",
   "jp": "し、柴さん、もう‥‥ギブアップです‥‥。",
-  "en": "",
+  "en": "Sh-Shiba-san, I can't... I give up...",
   "box": "message"
  },
  {
   "id": "ev0485-44",
   "jp": "いや‥‥私の練習メニューはこれで終わりだ。\\nまさか、この稽古についてこれるとは‥‥。",
-  "en": "",
+  "en": "No... That is the end of my practice menu. To think you could keep up with this training...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0485-45",
   "jp": "す、すまない。つい我を忘れて‥‥。\\n私の普段の稽古メニューを行ってしまった。",
-  "en": "",
+  "en": "F-Forgive me. I quite forgot myself... I put you through my own everyday training menu.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0485-46",
   "jp": "そんなあ。\\nちょっと‥‥辛すぎだったよ‥‥。",
-  "en": "",
+  "en": "Oh, come on. That was... kinda brutal...",
   "box": "message"
  },
  {
   "id": "ev0485-47",
   "jp": "しかし、すごいな。{family}君‥‥。\\n見直したよ‥‥。お疲れさま。",
-  "en": "",
+  "en": "But you are remarkable, {family}-kun... I think better of you now... Well done.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0485-49",
   "jp": "（柴さんのスパルタ特訓の甲斐があってか‥‥。\\n　体育の仁徳先生にも褒められたのだった。）",
-  "en": "",
+  "en": "(Shiba-san's spartan training must've paid off... Even Nintoku-sensei praised me in P.E.)",
   "box": "message"
  }
 ]

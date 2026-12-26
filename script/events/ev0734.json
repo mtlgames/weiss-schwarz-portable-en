@@ -2,72 +2,72 @@
  {
   "id": "ev0734-18",
   "jp": "天珀さん、おはよう。",
-  "en": "",
+  "en": "Good morning, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0734-25",
   "jp": "‥‥{family}君。\\nハンカチは持っているかしら？",
-  "en": "",
+  "en": "...{family}-kun. Do you have a handkerchief on you?",
   "box": "message",
   "speaker": "翠子 "
  },
  {
   "id": "ev0734-26",
   "jp": "あ、うん‥‥ほら。\\nどうしたのさ、なにかに使う？",
-  "en": "",
+  "en": "Oh, yeah... Here. What's up? Do you need it for something?",
   "box": "message"
  },
  {
   "id": "ev0734-27",
   "jp": "いえ、ただの持ち物検査です。",
-  "en": "",
+  "en": "No, this is simply an inspection of your belongings.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0734-29",
   "jp": "そっか、でもどうして突然？",
-  "en": "",
+  "en": "Oh, okay. But why all of a sudden?",
   "box": "message"
  },
  {
   "id": "ev0734-30",
   "jp": "{family}君も白黒学園に\\nずいぶん慣れてきたでしょう。",
-  "en": "",
+  "en": "You've grown quite used to Shirokuro Academy by now, haven't you, {family}-kun?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0734-31",
   "jp": "それは良い事であると同時に、緊張が抜けて\\nダラけてしまう危険も含んでいます。",
-  "en": "",
+  "en": "That is a good thing, but at the same time, it carries the danger that you'll lose your edge and start slacking off.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0734-32",
   "jp": "なので、クギを刺す意味で\\n抜き打ちの検査をしてみたのよ。",
-  "en": "",
+  "en": "Therefore, I conducted a surprise inspection, by way of a reminder.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0734-33",
   "jp": "なるほどね。\\n（うーん、有難迷惑‥‥かな？）",
-  "en": "",
+  "en": "I see. (Hmmm. Is this what they call an unwelcome favor...?)",
   "box": "message"
  },
  {
   "id": "ev0734-34",
   "jp": "（鬼の委員長・天珀翠子は依然健在！\\n　‥‥って感じだな。）",
-  "en": "",
+  "en": "(Suiko Ameku, the demon class rep, is still alive and well! ...That's what it feels like.)",
   "box": "message"
  },
  {
   "id": "ev0734-35",
   "jp": "（正直、天珀さんがいるだけで、\\n　かなりのダラけ抑止になってるというか‥‥。）",
-  "en": "",
+  "en": "(To be honest, just having Ameku-san around is already a pretty big deterrent to slacking off...)",
   "box": "message"
  }
 ]

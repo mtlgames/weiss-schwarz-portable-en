@@ -2,329 +2,329 @@
  {
   "id": "ev0764-22",
   "jp": "（今日はプールの開放日だったな。\\n　せっかくだから、利用しようかな。）",
-  "en": "",
+  "en": "(The pool's open to everyone today, isn't it? Maybe I'll take the chance and go.)",
   "box": "message"
  },
  {
   "id": "ev0764-26",
   "jp": "{given}さん、おはようっす♪",
-  "en": "",
+  "en": "{given}-san, mornin'♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-28",
   "jp": "ああ{eg}、おはよう。",
-  "en": "",
+  "en": "Oh, {eg}, good morning.",
   "box": "message"
  },
  {
   "id": "ev0764-29",
   "jp": "そうだ、今日はプールの開放日だしさ、\\n放課後泳ぎにいかない？",
-  "en": "",
+  "en": "Hey, the pool's open today. Want to go for a swim after school?",
   "box": "message"
  },
  {
   "id": "ev0764-30",
   "jp": "いいっすね。是非行きましょうぞ！",
-  "en": "",
+  "en": "Sounds great. Let us sally forth, by all means!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-32",
   "jp": "じゃあ決まりだね、放課後プールに集合、で。",
-  "en": "",
+  "en": "Then it's settled. We'll meet at the pool after school.",
   "box": "message"
  },
  {
   "id": "ev0764-35",
   "jp": "（そして、放課後‥‥。）",
-  "en": "",
+  "en": "(And then, after school...)",
   "box": "message"
  },
  {
   "id": "ev0764-36",
   "jp": "（今日は、結構混んでるか。\\n　{eg}はまだかな？）",
-  "en": "",
+  "en": "(It's pretty crowded today, huh. Is {eg} not here yet?)",
   "box": "message"
  },
  {
   "id": "ev0764-38",
   "jp": "やっほー♪",
-  "en": "",
+  "en": "Yoo-hoo♪",
   "box": "message",
   "speaker": "瀬利奈の声"
  },
  {
   "id": "ev0764-39",
   "jp": "お待たせしたでござんす。\\n今日は存分に泳ぎましょうぞ。",
-  "en": "",
+  "en": "Sorry to keep ya waitin', pardner. Let us swim to our hearts' content this day!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-40",
   "jp": "ははは、よろしくね。",
-  "en": "",
+  "en": "Hahaha, looking forward to it.",
   "box": "message"
  },
  {
   "id": "ev0764-41",
   "jp": "ではでは、さっそく‥‥。",
-  "en": "",
+  "en": "Well then, without further ado...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-43",
   "jp": "おお、{given}ではないか！",
-  "en": "",
+  "en": "Oho, if it is not {given}!",
   "box": "message",
   "speaker": "アリアの声"
  },
  {
   "id": "ev0764-46",
   "jp": "これは真に奇遇であるな。",
-  "en": "",
+  "en": "What a coincidence this is, truly.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0764-47",
   "jp": "あ、あと‥‥ついでにデカ乳。",
-  "en": "",
+  "en": "Ah, and... incidentally, the big lummox.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0764-49",
   "jp": "ついでじゃないっすよ、アリアちゃん。",
-  "en": "",
+  "en": "I'm not an 'incidentally,' Aria-chan!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-50",
   "jp": "わたしにとっては、ついでだが？",
-  "en": "",
+  "en": "To me, you are incidental. What of it?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0764-51",
   "jp": "なんと厳しい言葉、ショックっす～。",
-  "en": "",
+  "en": "Such harsh words! I'm in shooock!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-52",
   "jp": "まあまあ、ふたりとも仲良く仲良く。",
-  "en": "",
+  "en": "Now, now, be nice, you two, be nice.",
   "box": "message"
  },
  {
   "id": "ev0764-53",
   "jp": "（しかし‥‥こうして並んでるとアレだけど、\\n　同級生なんだよな‥‥このふたり。）",
-  "en": "",
+  "en": "(But man... Seeing them side by side, you'd never guess it, but they're in the same grade... These two.)",
   "box": "message"
  },
  {
   "id": "ev0764-54",
   "jp": "む？　なにかよからぬことを考えておらぬか？\\n{given}よ。",
-  "en": "",
+  "en": "Hm? You are not thinking something untoward, are you, {given}?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0764-55",
   "jp": "い、いや、別に。\\n（‥‥す、鋭い。）",
-  "en": "",
+  "en": "N-No, nothing. (...Sh-She's sharp.)",
   "box": "message"
  },
  {
   "id": "ev0764-56",
   "jp": "それはそうと、立ち話もなんですし\\n早く泳ぎましょうよ！",
-  "en": "",
+  "en": "Anyhoo, no sense standin' around chattin'. Let's hurry up and swim!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-58",
   "jp": "ああ、そうだね、時間ももったいないし。\\nそうだ、アリアも一緒にどう？",
-  "en": "",
+  "en": "Yeah, you're right, we're wasting time. Hey, Aria, want to join us?",
   "box": "message"
  },
  {
   "id": "ev0764-59",
   "jp": "よいのか？　わたしと泳いだら\\nそなたらはおいてけぼりであるぞ？",
-  "en": "",
+  "en": "Are you certain? Swim with me, and I shall leave the both of you far behind.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0764-60",
   "jp": "面白いっすね！\\nその挑戦、受けて立つっす！",
-  "en": "",
+  "en": "Now that's interestin'! Challenge accepted!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-62",
   "jp": "よーし、では勝負だ。デカ乳！",
-  "en": "",
+  "en": "Very well, then it is a contest, big lummox!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0764-64",
   "jp": "望むところっす！",
-  "en": "",
+  "en": "Bring it on!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-65",
   "jp": "（僕はすでに置いてかれてる気がするよ、\\n　おふたりさん。）",
-  "en": "",
+  "en": "(I feel like I've already been left behind, you two.)",
   "box": "message"
  },
  {
   "id": "ev0764-66",
   "jp": "（なんだか突然勝負の流れとなり、\\n　真剣に３人で泳ぐことになった。）",
-  "en": "",
+  "en": "(Somehow it suddenly turned into a contest, and the three of us ended up swimming in earnest.)",
   "box": "message"
  },
  {
   "id": "ev0764-67",
   "jp": "（僕も健闘したつもりなんだけど、\\n　ふたりとも‥‥速すぎる。）",
-  "en": "",
+  "en": "(I thought I put up a good fight, but those two... are way too fast.)",
   "box": "message"
  },
  {
   "id": "ev0764-68",
   "jp": "ふう、かなり泳いだね。\\nしかも結構なスピードでさ。",
-  "en": "",
+  "en": "Whew, we swam a lot. And at a pretty good speed, too.",
   "box": "message"
  },
  {
   "id": "ev0764-69",
   "jp": "競争相手がいると燃えるっすからね。",
-  "en": "",
+  "en": "Havin' a rival gets me all fired up, ya know.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-70",
   "jp": "デカ乳は、わたしの相手ではなかったがな。",
-  "en": "",
+  "en": "Though the big lummox was no match for me.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0764-71",
   "jp": "え～、同着だったっすよ？",
-  "en": "",
+  "en": "Whaaat? We finished at the same time!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-72",
   "jp": "まあまあ。じゃあ次は、\\nペースを落とした運動をしようか。",
-  "en": "",
+  "en": "Now, now. How about we do something a little slower-paced next?",
   "box": "message"
  },
  {
   "id": "ev0764-73",
   "jp": "うむ。ならばボールを使った運動をしたいのだ。\\nなので、向こうにあるのを取ってくるのだ。",
-  "en": "",
+  "en": "Mm. Then I wish to do something with a ball. I shall go and fetch the one over there.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0764-75",
   "jp": "‥‥ねえ、{eg}。\\nアリアのこと、どう思ってる？",
-  "en": "",
+  "en": "...Hey, {eg}. What do you think of Aria?",
   "box": "message"
  },
  {
   "id": "ev0764-76",
   "jp": "どうしたんすか？　いきなり。",
-  "en": "",
+  "en": "What's this, all of a sudden?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-77",
   "jp": "あ、いや、{eg}と会うと、アリアって\\nいつもツンケンしてるイメージだから、さ。",
-  "en": "",
+  "en": "Oh, well, it's just that whenever Aria runs into you, {eg}, she always seems so prickly.",
   "box": "message"
  },
  {
   "id": "ev0764-78",
   "jp": "そうっすねえ‥‥面白いクラスメート。\\n‥‥って感じっすね。",
-  "en": "",
+  "en": "Lemme see... A fun classmate. ...I'd say that's about it.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-79",
   "jp": "面白い？",
-  "en": "",
+  "en": "Fun?",
   "box": "message"
  },
  {
   "id": "ev0764-80",
   "jp": "ええ。それに‥‥自分をちゃんと持ってる、\\nすごい相手だと思ってますよ。",
-  "en": "",
+  "en": "Yep. And... I think she's amazin', the way she really knows who she is.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-81",
   "jp": "まあ、アリアちゃんがこっちを\\nどう思ってるかは分からないけどね‥‥。",
-  "en": "",
+  "en": "Well, I don't know what Aria-chan thinks of me, though...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-82",
   "jp": "私としましてはもっと仲良くしたいんですけど、\\nにゃはは♪",
-  "en": "",
+  "en": "Speakin' for myself, I'd like us to be better friends. Nyahaha♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-84",
   "jp": "そっか、なんか安心したよ。",
-  "en": "",
+  "en": "I see. That's kind of a relief.",
   "box": "message"
  },
  {
   "id": "ev0764-86",
   "jp": "ボールを借りてきたのだ。\\n今度はこれで勝負だぞ、デカ乳。",
-  "en": "",
+  "en": "I have borrowed a ball. This time we compete with this, big lummox.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0764-87",
   "jp": "受けて立つっすよー♪",
-  "en": "",
+  "en": "I'm takin' ya onnn♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0764-89",
   "jp": "（結局、この日は時間いっぱい\\n　３人で勝負を続けてしまった。）",
-  "en": "",
+  "en": "(In the end, the three of us kept on competing that day until time ran out.)",
   "box": "message"
  },
  {
   "id": "ev0764-90",
   "jp": "（{eg}とアリア‥‥\\n　もっともっと仲良くなってほしいなあ‥‥。）",
-  "en": "",
+  "en": "({eg} and Aria... I hope they become much, much better friends...)",
   "box": "message"
  }
 ]

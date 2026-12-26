@@ -2,47 +2,47 @@
  {
   "id": "ev0499-19",
   "jp": "柴さん、お疲れさま。",
-  "en": "",
+  "en": "Good work today, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0499-23",
   "jp": "ああ、{family}君か。\\n今日も一日、大変だったな。",
-  "en": "",
+  "en": "Ah, {family}-kun. It has been another hard day.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0499-25",
   "jp": "もしよかったら一緒に帰らないかい？",
-  "en": "",
+  "en": "If you like, want to walk home together?",
   "box": "message"
  },
  {
   "id": "ev0499-26",
   "jp": "な、何を言い出すかと思えば！？\\n一緒に帰るなど出来るはずがないだろう。",
-  "en": "",
+  "en": "Wh-What are you suddenly saying!? There is no way that we could walk home together.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0499-27",
   "jp": "周囲に勘違いでもされたらどうするんだ！？",
-  "en": "",
+  "en": "What would you do if those around us got the wrong idea!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0499-28",
   "jp": "わ、私は一人で帰るぞ！",
-  "en": "",
+  "en": "I-I am going home by myself!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0499-29",
   "jp": "（ただ一緒に帰るだけなのに、\\n　そんな勘違いされないってば！）",
-  "en": "",
+  "en": "(We'd just be walking home together. Nobody's going to get the wrong idea from that!)",
   "box": "message"
  }
 ]

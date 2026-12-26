@@ -2,39 +2,39 @@
  {
   "id": "ev0648-19",
   "jp": "ねえ、アリア。\\nこの学園でお気に入りの場所とかある？",
-  "en": "",
+  "en": "Hey, Aria. Do you have a favorite place at this academy?",
   "box": "message"
  },
  {
   "id": "ev0648-23",
   "jp": "うむ、あるぞ。",
-  "en": "",
+  "en": "Mm, I do.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0648-25",
   "jp": "へえ。‥‥で、それはどこなんだい？",
-  "en": "",
+  "en": "Oh, yeah? ...So, where is it?",
   "box": "message"
  },
  {
   "id": "ev0648-26",
   "jp": "高等部２年２組の教室だ。\\n{given}がおるからのう。きゃははっ！",
-  "en": "",
+  "en": "The classroom of Class 2-2 in the high school division. For you are there, {given}. Kyahaha!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0648-28",
   "jp": "はは‥‥。\\n（‥‥誰にも聞かれてねーよな、今の？）",
-  "en": "",
+  "en": "Haha... (...Nobody heard that just now, right?)",
   "box": "message"
  },
  {
   "id": "ev0648-29",
   "jp": "（‥‥という話をした２時限目休みだった。）",
-  "en": "",
+  "en": "(...And that's what we talked about during the break after second period.)",
   "box": "message"
  }
 ]

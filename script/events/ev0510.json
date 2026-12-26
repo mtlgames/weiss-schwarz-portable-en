@@ -2,98 +2,98 @@
  {
   "id": "ev0510-22",
   "jp": "先輩はスポーツとかはやられるんですか？",
-  "en": "",
+  "en": "Do you play any sports, senpai?",
   "box": "message"
  },
  {
   "id": "ev0510-24",
   "jp": "スポーツですか？\\nあまり体を動かすのは得意ではないのですが‥‥。",
-  "en": "",
+  "en": "Sports? I am not very good at moving about, but...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0510-26",
   "jp": "でも、乗馬は得意ですね。\\n馬術はヨーロッパでも盛んなスポーツですからね。",
-  "en": "",
+  "en": "I am good at riding, though. Equestrian sports are very popular in Europe, you know.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0510-27",
   "jp": "実家の庭にはコース設備も整っていますので、\\n幼い頃から慣れ親しんできました。",
-  "en": "",
+  "en": "We have a full riding course in the garden at home, so I have been at it since I was little.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0510-28",
   "jp": "馬も飼っているんですか。すごいですね。\\n（庭にコースってどんだけ広いんだ！？）",
-  "en": "",
+  "en": "You keep horses, too? That's amazing. (A riding course in the garden? How big is that place!?)",
   "box": "message"
  },
  {
   "id": "ev0510-29",
   "jp": "{family}君は馬は飼っていないのですか？",
-  "en": "",
+  "en": "Do you not keep a horse, {family}-kun?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0510-30",
   "jp": "普通、飼ってないですよ！",
-  "en": "",
+  "en": "Normal people don't keep horses!",
   "box": "message"
  },
  {
   "id": "ev0510-31",
   "jp": "あら、そうなんですか。",
-  "en": "",
+  "en": "Oh, is that so?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0510-32",
   "jp": "馬は忠誠心が強く頭が良いですから、\\nペットとして飼うにはお勧めですよ。",
-  "en": "",
+  "en": "Horses are loyal and intelligent, so I recommend them as pets.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0510-33",
   "jp": "さ、参考にしますね‥‥。",
-  "en": "",
+  "en": "I-I'll keep that in mind...",
   "box": "message"
  },
  {
   "id": "ev0510-34",
   "jp": "それでは、私は用がありますので。\\nお話、楽しかったです。ごきげんよう。",
-  "en": "",
+  "en": "Well then, I have something to attend to. I enjoyed our chat. Good day to you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0510-36",
   "jp": "僕も楽しかったです。\\nさようならです、先輩。",
-  "en": "",
+  "en": "I had fun, too. Goodbye, senpai.",
   "box": "message"
  },
  {
   "id": "ev0510-37",
   "jp": "（先輩は正真正銘のお嬢様だよな。\\n　庶民の僕とは住む世界が違うっていうか‥‥。）",
-  "en": "",
+  "en": "(Senpai's a real, honest-to-goodness young lady. It's like we live in different worlds, her and a commoner like me...)",
   "box": "message"
  },
  {
   "id": "ev0510-38",
   "jp": "（あれ！？）",
-  "en": "",
+  "en": "(Huh!?)",
   "box": "message"
  },
  {
   "id": "ev0510-39",
   "jp": "（‥‥財布がないぞ‥‥？\\n　げっ、尻ポケットに穴が開いてて、落としてる！）",
-  "en": "",
+  "en": "(...Where's my wallet...? Ack, there's a hole in my back pocket. I dropped it!)",
   "box": "message"
  }
 ]

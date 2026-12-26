@@ -2,65 +2,65 @@
  {
   "id": "ev0799-26",
   "jp": "調子はどうだ？",
-  "en": "",
+  "en": "How are you faring?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0799-28",
   "jp": "それが最近、夜の寝付きが悪くてさ。",
-  "en": "",
+  "en": "Well, lately I've been having trouble falling asleep at night.",
   "box": "message"
  },
  {
   "id": "ev0799-29",
   "jp": "不眠か‥‥。\\n私が愛飲している薬湯を分けてあげよう。",
-  "en": "",
+  "en": "Insomnia... I shall share with you the medicinal brew that I always drink.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0799-30",
   "jp": "この粉を湯に溶かして寝る前に飲むといい。\\n実家に代々伝わる秘伝の製法で調合したものだ。",
-  "en": "",
+  "en": "Dissolve this powder in hot water and drink it before bed. It is made by a secret method handed down in my family.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0799-31",
   "jp": "いいの？",
-  "en": "",
+  "en": "Are you sure?",
   "box": "message"
  },
  {
   "id": "ev0799-32",
   "jp": "隣で高いびきをかかれると、\\n私としても勉強に集中できないのでな。",
-  "en": "",
+  "en": "If you were to snore loudly in the next seat, I could not concentrate on my studies, either.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0799-33",
   "jp": "ありがとう、柴さん！\\n早速、今夜飲んでみるよ！",
-  "en": "",
+  "en": "Thank you, Shiba-san! I'll drink it tonight!",
   "box": "message"
  },
  {
   "id": "ev0799-34",
   "jp": "（柴さんに貰った薬湯を試してみるか‥‥。 \\n　ゴクッ。ゴクッ。）",
-  "en": "",
+  "en": "(Time to try that medicinal brew Shiba-san gave me... Gulp. Gulp.)",
   "box": "message"
  },
  {
   "id": "ev0799-35",
   "jp": "（まっずううううう！　何だよこれ！？\\n　柴さん、こんなもの飲んでるのかよ！）",
-  "en": "",
+  "en": "(This is disguuuuusting! What is this stuff!? Shiba-san actually drinks this!?)",
   "box": "message"
  },
  {
   "id": "ev0799-36",
   "jp": "（あまりの不味さに眠気が吹っ飛んだよ‥‥。）",
-  "en": "",
+  "en": "(It tasted so awful that it blew my sleepiness clean away...)",
   "box": "message"
  }
 ]

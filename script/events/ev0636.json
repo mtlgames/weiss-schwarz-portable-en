@@ -2,46 +2,46 @@
  {
   "id": "ev0636-30",
   "jp": "{given}くんは、今までもこれからも\\nヴァイスシュヴァルツ仲間だよ！",
-  "en": "",
+  "en": "You always have been and always will be my Weiss Schwarz buddy, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0636-31",
   "jp": "‥‥ヴァイスシュヴァルツ仲間ね‥‥。",
-  "en": "",
+  "en": "...Your Weiss Schwarz buddy, huh...",
   "box": "message"
  },
  {
   "id": "ev0636-32",
   "jp": "どうしたの、{given}くん？",
-  "en": "",
+  "en": "What's the matter, {given}-kun?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0636-33",
   "jp": "ううん、何でもないよ。\\n史緒ちゃん、教えてくれてありがとう。",
-  "en": "",
+  "en": "No, it's nothing. Thanks for telling me, Shio-chan.",
   "box": "message"
  },
  {
   "id": "ev0636-34",
   "jp": "どういたしまして。\\nじゃあ、私、購買部に用があるから行くね。",
-  "en": "",
+  "en": "You're welcome. Okay, I need something from the school store, so I'm going now.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0636-36",
   "jp": "うん、じゃあね。史緒ちゃん。",
-  "en": "",
+  "en": "Yeah, see you, Shio-chan.",
   "box": "message"
  },
  {
   "id": "ev0636-37",
   "jp": "（ヴァイスシュヴァルツ仲間って‥‥\\n　史緒ちゃんには学校の皆がそうなんだろうなあ。）",
-  "en": "",
+  "en": "(A Weiss Schwarz buddy... I bet that's what everybody at school is to Shio-chan.)",
   "box": "message"
  }
 ]

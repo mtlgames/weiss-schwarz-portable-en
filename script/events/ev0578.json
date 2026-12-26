@@ -2,72 +2,72 @@
  {
   "id": "ev0578-25",
   "jp": "先輩は好きな授業とかありますか？",
-  "en": "",
+  "en": "Do you have a favorite class, senpai?",
   "box": "message"
  },
  {
   "id": "ev0578-26",
   "jp": "授業？\\n‥‥特にねえな。",
-  "en": "",
+  "en": "Class? ...Not really.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0578-27",
   "jp": "あれ？\\n音楽とかは好きじゃないんですか？",
-  "en": "",
+  "en": "Huh? Don't you like music and such?",
   "box": "message"
  },
  {
   "id": "ev0578-28",
   "jp": "鳥羽のババアが嫌いなんだよ。\\nクラシックだけっつうのも退屈なもんだよ。",
-  "en": "",
+  "en": "I hate that old hag Toba. And nothin' but classical all the time gets borin'.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0578-29",
   "jp": "僕もクラシック鑑賞になるといつも寝ちゃいます。",
-  "en": "",
+  "en": "Whenever it's time to listen to classical music, I always fall asleep too.",
   "box": "message"
  },
  {
   "id": "ev0578-30",
   "jp": "そうか？\\nあたしは寝はしないぜ。色々勉強になるからな。",
-  "en": "",
+  "en": "Yeah? I don't fall asleep. There's a lot to learn from it.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0578-31",
   "jp": "でも、さっき退屈って言ってませんでした？",
-  "en": "",
+  "en": "But didn't you just say it was boring?",
   "box": "message"
  },
  {
   "id": "ev0578-32",
   "jp": "クラシックだけなのが気に食わねえんだよ。",
-  "en": "",
+  "en": "It's the 'nothin' but classical' part I don't like.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0578-33",
   "jp": "確かに鳥羽先生はクラシック以外を\\n音楽として認めていない感じがありますよね。",
-  "en": "",
+  "en": "It's true that Toba-sensei doesn't seem to accept anything but classical as music.",
   "box": "message"
  },
  {
   "id": "ev0578-34",
   "jp": "馬鹿かと思うね。",
-  "en": "",
+  "en": "If ya ask me, that's just stupid.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0578-37",
   "jp": "それでは。",
-  "en": "",
+  "en": "See you later, then.",
   "box": "message"
  }
 ]

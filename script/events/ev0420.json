@@ -2,225 +2,225 @@
  {
   "id": "ev0420-19",
   "jp": "ねえ、{given}くん、ちょっといいかな？",
-  "en": "",
+  "en": "Hey, {given}-kun, do you have a second?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0420-23",
   "jp": "なんだい、涼花。",
-  "en": "",
+  "en": "What's up, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0420-25",
   "jp": "この写真、覚えてる？",
-  "en": "",
+  "en": "Do you remember this photo?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0420-27",
   "jp": "写真？",
-  "en": "",
+  "en": "Photo?",
   "box": "message"
  },
  {
   "id": "ev0420-28",
   "jp": "ああ、これって、\\n子ども会のハロウィン・パーティーの時のだろ？",
-  "en": "",
+  "en": "Oh, this is from the neighborhood kids' club Halloween party, isn't it?",
   "box": "message"
  },
  {
   "id": "ev0420-29",
   "jp": "そうそう。よく覚えてたね。",
-  "en": "",
+  "en": "Yeah, that's it! I'm impressed you remember.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0420-31",
   "jp": "ウチにもこの写真あるからね。\\nそれより、どうしたの、これ？",
-  "en": "",
+  "en": "We've got this photo at my house, too. But anyway, why do you have it here?",
   "box": "message"
  },
  {
   "id": "ev0420-32",
   "jp": "昨日、何気にアルバムを見てたら、\\n懐かしくなっちゃってね。",
-  "en": "",
+  "en": "I just happened to be looking through my album yesterday, and it brought back memories.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0420-33",
   "jp": "そうなんだ。\\n（寮にまで持ってくるもんなのか、女の子って。）",
-  "en": "",
+  "en": "Oh, I see. (Do girls normally bring their albums all the way to the dorm?)",
   "box": "message"
  },
  {
   "id": "ev0420-34",
   "jp": "それにしても涼花の衣装、すごく凝ってたよね。\\nたしか魔界のプリンセスだって言ってたっけ。",
-  "en": "",
+  "en": "Your costume was really elaborate though, Suzuka. If I remember right, you said you were the Princess of the Demon World.",
   "box": "message"
  },
  {
   "id": "ev0420-35",
   "jp": "お母さんにムリ言って作ってもらったんだよね。\\nあの頃、お姫様がマイブームだったから。",
-  "en": "",
+  "en": "I begged my mom until she made it for me. I was really into princesses back then.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0420-37",
   "jp": "で、それが今はクイーン候補生ってわけだ。",
-  "en": "",
+  "en": "And now here you are, a Queen candidate.",
   "box": "message"
  },
  {
   "id": "ev0420-38",
   "jp": "いやあ、私も成長したもんだねえ～。",
-  "en": "",
+  "en": "Why, yes, I've really come up in the world!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0420-39",
   "jp": "ははっ、自分で言ってらあ。",
-  "en": "",
+  "en": "Haha, listen to you, saying it yourself.",
   "box": "message"
  },
  {
   "id": "ev0420-40",
   "jp": "でも『クイーン』って、ちょっと偉そうだよね。\\n『プリンセス』ならかわいいのに。",
-  "en": "",
+  "en": "But 'Queen' sounds a little stuck-up, doesn't it? 'Princess' would be so much cuter.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0420-42",
   "jp": "たしかにイメージ的にはそうだよね。",
-  "en": "",
+  "en": "Yeah, that's definitely the image it gives you.",
   "box": "message"
  },
  {
   "id": "ev0420-43",
   "jp": "やっぱり{given}くんもそう思うよね！",
-  "en": "",
+  "en": "I knew you'd think so too, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0420-45",
   "jp": "そりゃ若いうちはいいけどさ、\\n３０越えてプリンセスはキツイんじゃない？",
-  "en": "",
+  "en": "Well, it's fine while you're young, but isn't 'Princess' kind of a stretch once you're past 30?",
   "box": "message"
  },
  {
   "id": "ev0420-46",
   "jp": "そうかもしれないけど、\\n年のことなんて、まだ考えたくないよ！",
-  "en": "",
+  "en": "Maybe so, but I don't want to think about getting old yet!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0420-48",
   "jp": "ご、ごめん‥‥。\\n（デリケート部分なんだな、そこって。）",
-  "en": "",
+  "en": "S-Sorry... (So that's a sensitive subject, huh?)",
   "box": "message"
  },
  {
   "id": "ev0420-49",
   "jp": "やっぱり人の上に立つ立場なんだし、\\n名前から威厳がないとダメなんじゃない？",
-  "en": "",
+  "en": "You'll be standing above other people, so doesn't the name itself need to have some dignity?",
   "box": "message"
  },
  {
   "id": "ev0420-50",
   "jp": "あはは、それもそっか。",
-  "en": "",
+  "en": "Ahaha, I guess you're right.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0420-52",
   "jp": "それに初々しいクイーンってのも悪くないと思うよ。",
-  "en": "",
+  "en": "Besides, I don't think a fresh, innocent Queen would be bad at all.",
   "box": "message"
  },
  {
   "id": "ev0420-53",
   "jp": "この件はよしなに‥‥なーんちゃって。",
-  "en": "",
+  "en": "I shall leave this matter in your capable hands... Just kidding!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0420-55",
   "jp": "ははは、いい感じじゃん。",
-  "en": "",
+  "en": "Hahaha, hey, that's pretty good.",
   "box": "message"
  },
  {
   "id": "ev0420-56",
   "jp": "えへへ‥‥。",
-  "en": "",
+  "en": "Ehehe...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0420-57",
   "jp": "あっ、もう休み時間終了だね。",
-  "en": "",
+  "en": "Oh, the break's over already.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0420-59",
   "jp": "ああ、僕たちのクラス、次、移動だから。",
-  "en": "",
+  "en": "Oh, right, my class has to change rooms for the next one.",
   "box": "message"
  },
  {
   "id": "ev0420-60",
   "jp": "うん。じゃあ、またね！",
-  "en": "",
+  "en": "Okay. See you later, then!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0420-62",
   "jp": "（写真って、昔の情景がリアルに思い出せる\\n　アイテムだよな。）",
-  "en": "",
+  "en": "(A photo really is something that can bring back scenes from the past so vividly.)",
   "box": "message"
  },
  {
   "id": "ev0420-63",
   "jp": "（ほんと、涼花ってあの頃のまんま‥‥\\n　‥‥いや、ちょっと変わった？）",
-  "en": "",
+  "en": "(Suzuka really is just the same as she was back then... ...No, maybe she's changed a little?)",
   "box": "message"
  },
  {
   "id": "ev0420-64",
   "jp": "（ま、１０年経ちゃ、まんまってことはないか。）",
-  "en": "",
+  "en": "(Well, it's been ten years. Of course she wouldn't be exactly the same.)",
   "box": "message"
  },
  {
   "id": "ev0420-155",
   "jp": "そうだよね",
-  "en": "",
+  "en": "Yeah, it does",
   "box": "choice"
  },
  {
   "id": "ev0420-156",
   "jp": "若いうちはいいけど",
-  "en": "",
+  "en": "It's fine while you're young",
   "box": "choice"
  },
  {
   "id": "ev0420-157",
   "jp": "威厳がないとダメ",
-  "en": "",
+  "en": "It needs dignity",
   "box": "choice"
  }
 ]

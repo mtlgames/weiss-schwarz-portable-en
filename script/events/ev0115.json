@@ -2,91 +2,91 @@
  {
   "id": "ev0115-22",
   "jp": "やあ、史緒ちゃん、探したよ。",
-  "en": "",
+  "en": "Hey, Shio-chan, I was looking for you.",
   "box": "message"
  },
  {
   "id": "ev0115-24",
   "jp": "あっ、{given}君！\\n‥‥もしかして、ホワイトデー？",
-  "en": "",
+  "en": "Ah, {given}-kun! ...Is this about White Day, maybe?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0115-26",
   "jp": "ピンポーン！　正解の景品はこちらです！",
-  "en": "",
+  "en": "Ding-dong! And here's your prize for the correct answer!",
   "box": "message"
  },
  {
   "id": "ev0115-27",
   "jp": "ほんとに、もらっちゃっていいの？",
-  "en": "",
+  "en": "Can I really have it?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0115-29",
   "jp": "もちろんだよ。バレンタインをもらってるんだしね。\\n‥‥って、わけで、はい。",
-  "en": "",
+  "en": "Of course. You gave me something for Valentine's Day, after all. ...So, here you go.",
   "box": "message"
  },
  {
   "id": "ev0115-30",
   "jp": "ありがとう！　ちゃんと味わって食べなきゃ！",
-  "en": "",
+  "en": "Thank you! I'd better savor every bite!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0115-32",
   "jp": "じゃあね、{given}君！",
-  "en": "",
+  "en": "See ya, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0115-34",
   "jp": "うん。またね。\\n（喜んでもらえてよかったな。）",
-  "en": "",
+  "en": "Yeah. See you. (I'm glad she liked it.)",
   "box": "message"
  },
  {
   "id": "ev0115-35",
   "jp": "あ、そんなに走ったら危ないよ？",
-  "en": "",
+  "en": "Hey, it's dangerous to run like that!",
   "box": "message"
  },
  {
   "id": "ev0115-36",
   "jp": "大丈夫だよ！　‥‥って、うあっ！？",
-  "en": "",
+  "en": "I'll be fine! ...Whoa, waaah!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0115-38",
   "jp": "‥‥ケガはない？\\n（‥‥言ってるそばから‥‥。）",
-  "en": "",
+  "en": "...Are you hurt? (...I'd barely finished saying it...)",
   "box": "message"
  },
  {
   "id": "ev0115-39",
   "jp": "へーきへーき！　‥‥じゃ、じゃあね！",
-  "en": "",
+  "en": "I'm okay, I'm okay! ...S-See ya!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0115-41",
   "jp": "（‥‥なにも、そんなに慌てなくてもいいのに。）",
-  "en": "",
+  "en": "(...She didn't have to rush off like that.)",
   "box": "message"
  },
  {
   "id": "ev0115-42",
   "jp": "（‥‥さて、と。\\n　それじゃ、次のお返しに向かいますか。）",
-  "en": "",
+  "en": "(...Well, now. Time to head off and deliver the next one, I guess.)",
   "box": "message"
  }
 ]

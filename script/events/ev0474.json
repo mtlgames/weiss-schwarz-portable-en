@@ -2,84 +2,84 @@
  {
   "id": "ev0474-19",
   "jp": "柴さん、何してるの？",
-  "en": "",
+  "en": "What are you doing, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0474-23",
   "jp": "木刀の手入れをな。",
-  "en": "",
+  "en": "I am tending to my wooden sword.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0474-25",
   "jp": "大切にしているんだね。",
-  "en": "",
+  "en": "You really take good care of it.",
   "box": "message"
  },
  {
   "id": "ev0474-26",
   "jp": "ああ。四国の山奥に住む名工の作品なんだ。\\n霊験あらかたなカシの巨木から作ったものだ。",
-  "en": "",
+  "en": "Yes. It is the work of a master who lives deep in the mountains of Shikoku, carved from a great sacred oak.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0474-27",
   "jp": "この木は生きている。\\n剣を振るっているとそう感じることがよくあるよ。",
-  "en": "",
+  "en": "This wood is alive. I often feel it when I am swinging the sword.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0474-28",
   "jp": "柴さんの相棒って感じだね。",
-  "en": "",
+  "en": "It's like it's your partner, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0474-30",
   "jp": "僕も木刀を持っているよ。",
-  "en": "",
+  "en": "I've got a wooden sword, too.",
   "box": "message"
  },
  {
   "id": "ev0474-32",
   "jp": "小学校の修学旅行の時に、\\n土産物屋で買った安物だけどね！",
-  "en": "",
+  "en": "It's just a cheap one I bought at a souvenir shop on my elementary school trip, though!",
   "box": "message"
  },
  {
   "id": "ev0474-33",
   "jp": "ははは。\\n木刀は土産物屋の定番だものな。",
-  "en": "",
+  "en": "Hahaha. Wooden swords are a souvenir shop staple, after all.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0474-34",
   "jp": "実家の物置にしまってあるよ。",
-  "en": "",
+  "en": "It's packed away in the storage shed back home.",
   "box": "message"
  },
  {
   "id": "ev0474-35",
   "jp": "それでは、私はこれで失礼するよ。",
-  "en": "",
+  "en": "Well then, please excuse me.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0474-37",
   "jp": "うん、じゃあね。柴さん。",
-  "en": "",
+  "en": "Okay, see you, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0474-40",
   "jp": "体力がすごく上がった\\n魅力が上がった",
-  "en": "",
+  "en": "Stamina rose a lot{br}Charm rose",
   "box": "message"
  }
 ]

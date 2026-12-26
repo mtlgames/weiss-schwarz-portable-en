@@ -2,71 +2,71 @@
  {
   "id": "ev0490-19",
   "jp": "やあ、{family}君。",
-  "en": "",
+  "en": "Hello, {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0490-23",
   "jp": "あっ、柴さん。お疲れさま。",
-  "en": "",
+  "en": "Oh, hey, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0490-25",
   "jp": "次の古典の時間はテストだったな。\\nどうだ？　自信はあるか？",
-  "en": "",
+  "en": "We have a test next period, in classics. Well? Do you feel confident?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0490-26",
   "jp": "え？\\nテストって？",
-  "en": "",
+  "en": "Huh? What test?",
   "box": "message"
  },
  {
   "id": "ev0490-27",
   "jp": "前回、先生が終わり際に言っていたじゃないか。\\n来週は雨月物語からテストを出すって。",
-  "en": "",
+  "en": "The teacher said so at the end of the last class. That next week we would be tested on Tales of Moonlight and Rain.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0490-28",
   "jp": "わあっ！\\nそういえば、先生そんなこと言ってた！",
-  "en": "",
+  "en": "Waaah! Now that you mention it, the teacher did say that!",
   "box": "message"
  },
  {
   "id": "ev0490-29",
   "jp": "どうしよう！？　柴さん。\\nすっかり忘れていたよ！",
-  "en": "",
+  "en": "What do I do, Shiba-san!? I totally forgot about it!",
   "box": "message"
  },
  {
   "id": "ev0490-30",
   "jp": "どうしよう、と言われても‥‥。\\n私にはどうすることもできないな。",
-  "en": "",
+  "en": "You may ask, but... There is nothing that I can do about it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0490-31",
   "jp": "ご、ごめん！　\\n僕、教室に行って勉強するわ！",
-  "en": "",
+  "en": "S-Sorry! I'm going to the classroom to study!",
   "box": "message"
  },
  {
   "id": "ev0490-32",
   "jp": "（たった３分の試験勉強では太刀打ちできず、\\n　結果は散々なものだった‥‥。）",
-  "en": "",
+  "en": "(Just 3 minutes of studying was no match for the test. My score was a total disaster...)",
   "box": "message"
  },
  {
   "id": "ev0490-33",
   "jp": "（‥‥とほほ。）",
-  "en": "",
+  "en": "(...Sigh.)",
   "box": "message"
  }
 ]

@@ -2,52 +2,52 @@
  {
   "id": "ev0582-19",
   "jp": "あっ、先輩。\\n今日も一日お疲れさまでした。",
-  "en": "",
+  "en": "Ah, senpai. That's another day done.",
   "box": "message"
  },
  {
   "id": "ev0582-23",
   "jp": "{p1}か‥‥。",
-  "en": "",
+  "en": "{p1}, huh...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0582-25",
   "jp": "もしよかったら、\\n寮まで一緒に帰りませんか？",
-  "en": "",
+  "en": "If you'd like, do you want to walk back to the dorms together?",
   "box": "message"
  },
  {
   "id": "ev0582-26",
   "jp": "ああ、悪いけど、\\n今からギターの練習したいんだわ。",
-  "en": "",
+  "en": "Ah, sorry, but I wanna go practice guitar now.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0582-27",
   "jp": "あっ、了解です。\\nもしよければと思っただけなんで。",
-  "en": "",
+  "en": "Oh, got it. It was just if you felt like it.",
   "box": "message"
  },
  {
   "id": "ev0582-28",
   "jp": "頑張ってくださいね。",
-  "en": "",
+  "en": "Good luck with your practice.",
   "box": "message"
  },
  {
   "id": "ev0582-29",
   "jp": "ああ、じゃあな。",
-  "en": "",
+  "en": "Yeah, see ya.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0582-31",
   "jp": "（今日は一人で帰るか‥‥。）",
-  "en": "",
+  "en": "(I guess I'm going home alone today...)",
   "box": "message"
  }
 ]

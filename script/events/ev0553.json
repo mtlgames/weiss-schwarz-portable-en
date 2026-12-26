@@ -2,51 +2,51 @@
  {
   "id": "ev0553-19",
   "jp": "襟沢先輩、今帰りですか？",
-  "en": "",
+  "en": "Erizawa-senpai, are you on your way home?",
   "box": "message"
  },
  {
   "id": "ev0553-25",
   "jp": "僕もなんですよ。",
-  "en": "",
+  "en": "Me too.",
   "box": "message"
  },
  {
   "id": "ev0553-27",
   "jp": "‥‥‥‥。\\n（うーーむ。沈黙が気まずいなあ。）",
-  "en": "",
+  "en": ".... (Hmmm. This silence is awkward.)",
   "box": "message"
  },
  {
   "id": "ev0553-28",
   "jp": "‥‥んで？\\n何か用なの？",
-  "en": "",
+  "en": "...So? Did ya want somethin'?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0553-30",
   "jp": "あっ！えーと‥‥そうだ。\\n一緒に帰りますか？　そこの寮までですけど。",
-  "en": "",
+  "en": "Ah! Um... I know. Want to walk back together? It's only as far as the dorms over there, but...",
   "box": "message"
  },
  {
   "id": "ev0553-31",
   "jp": "ん？　ああ。パス。\\nちと一人にさせてくれ。",
-  "en": "",
+  "en": "Hm? Oh. Pass. Just leave me alone for a bit.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0553-32",
   "jp": "わかりました。すみません。\\nじゃあ、お先に失礼します。",
-  "en": "",
+  "en": "Understood. I'm sorry. Well then, I'll go on ahead.",
   "box": "message"
  },
  {
   "id": "ev0553-33",
   "jp": "（先輩って孤高って言葉が似合うよなあ。\\n　出来ればもう少し仲良くなってみたいな‥‥。）",
-  "en": "",
+  "en": "(The words 'proud loner' really suit senpai. I'd like to get a little closer to her, if I can...)",
   "box": "message"
  }
 ]

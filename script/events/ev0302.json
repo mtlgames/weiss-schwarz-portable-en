@@ -2,153 +2,153 @@
  {
   "id": "ev0302-19",
   "jp": "（さっきからボールの音がしてるけど、\\n　誰か、バスケしてんのかな‥‥？）",
-  "en": "",
+  "en": "(I've been hearing a ball bouncing for a while now. Is somebody playing basketball...?)",
   "box": "message"
  },
  {
   "id": "ev0302-22",
   "jp": "（どこかな‥‥？）",
-  "en": "",
+  "en": "(Where's it coming from...?)",
   "box": "message"
  },
  {
   "id": "ev0302-24",
   "jp": "よう、{p1}。",
-  "en": "",
+  "en": "Yo, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0302-26",
   "jp": "ああ、襟沢先輩だったんですか、\\n誰かバスケしてると思ったら。",
-  "en": "",
+  "en": "Oh, it was you, Erizawa-senpai. I was wondering who was playing basketball.",
   "box": "message"
  },
  {
   "id": "ev0302-27",
   "jp": "食後の運動ってヤツさ。‥‥まあ、ひとりじゃ、\\n３ポイントするっきゃなかったけどな。",
-  "en": "",
+  "en": "Just some exercise after lunch. ...Well, all by myself, there was nothin' to do but shoot threes, though.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0302-28",
   "jp": "ここに来たってことは、お前も食い終わってんだろ？\\nどうだ、あたしと１ＯＮ１？",
-  "en": "",
+  "en": "If you're here, you're done eatin' too, right? How about it, wanna go one-on-one with me?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0302-29",
   "jp": "いいですね！　やりましょうか！",
-  "en": "",
+  "en": "Sounds good! Let's do it!",
   "box": "message"
  },
  {
   "id": "ev0302-30",
   "jp": "そう来ねーとな。\\n ‥‥んじゃ、行くぜ？",
-  "en": "",
+  "en": "Now that's what I like to hear. ...All right, here I come!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0302-32",
   "jp": "どこからでも、どうぞ！",
-  "en": "",
+  "en": "Come at me any way you like!",
   "box": "message"
  },
  {
   "id": "ev0302-33",
   "jp": "くっそ、負けた‥‥。はあ、はあ‥‥。",
-  "en": "",
+  "en": "Damn it, I lost... Hahh, hahh...",
   "box": "message"
  },
  {
   "id": "ev0302-34",
   "jp": "結果ほど悪い内容じゃなかったぜ。\\nあたしも思わず熱くさせられちまったしな。",
-  "en": "",
+  "en": "Ya played better than the score makes it look. Ya even got me all fired up.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0302-36",
   "jp": "またいつか、やろーぜ？",
-  "en": "",
+  "en": "Let's do it again sometime, yeah?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0302-38",
   "jp": "（こんな感じに、\\n　今日の昼休みはふたりで盛り上がった。）",
-  "en": "",
+  "en": "(And that's how the two of us had a blast over lunch break today.)",
   "box": "message"
  },
  {
   "id": "ev0302-41",
   "jp": "体力がすごく上がった",
-  "en": "",
+  "en": "Stamina rose a lot",
   "box": "message"
  },
  {
   "id": "ev0302-42",
   "jp": "いえ、僕は見てるだけでいいですから‥‥。",
-  "en": "",
+  "en": "No, I'm fine with just watching...",
   "box": "message"
  },
  {
   "id": "ev0302-43",
   "jp": "あ゛？　なんだよ、そりゃ。\\n ‥‥まっ、いいけどよ。",
-  "en": "",
+  "en": "Hahhh? What the heck's that? ...Well, fine by me.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0302-46",
   "jp": "（せっかくの誘いだったのに、\\n　悪いことしちゃったかもなあ‥‥。）",
-  "en": "",
+  "en": "(She went out of her way to invite me. Maybe that wasn't very nice of me...)",
   "box": "message"
  },
  {
   "id": "ev0302-47",
   "jp": "（でもま、カッコ悪いとこを見せずに済んだんだから\\n　良しとしとかなきゃな‥‥。）",
-  "en": "",
+  "en": "(But hey, at least she didn't have to see me look uncool, so I should call that a win...)",
   "box": "message"
  },
  {
   "id": "ev0302-50",
   "jp": "いいですね！　負けませんよ！",
-  "en": "",
+  "en": "Sounds good! I'm not going to lose!",
   "box": "message"
  },
  {
   "id": "ev0302-51",
   "jp": "おっ、言ってくれんじゃねーか。\\nなら、最初っから、本気モードで行くぜ？",
-  "en": "",
+  "en": "Ooh, big talk. Then I'm goin' all out from the very start, got it?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0302-53",
   "jp": "望むところです！",
-  "en": "",
+  "en": "That's just how I want it!",
   "box": "message"
  },
  {
   "id": "ev0302-142",
   "jp": "やりましょうか！",
-  "en": "",
+  "en": "Let's do it!",
   "box": "choice"
  },
  {
   "id": "ev0302-143",
   "jp": "遠慮しときます‥‥",
-  "en": "",
+  "en": "I'll pass...",
   "box": "choice"
  },
  {
   "id": "ev0302-144",
   "jp": "負けませんよ！",
-  "en": "",
+  "en": "I'm not going to lose!",
   "box": "choice"
  }
 ]

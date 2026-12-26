@@ -2,173 +2,173 @@
  {
   "id": "ev0347-19",
   "jp": "（今朝のおかずはきんぴらゴボウか。\\n　さて、どんなお味かなっと‥‥。）",
-  "en": "",
+  "en": "(This morning's side dish is braised burdock root, huh? Now then, let's see how it tastes...)",
   "box": "message"
  },
  {
   "id": "ev0347-23",
   "jp": "隣、空いてるかしら？",
-  "en": "",
+  "en": "Is the seat next to you free?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0347-25",
   "jp": "うん、空いてるよ。\\n‥‥って、天珀さん！？",
-  "en": "",
+  "en": "Yeah, it's free. ...Wait, Ameku-san!?",
   "box": "message"
  },
  {
   "id": "ev0347-27",
   "jp": "なに？　私が隣に座るのはイヤなの？",
-  "en": "",
+  "en": "What? Do you object to my sitting next to you?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0347-29",
   "jp": "いや、違うよ。あまりにも意外だったから、つい。",
-  "en": "",
+  "en": "No, not at all. It was just so unexpected, that's all.",
   "box": "message"
  },
  {
   "id": "ev0347-30",
   "jp": "べつにあなたの隣だから座ったわけじゃないわよ。\\nたまたまここが空いてただけ。勘違いしないでよね。",
-  "en": "",
+  "en": "I didn't sit here because it was next to you. This seat simply happened to be free. Don't get the wrong idea.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0347-32",
   "jp": "あれ‥‥おかゆ１杯だけ？",
-  "en": "",
+  "en": "Huh...? Just one bowl of rice porridge?",
   "box": "message"
  },
  {
   "id": "ev0347-33",
   "jp": "べつにいいでしょ？",
-  "en": "",
+  "en": "Is there something wrong with that?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0347-34",
   "jp": "ダメだよ、朝はきちんと食べないと。\\n１日の活動に大事なエネルギーと栄養なんだからさ。",
-  "en": "",
+  "en": "There is. You've got to eat a proper breakfast. It's the energy and nutrition you need to get through the day.",
   "box": "message"
  },
  {
   "id": "ev0347-35",
   "jp": "そんなこと‥‥当然知ってるわよ！",
-  "en": "",
+  "en": "I... I know that, of course!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0347-37",
   "jp": "だったら、なんで食べないの？",
-  "en": "",
+  "en": "Then why don't you eat?",
   "box": "message"
  },
  {
   "id": "ev0347-38",
   "jp": "おなか空かない？\\n‥‥あ、もしかしてダイエット中とか？",
-  "en": "",
+  "en": "Won't you get hungry? ...Oh, are you on a diet or something?",
   "box": "message"
  },
  {
   "id": "ev0347-39",
   "jp": "なわけないでしょう！　それ、イヤミ！？",
-  "en": "",
+  "en": "Of course not! Was that a dig at me!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0347-41",
   "jp": "だったら、なんで食べないんだよ？",
-  "en": "",
+  "en": "Then why aren't you eating?",
   "box": "message"
  },
  {
   "id": "ev0347-42",
   "jp": "ずいぶん小食なんだね‥‥。おなか空かない？",
-  "en": "",
+  "en": "You sure don't eat much... Won't you get hungry?",
   "box": "message"
  },
  {
   "id": "ev0347-43",
   "jp": "朝はそんなに入らないの！\\nおなかだって空いてないんだから。",
-  "en": "",
+  "en": "I can't eat that much in the morning! And I am not the least bit hungry.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0347-45",
   "jp": "今のって‥‥天珀さんのおなかの鳴る‥‥",
-  "en": "",
+  "en": "Was that just now... Ameku-san, your stomach growl--",
   "box": "message"
  },
  {
   "id": "ev0347-46",
   "jp": "ち、違うわよ！　なに言っちゃってるのかしら？\\nさっきのは{family}君のでしょっ！？",
-  "en": "",
+  "en": "N-No, it was not! Whatever are you talking about? That was yours just now, {family}-kun!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0347-48",
   "jp": "ごまかしたってダメだよ。ちゃんと理由を言って。",
-  "en": "",
+  "en": "You can't fool me. Come on, tell me the real reason.",
   "box": "message"
  },
  {
   "id": "ev0347-49",
   "jp": "‥‥今日はこれから定期検診があるから、\\nこれしか食べられないのよ。",
-  "en": "",
+  "en": "...I have a regular checkup after this, so this is all I'm allowed to eat.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0347-51",
   "jp": "定期検診？",
-  "en": "",
+  "en": "A regular checkup?",
   "box": "message"
  },
  {
   "id": "ev0347-52",
   "jp": "はい、それ以上の詮索禁止。\\n冷めないうちにいただきましょう。",
-  "en": "",
+  "en": "All right, further prying is prohibited. Let's eat before it gets cold.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0347-54",
   "jp": "（この日、天珀さんは\\n　２時限目の途中から授業に加わった。）",
-  "en": "",
+  "en": "(That day, Ameku-san joined class partway through second period.)",
   "box": "message"
  },
  {
   "id": "ev0347-55",
   "jp": "（定期検診って言ってたけど‥‥\\n　どこか具合が悪いのかな‥‥？）",
-  "en": "",
+  "en": "(She said it was a regular checkup... Is she sick or something...?)",
   "box": "message"
  },
  {
   "id": "ev0347-145",
   "jp": "朝は食べないと",
-  "en": "",
+  "en": "You've got to eat breakfast",
   "box": "choice"
  },
  {
   "id": "ev0347-146",
   "jp": "ダイエット中？",
-  "en": "",
+  "en": "Are you on a diet?",
   "box": "choice"
  },
  {
   "id": "ev0347-147",
   "jp": "小食なんだね‥‥",
-  "en": "",
+  "en": "You don't eat much...",
   "box": "choice"
  }
 ]

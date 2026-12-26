@@ -2,394 +2,394 @@
  {
   "id": "ev0328-20",
   "jp": "（いよいよ２学期スタートか。\\n　体育祭に文化祭‥‥イベント満載だな。）",
-  "en": "",
+  "en": "(So the second term's finally starting. The Sports Festival, the Culture Festival... It's packed with events.)",
   "box": "message"
  },
  {
   "id": "ev0328-23",
   "jp": "（心機一転といくためにも、夏休み中ずっと\\n　借りてた本をまずは返さないと。‥‥ん？）",
-  "en": "",
+  "en": "(To make a fresh start, I should return the books I had out all summer vacation first. ...Hm?)",
   "box": "message"
  },
  {
   "id": "ev0328-24",
   "jp": "{eg}？　どうしたの？",
-  "en": "",
+  "en": "{eg}? What's wrong?",
   "box": "message"
  },
  {
   "id": "ev0328-26",
   "jp": "はっ、はいっ！！\\n答えはホモ・エレクトス・ペキネンシスです！",
-  "en": "",
+  "en": "Y-Yes, sir!! The answer is Homo erectus pekinensis!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-28",
   "jp": "あっ、いえっ！！　正確には、クロムウェルな\\nアフェランドラ・スクアローサ・ダニアです！",
-  "en": "",
+  "en": "Oh, no, sir!! To be precise, it's a Cromwellian Aphelandra squarrosa Dania!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-29",
   "jp": "‥‥って、ありっ？",
-  "en": "",
+  "en": "...Wait, huh?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-30",
   "jp": "‥‥えーと‥‥。\\n（なんの夢を見てたんだろ？）",
-  "en": "",
+  "en": "...Umm... (What on earth was she dreaming about?)",
   "box": "message"
  },
  {
   "id": "ev0328-31",
   "jp": "にゃははは‥‥おはようっす、{given}さん。",
-  "en": "",
+  "en": "Nyahahaha... Mornin', {given}-san.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-33",
   "jp": "ああ、おはよう、{eg}。\\nこんな所で居眠りかい？",
-  "en": "",
+  "en": "Yeah, good morning, {eg}. Taking a nap in a place like this?",
   "box": "message"
  },
  {
   "id": "ev0328-34",
   "jp": "いやはや、面目ないっす‥‥。昨夜遅くまで\\nネットの中の人たちと盛り上がってたもんで‥‥。",
-  "en": "",
+  "en": "My, my, I'm so ashamed... I was up late last night, havin' a blast with the folks on the net...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-35",
   "jp": "夏休みはもう終わったんだよ？\\nしっかりしないと。",
-  "en": "",
+  "en": "Summer vacation's over now, you know? You've got to pull yourself together.",
   "box": "message"
  },
  {
   "id": "ev0328-36",
   "jp": "テレビは、そんなことを気にしないで、\\n容赦なく深夜帯にアニメを流しますけえのう。",
-  "en": "",
+  "en": "The TV pays that no never-mind, pardner. It goes right on showin' anime in the dead of night, without mercy.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-37",
   "jp": "アニメ観ながら、ネットしてたの？",
-  "en": "",
+  "en": "So you were on the net while watching anime?",
   "box": "message"
  },
  {
   "id": "ev0328-38",
   "jp": "いわゆる実況スレってヤツっすよ♪\\n右目でテレビ、左目でＰＣモニターを、って具合に。",
-  "en": "",
+  "en": "It's what they call a live thread♪ Right eye on the TV, left eye on the PC monitor, like so.",
   "box": "message"
  },
  {
   "id": "ev0328-39",
   "jp": "そ、そうなんだ‥‥。器用だね‥‥。",
-  "en": "",
+  "en": "I-I see... That's quite a skill...",
   "box": "message"
  },
  {
   "id": "ev0328-40",
   "jp": "いや、意外とカンタンっすよ。\\nさあ、今夜からレッツ・トライ！",
-  "en": "",
+  "en": "Nah, it's easier than ya think. C'mon, let's try it, startin' tonight!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-42",
   "jp": "あ‥‥僕は遠慮しとくよ‥‥。\\n（どっちにも集中できそうにないし、それ。）",
-  "en": "",
+  "en": "Uh... I think I'll pass... (I don't think I could concentrate on either one like that.)",
   "box": "message"
  },
  {
   "id": "ev0328-43",
   "jp": "実況スレって、なに？",
-  "en": "",
+  "en": "What's a live thread?",
   "box": "message"
  },
  {
   "id": "ev0328-44",
   "jp": "ネットの掲示板に、番組に合わせて感想を書き込んで\\nみんなと観てる感じを味わえる場所っすよ♪",
-  "en": "",
+  "en": "It's a place on a net message board where ya post comments along with a show, so it feels like you're all watchin' together♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-45",
   "jp": "あのライブ感が、もうたまらんのだべさ！\\nキャプ職人のサプライズもグッジョブだったり！",
-  "en": "",
+  "en": "That live feelin' is the bee's knees, I tell ya! And those surprise posts from the screencap artists? Gotta give 'em props!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-46",
   "jp": "へえー。\\n（キャプ職人ってなんだ？）",
-  "en": "",
+  "en": "Huh. (What's a screencap artist?)",
   "box": "message"
  },
  {
   "id": "ev0328-47",
   "jp": "さあ、今夜から{given}さんもレッツ・ビギン！",
-  "en": "",
+  "en": "C'mon, {given}-san, let's begin, startin' tonight!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-48",
   "jp": "い、いや、僕は遠慮しとくよ‥‥。\\n（授業がよけい眠くなりそうだし‥‥。）",
-  "en": "",
+  "en": "N-No, I think I'll pass... (I have a feeling it'd make me even sleepier in class...)",
   "box": "message"
  },
  {
   "id": "ev0328-49",
   "jp": "楽しいだろうけど、身体壊さないようにね。",
-  "en": "",
+  "en": "I'm sure it's fun, but don't ruin your health, okay?",
   "box": "message"
  },
  {
   "id": "ev0328-50",
   "jp": "まあ、身体が資本っちゅうことは、\\n充分弁えとるつもりなのじゃがのう‥‥。",
-  "en": "",
+  "en": "Aye, I know full well there's no greater treasure than good health, young'un, but...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-52",
   "jp": "ネット世界の住人との付き合いもあるし、\\nなかなか難しい問題ぜよ‥‥。",
-  "en": "",
+  "en": "I've got my social life with the denizens of the net to think of, too. 'Tis a right thorny problem, matey...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-53",
   "jp": "なるほどね‥‥。\\n（人付き合いが大変なのはどこも同じなんだな。）",
-  "en": "",
+  "en": "I see... (I guess dealing with people is hard work no matter where you are.)",
   "box": "message"
  },
  {
   "id": "ev0328-54",
   "jp": "でもまあ、程々にね、{eg}。",
-  "en": "",
+  "en": "Well, just don't overdo it, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0328-55",
   "jp": "了解でありんす♪",
-  "en": "",
+  "en": "As thou wishest, good sir♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-57",
   "jp": "で、それはともかくとして‥‥。",
-  "en": "",
+  "en": "Anyway, leavin' that aside...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-58",
   "jp": "‥‥ねえ、{given}さん。\\nそろそろ、私の呼び方変えちゃもらえないっすか？",
-  "en": "",
+  "en": "...Hey, {given}-san. Don't ya think it's about time ya called me somethin' different?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-60",
   "jp": "えっ、呼び方を？\\n今まで通り、江賀さんじゃダメかな？",
-  "en": "",
+  "en": "Huh, something different? Can't I just keep calling you Ega-san?",
   "box": "message"
  },
  {
   "id": "ev0328-61",
   "jp": "いやいや、ダメってわけじゃないっすよ。",
-  "en": "",
+  "en": "No, no, it's not that ya can't.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-62",
   "jp": "でも、結構親しくなったと思うし、\\nここら辺で１発、どすかねえ？",
-  "en": "",
+  "en": "But I think we've gotten to be pretty good friends, so how's about we go for it right about now?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-63",
   "jp": "えーと‥‥どう呼んで欲しいとかはあるの？",
-  "en": "",
+  "en": "Umm... Is there something you'd like me to call you?",
   "box": "message"
  },
  {
   "id": "ev0328-64",
   "jp": "下の名前で『瀬利奈』か、愛称の『セリなん』が\\nオススメですぜ、旦那♪",
-  "en": "",
+  "en": "I'd recommend my first name, 'Serina,' or my nickname, 'Serinan,' guv'nor♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-65",
   "jp": "あのさ‥‥。\\nやっぱり、僕としては江賀さんのままがいいな。",
-  "en": "",
+  "en": "Look... I think I'd still rather stick with Ega-san.",
   "box": "message"
  },
  {
   "id": "ev0328-66",
   "jp": "そーすかあ‥‥。まあ、いいんすけどね‥‥。\\nそれが日本式なら、従うっきゃないっすよ‥‥。",
-  "en": "",
+  "en": "That so...? Well, that's fine, I guess... If that's the Japanese way, I've got no choice but to follow it...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-68",
   "jp": "ごめんね、せっかくの提案だったのに。",
-  "en": "",
+  "en": "Sorry, when you went to the trouble of suggesting it.",
   "box": "message"
  },
  {
   "id": "ev0328-69",
   "jp": "まあ、ちょっとガッカリしたっすけど、\\n気にしないでつかーさいな。",
-  "en": "",
+  "en": "Well, it's a li'l disappointin', but don't ye be worryin' about it none.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-71",
   "jp": "あ‥‥授業が始まるけど、眠気の方は大丈夫？",
-  "en": "",
+  "en": "Oh... Class is about to start. Are you still sleepy?",
   "box": "message"
  },
  {
   "id": "ev0328-72",
   "jp": "{given}さんと話したおかげで、\\nどっかへ吹き飛んでったっすよ。",
-  "en": "",
+  "en": "Thanks to talkin' with ya, {given}-san, it's been blown clean away.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-73",
   "jp": "それはよかった。\\nお互い、新学期も頑張っていこうね。",
-  "en": "",
+  "en": "I'm glad to hear it. Let's both do our best in the new term, too.",
   "box": "message"
  },
  {
   "id": "ev0328-76",
   "jp": "（２学期もよろしく、{eg}！）",
-  "en": "",
+  "en": "(Here's to a good second term, {eg}!)",
   "box": "message"
  },
  {
   "id": "ev0328-81",
   "jp": "じゃあ、瀬利奈ちゃんでは‥‥？",
-  "en": "",
+  "en": "Then how about Serina-chan...?",
   "box": "message"
  },
  {
   "id": "ev0328-82",
   "jp": "アリアちゃんのことは呼び捨てにできるのに、\\n私はダメとは、どーいうこってす？　ずるいっす！",
-  "en": "",
+  "en": "Ya call Aria-chan by just her name, so how come ya can't do it for me? That's not fair!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-84",
   "jp": "うっ！？　そ、それは‥‥。\\n（なにをどう言っても、言い訳くさいぞ‥‥。）",
-  "en": "",
+  "en": "Urk!? Th-That's... (No matter what I say, it's going to sound like an excuse...)",
   "box": "message"
  },
  {
   "id": "ev0328-85",
   "jp": "さあっ！　さあ、さあ、さあ、さあ！\\n覚悟を決めて呼ばねーかい、べらんめえ！",
-  "en": "",
+  "en": "C'mon! C'mon, c'mon, c'mon, c'mon! Steel yerself and spit it out, ya yellow-bellied varmint!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-86",
   "jp": "わ、わかったよ。\\nじゃ、じゃあ、せ、瀬利奈ってことで‥‥。",
-  "en": "",
+  "en": "O-Okay, okay. Th-Then, I'll go with S-Serina...",
   "box": "message"
  },
  {
   "id": "ev0328-87",
   "jp": "やったあ♪",
-  "en": "",
+  "en": "Hooray♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-89",
   "jp": "{given}さんと話したおかげで、\\nもう、すっかり！",
-  "en": "",
+  "en": "Thanks to talkin' with ya, {given}-san, it's totally gone!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-90",
   "jp": "テンションもいい感じにアゲー↑ってなったし、\\n新学期も、このまんま乗り切るぞーっ！",
-  "en": "",
+  "en": "And my mood's goin' up, up, uuup↑ too, so I'm gonna ride this right through the new teeerm!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-91",
   "jp": "お、おう！",
-  "en": "",
+  "en": "Y-Yeah!",
   "box": "message"
  },
  {
   "id": "ev0328-93",
   "jp": "じゃあ、セリなんでいいかな？",
-  "en": "",
+  "en": "Then is Serinan okay?",
   "box": "message"
  },
  {
   "id": "ev0328-94",
   "jp": "もちろん、いいっすよ♪　やったあ♪",
-  "en": "",
+  "en": "Of course it is♪ Hooray♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0328-189",
   "jp": "器用だね‥‥",
-  "en": "",
+  "en": "That's quite a skill...",
   "box": "choice"
  },
  {
   "id": "ev0328-190",
   "jp": "実況スレって？",
-  "en": "",
+  "en": "What's a live thread?",
   "box": "choice"
  },
  {
   "id": "ev0328-191",
   "jp": "身体壊さないように",
-  "en": "",
+  "en": "Don't ruin your health",
   "box": "choice"
  },
  {
   "id": "ev0328-209",
   "jp": "江賀さんのままで",
-  "en": "",
+  "en": "Stick with Ega-san",
   "box": "choice"
  },
  {
   "id": "ev0328-210",
   "jp": "瀬利奈ちゃんでは？",
-  "en": "",
+  "en": "How about Serina-chan?",
   "box": "choice"
  },
  {
   "id": "ev0328-211",
   "jp": "セリなんで",
-  "en": "",
+  "en": "Serinan it is",
   "box": "choice"
  }
 ]

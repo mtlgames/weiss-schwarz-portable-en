@@ -2,171 +2,171 @@
  {
   "id": "ev0672-20",
   "jp": "（あれ‥‥？　あそこにいるのって‥‥。）",
-  "en": "",
+  "en": "(Huh...? Those two over there...)",
   "box": "message"
  },
  {
   "id": "ev0672-23",
   "jp": "（アリアと{eg}か‥‥。\\n　ケンカしてなきゃいいけど‥‥。）",
-  "en": "",
+  "en": "(Aria and {eg}, huh... I hope they're not fighting...)",
   "box": "message"
  },
  {
   "id": "ev0672-24",
   "jp": "やあ、ふたりとも、こんにちは。",
-  "en": "",
+  "en": "Hey, you two. Hello.",
   "box": "message"
  },
  {
   "id": "ev0672-26",
   "jp": "{given}さん、こんにちはっす♪",
-  "en": "",
+  "en": "Howdy, {given}-san♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0672-29",
   "jp": "おお、{given}、実にいいところへ。\\nこの迷惑なオタ乳をなんとかしてくれ。",
-  "en": "",
+  "en": "Oho, {given}, you come at a truly fine time. Do something about this bothersome otaku lummox.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0672-31",
   "jp": "（オタ乳って‥‥。確かに目立つけどさ。）",
-  "en": "",
+  "en": "(Otaku lummox... I mean, she does stand out, but still.)",
   "box": "message"
  },
  {
   "id": "ev0672-32",
   "jp": "なにが迷惑なんじゃい。\\nこれはとても名誉なことなんぜよ。",
-  "en": "",
+  "en": "What's so bothersome about it, consarn it? This here's a mighty great honor, I tell ya.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0672-33",
   "jp": "ああ、うっとうしい！\\nそんなの名誉でもなんでもないわ！",
-  "en": "",
+  "en": "Argh, how irksome! That is no honor, nor anything of the sort!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0672-34",
   "jp": "え～と、ふたりとも？\\n話が全然見えてこないんだけど‥‥。",
-  "en": "",
+  "en": "Ummm, you two? I have no idea what you're talking about...",
   "box": "message"
  },
  {
   "id": "ev0672-35",
   "jp": "おお、これは説明せねばなりませぬな。\\nでは、解説しようッ！　ジャジャン！",
-  "en": "",
+  "en": "Ooh, then an explanation is in order, good sir! Allow me to explain! Ta-daaah!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0672-36",
   "jp": "（いま『ジャジャン』って言った‥‥。）",
-  "en": "",
+  "en": "(Did she just say 'ta-daaah' out loud...?)",
   "box": "message"
  },
  {
   "id": "ev0672-37",
   "jp": "今放送中の話題の新アニメ『虹のパントマイマー』の\\nヒロインにアリアちゃんがそっくりなんすよ！",
-  "en": "",
+  "en": "There's this new anime everyone's talkin' about, 'Rainbow Pantomimer,' and Aria-chan's the spittin' image of its heroine!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0672-38",
   "jp": "なので、是非アリアちゃんには彼女のコスプレを\\nしてもらいたく、こうして直談判してるとですタイ。",
-  "en": "",
+  "en": "So I'm dyin' for Aria-chan to cosplay as her, and that's why I'm here pleadin' my case in person, y'all.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0672-39",
   "jp": "せぬ！　絶対にやらぬぞ！\\n宇宙の順逆の理が崩壊しても、イヤだ！",
-  "en": "",
+  "en": "I will not! I will never do it! Even if the very laws of order in the universe collapse, I refuse!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0672-41",
   "jp": "そんなあ～、つれないっすよお～。\\nせめて寸法だけでも測らせてつかーさい。",
-  "en": "",
+  "en": "Awww, don't be so cooold! At least lemme take yer measurements, I beg of ye.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0672-42",
   "jp": "衣装はこっちで用意するっすから。",
-  "en": "",
+  "en": "I'll take care of the costume on my end.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0672-43",
   "jp": "（こういうのを、永遠に交わることのない\\n　平行線って言うんだろうな‥‥。）",
-  "en": "",
+  "en": "(I guess this is what you call two parallel lines that will never, ever meet...)",
   "box": "message"
  },
  {
   "id": "ev0672-44",
   "jp": "だって、顔だけじゃなくて、\\n髪型とか身長とか、もろもろ生き写しなんだよ！",
-  "en": "",
+  "en": "I mean, it's not just the face! The hairstyle, the height, all of it, she's a livin' copy!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0672-46",
   "jp": "知らぬわ！　知ったことか！",
-  "en": "",
+  "en": "I know nothing of it! And what do I care!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0672-47",
   "jp": "あの、{eg}。\\nそのキャラって、どんなキャラなの？",
-  "en": "",
+  "en": "Um, {eg}. What's this character like, anyway?",
   "box": "message"
  },
  {
   "id": "ev0672-48",
   "jp": "もしかしたら、\\n致命的にアリアと違う点があるかもしれないしさ。",
-  "en": "",
+  "en": "I mean, maybe there's something about her that's fatally different from Aria.",
   "box": "message"
  },
  {
   "id": "ev0672-49",
   "jp": "（ここは、{eg}をガッカリさせて\\n　退却させるのが、得策とみた！）",
-  "en": "",
+  "en": "(I figure the best plan here is to let {eg} down and make her retreat!)",
   "box": "message"
  },
  {
   "id": "ev0672-50",
   "jp": "いやいやいや、それがソックリなんすよ！\\n例えば、つい口が悪くなるところとか。",
-  "en": "",
+  "en": "No, no, no, she's exactly like her! Like how she can't help bein' foul-mouthed, for example.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0672-52",
   "jp": "珍妙な発明品を作っちゃうところとか！",
-  "en": "",
+  "en": "Or how she makes these wacky inventions!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0672-54",
   "jp": "うっ‥‥に、似てるね‥‥。\\n（作戦は完全に逆効果だった模様だ。）",
-  "en": "",
+  "en": "Urk... Th-That is like her... (It would appear my plan has completely backfired.)",
   "box": "message"
  },
  {
   "id": "ev0672-55",
   "jp": "天才少女と呼ばれてるのもね！\\nわずか１１才の女の子なのに！",
-  "en": "",
+  "en": "And she gets called a girl genius, too! Even though she's just an 11-year-old girl!",
   "box": "message",
   "speaker": "瀬利奈"
  },
@@ -181,169 +181,169 @@
  {
   "id": "ev0672-58",
   "jp": "不愉快だ！　わたしはもう帰る！",
-  "en": "",
+  "en": "This is most unpleasant! I am going home!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0672-60",
   "jp": "あ‥‥行っちゃった‥‥。",
-  "en": "",
+  "en": "Ah... She left...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0672-61",
   "jp": "{eg}、いまのは失言だったね。\\n見た目はともかく、アリアは君と同い年だろ？",
-  "en": "",
+  "en": "{eg}, you put your foot in it there. Whatever she looks like, Aria's the same age as you, right?",
   "box": "message"
  },
  {
   "id": "ev0672-62",
   "jp": "うう‥‥、気をつけてたのについ熱くなって‥‥\\n申し訳ないです‥‥。",
-  "en": "",
+  "en": "Ugh... I was tryin' to be careful, but I got all fired up... I'm really sorry...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0672-64",
   "jp": "なら、あとでアリアに謝っときなよ。\\n僕はアリアを追ってみるから、じゃ！",
-  "en": "",
+  "en": "Then go apologize to Aria later. I'll go after her, so see you!",
   "box": "message"
  },
  {
   "id": "ev0672-65",
   "jp": "はあはあ‥‥。\\nああ、アリア探したんだよ。",
-  "en": "",
+  "en": "Haah, haah... Ah, Aria, I've been looking for you.",
   "box": "message"
  },
  {
   "id": "ev0672-68",
   "jp": "あの‥‥さ、{eg}も悪気があって\\n言ったわけじゃないみたいだし、だから‥‥",
-  "en": "",
+  "en": "Um... Look, I don't think {eg} meant any harm by what she said, so...",
   "box": "message"
  },
  {
   "id": "ev0672-69",
   "jp": "分かっておるぞ、そんなことは‥‥。",
-  "en": "",
+  "en": "I know that much...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0672-70",
   "jp": "あのオタ乳がうかつ者なのは\\n今に始まったことではないからな‥‥。",
-  "en": "",
+  "en": "That otaku lummox has always been a careless one. This is nothing new...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0672-71",
   "jp": "なら、許してあげても‥‥。",
-  "en": "",
+  "en": "Then maybe you could forgive her...",
   "box": "message"
  },
  {
   "id": "ev0672-72",
   "jp": "それは、オタ乳がわたしに直接謝った時なのだぞ。\\nでなければ、いかにそなたの口添えでも聞き入れぬ！",
-  "en": "",
+  "en": "That shall be when the otaku lummox apologizes to me directly. Otherwise, not even your good word will move me!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0672-73",
   "jp": "なーんだ、そうだったんだ。\\n僕、いままで勘違いしてたかも。",
-  "en": "",
+  "en": "Oh, so that's how it is. I think I had the wrong idea all this time.",
   "box": "message"
  },
  {
   "id": "ev0672-74",
   "jp": "な、なにをなのだ？",
-  "en": "",
+  "en": "W-Wrong idea about what?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0672-75",
   "jp": "てっきり、アリアと{eg}ってさ、\\n本当に仲が悪いんだと思ってたから。",
-  "en": "",
+  "en": "I was sure that you and {eg} really didn't get along, Aria.",
   "box": "message"
  },
  {
   "id": "ev0672-76",
   "jp": "なっ‥‥ち、違うぞ！\\nわたしはあやつのことなど‥‥！",
-  "en": "",
+  "en": "Wha... Y-You are mistaken! I do not think anything of that one...!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0672-77",
   "jp": "僕の知ってる夜月アリアは、本当に嫌いな相手へ\\nそんな譲歩案は出さない性格だと思ってたけど。",
-  "en": "",
+  "en": "The Aria Yozuki I know isn't the type to offer that kind of compromise to somebody she truly hates.",
   "box": "message"
  },
  {
   "id": "ev0672-78",
   "jp": "それは‥‥あやつがあまりにも\\nしつこく付きまとうのでな‥‥。",
-  "en": "",
+  "en": "That is... because she follows me around so very persistently...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0672-79",
   "jp": "いつの間にか、あしらうのが\\n面倒くさくなってしまっただけなのだ‥‥。",
-  "en": "",
+  "en": "Before I knew it, it had simply become too much bother to brush her off...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0672-80",
   "jp": "うん、それでいいよ。あ、あとで{eg}が\\n謝りに来ると思うから、その時は‥‥ね。",
-  "en": "",
+  "en": "Sure, let's go with that. Oh, I think {eg} will come and apologize later, so when she does... you know.",
   "box": "message"
  },
  {
   "id": "ev0672-81",
   "jp": "うむ、元よりそのつもりだ。",
-  "en": "",
+  "en": "Mm. I intended to from the start.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0672-83",
   "jp": "じゃあ、食堂でなにか甘いものでも食べていく？",
-  "en": "",
+  "en": "Well then, want to go get something sweet at the cafeteria?",
   "box": "message"
  },
  {
   "id": "ev0672-84",
   "jp": "もちろんＯＫなのだ♪",
-  "en": "",
+  "en": "But of course that is OK♪",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0672-86",
   "jp": "（このあと、アリアと食堂でデザートを食べていると\\n　{eg}がきて、さっきの言葉を謝った。）",
-  "en": "",
+  "en": "(After that, while Aria and I were having dessert at the cafeteria, {eg} came and apologized for what she'd said.)",
   "box": "message"
  },
  {
   "id": "ev0672-87",
   "jp": "（アリアも愚痴りつつも許し、\\n　結局３人でちょっとしたお茶会となった‥‥。）",
-  "en": "",
+  "en": "(Aria grumbled but forgave her, and in the end it turned into a little tea party for the three of us...)",
   "box": "message"
  },
  {
   "id": "ev0672-88",
   "jp": "（このふたり‥‥正反対なようで、\\n　意外と息が合うのかもしれないな。）",
-  "en": "",
+  "en": "(These two... They seem like total opposites, but they might be more in tune than you'd think.)",
   "box": "message"
  },
  {
   "id": "ev0672-89",
   "jp": "（ちなみに、お茶代を払おうとした僕や{eg}を\\n　静止して、アリアがおごってくれた。）",
-  "en": "",
+  "en": "(By the way, {eg} and I tried to pay for the tea, but Aria stopped us and treated us both.)",
   "box": "message"
  }
 ]

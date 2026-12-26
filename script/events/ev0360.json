@@ -2,187 +2,187 @@
  {
   "id": "ev0360-21",
   "jp": "（夏休みでも読書しに来る人って、\\n　結構いるんだな、この学園って。）",
-  "en": "",
+  "en": "(So quite a few people at this academy come here to read, even during summer vacation.)",
   "box": "message"
  },
  {
   "id": "ev0360-24",
   "jp": "（そして、この静けさ。\\n　育ちのいい子ばかりが集まったって感じだ。）",
-  "en": "",
+  "en": "(And it's so quiet. It really feels like a gathering of nothing but well-bred kids.)",
   "box": "message"
  },
  {
   "id": "ev0360-26",
   "jp": "あっ、{given}君！　こんにちはー！",
-  "en": "",
+  "en": "Ah, {given}-kun! Hello there!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0360-28",
   "jp": "し、史緒ちゃん‥‥。\\nそんな大きな声出しちゃダメだよ。",
-  "en": "",
+  "en": "Sh-Shio-chan... You can't be that loud in here.",
   "box": "message"
  },
  {
   "id": "ev0360-29",
   "jp": "あっ、そっか、図書館だもんね。\\nじゃあ、こんにちは‥‥{given}君‥‥。",
-  "en": "",
+  "en": "Oh, right, it's the library! Okay, hello there... {given}-kun...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0360-30",
   "jp": "いや、べつに、やり直さなくても‥‥。",
-  "en": "",
+  "en": "No, you didn't have to do it over...",
   "box": "message"
  },
  {
   "id": "ev0360-31",
   "jp": "そんなことより、ヴァイスシュヴァルツしよ？",
-  "en": "",
+  "en": "Never mind that, wanna play Weiss Schwarz?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0360-33",
   "jp": "え‥‥今ここでヴァイスを？",
-  "en": "",
+  "en": "Huh...? Play Weiss, here and now?",
   "box": "message"
  },
  {
   "id": "ev0360-34",
   "jp": "他の人の迷惑になるし、今はちょっと‥‥。",
-  "en": "",
+  "en": "We'd be bothering other people, so now's not really...",
   "box": "message"
  },
  {
   "id": "ev0360-35",
   "jp": "静かにやるから大丈夫だよ。",
-  "en": "",
+  "en": "It's okay, we'll play quietly!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0360-37",
   "jp": "（ホントかなあ‥‥？\\n　でも、このまま喋ってるのも迷惑だしな‥‥。）",
-  "en": "",
+  "en": "(Really...? But standing here talking bothers people, too...)",
   "box": "message"
  },
  {
   "id": "ev0360-38",
   "jp": "わかったよ。それじゃ、やろっか。",
-  "en": "",
+  "en": "Okay. Let's play, then.",
   "box": "message"
  },
  {
   "id": "ev0360-39",
   "jp": "静かにやれるならいいけど‥‥約束できる？",
-  "en": "",
+  "en": "If we can play quietly, that's fine, but... can you promise?",
   "box": "message"
  },
  {
   "id": "ev0360-40",
   "jp": "できるよ。\\nこれがウソを言ってる目？",
-  "en": "",
+  "en": "I can! Are these the eyes of a liar?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0360-42",
   "jp": "ウソは言ってないだろうけど‥‥。\\n（結果的にウソになる可能性は多々あるわけで‥‥）",
-  "en": "",
+  "en": "I'm sure you're not lying, but... (There's every chance it'll end up being a lie anyway...)",
   "box": "message"
  },
  {
   "id": "ev0360-43",
   "jp": "なら、信用しなきゃダメだよ。ねっ？",
-  "en": "",
+  "en": "Then you've gotta trust me. Right?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0360-44",
   "jp": "う、うん、わかったよ。‥‥それじゃ、やろっか。",
-  "en": "",
+  "en": "O-Okay, okay. ...Let's play, then.",
   "box": "message"
  },
  {
   "id": "ev0360-45",
   "jp": "よし、やろっか。",
-  "en": "",
+  "en": "All right, let's play.",
   "box": "message"
  },
  {
   "id": "ev0360-46",
   "jp": "わーい、やったあ！！",
-  "en": "",
+  "en": "Yaaay, hooray!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0360-48",
   "jp": "ちょっ‥‥史緒ちゃん、声が‥‥",
-  "en": "",
+  "en": "Hey... Shio-chan, your voice...",
   "box": "message"
  },
  {
   "id": "ev0360-50",
   "jp": "ゴホン！\\nんっんーっ‥‥。",
-  "en": "",
+  "en": "Ahem! Mm-hmmm...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0360-52",
   "jp": "はっ！？",
-  "en": "",
+  "en": "Ah!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0360-55",
   "jp": "あなたたち、図書館は騒ぐ場所ですか？",
-  "en": "",
+  "en": "You two, is the library a place for making a racket?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0360-56",
   "jp": "う、ううん‥‥。",
-  "en": "",
+  "en": "N-No...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0360-57",
   "jp": "違います‥‥。",
-  "en": "",
+  "en": "No, it isn't...",
   "box": "message"
  },
  {
   "id": "ev0360-58",
   "jp": "要反省！",
-  "en": "",
+  "en": "Reflect on that!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0360-145",
   "jp": "他の人の迷惑になるし‥‥",
-  "en": "",
+  "en": "We'd be bothering people...",
   "box": "choice"
  },
  {
   "id": "ev0360-146",
   "jp": "静かにやるならいいけど",
-  "en": "",
+  "en": "If we play quietly, that's fine",
   "box": "choice"
  },
  {
   "id": "ev0360-147",
   "jp": "よし、やろっか",
-  "en": "",
+  "en": "All right, let's play",
   "box": "choice"
  }
 ]

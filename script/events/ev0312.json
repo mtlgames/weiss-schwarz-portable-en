@@ -2,20 +2,20 @@
  {
   "id": "ev0312-23",
   "jp": "ああっ、{family}君‥‥！\\nこんなことって‥‥。",
-  "en": "",
+  "en": "Aah, {family}-kun...! How could this happen...?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0312-25",
   "jp": "はあ‥‥はあ‥‥すみません、呉尾先輩‥‥。\\n幸せに‥‥して‥‥あげられなくて‥‥。",
-  "en": "",
+  "en": "Haah... haah... I'm sorry, Kureo-senpai... I couldn't... make you... happy...",
   "box": "message"
  },
  {
   "id": "ev0312-26",
   "jp": "目を‥‥目を開けてください‥‥。\\nお願いですから‥‥うっうう‥‥。",
-  "en": "",
+  "en": "Open your... Please open your eyes... I beg of you... Uuh... uuuh...",
   "box": "message",
   "speaker": "菜々"
  }

@@ -2,59 +2,59 @@
  {
   "id": "ev0733-19",
   "jp": "やあ、{eg}。\\n日本の暮らしでわからないこととかない？",
-  "en": "",
+  "en": "Hey, {eg}. Is there anything about life in Japan that you don't understand?",
   "box": "message"
  },
  {
   "id": "ev0733-23",
   "jp": "にゃはは、そりゃあ、山のようにあるっすよ。\\nまあ、当然と言えば当然なんすけどね～。",
-  "en": "",
+  "en": "Nyahaha, sure there is, a whole mountain of stuff. Well, I guess that's only naturaaal.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0733-25",
   "jp": "たとえば、どんなことだい？\\n（学園のこと以外なら僕にも答えられるよな。）",
-  "en": "",
+  "en": "Like what? (If it's not about the academy, even I should be able to answer.)",
   "box": "message"
  },
  {
   "id": "ev0733-26",
   "jp": "日本の言葉のひとつに『ダサい』ってあるじゃん。\\nアレの語源って、なんだべちゃ？",
-  "en": "",
+  "en": "There's that Japanese word 'dasai,' right? For when somethin's lame. Where in tarnation does it come from?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0733-27",
   "jp": "ええっ‥‥！？\\n（か、考えたこともなかったけど‥‥。）",
-  "en": "",
+  "en": "Whaaa...!? (I-I've never even thought about it...)",
   "box": "message"
  },
  {
   "id": "ev0733-28",
   "jp": "ネット上でも、これで決まりだ！　‥‥って感じの\\nスッキリとした答えがなくて困ってたんすよね。",
-  "en": "",
+  "en": "I couldn't find a nice, clear answer online either, one that made me go \"That's gotta be it!\" It's been buggin' me.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0733-29",
   "jp": "えーと‥‥ごめん、僕にもわかんないや‥‥。",
-  "en": "",
+  "en": "Umm... Sorry, I don't know either...",
   "box": "message"
  },
  {
   "id": "ev0733-30",
   "jp": "そうでやんしたか。\\n日本語、奥が深いっす‥‥。",
-  "en": "",
+  "en": "That so, pardner? The Japanese language sure runs deep...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0733-31",
   "jp": "（‥‥困る程のことじゃないと思うんだけど、\\n　その辺のファジーさがまだ不慣れなんだろうな。）",
-  "en": "",
+  "en": "(...I don't think it's worth getting worked up over, but I guess she's not used to how fuzzy these things can be.)",
   "box": "message"
  }
 ]

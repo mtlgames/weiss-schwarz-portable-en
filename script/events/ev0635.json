@@ -2,99 +2,99 @@
  {
   "id": "ev0635-19",
   "jp": "おつかれさまだよ、史緒ちゃん。",
-  "en": "",
+  "en": "Good work today, Shio-chan.",
   "box": "message"
  },
  {
   "id": "ev0635-25",
   "jp": "史緒ちゃんにちょっと聞きたいんだけどさ、\\n苦手なタイプの人とかっているかな？",
-  "en": "",
+  "en": "There's something I wanted to ask you, Shio-chan. Is there any type of person you have trouble with?",
   "box": "message"
  },
  {
   "id": "ev0635-26",
   "jp": "なになに、急にどうしたの～？",
-  "en": "",
+  "en": "What, what? Where did that come frooom?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0635-28",
   "jp": "自分が気づかないうちに、\\n史緒ちゃんに嫌な思いをさせてたら悪いからさ。",
-  "en": "",
+  "en": "I'd feel bad if I was making you uncomfortable without even noticing it, Shio-chan.",
   "box": "message"
  },
  {
   "id": "ev0635-29",
   "jp": "ふむふむ。\\nなかなか殊勝な心がけですな～、{given}くん！",
-  "en": "",
+  "en": "Mm-hmm. That's a most admirable attitude, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0635-30",
   "jp": "苦手なタイプかあ。",
-  "en": "",
+  "en": "A type I have trouble with, huh.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0635-31",
   "jp": "‥‥うーん。\\n特に思いつかないよ。",
-  "en": "",
+  "en": "...Hmmm. I can't really think of any.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0635-32",
   "jp": "一度、カードゲームすれば、\\nみんなイイ人だってわかるもん。",
-  "en": "",
+  "en": "Once you've played a card game with somebody, you can tell they're all good people.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0635-33",
   "jp": "『人類みなカードゲーム仲間』だよ！\\n‥‥なーんちゃってね♪",
-  "en": "",
+  "en": "'All humanity are card game buddies'! ...Just kiddiiing♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0635-34",
   "jp": "ハハハ。\\nいい言葉じゃん、史緒ちゃん。",
-  "en": "",
+  "en": "Hahaha. That's a nice saying, Shio-chan.",
   "box": "message"
  },
  {
   "id": "ev0635-35",
   "jp": "よかったら、\\n今からヴァイスシュヴァルツをする？",
-  "en": "",
+  "en": "If you like, do you want to play Weiss Schwarz now?",
   "box": "message"
  },
  {
   "id": "ev0635-36",
   "jp": "今から友達と約束しちゃってるんだ。\\nごめんね、{given}くん。",
-  "en": "",
+  "en": "I already promised to play with a friend. Sorry, {given}-kun.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0635-37",
   "jp": "そっかそっか！\\n大丈夫だよ、また今度誘うよ。",
-  "en": "",
+  "en": "Oh, I see, I see! No problem, I'll ask you again some other time.",
   "box": "message"
  },
  {
   "id": "ev0635-38",
   "jp": "じゃあ、行ってくるね。\\nまたね、{given}くん。",
-  "en": "",
+  "en": "Okay, I'm off. See you later, {given}-kun.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0635-40",
   "jp": "（‥‥今日はおとなしく寮に帰るとするか。）",
-  "en": "",
+  "en": "(...I guess I'll just go straight back to the dorm today.)",
   "box": "message"
  }
 ]

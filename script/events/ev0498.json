@@ -2,79 +2,79 @@
  {
   "id": "ev0498-19",
   "jp": "柴さん、ちょっとお願いがあるんだけど‥‥。",
-  "en": "",
+  "en": "Shiba-san, I've got a little favor to ask...",
   "box": "message"
  },
  {
   "id": "ev0498-23",
   "jp": "どうした？　{family}君。",
-  "en": "",
+  "en": "What is it, {family}-kun?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0498-25",
   "jp": "後でさ、この前の倫理の授業のノートを\\n見せてくれないかな？",
-  "en": "",
+  "en": "Could you let me see your notes from the last ethics class later?",
   "box": "message"
  },
  {
   "id": "ev0498-26",
   "jp": "ん？　君、欠席していたか？",
-  "en": "",
+  "en": "Hm? Were you absent?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0498-27",
   "jp": "実は爆睡してしまいまして‥‥。\\nお恥ずかしい！",
-  "en": "",
+  "en": "The truth is, I was out like a light... I'm so ashamed!",
   "box": "message"
  },
  {
   "id": "ev0498-28",
   "jp": "はあ‥‥なんと情けない。",
-  "en": "",
+  "en": "Haah... How pathetic.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0498-29",
   "jp": "お願い、柴さん！",
-  "en": "",
+  "en": "Please, Shiba-san!",
   "box": "message"
  },
  {
   "id": "ev0498-30",
   "jp": "今回だけだぞ‥‥しょうがない！",
-  "en": "",
+  "en": "Only this once... I suppose it cannot be helped!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0498-31",
   "jp": "私のノートをベタベタ触るんじゃないぞ？",
-  "en": "",
+  "en": "You are not to put your hands all over my notebook, understood?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0498-32",
   "jp": "ハッ！　\\n頬ずりなどしたら、タダでは済まないからな！",
-  "en": "",
+  "en": "Hah! If you should rub your cheek against it, you shall answer for it!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0498-33",
   "jp": "しないってば！",
-  "en": "",
+  "en": "I won't!",
   "box": "message"
  },
  {
   "id": "ev0498-34",
   "jp": "（柴さんの監視つきでノートを写させてもらった。\\n　‥‥まあ、そのおかげで集中できたけどさ‥‥。）",
-  "en": "",
+  "en": "(I got to copy her notes, with Shiba-san standing guard over me. ...Well, at least it helped me concentrate...)",
   "box": "message"
  }
 ]

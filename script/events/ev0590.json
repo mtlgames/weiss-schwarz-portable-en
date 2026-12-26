@@ -2,91 +2,91 @@
  {
   "id": "ev0590-20",
   "jp": "あ。　{family}くん。",
-  "en": "",
+  "en": "Ah. {family}-kun.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0590-24",
   "jp": "やあ、史緒ちゃん。\\nどうしたの？",
-  "en": "",
+  "en": "Hey, Shio-chan. What's up?",
   "box": "message"
  },
  {
   "id": "ev0590-26",
   "jp": "どう？　どう？　何かヴァイスシュヴァルツで\\n困ったこととか教えて欲しいこととかない？",
-  "en": "",
+  "en": "Well? Well? Is there anything about Weiss Schwarz that's giving you trouble, or that you want me to teach you?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0590-27",
   "jp": "（おっと、いつもながら唐突かつパワフルだな！）",
-  "en": "",
+  "en": "(Whoa, as sudden and full of power as always!)",
   "box": "message"
  },
  {
   "id": "ev0590-28",
   "jp": "あ、うん。　今のところ大丈夫、かな？\\nあはは。",
-  "en": "",
+  "en": "Oh, yeah. I'm okay for now, I guess? Ahaha.",
   "box": "message"
  },
  {
   "id": "ev0590-29",
   "jp": "それにしても、史緒ちゃんって本当に、\\nヴァイスシュヴァルツが好きなんだね！",
-  "en": "",
+  "en": "Still, you really do love Weiss Schwarz, don't you, Shio-chan!",
   "box": "message"
  },
  {
   "id": "ev0590-30",
   "jp": "もちろんだよ！",
-  "en": "",
+  "en": "Of course I do!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0590-31",
   "jp": "どうしてそんなに好きなの？",
-  "en": "",
+  "en": "Why do you love it so much?",
   "box": "message"
  },
  {
   "id": "ev0590-32",
   "jp": "う～ん。　難しいことはよく分からないけど、\\nとにかくヴァイスシュヴァルツが大好きなの。",
-  "en": "",
+  "en": "Hmmm. I don't really get complicated stuff, but anyway, I just love Weiss Schwarz.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0590-33",
   "jp": "だって、ヴァイスで、シュヴァルツなんだよ！",
-  "en": "",
+  "en": "I mean, it's Weiss, and it's Schwarz!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0590-34",
   "jp": "（‥‥突っ込みどころ‥‥なの、か？）",
-  "en": "",
+  "en": "(...Is that... my cue to make a comeback?)",
   "box": "message"
  },
  {
   "id": "ev0590-35",
   "jp": "あ、カツサンド売り切れちゃう！\\n{family}くん。 　またね～♪",
-  "en": "",
+  "en": "Oh, the cutlet sandwiches are going to sell out! {family}-kun. See you laaater♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0590-37",
   "jp": "（良く分からんが、\\n　熱意だけは理解できた‥‥気がする）",
-  "en": "",
+  "en": "(I don't really get it, but I did understand her enthusiasm, if nothing else... I think.)",
   "box": "message"
  },
  {
   "id": "ev0590-38",
   "jp": "‥‥え！\\nカツサンド売り切れ！？",
-  "en": "",
+  "en": "...Huh! The cutlet sandwiches are selling out!?",
   "box": "message"
  }
 ]

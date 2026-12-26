@@ -95,7 +95,7 @@
  {
   "id": "ev0034-40",
   "jp": "嬉しいです。\\n‥‥でも、また{family}君を‥‥。",
-  "en": "That makes me so happy. ...But I would be making you, {family}-kun, once again...",
+  "en": "That makes me so happy. ...But, {family}-kun, what if I put you through all that again...?",
   "box": "message",
   "speaker": "菜々"
  },
@@ -528,19 +528,19 @@
  {
   "id": "ev0034-139",
   "jp": "ダチョウのぬいぐるみの購入費用\\n￥３０００を出費した",
-  "en": "You spent 3000 yen to buy the ostrich plushie.",
+  "en": "You spent 3000 yen to buy the ostrich plushie",
   "box": "message"
  },
  {
   "id": "ev0034-140",
   "jp": "毛糸の手袋の購入費用\\n￥１０００を出費した",
-  "en": "You spent 1000 yen to buy the wool gloves.",
+  "en": "You spent 1000 yen to buy the wool gloves",
   "box": "message"
  },
  {
   "id": "ev0034-142",
   "jp": "銀のロケットの購入費用\\n￥１００００を出費した",
-  "en": "You spent 10000 yen to buy the silver locket.",
+  "en": "You spent 10000 yen to buy the silver locket",
   "box": "message"
  },
  {

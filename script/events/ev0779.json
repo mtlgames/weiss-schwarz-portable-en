@@ -2,78 +2,78 @@
  {
   "id": "ev0779-19",
   "jp": "（さてと、次の実験の授業までは\\n　まだ時間があるけど‥‥。）",
-  "en": "",
+  "en": "(Now then, there's still some time before my next class, the lab one...)",
   "box": "message"
  },
  {
   "id": "ev0779-22",
   "jp": "あ、{eg}。あけましておめでとう。",
-  "en": "",
+  "en": "Oh, {eg}. Happy New Year.",
   "box": "message"
  },
  {
   "id": "ev0779-24",
   "jp": "これはこれは、あけましておめでとさんです♪",
-  "en": "",
+  "en": "Well, well, a Happy New Year to you too♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0779-26",
   "jp": "ご機嫌だね？　いいことでもあったの？",
-  "en": "",
+  "en": "You're in a good mood. Did something nice happen?",
   "box": "message"
  },
  {
   "id": "ev0779-27",
   "jp": "うん！　冬休みが大充実してたからネー♪",
-  "en": "",
+  "en": "Yeah! My winter break was suuuper full♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0779-28",
   "jp": "コミ祭も大満足だったし、それ以外にも、\\n除夜の鐘とか、初詣とか、正月料理とか‥‥。",
-  "en": "",
+  "en": "I got my fill of ComiFest, and on top of that there was the temple bell, and the first shrine visit, and New Year's food...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0779-29",
   "jp": "日本の年末年始をたっぷり味わっちゃったから\\nもうお腹いっぱい、って感じですネー。",
-  "en": "",
+  "en": "I got such a good taste of a Japanese New Year that I'm totally stuuuffed.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0779-30",
   "jp": "そっか、それはよかったね。",
-  "en": "",
+  "en": "I see. I'm glad to hear it.",
   "box": "message"
  },
  {
   "id": "ev0779-31",
   "jp": "にゃはは。\\nそういう{given}さんはどうでしたか？",
-  "en": "",
+  "en": "Nyahaha. And how about you, {given}-san?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0779-33",
   "jp": "えーと‥‥‥‥。",
-  "en": "",
+  "en": "Umm......",
   "box": "message"
  },
  {
   "id": "ev0779-34",
   "jp": "（里帰りが叶わなかった、僕のヒサンな\\n　年末年始体験を聞いてもらった‥‥。）",
-  "en": "",
+  "en": "(I told her all about the miserable New Year I'd had, unable to go home to my family...)",
   "box": "message"
  },
  {
   "id": "ev0779-35",
   "jp": "（うう‥‥{eg}‥‥\\n　そんな同情した目で僕を見ないでくれよ‥‥。）",
-  "en": "",
+  "en": "(Ugh... {eg}... Please don't look at me with such pity in your eyes...)",
   "box": "message"
  }
 ]

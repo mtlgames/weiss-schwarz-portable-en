@@ -2,228 +2,228 @@
  {
   "id": "ev0667-22",
   "jp": "（今日はプールの開放日だな。\\n　泳いで体を動かすのも悪くないか。）",
-  "en": "",
+  "en": "(The pool's open today, isn't it? Getting some exercise with a swim might not be a bad idea.)",
   "box": "message"
  },
  {
   "id": "ev0667-26",
   "jp": "おお、{given}、探したぞ！",
-  "en": "",
+  "en": "Ooh, {given}, I was looking for you!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-28",
   "jp": "どうしたの、アリア？",
-  "en": "",
+  "en": "What's up, Aria?",
   "box": "message"
  },
  {
   "id": "ev0667-29",
   "jp": "今日は一緒にプールで泳ごうと思ってな。\\n探しておったのだ。",
-  "en": "",
+  "en": "I thought that we might swim in the pool together today. That is why I was searching for you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-30",
   "jp": "へえ、\\n僕も丁度泳ごうと思ってたところだったんだよ。",
-  "en": "",
+  "en": "Oh yeah? I was just thinking about going for a swim myself.",
   "box": "message"
  },
  {
   "id": "ev0667-31",
   "jp": "さすがは運命の人、意識がリンクしておったか。\\nならば決まりであるな！",
-  "en": "",
+  "en": "As expected of my destined one. So our minds were linked! Then it is settled!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-32",
   "jp": "ああ。\\n（意識はリンクしてないと思うけど。）",
-  "en": "",
+  "en": "Sure. (I don't think our minds are linked, though.)",
   "box": "message"
  },
  {
   "id": "ev0667-33",
   "jp": "（さて、今日は人が全然いないな。\\n　僕とアリアのふたりきり‥‥みたいだ。）",
-  "en": "",
+  "en": "(Well, there's really nobody here today. Looks like it's... just me and Aria, all alone.)",
   "box": "message"
  },
  {
   "id": "ev0667-35",
   "jp": "待たせたのだ。",
-  "en": "",
+  "en": "I have kept you waiting.",
   "box": "message",
   "speaker": "アリアの声"
  },
  {
   "id": "ev0667-36",
   "jp": "待ってないよ、別に。\\nじゃあ準備運動済ませて‥‥。",
-  "en": "",
+  "en": "Nah, not really. Okay, let's get our warm-up exercises done and...",
   "box": "message"
  },
  {
   "id": "ev0667-37",
   "jp": "それは後回しなのだ。\\nまずは、心の準備運動といくのだ。",
-  "en": "",
+  "en": "Those can come later. First, we shall do warm-up exercises for the heart.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-38",
   "jp": "心の‥‥ってどういうこと？",
-  "en": "",
+  "en": "For the heart...? What do you mean?",
   "box": "message"
  },
  {
   "id": "ev0667-39",
   "jp": "今日プールに入るにあたり、是非とも\\n{given}に聞かせておきたい話があるのだぞ。",
-  "en": "",
+  "en": "Before we enter the pool today, there is a story that I simply must have you hear, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-41",
   "jp": "え？　‥‥なにそれ。\\n（なにかとてつもなくイヤな予感が。）",
-  "en": "",
+  "en": "Huh? ...What story? (I've got an incredibly bad feeling about this.)",
   "box": "message"
  },
  {
   "id": "ev0667-42",
   "jp": "遡ること、数十年前‥‥\\n白黒学園にはひとりの水泳部員がおった。",
-  "en": "",
+  "en": "Let us go back several decades... There was once a member of the Swim Club here at Shirokuro Academy.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-43",
   "jp": "この学園の中にあっても、たいそう優秀な生徒でな\\n金メダル候補とまで言われていたそうだ。",
-  "en": "",
+  "en": "Even within this academy, this was a most outstanding student. A gold medal hopeful, it is said.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-44",
   "jp": "そんな水泳部員が、大会の当日に\\n最終調整としてひとりで早朝練習をしていた‥‥。",
-  "en": "",
+  "en": "And on the day of the big meet, that swimmer was alone at early morning practice, making the final adjustments...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-45",
   "jp": "（と、とりあえず、\\n　楽しい話ではなさそうだぞ‥‥。）",
-  "en": "",
+  "en": "(O-Okay, I can already tell this isn't going to be a fun story...)",
   "box": "message"
  },
  {
   "id": "ev0667-46",
   "jp": "その時！　足が突如つってしまい、\\n溺れて、その水泳部員は‥‥！",
-  "en": "",
+  "en": "Just then! A leg suddenly cramped up, and the swimmer began to drown, and then...!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-47",
   "jp": "（うわあああ‥‥\\n　やっぱりそういう系の話だったよ！）",
-  "en": "",
+  "en": "(Uwaaah... I knew it was going to be that kind of story!)",
   "box": "message"
  },
  {
   "id": "ev0667-48",
   "jp": "それ以来か‥‥毎年、その大会の時期、\\nつまりその水泳部員が溺れたのに近い日‥‥",
-  "en": "",
+  "en": "And ever since... Every year, at the time of that meet, that is to say, around the day the swimmer drowned...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-49",
   "jp": "このプールで泳ぐとだな、聞こえるのだ。\\nどこからか、誰もいないのに一緒に泳ぐ音が。",
-  "en": "",
+  "en": "If you swim in this pool, you can hear it. From somewhere, the sound of someone swimming along with you, though no one is there.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-50",
   "jp": "（うそおおおおおおっ！！？）",
-  "en": "",
+  "en": "(You're kidding meeeeee!!?)",
   "box": "message"
  },
  {
   "id": "ev0667-51",
   "jp": "きっと、大会で泳げなかった水泳部員の無念が、\\nそのような現象を引き起こしているのであろう。",
-  "en": "",
+  "en": "Surely it is the regret of the swimmer who never got to swim in that meet that brings about this phenomenon.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-52",
   "jp": "ね、ねえアリア‥‥まさかその大会の時期って‥‥。\\n（聞きたくないけど‥‥聞かずには治まらない。）",
-  "en": "",
+  "en": "H-Hey, Aria... The time of that meet wouldn't happen to be... (I don't want to know... but I can't not ask.)",
   "box": "message"
  },
  {
   "id": "ev0667-53",
   "jp": "うむ。今日はまさにその時期に含まれておる。",
-  "en": "",
+  "en": "Mm. Today falls squarely within that very period.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-54",
   "jp": "（や、やっぱりそうだったぁーっ！！）",
-  "en": "",
+  "en": "(I-I knew iiiit!!)",
   "box": "message"
  },
  {
   "id": "ev0667-55",
   "jp": "わたしがプールにわざわざやってきたのは、\\nその現象を実際に体験するためなのだ。",
-  "en": "",
+  "en": "The reason I came all the way to the pool is to experience that phenomenon for myself.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-56",
   "jp": "ちなみにこの話は、学園７不思議のひとつに\\n数えられておる。無論、学園の皆も知っておるぞ。",
-  "en": "",
+  "en": "Incidentally, this story is counted among the academy's Seven Mysteries. Naturally, everyone at the academy knows of it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-57",
   "jp": "うう‥‥そうなんだ‥‥。\\n（道理でプールが妙に空いてるわけだよ‥‥。）",
-  "en": "",
+  "en": "Urgh... You don't say... (No wonder the pool's so weirdly empty...)",
   "box": "message"
  },
  {
   "id": "ev0667-58",
   "jp": "きゃはっ♪\\nではさっそく泳ぐとしようかの。",
-  "en": "",
+  "en": "Kyaha!♪ Now then, let us swim at once.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0667-60",
   "jp": "あ、ああ‥‥。準備運動‥‥してからね。\\n（お、泳ぐ気が完全に失せたんですけど‥‥。）",
-  "en": "",
+  "en": "Y-Yeah... After we... do our warm-ups. (I-I've completely lost any desire to swim...)",
   "box": "message"
  },
  {
   "id": "ev0667-61",
   "jp": "（こうして静まり返るプールの中、\\n　僕とアリアは貸切状態で泳いだ。）",
-  "en": "",
+  "en": "(And so, in the dead silence of the pool, Aria and I swam with the whole place to ourselves.)",
   "box": "message"
  },
  {
   "id": "ev0667-62",
   "jp": "（時折、水をかく音が３人分聞こえるのは、\\n　きっと気のせいだろう‥‥。）",
-  "en": "",
+  "en": "(Every now and then I heard three people's worth of splashing, but I'm sure that was just my imagination...)",
   "box": "message"
  },
  {
   "id": "ev0667-63",
   "jp": "（そうだ！　気のせい気のせい‥‥\\n　そ、そうに決まってるんだーっ！）",
-  "en": "",
+  "en": "(Yeah! Just my imagination, just my imagination... I-It has to beee!)",
   "box": "message"
  }
 ]

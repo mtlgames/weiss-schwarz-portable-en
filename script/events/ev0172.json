@@ -2,19 +2,19 @@
  {
   "id": "ev0172-27",
   "jp": "（そういえば、{eg}やアリアや\\n　史緒ちゃんたちはなにしてるんだろう‥‥。）",
-  "en": "",
+  "en": "(Come to think of it, I wonder what {eg}, Aria, Shio-chan and the others are up to...)",
   "box": "message"
  },
  {
   "id": "ev0172-31",
   "jp": "（史緒ちゃんのことが、気になる‥‥。\\n　あとで連絡でもしてみようかな。）",
-  "en": "",
+  "en": "(I can't stop thinking about Shio-chan... Maybe I'll get in touch with her later.)",
   "box": "message"
  },
  {
   "id": "ev0172-109",
   "jp": "史緒ちゃんが気になる",
-  "en": "",
+  "en": "Think about Shio-chan",
   "box": "choice"
  }
 ]

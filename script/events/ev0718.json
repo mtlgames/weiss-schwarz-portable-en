@@ -2,195 +2,195 @@
  {
   "id": "ev0718-19",
   "jp": "すー‥‥すー‥‥。",
-  "en": "",
+  "en": "Zzz... Zzz...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0718-23",
   "jp": "（え！　なんだ今の音‥‥。）",
-  "en": "",
+  "en": "(Huh!? What was that sound just now...?)",
   "box": "message"
  },
  {
   "id": "ev0718-24",
   "jp": "（寝息‥‥みたいだけど‥‥？）",
-  "en": "",
+  "en": "(It sounded like... someone sleeping...?)",
   "box": "message"
  },
  {
   "id": "ev0718-25",
   "jp": "（もしや、発信源は見えないなにかとか！？）",
-  "en": "",
+  "en": "(Don't tell me it's coming from something invisible!?)",
   "box": "message"
  },
  {
   "id": "ev0718-26",
   "jp": "ん‥‥んんっ‥‥。",
-  "en": "",
+  "en": "Nn... Nngh...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0718-28",
   "jp": "うわあ！\\n（これは‥‥に、逃げた方がいいかも！）",
-  "en": "",
+  "en": "Uwaah! (This is... M-Maybe I should run!)",
   "box": "message"
  },
  {
   "id": "ev0718-32",
   "jp": "あ、え？　この声は‥‥アリア？\\nでも一体どこに‥‥。",
-  "en": "",
+  "en": "Ah, huh? That voice... Aria? But where in the world...",
   "box": "message"
  },
  {
   "id": "ev0718-34",
   "jp": "ああ、これはすまなかったのだ。\\n今すぐに解除するのだ。",
-  "en": "",
+  "en": "Ah, forgive me. I shall deactivate it at once.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0718-35",
   "jp": "うわああああっ！？\\n（い、いきなり現れた！？）",
-  "en": "",
+  "en": "Uwaaaaah!? (Sh-She appeared out of nowhere!?)",
   "box": "message"
  },
  {
   "id": "ev0718-36",
   "jp": "実験は成功のようだの。誰にも気付かれずに\\n朝から放課後まで過ごせたようだ。",
-  "en": "",
+  "en": "It seems that the experiment was a success. I was able to go from morning until after school without anyone noticing me.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0718-38",
   "jp": "ふわあ～‥‥\\nおかげで充分な睡眠もとれたのだ。",
-  "en": "",
+  "en": "Fwaaah... Thanks to that, I got plenty of sleep as well.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0718-39",
   "jp": "え、え～と‥‥\\nこれはなにがどうなってるの‥‥？",
-  "en": "",
+  "en": "U-Um... What exactly is going on here...?",
   "box": "message"
  },
  {
   "id": "ev0718-40",
   "jp": "気配を断って人に気付かれないようにする\\n超常グッズ試作品の効果をみていたのだ。",
-  "en": "",
+  "en": "I was testing the effects of a prototype Paranormal Gadget that masks your presence and keeps others from noticing you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0718-41",
   "jp": "成果は上々、上手く完成したのだ。\\nあとは名前をつけてあげるだけ‥‥",
-  "en": "",
+  "en": "The results are excellent. It is well and truly complete. All that is left is to give it a name...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0718-42",
   "jp": "そうだのう‥‥\\n『道端の雑草君』‥‥う～ん‥‥",
-  "en": "",
+  "en": "Let me see... 'Roadside Weed-kun'... Hmmm...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0718-43",
   "jp": "ちょ、ちょっと待ってよアリア！　それってつまり、\\n朝からずっとここで寝てたってこと？",
-  "en": "",
+  "en": "H-Hold on a second, Aria! So you mean you were sleeping here all day, since this morning?",
   "box": "message"
  },
  {
   "id": "ev0718-44",
   "jp": "（原理はさっぱり分からないけどさ。）",
-  "en": "",
+  "en": "(Not that I have the slightest idea how it works.)",
   "box": "message"
  },
  {
   "id": "ev0718-45",
   "jp": "うむ。その通りなのだ。",
-  "en": "",
+  "en": "Mm. Exactly so.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0718-46",
   "jp": "ダメじゃないかアリア。\\nそれってつまり授業をサボったってことだろ。",
-  "en": "",
+  "en": "That's no good, Aria. In other words, you skipped class.",
   "box": "message"
  },
  {
   "id": "ev0718-47",
   "jp": "発明の完成の前では、小さきことなのだ。",
-  "en": "",
+  "en": "Next to the completion of an invention, that is a trifling matter.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0718-48",
   "jp": "それよりも、新たな発明品の誕生を共に祝おうぞ。\\n{given}よ。",
-  "en": "",
+  "en": "More importantly, let us celebrate the birth of a new invention together, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0718-49",
   "jp": "いけないよ、いくらアリアが天才少女でも\\n白黒学園に在籍する１年生なんだから。",
-  "en": "",
+  "en": "You can't do that. You may be a girl genius, Aria, but you're still a first-year enrolled at Shirokuro Academy.",
   "box": "message"
  },
  {
   "id": "ev0718-50",
   "jp": "授業にはちゃんと出ないと。",
-  "en": "",
+  "en": "You've got to go to class like you're supposed to.",
   "box": "message"
  },
  {
   "id": "ev0718-51",
   "jp": "うむう‥‥、運命の人がそこまで言うのなら\\n今度からは気をつけるのだ‥‥。",
-  "en": "",
+  "en": "Mmmgh... If my destined one insists that much, I shall be careful from now on...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0718-52",
   "jp": "そうしたほうがいいよ、絶対。",
-  "en": "",
+  "en": "You really should. Definitely.",
   "box": "message"
  },
  {
   "id": "ev0718-53",
   "jp": "‥‥しかし、今回は大成功だったぞ。\\n大きな一歩となったのだ‥‥。",
-  "en": "",
+  "en": "...Still, this time was a great success. It was a big step forward...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0718-54",
   "jp": "‥‥この成功により、アレとアレの制作も\\n充分視野に入った、ならば理論を利用して‥‥",
-  "en": "",
+  "en": "...With this success, the making of that one and that other one is well within sight. Then, if I apply the theory...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0718-56",
   "jp": "（あ、自分の世界に入っちゃったよ‥‥。）",
-  "en": "",
+  "en": "(Oh, she's gone off into her own little world...)",
   "box": "message"
  },
  {
   "id": "ev0718-57",
   "jp": "（さっき言った注意も、たぶんすぐに\\n　忘れられちゃうんだろうなあ‥‥。）",
-  "en": "",
+  "en": "(She'll probably forget what I just told her in no time, too...)",
   "box": "message"
  },
  {
   "id": "ev0718-58",
   "jp": "（運命の人、だなんて言われてるけど、僕程度の\\n　言葉じゃあアリアには届かないんだろうな‥‥。）",
-  "en": "",
+  "en": "(She calls me her destined one, but I guess the words of a guy like me just don't get through to Aria...)",
   "box": "message"
  }
 ]

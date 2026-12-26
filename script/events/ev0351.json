@@ -2,292 +2,292 @@
  {
   "id": "ev0351-21",
   "jp": "よう、{family}。今日、これから空いてるか？",
-  "en": "",
+  "en": "Yo, {family}. You free after this?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0351-25",
   "jp": "べつに予定は入ってないけど？",
-  "en": "",
+  "en": "I don't have any plans, why?",
   "box": "message"
  },
  {
   "id": "ev0351-27",
   "jp": "だったらカラオケ行こうぜ！\\nほれほれ、割引券も２人分あるんだ。",
-  "en": "",
+  "en": "Then let's hit karaoke! Look, look, I've even got discount coupons for two.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0351-29",
   "jp": "あれ？　学園内にあったっけ？",
-  "en": "",
+  "en": "Huh? Is there a karaoke place on campus?",
   "box": "message"
  },
  {
   "id": "ev0351-30",
   "jp": "あるわけねーだろ。ちょっと抜け出すんだよ。",
-  "en": "",
+  "en": "'Course there isn't. We're gonna sneak out for a bit.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0351-32",
   "jp": "ヤバくない？　それってさ。",
-  "en": "",
+  "en": "Isn't that kind of risky?",
   "box": "message"
  },
  {
   "id": "ev0351-33",
   "jp": "だから、とっとと行くんだよ。\\nこわーい誰かさんが来る前に。",
-  "en": "",
+  "en": "That's why we've gotta get going. Before a certain scaaary somebody shows up.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0351-35",
   "jp": "こわーい誰かさんって、私のことかしら？",
-  "en": "",
+  "en": "And would this certain scary somebody be me?",
   "box": "message",
   "speaker": "翠子の声"
  },
  {
   "id": "ev0351-37",
   "jp": "え‥‥あ‥‥さあ‥‥？",
-  "en": "",
+  "en": "Uh... er... who knows...?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0351-39",
   "jp": "（自覚はあるんだ‥‥。）",
-  "en": "",
+  "en": "(So she is aware of it...)",
   "box": "message"
  },
  {
   "id": "ev0351-41",
   "jp": "平日の外出は、担任の先生とクラス委員の許可が\\n必要だってこと、当然知ってるわよね？",
-  "en": "",
+  "en": "You do of course know that going out on a weekday requires permission from the homeroom teacher and the class rep, don't you?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0351-42",
   "jp": "そりゃまあ‥‥。\\nでも、あまり守られてないような‥‥。",
-  "en": "",
+  "en": "Well, yeah... But it's not like anybody really follows that rule...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0351-44",
   "jp": "守られてないから自分も守らなくていいと？",
-  "en": "",
+  "en": "So because no one else follows it, you needn't follow it either?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0351-47",
   "jp": "えーと、つまり、\\n先生と君を説得できれば外出できるってこと？",
-  "en": "",
+  "en": "Umm, so in other words, if we can persuade our teacher and you, we can go out?",
   "box": "message"
  },
  {
   "id": "ev0351-48",
   "jp": "平たく言えば、そういうことになるわね。",
-  "en": "",
+  "en": "To put it plainly, yes, that is what it comes down to.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0351-49",
   "jp": "じゃあさ、天珀さんも一緒にどう？\\nカラオケなんだけど。",
-  "en": "",
+  "en": "Then how about coming with us, Ameku-san? We're going to karaoke.",
   "box": "message"
  },
  {
   "id": "ev0351-50",
   "jp": "‥‥カラオケ？",
-  "en": "",
+  "en": "...Karaoke?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0351-51",
   "jp": "そう、カラオケ。\\n‥‥って、まさか知らないなんてこと、ないよね？",
-  "en": "",
+  "en": "Yeah, karaoke. ...Wait, don't tell me you've never heard of it?",
   "box": "message"
  },
  {
   "id": "ev0351-52",
   "jp": "そんなわけ‥‥な、ないでしょ！？\\nそれくらい当然知ってるわよ！",
-  "en": "",
+  "en": "Th-That's... absurd! Of course I know that much!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0351-54",
   "jp": "天珀さんって、どんなの歌うの？\\nレパートリーはどれくらいあるの？",
-  "en": "",
+  "en": "What kind of songs do you sing, Ameku-san? How big is your repertoire?",
   "box": "message"
  },
  {
   "id": "ev0351-55",
   "jp": "あ‥‥えと‥‥。",
-  "en": "",
+  "en": "Ah... umm...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0351-57",
   "jp": "‥‥おいおい‥‥{family}。\\nあんまり残酷なこと聞くなよ。‥‥ひそひそ。",
-  "en": "",
+  "en": "...Hey, hey... {family}. Don't ask such cruel questions, man. ...Whisper, whisper...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0351-58",
   "jp": "‥‥委員長が、ンな場所に行ったこと\\nあるワケねーだろ？　‥‥ひそひそ。",
-  "en": "",
+  "en": "...No way our class rep's ever set foot in a place like that, right? ...Whisper, whisper...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0351-59",
   "jp": "あ‥‥そっか‥‥。\\nなんで気付かなかったんだろ‥‥？　‥‥ひそひそ。",
-  "en": "",
+  "en": "Ah... Right... Why didn't I realize that...? ...Whisper, whisper...",
   "box": "message"
  },
  {
   "id": "ev0351-60",
   "jp": "もしかして、得意だったり？",
-  "en": "",
+  "en": "Are you good at it, by any chance?",
   "box": "message"
  },
  {
   "id": "ev0351-61",
   "jp": "えっ？　それは‥‥。",
-  "en": "",
+  "en": "Huh? That's...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0351-62",
   "jp": "どーせ、勢い任せで言っちまった\\nだけなんだからよ。‥‥ひそひそ。",
-  "en": "",
+  "en": "She just blurted it out in the heat of the moment, that's all. ...Whisper, whisper...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0351-63",
   "jp": "そうなんだ。\\nじゃあ、よく行ったりするの？",
-  "en": "",
+  "en": "Oh, I see. So do you go a lot?",
   "box": "message"
  },
  {
   "id": "ev0351-64",
   "jp": "えっ？　ええ、まあ‥‥それなりよ‥‥。",
-  "en": "",
+  "en": "Huh? Y-Yes, well... A fair amount...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0351-66",
   "jp": "‥‥おいおい‥‥{family}。\\nそのくらいでやめとけよ？　‥‥ひそひそ。",
-  "en": "",
+  "en": "...Hey, hey... {family}. Better leave it at that, okay? ...Whisper, whisper...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0351-67",
   "jp": "引っ込みがつかなくなってるじゃねーか。\\n‥‥ひそひそ。",
-  "en": "",
+  "en": "You've got her so she can't back down anymore. ...Whisper, whisper...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0351-68",
   "jp": "あ‥‥そうみたいだね‥‥。\\n‥‥ひそひそ。",
-  "en": "",
+  "en": "Ah... Looks that way... ...Whisper, whisper...",
   "box": "message"
  },
  {
   "id": "ev0351-69",
   "jp": "ちょっと可哀想になってきちゃったよ‥‥。\\n‥‥ひそひそ。",
-  "en": "",
+  "en": "I'm starting to feel kind of sorry for her... ...Whisper, whisper...",
   "box": "message"
  },
  {
   "id": "ev0351-70",
   "jp": "ふたりとも、丸聞こえなんですけど。",
-  "en": "",
+  "en": "I can hear every word, you two.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0351-72",
   "jp": "とにかく！　そんなくだらない用件での外出を\\n認めるわけにはいきません！",
-  "en": "",
+  "en": "In any case! I cannot possibly approve an outing for such a frivolous purpose!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0351-74",
   "jp": "そこをなんとか‥‥ってわけには？",
-  "en": "",
+  "en": "Any chance you could make an exception...?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0351-76",
   "jp": "いきません。\\nそれと‥‥",
-  "en": "",
+  "en": "None. And furthermore...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0351-78",
   "jp": "あっ‥‥！？",
-  "en": "",
+  "en": "Ah...!?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0351-79",
   "jp": "これは没収します。",
-  "en": "",
+  "en": "These are confiscated.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0351-82",
   "jp": "そんなーーっ！？",
-  "en": "",
+  "en": "Nooo waaay!?",
   "box": "message",
   "speaker": "ふたり"
  },
  {
   "id": "ev0351-83",
   "jp": "（この後、{kishi}と一緒に必死に抗議したものの、\\n　こてんぱんに論破され、割引券は消えていった。）",
-  "en": "",
+  "en": "(After that, {kishi} and I protested for all we were worth, but she demolished our every argument, and the coupons were gone.)",
   "box": "message"
  },
  {
   "id": "ev0351-182",
   "jp": "レパートリーは？",
-  "en": "",
+  "en": "What's your repertoire?",
   "box": "choice"
  },
  {
   "id": "ev0351-183",
   "jp": "得意なの？",
-  "en": "",
+  "en": "Are you good at it?",
   "box": "choice"
  },
  {
   "id": "ev0351-184",
   "jp": "よく行くの？",
-  "en": "",
+  "en": "Do you go a lot?",
   "box": "choice"
  }
 ]

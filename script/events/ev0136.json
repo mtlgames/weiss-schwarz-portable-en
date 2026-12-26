@@ -2,322 +2,322 @@
  {
   "id": "ev0136-19",
   "jp": "（さてと‥‥今日はどの本にしようかな？）",
-  "en": "",
+  "en": "(Now then... which book should I go for today?)",
   "box": "message"
  },
  {
   "id": "ev0136-22",
   "jp": "（‥‥よし、これにするかな。\\n　ここはラノベも充実してるからいいよな。）",
-  "en": "",
+  "en": "(...Okay, I'll take this one. It's great that they have plenty of light novels here, too.)",
   "box": "message"
  },
  {
   "id": "ev0136-24",
   "jp": "よし、通った！",
-  "en": "",
+  "en": "Yes, it went through!",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0136-26",
   "jp": "（ん？　今の声はたしか‥‥。）",
-  "en": "",
+  "en": "(Hm? I know that voice...)",
   "box": "message"
  },
  {
   "id": "ev0136-27",
   "jp": "やあ、史緒ちゃん。\\n今日はひとりでヴァイスシュヴァルツ？",
-  "en": "",
+  "en": "Hey, Shio-chan. Playing Weiss Schwarz by yourself today?",
   "box": "message"
  },
  {
   "id": "ev0136-29",
   "jp": "イメトレって言ってよー！　ひとりでヴァイスって\\n言うと、ものすごくロンリー感漂うし！",
-  "en": "",
+  "en": "Call it mental training! If you say I'm playing Weiss by myself, it sounds super lonely!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0136-31",
   "jp": "ははは、ごめんごめん。",
-  "en": "",
+  "en": "Hahaha, sorry, sorry.",
   "box": "message"
  },
  {
   "id": "ev0136-32",
   "jp": "知ってる？\\nイメトレはね、上達への近道なんだよ。",
-  "en": "",
+  "en": "Did you know? Mental training's a shortcut to getting better!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0136-34",
   "jp": "頭の中でゲームを組み立てて、\\nあらゆる状況でも大丈夫なようにするの。",
-  "en": "",
+  "en": "You put a game together in your head, so you'll be okay no matter what situation comes up!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0136-37",
   "jp": "‥‥あ、ところでさ、ひとつ質問なんだけど、いい？",
-  "en": "",
+  "en": "...Oh, by the way, can I ask you something?",
   "box": "message"
  },
  {
   "id": "ev0136-38",
   "jp": "なになに？　もしかして、ヴァイスシュヴァルツで\\nなにかわからない事でもあったの？",
-  "en": "",
+  "en": "What, what? Is there something you don't understand about Weiss Schwarz, maybe?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0136-40",
   "jp": "まあ、それに近いことではあるんだけど‥‥。",
-  "en": "",
+  "en": "Well, it's something along those lines...",
   "box": "message"
  },
  {
   "id": "ev0136-41",
   "jp": "もったいぶらずに言ってみて！",
-  "en": "",
+  "en": "Don't keep me in suspense, just say it!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0136-43",
   "jp": "うん‥‥。\\n‥‥史緒ちゃんてさ、どのくらい強いの？",
-  "en": "",
+  "en": "Okay... ...Shio-chan, how good are you, exactly?",
   "box": "message"
  },
  {
   "id": "ev0136-46",
   "jp": "前に対戦した時、僕の全勝だったよね？\\n‥‥あれ、本気じゃないよね？",
-  "en": "",
+  "en": "When we played before, I won every match, right? ...You weren't playing for real, were you?",
   "box": "message"
  },
  {
   "id": "ev0136-47",
   "jp": "私は八百長はしないよ！\\nいつだって本気で戦ってるもん！",
-  "en": "",
+  "en": "I don't throw matches! I always play for real!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0136-49",
   "jp": "えーと‥‥それって‥‥。",
-  "en": "",
+  "en": "Um... so that means...",
   "box": "message"
  },
  {
   "id": "ev0136-50",
   "jp": "ぎくっ！？",
-  "en": "",
+  "en": "Gulp!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0136-52",
   "jp": "あ‥‥どのくらいって聞かれても答えにくいよね。\\nなんて聞いたらいいのかな‥‥？",
-  "en": "",
+  "en": "Oh... I guess it's hard to answer when someone asks how good you are. How should I put it...?",
   "box": "message"
  },
  {
   "id": "ev0136-54",
   "jp": "あれ、キョーコ。\\nそのアンコモンカード、どうしたの？",
-  "en": "",
+  "en": "Hey, Kyoko. Where'd you get that uncommon card?",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0136-56",
   "jp": "ほら、３組の史緒ちゃんって子、いるでしょう？\\nあの子に勝って頂いちゃったの。",
-  "en": "",
+  "en": "You know that girl Shio-chan, from Class 3? I beat her and got it off her.",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0136-57",
   "jp": "あなたも、ひどいコトするわねえ。\\nあんな、よわよわな子から巻き上げるなんて。",
-  "en": "",
+  "en": "That's so mean of you. Fleecing a girl who's as super weak as that.",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0136-58",
   "jp": "人聞きの悪いこと言わないでよ。\\n対戦挑んできたのは、あの子の方だし。",
-  "en": "",
+  "en": "Don't make me sound like a villain. She's the one who challenged me.",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0136-59",
   "jp": "そうかもしれないけど‥‥。",
-  "en": "",
+  "en": "Maybe so, but...",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0136-62",
   "jp": "‥‥弱いんだね、ヴァイスシュヴァルツ。",
-  "en": "",
+  "en": "...So you're weak at Weiss Schwarz.",
   "box": "message"
  },
  {
   "id": "ev0136-63",
   "jp": "そ、それは事実だけど‥‥\\nそんな情けの欠片もない言い方しなくたって！",
-  "en": "",
+  "en": "I-It's true, but... you don't have to say it without a single shred of mercy!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0136-65",
   "jp": "ああ、ごめん‥‥。",
-  "en": "",
+  "en": "Oh, sorry...",
   "box": "message"
  },
  {
   "id": "ev0136-67",
   "jp": "‥‥‥‥‥‥。\\n（気まずい‥‥。）",
-  "en": "",
+  "en": "... (This is awkward...)",
   "box": "message"
  },
  {
   "id": "ev0136-68",
   "jp": "そんなに悲しまなくても大丈夫だよ！",
-  "en": "",
+  "en": "You'll be fine, there's no need to be so sad!",
   "box": "message"
  },
  {
   "id": "ev0136-69",
   "jp": "ほへっ？",
-  "en": "",
+  "en": "Hweh?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0136-71",
   "jp": "ヴァイスシュヴァルツが弱くても、\\nべつに死にはしないし。大したことないって。",
-  "en": "",
+  "en": "Even if you're weak at Weiss Schwarz, it's not like you'll die. It's no big deal.",
   "box": "message"
  },
  {
   "id": "ev0136-72",
   "jp": "{given}君はわかってないよ！\\nぜんぜんわかってない！",
-  "en": "",
+  "en": "You don't get it, {given}-kun! You don't get it at all!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0136-74",
   "jp": "私は強くなりたいんだよ！\\nだって、ヴァイスシュヴァルツが好きなんだもん！",
-  "en": "",
+  "en": "I wanna get stronger! Because I love Weiss Schwarz!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0136-76",
   "jp": "あ‥‥ごめん！　そんなつもりで言ったんじゃ‥‥。\\n（うかつな発言だったな‥‥。）",
-  "en": "",
+  "en": "Oh... Sorry! I didn't mean it like that... (That was a careless thing to say...)",
   "box": "message"
  },
  {
   "id": "ev0136-78",
   "jp": "‥‥‥‥‥‥。\\n（とてつもなく気まずい‥‥。）",
-  "en": "",
+  "en": "... (This is incredibly awkward...)",
   "box": "message"
  },
  {
   "id": "ev0136-79",
   "jp": "一緒に頑張ってこうか。",
-  "en": "",
+  "en": "Let's work hard at it together.",
   "box": "message"
  },
  {
   "id": "ev0136-82",
   "jp": "頑張ってれば、きっとそのうち強くなるよ！\\nそりゃあ、すぐには結果は出ないだろうけど‥‥。",
-  "en": "",
+  "en": "If you keep working hard, I'm sure you'll get stronger someday! Sure, you won't see results right away, but...",
   "box": "message"
  },
  {
   "id": "ev0136-84",
   "jp": "ほら、宝くじだって、\\n１０枚買えば必ずいくらか返ってくるじゃん。",
-  "en": "",
+  "en": "I mean, even with lottery tickets, if you buy 10, you always get a little something back.",
   "box": "message"
  },
  {
   "id": "ev0136-85",
   "jp": "努力してれば、必ず１割くらいは見返りがあるよ。\\nそれを積み重ねていけば‥‥ねっ？",
-  "en": "",
+  "en": "If you put in the effort, at least 10 percent of it will always pay off. Keep adding that up, and... right?",
   "box": "message"
  },
  {
   "id": "ev0136-86",
   "jp": "うん。そうだよね‥‥。\\n人より頑張ってれば、きっと強くなるよね！",
-  "en": "",
+  "en": "Yeah. You're right... If I work harder than everybody else, I'm sure I'll get stronger!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0136-89",
   "jp": "‥‥私は、確かによわよわだよ。",
-  "en": "",
+  "en": "...It's true, I'm super weak.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0136-91",
   "jp": "でもね、ヴァイスシュヴァルツが好きなのは、\\n誰にも負けないつもり！",
-  "en": "",
+  "en": "But you know what? When it comes to loving Weiss Schwarz, I won't lose to anybody!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0136-93",
   "jp": "そっか‥‥。\\nんじゃ、僕と１回しよっか。",
-  "en": "",
+  "en": "I see... Then want to play a match with me?",
   "box": "message"
  },
  {
   "id": "ev0136-94",
   "jp": "‥‥する！",
-  "en": "",
+  "en": "...Yeah!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0136-96",
   "jp": "（史緒ちゃんが、それ程までに\\n　ヴァイスシュヴァルツが好きだったとはな‥‥。）",
-  "en": "",
+  "en": "(I had no idea Shio-chan loved Weiss Schwarz that much...)",
   "box": "message"
  },
  {
   "id": "ev0136-97",
   "jp": "（好きこそ物の上手なれってことわざもあるし、\\n　あの子は、きっと強くなれると思う。）",
-  "en": "",
+  "en": "(They do say you get good at the things you love. I think that girl's sure to get stronger.)",
   "box": "message"
  },
  {
   "id": "ev0136-98",
   "jp": "（たとえ今は、初心者の僕より弱くても‥‥。）",
-  "en": "",
+  "en": "(Even if, right now, she's weaker than a beginner like me...)",
   "box": "message"
  },
  {
   "id": "ev0136-205",
   "jp": "‥‥弱いんだね",
-  "en": "",
+  "en": "...So you're weak",
   "box": "choice"
  },
  {
   "id": "ev0136-206",
   "jp": "大丈夫だよ！",
-  "en": "",
+  "en": "You'll be fine!",
   "box": "choice"
  },
  {
   "id": "ev0136-207",
   "jp": "一緒に頑張ろう",
-  "en": "",
+  "en": "Let's work hard together",
   "box": "choice"
  }
 ]

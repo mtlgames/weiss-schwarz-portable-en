@@ -2,257 +2,257 @@
  {
   "id": "ev0382-19",
   "jp": "（今日の放課後は、今ひとつ苦手な\\n　デッサンの強化でもしとくかな‥‥。）",
-  "en": "",
+  "en": "(Sketching's never been my strong suit, so maybe I'll brush up on it after school today...)",
   "box": "message"
  },
  {
   "id": "ev0382-24",
   "jp": "（先客がいたか‥‥。まあ、いいんだけどさ。）",
-  "en": "",
+  "en": "(Somebody beat me to it, huh...? Well, I don't mind.)",
   "box": "message"
  },
  {
   "id": "ev0382-25",
   "jp": "やあ、アリア。\\nそんなに熱心に、なにを描いてんの？",
-  "en": "",
+  "en": "Hey, Aria. What are you drawing so intently?",
   "box": "message"
  },
  {
   "id": "ev0382-26",
   "jp": "{given}か。\\n頭に浮かんだものを絵に留めておこうと思うてのう。",
-  "en": "",
+  "en": "Ah, {given}. I thought that I would set down in a picture what came into my head.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-28",
   "jp": "へえー。見てもいいかな？",
-  "en": "",
+  "en": "Oh, yeah? Mind if I take a look?",
   "box": "message"
  },
  {
   "id": "ev0382-29",
   "jp": "ああ、構わぬぞ。\\nまだ未完成であるが、とくと鑑賞するがよい。",
-  "en": "",
+  "en": "By all means. It is still unfinished, but do admire it to the fullest.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-31",
   "jp": "うっ！？\\n（な、なんだ、この不気味な絵は‥‥！？）",
-  "en": "",
+  "en": "Urk!? (Wh-What is this creepy picture...!?)",
   "box": "message"
  },
  {
   "id": "ev0382-32",
   "jp": "テーマはズバリ『人間』だ。",
-  "en": "",
+  "en": "The theme is none other than 'humanity'.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-33",
   "jp": "（これのどこが‥‥！？\\n　‥‥ダメだ、これ以上、正視できねー‥‥。）",
-  "en": "",
+  "en": "(How is this supposed to be...!? ...It's no good, I can't look straight at it anymore...)",
   "box": "message"
  },
  {
   "id": "ev0382-34",
   "jp": "‥‥人間は、何故生きているのであろうか？",
-  "en": "",
+  "en": "...For what reason do humans live, I wonder?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-35",
   "jp": "なにゆえって‥‥えーと‥‥。",
-  "en": "",
+  "en": "For what reason...? Umm...",
   "box": "message"
  },
  {
   "id": "ev0382-36",
   "jp": "宇宙にも寿命がある。それよりも早く地球は滅び、\\nそれよりもずっと早く人間は滅ぶ‥‥。",
-  "en": "",
+  "en": "Even the universe has a lifespan. Earth will perish sooner than that, and humans will perish far, far sooner still...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-37",
   "jp": "皆、それを知っておるのに何故生きる？\\n何故子孫などを残そうとする？",
-  "en": "",
+  "en": "Everyone knows this, so why do they live? Why do they try to leave descendants?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-38",
   "jp": "未来人であれば解決できるという希望的観測のもと、\\n問題を先送りしているだけではないか‥‥。",
-  "en": "",
+  "en": "Are they not merely putting off the problem, in the wishful hope that people of the future can solve it...?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-39",
   "jp": "どうせ滅びるのなら、今滅びてもよいとは思わぬか？",
-  "en": "",
+  "en": "If we are to perish in any case, do you not think that we may as well perish now?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-40",
   "jp": "思わないよ。\\nン億年先の心配を、今からしてどうすんだよ？",
-  "en": "",
+  "en": "No, I don't. What's the point of worrying now about something hundreds of millions of years away?",
   "box": "message"
  },
  {
   "id": "ev0382-41",
   "jp": "残念だ。そなたが一般大衆並の返答をするとは‥‥。",
-  "en": "",
+  "en": "How disappointing. To think you would give an answer no better than that of the common masses...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-43",
   "jp": "（‥‥普通の反応のどこがダメなんだ？）",
-  "en": "",
+  "en": "(...What's so bad about a normal reaction?)",
   "box": "message"
  },
  {
   "id": "ev0382-44",
   "jp": "確かに、今滅ぶも、ン億年後に滅ぶも一緒だけど‥‥\\nでも、まだやりたいこと、たくさんあるし‥‥。",
-  "en": "",
+  "en": "Sure, perishing now or in hundreds of millions of years is the same thing, but... there's still a lot I want to do...",
   "box": "message"
  },
  {
   "id": "ev0382-45",
   "jp": "なるほど‥‥。では、{given}が\\nすべてをやり遂げるまでは滅びぬようにせねばな。",
-  "en": "",
+  "en": "I see... Then I must see to it that we do not perish until you have accomplished all of it, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-47",
   "jp": "そりゃどうも‥‥。\\n（まるで神サマ視点だな‥‥。）",
-  "en": "",
+  "en": "Well, thanks for that... (It's like she's looking at things as a god...)",
   "box": "message"
  },
  {
   "id": "ev0382-48",
   "jp": "なにをやってもうまくいかない時とか、\\n正直、そう思うこともあるよ‥‥。",
-  "en": "",
+  "en": "When nothing I do goes right, honestly, there are times when I feel that way, too...",
   "box": "message"
  },
  {
   "id": "ev0382-49",
   "jp": "でも、生きてりゃ楽しいことがあるだろ？\\n君だって、そうじゃないのか？",
-  "en": "",
+  "en": "But as long as you're alive, there'll be fun things, right? Isn't it that way for you, too?",
   "box": "message"
  },
  {
   "id": "ev0382-50",
   "jp": "ふむ‥‥実に興味深い話だ。\\n確かに{given}と一緒におる時は楽しい‥‥。",
-  "en": "",
+  "en": "Hmm... What a truly fascinating thought. It is certainly fun when I am with you, {given}...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-52",
   "jp": "生きる理由なんて哲学的なモン考えた事ないけど‥‥\\nいずれ太陽が膨張してく話も知ってるけど‥‥",
-  "en": "",
+  "en": "I've never thought about anything as philosophical as a reason to live, and I know the sun's going to swell up someday...",
   "box": "message"
  },
  {
   "id": "ev0382-53",
   "jp": "それでも生きたいんだよ。\\n理由とか理屈とか抜きにしてね。",
-  "en": "",
+  "en": "But I still want to live. Never mind reasons or logic.",
   "box": "message"
  },
  {
   "id": "ev0382-54",
   "jp": "でも、どうしたんだ？\\n今日は、なんか様子がおかしいぞ。",
-  "en": "",
+  "en": "But what's going on? You're acting kind of strange today.",
   "box": "message"
  },
  {
   "id": "ev0382-55",
   "jp": "おかしくなどない。\\nむしろ、異常なのはあの人の方だ。",
-  "en": "",
+  "en": "There is nothing strange about me. If anything, the abnormal one is that person.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-57",
   "jp": "あの人？",
-  "en": "",
+  "en": "That person?",
   "box": "message"
  },
  {
   "id": "ev0382-58",
   "jp": "いや、そなたの気にすることではない。\\n‥‥それより、初詣の件はすまなかった。",
-  "en": "",
+  "en": "No, it is nothing for you to be concerned about. ...More importantly, I am sorry about the first shrine visit of the year.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-60",
   "jp": "えっ、思い出したの？",
-  "en": "",
+  "en": "Huh? You remember it now?",
   "box": "message"
  },
  {
   "id": "ev0382-61",
   "jp": "いや、取り戻したのだ。",
-  "en": "",
+  "en": "No. I took it back.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-63",
   "jp": "（その後は、お互いの目的を黙々と続けた。）",
-  "en": "",
+  "en": "(After that, we each silently carried on with what we'd come to do.)",
   "box": "message"
  },
  {
   "id": "ev0382-64",
   "jp": "うむ、完成だ！　見よ、この秀作を！",
-  "en": "",
+  "en": "Mm, it is complete! Behold, this fine work!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-65",
   "jp": "よ、よかったね、アリア。",
-  "en": "",
+  "en": "G-Good for you, Aria.",
   "box": "message"
  },
  {
   "id": "ev0382-66",
   "jp": "ちゃんとこちらを見ぬか、{given}よ！",
-  "en": "",
+  "en": "Look over here properly, {given}!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0382-68",
   "jp": "え‥‥あ‥‥うん。\\n（ううう‥‥２度と見たくないんだけど‥‥。）",
-  "en": "",
+  "en": "Huh...? Oh... Right. (Uuugh... I never want to see it again...)",
   "box": "message"
  },
  {
   "id": "ev0382-161",
   "jp": "思わないよ",
-  "en": "",
+  "en": "No, I don't",
   "box": "choice"
  },
  {
   "id": "ev0382-162",
   "jp": "まだやりたいことがある",
-  "en": "",
+  "en": "There's still a lot I want to do",
   "box": "choice"
  },
  {
   "id": "ev0382-163",
   "jp": "そう思うこともあるけど",
-  "en": "",
+  "en": "I do feel that way sometimes",
   "box": "choice"
  }
 ]

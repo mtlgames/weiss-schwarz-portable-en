@@ -2,129 +2,129 @@
  {
   "id": "ev0430-23",
   "jp": "はっ！　す、涼花、いつからそこに！？",
-  "en": "",
+  "en": "Gah! S-Suzuka, how long have you been there!?",
   "box": "message"
  },
  {
   "id": "ev0430-25",
   "jp": "かれこれ１５分くらいかなあ。",
-  "en": "",
+  "en": "About fifteen minutes now, I think.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0430-27",
   "jp": "なんだよ、人が悪いなあ。\\nいたんなら声を掛けてくれればよかったのに。",
-  "en": "",
+  "en": "Oh, come on, that's not nice. If you were here, you could've just said something.",
   "box": "message"
  },
  {
   "id": "ev0430-28",
   "jp": "掛けましたー。\\nでも、気付かれませんでしたー、まる。",
-  "en": "",
+  "en": "I diiid say something. And you didn't nooootice. The end.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0430-30",
   "jp": "ごめん‥‥。つい熱中しちゃって‥‥。",
-  "en": "",
+  "en": "Sorry... I just got so absorbed in it...",
   "box": "message"
  },
  {
   "id": "ev0430-31",
   "jp": "ま、べつにいいけど。",
-  "en": "",
+  "en": "Well, I don't really mind.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0430-32",
   "jp": "‥‥それにしても、すごい集中力だよね。\\nその本、そんなに面白いの？",
-  "en": "",
+  "en": "...Still, your concentration is amazing. Is that book really that interesting?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0430-33",
   "jp": "いや、ぜんっぜん。\\nだって、ドストエフスキーだしね。",
-  "en": "",
+  "en": "Nope, not one bit. I mean, it's Dostoevsky.",
   "box": "message"
  },
  {
   "id": "ev0430-34",
   "jp": "はい？　面白くないのに読んでるの？",
-  "en": "",
+  "en": "Excuse me? You're reading it even though it's not interesting?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0430-35",
   "jp": "{kishi}がさ、『白痴』を読破したのを自慢してたから、\\n僕も負けてられなくて『カラマーゾフの兄弟』をね。",
-  "en": "",
+  "en": "{kishi} was bragging that he read all of 'The Idiot,' and I couldn't let him beat me. So it's 'The Brothers Karamazov' for me.",
   "box": "message"
  },
  {
   "id": "ev0430-36",
   "jp": "言ってみれば、男の意地ってヤツだよ。",
-  "en": "",
+  "en": "You could say it's a matter of manly pride.",
   "box": "message"
  },
  {
   "id": "ev0430-37",
   "jp": "‥‥知らなかったなあ、\\n{given}くんがマゾヒストだったなんて。",
-  "en": "",
+  "en": "...I never knew you were such a glutton for punishment, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0430-39",
   "jp": "違ーーーう！！",
-  "en": "",
+  "en": "I am nooooot!!",
   "box": "message"
  },
  {
   "id": "ev0430-40",
   "jp": "でも、その忍耐力は評価に値すると思うよ。\\nホント、うらやましいな。",
-  "en": "",
+  "en": "But I think that kind of patience deserves some credit. I'm honestly jealous.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0430-42",
   "jp": "そ、そうかな？\\n（面と向かって言われると照れるなあ‥‥。）",
-  "en": "",
+  "en": "Y-You think so? (It's kind of embarrassing when she says it right to my face...)",
   "box": "message"
  },
  {
   "id": "ev0430-43",
   "jp": "私って、ガマンするのって苦手なんだよね。\\n特に夜中の甘いものの誘惑とか！",
-  "en": "",
+  "en": "You know, I'm really bad at resisting things. Especially the temptation of sweets in the middle of the night!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0430-44",
   "jp": "‥‥‥‥。\\n（照れてた自分が恥ずかしいよ。）",
-  "en": "",
+  "en": "......... (Now I'm embarrassed that I was embarrassed.)",
   "box": "message"
  },
  {
   "id": "ev0430-45",
   "jp": "（涼花は食べ物大好きだけど、\\n　特に甘いものには目がないよな‥‥。）",
-  "en": "",
+  "en": "(Suzuka loves food in general, but she really can't resist anything sweet...)",
   "box": "message"
  },
  {
   "id": "ev0430-46",
   "jp": "（当人は『女の子なら当然だよ』とか言って、\\n　そういうことにしちゃいそうだけどさ。）",
-  "en": "",
+  "en": "(I bet she'd say something like 'Any girl would be the same' and leave it at that, though.)",
   "box": "message"
  },
  {
   "id": "ev0430-47",
   "jp": "（‥‥それにしても、強敵すぎるぞ後期５大作品。\\n　まだこんなにページ残ってるし‥‥。）",
-  "en": "",
+  "en": "(...Still, those five great late novels are way too tough an enemy. Look how many pages I've got left...)",
   "box": "message"
  }
 ]

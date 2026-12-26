@@ -2,103 +2,103 @@
  {
   "id": "ev0362-15",
   "jp": "（ふう～。ようやっと作業が終わった‥‥。）",
-  "en": "",
+  "en": "(Phew. The work's finally done...)",
   "box": "message"
  },
  {
   "id": "ev0362-20",
   "jp": "（しっかし、ついてないよな‥‥。早退した\\n　天珀さんの代わりに雑用が回ってくるなんて。）",
-  "en": "",
+  "en": "(Man, what rotten luck... Ameku-san left early, so her chores got passed on to me.)",
   "box": "message"
  },
  {
   "id": "ev0362-21",
   "jp": "（まあ、それほど大変な作業じゃなかったから\\n　よかったけどさ‥‥。）",
-  "en": "",
+  "en": "(Well, at least it wasn't that hard a job...)",
   "box": "message"
  },
  {
   "id": "ev0362-22",
   "jp": "（‥‥でも、生徒の立ち入りを禁止しているエリアに\\n　堂々と入れたのは、ちょっと嬉しいかも。）",
-  "en": "",
+  "en": "(...Though I'm kind of happy I got to stroll right into an area that's off-limits to students.)",
   "box": "message"
  },
  {
   "id": "ev0362-23",
   "jp": "（なんか医療を受け持つ階みたいだよな。\\n　詳しいことは一切サッパリわからないけど。）",
-  "en": "",
+  "en": "(This looks like the floor that handles medical care. Not that I have the faintest clue about the details.)",
   "box": "message"
  },
  {
   "id": "ev0362-24",
   "jp": "（あとで{kishi}に自慢してやろうかな‥‥。）",
-  "en": "",
+  "en": "(Maybe I'll brag about it to {kishi} later...)",
   "box": "message"
  },
  {
   "id": "ev0362-26",
   "jp": "そんなことはありません！\\n先生、もっとよく調べてください！",
-  "en": "",
+  "en": "That can't be right! Doctor, please examine me more carefully!",
   "box": "message",
   "speaker": "翠子の声"
  },
  {
   "id": "ev0362-28",
   "jp": "（あれ？　今の声って‥‥天珀さん？）",
-  "en": "",
+  "en": "(Huh? That voice just now... Ameku-san?)",
   "box": "message"
  },
  {
   "id": "ev0362-30",
   "jp": "うーん‥‥カラードップラーを見る限り、\\n特に心臓に異常は見当たらないんだがねえ。",
-  "en": "",
+  "en": "Hmm... As far as I can see on the color Doppler, there's nothing particularly wrong with your heart.",
   "box": "message",
   "speaker": "男性の声"
  },
  {
   "id": "ev0362-31",
   "jp": "しかし、最近、あることを考えると、\\n今まで感じたことのない動悸がするんです‥‥。",
-  "en": "",
+  "en": "But lately, whenever I think about a certain thing, I get palpitations like I've never felt before...",
   "box": "message",
   "speaker": "翠子の声"
  },
  {
   "id": "ev0362-32",
   "jp": "動悸ねえ‥‥。\\nでも、本当にデータに異常は見当たらないんだよ。",
-  "en": "",
+  "en": "Palpitations, eh...? But there really is nothing abnormal in the data.",
   "box": "message",
   "speaker": "男性の声"
  },
  {
   "id": "ev0362-34",
   "jp": "とにかく、これ以上の検査は無意味だよ。\\n主治医の私が言うこと、信じられないかい？",
-  "en": "",
+  "en": "At any rate, further tests would be pointless. Can't you trust what I say, as your own physician?",
   "box": "message",
   "speaker": "男性の声"
  },
  {
   "id": "ev0362-35",
   "jp": "いえ‥‥。",
-  "en": "",
+  "en": "No, it's not that...",
   "box": "message",
   "speaker": "翠子の声"
  },
  {
   "id": "ev0362-36",
   "jp": "（なんか、いけないものを聞いた気がする‥‥。\\n　とっとと立ち去った方がいいな。）",
-  "en": "",
+  "en": "(I get the feeling I just heard something I shouldn't have... I'd better get out of here, and fast.)",
   "box": "message"
  },
  {
   "id": "ev0362-37",
   "jp": "（天珀さん、体調あんまりよくないのかな‥‥。）",
-  "en": "",
+  "en": "(Maybe Ameku-san isn't in very good health...)",
   "box": "message"
  },
  {
   "id": "ev0362-39",
   "jp": "（‥‥って、天珀さんに聞くわけにもいかないよな。\\n　今日のことは僕の中に封印しなくちゃ。）",
-  "en": "",
+  "en": "(...But it's not like I can ask Ameku-san about it. I'll have to seal away what happened today inside me.)",
   "box": "message"
  }
 ]

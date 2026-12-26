@@ -2,631 +2,631 @@
  {
   "id": "ev0384-23",
   "jp": "（今年もまた残暑が厳しいなあ‥‥。）",
-  "en": "",
+  "en": "(The late summer heat is brutal again this year...)",
   "box": "message"
  },
  {
   "id": "ev0384-26",
   "jp": "（まったく太陽のヤツ、働きすぎだっての！\\n　‥‥それとも地球が夏風邪ひいてんのか？）",
-  "en": "",
+  "en": "(Seriously, that sun is working way too hard! ...Or has the Earth come down with a summer cold?)",
   "box": "message"
  },
  {
   "id": "ev0384-27",
   "jp": "（‥‥なんて、ワケのわからんことをボヤくのは、\\n　きっと暑さのせいだな。）",
-  "en": "",
+  "en": "(...It's got to be the heat that's making me grumble nonsense like this.)",
   "box": "message"
  },
  {
   "id": "ev0384-28",
   "jp": "（じゃあ、やっぱり焼きそばパンは教室に戻って‥‥\\n　ん？）",
-  "en": "",
+  "en": "(Then I guess I'll take my yakisoba bread back to the classroom after all, and... Hm?)",
   "box": "message"
  },
  {
   "id": "ev0384-31",
   "jp": "涼花、どうしたんだ？",
-  "en": "",
+  "en": "Suzuka, what's wrong?",
   "box": "message"
  },
  {
   "id": "ev0384-32",
   "jp": "あっ、{given}くん‥‥。\\nこの辺りで青い鈴、見なかった？",
-  "en": "",
+  "en": "Oh, {given}-kun... Have you seen a blue bell around here?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-34",
   "jp": "ううん、見てないけど。\\n‥‥もしかして落とし物？",
-  "en": "",
+  "en": "No, I haven't. ...Did you lose it?",
   "box": "message"
  },
  {
   "id": "ev0384-35",
   "jp": "うん。ポーチにつけてたキーホルダーのなんだけど、\\nいつの間にか落ちちゃってて‥‥。",
-  "en": "",
+  "en": "Yeah. It's from the key chain on my pouch. It must've come off at some point without me noticing...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-37",
   "jp": "今朝はちゃんと付いてたのに‥‥。",
-  "en": "",
+  "en": "It was definitely still on there this morning...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-39",
   "jp": "わかった、僕も探すの手伝うよ。",
-  "en": "",
+  "en": "Got it. I'll help you look, too.",
   "box": "message"
  },
  {
   "id": "ev0384-41",
   "jp": "でも、今朝は付いてたっていうんなら、\\n間違いなく学園のどっかに落ちてるはずだろ？",
-  "en": "",
+  "en": "But if it was there this morning, then it's got to be somewhere in the academy, right?",
   "box": "message"
  },
  {
   "id": "ev0384-42",
   "jp": "それはそうだけど‥‥。",
-  "en": "",
+  "en": "Well, yeah, but...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-44",
   "jp": "大丈夫、きっと見つかるって。",
-  "en": "",
+  "en": "Don't worry, I'm sure we'll find it.",
   "box": "message"
  },
  {
   "id": "ev0384-45",
   "jp": "とりあえず、今朝から今まで歩いたところで\\nまだ回ってない場所を手分けして探そうよ。",
-  "en": "",
+  "en": "For now, let's think of everywhere you've walked since this morning, and split up to search the places you haven't checked yet.",
   "box": "message"
  },
  {
   "id": "ev0384-46",
   "jp": "ありがとう‥‥。",
-  "en": "",
+  "en": "Thank you...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-48",
   "jp": "（こうして、朝食を取った食堂と、午前中の授業で\\n　使ったプール、そして音楽堂‥‥。）",
-  "en": "",
+  "en": "(So that left the cafeteria where she had breakfast, the pool she used for a morning class, and the Concert Hall...)",
   "box": "message"
  },
  {
   "id": "ev0384-49",
   "jp": "（この３箇所を涼花と分担して探すことになった。）",
-  "en": "",
+  "en": "(Suzuka and I would split these three places between us and search.)",
   "box": "message"
  },
  {
   "id": "ev0384-50",
   "jp": "（この昼休みの残り時間から考えて、探せるのは\\n　１箇所だけ‥‥。さて、どうしたものかな‥‥？）",
-  "en": "",
+  "en": "(With what's left of lunch break, I can only search one of them... Now then, which will it be...?)",
   "box": "message"
  },
  {
   "id": "ev0384-51",
   "jp": "（よし、食堂へ行こう。）",
-  "en": "",
+  "en": "(All right, I'll go to the cafeteria.)",
   "box": "message"
  },
  {
   "id": "ev0384-52",
   "jp": "（青い鈴‥‥青い鈴‥‥っと‥‥。）",
-  "en": "",
+  "en": "(Blue bell... blue bell... Let's see...)",
   "box": "message"
  },
  {
   "id": "ev0384-53",
   "jp": "（う～ん‥‥ないなあ。\\n　ここじゃないのか‥‥？）",
-  "en": "",
+  "en": "(Hmmm... Not here. Is this the wrong place...?)",
   "box": "message"
  },
  {
   "id": "ev0384-55",
   "jp": "なにしてるっすか？\\n{given}さん。",
-  "en": "",
+  "en": "Whatcha doin', {given}-san?",
   "box": "message",
   "speaker": "瀬利奈の声"
  },
  {
   "id": "ev0384-57",
   "jp": "ああ{eg}、こんにちは。\\n今から昼食？",
-  "en": "",
+  "en": "Oh, {eg}, hi. Are you just getting lunch now?",
   "box": "message"
  },
  {
   "id": "ev0384-59",
   "jp": "ういっす♪\\nちょいとヤボ用で出遅れまして、にゃはは。",
-  "en": "",
+  "en": "Aye-aye♪ Had me a wee errand to run, so I got a late start, nyahaha.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0384-61",
   "jp": "で、{given}さんも食事ですかいな？\\nなら、せっかくだからご一緒に‥‥",
-  "en": "",
+  "en": "So, {given}-san, be ye here to dine as well? Then why don't we eat toge--",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0384-63",
   "jp": "ああ、ゴメン。\\n今ちょっと探しもので忙しくてさ‥‥。",
-  "en": "",
+  "en": "Oh, sorry. I'm kind of busy looking for something right now...",
   "box": "message"
  },
  {
   "id": "ev0384-64",
   "jp": "なんと！　探しもの！？\\n涼花先輩と同じっすね、これは奇遇な‥‥。",
-  "en": "",
+  "en": "Zounds! Lookin' for something!? Same as Suzuka-senpai! Now there's a coincidence...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0384-66",
   "jp": "え？　{eg}、涼花と会ったの？",
-  "en": "",
+  "en": "Huh? {eg}, you ran into Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0384-67",
   "jp": "うん、さっきここに来る前に。それで、涼花先輩の\\n探しものに心当たりがあったんで教えてあげたっす。",
-  "en": "",
+  "en": "Yup, just now, on my way here. I had a hunch where Suzuka-senpai's lost thing might be, so I told her.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0384-68",
   "jp": "えっ！？　それ本当！？\\n{eg}！　どこにあったの青い鈴？",
-  "en": "",
+  "en": "What!? Really!? {eg}! Where was it, the blue bell?",
   "box": "message"
  },
  {
   "id": "ev0384-69",
   "jp": "音楽堂に落ちてたのを見かけたでゴザルよ。",
-  "en": "",
+  "en": "I did spy it lying in the Concert Hall, good sir.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0384-70",
   "jp": "音楽堂だね！　僕も向かわなくちゃ！\\nありがとう{eg}！",
-  "en": "",
+  "en": "The Concert Hall! I've got to get over there, too! Thanks, {eg}!",
   "box": "message"
  },
  {
   "id": "ev0384-71",
   "jp": "{given}さん、まるでヒロインを守る\\nヒーローの顔つきだったね‥‥。",
-  "en": "",
+  "en": "{given}-san, you looked just like a hero protecting his heroine...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0384-73",
   "jp": "あっ、{given}くん。あったよーっ！",
-  "en": "",
+  "en": "Oh, {given}-kun! I found iiit!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-75",
   "jp": "瀬利奈ちゃんに教えてもらったんだよ。\\nここに落ちてたって。",
-  "en": "",
+  "en": "Serina-chan told me about it. She said she saw it lying in here.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-76",
   "jp": "そっか、よかったよ。‥‥って僕も\\n{eg}に会ってここに来たんだけどね。",
-  "en": "",
+  "en": "I see. That's great. ...Actually, I came here because I ran into {eg}, too.",
   "box": "message"
  },
  {
   "id": "ev0384-78",
   "jp": "‥‥で、どこにあったの？",
-  "en": "",
+  "en": "...So, where was it?",
   "box": "message"
  },
  {
   "id": "ev0384-79",
   "jp": "‥‥ピアノの足元だよ。\\nきっと演奏中に落ちちゃったんだね、えへへ‥‥。",
-  "en": "",
+  "en": "...At the foot of the piano. It must've come off while I was playing, ehehe...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-81",
   "jp": "なんか手間取らせちゃって悪かったね。\\n手伝ってくれてありがとう。",
-  "en": "",
+  "en": "Sorry for putting you to all that trouble. Thanks for helping me.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-83",
   "jp": "いやいや、今回のＭＶＰは{eg}だって。\\nお礼は{eg}に言ってよ。",
-  "en": "",
+  "en": "No, no, {eg}'s the MVP this time. Go thank {eg}.",
   "box": "message"
  },
  {
   "id": "ev0384-84",
   "jp": "それはもちろん当然あとで、ね♪\\n甘いものでもおごっちゃおうかな。",
-  "en": "",
+  "en": "Well, of course I will, later♪ Maybe I'll treat her to something sweet.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-85",
   "jp": "そういうことなら、僕にもおごらせてよ。\\n僕も感謝してるんだし。",
-  "en": "",
+  "en": "In that case, let me pitch in, too. I'm just as grateful.",
   "box": "message"
  },
  {
   "id": "ev0384-86",
   "jp": "あっ、そろそろ授業に行かないと‥‥。\\n急ご？",
-  "en": "",
+  "en": "Oh, we'd better get to class soon... Hurry?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-89",
   "jp": "（なにはともあれ、落とし物が見つかってよかった。\\n　‥‥できれば僕が見つけてあげたかったけど。）",
-  "en": "",
+  "en": "(Anyway, I'm glad we found what she lost. ...Though I would've liked to be the one to find it for her.)",
   "box": "message"
  },
  {
   "id": "ev0384-90",
   "jp": "（おあっ、しまった‥‥！　\\n　焼きそばパン、まだ食べてねーじゃん！！）",
-  "en": "",
+  "en": "(Gah, oh no...! I still haven't eaten my yakisoba bread!!)",
   "box": "message"
  },
  {
   "id": "ev0384-91",
   "jp": "（しょーがない、走りながら食べるか‥‥。）",
-  "en": "",
+  "en": "(Oh well, I'll just have to eat it on the run...)",
   "box": "message"
  },
  {
   "id": "ev0384-92",
   "jp": "（ちなみにこの日の放課後、僕と涼花のワリカンで\\n　{eg}に特大スイーツをおごった。）",
-  "en": "",
+  "en": "(By the way, after school that day, Suzuka and I split the bill and treated {eg} to a jumbo dessert.)",
   "box": "message"
  },
  {
   "id": "ev0384-96",
   "jp": "（よし、プールへ行こう。）",
-  "en": "",
+  "en": "(All right, I'll go to the pool.)",
   "box": "message"
  },
  {
   "id": "ev0384-97",
   "jp": "はあ‥‥。\\n（どこにも見当たらない‥‥。）",
-  "en": "",
+  "en": "Haah... (I don't see it anywhere...)",
   "box": "message"
  },
  {
   "id": "ev0384-98",
   "jp": "（まだ女子更衣室は探してないけど‥‥\\n　それは仕方ないよなあ‥‥。）",
-  "en": "",
+  "en": "(I haven't searched the girls' changing room yet, but... I can't do anything about that one...)",
   "box": "message"
  },
  {
   "id": "ev0384-100",
   "jp": "おお、やはりここにおったか。",
-  "en": "",
+  "en": "Ah, so you are here, just as I thought.",
   "box": "message",
   "speaker": "アリアの声"
  },
  {
   "id": "ev0384-102",
   "jp": "あれ？　どうしたのアリア。",
-  "en": "",
+  "en": "Huh? What's up, Aria?",
   "box": "message"
  },
  {
   "id": "ev0384-104",
   "jp": "つい先ほど天啓があってな、{given}が\\n困っていると知ってやってきたのだ。",
-  "en": "",
+  "en": "I received a revelation from heaven just now. It told me that you were in trouble, {given}, and so I have come.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0384-106",
   "jp": "そうだったんだ。わざわざありがとう。",
-  "en": "",
+  "en": "Oh, is that right? Thanks for coming all this way.",
   "box": "message"
  },
  {
   "id": "ev0384-107",
   "jp": "して、用件はなんなのだ？\\nわたしが解決できる事柄ならば力になるぞ。",
-  "en": "",
+  "en": "So, what is the matter? If it is something I can resolve, I shall lend you my aid.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0384-109",
   "jp": "実は、落としものを探してるんだけど‥‥。",
-  "en": "",
+  "en": "Actually, I'm looking for something that got lost...",
   "box": "message"
  },
  {
   "id": "ev0384-110",
   "jp": "なるほど、失せ物か。\\nならば容易いぞ。すこし待っておるのだ。",
-  "en": "",
+  "en": "I see, a lost article. That is a simple matter. Wait but a moment.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0384-112",
   "jp": "どれどれ‥‥青い鈴が、ピアノの下に落ちておるな。\\nこれは恐らく音楽堂であろう。",
-  "en": "",
+  "en": "Let me see... A blue bell lies beneath a piano. This would most likely be the Concert Hall.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0384-113",
   "jp": "音楽堂？　そこにあるんだね！",
-  "en": "",
+  "en": "The Concert Hall? That's where it is, right!?",
   "box": "message"
  },
  {
   "id": "ev0384-114",
   "jp": "うむ。間違いなかろう。",
-  "en": "",
+  "en": "Mm. There can be no mistake.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0384-116",
   "jp": "恩に着るよアリア！\\nこのお礼は必ずするから！",
-  "en": "",
+  "en": "I owe you one, Aria! I'll pay you back for this, I promise!",
   "box": "message"
  },
  {
   "id": "ev0384-117",
   "jp": "あの失せ物‥‥{given}のものではあるまい。\\n‥‥手助けは早計であったやも知れぬな‥‥。",
-  "en": "",
+  "en": "That lost article... I doubt that it belongs to {given}. ...Perhaps I was too hasty in lending a hand...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0384-119",
   "jp": "はあはあ‥‥。\\n音楽堂まで急がなくちゃ‥‥！",
-  "en": "",
+  "en": "Hah, hah... I've got to hurry to the Concert Hall...!",
   "box": "message"
  },
  {
   "id": "ev0384-121",
   "jp": "{given}くん、あったよーっ！",
-  "en": "",
+  "en": "{given}-kun, I found iiit!",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0384-122",
   "jp": "えっ！？　涼花？",
-  "en": "",
+  "en": "What!? Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0384-123",
   "jp": "はあはあ‥‥。",
-  "en": "",
+  "en": "Hah, hah...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-125",
   "jp": "あったって‥‥見つかったの！？\\n（涼花の来た方向‥‥もしかして。）",
-  "en": "",
+  "en": "You found... You found it!? (The direction Suzuka came from... Could it be...?)",
   "box": "message"
  },
  {
   "id": "ev0384-126",
   "jp": "うん！　手間掛けさせちゃってごめんね。",
-  "en": "",
+  "en": "Yeah! Sorry for putting you to so much trouble.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-128",
   "jp": "まあ、とにかくよかったじゃん！！\\n‥‥で、どこにあったの？",
-  "en": "",
+  "en": "Well, anyway, that's great!! ...So, where was it?",
   "box": "message"
  },
  {
   "id": "ev0384-129",
   "jp": "‥‥音楽堂のピアノの足元だよ。\\nきっと演奏中に落ちちゃったんだね、えへへ‥‥。",
-  "en": "",
+  "en": "...At the foot of the piano in the Concert Hall. It must've come off while I was playing, ehehe...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-130",
   "jp": "音楽堂かあ‥‥。\\n（アリアの占い、ドンピシャだよ。すげー！）",
-  "en": "",
+  "en": "The Concert Hall, huh... (Aria's fortune was right on the money. Wow!)",
   "box": "message"
  },
  {
   "id": "ev0384-131",
   "jp": "（でも、僕が駆けつけるのが遅かったから\\n　その占いの結果を活かせなかったけど‥‥。）",
-  "en": "",
+  "en": "(But I was too slow getting there, so I couldn't put that fortune to use...)",
   "box": "message"
  },
  {
   "id": "ev0384-132",
   "jp": "なんか手間取らせちゃって悪かったね。 \\n手伝ってくれてありがとう。",
-  "en": "",
+  "en": "Sorry for putting you to all that trouble. Thanks for helping me.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-133",
   "jp": "いやいや‥‥。\\n（僕なにもできてないし‥‥。）",
-  "en": "",
+  "en": "No, no... (I didn't actually do anything...)",
   "box": "message"
  },
  {
   "id": "ev0384-134",
   "jp": "（でも、結果はともかくアリアには世話になったし、\\n　あとでちゃんとお礼しないとな。）",
-  "en": "",
+  "en": "(Still, no matter how it turned out, Aria really helped me. I'll have to thank her properly later.)",
   "box": "message"
  },
  {
   "id": "ev0384-135",
   "jp": "あっ、そろそろ授業に行かないと‥‥。 \\n急ご？",
-  "en": "",
+  "en": "Oh, we'd better get to class soon... Hurry?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-136",
   "jp": "（なにはともあれ、落とし物が見つかってよかった。 \\n　‥‥できれば僕が見つけてあげたかったけど。）",
-  "en": "",
+  "en": "(Anyway, I'm glad we found what she lost. ...Though I would've liked to be the one to find it for her.)",
   "box": "message"
  },
  {
   "id": "ev0384-137",
   "jp": "（おあっ、しまった‥‥！　 \\n　焼きそばパン、まだ食べてねーじゃん！！）",
-  "en": "",
+  "en": "(Gah, oh no...! I still haven't eaten my yakisoba bread!!)",
   "box": "message"
  },
  {
   "id": "ev0384-138",
   "jp": "（ちなみにこの日の放課後、占いのお礼として \\n　アリアにコアなオカルト雑誌を買ってあげた。）",
-  "en": "",
+  "en": "(By the way, after school that day, I bought Aria a hardcore occult magazine to thank her for the fortune.)",
   "box": "message"
  },
  {
   "id": "ev0384-139",
   "jp": "￥１２００を出費した。",
-  "en": "",
+  "en": "You spent 1200 yen.",
   "box": "message"
  },
  {
   "id": "ev0384-140",
   "jp": "（よし、音楽堂へ行こう。）",
-  "en": "",
+  "en": "(All right, I'll go to the Concert Hall.)",
   "box": "message"
  },
  {
   "id": "ev0384-141",
   "jp": "あれ‥‥？\\n（なんかピアノの足元にあるぞ。）",
-  "en": "",
+  "en": "Huh...? (There's something at the foot of the piano.)",
   "box": "message"
  },
  {
   "id": "ev0384-142",
   "jp": "（これだな、涼花の落とし物ってのは！）",
-  "en": "",
+  "en": "(This has to be it, the thing Suzuka lost!)",
   "box": "message"
  },
  {
   "id": "ev0384-143",
   "jp": "はい、涼花。",
-  "en": "",
+  "en": "Here you go, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0384-144",
   "jp": "ありがとう！\\n{given}くんのおかげで元通りだよ！",
-  "en": "",
+  "en": "Thank you! They're back the way they were, all thanks to you, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-146",
   "jp": "元通り？",
-  "en": "",
+  "en": "Back the way they were?",
   "box": "message"
  },
  {
   "id": "ev0384-147",
   "jp": "ほら、見て！\\nふたつ並んで、また仲良しさんだよ♪",
-  "en": "",
+  "en": "Here, look! Side by side, the best of friends again♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-149",
   "jp": "ああ、青い鈴は赤い鈴とセットだったのか。",
-  "en": "",
+  "en": "Oh, so the blue bell was a set with a red one.",
   "box": "message"
  },
  {
   "id": "ev0384-150",
   "jp": "ふふっ、ひとりぼっちじゃ寂しいでしょ？",
-  "en": "",
+  "en": "Hehe, it'd be lonely all by itself, right?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-153",
   "jp": "ほんとに‥‥ありがとうね。",
-  "en": "",
+  "en": "Really... thank you.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-154",
   "jp": "これは‥‥大事な‥‥\\n本当に、大事なものだったから‥‥‥‥。",
-  "en": "",
+  "en": "This is... precious... It's really, truly precious to me, so......",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0384-156",
   "jp": "（大事な理由はわからないけど‥‥\\n　無事に涼花の元に戻せてよかったな。）",
-  "en": "",
+  "en": "(I don't know why it's so precious to her, but... I'm glad I could get it safely back to Suzuka.)",
   "box": "message"
  },
  {
   "id": "ev0384-157",
   "jp": "（こうして、無事、涼花の落とし物は見つかった。）",
-  "en": "",
+  "en": "(And so the thing Suzuka lost was found, safe and sound.)",
   "box": "message"
  },
  {
   "id": "ev0384-158",
   "jp": "（慌て気味にパンを食べなきゃならなくなったけど、\\n　涼花の喜ぶ顔が見られたし、まあ、いっか。）",
-  "en": "",
+  "en": "(I ended up having to wolf down my bread, but I got to see Suzuka's happy face, so hey, it's all good.)",
   "box": "message"
  },
  {
   "id": "ev0384-159",
   "jp": "（この日の放課後、お礼がしたいという涼花に\\n　特大スイーツをおごってもらった。）",
-  "en": "",
+  "en": "(After school that day, Suzuka said she wanted to thank me, and treated me to a jumbo dessert.)",
   "box": "message"
  },
  {
   "id": "ev0384-160",
   "jp": "（とっても甘かったのは、スイーツの味の\\n　せいだけじゃなかったはずだ。）",
-  "en": "",
+  "en": "(It was really sweet, and I'm sure that wasn't only because of how the dessert tasted.)",
   "box": "message"
  },
  {
   "id": "ev0384-258",
   "jp": "食堂を探す",
-  "en": "",
+  "en": "Search the cafeteria",
   "box": "choice"
  },
  {
   "id": "ev0384-259",
   "jp": "プールを探す",
-  "en": "",
+  "en": "Search the pool",
   "box": "choice"
  },
  {
   "id": "ev0384-260",
   "jp": "音楽堂を探す",
-  "en": "",
+  "en": "Search the Concert Hall",
   "box": "choice"
  }
 ]

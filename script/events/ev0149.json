@@ -2,33 +2,33 @@
  {
   "id": "ev0149-18",
   "jp": "ぐふぁっ‥‥！！",
-  "en": "",
+  "en": "Gwuh...!!",
   "box": "message"
  },
  {
   "id": "ev0149-22",
   "jp": "{given}くん‥‥しっかりして！",
-  "en": "",
+  "en": "{given}-kun... Hang in there!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0149-24",
   "jp": "はあ‥‥はあ‥‥ごめん、涼花‥‥。\\n君たちを‥‥助けて、あげられなく‥‥て‥‥。",
-  "en": "",
+  "en": "Hah... hah... I'm sorry, Suzuka... I couldn't... save... the two of you...",
   "box": "message"
  },
  {
   "id": "ev0149-25",
   "jp": "そんな‥‥。\\nいやだよ、目を開けてよ‥‥ううっ‥‥。",
-  "en": "",
+  "en": "No... Please, no. Open your eyes... *Sob*...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0149-27",
   "jp": "‥‥‥‥。\\n（だめだ‥‥もう、意識が‥‥‥‥。）",
-  "en": "",
+  "en": "...... (It's no good... I'm... blacking out......)",
   "box": "message"
  }
 ]

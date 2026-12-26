@@ -2,92 +2,92 @@
  {
   "id": "ev0464-24",
   "jp": "ああ、{family}君か‥‥。\\n‥‥もう学園生活には慣れたか？",
-  "en": "",
+  "en": "Ah, {family}-kun... ...Have you grown used to life at the academy?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0464-26",
   "jp": "うん、まあね。\\n‥‥たまに、詰襟を止めようとして指が空振るけど。",
-  "en": "",
+  "en": "Yeah, more or less. ...Once in a while I still go to fasten my old stand-up collar and my fingers grab thin air.",
   "box": "message"
  },
  {
   "id": "ev0464-27",
   "jp": "刷り込まれた習慣はなかなか抜けないからな。\\n特に無意識にやっていることは。",
-  "en": "",
+  "en": "An ingrained habit is not easily shed. Least of all the things we do without thinking.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0464-29",
   "jp": "制服といえば、女子の制服ってかわいいよね。",
-  "en": "",
+  "en": "Speaking of uniforms, the girls' uniform here is cute, isn't it?",
   "box": "message"
  },
  {
   "id": "ev0464-30",
   "jp": "あ、ああ、まあな‥‥。",
-  "en": "",
+  "en": "Y-Yes, I suppose so...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0464-31",
   "jp": "あれ？　柴さんは気に入ってないの？",
-  "en": "",
+  "en": "Huh? Don't you like it, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0464-32",
   "jp": "そ、そんなことはない‥‥。\\nないんだが‥‥スカートの丈が少し‥‥。",
-  "en": "",
+  "en": "Th-That is not so... It is not, but... the length of the skirt is a little...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0464-33",
   "jp": "丈？",
-  "en": "",
+  "en": "The length?",
   "box": "message"
  },
  {
   "id": "ev0464-34",
   "jp": "‥‥って、はっ！　今、どこを見た！？",
-  "en": "",
+  "en": "...Wait, hah! Where did you look just now!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0464-35",
   "jp": "いや、どこをってスカート‥‥",
-  "en": "",
+  "en": "Where? Well, at your skirt...",
   "box": "message"
  },
  {
   "id": "ev0464-36",
   "jp": "そうか、スカートから出ている足を見て、\\n如何わしい欲情を掻き立てたのか‥‥。許せん‥‥！",
-  "en": "",
+  "en": "I see. So you took that as an excuse to stare at my legs... Unforgivable...!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0464-37",
   "jp": "ご、誤解だよ、柴さん‥‥。勘繰りすぎだって‥‥。",
-  "en": "",
+  "en": "Y-You've got it wrong, Shiba-san... You're reading way too much into it...",
   "box": "message"
  },
  {
   "id": "ev0464-38",
   "jp": "言い訳無用！",
-  "en": "",
+  "en": "I will hear no excuses!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0464-39",
   "jp": "ひいーーーっ！！",
-  "en": "",
+  "en": "Eeeeeek!!",
   "box": "message"
  }
 ]

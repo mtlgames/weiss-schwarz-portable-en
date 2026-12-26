@@ -2,45 +2,45 @@
  {
   "id": "ev0516-20",
   "jp": "ごほっ！　ごほっ！\\n（うーん。少し風邪気味かな‥‥。）",
-  "en": "",
+  "en": "*Cough*! *Cough*! (Hmm. Am I coming down with a cold...?)",
   "box": "message"
  },
  {
   "id": "ev0516-26",
   "jp": "あっ、呉尾先輩、お疲れ様です。\\nごほっ！　ごほっ！",
-  "en": "",
+  "en": "Oh, hello, Kureo-senpai. *Cough*! *Cough*!",
   "box": "message"
  },
  {
   "id": "ev0516-27",
   "jp": "あらっ？　{family}君は風邪ですか？",
-  "en": "",
+  "en": "Oh? Do you have a cold, {family}-kun?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0516-28",
   "jp": "はい。季節の変わり目だからか、\\n風邪を引いちゃったみたいなんです。",
-  "en": "",
+  "en": "Yeah. I guess it's the change of seasons. I think I caught one.",
   "box": "message"
  },
  {
   "id": "ev0516-29",
   "jp": "熱は大丈夫ですか？\\nちょっと待ってくださいね。",
-  "en": "",
+  "en": "Do you have a fever? Hold still for a moment, please.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0516-30",
   "jp": "（あっ、先輩の手が‥‥。\\n　て、照れる‥‥。）",
-  "en": "",
+  "en": "(Ah, senpai's hand is... Th-This is embarrassing...)",
   "box": "message"
  },
  {
   "id": "ev0516-31",
   "jp": "顔が赤いですよ。\\n少し熱があるみたいです‥‥。",
-  "en": "",
+  "en": "Your face is red. You seem to have a slight fever...",
   "box": "message",
   "speaker": "菜々"
  },
@@ -54,33 +54,33 @@
  {
   "id": "ev0516-33",
   "jp": "{family}君？\\nだ、大丈夫ですか？",
-  "en": "",
+  "en": "{family}-kun? A-Are you all right?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0516-34",
   "jp": "あっ、はい。大丈夫です。\\n先輩、すみません。",
-  "en": "",
+  "en": "Oh, yeah. I'm fine. Sorry about this, senpai.",
   "box": "message"
  },
  {
   "id": "ev0516-35",
   "jp": "ご自愛くださいね。",
-  "en": "",
+  "en": "Please take good care of yourself.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0516-36",
   "jp": "‥‥呉尾先輩、優しいなあ。",
-  "en": "",
+  "en": "...Kureo-senpai's so nice.",
   "box": "message"
  },
  {
   "id": "ev0516-37",
   "jp": "（‥‥呉尾先輩に触れられて火照ったせいか、\\n　その後、三日間、高熱にうなされてしまった。）",
-  "en": "",
+  "en": "(...Maybe I got all heated up from Kureo-senpai touching me, because I was in bed with a high fever for the next three days.)",
   "box": "message"
  }
 ]

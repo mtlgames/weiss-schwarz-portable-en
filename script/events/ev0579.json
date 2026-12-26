@@ -2,54 +2,54 @@
  {
   "id": "ev0579-20",
   "jp": "あっ、お疲れさまです。\\n襟沢先輩。",
-  "en": "",
+  "en": "Ah, hello, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0579-26",
   "jp": "あっ、丁度いいや。\\nお前さ、ちょっと頼まれてくんない？",
-  "en": "",
+  "en": "Oh, perfect timing. Hey, could ya do me a li'l favor?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0579-28",
   "jp": "これ、音楽堂の鍵なんだけどさ、\\n守衛室に返しておいてくれねーかな？",
-  "en": "",
+  "en": "This here's the key to the Concert Hall. Could ya take it back to the guard room for me?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0579-30",
   "jp": "あたし、これからちょっと用事があるんだわ。\\n頼むよ。",
-  "en": "",
+  "en": "I got somethin' to take care of now. I'm countin' on ya.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0579-32",
   "jp": "‥‥‥‥あのー、先輩？",
-  "en": "",
+  "en": "....Um, senpai?",
   "box": "message"
  },
  {
   "id": "ev0579-33",
   "jp": "いいよな？",
-  "en": "",
+  "en": "That's okay, right?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0579-35",
   "jp": "うし、サンキューな。",
-  "en": "",
+  "en": "All right, thanks.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0579-36",
   "jp": "（‥‥これは善意だ！\\n　僕は断じて舎弟じゃないからな！）",
-  "en": "",
+  "en": "(...I'm doing this out of the goodness of my heart! I am absolutely not her lackey!)",
   "box": "message"
  }
 ]

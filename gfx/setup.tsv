@@ -1,0 +1,335 @@
+# setup: fight setup, ad hoc menu, deck choice, series names, calendar, tournament screens
+# tournament plates
+129_11A8A4	12,30,46,14	0	setup_plate	Champion	rows
+129_11A8A4	12,50,46,14	0	setup_plate	Runner-Up	rows
+129_11A8A4	108,6,12,65	90	setup_plate	Title Only	rows
+129_3E34	4,90,38,16	0	setup_plate	Champion	alpha
+129_3E34	1,107,44,16	0	setup_plate	Runner-Up	alpha
+129_3E34	45,106,68,17	0	setup_white	Event Format	alpha
+129_12B00	76,1,40,19	0	setup_medal	Final	alpha
+129_12B00	76,22,50,16	0	setup_white	Opponent	alpha
+# the medal's face is painted over row by row
+129_12B00	25,83,15,2	0	setup_medal		#705026
+129_12B00	20,85,25,2	0	setup_medal		#6e4f25
+129_12B00	16,87,33,2	0	setup_medal		#6d4e25
+129_12B00	14,89,37,2	0	setup_medal		#6b4c24
+129_12B00	12,91,41,2	0	setup_medal		#6a4b23
+129_12B00	10,93,45,2	0	setup_medal		#684a23
+129_12B00	9,95,47,2	0	setup_medal		#674922
+129_12B00	8,97,49,2	0	setup_medal		#654821
+129_12B00	7,99,51,2	0	setup_medal		#644721
+129_12B00	6,101,53,2	0	setup_medal		#624520
+129_12B00	6,103,53,2	0	setup_medal		#60441f
+129_12B00	5,105,55,2	0	setup_medal		#5f431f
+129_12B00	5,107,55,2	0	setup_medal		#5d421e
+129_12B00	5,109,55,2	0	setup_medal		#5c411d
+129_12B00	5,111,55,2	0	setup_medal		#5a3f1d
+129_12B00	5,113,55,2	0	setup_medal		#593e1c
+129_12B00	6,115,53,2	0	setup_medal		#573d1b
+129_12B00	6,117,53,2	0	setup_medal		#563c1b
+129_12B00	7,119,51,2	0	setup_medal		#543b1a
+129_12B00	8,121,49,2	0	setup_medal		#523919
+129_12B00	9,123,47,2	0	setup_medal		#513819
+129_12B00	10,125,45,2	0	setup_medal		#4f3718
+129_12B00	12,127,41,2	0	setup_medal		#4e3617
+129_12B00	14,129,37,2	0	setup_medal		#4c3517
+129_12B00	16,131,33,2	0	setup_medal		#4b3416
+129_12B00	20,133,25,2	0	setup_medal		#493215
+129_12B00	25,135,15,2	0	setup_medal		#483115
+129_12B00	7,96,52,28	0	setup_medal	Grand	none
+129_12B00	1,144,110,18	0	setup_white	Choose Opponent	alpha
+# tournament titles (the faded after-images beside them are cleared)
+129_1570A0	0,0,96,198	0	setup_title		#00000000
+129_1570A0	96,0,32,167	0	setup_title		#00000000
+129_1570A0	95,5,30,144	90	setup_vorange	Academy Practice Meet	none
+129_1570A0	56,4,34,192	90	setup_vorange	Tournament!!	none
+129_FEC24	42,40,86,216	0	setup_title		#00000000
+129_FEC24	79,65,38,169	90	setup_vblue	Academy Practice Meet	none
+# calendar legend
+1803_22934	68,125,21,64	90	setup_open		alpha
+1803_22934	78,126,11,40	90	setup_open	Open	none
+1803_22934	67,126,11,62	90	setup_open	Neo-Standard	none
+1803_22934	54,172,12,36	90	setup_cupa	Practice	#00000000
+1803_22934	54,208,12,44	90	setup_cupb	Cup	#00000000
+1803_22934	41,177,13,72	90	setup_cupc	Tournament	alpha
+# months
+1803_2BBC0	10,2,42,30	0	story_month	Apr	alpha
+1803_2BBC0	10,34,42,30	0	story_month	May	alpha
+1803_2BBC0	10,66,42,30	0	story_month	Jun	alpha
+1803_2BBC0	10,98,42,30	0	story_month	Jul	alpha
+1803_2BBC0	10,130,42,30	0	story_month	Aug	alpha
+1803_2BBC0	10,162,42,30	0	story_month	Sep	alpha
+1803_2BBC0	10,194,42,30	0	story_month	Oct	alpha
+1803_2BBC0	10,226,42,30	0	story_month	Nov	alpha
+1803_2BBC0	72,2,46,30	0	story_month	Dec	alpha
+1803_2BBC0	72,34,46,30	0	story_month	Jan	alpha
+1803_2BBC0	72,66,46,30	0	story_month	Feb	alpha
+1803_2BBC0	72,98,46,30	0	story_month	Mar	alpha
+# schedule calendar
+1803_36C28	44,2,40,12	0	setup_half	Early	rows
+1803_36C28	161,2,40,12	0	setup_half	Late	rows
+1803_36C28	4,148,21,2	0	setup_week		#66481a
+1803_36C28	4,150,21,2	0	setup_week		#634519
+1803_36C28	4,152,21,2	0	setup_week		#604217
+1803_36C28	4,154,21,2	0	setup_week		#5d3f16
+1803_36C28	4,156,21,2	0	setup_week		#5a3c14
+1803_36C28	4,158,21,2	0	setup_week		#573913
+1803_36C28	4,160,21,2	0	setup_week		#533611
+1803_36C28	4,162,21,2	0	setup_week		#503310
+1803_36C28	4,164,21,2	0	setup_week		#4c300e
+1803_36C28	4,166,21,2	0	setup_week		#492d0d
+1803_36C28	4,168,21,2	0	setup_week		#452a0c
+1803_36C28	4,170,21,2	0	setup_week		#42280b
+1803_36C28	4,172,21,2	0	setup_week		#3f260a
+1803_36C28	4,174,21,2	0	setup_week		#3c2409
+1803_36C28	31,148,21,2	0	setup_week		#66481a
+1803_36C28	31,150,21,2	0	setup_week		#634519
+1803_36C28	31,152,21,2	0	setup_week		#604217
+1803_36C28	31,154,21,2	0	setup_week		#5d3f16
+1803_36C28	31,156,21,2	0	setup_week		#5a3c14
+1803_36C28	31,158,21,2	0	setup_week		#573913
+1803_36C28	31,160,21,2	0	setup_week		#533611
+1803_36C28	31,162,21,2	0	setup_week		#503310
+1803_36C28	31,164,21,2	0	setup_week		#4c300e
+1803_36C28	31,166,21,2	0	setup_week		#492d0d
+1803_36C28	31,168,21,2	0	setup_week		#452a0c
+1803_36C28	31,170,21,2	0	setup_week		#42280b
+1803_36C28	31,172,21,2	0	setup_week		#3f260a
+1803_36C28	31,174,21,2	0	setup_week		#3c2409
+1803_36C28	58,148,21,2	0	setup_week		#66481a
+1803_36C28	58,150,21,2	0	setup_week		#634519
+1803_36C28	58,152,21,2	0	setup_week		#604217
+1803_36C28	58,154,21,2	0	setup_week		#5d3f16
+1803_36C28	58,156,21,2	0	setup_week		#5a3c14
+1803_36C28	58,158,21,2	0	setup_week		#573913
+1803_36C28	58,160,21,2	0	setup_week		#533611
+1803_36C28	58,162,21,2	0	setup_week		#503310
+1803_36C28	58,164,21,2	0	setup_week		#4c300e
+1803_36C28	58,166,21,2	0	setup_week		#492d0d
+1803_36C28	58,168,21,2	0	setup_week		#452a0c
+1803_36C28	58,170,21,2	0	setup_week		#42280b
+1803_36C28	58,172,21,2	0	setup_week		#3f260a
+1803_36C28	58,174,21,2	0	setup_week		#3c2409
+1803_36C28	85,148,21,2	0	setup_week		#66481a
+1803_36C28	85,150,21,2	0	setup_week		#634519
+1803_36C28	85,152,21,2	0	setup_week		#604217
+1803_36C28	85,154,21,2	0	setup_week		#5d3f16
+1803_36C28	85,156,21,2	0	setup_week		#5a3c14
+1803_36C28	85,158,21,2	0	setup_week		#573913
+1803_36C28	85,160,21,2	0	setup_week		#533611
+1803_36C28	85,162,21,2	0	setup_week		#503310
+1803_36C28	85,164,21,2	0	setup_week		#4c300e
+1803_36C28	85,166,21,2	0	setup_week		#492d0d
+1803_36C28	85,168,21,2	0	setup_week		#452a0c
+1803_36C28	85,170,21,2	0	setup_week		#42280b
+1803_36C28	85,172,21,2	0	setup_week		#3f260a
+1803_36C28	85,174,21,2	0	setup_week		#3c2409
+1803_36C28	3,148,1,28	0	setup_week		#452c10
+1803_36C28	30,148,1,28	0	setup_week		#452c10
+1803_36C28	57,148,1,28	0	setup_week		#452c10
+1803_36C28	84,148,1,28	0	setup_week		#452c10
+1803_36C28	4,148,21,28	0	setup_week	W1	none
+1803_36C28	31,148,21,28	0	setup_week	W2	none
+1803_36C28	58,148,21,28	0	setup_week	W3	none
+1803_36C28	85,148,21,28	0	setup_week	W4	none
+# calendar event banners (read downwards)
+1803_10B80	5,36,21,56	90	setup_event	Graduation	rows
+1803_12080	16,32,14,64	90	setup_eventprac	Practice Meet	rows
+1803_13580	16,32,14,64	90	setup_eventprac	Practice Meet	rows
+1803_13580	1,27,15,76	90	setup_eventtour	Tournament	rows
+1803_14A80	5,30,14,68	90	setup_eventcup	Cup Tournament	rows
+1803_15F80	5,32,21,64	90	setup_event	School Trip	rows
+1803_17480	5,12,21,104	90	setup_event	Summer Break Starts	rows
+1803_18980	5,16,21,96	90	setup_event	Heat Wave Day	rows
+1803_19E80	5,24,21,80	90	setup_event	Sports Festival	rows
+1803_1B380	5,24,21,80	90	setup_event	Culture Festival	rows
+1803_1C880	5,24,21,80	90	setup_event	Christmas	rows
+1803_1DD80	5,34,21,60	90	setup_event	New Year	rows
+1803_1F280	5,11,21,106	90	setup_event	Valentine's Day	rows
+# the text covers the whole plate: repaint it column by column, then letter it
+1803_E180	5,9,1,110	0	setup_event		#a98337
+1803_E180	6,9,1,110	0	setup_event		#593313
+1803_E180	7,9,1,110	0	setup_event		#603912
+1803_E180	8,9,1,110	0	setup_event		#664015
+1803_E180	9,9,1,110	0	setup_event		#6b4413
+1803_E180	10,9,1,110	0	setup_event		#734b17
+1803_E180	11,9,1,110	0	setup_event		#7b521b
+1803_E180	12,9,1,110	0	setup_event		#835920
+1803_E180	13,9,1,110	0	setup_event		#8b6025
+1803_E180	14,9,1,110	0	setup_event		#93682b
+1803_E180	15,9,1,110	0	setup_event		#9b7032
+1803_E180	16,9,1,110	0	setup_event		#a37839
+1803_E180	17,9,1,110	0	setup_event		#ab8041
+1803_E180	18,9,1,110	0	setup_event		#b28848
+1803_E180	19,9,1,110	0	setup_event		#b98f50
+1803_E180	20,9,1,110	0	setup_event		#c09657
+1803_E180	21,9,1,110	0	setup_event		#c69c5e
+1803_E180	22,9,1,110	0	setup_event		#cca265
+1803_E180	23,9,1,110	0	setup_event		#d1a86b
+1803_E180	24,9,1,110	0	setup_event		#d8b47c
+1803_E180	25,9,1,110	0	setup_event		#d6c1a6
+1803_E180	5,9,21,110	90	setup_event	Golden Week	none
+1803_F680	5,24,21,80	90	setup_event	White Day	rows
+# ad hoc menu
+4234_13B500	16,78,31,138	0	setup_white		#00000000
+4234_13B500	0,112,16,111	0	setup_white		#00000000
+4234_13B500	19,82,21,128	90	setup_white	Waiting...	none
+4234_13B500	1,116,15,51	90	setup_white	Fight	none
+4234_13B500	1,169,15,52	90	setup_white	Trade	none
+4234_87D80	43,66,16,106	90	setup_nodeck	No Deck	#000000
+4234_87D80	23,70,16,119	90	setup_nodeck	No Deck	#000000
+4234_87D80	4,73,16,109	90	setup_nodeck	No Deck	#000000
+4234_87D80	80,0,15,230	90	setup_white	Choose a title to restrict to.	alpha
+4234_5F370	69,0,282,64	0	setup_titlel		#00000000
+4234_5F370	71,3,168,27	0	setup_titlel	Ad Hoc Menu	none
+4234_5F370	242,3,108,27	0	setup_titlel	Find Players	none
+4234_5F370	71,35,168,27	0	setup_titlel	Rule Settings	none
+4234_5F370	242,35,108,27	0	setup_titlel	Await Players	none
+4234_443E4	44,3,18,81	90	setup_menul	Find Players	alpha
+4234_443E4	44,102,18,74	90	setup_menul	Edit Deck	alpha
+4234_443E4	22,3,20,177	90	setup_menul	Seek a Fight Partner	#00000000
+4234_443E4	2,3,19,176	90	setup_menul	Seek a Trade Partner	#00000000
+# deck choice, partner
+637_44E80	41,14,14,68	90	setup_tabgold	Partner	rows
+637_44E80	41,260,14,68	90	setup_tabgold	Partner	rows
+637_44E80	105,72,15,80	90	setup_tabgold	Partner	rows
+637_7580	14,222,12,42	90	setup_tabblue	Deck	rows
+637_7580	50,12,12,44	90	setup_tabblue	Deck	rows
+637_7580	109,42,14,46	90	setup_tabblue	Deck	rows
+637_2AE30	20,38,28,110	90	setup_final	Final Check	rows
+637_33D60	1,208,14,47	90	setup_white	Rules	alpha
+637_1580	4,3,32,10	0	setup_button	Intermediate	rows
+637_1E80	4,3,32,10	0	setup_button	Advanced	rows
+637_C80	4,3,32,10	0	setup_button	Beginner	rows
+129_EF0	2,1,50,17	0	setup_white	Matches	alpha
+# screen headings
+129_CF7F4	45,74,16,100	90	setup_heading	Match Format	rows
+129_CF7F4	19,74,16,100	270m	setup_heading	Choose Opponent	rows
+129_1317F4	12,70,17,112	90	setup_heading	Choose Format	rows
+7654_10F3E4	30,86,34,170	0	setup_title		#00000000
+7654_10F3E4	36,90,27,162	90	setup_vorange	Opponent's Deck	none
+7654_FEA9C	22,0,42,192	0	setup_title		#00000000
+7654_FEA9C	28,2,35,184	90	setup_title	Free Fight	none
+# format names
+4234_10F9A4	48,1,16,86	90	setup_onlyc	Standard	alpha
+4234_10F9A4	48,90,16,120	90	setup_onlyc	Neo-Standard	alpha
+4234_10F9A4	31,0,16,165	90	setup_onlyc	Schwarz Side Only	alpha
+4234_10F9A4	13,0,17,166	90	setup_onlyc	Weiss Side Only	alpha
+4234_10F9A4	0,65,12,67	90	setup_pill	Title Only	alpha
+7654_106184	46,4,16,84	90	setup_onlyc	Standard	alpha
+7654_106184	46,95,16,113	90	setup_onlyc	Neo-Standard	alpha
+7654_106184	29,6,16,148	90	setup_onlyc	Schwarz Side Only	alpha
+7654_106184	12,9,14,115	90	setup_onlyc	Weiss Side Only	alpha
+7654_106184	0,2,11,62	90	setup_pill	Title Only	alpha
+637_3480	3,5,10,62	90	setup_pill	Standard	rows
+637_4180	6,4,9,53	90	setup_pill	Neo-Standard	rows
+637_4E80	3,5,10,88	90	setup_pill	Schwarz Side	rows
+637_5B80	3,5,10,71	90	setup_pill	Weiss Side	rows
+637_6880	6,4,9,50	90	setup_pill	Title Only	rows
+1803_46C0	2,2,12,70	90	setup_only	Neo-Standard	alpha
+1803_5C0	1,0,14,48	90	setup_only	Open	alpha
+4234_27DAC0	6,0,22,200	90	setup_list	Standard	alpha
+4234_2893C0	6,2,22,200	90	setup_list	Neo-Standard	alpha
+4234_28B8C0	6,2,22,200	90	setup_list	Schwarz Side Only	alpha
+4234_28DDC0	6,2,22,200	90	setup_list	Weiss Side Only	alpha
+# title-restriction labels (read downwards)
+1803_12C0	1,0,14,128	90	setup_only	Fate Only	alpha
+1803_1FC0	1,0,14,128	90	setup_only	Milky Holmes Only	alpha
+1803_2CC0	1,0,14,128	90	setup_only	Macross Frontier Only	alpha
+1803_39C0	1,0,14,128	90	setup_only	Bandai Namco Only	alpha
+1803_53C0	1,0,14,128	90	setup_only	Weiss Side Only	alpha
+1803_60C0	1,0,14,128	90	setup_only	Schwarz Side Only	alpha
+1803_6DC0	1,0,14,128	90	setup_only	Nanoha Only	alpha
+1803_7AC0	1,0,14,128	90	setup_only	Haruhi Suzumiya Only	alpha
+1803_87C0	1,0,14,128	90	setup_only	Index & Railgun Only	alpha
+1803_94C0	1,0,14,128	90	setup_only	Angel Beats! & Kud Wafter Only	alpha
+1803_A1C0	1,0,14,128	90	setup_only	THE IDOLM@STER Only	alpha
+# series name lists
+4234_A56EC	6,2,22,250	90	setup_list	Magical Girl Lyrical Nanoha	alpha
+4234_A7C30	6,2,22,250	90	setup_list	The Melancholy of Haruhi Suzumiya	alpha
+4234_AA174	0,2,31,250	90	setup_list	A Certain Magical Index /|A Certain Scientific Railgun	alpha
+4234_AC6B8	5,2,22,250	90	setup_list	Angel Beats! / Kud Wafter	alpha
+4234_B3694	5,2,22,250	90	setup_list	Detective Opera Milky Holmes	alpha
+4234_B5BE0	6,2,22,250	90	setup_list	Macross Frontier the Movie	alpha
+4234_B812C	6,2,22,250	90	setup_list	Bandai Namco	alpha
+7654_E1E94	2,6,200,20	0	setup_list	Magical Girl Lyrical Nanoha	alpha
+7654_E1E94	2,38,200,20	0	setup_list	The Melancholy of Haruhi Suzumiya	alpha
+7654_E1E94	2,62,200,17	0	setup_list	A Certain Magical Index	alpha
+7654_E1E94	40,80,214,17	0	setup_list	/ A Certain Scientific Railgun	alpha
+7654_E1E94	2,103,250,20	0	setup_list	Angel Beats! / Kud Wafter	alpha
+7654_E1E94	2,198,250,21	0	setup_list	Detective Opera Milky Holmes	alpha
+7654_E1E94	2,228,254,24	0	setup_list		#00000000
+7654_E1E94	2,230,142,20	0	setup_list	Macross Frontier the Movie	none
+7654_E1E94	152,230,104,20	0	setup_list	Bandai Namco	none
+# tournament banners and results
+129_6D074	0,0,216,60	0	setup_gold		#00000000
+129_6D074	2,1,212,33	0	setup_gold	Strongest Knight Championship	none
+129_6D074	2,35,116,22	0	setup_gold	Headmaster's Cup	none
+129_13801C	77,0,44,68	0	setup_silver		#00000000
+129_13801C	79,0,41,21	0	setup_silver	st Round	none
+129_13801C	79,21,41,21	0	setup_silver	Final	none
+129_13801C	79,43,41,21	0	setup_silver	Final	none
+129_13801C	1,55,55,16	0	setup_white	Opponent	alpha
+129_13801C	139,72,17,108	270m	setup_heading	Opponent Display	rows
+129_13801C	158,51,60,115	0	setup_silverbig		#00000000
+129_13801C	161,52,52,55	0	setup_silverbig	Semi	none
+129_13801C	158,111,56,52	0	setup_silverbig	Grand	none
+4303_C6574	0,0,128,64	0	setup_result	Victory	alpha
+4303_821C	0,0,64,66	0	setup_lose	You	alpha
+4303_821C	0,66,64,66	0	setup_lose	Lose	alpha
+4303_105B60	0,0,256,126	0	setup_result		#00000000
+4303_105B60	200,66,56,60	0	setup_result		copy:200,66
+4303_105B60	2,2,124,62	0	setup_result	Victory	none
+4303_105B60	128,2,126,62	0	setup_result	Champion	none
+4303_105B60	2,64,196,62	0	setup_runner	Runner-Up	none
+4303_108E4	2,2,132,62	0	setup_result	Champion	alpha
+4303_108E4	2,64,196,64	0	setup_runner	Runner-Up	alpha
+# Namco logos: only the katakana goes, the katakana-only logo is written in its colours
+4234_FABBC	116,49,6,37	0	setup_momo		alpha
+4234_FABBC	13,53,6,43	0	setup_momo		alpha
+4234_FABBC	94,101,32,100	0	setup_momo		alpha
+4234_FABBC	94,101,32,100	90	setup_momo	Wonder Momo	none
+# series logos
+4234_BA670	74,34,50,21	0	setup_momo		like:#e60028,#ffffff,#a85058,#d8a0a0
+4234_BA670	45,35,29,19	0	setup_momo		#00000000
+4234_BA670	46,35,30,10	0	shop_logoblue	Magical Girl	none
+4234_BA670	46,44,30,10	0	shop_logogold	Lyrical	none
+4234_BA670	76,35,48,20	0	shop_logored	Nanoha	none
+4234_BA670	111,66,58,13	0	setup_momo		#00000000
+4234_BA670	108,66,64,13	0	shop_logored	Lyrical Nanoha	none
+4234_BA670	334,29,66,8	0	setup_momo		#00000000
+4234_BA670	350,60,49,8	0	setup_momo		#00000000
+4234_BA670	380,85,91,10	0	setup_momo		#2c0a10
+4234_BA670	383,88,85,4	0	setup_momo		#f8a018
+4234_BA670	300,268,180,104	0	setup_momo		#00000000
+4234_BA670	48,151,32,75	0	setup_momo		alpha
+4234_BA670	49,154,30,71	90	shop_haruhi	The|Melancholy of	none
+4234_BA670	172,157,35,71	0	setup_momo		alpha
+4234_BA670	173,158,32,69	90	shop_haruhi	Haruhi|Suzumiya	none
+4234_BA670	327,208,37,9	0	setup_momo		#00000000
+4234_BA670	377,247,22,8	0	setup_momo		#00000000
+4234_BA670	412,247,24,8	0	setup_momo		#00000000
+4234_BA670	34,266,112,59	0	setup_momo		#00000000
+4234_BA670	32,268,118,24	0	shop_index	A Certain Magical	none
+4234_BA670	36,292,108,31	0	shop_indexbig	Index	none
+4234_BA670	86,325,122,59	0	setup_momo		#00000000
+4234_BA670	86,326,120,24	0	shop_index	A Certain Scientific	none
+4234_BA670	88,350,108,32	0	shop_railgunbig	Railgun	none
+4234_BA670	304,283,168,85	0	setup_momo		#00000000
+4234_BA670	308,298,160,24	0	shop_milky	Detective Opera	none
+4234_BA670	308,322,160,36	0	shop_milkybig	Milky Holmes	none
+4234_BA670	146,422,45,7	0	setup_momo		rows
+# Kud Wafter: lettered whole, like 997_311670 in shop.tsv
+4234_BA670	30,446,176,66	0	setup_momo		#00000000
+4234_BA670	36,458,60,44	0	shop_kudpink	Kud	none
+4234_BA670	96,458,104,44	0	shop_kudblue	Wafter	none
+4234_BA670	302,390,146,49	0	setup_momo		#00000000
+4234_BA670	340,440,142,52	0	setup_momo		#00000000
+4234_BA670	351,391,60,47	0	shop_macf	F	none
+4234_BA670	306,391,72,12	0	shop_macmovie	The Movie	none
+4234_BA670	303,402,142,23	0	shop_macross	Macross Frontier	none
+4234_BA670	338,424,108,13	0	shop_macsub	~The False Songstress~	none
+4234_BA670	388,442,60,47	0	shop_macf	F	none
+4234_BA670	343,440,72,12	0	shop_macmovie	The Movie	none
+4234_BA670	340,452,142,23	0	shop_macross	Macross Frontier	none
+4234_BA670	375,475,107,13	0	shop_macsubred	~The Wings of Goodbye~	none

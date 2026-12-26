@@ -2,221 +2,221 @@
  {
   "id": "ev0763-20",
   "jp": "うううう‥‥もうダメだよ‥‥。\\nオシマイだよ‥‥。",
-  "en": "",
+  "en": "Uuuugh... It's all over... I'm finished...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-24",
   "jp": "（{eg}が‥‥落ち込んでる？\\n　‥‥どんよりオーラを全身にまとって。）",
-  "en": "",
+  "en": "(Is {eg}... depressed? ...She's got a gloomy aura all around her.)",
   "box": "message"
  },
  {
   "id": "ev0763-26",
   "jp": "あ、あのさ、{eg}？\\nなにをそんなに落ち込んでるの？",
-  "en": "",
+  "en": "Um, {eg}? What are you so down about?",
   "box": "message"
  },
  {
   "id": "ev0763-27",
   "jp": "あ‥‥{given}さん‥‥。",
-  "en": "",
+  "en": "Oh... {given}-san...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-29",
   "jp": "世界中の悲しみを感じていたところっす。\\n海よりも深い悲しみを‥‥。",
-  "en": "",
+  "en": "I was just feelin' the sorrow of the whole wide world. A sorrow deeper than the ocean...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-30",
   "jp": "よければ‥‥だけど、原因を言ってほしいな。\\nもしかしたら、僕で助けになるかもしれないし。",
-  "en": "",
+  "en": "Only if you want to... but I'd like you to tell me what's wrong. Maybe I can help.",
   "box": "message"
  },
  {
   "id": "ev0763-31",
   "jp": "ありがとう‥‥その優しさが胸に染みるっすよ。\\n{given}さん‥‥。",
-  "en": "",
+  "en": "Thank you... Your kindness goes straight to my heart, {given}-san...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-32",
   "jp": "実は‥‥。\\n昨夜‥‥。",
-  "en": "",
+  "en": "The truth is... Last night...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-33",
   "jp": "昨夜‥‥？",
-  "en": "",
+  "en": "Last night...?",
   "box": "message"
  },
  {
   "id": "ev0763-34",
   "jp": "アニメの録画に失敗してたんデス‥‥。",
-  "en": "",
+  "en": "I failed to record an anime...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-35",
   "jp": "いつもはリアルタイム視聴がデフォなんすけど、\\n昨夜は眠くてつい寝てしまったんデス。",
-  "en": "",
+  "en": "Normally I watch it in real time by default, but I was so sleepy last night that I fell asleep.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-36",
   "jp": "予約録画してるから、大丈夫って‥‥。",
-  "en": "",
+  "en": "I thought it'd be okay, since I had the recordin' scheduled...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-37",
   "jp": "そしたら、そのアニメが昨夜に限って\\n急きょ時間変更兼特番形式に変わってて‥‥",
-  "en": "",
+  "en": "But then, last night of all nights, they went and changed the time slot and made it a special...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-38",
   "jp": "そのせいで別番組扱いになっちゃって、\\n予約録画が弾かれちゃってたんです‥‥。",
-  "en": "",
+  "en": "That made it count as a different program, so my scheduled recordin' got bumped...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-39",
   "jp": "チョー重要な回だったのに‥‥。\\n第１話からずっと録画してたのに‥‥。",
-  "en": "",
+  "en": "And it was a super important episode, too... And I'd been recordin' it all the way from episode 1...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-40",
   "jp": "はあうう‥‥。\\n江賀瀬利奈、一生の不覚‥‥。",
-  "en": "",
+  "en": "Hauuugh... This is Serina Ega's greatest blunder ever...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-41",
   "jp": "（うーん、仕方ない気もするけど{eg}に\\n　とっては重要なことなんだろうな。）",
-  "en": "",
+  "en": "(Hmm, I feel like these things just happen, but I guess it's a big deal to {eg}.)",
   "box": "message"
  },
  {
   "id": "ev0763-42",
   "jp": "（なんとか力になってあげたいけど、\\n　このジャンルばかりはどうにも‥‥）",
-  "en": "",
+  "en": "(I'd like to help her somehow, but with this sort of thing, I just don't...)",
   "box": "message"
  },
  {
   "id": "ev0763-43",
   "jp": "（‥‥ん？　昨夜の、時間変更番組？\\n　あれ‥‥？　まさか‥‥。）",
-  "en": "",
+  "en": "(...Hm? Last night, a show with a changed time slot? Huh...? Could it be...?)",
   "box": "message"
  },
  {
   "id": "ev0763-44",
   "jp": "{eg}！　その特別番組ってもしかして、\\n２６時半からやってたヤツ？",
-  "en": "",
+  "en": "{eg}! That special you're talking about, was it the one that started at 2:30 in the morning?",
   "box": "message"
  },
  {
   "id": "ev0763-45",
   "jp": "そ、そうっすけど‥‥\\nどうして、{given}さんがそれを‥‥？",
-  "en": "",
+  "en": "Y-Yeah, it was, but... how do you know that, {given}-san...?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-46",
   "jp": "やっぱりそうか‥‥\\nなら、なんとかなるかもね。",
-  "en": "",
+  "en": "I knew it... Then maybe we can do something about it.",
   "box": "message"
  },
  {
   "id": "ev0763-47",
   "jp": "僕‥‥{eg}の録画してるアニメの後にやってる\\nバラエティを毎週録画してるんだけどさ‥‥",
-  "en": "",
+  "en": "You see... I record a variety show every week, and it comes on right after the anime you record, {eg}...",
   "box": "message"
  },
  {
   "id": "ev0763-48",
   "jp": "昨夜の録画分が、いつものバラエティじゃなくて\\n知らないアニメになってて、ヘコんでたんだ。",
-  "en": "",
+  "en": "What I got last night wasn't my usual show but some anime I'd never heard of, and I was bummed out about it.",
   "box": "message"
  },
  {
   "id": "ev0763-49",
   "jp": "それってつまり‥‥{eg}が録り逃した\\n番組なんじゃないかなあ‥‥？",
-  "en": "",
+  "en": "So in other words... maybe that's the show you missed, {eg}...?",
   "box": "message"
  },
  {
   "id": "ev0763-50",
   "jp": "おお、なんと！？\\nその可能性は大かもしれませんぞ！",
-  "en": "",
+  "en": "Ooh, what's this!? That is a mighty strong possibility, good sir!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-52",
   "jp": "うん、帰ったら確認してみるよ。",
-  "en": "",
+  "en": "Yeah, I'll check it when I get home.",
   "box": "message"
  },
  {
   "id": "ev0763-53",
   "jp": "{given}さん、\\n感謝感謝、大感謝っすよぉ～♪",
-  "en": "",
+  "en": "{given}-san, thank you, thank you, a super big thank youuu♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-54",
   "jp": "ははは、まあ違う可能性もあるからさ、\\nあまり期待はしちゃ駄目だよ？",
-  "en": "",
+  "en": "Hahaha. Well, it could still be something else, so don't get your hopes up too much, okay?",
   "box": "message"
  },
  {
   "id": "ev0763-55",
   "jp": "うぃっす♪",
-  "en": "",
+  "en": "Aye-aye♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0763-57",
   "jp": "（帰宅後、録画を確認してみると、{eg}に\\n　教えてもらったタイトルと一致していた。）",
-  "en": "",
+  "en": "(When I got home and checked the recording, it matched the title {eg} had told me.)",
   "box": "message"
  },
  {
   "id": "ev0763-58",
   "jp": "（翌日、それをダビングしたものを{eg}に\\n　渡すと、昨日以上の喜びが返ってきた。）",
-  "en": "",
+  "en": "(The next day, I gave {eg} a copy I'd made, and she was even happier than the day before.)",
   "box": "message"
  },
  {
   "id": "ev0763-59",
   "jp": "（正直、アニメのことはよく分からないけど、\\n　{eg}の笑顔が見られてよかったよ。）",
-  "en": "",
+  "en": "(To be honest, I don't really get anime, but I'm glad I got to see {eg} smile.)",
   "box": "message"
  },
  {
   "id": "ev0763-60",
   "jp": "（でも、あのアニメ‥‥確認の時に軽く見たけど、\\n　結構キツい表現が多かったなあ‥‥。）",
-  "en": "",
+  "en": "(That anime, though... I skimmed it when I was checking, and some of it was pretty extreme...)",
   "box": "message"
  }
 ]

@@ -2,72 +2,72 @@
  {
   "id": "ev0537-19",
   "jp": "（呉尾先輩だ。\\n　ちょっと話しかけてみるか。）",
-  "en": "",
+  "en": "(It's Kureo-senpai. Maybe I'll go talk to her.)",
   "box": "message"
  },
  {
   "id": "ev0537-22",
   "jp": "呉尾先輩、お疲れ様です。\\n何をなさっていたんですか？",
-  "en": "",
+  "en": "Hello, Kureo-senpai. What were you up to?",
   "box": "message"
  },
  {
   "id": "ev0537-24",
   "jp": "{family}君ですか。\\nアレクサンドロスの毛並みを整えてあげていました。",
-  "en": "",
+  "en": "Oh, {family}-kun. I was grooming Alexandros's fur.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0537-26",
   "jp": "とっても気持ち良さそうにしていますね。",
-  "en": "",
+  "en": "He looks like he's really enjoying it.",
   "box": "message"
  },
  {
   "id": "ev0537-27",
   "jp": "はい。\\n彼らの笑顔を見るのが何より嬉しいんです。",
-  "en": "",
+  "en": "Yes. Nothing makes me happier than seeing these two smile.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0537-28",
   "jp": "あれ？\\nそういえばプトレマイオスはどこに？",
-  "en": "",
+  "en": "Huh? Come to think of it, where's Ptolemaios?",
   "box": "message"
  },
  {
   "id": "ev0537-29",
   "jp": "ああ、あなたの首筋にいますよ。",
-  "en": "",
+  "en": "Oh, he is on the back of your neck.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0537-31",
   "jp": "あいてっ！\\n（舌で目を舐められた！）",
-  "en": "",
+  "en": "Ow! (He licked me in the eye!)",
   "box": "message"
  },
  {
   "id": "ev0537-32",
   "jp": "こら！　プトレマイオスったら！",
-  "en": "",
+  "en": "Now! Ptolemaios, really!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0537-33",
   "jp": "ごめんなさい、{family}君。",
-  "en": "",
+  "en": "I am sorry, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0537-35",
   "jp": "いえ、大丈夫ですから。お気になさらずに。\\n（うー、嫌われているのかなあ。）",
-  "en": "",
+  "en": "No, I'm fine. Don't worry about it. (Ugh, does he hate me or something?)",
   "box": "message"
  }
 ]

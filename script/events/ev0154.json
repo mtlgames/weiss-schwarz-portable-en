@@ -2,462 +2,462 @@
  {
   "id": "ev0154-20",
   "jp": "（よし、史緒ちゃんを誘ってみよう。\\n　そうと決まれば蒸し風呂からは緊急離脱だ！）",
-  "en": "",
+  "en": "(All right, I'll try asking Shio-chan. And now that that's settled, time for an emergency escape from this sauna!)",
   "box": "message"
  },
  {
   "id": "ev0154-23",
   "jp": "おはよう、史緒ちゃん。なにを書いてるんだい？",
-  "en": "",
+  "en": "Good morning, Shio-chan. What are you writing?",
   "box": "message"
  },
  {
   "id": "ev0154-25",
   "jp": "ああ、おはよう、{given}君。\\n今ね、残暑見舞いを書いてたの！　見る？",
-  "en": "",
+  "en": "Oh, good morning, {given}-kun! I'm writing late-summer greeting cards! Wanna see?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-27",
   "jp": "うん。見せて。",
-  "en": "",
+  "en": "Sure. Show me.",
   "box": "message"
  },
  {
   "id": "ev0154-31",
   "jp": "あっ、ヴァイスシュヴァルツのカード風なんだね。\\nこれは史緒ちゃんのオリキャラ？",
-  "en": "",
+  "en": "Oh, you made it look like a Weiss Schwarz card. Is this a character you came up with, Shio-chan?",
   "box": "message"
  },
  {
   "id": "ev0154-32",
   "jp": "うん！　『しいの民』っていうんだよ。",
-  "en": "",
+  "en": "Yep! It's called 'The Shii Folk'!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-34",
   "jp": "へえー、そうなんだ。",
-  "en": "",
+  "en": "Huh, I see.",
   "box": "message"
  },
  {
   "id": "ev0154-35",
   "jp": "あっ、それはそうと、\\n{given}君は美術室になんの用？　課題制作？",
-  "en": "",
+  "en": "Oh, by the way, what are you doing in the art room, {given}-kun? Working on an assignment?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-37",
   "jp": "じゃなくって、\\n史緒ちゃんを海のお誘いに来たんだけど‥‥。",
-  "en": "",
+  "en": "No, actually, I came to invite you to the beach, Shio-chan...",
   "box": "message"
  },
  {
   "id": "ev0154-38",
   "jp": "ええっ、海っ！？　うん！　行く行くっ！",
-  "en": "",
+  "en": "Whaaat, the beach!? Yeah! I'm going, I'm going!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-40",
   "jp": "残暑見舞いはいいの？",
-  "en": "",
+  "en": "What about your greeting cards?",
   "box": "message"
  },
  {
   "id": "ev0154-41",
   "jp": "次がラス１だから、それが書き終わったらね！",
-  "en": "",
+  "en": "The next one's the last one, so once I finish writing that!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-43",
   "jp": "なら、僕は今のうちに\\nふたり分の外出届を出してくるよ。",
-  "en": "",
+  "en": "Then I'll go hand in requests to leave campus for both of us in the meantime.",
   "box": "message"
  },
  {
   "id": "ev0154-44",
   "jp": "じゃあ、２０分後に正門の前に集合ってことで！",
-  "en": "",
+  "en": "Okay, let's meet in front of the main gate in 20 minutes!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-46",
   "jp": "うん、了解。",
-  "en": "",
+  "en": "Okay, got it.",
   "box": "message"
  },
  {
   "id": "ev0154-48",
   "jp": "（思ったより空いててよかった。\\n　それより、史緒ちゃんはまだかな‥‥？）",
-  "en": "",
+  "en": "(Good thing it's less crowded than I expected. Anyway, is Shio-chan ready yet...?)",
   "box": "message"
  },
  {
   "id": "ev0154-49",
   "jp": "（誰かにナンパされて困ってたり‥‥。）",
-  "en": "",
+  "en": "(Maybe some guy's hitting on her and she can't get away...)",
   "box": "message"
  },
  {
   "id": "ev0154-50",
   "jp": "お待たせーっ、{given}君！",
-  "en": "",
+  "en": "Sorry to keep you waaaiting, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-52",
   "jp": "（ん、海でもスクール水着！？　‥‥なんとな～く\\n　赤白ボーダーのビキニを想像したのは気のせいか。）",
-  "en": "",
+  "en": "(Huh, a school swimsuit even at the beach!? ...Where'd I get the idea she'd be wearing red and white stripes?)",
   "box": "message"
  },
  {
   "id": "ev0154-53",
   "jp": "あ、ああ、やっと来た。遅いから心配しちゃったよ。",
-  "en": "",
+  "en": "O-Oh, there you are. You took so long, I got worried.",
   "box": "message"
  },
  {
   "id": "ev0154-54",
   "jp": "ごめんなさい。思ったより更衣室が混んでて‥‥。",
-  "en": "",
+  "en": "I'm sorry. The changing room was more crowded than I thought...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-56",
   "jp": "そうなんだ。‥‥まあ、なにもなくてよかったよ。",
-  "en": "",
+  "en": "Oh, I see. ...Well, I'm just glad nothing happened.",
   "box": "message"
  },
  {
   "id": "ev0154-57",
   "jp": "なにも？",
-  "en": "",
+  "en": "Nothing?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-59",
   "jp": "ああ、いや、こっちのこと。",
-  "en": "",
+  "en": "Oh, no, never mind.",
   "box": "message"
  },
  {
   "id": "ev0154-60",
   "jp": "それより、せっかく海に来たんだから、\\nたっぷり楽しまないとね！",
-  "en": "",
+  "en": "Anyway, we came all the way to the beach, so we've got to enjoy ourselves!",
   "box": "message"
  },
  {
   "id": "ev0154-61",
   "jp": "そうだね！　じゃあ、なにして遊ぼっか？\\n海といったら、えーと‥‥あなたはなにを連想する？",
-  "en": "",
+  "en": "You're right! Okay, what should we play? When you say the beach, um... what do you think of?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-63",
   "jp": "やっぱり、マリンスポーツかな。",
-  "en": "",
+  "en": "Marine sports, I guess.",
   "box": "message"
  },
  {
   "id": "ev0154-64",
   "jp": "ああ、なるほどね。\\n修学旅行で体験したよね、たしか。",
-  "en": "",
+  "en": "Oh, I get it! We tried those on the school trip, didn't we?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-66",
   "jp": "まあ、ここでできるのはボディボードくらいだけど、\\nあいにく、そんな資金もないしね‥‥。",
-  "en": "",
+  "en": "Well, all you can do here is bodyboarding, and sadly, I don't have the money for that...",
   "box": "message"
  },
  {
   "id": "ev0154-67",
   "jp": "じゃあ、私のオススメをしよ！",
-  "en": "",
+  "en": "Then let's play my recommendation!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-69",
   "jp": "オススメがあるんなら、それにしようよ。",
-  "en": "",
+  "en": "If you've got a recommendation, let's go with that.",
   "box": "message"
  },
  {
   "id": "ev0154-72",
   "jp": "（やっぱり、こんなビーチでもオススメは\\n　ヴァイスシュヴァルツなんだね‥‥。）",
-  "en": "",
+  "en": "(So even on a beach like this, her recommendation is Weiss Schwarz, huh...?)",
   "box": "message"
  },
  {
   "id": "ev0154-73",
   "jp": "やっぱり、水着の女の子かな。",
-  "en": "",
+  "en": "Girls in swimsuits, I guess.",
   "box": "message"
  },
  {
   "id": "ev0154-74",
   "jp": "ふーん。",
-  "en": "",
+  "en": "Hmmm.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-76",
   "jp": "な、なーんちゃって、今のは冗談。\\n（軽蔑の眼差しが痛いんですけど‥‥。）",
-  "en": "",
+  "en": "J-Just kidding, that was a joke. (That look of contempt really stings...)",
   "box": "message"
  },
  {
   "id": "ev0154-77",
   "jp": "なあんだ、冗談かあ！\\nリアル妹萌えまでは許すけど、そこから先は、ねっ？",
-  "en": "",
+  "en": "Oh, it was just a jooke! I can forgive you for gushing over a real little sister, but past that, you know?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-79",
   "jp": "いや、同意を求められても‥‥。\\n（アウトの境界線がわからん‥‥。）",
-  "en": "",
+  "en": "Uh, don't look at me to back you up... (I have no idea where she draws the line...)",
   "box": "message"
  },
  {
   "id": "ev0154-80",
   "jp": "ああ、逆に史緒ちゃんが海で連想するモノは？",
-  "en": "",
+  "en": "Oh, so what do you think of when you hear 'the beach', Shio-chan?",
   "box": "message"
  },
  {
   "id": "ev0154-81",
   "jp": "海といえば、アレしかないよね！",
-  "en": "",
+  "en": "When you say the beach, there's only that one thing!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-83",
   "jp": "おっ、すごい自信だね。じゃあ、それにしようよ！",
-  "en": "",
+  "en": "Ooh, you sound really sure. Then let's do that!",
   "box": "message"
  },
  {
   "id": "ev0154-84",
   "jp": "うん！　やろうやろう！",
-  "en": "",
+  "en": "Yeah! Let's do it, let's do it!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-86",
   "jp": "（やっぱり、こんなビーチでもアレと言ったら\\n　ヴァイスシュヴァルツなんだね‥‥。）",
-  "en": "",
+  "en": "(So even on a beach like this, 'that one thing' is Weiss Schwarz, huh...?)",
   "box": "message"
  },
  {
   "id": "ev0154-87",
   "jp": "ヴァイスシュヴァルツかな‥‥やっぱり。",
-  "en": "",
+  "en": "Weiss Schwarz, I guess... of course.",
   "box": "message"
  },
  {
   "id": "ev0154-88",
   "jp": "あはっ！　気が合うねえ、私たち！\\n私も海といったら、それしかないと思ってたんだよ！",
-  "en": "",
+  "en": "Aha! We think so alike! When I hear 'the beach', that's the only thing I can think of, too!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-90",
   "jp": "そ、そうなんだ‥‥。 \\n（他にもいろいろあると思うんですけど‥‥。）",
-  "en": "",
+  "en": "R-Really...? (I can think of plenty of other things, though...)",
   "box": "message"
  },
  {
   "id": "ev0154-91",
   "jp": "じゃあ、さっそく、\\nカードゲーム、しよっ！",
-  "en": "",
+  "en": "Okay, then right this minute, let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-94",
   "jp": "ダイレクトアタックだよ！　さらにトリガーで１点！\\nえ～と‥‥１たす１たす１で‥‥計４点だよ！",
-  "en": "",
+  "en": "It's a Direct Attack! And the trigger adds 1 point! Ummm... 1 plus 1 plus 1... That's 4 points in all!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-96",
   "jp": "いやいや、３点だろ！\\n（‥‥って、今のツッコミ待ち？）",
-  "en": "",
+  "en": "No, no, that's 3 points! (...Wait, was she fishing for that?)",
   "box": "message"
  },
  {
   "id": "ev0154-97",
   "jp": "あ、そうとも言うねえ。",
-  "en": "",
+  "en": "Oh, you could put it that way, too!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-99",
   "jp": "そうとしか言いません。",
-  "en": "",
+  "en": "That's the only way to put it.",
   "box": "message"
  },
  {
   "id": "ev0154-100",
   "jp": "くうっそ～っ、通っちまったかあ‥‥。",
-  "en": "",
+  "en": "Damn iiit, it got through, huh...?",
   "box": "message"
  },
  {
   "id": "ev0154-101",
   "jp": "あはっ！\\nこれで{given}君のレベルが上がったよ！",
-  "en": "",
+  "en": "Aha! That levels you up, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-103",
   "jp": "なんの、こっちはまだレベル１、そっちは既に３！",
-  "en": "",
+  "en": "That's nothing! I'm still at level 1, and you're already at 3!",
   "box": "message"
  },
  {
   "id": "ev0154-104",
   "jp": "むむむう‥‥。",
-  "en": "",
+  "en": "Mrrrgh...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-107",
   "jp": "あの人たち、なにやってるのかしら‥‥ひそひそ。",
-  "en": "",
+  "en": "What are those people doing...? Whisper, whisper.",
   "box": "message",
   "speaker": "女性Ａ"
  },
  {
   "id": "ev0154-109",
   "jp": "麻雀やってるオヤジみたいなもんじゃない？\\n‥‥ひそひそ。",
-  "en": "",
+  "en": "Aren't they kind of like those old guys playing mahjong? ...Whisper, whisper.",
   "box": "message",
   "speaker": "女性Ｂ"
  },
  {
   "id": "ev0154-111",
   "jp": "ねえ、パパ。\\nあのおねーちゃんたち、なにしてんの？",
-  "en": "",
+  "en": "Hey, Daddy. What are that girl and her friend doing?",
   "box": "message",
   "speaker": "女の子"
  },
  {
   "id": "ev0154-113",
   "jp": "見ちゃいけません！",
-  "en": "",
+  "en": "Don't look at them!",
   "box": "message",
   "speaker": "男性"
  },
  {
   "id": "ev0154-114",
   "jp": "（うううぅ‥‥みんなの目線が痛いよぉ‥‥。）",
-  "en": "",
+  "en": "(Uuugh... Everyone's stares really hurt...)",
   "box": "message"
  },
  {
   "id": "ev0154-115",
   "jp": "はうう‥‥背中と首と肩がヒリヒリするよぉ‥‥。",
-  "en": "",
+  "en": "Hauuu... My back and my neck and my shoulders all stiiing...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-117",
   "jp": "海にも入らないで、水着でなにやってたんだろ、\\n僕たち‥‥。",
-  "en": "",
+  "en": "We were in our swimsuits and never even went in the water. What were we doing...?",
   "box": "message"
  },
  {
   "id": "ev0154-118",
   "jp": "せめてサンオイルくらい塗らせてくれたら‥‥。",
-  "en": "",
+  "en": "If you'd at least let me put on some suntan oil...",
   "box": "message"
  },
  {
   "id": "ev0154-119",
   "jp": "だめだよ！　カード、ベタベタになっちゃうから！\\nいたたた‥‥。",
-  "en": "",
+  "en": "No way! The cards would get all sticky! Ow, ow, ow...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-121",
   "jp": "でも、僕たちがボロボロになるよかは‥‥。",
-  "en": "",
+  "en": "But that's still better than us getting wrecked...",
   "box": "message"
  },
  {
   "id": "ev0154-124",
   "jp": "とにかく、部屋に帰ったら、\\nちゃんとスキンケアするんだよ？",
-  "en": "",
+  "en": "Anyway, when you get back to your room, make sure you take care of your skin, okay?",
   "box": "message"
  },
  {
   "id": "ev0154-125",
   "jp": "うん‥‥。\\n‥‥じゃあ、またね、{given}君。",
-  "en": "",
+  "en": "Okay... ...See you later, then, {given}-kun.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0154-128",
   "jp": "（こうして史緒ちゃんと過ごした海の１日は\\n　終わっていった。）",
-  "en": "",
+  "en": "(And so my day at the beach with Shio-chan came to an end.)",
   "box": "message"
  },
  {
   "id": "ev0154-129",
   "jp": "（ちなみに、\\n　この日のシャワーは拷問に近いモノがあった。）",
-  "en": "",
+  "en": "(By the way, that day's shower was something close to torture.)",
   "box": "message"
  },
  {
   "id": "ev0154-130",
   "jp": "いちちちち‥‥！！",
-  "en": "",
+  "en": "Ow, ow, ow, ow...!!",
   "box": "message"
  },
  {
   "id": "ev0154-234",
   "jp": "マリンスポーツかな",
-  "en": "",
+  "en": "Marine sports, I guess",
   "box": "choice"
  },
  {
   "id": "ev0154-235",
   "jp": "水着の女の子かな",
-  "en": "",
+  "en": "Girls in swimsuits, I guess",
   "box": "choice"
  },
  {
   "id": "ev0154-236",
   "jp": "ヴァイスシュヴァルツかな",
-  "en": "",
+  "en": "Weiss Schwarz, I guess",
   "box": "choice"
  }
 ]

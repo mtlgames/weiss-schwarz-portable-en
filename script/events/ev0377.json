@@ -2,147 +2,147 @@
  {
   "id": "ev0377-19",
   "jp": "やあ、アリア。なに読んでるの？",
-  "en": "",
+  "en": "Hey, Aria. What are you reading?",
   "box": "message"
  },
  {
   "id": "ev0377-23",
   "jp": "ピノッキオという絵本だ。",
-  "en": "",
+  "en": "A picture book called Pinocchio.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0377-25",
   "jp": "えっ？　オカルトと関係あったりするの？",
-  "en": "",
+  "en": "Huh? Does it have something to do with the occult?",
   "box": "message"
  },
  {
   "id": "ev0377-26",
   "jp": "人工生命を造る見地で読めば、\\nなかなか深いことが書かれておるな。",
-  "en": "",
+  "en": "Read from the standpoint of creating artificial life, there are some rather profound things written in it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0377-27",
   "jp": "そう？　えーと、どの辺が深いわけ？",
-  "en": "",
+  "en": "You think so? Um, which part is profound?",
   "box": "message"
  },
  {
   "id": "ev0377-28",
   "jp": "命が与えられた木の人形は人間より劣っておった。\\nだからこそ人間に憧れたのだ。",
-  "en": "",
+  "en": "The wooden puppet that was given life was inferior to humans. That is the very reason he longed to be one.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0377-29",
   "jp": "だが、もし彼が人間より優れておったら、\\n果たして人間に憧れたであろうか‥‥？",
-  "en": "",
+  "en": "But if he had been superior to humans, would he still have longed to be human, I wonder...?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0377-30",
   "jp": "たかが童話だろ？　考えすぎだよ、アリア。\\nきっと原作者だってそこまで考えてないって。",
-  "en": "",
+  "en": "It's only a fairy tale, right? You're overthinking it, Aria. I bet even the author never thought that far.",
   "box": "message"
  },
  {
   "id": "ev0377-31",
   "jp": "原作者の考えなどどうでもよい。\\nわたしは、あくまでも仮定の話をしておるのだ。",
-  "en": "",
+  "en": "What the author thought does not matter. I am speaking purely of a hypothetical.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0377-34",
   "jp": "うーん‥‥やっぱり憧れてたんじゃないかな。",
-  "en": "",
+  "en": "Hmm... I think he still would have longed for it.",
   "box": "message"
  },
  {
   "id": "ev0377-35",
   "jp": "どうしてそう思うのだ？",
-  "en": "",
+  "en": "Why do you think so?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0377-37",
   "jp": "お爺さんが孫のように可愛がってくれたこと、\\nちゃんとピノッキオにも伝わってたと思う。",
-  "en": "",
+  "en": "The old man doted on him like his own grandson, and I think that got through to Pinocchio, too.",
   "box": "message"
  },
  {
   "id": "ev0377-38",
   "jp": "まして優れてるなら、『本当の孫だったら』っていう\\nお爺さんの本音を見抜いてるだろうし‥‥",
-  "en": "",
+  "en": "And if he was superior, he'd see right through to the old man's true feelings: 'If only he were my real grandson'...",
   "box": "message"
  },
  {
   "id": "ev0377-39",
   "jp": "期待に応えようと、なんとか人間になる手段を\\nあれこれ考えたりするんじゃないかな‥‥。",
-  "en": "",
+  "en": "So to live up to his hopes, I think he'd have come up with all sorts of ways to try and become human...",
   "box": "message"
  },
  {
   "id": "ev0377-40",
   "jp": "‥‥なるほどのう。",
-  "en": "",
+  "en": "...I see.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0377-42",
   "jp": "もしかしたら、より高みを目指して、\\n神になろうとしたかもね。",
-  "en": "",
+  "en": "Maybe he'd have aimed for even greater heights, and tried to become a god.",
   "box": "message"
  },
  {
   "id": "ev0377-43",
   "jp": "おおー！　わたしと同じ結論に至るとは、\\nさすがはわたしの運命の人だけはある！",
-  "en": "",
+  "en": "Oooh! To arrive at the same conclusion as me, you truly are worthy of being my destined one!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0377-45",
   "jp": "ははは。\\n（こんなに喜ばれるとは思わなかったな‥‥。）",
-  "en": "",
+  "en": "Hahaha. (I didn't think she'd be this happy about it...)",
   "box": "message"
  },
  {
   "id": "ev0377-46",
   "jp": "（‥‥という話をアリアとした昼休みだった。）",
-  "en": "",
+  "en": "(...And that's the kind of talk I had with Aria that lunch break.)",
   "box": "message"
  },
  {
   "id": "ev0377-47",
   "jp": "（にしても、童話から哲学的な話に飛ぶとは\\n　思わなかったよな‥‥。）",
-  "en": "",
+  "en": "(Still, I never expected a fairy tale to turn into a philosophical discussion...)",
   "box": "message"
  },
  {
   "id": "ev0377-138",
   "jp": "考えすぎだよ",
-  "en": "",
+  "en": "You're overthinking it",
   "box": "choice"
  },
  {
   "id": "ev0377-139",
   "jp": "憧れたと思うよ",
-  "en": "",
+  "en": "I think he'd long for it",
   "box": "choice"
  },
  {
   "id": "ev0377-140",
   "jp": "神を目指したかも",
-  "en": "",
+  "en": "Maybe he'd aim for godhood",
   "box": "choice"
  }
 ]

@@ -2,343 +2,343 @@
  {
   "id": "ev0287-26",
   "jp": "（‥‥まあ、もう僕の出る種目はないし、\\n　あとは応援のみっていう気楽な状態だけど。）",
-  "en": "",
+  "en": "(...Well, I'm done with all my events, so I can take it easy. All I have left to do is cheer.)",
   "box": "message"
  },
  {
   "id": "ev0287-27",
   "jp": "（それより、気になって仕方がないのは、\\n　この体育祭に{eg}が姿を現してないことだ。）",
-  "en": "",
+  "en": "(What's really bugging me is that {eg} hasn't shown up at this Sports Festival.)",
   "box": "message"
  },
  {
   "id": "ev0287-28",
   "jp": "（彼女のクラス、１年１組の沈みっぷりは\\n　優勝争いとは別のベクトルで盛り上がっている。）",
-  "en": "",
+  "en": "(Her class, Class 1-1, is putting on quite a show of its own at the bottom of the standings.)",
   "box": "message"
  },
  {
   "id": "ev0287-29",
   "jp": "（１度たりともブービークラスを脅かすことなく、\\n　最下位街道をばく進するその姿は痛々しい‥‥。）",
-  "en": "",
+  "en": "(It hasn't threatened the second-to-last class even once. It's painful to watch it barrel down the road to last place...)",
   "box": "message"
  },
  {
   "id": "ev0287-30",
   "jp": "‥‥ったく、どうしたんだよ！？",
-  "en": "",
+  "en": "...Jeez, what's going on with her!?",
   "box": "message"
  },
  {
   "id": "ev0287-31",
   "jp": "（いや、べつに僕が苛つくことはないんだけど。）",
-  "en": "",
+  "en": "(Not that there's any reason for me to get annoyed.)",
   "box": "message"
  },
  {
   "id": "ev0287-32",
   "jp": "‥‥‥‥。\\n（もしかして、どっかでぶっ倒れてたり‥‥！？）",
-  "en": "",
+  "en": "...... (Don't tell me she's collapsed somewhere...!?)",
   "box": "message"
  },
  {
   "id": "ev0287-33",
   "jp": "（いや、彼女に限って、ンなことはないと思うけど、\\n　まだ昼休み入ったばかりだし、一応見てくるか。）",
-  "en": "",
+  "en": "(No, not her of all people. But lunch break's only just started, so I'll go take a look, just in case.)",
   "box": "message"
  },
  {
   "id": "ev0287-34",
   "jp": "（なんだ？　今、教室の方が光ったような‥‥？）",
-  "en": "",
+  "en": "(What was that? I thought I saw something flash over by the classrooms...)",
   "box": "message"
  },
  {
   "id": "ev0287-35",
   "jp": "（‥‥ん？　誰かいる！？\\n　まさか、どこかの変質者が盗撮でも‥‥。）",
-  "en": "",
+  "en": "(...Hm? Is somebody there!? Don't tell me it's some creep taking pictures in secret...)",
   "box": "message"
  },
  {
   "id": "ev0287-36",
   "jp": "（{eg}も気になるけど、まずはそっちからだ！）",
-  "en": "",
+  "en": "(I'm worried about {eg} too, but this comes first!)",
   "box": "message"
  },
  {
   "id": "ev0287-38",
   "jp": "くっひっひ‥‥。\\n撮れた撮れた、大漁大漁♪",
-  "en": "",
+  "en": "Heh heh heh... Got 'em, got 'em. What a haul, what a haul♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-40",
   "jp": "なにが大漁だって？",
-  "en": "",
+  "en": "What's this about a big haul?",
   "box": "message"
  },
  {
   "id": "ev0287-41",
   "jp": "おうわぁっ！？\\n‥‥{given}さん、なんでここに！？",
-  "en": "",
+  "en": "Whooaaa!? ...{given}-san, what're you doin' here!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-43",
   "jp": "なんでって‥‥それはこっちのセリフだよ。\\n‥‥まさか、盗撮してたんじゃないだろうね？",
-  "en": "",
+  "en": "What am I doing...? That's my line. ...You weren't taking pictures in secret, were you?",
   "box": "message"
  },
  {
   "id": "ev0287-44",
   "jp": "ぎくっ！？\\n‥‥や、やだなあ、そんなわけないじゃないっすか。",
-  "en": "",
+  "en": "Gulp!? ...Aw, c'mon, of course I wasn't.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-46",
   "jp": "（『ぎくっ』って言ったくせに‥‥。）",
-  "en": "",
+  "en": "(You just said \"gulp\" out loud, though...)",
   "box": "message"
  },
  {
   "id": "ev0287-47",
   "jp": "じゃあ、その特大望遠レンズのカメラはなに？",
-  "en": "",
+  "en": "Then what's that camera with the giant telephoto lens?",
   "box": "message"
  },
  {
   "id": "ev0287-48",
   "jp": "えっ！？　あっ、これは‥‥その、なんだ‥‥。\\nお、落とし物です！",
-  "en": "",
+  "en": "Huh!? Oh, this is... umm, what's the word... I-It's a lost item!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-50",
   "jp": "ふーん。\\nじゃあ、紛失物として僕が提出してきてあげるよ。",
-  "en": "",
+  "en": "Hmm. Then I'll go turn it in to the lost and found for you.",
   "box": "message"
  },
  {
   "id": "ev0287-51",
   "jp": "ごめんなさい、ウソです。",
-  "en": "",
+  "en": "I'm sorry. That was a lie.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-53",
   "jp": "そうなんだ。\\nそれにしてもすごいレンズだね。",
-  "en": "",
+  "en": "Oh, I see. That's an amazing lens, though.",
   "box": "message"
  },
  {
   "id": "ev0287-54",
   "jp": "そりゃあもう、１５．７ｋｇ、\\n定価２５０万円もしたレンズっすから！",
-  "en": "",
+  "en": "Well, sure it is! It weighs 15.7 kg and has a list price of 2.5 million yen!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-56",
   "jp": "ふーん。やっぱり君のなんだ。",
-  "en": "",
+  "en": "Hmm. So it is yours, after all.",
   "box": "message"
  },
  {
   "id": "ev0287-57",
   "jp": "のぅわぁっ！　なんたる巧妙且つ卑劣な誘導尋問！",
-  "en": "",
+  "en": "Nwaaah! What a cunnin' and dastardly leadin' question!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-59",
   "jp": "落とし物、ね。\\nもう１回、僕の目を見て言ってごらん。",
-  "en": "",
+  "en": "A lost item, huh? Look me in the eye and say that one more time.",
   "box": "message"
  },
  {
   "id": "ev0287-60",
   "jp": "えっ‥‥あっ‥‥うっ‥‥。",
-  "en": "",
+  "en": "Huh... Ah... Urk...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-62",
   "jp": "私がやりました。",
-  "en": "",
+  "en": "I did it.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-64",
   "jp": "はあ‥‥。\\nとにかく、盗撮は犯罪だよ。少なくとも日本ではね。",
-  "en": "",
+  "en": "Haah... Look, taking pictures of people in secret is a crime. In Japan, at least.",
   "box": "message"
  },
  {
   "id": "ev0287-65",
   "jp": "トホホ‥‥。\\nまさか、こんなカタチで捕まってしまうとは‥‥。",
-  "en": "",
+  "en": "Boo-hoo... I never thought I'd get caught in a way like this...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-67",
   "jp": "『こんなカタチ』？",
-  "en": "",
+  "en": "'In a way like this'?",
   "box": "message"
  },
  {
   "id": "ev0287-68",
   "jp": "あっ、いや、ちょっとした言いミスっす！\\n日本語、ムズカしいアルね～。なーんちゃって♪",
-  "en": "",
+  "en": "Oh, uh, just a li'l slip of the tongue! Japanese very difficult language, yes? Just kiddin'♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-71",
   "jp": "‥‥でもま、ここは治外法権っぽいし、\\nこの件は僕の胸の中だけにしまっておくから。",
-  "en": "",
+  "en": "...Well, this place seems to have laws of its own, so I'll keep this to myself.",
   "box": "message"
  },
  {
   "id": "ev0287-72",
   "jp": "おおっ、なんたるご慈悲！\\n{given}さんは仏様っす！",
-  "en": "",
+  "en": "Ooh, such mercy! {given}-san, you're an angel!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-74",
   "jp": "人を勝手に殺すな。",
-  "en": "",
+  "en": "Hey, I'm not dead yet.",
   "box": "message"
  },
  {
   "id": "ev0287-75",
   "jp": "ただし！　データは消去するからね。",
-  "en": "",
+  "en": "But! I am going to delete the data.",
   "box": "message"
  },
  {
   "id": "ev0287-76",
   "jp": "そんなあ～。各優勝者の凛々しいお姿を消すなんて、\\n殺生っすよぉ～‥‥。",
-  "en": "",
+  "en": "Aw, nooo! Erasin' all those gallant shots of the winners? That's just plain heartless...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-78",
   "jp": "この件がバレたら、\\n学園にいられなくなるかもしれないよ？",
-  "en": "",
+  "en": "If this gets out, you might not be able to stay at the academy, you know?",
   "box": "message"
  },
  {
   "id": "ev0287-79",
   "jp": "これがメモリーカードでごぜぇますだ。",
-  "en": "",
+  "en": "Here be the memory card, yer lordship.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-81",
   "jp": "はい、デリート終了。",
-  "en": "",
+  "en": "Okay, all deleted.",
   "box": "message"
  },
  {
   "id": "ev0287-82",
   "jp": "はうう‥‥私の午前中の任務が‥‥。",
-  "en": "",
+  "en": "Hauuu... There goes my whole mornin's mission...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-84",
   "jp": "任務？",
-  "en": "",
+  "en": "Mission?",
   "box": "message"
  },
  {
   "id": "ev0287-85",
   "jp": "あ‥‥ブログのことっすから、\\n気にしたらいかんですよ。にゃはは‥‥。",
-  "en": "",
+  "en": "Oh... I just mean my blog, so don't ye be worryin' about it. Nyahaha...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-87",
   "jp": "なんだ、そうか‥‥。",
-  "en": "",
+  "en": "Oh, is that all...",
   "box": "message"
  },
  {
   "id": "ev0287-88",
   "jp": "‥‥って、そんなことより、\\n午後の競技、ちゃんと出なよ？",
-  "en": "",
+  "en": "...Never mind that. Make sure you show up for the afternoon events, okay?",
   "box": "message"
  },
  {
   "id": "ev0287-89",
   "jp": "{eg}のクラス、危機的状況なんだから、\\n今からでも一緒に頑張らないと。",
-  "en": "",
+  "en": "Your class is in a state of crisis, {eg}. You've got to go do your best with them, even if it's late.",
   "box": "message"
  },
  {
   "id": "ev0287-90",
   "jp": "はいはい、わかってるっすよ。\\n望遠で見ていても気が気でなかったし。",
-  "en": "",
+  "en": "Yeah, yeah, I know. I was on pins and needles just watchin' through the telephoto lens.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-92",
   "jp": "ほんじゃまあ、いっちょ暴れてきますかのぅ！",
-  "en": "",
+  "en": "Waaal then, reckon I'll go raise me some Cain!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0287-94",
   "jp": "（戦線に復帰した{eg}の活躍で、\\n　彼女のクラスは奇跡の快進撃を始める。）",
-  "en": "",
+  "en": "(With {eg} back on the front line, her class began a miraculous winning streak.)",
   "box": "message"
  },
  {
   "id": "ev0287-95",
   "jp": "（最終的に順位はブービーだったが、\\n　どん底状態からのそれは、まさに奇跡だった。）",
-  "en": "",
+  "en": "(In the end, they finished second to last, but coming from rock bottom, that really was a miracle.)",
   "box": "message"
  },
  {
   "id": "ev0287-96",
   "jp": "（ちなみに、我が２年２組のクラス別順位は、\\n　４位のまま終わった。）",
-  "en": "",
+  "en": "(By the way, in the class rankings, our own Class 2-2 stayed in 4th place to the end.)",
   "box": "message"
  },
  {
   "id": "ev0287-195",
   "jp": "提出してきてあげるよ",
-  "en": "",
+  "en": "I'll turn it in for you",
   "box": "choice"
  },
  {
   "id": "ev0287-196",
   "jp": "すごいレンズだね",
-  "en": "",
+  "en": "That's an amazing lens",
   "box": "choice"
  },
  {
   "id": "ev0287-197",
   "jp": "僕の目を見て言って",
-  "en": "",
+  "en": "Look me in the eye",
   "box": "choice"
  }
 ]

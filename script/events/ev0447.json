@@ -2,52 +2,52 @@
  {
   "id": "ev0447-20",
   "jp": "お疲れさまです、呉尾先輩。\\nだんだんと体育祭ムードになってきましたね。",
-  "en": "",
+  "en": "Hello, Kureo-senpai. It's really starting to feel like Sports Festival season, isn't it?",
   "box": "message"
  },
  {
   "id": "ev0447-24",
   "jp": "体育祭ですか‥‥。\\nたぶん、私は見学です。",
-  "en": "",
+  "en": "The Sports Festival...? I shall most likely be sitting it out.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0447-26",
   "jp": "えっ、先輩は出ないんですか？\\n何か理由でも？",
-  "en": "",
+  "en": "Huh, you're not taking part? Is there some reason?",
   "box": "message"
  },
  {
   "id": "ev0447-32",
   "jp": "こら、あなたたち。\\nそんなことを言うものではありませんよ。",
-  "en": "",
+  "en": "Now, you two. You mustn't say such things.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0447-33",
   "jp": "彼らは何と？",
-  "en": "",
+  "en": "What did they say?",
   "box": "message"
  },
  {
   "id": "ev0447-34",
   "jp": "女性の秘密を根掘り葉掘り聞き出そうとするとは、\\n何て失礼な輩だ！　そう言っています。",
-  "en": "",
+  "en": "'What a rude fellow you are, trying to pry every last secret out of a lady!' That is what they are saying.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0447-35",
   "jp": "ご、ごめんなさい。そんなつもりは！\\nすみませんでした。",
-  "en": "",
+  "en": "S-Sorry. I didn't mean it like that! Please forgive me.",
   "box": "message"
  },
  {
   "id": "ev0447-36",
   "jp": "（呉尾先輩、どうして体育祭に出ないんだろう。\\n　ああは言ったけど、気になるな。）",
-  "en": "",
+  "en": "(I wonder why Kureo-senpai isn't taking part in the Sports Festival. I dropped it back there, but it's still bugging me.)",
   "box": "message"
  }
 ]

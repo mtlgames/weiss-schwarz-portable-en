@@ -2,560 +2,560 @@
  {
   "id": "ev0130-19",
   "jp": "（大晦日か‥‥。）",
-  "en": "",
+  "en": "(New Year's Eve, huh...?)",
   "box": "message"
  },
  {
   "id": "ev0130-22",
   "jp": "（正月休みは唯一家に帰れる期間なのに、\\n　その帰郷を家族から拒否されちまうとは‥‥。）",
-  "en": "",
+  "en": "(New Year's break is the only time we get to go home, and my own family refused to let me come back...)",
   "box": "message"
  },
  {
   "id": "ev0130-23",
   "jp": "（はあっ‥‥。）",
-  "en": "",
+  "en": "(Haaah...)",
   "box": "message"
  },
  {
   "id": "ev0130-24",
   "jp": "あっ、はーい！　今、出まーす！\\n（誰だろ？　警備員さんとかかな？）",
-  "en": "",
+  "en": "Oh, yes! Coming! (Who could it be? A security guard, maybe?)",
   "box": "message"
  },
  {
   "id": "ev0130-26",
   "jp": "こんにちは、{given}君！",
-  "en": "",
+  "en": "Hello, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-28",
   "jp": "あれ、どうしたの？\\n実家に帰省したんじゃなかったっけ？",
-  "en": "",
+  "en": "Huh, what's going on? Didn't you go home to your family?",
   "box": "message"
  },
  {
   "id": "ev0130-29",
   "jp": "うん！　みんなに元気なとこ見せてきたよ！",
-  "en": "",
+  "en": "Yep! I went and showed everybody how full of energy I am!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-31",
   "jp": "えっ？　でも、お正月は明日からだよ？",
-  "en": "",
+  "en": "Huh? But New Year's doesn't start until tomorrow.",
   "box": "message"
  },
  {
   "id": "ev0130-32",
   "jp": "大丈夫！　お年玉は先にもらってきたから！",
-  "en": "",
+  "en": "It's okay! I got my New Year's money in advance!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-34",
   "jp": "あ、いや、\\n僕の言いたいことは、そうじゃなくって‥‥",
-  "en": "",
+  "en": "Oh, no, that's not what I'm trying to say...",
   "box": "message"
  },
  {
   "id": "ev0130-35",
   "jp": "それより、カードゲームしよ！",
-  "en": "",
+  "en": "Never mind that, let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-37",
   "jp": "はい？　‥‥どこで？",
-  "en": "",
+  "en": "Excuse me? ...Where?",
   "box": "message"
  },
  {
   "id": "ev0130-38",
   "jp": "{given}君の部屋に決まってるじゃない！",
-  "en": "",
+  "en": "In your room, {given}-kun! That's already decided!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-40",
   "jp": "いつ決まったの！？",
-  "en": "",
+  "en": "When was it decided!?",
   "box": "message"
  },
  {
   "id": "ev0130-41",
   "jp": "今、入れない状況なの？",
-  "en": "",
+  "en": "Is this a bad time to come in?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-43",
   "jp": "入れないってゆーか‥‥入ったらマズいだろ、\\n健全な男子の部屋の中なんだよ？",
-  "en": "",
+  "en": "It's not a bad time, it's just... a bad idea, isn't it? This is a guy's room, you know?",
   "box": "message"
  },
  {
   "id": "ev0130-44",
   "jp": "あ‥‥そっか、そんなにたくさん持ってるんだ。\\nそりゃあ、見ちゃマズいよね‥‥。",
-  "en": "",
+  "en": "Oh... right, you've got that many embarrassing things in there. I guess I'd better not look, huh...?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-46",
   "jp": "待て待てーっ！　今、なにを想像したよ？",
-  "en": "",
+  "en": "Hold it, hold iiit! What did you just imagine?",
   "box": "message"
  },
  {
   "id": "ev0130-47",
   "jp": "えっ、それを私に言わせる気‥‥？\\n‥‥そーゆーので萌えるタイプなんだ‥‥。",
-  "en": "",
+  "en": "Huh, are you gonna make me say it...? ...So you're the type who gets a kick out of that...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-49",
   "jp": "ちげーよ！",
-  "en": "",
+  "en": "No, I'm not!",
   "box": "message"
  },
  {
   "id": "ev0130-50",
   "jp": "‥‥まあ、大掃除は終わったし、\\n少しなら付き合うよ、ヴァイス。",
-  "en": "",
+  "en": "...Well, I'm done with my year-end cleaning, so I'll play some Weiss with you for a little while.",
   "box": "message"
  },
  {
   "id": "ev0130-51",
   "jp": "少しって、何日くらい？",
-  "en": "",
+  "en": "A little while? How many days is that?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-53",
   "jp": "‥‥単位、おかしくない？",
-  "en": "",
+  "en": "...Isn't there something wrong with your units?",
   "box": "message"
  },
  {
   "id": "ev0130-54",
   "jp": "お正月こそ、ヴァイスシュヴァルツの季節だよ！\\nほら、準備もばんたんだし！",
-  "en": "",
+  "en": "After all, New Year's is THE season for Weiss Schwarz! Look, I'm totally prepared!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-56",
   "jp": "着替えと食料‥‥。\\nまさか、家出とかじゃないよな？",
-  "en": "",
+  "en": "Clothes and food... You're not running away from home or something, are you?",
   "box": "message"
  },
  {
   "id": "ev0130-57",
   "jp": "強化合宿だってば！　お正月の間、ぬくぬくと\\n怠けて過ごしてる人と決定的な差をつけなきゃ！",
-  "en": "",
+  "en": "It's an intensive training camp! While everybody's lazing around all cozy over New Year's, we'll leave them in the dust!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-59",
   "jp": "えーと‥‥まずは差を縮めるところからな？",
-  "en": "",
+  "en": "Um... how about we start by closing the gap?",
   "box": "message"
  },
  {
   "id": "ev0130-60",
   "jp": "そうとも言うねえ。",
-  "en": "",
+  "en": "You could also put it that way, yeah.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-62",
   "jp": "いや、そうとしか言いません。",
-  "en": "",
+  "en": "No, that's the only way to put it.",
   "box": "message"
  },
  {
   "id": "ev0130-63",
   "jp": "‥‥でもま、史緒ちゃんの心意気はよく伝わったよ。\\nじゃあ、中に入って。",
-  "en": "",
+  "en": "...But hey, you've made your fighting spirit loud and clear, Shio-chan. Okay, come on in.",
   "box": "message"
  },
  {
   "id": "ev0130-66",
   "jp": "（かくして、\\n　ヴァイスシュヴァルツ強化合宿が始まった。）",
-  "en": "",
+  "en": "(And so our Weiss Schwarz intensive training camp began.)",
   "box": "message"
  },
  {
   "id": "ev0130-67",
   "jp": "（ただ単にヴァイスをするのではなく、\\n　１手１手の意味を追及しながらプレイする‥‥）",
-  "en": "",
+  "en": "(We didn't simply play Weiss. We played while searching for the meaning behind each and every move...)",
   "box": "message"
  },
  {
   "id": "ev0130-68",
   "jp": "（野球の名将がくどくど言いそうな高度な考えを\\n　取り入れながら、僕たちはひたすら打ち込んだ。）",
-  "en": "",
+  "en": "(We gave it our all, using lofty ideas that some famous baseball manager would go on and on about.)",
   "box": "message"
  },
  {
   "id": "ev0130-69",
   "jp": "（デッキと戦略は合っているか‥‥。）",
-  "en": "",
+  "en": "(Do the deck and the strategy match...?)",
   "box": "message"
  },
  {
   "id": "ev0130-70",
   "jp": "（現状、山の中に残っているカードはなにか‥‥。）",
-  "en": "",
+  "en": "(Right now, which cards are still left in the deck...?)",
   "box": "message"
  },
  {
   "id": "ev0130-71",
   "jp": "（トイレ休憩を除いて、ヴァイスの前に座り通した。\\n　もちろん食料は手の届く位置に配置済み‥‥。）",
-  "en": "",
+  "en": "(Except for bathroom breaks, we never left our seats in front of Weiss. The food was within arm's reach, of course...)",
   "box": "message"
  },
  {
   "id": "ev0130-72",
   "jp": "ねえ、史緒ちゃん‥‥。\\nもう３時回ったし、今日はそろそろ寝ない？",
-  "en": "",
+  "en": "Hey, Shio-chan... It's already past 3. Shouldn't we get some sleep soon?",
   "box": "message"
  },
  {
   "id": "ev0130-73",
   "jp": "だめだよ！　今寝たら、せっかく掴みかけたものが\\nみんな流れていっちゃうよ！",
-  "en": "",
+  "en": "No way! If we sleep now, everything I've almost got a grip on is gonna wash away!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-75",
   "jp": "え‥‥。\\n（そんなに頼りない記憶力なの‥‥？）",
-  "en": "",
+  "en": "Huh...? (Is her memory that unreliable...?)",
   "box": "message"
  },
  {
   "id": "ev0130-76",
   "jp": "だから、お願い！　もう少し私に付き合って！",
-  "en": "",
+  "en": "So, please! Stay with me just a little longer!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-78",
   "jp": "‥‥‥‥。\\n（この熱意には敬服するよ、まったく。）",
-  "en": "",
+  "en": "... (I really have to admire her passion.)",
   "box": "message"
  },
  {
   "id": "ev0130-79",
   "jp": "うん、わかった。\\n僕も男だ、こうなったらとことん付き合うよ！",
-  "en": "",
+  "en": "Okay, got it. I'm a man, too. If that's how it is, I'll stay with you to the very end!",
   "box": "message"
  },
  {
   "id": "ev0130-80",
   "jp": "ありがとう、{given}君！",
-  "en": "",
+  "en": "Thank you, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-82",
   "jp": "（だが、このセリフ‥‥後悔することになるのに、\\n　そう時間は掛からなかった。）",
-  "en": "",
+  "en": "(But it didn't take long before I came to regret those words...)",
   "box": "message"
  },
  {
   "id": "ev0130-83",
   "jp": "（‥‥夜が明けた。\\n　しかし、初日の出などにかまってる余裕はない。）",
-  "en": "",
+  "en": "(...Dawn broke. But we had no time to bother with the first sunrise of the year.)",
   "box": "message"
  },
  {
   "id": "ev0130-84",
   "jp": "（そして陽が沈む‥‥。）",
-  "en": "",
+  "en": "(And then the sun set...)",
   "box": "message"
  },
  {
   "id": "ev0130-85",
   "jp": "（外には満天の星が輝き‥‥）",
-  "en": "",
+  "en": "(Outside, a sky full of stars twinkled...)",
   "box": "message"
  },
  {
   "id": "ev0130-86",
   "jp": "（初夢を見ることなく夜が明けた‥‥。）",
-  "en": "",
+  "en": "(And dawn broke again without either of us having our first dream of the year...)",
   "box": "message"
  },
  {
   "id": "ev0130-87",
   "jp": "‥‥ど、どうかな？\\nもうガッチリ掴んだかな‥‥？",
-  "en": "",
+  "en": "...S-So? Do you think you've got a firm grip on it now...?",
   "box": "message"
  },
  {
   "id": "ev0130-88",
   "jp": "うん！\\nおかげ様で、だいぶ自分のものになってきたよ。",
-  "en": "",
+  "en": "Yeah! Thanks to you, I'm really starting to make it my own!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-90",
   "jp": "じゃあ、そろそろ寝ない？",
-  "en": "",
+  "en": "Then shouldn't we get some sleep soon?",
   "box": "message"
  },
  {
   "id": "ev0130-91",
   "jp": "だめだよ！　まだまだ強くなりたいもん！",
-  "en": "",
+  "en": "No way! I wanna get much, much stronger!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-93",
   "jp": "え‥‥あ‥‥。",
-  "en": "",
+  "en": "Er... ah...",
   "box": "message"
  },
  {
   "id": "ev0130-94",
   "jp": "‥‥って、なに半泣きになってるの？",
-  "en": "",
+  "en": "...Hey, why are you half in tears?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-96",
   "jp": "あ‥‥いや、史緒ちゃんの姿勢に感動して‥‥。\\n（もう、いい加減眠いんだけど‥‥。）",
-  "en": "",
+  "en": "Oh... no, I'm just moved by your attitude, Shio-chan... (I'm really getting sleepy here, you know...)",
   "box": "message"
  },
  {
   "id": "ev0130-97",
   "jp": "あははっ、やだなあ、照れちゃうじゃない。\\nそんなこと言われたら‥‥。",
-  "en": "",
+  "en": "Ahaha, oh, stop it, you're making me blush! If you say something like that...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-99",
   "jp": "よーし、ここからが本番だよ！\\nガチンコでカードゲームしよっ！",
-  "en": "",
+  "en": "Okay, now it's time for the main event! Let's play a card game! No holds barred!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-101",
   "jp": "お、おうっ、望むところだっ！\\n（どーにでもなれ、コンチキショウ！！）",
-  "en": "",
+  "en": "Y-Yeah, bring it on! (I don't care what happens anymore, damn it!!)",
   "box": "message"
  },
  {
   "id": "ev0130-102",
   "jp": "‥‥史緒ちゃん、眠たくないの？",
-  "en": "",
+  "en": "...Shio-chan, aren't you sleepy?",
   "box": "message"
  },
  {
   "id": "ev0130-105",
   "jp": "だって、ヴァイスシュヴァルツやってるんだよ？\\nそれで眠いなんて、白黒学園の生徒失格だもの！",
-  "en": "",
+  "en": "But we're playing Weiss Schwarz! If I got sleepy doing that, I'd be a failure as a Shirokuro Academy student!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-107",
   "jp": "ええっ、失格なの！？",
-  "en": "",
+  "en": "Whaaat, I'd be a failure!?",
   "box": "message"
  },
  {
   "id": "ev0130-108",
   "jp": "当たり前でしょ？\\n‥‥まさか、眠くなっちゃったとか？",
-  "en": "",
+  "en": "Well, of course! ...Don't tell me you got sleepy?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-110",
   "jp": "な、な、なにを言ってるかなあ‥‥。\\nそんなワケないじゃん‥‥ははは‥‥。",
-  "en": "",
+  "en": "Wh-Wh-What are you talking about...? There's no way I'd be sleepy... haha...",
   "box": "message"
  },
  {
   "id": "ev0130-111",
   "jp": "だよねー！",
-  "en": "",
+  "en": "Riiight!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-113",
   "jp": "それじゃあ、そろそろ本番に入ろっか？",
-  "en": "",
+  "en": "Okay, then shall we move on to the main event?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-115",
   "jp": "本番って？",
-  "en": "",
+  "en": "What main event?",
   "box": "message"
  },
  {
   "id": "ev0130-116",
   "jp": "ガチンコでカードゲームしよっ！\\nもちろん、いいよね？",
-  "en": "",
+  "en": "Let's play a card game! No holds barred! You're up for it, right?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-118",
   "jp": "じゃあ、ここから最後の仕上げとして、\\nガチで勝負してみるってのはどうかな？",
-  "en": "",
+  "en": "Then as the finishing touch, how about we play a match for real?",
   "box": "message"
  },
  {
   "id": "ev0130-119",
   "jp": "うん！　もちろん、受けて立つよ！",
-  "en": "",
+  "en": "Yeah! Of course, I accept your challenge!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-121",
   "jp": "（こうして、\\n　僕と史緒ちゃんの真剣勝負が始まった。）",
-  "en": "",
+  "en": "(And so began a serious battle between me and Shio-chan.)",
   "box": "message"
  },
  {
   "id": "ev0130-122",
   "jp": "（相変わらず、史緒ちゃんは勝てないけど、\\n　確実に実力を付けているのがわかる。）",
-  "en": "",
+  "en": "(Shio-chan still can't win, but I can see that she's definitely getting better.)",
   "box": "message"
  },
  {
   "id": "ev0130-123",
   "jp": "（もちろん、この僕自身も\\n　確かな手応えを感じている。）",
-  "en": "",
+  "en": "(And of course, I can feel that I'm making solid progress, too.)",
   "box": "message"
  },
  {
   "id": "ev0130-124",
   "jp": "（この合宿は理論はムチャクチャだが、\\n　結果的には大成功だった。）",
-  "en": "",
+  "en": "(The theory behind this training camp was a complete mess, but the results made it a huge success.)",
   "box": "message"
  },
  {
   "id": "ev0130-125",
   "jp": "（そして、１月３日、午前６時１８分‥‥。）",
-  "en": "",
+  "en": "(And then, on January 3rd, at 6:18 a.m....)",
   "box": "message"
  },
  {
   "id": "ev0130-126",
   "jp": "やったあ！　ついに勝ったあ！",
-  "en": "",
+  "en": "I did it! I finally won!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-128",
   "jp": "ははっ、見事だったよ、史緒ちゃん。\\nこの数日で見違えるまで強くなったね。",
-  "en": "",
+  "en": "Haha, that was brilliant, Shio-chan. You've gotten so strong these past few days, I'd hardly know you.",
   "box": "message"
  },
  {
   "id": "ev0130-129",
   "jp": "これも{given}君のおかげだよ！\\nありがとう！　ありがとう！",
-  "en": "",
+  "en": "It's all thanks to you, {given}-kun! Thank you! Thank you!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-131",
   "jp": "じゃあ、少し仮眠取ったら帰るんだよ？",
-  "en": "",
+  "en": "Now, take a little nap and then go home, okay?",
   "box": "message"
  },
  {
   "id": "ev0130-132",
   "jp": "うん、わかった！\\nあ‥‥でもその前にシャワー借りてもいい？",
-  "en": "",
+  "en": "Okay, got it! Oh... but can I borrow your shower first?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-134",
   "jp": "ああ、そうだよね。丸３日だもんね。\\nどうぞ。",
-  "en": "",
+  "en": "Oh, right, of course. It's been three whole days. Go ahead.",
   "box": "message"
  },
  {
   "id": "ev0130-135",
   "jp": "ありがとう！\\n‥‥よっこらせっと‥‥。",
-  "en": "",
+  "en": "Thank you! ...Heave-ho...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-137",
   "jp": "（よっこらせ‥‥？）",
-  "en": "",
+  "en": "(Heave-ho...?)",
   "box": "message"
  },
  {
   "id": "ev0130-138",
   "jp": "（この数分後、\\n　風呂場から史緒ちゃんの絶叫が響き渡る。）",
-  "en": "",
+  "en": "(A few minutes later, Shio-chan's scream echoed from the bathroom.)",
   "box": "message"
  },
  {
   "id": "ev0130-139",
   "jp": "（どうやら、\\n　実力に比例して、お肉もたっぷり付けたようだ。）",
-  "en": "",
+  "en": "(Apparently, along with all that skill, she'd put on plenty of weight, too.)",
   "box": "message"
  },
  {
   "id": "ev0130-140",
   "jp": "あうう‥‥。\\n今日からダイエットしなくちゃ‥‥。",
-  "en": "",
+  "en": "Awuuu... I've gotta go on a diet starting today...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0130-268",
   "jp": "そろそろ寝ない？",
-  "en": "",
+  "en": "Get some sleep soon?",
   "box": "choice"
  },
  {
   "id": "ev0130-269",
   "jp": "眠たくないの？",
-  "en": "",
+  "en": "Aren't you sleepy?",
   "box": "choice"
  },
  {
   "id": "ev0130-270",
   "jp": "ガチで対戦しよう",
-  "en": "",
+  "en": "Let's have a match for real",
   "box": "choice"
  }
 ]

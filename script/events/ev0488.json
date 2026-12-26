@@ -2,124 +2,124 @@
  {
   "id": "ev0488-20",
   "jp": "{family}君。",
-  "en": "",
+  "en": "{family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0488-24",
   "jp": "あっ、柴さん。お疲れ様。",
-  "en": "",
+  "en": "Oh, Shiba-san. Good work today.",
   "box": "message"
  },
  {
   "id": "ev0488-26",
   "jp": "もしよかったら、寮まで一緒に帰らないか？",
-  "en": "",
+  "en": "If you like, shall we walk back to the dorms together?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0488-28",
   "jp": "いいよ。よろこんで！",
-  "en": "",
+  "en": "Sure. I'd love to!",
   "box": "message"
  },
  {
   "id": "ev0488-29",
   "jp": "そ、そうか！\\nでは、帰り支度をしてくるな。",
-  "en": "",
+  "en": "I-I see! Then I shall go and get ready to leave.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0488-30",
   "jp": "うん。また後で。",
-  "en": "",
+  "en": "Okay. See you in a bit.",
   "box": "message"
  },
  {
   "id": "ev0488-31",
   "jp": "この学校に転校してきて、\\nもうすぐ１年か‥‥。早かったなあ。",
-  "en": "",
+  "en": "It's been almost a year since I transferred to this school... It went by so fast.",
   "box": "message"
  },
  {
   "id": "ev0488-34",
   "jp": "僕が隣に座るのをあんなに嫌がっていた柴さんと\\nこうして一緒に歩いているってのも不思議だよね。",
-  "en": "",
+  "en": "You hated having me sit next to you so much, and now here we are, walking together. Funny, isn't it, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0488-35",
   "jp": "あの時はすまなかったな。",
-  "en": "",
+  "en": "I am sorry for the way I was then.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0488-36",
   "jp": "いいんだよ。",
-  "en": "",
+  "en": "It's okay.",
   "box": "message"
  },
  {
   "id": "ev0488-37",
   "jp": "何故だろう？\\n君と一緒だととても落ち着くんだ。",
-  "en": "",
+  "en": "I wonder why? When I am with you, I feel so very much at ease.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0488-38",
   "jp": "これまで私は男子と関わることを避けてきた。\\n近づくだけで私の力が穢されるような気がしてな。",
-  "en": "",
+  "en": "Until now, I have avoided any dealings with boys. I felt that merely being near them would defile my power.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0488-39",
   "jp": "‥‥{family}君。\\n君とだったら私は‥‥。",
-  "en": "",
+  "en": "...{family}-kun. If it were with you, I would...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0488-40",
   "jp": "僕とだったら？",
-  "en": "",
+  "en": "If it were with me?",
   "box": "message"
  },
  {
   "id": "ev0488-41",
   "jp": "あっ！いや‥‥。",
-  "en": "",
+  "en": "Ah! No...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0488-42",
   "jp": "何でもない！気にしないでくれ！",
-  "en": "",
+  "en": "It is nothing! Please pay it no mind!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0488-43",
   "jp": "（柴さんはその後、うつむいたまま\\n　黙りこくってしまったけれど‥‥。）",
-  "en": "",
+  "en": "(After that, Shiba-san kept her head down and didn't say another word, but...)",
   "box": "message"
  },
  {
   "id": "ev0488-44",
   "jp": "柴さん、また明日ね！",
-  "en": "",
+  "en": "See you tomorrow, Shiba-san!",
   "box": "message"
  },
  {
   "id": "ev0488-45",
   "jp": "ああ‥‥また明日。",
-  "en": "",
+  "en": "Yes... Until tomorrow.",
   "box": "message",
   "speaker": "美波"
  }

@@ -2,128 +2,128 @@
  {
   "id": "ev0628-20",
   "jp": "今回だけ特別であるぞ。\\nおぬしにしつこくつきまとわれても困るのでな。",
-  "en": "",
+  "en": "This is a special exception, for this one time only. I cannot have you pestering me forever.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0628-24",
   "jp": "はあ、アリアちゃん様～！\\nありがたや～！　ありがたや～！",
-  "en": "",
+  "en": "Ohhh, Aria-chan-samaaa! Bless youuu! Bless youuu!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0628-27",
   "jp": "やあ、史緒ちゃんにアリア。\\n一体どうしたの？",
-  "en": "",
+  "en": "Hey, Shio-chan, Aria. What's going on?",
   "box": "message"
  },
  {
   "id": "ev0628-28",
   "jp": "あっ！　{given}くん！",
-  "en": "",
+  "en": "Ah! {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0628-30",
   "jp": "おお、{given}ではないか。\\nこやつから頼まれていた物が完成してな。",
-  "en": "",
+  "en": "Oho, if it is not {given}. The thing this one requested of me is now complete.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0628-32",
   "jp": "{given}くん、見てよ♪\\n待つこと三日。ついにアリアちゃんからもらったの！",
-  "en": "",
+  "en": "{given}-kun, look, look♪ I waited three whole days, and I finally got it from Aria-chan!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0628-33",
   "jp": "何だい？　そのブレスレットは？",
-  "en": "",
+  "en": "What is it? That bracelet?",
   "box": "message"
  },
  {
   "id": "ev0628-34",
   "jp": "これをつけているとカード運が上昇するんだー！",
-  "en": "",
+  "en": "If I wear this, my luck with cards goes up!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0628-35",
   "jp": "さて、練成に掛かった費用であるが‥‥。\\nこれが請求書だ。",
-  "en": "",
+  "en": "Now then, as to the cost of its alchemy... Here is the bill.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0628-36",
   "jp": "金銭など、わたしにはどうでもよいことであるが、\\n社会のルールは守らねばならんからな。",
-  "en": "",
+  "en": "Money and the like mean nothing to me, but one must abide by the rules of society.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0628-38",
   "jp": "どれどれ？\\nゼ、ゼロが６個‥‥。",
-  "en": "",
+  "en": "Lemme see, lemme see! S-Six zeros...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0628-39",
   "jp": "ア、アリアちゃん‥‥１０万円は‥‥。",
-  "en": "",
+  "en": "A-Aria-chan... A hundred thousand yen is...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0628-41",
   "jp": "史緒ちゃん、ゼロが６個は１００万円だよ！\\nちょっとアリア！　高校生が払える額じゃないよ！",
-  "en": "",
+  "en": "Shio-chan, six zeros is a million yen! Hold on, Aria! No high schooler can pay that much!",
   "box": "message"
  },
  {
   "id": "ev0628-42",
   "jp": "運命の人である{given}の頼みであれば、\\n無償で与えていたがな。こやつにそんな義理はない。",
-  "en": "",
+  "en": "Had {given}, my destined one, asked it of me, I would have given it for free. But I owe this one no such favor.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0628-43",
   "jp": "うう、{given}くん‥‥いいの。ありがとう。\\n私、ヴァイスシュヴァルツが強くなるのなら‥‥。",
-  "en": "",
+  "en": "Ngh, {given}-kun... It's okay. Thank you. If it makes me stronger at Weiss Schwarz, then I'll...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0628-45",
   "jp": "学園の裏バイトに手を出してでも、\\nアリアちゃんに返すから！",
-  "en": "",
+  "en": "I'll pay you back, Aria-chan, even if I have to take one of the academy's shady jobs!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0628-46",
   "jp": "（う、裏バイトって何だ！？）",
-  "en": "",
+  "en": "(Sh-Shady jobs!? What's that supposed to mean!?)",
   "box": "message"
  },
  {
   "id": "ev0628-47",
   "jp": "二人ともストーップ！！",
-  "en": "",
+  "en": "Both of you, STOOOP!!",
   "box": "message"
  },
  {
   "id": "ev0628-48",
   "jp": "（何とか二人を説得し、史緒ちゃんは\\n　幸運のブレスレットを買うのを諦めた。）",
-  "en": "",
+  "en": "(I somehow managed to talk them both down, and Shio-chan gave up on buying the bracelet of luck.)",
   "box": "message"
  }
 ]

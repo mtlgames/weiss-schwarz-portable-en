@@ -217,7 +217,7 @@
  {
   "id": "ev0269-83",
   "jp": "そなた、過去に３人の女子と付き合い、\\nいずれも二股で破局しておるな。",
-  "en": "You have dated 3 girls in the past, and every one of them ended in ruin over your two-timing.",
+  "en": "You have dated three girls before her. All three relationships ended because you were two-timing them.",
   "box": "message",
   "speaker": "アリア"
  },
@@ -259,7 +259,7 @@
  {
   "id": "ev0269-90",
   "jp": "話やったら、事務所の方で伺いまひょか。\\n（天啓通りのセリフだけど‥‥大丈夫か？）",
-  "en": "Ya got somethin' to say, pal, how's about we hear it down at the office? (That's the line from the revelation, but... will it work?)",
+  "en": "Got somethin' to say, pal? Let's hear it down at the office. (Just like the revelation from heaven said... Will it work?)",
   "box": "message"
  },
  {
@@ -386,7 +386,7 @@
  {
   "id": "ev0269-116",
   "jp": "ふむ‥‥では、天啓の指示を仰ぐとしよう。",
-  "en": "Hmm... Then let us seek the guidance of a revelation.",
+  "en": "Hmm... Then let us seek guidance from a revelation from heaven.",
   "box": "message",
   "speaker": "アリア"
  },

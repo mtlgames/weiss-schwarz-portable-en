@@ -2,71 +2,71 @@
  {
   "id": "ev0655-20",
   "jp": "こんにちは、アリア。",
-  "en": "",
+  "en": "Hello, Aria.",
   "box": "message"
  },
  {
   "id": "ev0655-24",
   "jp": "うむ。こんにちはだ、{given}。",
-  "en": "",
+  "en": "Mm. Hello to you, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0655-26",
   "jp": "ところでさ、アリアってどんなＴＶ番組観るの？",
-  "en": "",
+  "en": "By the way, Aria, what kind of TV shows do you watch?",
   "box": "message"
  },
  {
   "id": "ev0655-27",
   "jp": "ＴＶなど見ぬぞ。",
-  "en": "",
+  "en": "I do not watch TV.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0655-29",
   "jp": "ＴＶなど観ても仕方がない‥‥\\n時間のムダ、それだけのことだ。",
-  "en": "",
+  "en": "There is no point in watching TV... It is a waste of time, and that is all.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0655-30",
   "jp": "へ、へえ‥‥。でも、色々と知りたいことが\\nある場合は？　ニュースくらいは‥‥。",
-  "en": "",
+  "en": "O-Oh... But what about when there are things you want to know? You must at least watch the news...",
   "box": "message"
  },
  {
   "id": "ev0655-31",
   "jp": "そのような時には、この水晶玉で\\n情報を収集すればよいのだ。",
-  "en": "",
+  "en": "At times like that, I need only gather information with this crystal ball.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0655-32",
   "jp": "え～と‥‥。\\n（できるの、そんなこと？）",
-  "en": "",
+  "en": "Umm... (Can you even do that?)",
   "box": "message"
  },
  {
   "id": "ev0655-33",
   "jp": "（ＴＶを観ないなんて、\\n　アリアって変わってるなあ。）",
-  "en": "",
+  "en": "(Not watching TV... Aria sure is different.)",
   "box": "message"
  },
  {
   "id": "ev0655-34",
   "jp": "（僕なんて、もしＴＶが無かったら\\n　暇で暇で仕方なくて、間がもたないよ。）",
-  "en": "",
+  "en": "(If I didn't have TV, I'd be so bored out of my mind, I wouldn't know what to do with myself.)",
   "box": "message"
  },
  {
   "id": "ev0655-35",
   "jp": "（水晶玉で情報収集ってのが、\\n　なんか気になるけど‥‥。）",
-  "en": "",
+  "en": "(I'm kind of curious about that gathering information with a crystal ball thing, though...)",
   "box": "message"
  }
 ]

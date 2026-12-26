@@ -2,85 +2,85 @@
  {
   "id": "ev0683-19",
   "jp": "おお、{given}。\\nこんにちはなのだ。",
-  "en": "",
+  "en": "Ooh, {given}. Hello to you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0683-23",
   "jp": "ああ、こんにちは、アリア。",
-  "en": "",
+  "en": "Oh, hello, Aria.",
   "box": "message"
  },
  {
   "id": "ev0683-25",
   "jp": "そういえば、もうすぐ卒業式だね。",
-  "en": "",
+  "en": "Come to think of it, the graduation ceremony's coming up soon.",
   "box": "message"
  },
  {
   "id": "ev0683-26",
   "jp": "うむ。そうであるな‥‥。",
-  "en": "",
+  "en": "Mm. So it is...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0683-28",
   "jp": "（あれ、いつもと様子が違うぞ‥‥。）",
-  "en": "",
+  "en": "(Huh? She's not acting like she usually does...)",
   "box": "message"
  },
  {
   "id": "ev0683-29",
   "jp": "どうしたの？　あんまり元気ないみたいだけど。",
-  "en": "",
+  "en": "What's wrong? You don't seem to have much energy.",
   "box": "message"
  },
  {
   "id": "ev0683-30",
   "jp": "菜々が卒業してしまうのが、さびしいのだ。\\n別離など一時的なものとは理解しているが‥‥。",
-  "en": "",
+  "en": "It makes me sad that Nana will graduate. I do understand that a parting is but a temporary thing, and yet...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0683-31",
   "jp": "理論でいくら否定しても、\\nこの気持ちは抑えられないのだ‥‥。",
-  "en": "",
+  "en": "No matter how much I deny it with theory, I cannot hold back this feeling...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0683-32",
   "jp": "（呉尾先輩‥‥いい人だもんな。\\n　僕だってさびしいよ。）",
-  "en": "",
+  "en": "(Kureo-senpai... She really is a good person. I'm sad about it, too.)",
   "box": "message"
  },
  {
   "id": "ev0683-33",
   "jp": "そうだよね。お世話になった先輩たちと\\n別れるのはさびしいよね‥‥僕だって‥‥",
-  "en": "",
+  "en": "Yeah. It's sad saying goodbye to all the senpai who've looked after us... Even I feel...",
   "box": "message"
  },
  {
   "id": "ev0683-34",
   "jp": "いいや、そんなことはないぞ？\\nなにを言っておる、{given}。",
-  "en": "",
+  "en": "No, not at all. What are you talking about, {given}?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0683-37",
   "jp": "わたしがさびしいのは、あくまで菜々の卒業であって\\n他の連中など知った事ではない。",
-  "en": "",
+  "en": "What makes me sad is Nana's graduation and nothing else. The rest of them are no concern of mine.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0683-38",
   "jp": "え～と‥‥。\\n（やっぱりそうなるのか、アリアだと‥‥。）",
-  "en": "",
+  "en": "Ummm... (So that's how it goes, huh? With Aria, anyway...)",
   "box": "message"
  }
 ]

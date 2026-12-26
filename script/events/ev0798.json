@@ -2,58 +2,58 @@
  {
   "id": "ev0798-23",
   "jp": "（あっ、柴さんだ‥‥。\\n　こんな所で何してるんだろ？）",
-  "en": "",
+  "en": "(Oh, it's Shiba-san... What's she doing in a place like this?)",
   "box": "message"
  },
  {
   "id": "ev0798-25",
   "jp": "（何か書きものをしているみたいだ。\\n　ちょっと声をかけてみるか。）",
-  "en": "",
+  "en": "(Looks like she's writing something. Maybe I'll go say hi.)",
   "box": "message"
  },
  {
   "id": "ev0798-28",
   "jp": "お、お、お、驚かさないでくれ！\\n{family}君！",
-  "en": "",
+  "en": "D-D-Do not startle me like that, {family}-kun!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0798-29",
   "jp": "何か書いていたみたいだけど？",
-  "en": "",
+  "en": "It looked like you were writing something...",
   "box": "message"
  },
  {
   "id": "ev0798-30",
   "jp": "い、いや、これは‥‥。",
-  "en": "",
+  "en": "N-No, this is...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0798-31",
   "jp": "便せんみたいだったけど、\\n誰かに手紙でも書いていたの？",
-  "en": "",
+  "en": "It looked like stationery. Were you writing somebody a letter?",
   "box": "message"
  },
  {
   "id": "ev0798-34",
   "jp": "柴さん？　どうしたの？\\nねえねえ、教えてよー！",
-  "en": "",
+  "en": "Shiba-san? What's the matter? Come on, tell meee!",
   "box": "message"
  },
  {
   "id": "ev0798-35",
   "jp": "‥‥鋭いのか‥‥無神経なのか‥‥。\\n判断に苦しむよ‥‥。ハア‥‥。",
-  "en": "",
+  "en": "...Are you perceptive... or merely insensitive...? I am at a loss to judge... Haah...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0798-36",
   "jp": "（ピンクのハートマークだらけの便せんに毛筆‥‥。\\n　いったい、どんな内容の手紙なんだろう？）",
-  "en": "",
+  "en": "(Brush calligraphy on stationery covered in pink hearts... What on earth does that letter say?)",
   "box": "message"
  }
 ]

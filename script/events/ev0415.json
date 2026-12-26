@@ -2,91 +2,91 @@
  {
   "id": "ev0415-18",
   "jp": "やあ、涼花。さっきまで、なんの練習してたの？",
-  "en": "",
+  "en": "Hey, Suzuka. What were you practicing until just now?",
   "box": "message"
  },
  {
   "id": "ev0415-22",
   "jp": "卒業式で歌う校歌の特別バージョンだよ。",
-  "en": "",
+  "en": "A special version of the school song. We're singing it at the graduation ceremony.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0415-24",
   "jp": "音楽部の子に頼まれちゃってね、\\n在校生で特別ユニットを組むことになったんだ。",
-  "en": "",
+  "en": "A girl from the music club asked me. Some of us who aren't graduating are putting together a special group.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0415-25",
   "jp": "へえ、すごいじゃないか。頑張れよ。",
-  "en": "",
+  "en": "Wow, that's great. Good luck.",
   "box": "message"
  },
  {
   "id": "ev0415-26",
   "jp": "うん、頑張るね！",
-  "en": "",
+  "en": "Thanks, I'll do my best!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0415-28",
   "jp": "だけど、先輩たちが学園からいなくなるなんて、\\nさびしいなあ。",
-  "en": "",
+  "en": "But I'm going to miss our senpai when they're gone from the academy.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0415-30",
   "jp": "そうだね…‥。\\n僕もさびしいな‥‥。",
-  "en": "",
+  "en": "Yeah... I'll miss them, too...",
   "box": "message"
  },
  {
   "id": "ev0415-31",
   "jp": "でも、涼花にとっては長い付き合いだから、\\n余計にそう感じるんだろうね。",
-  "en": "",
+  "en": "But you've known them for so long, Suzuka. I bet that makes it even harder.",
   "box": "message"
  },
  {
   "id": "ev0415-32",
   "jp": "初等部からずっと上級生だった人たちだからね‥‥。",
-  "en": "",
+  "en": "They've been the older kids ever since the elementary school division, after all...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0415-34",
   "jp": "卒業式で泣いちゃいそうだよな、涼花は。",
-  "en": "",
+  "en": "You look like you're going to cry at the graduation ceremony, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0415-35",
   "jp": "歌ってる時、泣かないように頑張らなくちゃね。",
-  "en": "",
+  "en": "I'll have to do my best not to cry while I'm singing.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0415-36",
   "jp": "おーい、頑張るところがすり替わってるぞー。",
-  "en": "",
+  "en": "Heeey, that's not what you're supposed to be doing your best at.",
   "box": "message"
  },
  {
   "id": "ev0415-37",
   "jp": "（卒業式か‥‥。）",
-  "en": "",
+  "en": "(The graduation ceremony, huh...)",
   "box": "message"
  },
  {
   "id": "ev0415-38",
   "jp": "（絶対泣くと思うね、涼花は。）",
-  "en": "",
+  "en": "(I bet Suzuka's definitely going to cry.)",
   "box": "message"
  }
 ]

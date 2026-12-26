@@ -2,461 +2,461 @@
  {
   "id": "ev0670-22",
   "jp": "（ようやく放課後だよ。\\n　さて、なにして過ごそうかな。）",
-  "en": "",
+  "en": "(School's finally out. Now, how should I spend my time?)",
   "box": "message"
  },
  {
   "id": "ev0670-26",
   "jp": "やっと見つけたのだ、{given}。",
-  "en": "",
+  "en": "At last I have found you, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-28",
   "jp": "僕になにか用事でもあるのかい、アリア。",
-  "en": "",
+  "en": "Do you need me for something, Aria?",
   "box": "message"
  },
  {
   "id": "ev0670-29",
   "jp": "うむ、大いにありなのだ。",
-  "en": "",
+  "en": "Mm, I most certainly do.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-31",
   "jp": "わたしと共に、これらの物品を集めてほしいのだ。\\n重要な魔術の儀式に使用するものたちなのだ。",
-  "en": "",
+  "en": "I want you to gather these articles with me. They are to be used in an important magic ritual.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-32",
   "jp": "（魔術の儀式か‥‥どれどれ？\\n　メモにあるのは、意外と普通だな‥‥どれも。）",
-  "en": "",
+  "en": "(A magic ritual, huh...? Let's see... The things on this list are surprisingly normal... All of them.)",
   "box": "message"
  },
  {
   "id": "ev0670-33",
   "jp": "これなら集めやすそうだし、いいよ手伝うよ。\\n荷物持ちは必要だろうしね。",
-  "en": "",
+  "en": "These look easy enough to get, so sure, I'll help. You'll need somebody to carry it all, right?",
   "box": "message"
  },
  {
   "id": "ev0670-34",
   "jp": "おお、そう言ってくれると信じておったぞ。\\n感謝するのだ{given}よ！",
-  "en": "",
+  "en": "Ooh, I had faith that you would say so. You have my gratitude, {given}!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-35",
   "jp": "（というわけで、アリアの物集めに\\n　付き合うことになった。）",
-  "en": "",
+  "en": "(And so, I ended up tagging along to help Aria gather her things.)",
   "box": "message"
  },
  {
   "id": "ev0670-36",
   "jp": "あ、呉尾先輩、こんにちは。",
-  "en": "",
+  "en": "Oh, hello, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0670-37",
   "jp": "こんにちはなのだ、菜々よ。",
-  "en": "",
+  "en": "Hello to you, Nana.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-39",
   "jp": "ふたりとも、ごきげんよう。",
-  "en": "",
+  "en": "Good day to you both.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0670-41",
   "jp": "では早速、例のものを渡してほしいのだ。",
-  "en": "",
+  "en": "Then without further ado, I would like you to hand over the item in question.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-43",
   "jp": "ええ、一番いいものを見繕っておきましたよ。",
-  "en": "",
+  "en": "Yes, I picked out the very best one for you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0670-45",
   "jp": "（ん？　どういうこと？）",
-  "en": "",
+  "en": "(Hm? What's going on?)",
   "box": "message"
  },
  {
   "id": "ev0670-46",
   "jp": "おお、菜々よ。感謝するのだ！",
-  "en": "",
+  "en": "Ooh, Nana. I am grateful!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-48",
   "jp": "いいんですよ。アリアちゃんの頼みですから。\\nあと、いれ方は中に説明書きがありますからね。",
-  "en": "",
+  "en": "Think nothing of it. You asked me, after all, Aria-chan. Oh, and there are instructions inside on how to brew it.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0670-49",
   "jp": "うむ、菜々の指示通りに遂行してみせようぞ。",
-  "en": "",
+  "en": "Mm, I shall carry it out exactly as you instruct, Nana.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-50",
   "jp": "では、次に向かおうか{given}よ。",
-  "en": "",
+  "en": "Now then, shall we move on to the next one, {given}?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-51",
   "jp": "え、う、うん。\\nそれでは呉尾先輩。僕らはこれで。",
-  "en": "",
+  "en": "Huh? Uh, sure. Well, Kureo-senpai, we'll be going now.",
   "box": "message"
  },
  {
   "id": "ev0670-52",
   "jp": "うふふふ。頑張って、アリアちゃん。",
-  "en": "",
+  "en": "Ufufufu. Do your best, Aria-chan.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0670-54",
   "jp": "あれ？　涼花じゃないか。\\n（もしかして、呉尾先輩と同じパターン？）",
-  "en": "",
+  "en": "Huh? Hey, it's Suzuka. (Is this going to go the same way it did with Kureo-senpai?)",
   "box": "message"
  },
  {
   "id": "ev0670-56",
   "jp": "{given}くんにアリアちゃん、こんにちは。\\nもう、待ちくたびれちゃったよ～。",
-  "en": "",
+  "en": "Hello, {given}-kun, Aria-chan. Geez, I got tired of waiting for you~",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0670-58",
   "jp": "？\\nねえ涼花、それってどういう‥‥",
-  "en": "",
+  "en": "? Hey, Suzuka, what do you mean by...",
   "box": "message"
  },
  {
   "id": "ev0670-59",
   "jp": "す、涼花！\\n頼んでおいたものを、速やかに渡すのだ！",
-  "en": "",
+  "en": "S-Suzuka! Hand over what I asked you for, and be quick about it!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-61",
   "jp": "ああ、ゴメンゴメン‥‥はいはい、これだよ？",
-  "en": "",
+  "en": "Oh, sorry, sorry... Okay, okay, here you go!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0670-63",
   "jp": "しかと受け取ったぞ。ありがとうなのだ。",
-  "en": "",
+  "en": "I have duly received it. I thank you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-66",
   "jp": "それよりも‥‥あとで話、聞かせてね？",
-  "en": "",
+  "en": "More importantly... tell me all about it later, okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0670-68",
   "jp": "う、うむ‥‥しかと心得たのだ。",
-  "en": "",
+  "en": "M-Mm... Duly understood.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-69",
   "jp": "あのー‥‥おふたりさん？\\n一体これはどういう‥‥",
-  "en": "",
+  "en": "Um... Excuse me, you two? What exactly is...",
   "box": "message"
  },
  {
   "id": "ev0670-70",
   "jp": "さ、さあ！　必要な物品は全てそろった。\\n次はいよいよ儀式の場に向かうぞ！",
-  "en": "",
+  "en": "N-Now then! We have all the necessary articles. At long last, it is time to head for the place of the ritual!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-71",
   "jp": "ついてくるのだ、{given}！",
-  "en": "",
+  "en": "Follow me, {given}!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-72",
   "jp": "あ、ちょっと待ってよアリア。\\nじゃあ涼花、またね。",
-  "en": "",
+  "en": "Hey, wait up, Aria! Well, see you later, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0670-73",
   "jp": "いやあ～、青春だねえ。",
-  "en": "",
+  "en": "Ahh, to be young~",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0670-74",
   "jp": "（アリアに引き連れられて向かった儀式の場、\\n　それは‥‥。）",
-  "en": "",
+  "en": "(The place of the ritual that Aria led me to was...)",
   "box": "message"
  },
  {
   "id": "ev0670-75",
   "jp": "アリア‥‥ここ、僕の部屋の前なんだけど？",
-  "en": "",
+  "en": "Aria... This is the door to my room, you know?",
   "box": "message"
  },
  {
   "id": "ev0670-76",
   "jp": "うむ、そうとも言うな。\\nでは、入るぞ。",
-  "en": "",
+  "en": "Mm, it is also known by that name. Now then, let us go in.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-78",
   "jp": "え、どういうこと？\\n儀式って僕の部屋でするの？",
-  "en": "",
+  "en": "Huh? What do you mean? We're doing the ritual in my room?",
   "box": "message"
  },
  {
   "id": "ev0670-79",
   "jp": "そうだが‥‥もし、もしもだな。\\n{given}が嫌だというなら‥‥",
-  "en": "",
+  "en": "We are, but... if, just if, you do not want to, {given}...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-80",
   "jp": "うん、じゃあ入ろうか。",
-  "en": "",
+  "en": "Okay, let's go in, then.",
   "box": "message"
  },
  {
   "id": "ev0670-81",
   "jp": "よいのか？",
-  "en": "",
+  "en": "Is it all right?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-82",
   "jp": "ま、ここまできたら、儀式ってのがどんななのか\\n知りたいしね。乗りかかった船ってヤツだよ。",
-  "en": "",
+  "en": "Well, now that we've come this far, I want to know what this ritual's like. In for a penny, in for a pound, as they say.",
   "box": "message"
  },
  {
   "id": "ev0670-83",
   "jp": "（それに、呉尾先輩や涼花がわざわざ協力して\\n　くれてたみたいだし、無下にはできないな。）",
-  "en": "",
+  "en": "(Besides, it looks like Kureo-senpai and Suzuka went out of their way to help. I can't just brush her off.)",
   "box": "message"
  },
  {
   "id": "ev0670-84",
   "jp": "では、早速儀式を始めるのだ！",
-  "en": "",
+  "en": "Then let us begin the ritual at once!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-85",
   "jp": "（かくして、アリアの謎の儀式が\\n　僕の部屋で始められた‥‥。）",
-  "en": "",
+  "en": "(And thus, Aria's mysterious ritual got underway in my room...)",
   "box": "message"
  },
  {
   "id": "ev0670-86",
   "jp": "（台所に立ったアリアが、涼花から受け取った\\n　包みを開け、そこから食材を取り出す。）",
-  "en": "",
+  "en": "(Standing in the kitchen, Aria opens the package she got from Suzuka and takes some ingredients out of it.)",
   "box": "message"
  },
  {
   "id": "ev0670-87",
   "jp": "（その食材を包丁で切りさばく合間に、\\n　今度は呉尾先輩から受け取った袋を開ける。）",
-  "en": "",
+  "en": "(In between chopping them up with a knife, she opens the bag she got from Kureo-senpai.)",
   "box": "message"
  },
  {
   "id": "ev0670-88",
   "jp": "（中身は紅茶の葉らしい‥‥、ポットやカップの\\n　用意をするとお湯を沸かし始めた‥‥）",
-  "en": "",
+  "en": "(It seems to be black tea leaves... She got a pot and cups ready and started boiling some water...)",
   "box": "message"
  },
  {
   "id": "ev0670-89",
   "jp": "（あ、あれ？　これって本当に、魔術の儀式なの？\\n　むしろどうみても‥‥。）",
-  "en": "",
+  "en": "(H-Huh? Is this really a magic ritual? If anything, it looks an awful lot like...)",
   "box": "message"
  },
  {
   "id": "ev0670-90",
   "jp": "さあ、完成したのだ。\\n儀式の仕上げとして、一緒に食べるのだ。",
-  "en": "",
+  "en": "There, it is complete. As the final step of the ritual, we shall eat it together.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-91",
   "jp": "（テーブルの上には、アリアの作ったグラタンと、\\n　アリアのいれた紅茶が２人分並んでいる。）",
-  "en": "",
+  "en": "(On the table are the gratin Aria made and the tea Aria brewed, set out for two.)",
   "box": "message"
  },
  {
   "id": "ev0670-92",
   "jp": "（テーブルクロス代わりに、魔法陣の描かれた\\n　真黒な布が敷かれてるけど‥‥。）",
-  "en": "",
+  "en": "(In place of a tablecloth, there's a pitch-black cloth with a magic circle drawn on it, though...)",
   "box": "message"
  },
  {
   "id": "ev0670-93",
   "jp": "あの、アリア？　これが本当に‥‥儀式でいいの？\\n僕、食べるだけなんだけど。",
-  "en": "",
+  "en": "Um, Aria? Does this really... count as a ritual? All I'm doing is eating.",
   "box": "message"
  },
  {
   "id": "ev0670-94",
   "jp": "う、うむ‥‥。それで、よいのだ‥‥。\\nふたりで全部食べれば、儀式は完成なのだ。",
-  "en": "",
+  "en": "M-Mm... That is... all you need to do... Once the two of us have eaten everything, the ritual will be complete.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-95",
   "jp": "（よく分からないなあ‥‥魔術の儀式ってヤツは。\\n　なにか重大な意味が含まれてるのかもだけど。）",
-  "en": "",
+  "en": "(I don't really get magic rituals... Though maybe there's some profound meaning to it.)",
   "box": "message"
  },
  {
   "id": "ev0670-96",
   "jp": "（でもま、形はどうあれ、せっかくアリアが作った\\n　手料理‥‥食べないワケにはいかないよな。）",
-  "en": "",
+  "en": "(But hey, whatever form it takes, Aria went to the trouble of cooking for me... I can't not eat it, can I?)",
   "box": "message"
  },
  {
   "id": "ev0670-97",
   "jp": "じゃあ、冷めないうちに食べようかな。\\nいただきます、アリア。",
-  "en": "",
+  "en": "Well, I'd better eat it before it gets cold. Thanks for the food, Aria.",
   "box": "message"
  },
  {
   "id": "ev0670-98",
   "jp": "あ‥‥‥‥う、うむ！\\nいただきますなのだ♪",
-  "en": "",
+  "en": "Ah...... M-Mm! Thanks for the food!♪",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0670-99",
   "jp": "あのふたり、上手くいったかなあ‥‥。",
-  "en": "",
+  "en": "I wonder if things went well for those two...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0670-101",
   "jp": "きっと、大丈夫ですよ。\\nアリアちゃん、頑張ってましたし。",
-  "en": "",
+  "en": "I'm sure they'll be just fine. Aria-chan was trying so hard.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0670-103",
   "jp": "でも、涼花ちゃん。\\nあれはどういう儀式だったんですか？",
-  "en": "",
+  "en": "But tell me, Suzuka-chan. What sort of ritual was that?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0670-105",
   "jp": "いま、女の子の間で流行ってる、\\n恋のおまじないなんです。",
-  "en": "",
+  "en": "It's a love charm that's all the rage with the girls right now.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0670-106",
   "jp": "想い人と一緒に材料を知り合いから受け取って、\\nその人の部屋で料理を作って一緒に食べれば‥‥",
-  "en": "",
+  "en": "You and the one you love go and get the ingredients from people you know, then you cook in his room and eat it together...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0670-107",
   "jp": "なんと、幸せな未来が約束されちゃうって♪",
-  "en": "",
+  "en": "And presto, you're guaranteed a happy future!♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0670-108",
   "jp": "まあ。",
-  "en": "",
+  "en": "Oh my.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0670-109",
   "jp": "でも～、成功させるにはひとつだけ\\n条件があってですね‥‥。",
-  "en": "",
+  "en": "Buuut, for it to work, there's just one condition...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0670-110",
   "jp": "それは一体‥‥。",
-  "en": "",
+  "en": "And what might that be...?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0670-111",
   "jp": "相手にその計画の真意を気付かれちゃダメなんです。\\nでも、それは問題ないと思うんだけどね～。",
-  "en": "",
+  "en": "He can't find out what you're really up to. But I don't think that'll be a problem~",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0670-112",
   "jp": "どうしてですか？",
-  "en": "",
+  "en": "Why is that?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0670-113",
   "jp": "だって、{given}くん‥‥\\n超がつくほどニブいから。",
-  "en": "",
+  "en": "Because {given}-kun is... super-duper dense.",
   "box": "message",
   "speaker": "涼花"
  }

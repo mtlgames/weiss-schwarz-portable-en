@@ -2,418 +2,418 @@
  {
   "id": "ev0374-20",
   "jp": "アリア、こんな所でなにしてるの？\\n次の時間は僕たちのクラスが使うんだけど‥‥。",
-  "en": "",
+  "en": "Aria, what are you doing here? Our class is using this room next period...",
   "box": "message"
  },
  {
   "id": "ev0374-24",
   "jp": "{given}を待っておったのだ。",
-  "en": "",
+  "en": "I was waiting for you, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-26",
   "jp": "僕を？　なにか急な用事とか？",
-  "en": "",
+  "en": "For me? Is it something urgent?",
   "box": "message"
  },
  {
   "id": "ev0374-27",
   "jp": "これを、そなたに飲んでもらいたくてな。",
-  "en": "",
+  "en": "I would like you to drink this.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-28",
   "jp": "えーと‥‥なに、それ？\\n（いやーな予感‥‥。）",
-  "en": "",
+  "en": "Umm... What's that? (I've got a baaad feeling about this...)",
   "box": "message"
  },
  {
   "id": "ev0374-29",
   "jp": "超常グッズＮｏ．６９１、『万物対話ドリンク』だ。\\nさあ、飲むがよい。ゴクッと！",
-  "en": "",
+  "en": "Paranormal Gadget No. 691, 'All-Things Dialogue Drink'. Now, drink it. In one gulp!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-30",
   "jp": "ええっ、なんの説明もなしに！？",
-  "en": "",
+  "en": "What, without any explanation!?",
   "box": "message"
  },
  {
   "id": "ev0374-31",
   "jp": "ええっ、なんの説明もなしに！？\\n（つか、今、あらぬ空間から取り出さなかったか？）",
-  "en": "",
+  "en": "What, without any explanation!? (And did she just pull that out of thin air?)",
   "box": "message"
  },
  {
   "id": "ev0374-32",
   "jp": "説明など不要だ。理解不能な話を耳にして、\\n飲みとうなくなったら本末転倒ゆえ。",
-  "en": "",
+  "en": "No explanation is needed. If you heard something beyond your grasp and lost the will to drink, it would defeat the purpose.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-33",
   "jp": "恐ろしいモノじゃないだろうね？",
-  "en": "",
+  "en": "It's not something scary, is it?",
   "box": "message"
  },
  {
   "id": "ev0374-34",
   "jp": "‥‥大丈夫だ。理論上、副作用は出ない。",
-  "en": "",
+  "en": "...It is fine. In theory, there are no side effects.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-35",
   "jp": "今、一瞬、間が空いたぞ！\\nそれに、理論上ってなんだよ？",
-  "en": "",
+  "en": "You paused for a second just now! And what do you mean, 'in theory'?",
   "box": "message"
  },
  {
   "id": "ev0374-36",
   "jp": "ウダウダ抜かすでない！\\n細かい男は出世できぬぞ！",
-  "en": "",
+  "en": "Stop your grumbling! A man who frets over details will never get ahead in life!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-38",
   "jp": "逆ギレかよ！？\\n‥‥とにかく、説明してくれなきゃ飲めないよ。",
-  "en": "",
+  "en": "Why are you the one getting mad!? ...Anyway, I can't drink it unless you explain it.",
   "box": "message"
  },
  {
   "id": "ev0374-39",
   "jp": "あのさ、アリア‥‥。\\n人体実験はイヤだよ。マジ勘弁してくんないかな？",
-  "en": "",
+  "en": "Look, Aria... I don't want to be a human guinea pig. Give me a break here, seriously.",
   "box": "message"
  },
  {
   "id": "ev0374-40",
   "jp": "どうしても駄目か？\\nなあ、そなたしか頼める者はおらぬのだ。",
-  "en": "",
+  "en": "Is it truly out of the question? Please, there is no one but you that I can ask.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-42",
   "jp": "あ、甘えたってダメだよ‥‥。",
-  "en": "",
+  "en": "A-Acting all sweet won't work on me...",
   "box": "message"
  },
  {
   "id": "ev0374-43",
   "jp": "わたしと{given}の間ではないか。\\nなあなあ‥‥。",
-  "en": "",
+  "en": "Come now, think of all that we are to each other, {given}. Pleeease...?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-44",
   "jp": "（みんな見てるくせに、誰も助けてくれそうにない。\\n　‥‥こんな時に限って、天珀さんもいねーし。）",
-  "en": "",
+  "en": "(Everyone's watching, but nobody looks like they'll help. ...And of all times for Ameku-san not to be here.)",
   "box": "message"
  },
  {
   "id": "ev0374-45",
   "jp": "わ、わかった‥‥。\\nでも、簡単に説明だけはしてよ？",
-  "en": "",
+  "en": "A-All right... But at least give me a simple explanation, okay?",
   "box": "message"
  },
  {
   "id": "ev0374-46",
   "jp": "‥‥わ、わかったよ。飲むよ。\\n（アリアがそう言ってるんなら大丈夫だろ。）",
-  "en": "",
+  "en": "...A-All right, I'll drink it. (If Aria says so, it's probably fine.)",
   "box": "message"
  },
  {
   "id": "ev0374-47",
   "jp": "おお、飲んでくれるか！\\nえらいぞ、褒めてつかわす。",
-  "en": "",
+  "en": "Ooh, you will drink it for me! Good boy, you have my praise.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-49",
   "jp": "でも、簡単にどんなドリンクなのかの説明はしてよ。",
-  "en": "",
+  "en": "But at least give me a simple explanation of what kind of drink it is.",
   "box": "message"
  },
  {
   "id": "ev0374-50",
   "jp": "‥‥うむ。では、簡潔に１行で教えよう。\\nこれを飲めば非生物の心がわかるのだ。‥‥以上！",
-  "en": "",
+  "en": "...Mm. Then I shall tell you briefly, in one line. Drink this, and you will know the hearts of inanimate things. ...The end!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-51",
   "jp": "非生物の心～～っ！？\\n（マジっスか？）",
-  "en": "",
+  "en": "The hearts of inanimate things!? (Is she for real?)",
   "box": "message"
  },
  {
   "id": "ev0374-52",
   "jp": "非生物の心～～っ！？\\n（う、うさんくせー！）",
-  "en": "",
+  "en": "The hearts of inanimate things!? (Th-That's so fishy!)",
   "box": "message"
  },
  {
   "id": "ev0374-53",
   "jp": "（アリアは超常グッズって言ってたけど、\\n　とんでもグッズって方がピッタリだよな‥‥。）",
-  "en": "",
+  "en": "(Aria calls them Paranormal Gadgets, but I think Preposterous Gadgets suits them a lot better...)",
   "box": "message"
  },
  {
   "id": "ev0374-54",
   "jp": "成分の都合上、味の保証はしかねるが、\\n命の保証だけはしよう。",
-  "en": "",
+  "en": "Owing to the ingredients, I cannot vouch for the taste, but I will vouch for your life, if nothing else.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-55",
   "jp": "だけって‥‥。\\n‥‥ま、とにかく、飲んでも死なないわけだね？",
-  "en": "",
+  "en": "If nothing else...? ...Well, anyway, you mean it won't kill me if I drink it, right?",
   "box": "message"
  },
  {
   "id": "ev0374-56",
   "jp": "これこれ、早合点するでない。たとえ死んだとしても\\nすぐに蘇生してやるという意味だ。",
-  "en": "",
+  "en": "Now, now, do not jump to conclusions. I mean that even if you die, I shall revive you at once.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-57",
   "jp": "（‥‥悪夢だ。）",
-  "en": "",
+  "en": "(...This is a nightmare.)",
   "box": "message"
  },
  {
   "id": "ev0374-58",
   "jp": "さあ、グイッとゆけ。",
-  "en": "",
+  "en": "Come now, bottoms up.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-60",
   "jp": "うう‥‥。\\n（‥‥先立つ不幸をお許しください。）",
-  "en": "",
+  "en": "Ugh... (...Mom, Dad, please forgive me for going before you.)",
   "box": "message"
  },
  {
   "id": "ev0374-61",
   "jp": "ゴクゴクゴクゴク‥‥プハァ！\\n（‥‥の、飲んでしまった。）",
-  "en": "",
+  "en": "Glug, glug, glug, glug... Pwah! (...I-I drank it.)",
   "box": "message"
  },
  {
   "id": "ev0374-62",
   "jp": "おおーっ‥‥！\\n‥‥で、どうだ？",
-  "en": "",
+  "en": "Ooooh...! ...So, how is it?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-64",
   "jp": "‥‥いや、特になにも‥‥。",
-  "en": "",
+  "en": "...Um, nothing in particular...",
   "box": "message"
  },
  {
   "id": "ev0374-65",
   "jp": "そんなはずは‥‥！\\n‥‥いや、アレとアレは代用品だったからのう‥‥。",
-  "en": "",
+  "en": "That cannot be...! ...No, wait, I did use substitutes for this and that...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-66",
   "jp": "（サラッと恐ろしいことが聞こえたような‥‥。）",
-  "en": "",
+  "en": "(I think I just heard something terrifying slip out...)",
   "box": "message"
  },
  {
   "id": "ev0374-67",
   "jp": "‥‥失敗の原因はなんだ？　うーむ‥‥。",
-  "en": "",
+  "en": "...What was the cause of the failure? Hmmm...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-69",
   "jp": "あのさ‥‥次の時間は鉛筆デッサンだから、\\n今のうちに削っておきたいんだけど、いいかな？",
-  "en": "",
+  "en": "Hey... We're doing pencil sketches next period, so I'd like to sharpen mine now. Is that okay?",
   "box": "message"
  },
  {
   "id": "ev0374-70",
   "jp": "うむ、構わぬぞ。心ゆくまで削るがよい。",
-  "en": "",
+  "en": "Mm, I do not mind. Sharpen to your heart's content.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-71",
   "jp": "アリアも適当なところで教室に戻るんだよ？",
-  "en": "",
+  "en": "You should head back to your classroom before too long, too, okay, Aria?",
   "box": "message"
  },
  {
   "id": "ev0374-72",
   "jp": "わかっておる。",
-  "en": "",
+  "en": "I know that.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-73",
   "jp": "（さて、まずは２Ｂからっと‥‥。）",
-  "en": "",
+  "en": "(Now then, I'll start with the 2B...)",
   "box": "message"
  },
  {
   "id": "ev0374-75",
   "jp": "ウギャーーーーーッ！！",
-  "en": "",
+  "en": "GYAAAAAAAAH!!",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0374-76",
   "jp": "うわああっ！？　な、なんだ、今の絶叫は！？",
-  "en": "",
+  "en": "Whoaaa!? Wh-What was that scream just now!?",
   "box": "message"
  },
  {
   "id": "ev0374-77",
   "jp": "叫びとな？",
-  "en": "",
+  "en": "A scream, you say?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-79",
   "jp": "へっ？　‥‥今の、聞こえなかったの？",
-  "en": "",
+  "en": "Huh? ...You didn't hear that?",
   "box": "message"
  },
  {
   "id": "ev0374-80",
   "jp": "おおっ、それは間違いなく、その鉛筆の声だ！\\n付喪神とまではいかぬが、物にも心があるのだぞ！",
-  "en": "",
+  "en": "Ooh, that was the voice of that pencil, without a doubt! It may be no tsukumogami, but objects have hearts, too!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-81",
   "jp": "なっ‥‥！？　ちょっと待て！\\nそれじゃ、鉛筆を削るたびにアレを聞くのか！？",
-  "en": "",
+  "en": "Wha...!? Hang on a second! You mean I'm going to hear that every time I sharpen a pencil!?",
   "box": "message"
  },
  {
   "id": "ev0374-82",
   "jp": "案ずるな。５、６時間で効果は切れる。",
-  "en": "",
+  "en": "Fear not. The effect will wear off in 5 or 6 hours.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-84",
   "jp": "よかったよかった、大成功だ！\\nでは、戻るとするかのう。",
-  "en": "",
+  "en": "Splendid, splendid, a great success! Well then, I suppose I shall head back.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0374-86",
   "jp": "ちょ‥‥ア、アリア、待って‥‥",
-  "en": "",
+  "en": "W-Wait... A-Aria, hold on...",
   "box": "message"
  },
  {
   "id": "ev0374-88",
   "jp": "慌てふためくんじゃねーよ、みっともねー。\\n男たるモノ、どっしり構えてな。",
-  "en": "",
+  "en": "Quit your flailin', kid, it's a sorry sight. A real man stands firm.",
   "box": "message",
   "speaker": "イーゼル"
  },
  {
   "id": "ev0374-89",
   "jp": "え？　‥‥は、はあ‥‥。\\n（シブい声だ‥‥。）",
-  "en": "",
+  "en": "Huh? ...O-Oh, okay... (What a cool, gravelly voice...)",
   "box": "message"
  },
  {
   "id": "ev0374-91",
   "jp": "おい、もうちっとモチーフを見て、しっかり描けや！",
-  "en": "",
+  "en": "Hey, take a better look at your subject and draw it right, will ya!",
   "box": "message",
   "speaker": "２Ｂの鉛筆"
  },
  {
   "id": "ev0374-94",
   "jp": "美しく描いてくれないと許さないわよ！",
-  "en": "",
+  "en": "I won't forgive you unless you draw me beautifully!",
   "box": "message",
   "speaker": "うずくまるアフロディテ"
  },
  {
   "id": "ev0374-95",
   "jp": "ゼンショします‥‥。",
-  "en": "",
+  "en": "I shall endeavor to do so...",
   "box": "message"
  },
  {
   "id": "ev0374-96",
   "jp": "（結局この時間、有象無象の連中から岡目八目的な\\n　ダメ出しをくらい、描き直してばかりだった。）",
-  "en": "",
+  "en": "(In the end, I spent the whole period redrawing, while a rabble of objects picked my work apart from the sidelines.)",
   "box": "message"
  },
  {
   "id": "ev0374-97",
   "jp": "（あー‥‥早く帰りてー‥‥。）",
-  "en": "",
+  "en": "(Ahh... I wanna go home already...)",
   "box": "message"
  },
  {
   "id": "ev0374-98",
   "jp": "この程度で凹んでんじゃねーよ。世ン中にゃあなあ、\\nつれーことなんざ、たんまりあるんだぜ？",
-  "en": "",
+  "en": "Don't let a little thing like this get you down. The world's got a whole heap of hard times in store for ya, y'know?",
   "box": "message",
   "speaker": "イーゼル"
  },
  {
   "id": "ev0374-99",
   "jp": "は、はい‥‥。\\n（ムダにいい声だ‥‥。）",
-  "en": "",
+  "en": "Y-Yes, sir... (That voice is way cooler than it needs to be...)",
   "box": "message"
  },
  {
   "id": "ev0374-192",
   "jp": "一瞬、間が空いたぞ",
-  "en": "",
+  "en": "You paused for a second",
   "box": "choice"
  },
  {
   "id": "ev0374-193",
   "jp": "人体実験はイヤだよ",
-  "en": "",
+  "en": "I don't want to be a guinea pig",
   "box": "choice"
  },
  {
   "id": "ev0374-194",
   "jp": "‥‥わ、わかったよ",
-  "en": "",
+  "en": "...A-All right",
   "box": "choice"
  }
 ]

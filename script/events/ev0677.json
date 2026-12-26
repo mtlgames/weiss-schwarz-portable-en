@@ -2,118 +2,118 @@
  {
   "id": "ev0677-20",
   "jp": "おお、どうしたのだ。\\n{given}よ？",
-  "en": "",
+  "en": "Ooh, what is the matter, {given}?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0677-24",
   "jp": "あ、アリア。先生に頼まれてね、\\n実験器具を返却しにきたんだよ。",
-  "en": "",
+  "en": "Oh, Aria. A teacher asked me to return some lab equipment, so here I am.",
   "box": "message"
  },
  {
   "id": "ev0677-26",
   "jp": "なるほど、そうであったか。",
-  "en": "",
+  "en": "I see, so that is why.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0677-27",
   "jp": "そういえば、アリアはなんの競技に出るの？",
-  "en": "",
+  "en": "That reminds me, which event are you entering, Aria?",
   "box": "message"
  },
  {
   "id": "ev0677-28",
   "jp": "競技とな？　なにを言っておるのだ？",
-  "en": "",
+  "en": "Event, you say? What are you talking about?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0677-29",
   "jp": "やだなあアリア、競技って言ったら体育祭の\\nことだよ。アリアの応援するから教えてよ。",
-  "en": "",
+  "en": "Oh, come on, Aria. I mean the Sports Festival events. I'll be cheering for you, so tell me.",
   "box": "message"
  },
  {
   "id": "ev0677-30",
   "jp": "体育祭‥‥\\nああ、そのようなモノもあったな、確か。",
-  "en": "",
+  "en": "The Sports Festival... Ah, yes, I do believe there was some such thing.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0677-31",
   "jp": "そのようなモノって‥‥他人事じゃあないだろ？",
-  "en": "",
+  "en": "\"Some such thing\"...? It's not like it has nothing to do with you, you know.",
   "box": "message"
  },
  {
   "id": "ev0677-32",
   "jp": "他人事だぞ。\\nなぜなら、わたしは出ぬからな。",
-  "en": "",
+  "en": "It has nothing to do with me. For I shall not be taking part.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0677-33",
   "jp": "えっ？　どうしてさ？\\nまさか‥‥体の具合が悪いとか？",
-  "en": "",
+  "en": "Huh? Why not? Don't tell me... you're not feeling well?",
   "box": "message"
  },
  {
   "id": "ev0677-34",
   "jp": "いや、サボるからだ。",
-  "en": "",
+  "en": "No, because I am going to skip it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0677-35",
   "jp": "なっ！？\\n（堂々と言うことか、それって！？）",
-  "en": "",
+  "en": "Wha!? (Is that something to say so proudly!?)",
   "box": "message"
  },
  {
   "id": "ev0677-36",
   "jp": "ダメだぞアリア。そんなこと言っちゃ。\\nちゃんと行事には参加しないと。",
-  "en": "",
+  "en": "That's no good, Aria. You can't say things like that. You've got to take part in school events.",
   "box": "message"
  },
  {
   "id": "ev0677-37",
   "jp": "何故だ？　あのような行事、\\n出てもなんの得にもならんではないか？",
-  "en": "",
+  "en": "Why? Is there anything at all to be gained from taking part in such an event?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0677-38",
   "jp": "いや‥‥だから‥‥。\\n（こうなるとアリアは止められないぞ‥‥。）",
-  "en": "",
+  "en": "No, I mean... Look... (There's no stopping Aria once she gets like this...)",
   "box": "message"
  },
  {
   "id": "ev0677-39",
   "jp": "それよりも、そなたに聞かせたい話があるのだ！\\n心して聞くがよい。",
-  "en": "",
+  "en": "More importantly, there is something I want to tell you about! Listen, and listen well.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0677-42",
   "jp": "（このあと、アリアから太陽系に存在するらしい\\n　謎の未発見惑星についての講義を延々とされた。）",
-  "en": "",
+  "en": "(After that, Aria lectured me on and on about the mysterious undiscovered planets that supposedly exist in our solar system.)",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0677-43",
   "jp": "（っていうか、全部でいくつあるんだよ！\\n　太陽系内のノーカウントな謎惑星って‥‥。）",
-  "en": "",
+  "en": "(I mean, how many are there in all!? These uncounted mystery planets in the solar system...)",
   "box": "message"
  }
 ]

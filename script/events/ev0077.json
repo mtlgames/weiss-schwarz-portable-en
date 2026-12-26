@@ -2,329 +2,329 @@
  {
   "id": "ev0077-19",
   "jp": "（おっと‥‥今日の音楽もノスタルジックな方の\\n　音楽室を使うんだったな‥‥。）",
-  "en": "",
+  "en": "(Whoops... We're using the other music room again today, the nostalgic one...)",
   "box": "message"
  },
  {
   "id": "ev0077-22",
   "jp": "（んじゃ、そっちへ向かわなくちゃ‥‥。）",
-  "en": "",
+  "en": "(Okay, I'd better head over there...)",
   "box": "message"
  },
  {
   "id": "ev0077-23",
   "jp": "（あれ？　次の時間は音楽のはずなんだけど‥‥？）",
-  "en": "",
+  "en": "(Huh? I'm pretty sure next period is music...)",
   "box": "message"
  },
  {
   "id": "ev0077-24",
   "jp": "（ああ、そっか。今日はこのホールじゃなくて、\\n　第２音楽室を使うんだっけ。）",
-  "en": "",
+  "en": "(Oh, right. We're not in this hall today. We're using Music Room 2.)",
   "box": "message"
  },
  {
   "id": "ev0077-25",
   "jp": "（この個性的な建物ン中に、あえてノスタルジックに\\n　作られたって話だったけど‥‥どんなんだろ？）",
-  "en": "",
+  "en": "(I heard they built it to look nostalgic on purpose, inside this quirky building... I wonder what it's like?)",
   "box": "message"
  },
  {
   "id": "ev0077-26",
   "jp": "（ま、行けばわかるか‥‥。）",
-  "en": "",
+  "en": "(Well, I'll find out when I get there...)",
   "box": "message"
  },
  {
   "id": "ev0077-28",
   "jp": "‥‥いつ見ても素敵ですわ。",
-  "en": "",
+  "en": "...You are lovely every time I see you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0077-30",
   "jp": "（ん？　呉尾先輩‥‥？）",
-  "en": "",
+  "en": "(Hm? Is that Kureo-senpai...?)",
   "box": "message"
  },
  {
   "id": "ev0077-31",
   "jp": "（ここが第２音楽室か‥‥。）",
-  "en": "",
+  "en": "(So this is Music Room 2...)",
   "box": "message"
  },
  {
   "id": "ev0077-32",
   "jp": "（庶民としては、こっちの方がまだ馴染むよな。\\n　‥‥あまり教室と変わり映えしないけど。）",
-  "en": "",
+  "en": "(As a commoner, I feel more at home in this one. ...Though it's not much different from a regular classroom.)",
   "box": "message"
  },
  {
   "id": "ev0077-33",
   "jp": "（ん？　この声は呉尾先輩‥‥？）",
-  "en": "",
+  "en": "(Hm? That voice... Is it Kureo-senpai...?)",
   "box": "message"
  },
  {
   "id": "ev0077-36",
   "jp": "（‥‥誰と話してるんだろ？\\n　アレクサンドロスたちじゃなさそうだけど‥‥。）",
-  "en": "",
+  "en": "(...Who's she talking to? It doesn't sound like it's Alexandros and Ptolemaios...)",
   "box": "message"
  },
  {
   "id": "ev0077-37",
   "jp": "（‥‥まさか、バッハの肖像画じゃないよな？\\n　あの日の悪夢、再びなんてのは勘弁だぞ‥‥。）",
-  "en": "",
+  "en": "(...It's not the portrait of Bach, is it? Please, I don't want a repeat of that day's nightmare...)",
   "box": "message"
  },
  {
   "id": "ev0077-38",
   "jp": "（‥‥もしかして、バッハの肖像画と？\\n　って、まさかな‥‥。）",
-  "en": "",
+  "en": "(...Could it be the portrait of Bach? Nah, no way...)",
   "box": "message"
  },
  {
   "id": "ev0077-39",
   "jp": "それでは、私はこの辺りで失礼しますね。",
-  "en": "",
+  "en": "Well then, I must be going now.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0077-40",
   "jp": "あっ‥‥。",
-  "en": "",
+  "en": "Ah...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0077-41",
   "jp": "ええっと‥‥。\\n（まずいとこ見ちゃったかな‥‥？）",
-  "en": "",
+  "en": "Um... (Did I just see something I shouldn't have...?)",
   "box": "message"
  },
  {
   "id": "ev0077-42",
   "jp": "もしかして、今の、見てましたか‥‥？",
-  "en": "",
+  "en": "Did you, by any chance, see that just now...?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0077-43",
   "jp": "あのっ、そのっ‥‥なんと言いますか‥‥。",
-  "en": "",
+  "en": "Um, well... How should I put this...?",
   "box": "message"
  },
  {
   "id": "ev0077-44",
   "jp": "見てたんですね？",
-  "en": "",
+  "en": "You saw it, didn't you?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0077-45",
   "jp": "はいっ、すいません！！\\nバッハと喋ってたとこ、見ちゃいました‥‥。",
-  "en": "",
+  "en": "Yes, I'm sorry!! I saw you talking to Bach...",
   "box": "message"
  },
  {
   "id": "ev0077-46",
   "jp": "それなら仕方ありませんわ。\\n{family}君にお教えします。",
-  "en": "",
+  "en": "Then it cannot be helped. I shall tell you, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0077-47",
   "jp": "実は私‥‥\\n初等部の頃からバッハの肖像画が好きなんです。",
-  "en": "",
+  "en": "The truth is... I have been fond of Bach's portrait ever since I was in the elementary school division.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0077-48",
   "jp": "は？　はあ‥‥。\\n（もしかして、アリアはこのために‥‥？）",
-  "en": "",
+  "en": "Huh? O-Okay... (Could this be why Aria did that...?)",
   "box": "message"
  },
  {
   "id": "ev0077-49",
   "jp": "嬉しいことや、悲しいことがあると、\\n彼にいつも話し掛けてたんです‥‥。",
-  "en": "",
+  "en": "Whenever something happy or sad happened, I would always talk to him about it...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0077-50",
   "jp": "そ、そうなんですか‥‥。\\n（にしても、とんだカミングアウトを聞いた気が。）",
-  "en": "",
+  "en": "O-Oh, really...? (Still, I feel like I just heard one heck of a confession.)",
   "box": "message"
  },
  {
   "id": "ev0077-51",
   "jp": "は？　はあ‥‥。",
-  "en": "",
+  "en": "Huh? O-Okay...",
   "box": "message"
  },
  {
   "id": "ev0077-52",
   "jp": "そ、そうなんですか‥‥。\\n（とんだカミングアウトを聞いた気がするぞ‥‥。）",
-  "en": "",
+  "en": "O-Oh, really...? (I think I just heard one heck of a confession...)",
   "box": "message"
  },
  {
   "id": "ev0077-53",
   "jp": "‥‥それで、今日はどんな報告をバッハに？",
-  "en": "",
+  "en": "...So, what did you have to report to Bach today?",
   "box": "message"
  },
  {
   "id": "ev0077-54",
   "jp": "そ、それは秘密ですわ。",
-  "en": "",
+  "en": "Th-That is a secret.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0077-57",
   "jp": "アッ！　アアッ！",
-  "en": "",
+  "en": "Eek! Eeek!",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0077-58",
   "jp": "ア、アレクサンドロスったら‥‥\\nそこまでは、とても私の口からは言えませんわ！",
-  "en": "",
+  "en": "A-Alexandros, really... I could never bring myself to say such a thing!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0077-59",
   "jp": "（どんだけシンラツなことを言われたんだろ‥‥？）",
-  "en": "",
+  "en": "(I wonder just how harsh it was...?)",
   "box": "message"
  },
  {
   "id": "ev0077-60",
   "jp": "あの‥‥もしかして、年上が好みなんですか？",
-  "en": "",
+  "en": "Um... Does this mean you like older men?",
   "box": "message"
  },
  {
   "id": "ev0077-61",
   "jp": "べつに、そういうわけではありません‥‥。\\nただ純粋にバッハが好きなんです‥‥。",
-  "en": "",
+  "en": "No, it is not that, really... I am simply fond of Bach, purely and truly...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0077-63",
   "jp": "なるほど‥‥。\\n（ま、まあ、好みは人それぞれだしな‥‥。）",
-  "en": "",
+  "en": "I see... (W-Well, to each their own...)",
   "box": "message"
  },
  {
   "id": "ev0077-64",
   "jp": "他の肖像画ではダメなんですか？\\nシューベルトの方がイケメンだと思うんですけど。",
-  "en": "",
+  "en": "Wouldn't one of the other portraits do? I think Schubert's better-looking.",
   "box": "message"
  },
  {
   "id": "ev0077-65",
   "jp": "イケメンとか、そういう次元の話ではありません！\\nただ純粋にバッハが好きなんです！",
-  "en": "",
+  "en": "This is not about anything as shallow as looks! I am simply fond of Bach, purely and truly!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0077-67",
   "jp": "な、なるほど‥‥。\\n（ま、まあ、好みは人それぞれだしな‥‥。）",
-  "en": "",
+  "en": "I-I see... (W-Well, to each their own...)",
   "box": "message"
  },
  {
   "id": "ev0077-68",
   "jp": "‥‥にしても、初等部の頃からバッハって、\\nずいぶんシブいチョイスですよね‥‥。",
-  "en": "",
+  "en": "...Bach, all the way back in the elementary school division? You had pretty grown-up tastes, huh...",
   "box": "message"
  },
  {
   "id": "ev0077-69",
   "jp": "そんなことはありませんわ‥‥。\\n彼の髪、羊みたいで可愛いじゃないですか。",
-  "en": "",
+  "en": "Not at all... Isn't his hair adorable? It is just like a sheep's.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0077-71",
   "jp": "家で飼っていた羊たちを思い出してしまい、\\nつい、いろいろ話してしまうんです‥‥。",
-  "en": "",
+  "en": "It reminds me of the sheep we used to keep at home, and before I know it, I am telling him all sorts of things...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0077-72",
   "jp": "へ、へえー‥‥。",
-  "en": "",
+  "en": "O-Oh, I see...",
   "box": "message"
  },
  {
   "id": "ev0077-73",
   "jp": "（なんだ、中年親父好きじゃなかったんだ‥‥。\\n　ははっ、なんとなく、ほっとしたような‥‥。）",
-  "en": "",
+  "en": "(So she's not into middle-aged men after all... Haha, I'm kind of relieved, somehow...)",
   "box": "message"
  },
  {
   "id": "ev0077-75",
   "jp": "どうしました？",
-  "en": "",
+  "en": "Is something wrong?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0077-77",
   "jp": "いえ、バッハの隣のモーツァルトが\\n剥がれ掛かってるもんで、直してやろうかと‥‥",
-  "en": "",
+  "en": "No, it's just that Mozart, next to Bach, is coming off the wall, so I thought I'd fix him...",
   "box": "message"
  },
  {
   "id": "ev0077-78",
   "jp": "ぐぁっ！？　いてててて、画鋲が足に‥‥！！",
-  "en": "",
+  "en": "Gah!? Ow, ow, ow, ow, a thumbtack in my foot...!!",
   "box": "message"
  },
  {
   "id": "ev0077-79",
   "jp": "（しっかし、こんなご立派な学校で\\n　画鋲を踏むことになるとは思わなかったな‥‥。）",
-  "en": "",
+  "en": "(Man, I never thought I'd end up stepping on a thumbtack at such a fancy school...)",
   "box": "message"
  },
  {
   "id": "ev0077-80",
   "jp": "（つーか、庶民の学校でも\\n　なかなかないイベントなんだけど。）",
-  "en": "",
+  "en": "(Actually, that hardly ever happens even at schools for commoners.)",
   "box": "message"
  },
  {
   "id": "ev0077-194",
   "jp": "‥‥今日はどんな報告を？",
-  "en": "",
+  "en": "...What did you report today?",
   "box": "choice"
  },
  {
   "id": "ev0077-195",
   "jp": "年上が好みなんですか？",
-  "en": "",
+  "en": "Do you like older men?",
   "box": "choice"
  },
  {
   "id": "ev0077-196",
   "jp": "他の肖像画はダメですか？",
-  "en": "",
+  "en": "Wouldn't another portrait do?",
   "box": "choice"
  }
 ]

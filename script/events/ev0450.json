@@ -2,84 +2,84 @@
  {
   "id": "ev0450-20",
   "jp": "呉尾先輩！\\n噂に違わず、この学校の文化祭は凄かったですね。",
-  "en": "",
+  "en": "Kureo-senpai! This school's Culture Festival was as amazing as everyone said it would be.",
   "box": "message"
  },
  {
   "id": "ev0450-24",
   "jp": "楽しめたようで何よりです。",
-  "en": "",
+  "en": "I am so glad that you enjoyed it.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0450-26",
   "jp": "先輩はどうでしたか？",
-  "en": "",
+  "en": "How was it for you, senpai?",
   "box": "message"
  },
  {
   "id": "ev0450-27",
   "jp": "実は私は‥‥ほとんど寮の部屋にいたんです。",
-  "en": "",
+  "en": "To tell you the truth, I... spent most of it in my dorm room.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0450-28",
   "jp": "えっと‥‥どうされたんですか？",
-  "en": "",
+  "en": "Um... Did something happen?",
   "box": "message"
  },
  {
   "id": "ev0450-29",
   "jp": "アレクサンドロスの具合が悪くなってしまったので、\\n付きっきりで看病をしていたんです。",
-  "en": "",
+  "en": "Alexandros was feeling unwell, so I stayed at his side to nurse him.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0450-30",
   "jp": "そうでしたか。それは残念でしたね。",
-  "en": "",
+  "en": "Oh, I see. That's too bad.",
   "box": "message"
  },
  {
   "id": "ev0450-33",
   "jp": "いいんですよ、アレクサンドロス。謝らないで。\\nあなたが無事でいてくれるのが一番なんですから。",
-  "en": "",
+  "en": "It is all right, Alexandros. Please don't apologize. What matters most is that you are safe and sound.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0450-34",
   "jp": "先輩。\\nアレクサンドロス、とっても嬉しそうですね。",
-  "en": "",
+  "en": "Senpai, Alexandros looks really happy.",
   "box": "message"
  },
  {
   "id": "ev0450-36",
   "jp": "それでは、私はこの子たちと用があるので\\n失礼しますね。ごきげんよう。",
-  "en": "",
+  "en": "Well then, these two and I have something to do, so we shall be going. Good day to you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0450-38",
   "jp": "先輩、さようならです。",
-  "en": "",
+  "en": "Goodbye, senpai.",
   "box": "message"
  },
  {
   "id": "ev0450-39",
   "jp": "（さて、僕もそろそろ教室に戻るかな。）",
-  "en": "",
+  "en": "(Well, I guess I should head back to my classroom, too.)",
   "box": "message"
  },
  {
   "id": "ev0450-40",
   "jp": "（うー。‥‥用務員さん。\\n　ホースで水をまく時は周囲をよく見てください。）",
-  "en": "",
+  "en": "(Ugh... Mr. Janitor? Please watch where you're pointing that hose when you're spraying water.)",
   "box": "message"
  }
 ]

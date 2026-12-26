@@ -2,297 +2,297 @@
  {
   "id": "ev0284-24",
   "jp": "（よし、{eg}を誘ってみよう。\\n　そうと決まれば蒸し風呂からは緊急離脱だ！）",
-  "en": "",
+  "en": "(All right, I'll try inviting {eg}. Now that that's settled, it's time for an emergency escape from this steam bath!)",
   "box": "message"
  },
  {
   "id": "ev0284-27",
   "jp": "おはよう、{eg}。\\n今、朝食終わったの？",
-  "en": "",
+  "en": "Good morning, {eg}. Did you just finish breakfast?",
   "box": "message"
  },
  {
   "id": "ev0284-29",
   "jp": "うん！　ブランチは洋食にしてみたけど、\\nクロワッサンが極上の美味しさだったにゃあ♪",
-  "en": "",
+  "en": "Yup! I tried goin' Western for brunch, and the croissants were purrfectly scrumptious♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-31",
   "jp": "{given}さんは今から？",
-  "en": "",
+  "en": "You just gettin' here now, {given}-san?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-33",
   "jp": "いやいや、朝はもうとっくに食べ終わったよ。\\nここへは君を探して来ただけ。",
-  "en": "",
+  "en": "No, no, I finished breakfast ages ago. I only came here looking for you.",
   "box": "message"
  },
  {
   "id": "ev0284-34",
   "jp": "私を？　なにか用かや？",
-  "en": "",
+  "en": "For me? What business hast thou with me?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-36",
   "jp": "まあね。これから一緒に海にどうかなって。",
-  "en": "",
+  "en": "Well, I was wondering if you'd like to go to the beach together now.",
   "box": "message"
  },
  {
   "id": "ev0284-37",
   "jp": "海ですと！？　喜んで行くっすよ！！",
-  "en": "",
+  "en": "The beach, sayest thou!? I'd be happy to go!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-39",
   "jp": "じゃあ、１５分後に\\n校門で待ち合わせってことでいいかな？",
-  "en": "",
+  "en": "Then how about we meet at the school gate in 15 minutes?",
   "box": "message"
  },
  {
   "id": "ev0284-43",
   "jp": "思ったより空いててよかった。\\nそれより、{eg}はまだかな‥‥？",
-  "en": "",
+  "en": "I'm glad it's less crowded than I thought. Anyway, I wonder if {eg} will be here soon...",
   "box": "message"
  },
  {
   "id": "ev0284-47",
   "jp": "（のわっ！？\\n　{eg}の水着、強烈すぎる‥‥。）",
-  "en": "",
+  "en": "(Whoa!? That swimsuit of {eg}'s really makes an impact...)",
   "box": "message"
  },
  {
   "id": "ev0284-48",
   "jp": "あや？　顔が赤いけど、大丈夫？",
-  "en": "",
+  "en": "Oh my? Your face is red. You okay?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-50",
   "jp": "う、うん、大丈夫大丈夫。\\nちょっと日差しが強くて日焼けしただけだから。",
-  "en": "",
+  "en": "Y-Yeah, I'm fine, I'm fine. The sun's a little strong, so I just got sunburned.",
   "box": "message"
  },
  {
   "id": "ev0284-51",
   "jp": "だったら、早く海に入らないとね♪",
-  "en": "",
+  "en": "Then we'd better hurry up and get in the water♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-53",
   "jp": "うん、入ろ入ろ！",
-  "en": "",
+  "en": "Yeah, let's go in, let's go in!",
   "box": "message"
  },
  {
   "id": "ev0284-54",
   "jp": "その水着‥‥よく似合ってるよ。",
-  "en": "",
+  "en": "That swimsuit... It looks really good on you.",
   "box": "message"
  },
  {
   "id": "ev0284-55",
   "jp": "きゃははっ、ありがとうっす！\\nなかなかいいのがなくて、結構探したんすよ、これ。",
-  "en": "",
+  "en": "Kyahaha, thanks! I couldn't find any good ones, so I had to hunt around quite a bit for this.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-58",
   "jp": "それより、早く海に入ろうよ♪\\nこのままビーチにいたら黒焦げになりそうだし！",
-  "en": "",
+  "en": "Anyway, let's hurry up and get in the water♪ If we stay on the beach like this, we'll be burnt to a crisp!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-60",
   "jp": "ああ、そうだね。じゃあ、入ろっか！",
-  "en": "",
+  "en": "Yeah, you're right. Let's go in, then!",
   "box": "message"
  },
  {
   "id": "ev0284-61",
   "jp": "‥‥大胆な水着だけど、恥ずかしくない？",
-  "en": "",
+  "en": "...That's a pretty bold swimsuit. Isn't it embarrassing?",
   "box": "message"
  },
  {
   "id": "ev0284-62",
   "jp": "そーゆー発想はヨコシマな目で見てる証拠だね！\\n女の子に嫌われても知らないっすよ！？",
-  "en": "",
+  "en": "Thinkin' like that is proof your mind's in the wrong place! Don't come cryin' to me if girls start hatin' ya!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-67",
   "jp": "ってことで、その話はこれまで！\\nねえ、早く海に入ろうよ！",
-  "en": "",
+  "en": "So with that, this topic is closed! Hey, let's hurry up and get in the water!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-70",
   "jp": "あはははっ、\\nそれにしても、泳げる海ってのはいいっすねえ♪",
-  "en": "",
+  "en": "Ahahaha, man, it sure is great havin' a sea ya can swim in♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-72",
   "jp": "ロシアじゃ海水浴ってできないの？",
-  "en": "",
+  "en": "Can't you swim in the sea in Russia?",
   "box": "message"
  },
  {
   "id": "ev0284-73",
   "jp": "アゾフ海や黒海まで行けばできるけど、\\n住んでいた所からは遠かったから‥‥。",
-  "en": "",
+  "en": "Ya can if ya go all the way to the Sea of Azov or the Black Sea, but they were far from where I lived...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-75",
   "jp": "じゃあ、もしかして海水浴は初めてなの？",
-  "en": "",
+  "en": "Then is this your first time swimming in the sea?",
   "box": "message"
  },
  {
   "id": "ev0284-76",
   "jp": "Да！",
-  "en": "",
+  "en": "Da!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-78",
   "jp": "日本以外にも行ったことはあるんだけど、\\n海でくつろいでる余裕がなくて‥‥。",
-  "en": "",
+  "en": "I've been to other countries besides Japan, but I never had time to relax by the sea...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-80",
   "jp": "そうなんだ。\\n‥‥で、どう？　楽しい？",
-  "en": "",
+  "en": "I see. ...So, how is it? Are you having fun?",
   "box": "message"
  },
  {
   "id": "ev0284-81",
   "jp": "もちのろんってヤツっすよ！　海、サイコー！\\nきゃははははっ！",
-  "en": "",
+  "en": "You bet your boots I am! The sea is the best! Kyahahahaha!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-83",
   "jp": "ははははは！\\n（‥‥無邪気な笑いにつられちゃったよ。）",
-  "en": "",
+  "en": "Hahahahaha! (...Her innocent laugh got me laughing too.)",
   "box": "message"
  },
  {
   "id": "ev0284-84",
   "jp": "（オタクの部分さえなければ\\n　普通にかわいいのになあ‥‥。）",
-  "en": "",
+  "en": "(If it weren't for the otaku side of her, she'd just be a regular cute girl...)",
   "box": "message"
  },
  {
   "id": "ev0284-85",
   "jp": "今日はマジありがとう！\\nとっても楽しかったっすよ♪",
-  "en": "",
+  "en": "Thanks a ton for today, for real! I had so much fun♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-87",
   "jp": "それは、なにより。\\n‥‥あ、もちろん僕も楽しかったよ。",
-  "en": "",
+  "en": "I'm glad to hear that. ...Oh, and I had fun too, of course.",
   "box": "message"
  },
  {
   "id": "ev0284-88",
   "jp": "‥‥もしよかったら、\\n来年もまた連れてってくれないかなあ‥‥。",
-  "en": "",
+  "en": "...If ya don't mind, I'd kinda like it if you'd bring me again next year...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-90",
   "jp": "なーんちゃってね♪",
-  "en": "",
+  "en": "Just kiddin'♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-92",
   "jp": "うん、いいよ。",
-  "en": "",
+  "en": "Sure, okay.",
   "box": "message"
  },
  {
   "id": "ev0284-93",
   "jp": "じゃあ、約束だよ！\\n嘘ついたらブログに実名と悪事、書いちゃうからね！",
-  "en": "",
+  "en": "Then it's a promise! If ya break it, I'll post your real name and all your misdeeds on my blog!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-95",
   "jp": "はいはい。\\n（こりゃあ、約束は死守だな‥‥。）",
-  "en": "",
+  "en": "Yeah, yeah. (I'd better keep that promise if it kills me...)",
   "box": "message"
  },
  {
   "id": "ev0284-96",
   "jp": "それじゃ、今日はこの辺でね。\\nバイバイ、{given}さん！",
-  "en": "",
+  "en": "Well, guess that's it for today. Bye-bye, {given}-san!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0284-98",
   "jp": "（初めての海、\\n　いい思い出になってくれたみたいでよかった。）",
-  "en": "",
+  "en": "(I'm glad her first swim in the sea turned into a good memory.)",
   "box": "message"
  },
  {
   "id": "ev0284-99",
   "jp": "（‥‥それにしても、すごい水着だったよな‥‥。\\n　思い出すと今でも心臓がバクバクするよ‥‥。）",
-  "en": "",
+  "en": "(...That swimsuit sure caught me by surprise, though... My heart still pounds when I think back on it...)",
   "box": "message"
  },
  {
   "id": "ev0284-100",
   "jp": "（はあ‥‥今夜、眠れるかなあ‥‥？）",
-  "en": "",
+  "en": "(Haah... I wonder if I'll get any sleep tonight...)",
   "box": "message"
  },
  {
   "id": "ev0284-196",
   "jp": "大丈夫大丈夫",
-  "en": "",
+  "en": "I'm fine, I'm fine",
   "box": "choice"
  },
  {
   "id": "ev0284-197",
   "jp": "似合ってるよ",
-  "en": "",
+  "en": "It looks good on you",
   "box": "choice"
  },
  {
   "id": "ev0284-198",
   "jp": "恥ずかしくない？",
-  "en": "",
+  "en": "Isn't it embarrassing?",
   "box": "choice"
  }
 ]

@@ -2,19 +2,19 @@
  {
   "id": "ev0317-34",
   "jp": "僕はみんなを守りたかった。\\n呉尾先輩も、この学園の人たちも‥‥",
-  "en": "",
+  "en": "I wanted to protect everyone. You, Kureo-senpai, and all the people at this academy...",
   "box": "message"
  },
  {
   "id": "ev0317-53",
   "jp": "先生たちが‥‥倒れて‥‥。\\n（結界のおかげで最悪の事態は免れたけど‥‥。）",
-  "en": "",
+  "en": "The teachers... they're collapsing... (Thanks to the barrier, we've avoided the worst, but...)",
   "box": "message"
  },
  {
   "id": "ev0317-56",
   "jp": "しっかりしてください、{family}君！\\nヘルト・ゼーレンが来ますよ！！",
-  "en": "",
+  "en": "Please hold on, {family}-kun! Held Seelen is coming!!",
   "box": "message",
   "speaker": "菜々"
  }

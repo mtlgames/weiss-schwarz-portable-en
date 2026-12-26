@@ -2,98 +2,98 @@
  {
   "id": "ev0612-20",
   "jp": "やあ、史緒ちゃん、おはよう。",
-  "en": "",
+  "en": "Hey, good morning, Shio-chan.",
   "box": "message"
  },
  {
   "id": "ev0612-26",
   "jp": "{given}くんは転校してきて、結構経つけど、\\nこの学園には慣れた？",
-  "en": "",
+  "en": "It's been quite a while since you transferred here, {given}-kun. Are you used to the academy yet?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0612-27",
   "jp": "うん。ヴァイスシュヴァルツのカリキュラムとか、\\n最初は面食らったけど、だいぶ慣れてきたと思うよ。",
-  "en": "",
+  "en": "Yeah. The Weiss Schwarz curriculum and all that threw me at first, but I think I've gotten pretty used to it.",
   "box": "message"
  },
  {
   "id": "ev0612-28",
   "jp": "それはよかったよー。ヴァイスシュヴァルツの\\nヴァの字も知らなかったもんね、{given}くん。",
-  "en": "",
+  "en": "That's greeeat. You didn't even know the W in Weiss Schwarz back then, {given}-kun.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0612-29",
   "jp": "史緒ちゃんとは転校初日に会ったんだよね。\\nどう？　僕の印象って変わったかな？",
-  "en": "",
+  "en": "We met on my very first day here, didn't we, Shio-chan? So? Has your impression of me changed?",
   "box": "message"
  },
  {
   "id": "ev0612-30",
   "jp": "うーん、{given}くんの印象かあ‥‥。",
-  "en": "",
+  "en": "Hmmm, my impression of you, {given}-kun...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0612-31",
   "jp": "誰にも言わない？",
-  "en": "",
+  "en": "You won't tell anybody?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0612-32",
   "jp": "うん、誰にも言わない。",
-  "en": "",
+  "en": "No, I won't tell anybody.",
   "box": "message"
  },
  {
   "id": "ev0612-33",
   "jp": "じゃあ一回しか言わないから、\\nよ～く聞いてね。",
-  "en": "",
+  "en": "Okay, I'll only say it once, so listen veeery carefully.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0612-34",
   "jp": "（ゴクリ）",
-  "en": "",
+  "en": "(Gulp)",
   "box": "message"
  },
  {
   "id": "ev0612-35",
   "jp": "‥‥無くてはならない存在、かな。",
-  "en": "",
+  "en": "...Somebody I can't do without, I guess.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0612-36",
   "jp": "それって、対戦相手として？",
-  "en": "",
+  "en": "You mean, as an opponent?",
   "box": "message"
  },
  {
   "id": "ev0612-37",
   "jp": "えへへ、な～いしょ！",
-  "en": "",
+  "en": "Ehehe, that's a seeecret!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0612-38",
   "jp": "あ～、ずるいぞー！",
-  "en": "",
+  "en": "Awww, that's not faaair!",
   "box": "message"
  },
  {
   "id": "ev0612-39",
   "jp": "ずるくないも～ん♪\\nあははは。",
-  "en": "",
+  "en": "It is tooo♪ Ahahaha.",
   "box": "message",
   "speaker": "史緒"
  }

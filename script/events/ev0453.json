@@ -2,67 +2,67 @@
  {
   "id": "ev0453-19",
   "jp": "呉尾先輩‥‥もうすぐ卒業式ですね。",
-  "en": "",
+  "en": "Kureo-senpai... It's almost time for the graduation ceremony.",
   "box": "message"
  },
  {
   "id": "ev0453-23",
   "jp": "はい。この学校には思い出がたくさんあるので、\\nとても寂しいですわ。",
-  "en": "",
+  "en": "Yes. I have so many memories of this school that it makes me very sad.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0453-25",
   "jp": "{family}君とお別れしてしまうのも\\n名残惜しいです。",
-  "en": "",
+  "en": "And I am sorry to have to part with you, too, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0453-26",
   "jp": "僕もです。\\n卒業してからも遊びに来てくださいね。",
-  "en": "",
+  "en": "So am I. Please come back and visit us, even after you graduate.",
   "box": "message"
  },
  {
   "id": "ev0453-27",
   "jp": "うふっ。\\nお世辞でも嬉しいですわ。",
-  "en": "",
+  "en": "Ufu. Even if you are only being polite, I am happy to hear it.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0453-28",
   "jp": "お世辞じゃないですよ！\\n僕、もっと先輩と仲良くなりたかったですから！",
-  "en": "",
+  "en": "I'm not just being polite! I mean, I wanted us to become much better friends than this!",
   "box": "message"
  },
  {
   "id": "ev0453-29",
   "jp": "ありがとう、{family}君。",
-  "en": "",
+  "en": "Thank you, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0453-33",
   "jp": "こ、こら。アレクサンドロス。\\nお前の馬鹿面を見れなくなるのは寂しいだなんて！",
-  "en": "",
+  "en": "N-Now, Alexandros. You mustn't tell him you will miss that stupid face of his!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0453-36",
   "jp": "プトレマイオスまで！",
-  "en": "",
+  "en": "Not you too, Ptolemaios!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0453-37",
   "jp": "（‥‥先輩の口から言われるのが、\\n　一番グサッと来るんだよなあ。）",
-  "en": "",
+  "en": "(...It hurts the most when I hear it from senpai's own lips, you know...)",
   "box": "message"
  }
 ]

@@ -2,1167 +2,1167 @@
  {
   "id": "ev0016-24",
   "jp": "よう、{family}。",
-  "en": "",
+  "en": "Hey, {family}.",
   "box": "message",
   "speaker": "男子生徒"
  },
  {
   "id": "ev0016-30",
   "jp": "学校案内がてら、一緒に昼メシ食べようぜ。",
-  "en": "",
+  "en": "Let's grab some lunch. I'll show you around the school while we're at it.",
   "box": "message",
   "speaker": "男子生徒"
  },
  {
   "id": "ev0016-32",
   "jp": "ああ、いいよ。",
-  "en": "",
+  "en": "Sure, sounds good.",
   "box": "message"
  },
  {
   "id": "ev0016-34",
   "jp": "おっと、自己紹介がまだだったよな。\\n俺は岸麻雄。よろしくな。",
-  "en": "",
+  "en": "Oh, right, I haven't introduced myself yet. I'm Asao Kishi. Nice to meet you, man.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-36",
   "jp": "こっちこそ、よろしく。",
-  "en": "",
+  "en": "Nice to meet you, too.",
   "box": "message"
  },
  {
   "id": "ev0016-37",
   "jp": "じゃあ、まずは食堂に案内してやるよ。",
-  "en": "",
+  "en": "All right, first stop: the cafeteria. Follow me.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-39",
   "jp": "ここが食堂かあ‥‥。\\nずいぶん広いんだな。体育館かと思ったよ。",
-  "en": "",
+  "en": "So this is the cafeteria... It's huge. I thought it was the gym.",
   "box": "message"
  },
  {
   "id": "ev0016-40",
   "jp": "そりゃあ、全校生徒が一堂に会する場所だからな。\\n基本的には、ここで３食食べることになる。",
-  "en": "",
+  "en": "Well, the whole student body has to fit in here at once. You'll be eating pretty much all three meals a day here.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-42",
   "jp": "今日はここで焼きそばパン買っていこうぜ。\\nお勧め中のお勧めだ。",
-  "en": "",
+  "en": "Today, let's grab some yakisoba bread to go. It's my top pick of all my top picks.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-44",
   "jp": "そんなに美味しいのか？",
-  "en": "",
+  "en": "Is it really that good?",
   "box": "message"
  },
  {
   "id": "ev0016-45",
   "jp": "どう美味しいかは食べてからのお楽しみってヤツだ。",
-  "en": "",
+  "en": "How good? You'll have to take a bite and find out.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-47",
   "jp": "ここが購買部だ。",
-  "en": "",
+  "en": "Here's the school store.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-49",
   "jp": "こじんまりとしてるけど、\\nなんていうか、オシャレな文具店って感じだね。",
-  "en": "",
+  "en": "It's on the small side, but it's kind of like... a stylish little stationery shop.",
   "box": "message"
  },
  {
   "id": "ev0016-50",
   "jp": "大抵の物ならここで揃えられる。\\nヴァイスシュヴァルツのカードも買えたりするしな。",
-  "en": "",
+  "en": "You can get most of what you need here. They even sell Weiss Schwarz cards.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-52",
   "jp": "ああ、それなら朝、涼‥‥雪乃さんから聞いたよ。",
-  "en": "",
+  "en": "Yeah, I heard about that this morning from Suzu-- from Yukino-san.",
   "box": "message"
  },
  {
   "id": "ev0016-53",
   "jp": "雪乃って、３組の雪乃涼花か？",
-  "en": "",
+  "en": "Yukino? You mean Suzuka Yukino from Class 3?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-55",
   "jp": "うん。僕と彼女は幼馴染みなんだ。\\nまさか、ここで会うとは思わなかったけど。",
-  "en": "",
+  "en": "Yeah. She and I are childhood friends. I never expected to run into her here, though.",
   "box": "message"
  },
  {
   "id": "ev0016-56",
   "jp": "へえ。",
-  "en": "",
+  "en": "Huh.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-58",
   "jp": "じゃあ、ひとつ聞くが、\\nなにかにつけて食べ物に例えるのは昔からなのか？",
-  "en": "",
+  "en": "Then let me ask you one thing. Has she always compared every last thing to food?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-60",
   "jp": "ははは、そうそう、子どもの頃からだよ。\\n今日も教室棟の色をミルクココアだってさ。",
-  "en": "",
+  "en": "Hahaha, yep, ever since we were kids. Just today she said the Classroom Building is the color of milk cocoa.",
   "box": "message"
  },
  {
   "id": "ev0016-61",
   "jp": "ミルクココアねえ‥‥うん、たしかに。",
-  "en": "",
+  "en": "Milk cocoa, huh... Yeah, I can see it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-63",
   "jp": "ここが体育館。‥‥まあ、見りゃわかるな。",
-  "en": "",
+  "en": "This is the gym. ...Well, you can tell by looking.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-65",
   "jp": "でも、すごい設備だな。",
-  "en": "",
+  "en": "Still, these facilities are amazing.",
   "box": "message"
  },
  {
   "id": "ev0016-66",
   "jp": "なんたって、どの部もインターハイ常連だからな。\\nそれなりの投資も必要になるってわけだ。",
-  "en": "",
+  "en": "Well, every one of our clubs is a regular at the national championships. That takes a certain amount of investment.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-68",
   "jp": "ここが屋内プール。\\n水温は常時２５から２８℃、一年中泳げるぜ。",
-  "en": "",
+  "en": "This is the indoor pool. The water's always between 25 and 28 degrees Celsius, so you can swim all year round.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-70",
   "jp": "しかも長い！",
-  "en": "",
+  "en": "And it's long, too!",
   "box": "message"
  },
  {
   "id": "ev0016-71",
   "jp": "オリンピックサイズの５０ｍプールだからな。\\n深さだって２ｍある。溺れるなよ？",
-  "en": "",
+  "en": "It's an Olympic-size pool, 50 meters. It's 2 meters deep, too. Don't go drowning on me, okay?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-73",
   "jp": "溺れないって！\\n水泳には、それなりに自信があるんだから。",
-  "en": "",
+  "en": "I'm not going to drown! I'm actually pretty confident in my swimming.",
   "box": "message"
  },
  {
   "id": "ev0016-74",
   "jp": "おっ、言ったな。\\nじゃあ、水泳の時間になったら競争しようぜ！",
-  "en": "",
+  "en": "Ooh, big talk. Then let's race when we have swimming class!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-76",
   "jp": "ああ、望むところだ！",
-  "en": "",
+  "en": "Yeah, you're on!",
   "box": "message"
  },
  {
   "id": "ev0016-77",
   "jp": "そんなに深いのか‥‥。\\nもし溺れたらやばいかも‥‥。",
-  "en": "",
+  "en": "It's that deep...? I could be in real trouble if I started to drown...",
   "box": "message"
  },
  {
   "id": "ev0016-78",
   "jp": "そん時ゃあ、俺が助けてやるって。",
-  "en": "",
+  "en": "If that happens, I'll come save you.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-80",
   "jp": "そ、そうか‥‥。\\nでも、なるべくそうならないようにするよ。",
-  "en": "",
+  "en": "O-Oh, okay... I'll try not to let it come to that, though.",
   "box": "message"
  },
  {
   "id": "ev0016-81",
   "jp": "ははは、それが一番だ。",
-  "en": "",
+  "en": "Hahaha, that'd be best.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-83",
   "jp": "そのくらい、どうってことないよ。\\nどんとこいって！",
-  "en": "",
+  "en": "That's nothing to me. Bring it on!",
   "box": "message"
  },
  {
   "id": "ev0016-84",
   "jp": "おっ、相当自信があるみたいだな？",
-  "en": "",
+  "en": "Oh? You sound pretty sure of yourself.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-86",
   "jp": "まあね。\\n水泳の時間になったら競争したっていいよ。",
-  "en": "",
+  "en": "You could say that. I wouldn't mind racing you when we have swimming class.",
   "box": "message"
  },
  {
   "id": "ev0016-87",
   "jp": "よし、乗った！　その言葉、忘れんなよ？",
-  "en": "",
+  "en": "All right, I'm in! Don't you forget you said that, okay?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-89",
   "jp": "ああ。",
-  "en": "",
+  "en": "I won't.",
   "box": "message"
  },
  {
   "id": "ev0016-90",
   "jp": "お次は図書館。見ての通り、大量の本がある。\\nんじゃあ、次、行こうぜ。",
-  "en": "",
+  "en": "Next up, the library. As you can see, it has a ton of books. Okay, on to the next one.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-92",
   "jp": "おいおい、ずいぶん適当な紹介だな。",
-  "en": "",
+  "en": "Hey, hey, that's a pretty lazy introduction.",
   "box": "message"
  },
  {
   "id": "ev0016-93",
   "jp": "ここはな‥‥出るんだよ。",
-  "en": "",
+  "en": "You see, in this place... they appear.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-95",
   "jp": "出る？　出るって、なにが？",
-  "en": "",
+  "en": "Appear? What does?",
   "box": "message"
  },
  {
   "id": "ev0016-96",
   "jp": "とびきり怖いのが。",
-  "en": "",
+  "en": "Something really, really scary.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-98",
   "jp": "なっ！？\\nま、まさか‥‥オバ‥‥？",
-  "en": "",
+  "en": "What!? Y-You don't mean... a gho...?",
   "box": "message"
  },
  {
   "id": "ev0016-100",
   "jp": "昼休みも読書なんて感心ね、ふたりとも。",
-  "en": "",
+  "en": "Reading even on your lunch break? How admirable, you two.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0016-102",
   "jp": "ひいっ！？",
-  "en": "",
+  "en": "Eeek!?",
   "box": "message"
  },
  {
   "id": "ev0016-104",
   "jp": "な、なに？　いきなり変な声出して。\\nびっくりするじゃない。",
-  "en": "",
+  "en": "Wh-What is it? Don't make strange noises all of a sudden. You startled me.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0016-106",
   "jp": "あ‥‥いや、ごめん。\\nつい、オバケだと思っちゃってさ‥‥。",
-  "en": "",
+  "en": "Ah... no, sorry. For a second there I thought you were a ghost...",
   "box": "message"
  },
  {
   "id": "ev0016-107",
   "jp": "はあ？\\nそれって、どーゆーことかしら？",
-  "en": "",
+  "en": "Excuse me? And just what is that supposed to mean?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0016-109",
   "jp": "え‥‥その‥‥。",
-  "en": "",
+  "en": "Er... well...",
   "box": "message"
  },
  {
   "id": "ev0016-110",
   "jp": "ははは、悪い悪い。ちょっと脅かしてやろうと\\n思っただけなんだけど、薬が効きすぎちまってな。",
-  "en": "",
+  "en": "Hahaha, my bad, my bad. I just wanted to give him a little scare, but it worked a bit too well.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-112",
   "jp": "以後、気をつけるように。\\n要反省！",
-  "en": "",
+  "en": "See that you are more careful from now on. Reflect on that!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0016-115",
   "jp": "は、はいっ！",
-  "en": "",
+  "en": "Y-Yes, ma'am!",
   "box": "message",
   "speaker": "ふたり"
  },
  {
   "id": "ev0016-117",
   "jp": "なっ、出たろ？",
-  "en": "",
+  "en": "See? It appeared, right?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-119",
   "jp": "‥‥出たね。",
-  "en": "",
+  "en": "...It sure did.",
   "box": "message"
  },
  {
   "id": "ev0016-120",
   "jp": "美術室か。\\nスタンダードな感じで、落ち着くよ。",
-  "en": "",
+  "en": "The art room, huh? It feels like your standard art room. That's kind of relaxing.",
   "box": "message"
  },
  {
   "id": "ev0016-121",
   "jp": "ここ第１美術室は汎用的な作業をするために\\n作られたから、ムダなものが一切ない設計なんだ。",
-  "en": "",
+  "en": "This is Art Room 1. It was built for general-purpose work, so there's nothing in the design that doesn't need to be there.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-123",
   "jp": "第１ってことは、他にもあるのか？",
-  "en": "",
+  "en": "If this is number 1, does that mean there are others?",
   "box": "message"
  },
  {
   "id": "ev0016-124",
   "jp": "ああ、第６まであって、用途に応じて使い分ける。\\n第２美術室には窯小屋がある、とかな。",
-  "en": "",
+  "en": "Yeah, there are six, and you pick one to suit the job. Art Room 2 has a kiln shed, for example.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-126",
   "jp": "窯小屋って、陶芸の？",
-  "en": "",
+  "en": "A kiln shed? As in, for pottery?",
   "box": "message"
  },
  {
   "id": "ev0016-127",
   "jp": "ここの美術部出身の芸術家もけっこういるんだぜ。",
-  "en": "",
+  "en": "Quite a few artists got their start in our Art Club, you know.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-129",
   "jp": "そうなんだ。",
-  "en": "",
+  "en": "Oh, really?",
   "box": "message"
  },
  {
   "id": "ev0016-130",
   "jp": "ここが音楽堂。\\n多目的ホールとしても使用されてるんだ。",
-  "en": "",
+  "en": "This is the Concert Hall. It gets used as a multipurpose hall, too.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-132",
   "jp": "こんなオペラハウスみたいな場所で\\n音楽の授業をするのか？",
-  "en": "",
+  "en": "We have music class in a place that looks like an opera house?",
   "box": "message"
  },
  {
   "id": "ev0016-133",
   "jp": "毎回ってわけじゃないけどな。",
-  "en": "",
+  "en": "Not every time, though.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-135",
   "jp": "この建物の中には、\\n他にもいくつかの音楽室やら準備室があるんだよ。",
-  "en": "",
+  "en": "There are a few more music rooms and prep rooms and stuff inside this building.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-137",
   "jp": "へえー、そうなんだ。\\nそっちの方も、やっぱりゴージャスなのか？",
-  "en": "",
+  "en": "Oh, I see. Are those just as gorgeous?",
   "box": "message"
  },
  {
   "id": "ev0016-138",
   "jp": "いや、教室とさほど変わらないデザインだな。\\nあえてノスタルジックなモノも取り入れたらしい。",
-  "en": "",
+  "en": "Nah, they don't look much different from our classrooms. I hear they went for a bit of nostalgia on purpose.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-140",
   "jp": "なんか意外だね。\\nずいぶん個性的な外観だったから‥‥。",
-  "en": "",
+  "en": "That's kind of a surprise, when the outside has so much personality...",
   "box": "message"
  },
  {
   "id": "ev0016-141",
   "jp": "この建物をデザインしたのも美術部出身の人なんだ。\\n今じゃ世界的建築家として有名になったけど。",
-  "en": "",
+  "en": "The person who designed this building came out of the Art Club, too. World-famous architect these days.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-143",
   "jp": "聞けば聞くほどすごい学校だなあ‥‥\\n白黒学園って。",
-  "en": "",
+  "en": "The more I hear, the more incredible this school sounds... Shirokuro Academy, I mean.",
   "box": "message"
  },
  {
   "id": "ev0016-144",
   "jp": "ここが研究棟。名前の通り、理科室や実験室など\\n総合研究施設が集まっている。",
-  "en": "",
+  "en": "This is the Research Building. Like the name says, it's where all the research facilities are: science rooms, laboratories and so on.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-146",
   "jp": "たまに外部の人を集めてのシンポジウムなんかも\\n開かれてたりするようだけど、よくは知らない。",
-  "en": "",
+  "en": "Seems they sometimes bring in people from outside for symposiums and such, but I don't know much about it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-148",
   "jp": "まあ、生徒には関係なさそうだからね。",
-  "en": "",
+  "en": "Well, it doesn't sound like it has much to do with us students.",
   "box": "message"
  },
  {
   "id": "ev0016-149",
   "jp": "生徒の立ち入りを禁止している箇所も多いし、\\nなにかと不明な部分が多いんだよ、ここは。",
-  "en": "",
+  "en": "A lot of it is off-limits to students, too. There's plenty about this place nobody really knows.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-151",
   "jp": "こういう場所ってさ、怪しい噂とか立つんだよね。",
-  "en": "",
+  "en": "Places like this always end up with shady rumors about them.",
   "box": "message"
  },
  {
   "id": "ev0016-152",
   "jp": "実際、その手のものはたくさんあるぜ。\\n地下深くに牢獄があるとか、秘密施設があるとか。",
-  "en": "",
+  "en": "There are loads of those, actually. That there's a prison deep underground, or a secret facility.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-154",
   "jp": "ははは、まあ、お約束だな。",
-  "en": "",
+  "en": "Hahaha, well, that's the classic setup.",
   "box": "message"
  },
  {
   "id": "ev0016-155",
   "jp": "で、ここが中庭。四季折々の花がいろいろ咲いてる。\\nこれでだいたい校内は回ったわけだ。",
-  "en": "",
+  "en": "And this is the courtyard. All sorts of flowers bloom here, whatever the season. That's pretty much the whole school.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-157",
   "jp": "ああ、ちょっと待って。\\n研究棟の奥に見える建物はなに？",
-  "en": "",
+  "en": "Oh, wait a second. What's that building behind the Research Building?",
   "box": "message"
  },
  {
   "id": "ev0016-158",
   "jp": "ん？　ああ、あれは聖櫃の間だ。",
-  "en": "",
+  "en": "Hm? Oh, that's the Ark Chamber.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-160",
   "jp": "聖櫃の間？　なにをする所なんだ？",
-  "en": "",
+  "en": "The Ark Chamber? What's it for?",
   "box": "message"
  },
  {
   "id": "ev0016-161",
   "jp": "さあな。俺にもよくわからん。\\n研究棟同様、生徒には謎の場所なんだよ。",
-  "en": "",
+  "en": "Who knows? I'm not too sure myself. Like the Research Building, it's a mystery to us students.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-163",
   "jp": "へえ、そうなんだ。",
-  "en": "",
+  "en": "Huh, I see.",
   "box": "message"
  },
  {
   "id": "ev0016-164",
   "jp": "なにか、質問とかあるか？",
-  "en": "",
+  "en": "Got any questions?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-166",
   "jp": "ああ、施設についてじゃないんだけど、いいかな？",
-  "en": "",
+  "en": "Yeah, it's not about the facilities, though. Is that okay?",
   "box": "message"
  },
  {
   "id": "ev0016-167",
   "jp": "べつにかまわないぜ。答えられる範囲ならな。",
-  "en": "",
+  "en": "Sure, I don't mind. If it's something I can answer, that is.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-169",
   "jp": "じゃあ、聞くけどさ‥‥\\n『クイーン』って、なんなんだ？",
-  "en": "",
+  "en": "Then let me ask you this... What exactly is a 'Queen'?",
   "box": "message"
  },
  {
   "id": "ev0016-170",
   "jp": "雪乃さんには、将来の指導者って教えてもらったけど\\nどうも今ひとつピンとこなくて‥‥。",
-  "en": "",
+  "en": "Yukino-san told me it's a future leader, but it still doesn't quite click for me...",
   "box": "message"
  },
  {
   "id": "ev0016-171",
   "jp": "そうだな‥‥。説明するのは難しいんだが、\\n俺の理解している範囲で説明してやるよ。",
-  "en": "",
+  "en": "Let's see... It's hard to explain, but I'll tell you as much as I understand.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-173",
   "jp": "うん、頼むよ。",
-  "en": "",
+  "en": "Yeah, please do.",
   "box": "message"
  },
  {
   "id": "ev0016-174",
   "jp": "『クイーン』の説明の前に、この学園と\\nヴァイスシュヴァルツの関係を説明するが‥‥",
-  "en": "",
+  "en": "Before I get to the 'Queen', I should explain how this academy and Weiss Schwarz are connected...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-176",
   "jp": "この学園は、実は国家機関に近い存在なんだよ。\\n治外法権的なものも認められるしな。",
-  "en": "",
+  "en": "This academy is actually close to being a government institution. It's even been granted something like extraterritorial rights.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-178",
   "jp": "ち、治外法権！？",
-  "en": "",
+  "en": "E-Extraterritorial rights!?",
   "box": "message"
  },
  {
   "id": "ev0016-179",
   "jp": "もちろん、世間一般には公にされてないけど、\\nここの生徒はみんな知ってる。",
-  "en": "",
+  "en": "Of course, that's not made public to the world at large, but every student here knows it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-181",
   "jp": "それだけここに通う生徒は\\n国にとって財産といえる存在なんだよ。",
-  "en": "",
+  "en": "That's how much the students who come here are worth. To the country, they're an asset.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-183",
   "jp": "朝のホームルームで西田先生が言ってたろ？\\nここには異能者が集められているって。",
-  "en": "",
+  "en": "Remember what Nishida-sensei said in homeroom this morning? That the Gifted are gathered here?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-185",
   "jp": "うん、たしかに言ってた。それに、\\n 柴さんも『選ばれし巫女のチカラ』とかって。",
-  "en": "",
+  "en": "Yeah, she did say that. And Shiba-san said something about 'the power of the Chosen Shrine Maiden', too.",
   "box": "message"
  },
  {
   "id": "ev0016-186",
   "jp": "異能のチカラを使い物になるよう鍛えるのが\\n学園の目的で、その教材がＷＳなんだとさ。",
-  "en": "",
+  "en": "The academy's goal is to train the power of our Gifts until it's of use, and I'm told WS is the teaching material.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-188",
   "jp": "へえ、ヴァイスシュヴァルツがねえ‥‥。\\nで、その‥‥異能のチカラってのは？",
-  "en": "",
+  "en": "Huh, Weiss Schwarz is...? So, um... what is this power of a Gift?",
   "box": "message"
  },
  {
   "id": "ev0016-189",
   "jp": "言い方は悪いが、『羊飼い』みたいな能力だと\\n俺は理解している。",
-  "en": "",
+  "en": "It's not a nice way to put it, but the way I understand it, it's an ability like being a 'shepherd'.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-191",
   "jp": "羊飼い？\\nそれって‥‥一般大衆を正しく導く、みたいな？",
-  "en": "",
+  "en": "A shepherd? You mean... like guiding the masses down the right path?",
   "box": "message"
  },
  {
   "id": "ev0016-193",
   "jp": "学園では、その役職を『ナイト』だとか、\\n『ビショップ』とかって呼んでいる。",
-  "en": "",
+  "en": "Here at the academy, those positions are called 'Knight', 'Bishop' and so on.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-195",
   "jp": "そして、更にそれらの頂点に立つ者が、\\n『クイーン』ってわけだ。",
-  "en": "",
+  "en": "And the one who stands at the very top of them all is the 'Queen'.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-197",
   "jp": "それが学園の思想ってヤツか‥‥。\\nうまく言えないけど、なんか気持ち悪いな。",
-  "en": "",
+  "en": "So that's the academy's philosophy... I can't put it well, but it kind of creeps me out.",
   "box": "message"
  },
  {
   "id": "ev0016-198",
   "jp": "転校初日に選民思想に触れたんだ、ムリもないさ。",
-  "en": "",
+  "en": "You ran into elitist ideology on your very first day here. Can't blame you.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-200",
   "jp": "でも、ここに入った以上、お前も\\n『選ばれし者』の一人だってことは忘れんなよ？",
-  "en": "",
+  "en": "But now that you're in, don't forget that you're one of the 'chosen' too, okay?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-202",
   "jp": "‥‥ああ、そう‥‥だな。",
-  "en": "",
+  "en": "...Yeah... I guess... I am.",
   "box": "message"
  },
  {
   "id": "ev0016-203",
   "jp": "（涼花も、この考えを受け入れてるのかな‥‥。）",
-  "en": "",
+  "en": "(I wonder if Suzuka accepts this way of thinking, too...)",
   "box": "message"
  },
  {
   "id": "ev0016-204",
   "jp": "ま、そう深く考え込みなさんな。学園一の才媛が\\nクイーンで、その守護者がナイトだと思えばいい。",
-  "en": "",
+  "en": "Hey, don't think so hard about it. The academy's most brilliant girl is the Queen, and her guardian is the Knight. That's all.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-206",
   "jp": "‥‥たしかに、それなら受け入れやすいかもな。",
-  "en": "",
+  "en": "...True, that might be easier to accept.",
   "box": "message"
  },
  {
   "id": "ev0016-207",
   "jp": "さて、{family}の疑問が無事解決したところで、\\nそろそろ昼メシにしようぜ。",
-  "en": "",
+  "en": "Well, {family}, now that we've safely cleared up your question, let's go have that lunch.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-210",
   "jp": "ねえ、ねえ。",
-  "en": "",
+  "en": "Hey, hey!",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0016-212",
   "jp": "‥‥ん？",
-  "en": "",
+  "en": "...Hm?",
   "box": "message"
  },
  {
   "id": "ev0016-213",
   "jp": "‥‥あ、あれ？　ここは？",
-  "en": "",
+  "en": "...H-Huh? Where am I?",
   "box": "message"
  },
  {
   "id": "ev0016-215",
   "jp": "やだなあ、寝ぼけてるの？\\nここは白黒学園の中庭だよ。",
-  "en": "",
+  "en": "Oh, come on, are you still half asleep? This is the courtyard at Shirokuro Academy!",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0016-217",
   "jp": "え、えーと、君は？",
-  "en": "",
+  "en": "U-Um, and you are?",
   "box": "message"
  },
  {
   "id": "ev0016-219",
   "jp": "私は史緒だよ。",
-  "en": "",
+  "en": "I'm Shio!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-221",
   "jp": "あの‥‥苗字は？",
-  "en": "",
+  "en": "Er... and your last name?",
   "box": "message"
  },
  {
   "id": "ev0016-222",
   "jp": "そんなのどうだっていいでしょ。\\nそんなことより、あなたの名前を教えて！",
-  "en": "",
+  "en": "Who cares about that!? Never mind me, tell me your name!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-224",
   "jp": "僕は２年２組の{family}{given}だけど。",
-  "en": "",
+  "en": "I'm {given} {family}, from Class 2-2.",
   "box": "message"
  },
  {
   "id": "ev0016-225",
   "jp": "ふふっ、{given}君かあ。\\nいい名前だね。",
-  "en": "",
+  "en": "Heehee, {given}-kun, huh? That's a nice name!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-227",
   "jp": "（いきなり名前呼び！？\\n　なんなんだよ、この馴れ馴れしい子は‥‥？）",
-  "en": "",
+  "en": "(First names already!? What's with this girl? Isn't she a little too friendly...?)",
   "box": "message"
  },
  {
   "id": "ev0016-228",
   "jp": "（制服もなんか違うし、中等部の子かな‥‥？）",
-  "en": "",
+  "en": "(Her uniform's kind of different, too. Is she from the middle school division...?)",
   "box": "message"
  },
  {
   "id": "ev0016-229",
   "jp": "ね、ねえ‥‥君？",
-  "en": "",
+  "en": "H-Hey... Miss?",
   "box": "message"
  },
  {
   "id": "ev0016-230",
   "jp": "史緒でいいよ。同学年なんだし。",
-  "en": "",
+  "en": "Just Shio is fine! We're in the same year, after all.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-232",
   "jp": "えっ‥‥いや、初対面で呼び捨てはどうかと‥‥。",
-  "en": "",
+  "en": "Huh...? No, I don't think I should drop the honorific with someone I just met...",
   "box": "message"
  },
  {
   "id": "ev0016-233",
   "jp": "じゃあ、あだ名の『史緒ちゃん』で。",
-  "en": "",
+  "en": "Then use my nickname, 'Shio-chan'!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-235",
   "jp": "変わってないって！",
-  "en": "",
+  "en": "That's the same thing!",
   "box": "message"
  },
  {
   "id": "ev0016-236",
   "jp": "なら、あだ名の方で決定ね。",
-  "en": "",
+  "en": "Okay, then the nickname it is!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-238",
   "jp": "もしもし、日本語通じてますか？",
-  "en": "",
+  "en": "Hello? Are we speaking the same language here?",
   "box": "message"
  },
  {
   "id": "ev0016-239",
   "jp": "ねえ、それよりカードゲーム、しよ？",
-  "en": "",
+  "en": "Hey, forget that! Let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-241",
   "jp": "いきなり、対戦っスか！？\\n（しかも、質問を華麗にスルーしたし！）",
-  "en": "",
+  "en": "A match, just like that!? (And she breezed right past my question!)",
   "box": "message"
  },
  {
   "id": "ev0016-242",
   "jp": "いきなりって‥‥この学園なら常識だよ？\\nそれでも２年生なの？",
-  "en": "",
+  "en": "Just like that...? That's common sense at this academy! Are you really a second-year?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-244",
   "jp": "えーと、僕はここに今日転校してきたばかりで、\\nヴァイスシュヴァルツが何たるかさえ、よくは‥‥。",
-  "en": "",
+  "en": "Um, I only transferred here today. I don't really even know what Weiss Schwarz is...",
   "box": "message"
  },
  {
   "id": "ev0016-245",
   "jp": "ええーっ、初心者なの！？",
-  "en": "",
+  "en": "Whaaat!? You're a beginner!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-247",
   "jp": "あ‥‥いや、そんなに目をキラつかせて叫ばれても\\n困るんだけど‥‥。",
-  "en": "",
+  "en": "Uh... What am I supposed to say when you're shouting at me with your eyes sparkling like that...?",
   "box": "message"
  },
  {
   "id": "ev0016-248",
   "jp": "大丈夫、安心して！\\n私は初心者を見捨てたりしないから！",
-  "en": "",
+  "en": "It's okay, don't worry! I'd never abandon a beginner!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-250",
   "jp": "‥‥あの、もしもし、史緒さん？",
-  "en": "",
+  "en": "...Um, hello? Shio-san?",
   "box": "message"
  },
  {
   "id": "ev0016-251",
   "jp": "もう、史緒ちゃんって呼んでって言ったでしょ！？",
-  "en": "",
+  "en": "Come on, I told you to call me Shio-chan, didn't I!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-253",
   "jp": "は、はい！！　わかったよ、史緒ちゃん！！",
-  "en": "",
+  "en": "Y-Yes, ma'am!! Got it, Shio-chan!!",
   "box": "message"
  },
  {
   "id": "ev0016-254",
   "jp": "そうそう、それでＯＫだよ。",
-  "en": "",
+  "en": "There we go, that's perfect!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-256",
   "jp": "（すごい子が多いな、この学園‥‥。）",
-  "en": "",
+  "en": "(This academy sure has a lot of intense girls...)",
   "box": "message"
  },
  {
   "id": "ev0016-257",
   "jp": "それじゃ、ヴァイスシュヴァルツを楽しく遊ぶために\\n私が手取り足取り教えてあげるね！",
-  "en": "",
+  "en": "Okay, I'm gonna teach you every last step, so you can have fun playing Weiss Schwarz!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-259",
   "jp": "あ、うん‥‥。よろしくお願いします。\\n（どこまでもマイペースな子だなあ。）",
-  "en": "",
+  "en": "Oh, okay... I'm in your hands, then. (She really does move at her own pace, doesn't she?)",
   "box": "message"
  },
  {
   "id": "ev0016-260",
   "jp": "もし、ヴァイスシュヴァルツで\\nわからないことがあったら、なんでも私に聞いて！",
-  "en": "",
+  "en": "If there's anything you don't understand about Weiss Schwarz, just ask me!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-262",
   "jp": "うん、ありがとう。",
-  "en": "",
+  "en": "Okay, thanks.",
   "box": "message"
  },
  {
   "id": "ev0016-263",
   "jp": "‥‥で、君は何組なの？\\nどうやって連絡したらいいかわからないんだけど。",
-  "en": "",
+  "en": "...So, which class are you in? I don't know how I'm supposed to get in touch with you.",
   "box": "message"
  },
  {
   "id": "ev0016-264",
   "jp": "と・に・か・く、わからないことがあったら\\n私に聞くんだよ。いいね、{given}君？",
-  "en": "",
+  "en": "Any-way! If there's something you don't understand, you ask me! Got it, {given}-kun?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-266",
   "jp": "だから、聞きたくても連絡先がわからないと‥‥！",
-  "en": "",
+  "en": "Like I said, even if I want to ask, I don't know how to reach you...!",
   "box": "message"
  },
  {
   "id": "ev0016-267",
   "jp": "わからないことは私に聞くんだよ‥‥。",
-  "en": "",
+  "en": "If there's something you don't understand, you ask me...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0016-269",
   "jp": "‥‥ん‥‥あれ？",
-  "en": "",
+  "en": "...Mm... Huh?",
   "box": "message"
  },
  {
   "id": "ev0016-270",
   "jp": "おっ、ようやくお目覚めかい、{family}。\\nそろそろ教室に戻らないと午後の授業に遅れるぜ。",
-  "en": "",
+  "en": "Oh, finally awake, {family}? We'd better get back to the classroom or we'll be late for afternoon lessons.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-273",
   "jp": "ん？　どうした？",
-  "en": "",
+  "en": "Hm? What's wrong?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-275",
   "jp": "‥‥なんだ、夢か‥‥。\\n‥‥だよなぁ‥‥、ふう～～。",
-  "en": "",
+  "en": "...Oh, it was a dream... ...Of course it was... Phewww.",
   "box": "message"
  },
  {
   "id": "ev0016-276",
   "jp": "夢？",
-  "en": "",
+  "en": "A dream?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-278",
   "jp": "ああ。なんだか不思議な夢だったよ。\\nそれに、ものすごくリアルで‥‥。",
-  "en": "",
+  "en": "Yeah. It was kind of a strange one. And it felt incredibly real...",
   "box": "message"
  },
  {
   "id": "ev0016-279",
   "jp": "おいおい、まさか『カードの史緒ちゃん』の夢、\\nなーんて言うんじゃないだろうな？",
-  "en": "",
+  "en": "Whoa, hey, don't tell me you dreamed about 'Shio-chan of the Cards'.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-281",
   "jp": "えっ、なんでそれを！？",
-  "en": "",
+  "en": "Huh!? How did you know that!?",
   "box": "message"
  },
  {
   "id": "ev0016-282",
   "jp": "マジかよ‥‥。",
-  "en": "",
+  "en": "Seriously...?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-284",
   "jp": "な、なんだよ、それ‥‥？　怖い話なのか？",
-  "en": "",
+  "en": "Wh-What do you mean...? Is this a scary story?",
   "box": "message"
  },
  {
   "id": "ev0016-285",
   "jp": "『史緒ちゃん』というのはな、毎年、この時期、\\n中庭で昼寝した奴の夢に現れる伝説の妖精だよ。",
-  "en": "",
+  "en": "'Shio-chan' is a legendary fairy. Every year around this time, she shows up in the dreams of people who nap in the courtyard.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-287",
   "jp": "よ、妖精‥‥？",
-  "en": "",
+  "en": "A f-fairy...?",
   "box": "message"
  },
  {
   "id": "ev0016-288",
   "jp": "特にヴァイスシュヴァルツに不安を抱えている者、\\n例えばお前のような初心者がよく見るらしいぜ。",
-  "en": "",
+  "en": "They say she mostly comes to people who are nervous about Weiss Schwarz. Beginners like you, for example.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-290",
   "jp": "それでどうなるんだ、夢を見ると？\\n呪われたりするんじゃないだろうな！？",
-  "en": "",
+  "en": "So what happens if you dream about her? You don't get cursed or something, do you!?",
   "box": "message"
  },
  {
   "id": "ev0016-291",
   "jp": "ははは、むしろ逆だ、逆。\\nほら、お前の寝たところを見て見ろよ。",
-  "en": "",
+  "en": "Hahaha, just the opposite, man. Here, take a look at the spot where you were sleeping.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-293",
   "jp": "あ‥‥四葉のクローバー。",
-  "en": "",
+  "en": "Oh... a four-leaf clover.",
   "box": "message"
  },
  {
   "id": "ev0016-294",
   "jp": "なんでも、ゲームでわからないことがあった時にゃ、\\n解説とか手助けしてくれるって話だ。",
-  "en": "",
+  "en": "The story goes that when there's something you don't understand in the game, she'll explain it and help you out.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-296",
   "jp": "もっとも、俺自身は見たことないから、\\nそんなのはただの都市伝説だと思ってるけどな。",
-  "en": "",
+  "en": "Then again, I've never seen her myself, so I figure it's just an urban legend.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-298",
   "jp": "おっと、もう行かないとやばいぜ。",
-  "en": "",
+  "en": "Whoops, we're in trouble if we don't get going.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-300",
   "jp": "うん、急がなくっちゃね！",
-  "en": "",
+  "en": "Yeah, we'd better hurry!",
   "box": "message"
  },
  {
   "id": "ev0016-301",
   "jp": "（妖精の史緒ちゃんか‥‥。）",
-  "en": "",
+  "en": "(Shio-chan the fairy, huh...?)",
   "box": "message"
  },
  {
   "id": "ev0016-302",
   "jp": "（なんだか、\\n　いつか本当に会えるような気がするな‥‥。）",
-  "en": "",
+  "en": "(Somehow, I get the feeling I'll meet her for real someday...)",
   "box": "message"
  },
  {
   "id": "ev0016-398",
   "jp": "溺れないって！",
-  "en": "",
+  "en": "I'm not going to drown!",
   "box": "choice"
  },
  {
   "id": "ev0016-399",
   "jp": "やばいかも‥‥",
-  "en": "",
+  "en": "I could be in trouble...",
   "box": "choice"
  },
  {
   "id": "ev0016-400",
   "jp": "どんとこい！",
-  "en": "",
+  "en": "Bring it on!",
   "box": "choice"
  },
  {
   "id": "ev0016-527",
   "jp": "チュートリアルを受ける",
-  "en": "",
+  "en": "Take the tutorial",
   "box": "choice"
  },
  {
   "id": "ev0016-528",
   "jp": "チュートリアルを受けない",
-  "en": "",
+  "en": "Skip the tutorial",
   "box": "choice"
  }
 ]

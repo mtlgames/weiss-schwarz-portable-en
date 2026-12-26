@@ -53,6 +53,10 @@ Dry run: `python -X utf8 tools/batches.py fit "text" --id ID`. Never edit tools,
 - Menus: Title Case for labels, sentence case for messages. はい　X -> "Yes, X"; いいえ　X -> "No, X".
 
 ## Mistakes from earlier reviews
+- The most frequent review findings: a calque of a Japanese idiom (転んでもタダでは起きない is "come out ahead even then",
+  not a fall); a line made more specific than the Japanese, which spoils the next line's question; a term said once in
+  full and then shortened (天啓 is "revelation from heaven" every time); an answer that no longer fits its question.
+- Result lines (You spent N yen ...) end without a period, as in the Japanese.
 - Full name with honorific ({family}{given}君) -> {given} {family}-kun.
 - Sexual jokes about or by the students (minors): keep the scene and the embarrassment, make the joke harmless.
 

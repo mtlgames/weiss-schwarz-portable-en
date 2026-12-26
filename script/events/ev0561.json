@@ -2,123 +2,123 @@
  {
   "id": "ev0561-19",
   "jp": "（襟沢先輩だ‥‥。\\n　考え事でもしてるのかな‥‥。）",
-  "en": "",
+  "en": "(It's Erizawa-senpai... I wonder if she's thinking about something...)",
   "box": "message"
  },
  {
   "id": "ev0561-22",
   "jp": "（ちょっと挨拶だけでもしておこうか。）",
-  "en": "",
+  "en": "(Maybe I'll just say a quick hello.)",
   "box": "message"
  },
  {
   "id": "ev0561-23",
   "jp": "え、襟沢先輩？\\nお疲れさまです。",
-  "en": "",
+  "en": "E-Erizawa-senpai? Hello.",
   "box": "message"
  },
  {
   "id": "ev0561-25",
   "jp": "あ゛！？",
-  "en": "",
+  "en": "Hahhh!?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0561-27",
   "jp": "‥‥おう、{p1}か。\\nすまねえ。",
-  "en": "",
+  "en": "...Oh, it's {p1}. Sorry.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0561-29",
   "jp": "めちゃくちゃ恐い顔して、うなってましたけど‥‥。\\n何かあったんですか？",
-  "en": "",
+  "en": "You were groaning with a really scary look on your face... Did something happen?",
   "box": "message"
  },
  {
   "id": "ev0561-30",
   "jp": "新曲を作ったんだけどよ、\\nなかなかピッタシはまる題名が思いつかないんだよ。",
-  "en": "",
+  "en": "I wrote a new song, but I just can't come up with a title that fits it right.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0561-31",
   "jp": "曲名ですか‥‥。",
-  "en": "",
+  "en": "A song title, huh...",
   "box": "message"
  },
  {
   "id": "ev0561-32",
   "jp": "ちょうどいいわ。\\nお前、何でもいいから言ってみ？",
-  "en": "",
+  "en": "Perfect timing. Go on, gimme somethin', anything.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0561-33",
   "jp": "いやいや！　何でもいいって言われても！\\n曲のイメージはどんな感じなんですか？",
-  "en": "",
+  "en": "Whoa, whoa! You can't just say 'anything'! What kind of image does the song have?",
   "box": "message"
  },
  {
   "id": "ev0561-34",
   "jp": "まあ、そうだな。曲調はアップテンポなロックだよ。\\n歌詞は孤独な少女が殻をぶち破るって感じかな。",
-  "en": "",
+  "en": "Well, lemme see. It's an up-tempo rock number. The lyrics are about a lonely girl smashin' outta her shell.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0561-35",
   "jp": "うーん、そうですねえ。",
-  "en": "",
+  "en": "Hmm, let me think.",
   "box": "message"
  },
  {
   "id": "ev0561-36",
   "jp": "お前、舐めてんのか！？\\nそれじゃ、バリバリの演歌じゃねえか！",
-  "en": "",
+  "en": "You messin' with me!? That's straight-up enka!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0561-38",
   "jp": "おっ、なかなかイイかもしれないな‥‥。\\n{p1}、やるじゃん。",
-  "en": "",
+  "en": "Ooh, that might be pretty good... Not bad, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0561-40",
   "jp": "お前‥‥ちょっとそれは‥‥。\\n‥‥あたしの曲には似合わないな。",
-  "en": "",
+  "en": "Look, you... That's kinda... ...It doesn't suit my song.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0561-42",
   "jp": "（襟沢先輩の相談に強引に付き合わされた。\\n　少しは役に立てたかな？）",
-  "en": "",
+  "en": "(Erizawa-senpai roped me into helping with her problem. I wonder if I was at least a little useful?)",
   "box": "message"
  },
  {
   "id": "ev0561-135",
   "jp": "姉御慕情、殴り込み",
-  "en": "",
+  "en": "Big Sis's Longing: The Raid",
   "box": "choice"
  },
  {
   "id": "ev0561-136",
   "jp": "シークレット・ヴィーナス",
-  "en": "",
+  "en": "Secret Venus",
   "box": "choice"
  },
  {
   "id": "ev0561-137",
   "jp": "漆黒なる闇夜に咲く薔薇の華",
-  "en": "",
+  "en": "A Rose Abloom in the Jet-Black Night",
   "box": "choice"
  }
 ]

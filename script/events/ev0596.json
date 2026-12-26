@@ -2,75 +2,75 @@
  {
   "id": "ev0596-19",
   "jp": "だから、何回言ったら覚えてくれるのかしら？\\n河遠さん。",
-  "en": "",
+  "en": "How many times do I have to tell you before you remember it, Kawato-san?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0596-23",
   "jp": "ふえ～、また失敗しちゃったあ。",
-  "en": "",
+  "en": "Awww, I messed up agaaain!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0596-26",
   "jp": "どうしたんだい？　史緒ちゃん。\\n何か天珀さんに怒られるようなことしちゃったの？",
-  "en": "",
+  "en": "What's up, Shio-chan? Did you do something to make Ameku-san mad?",
   "box": "message"
  },
  {
   "id": "ev0596-28",
   "jp": "私は怒ってなんかいません。\\nただ河遠さんに注意を促していただけです。",
-  "en": "",
+  "en": "I am not mad at all. I was merely cautioning Kawato-san.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0596-29",
   "jp": "しゅん。",
-  "en": "",
+  "en": "Sniffle.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0596-31",
   "jp": "まったく、右も左もわからない\\n初心者だった{family}くんに、",
-  "en": "",
+  "en": "Honestly. {family}-kun was a beginner who didn't know left from right,",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0596-32",
   "jp": "チュートリアルで手ほどきをしていた\\nあなたはどこへ行ってしまったのかしら？",
-  "en": "",
+  "en": "and you were the one who gave him his first lessons in the tutorial. Where has that person gone, I wonder?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0596-33",
   "jp": "えー？\\nチュートリアルってなあに？",
-  "en": "",
+  "en": "Huuuh? What's a tutorial?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0596-34",
   "jp": "おいおい、そんなメタなこと言っちゃいけないよ！",
-  "en": "",
+  "en": "Whoa, whoa, you can't go saying meta stuff like that!",
   "box": "message"
  },
  {
   "id": "ev0596-35",
   "jp": "い～けないんだぁ、いけないんだ♪\\n委員長はルール厳守！ってウェブラジオで言ってたよ。",
-  "en": "",
+  "en": "Ooooh, somebody's breaking ruuules♪ The class rep said 'Obey the rules!' on the web radio show, you know!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0596-36",
   "jp": "（チュートリアルにウェブラジオときたか。\\n　なんかもー、グダグダ‥‥。）",
-  "en": "",
+  "en": "(First the tutorial, and now a web radio show. This is just, like, falling apart...)",
   "box": "message"
  }
 ]

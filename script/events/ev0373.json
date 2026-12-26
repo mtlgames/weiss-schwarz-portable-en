@@ -2,45 +2,45 @@
  {
   "id": "ev0373-28",
   "jp": "今日はこうして日陰で爽やかな風、受けてたいなあ。\\nこんな日に海とか行くのは自殺行為だしね。",
-  "en": "",
+  "en": "Today I just want to stay here in the shade and enjoy the nice breeze. Going to the beach on a day like this is suicide.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0373-30",
   "jp": "えっ、あ‥‥うん、そうだね‥‥。\\n（うう‥‥とても誘える流れじゃない。）",
-  "en": "",
+  "en": "Huh? Oh... Yeah, you're right... (Ugh... There's no way I can ask her now.)",
   "box": "message"
  },
  {
   "id": "ev0373-31",
   "jp": "じゃあ涼花、僕はこの辺で。\\n熱くなってきたら、ちゃんと避難するんだよ。",
-  "en": "",
+  "en": "Well, Suzuka, I'll be off, then. If it starts getting hot here, make sure you find somewhere cooler.",
   "box": "message"
  },
  {
   "id": "ev0373-32",
   "jp": "うん、わかってるよ。\\nまたね、{given}くん。",
-  "en": "",
+  "en": "Yeah, I know. See you later, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0373-35",
   "jp": "（自殺行為か‥‥。\\n　なんか、海に行く気、失せちゃったよ。）",
-  "en": "",
+  "en": "(Suicide, huh... Somehow I don't feel like going to the beach anymore.)",
   "box": "message"
  },
  {
   "id": "ev0373-37",
   "jp": "（蒸し風呂に戻るか‥‥。）",
-  "en": "",
+  "en": "(Back to the steam bath, I guess...)",
   "box": "message"
  },
  {
   "id": "ev0373-38",
   "jp": "（こうして海の思い出も作れないまま、\\n　クソ暑い夏の１日が終わっていった‥‥。）",
-  "en": "",
+  "en": "(And so another stupidly hot summer day came to an end, without a single beach memory to show for it...)",
   "box": "message"
  }
 ]

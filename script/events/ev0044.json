@@ -88,13 +88,13 @@
  {
   "id": "ev0044-37",
   "jp": "えーと‥‥先輩のお父さん、\\n僕なんかを認めてくれますかね‥‥？",
-  "en": "Um... Do you think your father will accept someone who's only... me...?",
+  "en": "Um... Do you think your father would approve of someone like me...?",
   "box": "message"
  },
  {
   "id": "ev0044-38",
   "jp": "うふふ、『なんか』は禁止、ですよ？",
-  "en": "Ufufu, \"only\" is forbidden, remember?",
+  "en": "Ufufu, 'someone like me' is forbidden, remember?",
   "box": "message",
   "speaker": "菜々"
  },
@@ -239,7 +239,7 @@
  {
   "id": "ev0044-76",
   "jp": "{family}君がお婿さんに来てくれれば‥‥って、\\nそんなこと、言えませーん！",
-  "en": "\"If only {family}-kun would marry into our family\"... Oh, I could never say such a thing!",
+  "en": "\"If only {family}-kun would marry into our family...\" Oh, I could neeeever say such a thing!",
   "box": "message",
   "speaker": "菜々"
  },

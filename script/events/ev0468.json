@@ -2,91 +2,91 @@
  {
   "id": "ev0468-19",
   "jp": "（さてっと、昼メシの焼きそばパン、\\n　どこで食べよっかな‥‥？）",
-  "en": "",
+  "en": "(Now then, where should I eat my yakisoba bread for lunch...?)",
   "box": "message"
  },
  {
   "id": "ev0468-22",
   "jp": "（よし、ここで食べるか。）",
-  "en": "",
+  "en": "(All right, I'll eat here.)",
   "box": "message"
  },
  {
   "id": "ev0468-24",
   "jp": "‥‥{family}君、ちょっといいか？",
-  "en": "",
+  "en": "...{family}-kun, do you have a moment?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0468-26",
   "jp": "ん？　なんだい、柴さん。",
-  "en": "",
+  "en": "Hm? What is it, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0468-27",
   "jp": "まだ、他の人とヴァイスシュヴァルツで勝負する時、\\n心許ないだろう？",
-  "en": "",
+  "en": "You must still feel uneasy when you play Weiss Schwarz against others, do you not?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0468-29",
   "jp": "‥‥よかったら、これを君に。",
-  "en": "",
+  "en": "...If you like, take this.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0468-30",
   "jp": "それって、レアカードじゃん！",
-  "en": "",
+  "en": "Hey, that's a rare card!",
   "box": "message"
  },
  {
   "id": "ev0468-31",
   "jp": "ごめん、柴さん‥‥。\\n気持ちはうれしいけど、受け取れないよ。",
-  "en": "",
+  "en": "Sorry, Shiba-san... I'm happy you thought of me, but I can't accept it.",
   "box": "message"
  },
  {
   "id": "ev0468-32",
   "jp": "そ、そうか‥‥。\\nお節介だったようだな‥‥。",
-  "en": "",
+  "en": "I-I see... It seems I have been meddlesome...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0468-33",
   "jp": "いや、柴さんは悪くないって！\\nただ、カードはなるべく自分で手に入れたいんだ。",
-  "en": "",
+  "en": "No, you didn't do anything wrong, Shiba-san! It's just that I want to get my cards by myself as much as I can.",
   "box": "message"
  },
  {
   "id": "ev0468-34",
   "jp": "なるほどな‥‥。\\nそういうポリシーなら納得だ。",
-  "en": "",
+  "en": "I see... If that is your policy, then I understand.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0468-35",
   "jp": "‥‥では、私はもう行くからな。",
-  "en": "",
+  "en": "...Well then, I shall be going.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0468-38",
   "jp": "（‥‥カード、もらっとけばよかったかな？）",
-  "en": "",
+  "en": "(...Maybe I should've taken the card?)",
   "box": "message"
  },
  {
   "id": "ev0468-39",
   "jp": "（いやいや、自分の決断には責任を持たないと！\\n　意地は男の美学だしな！）",
-  "en": "",
+  "en": "(No, no, I've got to stand by my decision! A man's got to stick to his guns!)",
   "box": "message"
  }
 ]

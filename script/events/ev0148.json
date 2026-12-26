@@ -2,393 +2,393 @@
  {
   "id": "ev0148-20",
   "jp": "（よし、襟沢先輩を誘ってみよう。\\n　そうと決まれば蒸し風呂からは緊急離脱だ！）",
-  "en": "",
+  "en": "(All right, I'll try inviting Erizawa-senpai. And with that decided, it's time for an emergency escape from this steam bath!)",
   "box": "message"
  },
  {
   "id": "ev0148-23",
   "jp": "おはようございます、襟沢先輩。\\n今朝は焼きそばパンですか。",
-  "en": "",
+  "en": "Good morning, Erizawa-senpai. Yakisoba bread for breakfast today?",
   "box": "message"
  },
  {
   "id": "ev0148-25",
   "jp": "まあな。お前はもう食ったのか？",
-  "en": "",
+  "en": "Yeah. You eat already?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-27",
   "jp": "ええ、食堂で。",
-  "en": "",
+  "en": "Yes, in the cafeteria.",
   "box": "message"
  },
  {
   "id": "ev0148-28",
   "jp": "ふーん。はぐっ、はむはむ‥‥。",
-  "en": "",
+  "en": "Hmmm. Chomp, munch munch...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-30",
   "jp": "それで？　あたしになんか用か？\\nはぐっ、むしゃむしゃ‥‥。",
-  "en": "",
+  "en": "So? Ya need me for somethin'? Chomp, munch crunch...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-32",
   "jp": "はい。実は、一緒に行きたい所があって‥‥。",
-  "en": "",
+  "en": "Yes. Actually, there's somewhere I'd like to go with you...",
   "box": "message"
  },
  {
   "id": "ev0148-33",
   "jp": "行きたい所？　どこだよ、それ？\\nはぐっ、もきゅもきゅ‥‥ごくっ。ごっそさん。",
-  "en": "",
+  "en": "Somewhere ya wanna go? Where's that? Chomp, nom nom... Gulp. That hit the spot.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-35",
   "jp": "えーと‥‥海です。",
-  "en": "",
+  "en": "Um... The beach.",
   "box": "message"
  },
  {
   "id": "ev0148-36",
   "jp": "海？　‥‥あたしとかい？",
-  "en": "",
+  "en": "The beach? ...With me?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-38",
   "jp": "ええ、まあ。",
-  "en": "",
+  "en": "Well, yes.",
   "box": "message"
  },
  {
   "id": "ev0148-41",
   "jp": "‥‥まあ、いいや。\\nあたしもちょうど海には行くつもりだったし。",
-  "en": "",
+  "en": "...Well, why not. I was just plannin' on goin' to the beach myself.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-44",
   "jp": "その代わり、どこの海かはあたしが決める。\\n‥‥ＯＫ？",
-  "en": "",
+  "en": "But in exchange, I get to pick which beach. ...Okay?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-46",
   "jp": "ぜんぜんＯＫっスよ！",
-  "en": "",
+  "en": "That's totally okay!",
   "box": "message"
  },
  {
   "id": "ev0148-47",
   "jp": "んじゃ、決まり。行こうぜ。",
-  "en": "",
+  "en": "Then that settles it. Let's go.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-49",
   "jp": "えっ？　先輩、支度は？",
-  "en": "",
+  "en": "Huh? Senpai, don't you need to get ready?",
   "box": "message"
  },
  {
   "id": "ev0148-50",
   "jp": "もうカンペキ。",
-  "en": "",
+  "en": "I'm all set.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-52",
   "jp": "はあ。",
-  "en": "",
+  "en": "Uh-huh.",
   "box": "message"
  },
  {
   "id": "ev0148-53",
   "jp": "（こうして僕たちふたりは電車に乗り、\\n　少し遠くの海水浴場へやってきた。）",
-  "en": "",
+  "en": "(And so the two of us got on a train and came to a swimming beach a little ways away.)",
   "box": "message"
  },
  {
   "id": "ev0148-54",
   "jp": "なんでしょう？\\n向こうからすごい歓声が聞こえてきますね。",
-  "en": "",
+  "en": "I wonder what's going on? I can hear some really loud cheering from over there.",
   "box": "message"
  },
  {
   "id": "ev0148-55",
   "jp": "なにって、サマフェスに決まってんだろ？",
-  "en": "",
+  "en": "Whaddya mean, what? It's the Summer Fest, obviously.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-57",
   "jp": "ああ、それでここのビーチにしたんですか。",
-  "en": "",
+  "en": "Ohh, so that's why you picked this beach.",
   "box": "message"
  },
  {
   "id": "ev0148-58",
   "jp": "なにって、サマフェスだよ。",
-  "en": "",
+  "en": "Whaddya mean, what? It's Summer Fest.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-60",
   "jp": "サマフェス？",
-  "en": "",
+  "en": "Summer Fest?",
   "box": "message"
  },
  {
   "id": "ev0148-61",
   "jp": "サマー・フェスティバル。\\nま、素人参加型の音楽祭って思ってくれ。",
-  "en": "",
+  "en": "The Summer Festival. Well, just think of it as a music festival that amateurs can join in on.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-63",
   "jp": "サマフェスって、結構盛り上がるものなんですね。",
-  "en": "",
+  "en": "I didn't know Summer Fests got people this fired up.",
   "box": "message"
  },
  {
   "id": "ev0148-64",
   "jp": "まあな。\\n‥‥でも、ここのはトクベツだよ。",
-  "en": "",
+  "en": "Yeah, pretty much. ...But the one here's special.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-66",
   "jp": "なにが他と違うんですか？",
-  "en": "",
+  "en": "What makes it different from the others?",
   "box": "message"
  },
  {
   "id": "ev0148-67",
   "jp": "んー‥‥カンタンに言うとレベルだな。",
-  "en": "",
+  "en": "Mmm... In a word, the level.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-69",
   "jp": "ここに出られんのは、\\nこれからメジャーになっていく奴らだけなんだよ。",
-  "en": "",
+  "en": "The only ones who get to play here are the ones who're about to hit the big time.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-71",
   "jp": "誰かお目当てのアーティストが出るんですか？",
-  "en": "",
+  "en": "Is there some artist playing that you came to see?",
   "box": "message"
  },
  {
   "id": "ev0148-72",
   "jp": "なに言ってんだよ。飛び入りすんに決まってんだろ？\\nこいつを持って来てんだからさ。",
-  "en": "",
+  "en": "What're ya talkin' about? I'm jumpin' in, obviously. Why d'ya think I brought this thing along?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-74",
   "jp": "えーと‥‥飛び入りなんて出来るんですか？",
-  "en": "",
+  "en": "Um... Can you really just jump in?",
   "box": "message"
  },
  {
   "id": "ev0148-75",
   "jp": "飛び入り参加を呼び掛けるコーナーがあるんだよ。\\nま、大抵はブルって、ひとりも出ねえんだけどな。",
-  "en": "",
+  "en": "They got a segment where they call for people to jump in. Well, most times they all chicken out and nobody goes up.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-77",
   "jp": "一緒に来たのも、なにかの縁だ。\\nあたしの歌、聴かせてやるよ。",
-  "en": "",
+  "en": "We came here together, so it must be fate or somethin'. I'll let ya hear me sing.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-79",
   "jp": "ちょっと待ってください。\\nここに出る人って、セミプロ以上の人たちですよね？",
-  "en": "",
+  "en": "Wait a second. The people who play here are all at least semi-pro, right?",
   "box": "message"
  },
  {
   "id": "ev0148-80",
   "jp": "あ゛？　あたしじゃ役不足とでも？",
-  "en": "",
+  "en": "Hahhh? You sayin' I ain't good enough?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-82",
   "jp": "えっ？　いや、あの‥‥その‥‥。",
-  "en": "",
+  "en": "Huh? No, um... I mean...",
   "box": "message"
  },
  {
   "id": "ev0148-83",
   "jp": "‥‥まあ、いいや。\\n飛び入りのコーナーであたしの歌、聴かせてやるよ。",
-  "en": "",
+  "en": "...Well, whatever. I'll let ya hear me sing when they get to the jump-in segment.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-85",
   "jp": "ライバルが誰だろうと、必ずぶっ倒してくださいよ？\\n僕も応援しますから！",
-  "en": "",
+  "en": "I don't care who your rivals are, you've got to flatten them all, okay? I'll be cheering for you!",
   "box": "message"
  },
  {
   "id": "ev0148-86",
   "jp": "ああ、任しとけ！\\n観客も出場者も、全員のド肝を抜いてやるぜ！",
-  "en": "",
+  "en": "Yeah, leave it to me! The crowd, the bands, I'm gonna knock the socks off every last one of 'em!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-89",
   "jp": "以上で、すべての演奏が終了となりました！\\n皆さん、今１度、大きな拍手をお願いしまーす！",
-  "en": "",
+  "en": "And that brings us to the end of all our performances! Everyone, one more big round of applause, please!",
   "box": "message",
   "speaker": "司会者"
  },
  {
   "id": "ev0148-90",
   "jp": "さて、ここで毎年恒例の飛び入り参加コーナーです！",
-  "en": "",
+  "en": "And now it's time for our annual jump-in segment!",
   "box": "message",
   "speaker": "司会者"
  },
  {
   "id": "ev0148-91",
   "jp": "（うおっ、ついに来た！）",
-  "en": "",
+  "en": "(Whoa, here it comes!)",
   "box": "message"
  },
  {
   "id": "ev0148-92",
   "jp": "ここ数年、挑戦者が現れてませんが、\\nはてさて今年はどうでしょうか‥‥！？",
-  "en": "",
+  "en": "We haven't had a challenger in the last few years, but I wonder how it'll go this year...!?",
   "box": "message",
   "speaker": "司会者"
  },
  {
   "id": "ev0148-93",
   "jp": "あたしが挑戦するよ！",
-  "en": "",
+  "en": "I'll take that challenge!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-95",
   "jp": "おおっと！　久々の挑戦者は女の子です！\\n皆さん、偉大なるチャレンジャーに大きな拍手を！！",
-  "en": "",
+  "en": "Whoooa! Our first challenger in ages is a girl! Everyone, a big round of applause for our great challenger!!",
   "box": "message",
   "speaker": "司会者"
  },
  {
   "id": "ev0148-97",
   "jp": "ブーーーー！　ブーーーー！",
-  "en": "",
+  "en": "Boooooo! Boooooo!",
   "box": "message",
   "speaker": "観客たち"
  },
  {
   "id": "ev0148-98",
   "jp": "はは‥‥参ったな‥‥。",
-  "en": "",
+  "en": "Haha... Oh, boy...",
   "box": "message",
   "speaker": "司会者"
  },
  {
   "id": "ev0148-99",
   "jp": "（固定ファンがついてる人たちが相手なんだから、\\n　完全にアウェー状態だよな‥‥。）",
-  "en": "",
+  "en": "(She's up against people with loyal fans, so this is a total away game for her...)",
   "box": "message"
  },
  {
   "id": "ev0148-100",
   "jp": "（だったら、僕だけでも応援しなくちゃ！）",
-  "en": "",
+  "en": "(In that case, even if I'm the only one, I've got to cheer for her!)",
   "box": "message"
  },
  {
   "id": "ev0148-101",
   "jp": "頑張れ、襟沢先輩！！！",
-  "en": "",
+  "en": "You can do it, Erizawa-senpai!!!",
   "box": "message"
  },
  {
   "id": "ev0148-104",
   "jp": "（すごい‥‥。\\n　あれ程の敵をたった１フレーズで圧殺した！）",
-  "en": "",
+  "en": "(Incredible... She crushed that many enemies with just one phrase!)",
   "box": "message"
  },
  {
   "id": "ev0148-105",
   "jp": "（今や、先輩にブーイングを浴びせる奴は\\n　誰もいない！）",
-  "en": "",
+  "en": "(Now there's nobody left who'd boo at senpai!)",
   "box": "message"
  },
  {
   "id": "ev0148-107",
   "jp": "Ｅｉだ‥‥。",
-  "en": "",
+  "en": "It's Ei...",
   "box": "message",
   "speaker": "男性Ａ"
  },
  {
   "id": "ev0148-108",
   "jp": "（え‥‥？）",
-  "en": "",
+  "en": "(Huh...?)",
   "box": "message"
  },
  {
   "id": "ev0148-110",
   "jp": "‥‥彼女がＥｉなのかっ！？",
-  "en": "",
+  "en": "...That girl is Ei!?",
   "box": "message",
   "speaker": "男性Ｂ"
  },
  {
   "id": "ev0148-112",
   "jp": "あのＥｉが現れるなんて‥‥！",
-  "en": "",
+  "en": "I can't believe the Ei showed up here...!",
   "box": "message",
   "speaker": "女性Ａ"
  },
  {
   "id": "ev0148-114",
   "jp": "ああ‥‥信じられない！　生Ｅｉが聴けるなんて！",
-  "en": "",
+  "en": "Ahh... I can't believe it! I get to hear Ei live!",
   "box": "message",
   "speaker": "女性Ｂ"
  },
  {
   "id": "ev0148-115",
   "jp": "（そりゃ確かに先輩の名前は英だけど‥‥？\\n　どういうことなんだよ、いったい‥‥？）",
-  "en": "",
+  "en": "(I mean, sure, senpai's name is Ei, but...? What in the world is going on here...?)",
   "box": "message"
  },
  {
@@ -402,226 +402,226 @@
  {
   "id": "ev0148-118",
   "jp": "優勝おめでとうございます、先輩！",
-  "en": "",
+  "en": "Congratulations on winning, senpai!",
   "box": "message"
  },
  {
   "id": "ev0148-119",
   "jp": "ああ！\\nま、ハナっから優勝する気だったけどな。",
-  "en": "",
+  "en": "Yeah! Well, I was plannin' on winnin' from the start, though.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-121",
   "jp": "自信、あったんですか？",
-  "en": "",
+  "en": "Were you that confident?",
   "box": "message"
  },
  {
   "id": "ev0148-122",
   "jp": "自信とかってモンじゃなくて、\\nなんつーか、自分の生き様ってカンジかな‥‥。",
-  "en": "",
+  "en": "It ain't really about confidence. How do I put it... It's more like that's just how I live my life...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-124",
   "jp": "やるからには、とことん天辺を目指す！\\nこれがあたしのモットーなんだ。",
-  "en": "",
+  "en": "If ya do somethin', ya aim all the way for the very top! That's my motto.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-127",
   "jp": "‥‥で、どうだったよ、あたしの歌は？",
-  "en": "",
+  "en": "...So, what'd ya think of my singin'?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-129",
   "jp": "もう、最高でしたよ！\\n全身が稲妻に打たれたって感じです！",
-  "en": "",
+  "en": "It was just the greatest! I felt like I'd been struck by lightning from head to toe!",
   "box": "message"
  },
  {
   "id": "ev0148-130",
   "jp": "そうかい！　はははっ、そいつぁよかったぜ！",
-  "en": "",
+  "en": "Yeah? Hahaha, now that's good to hear!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-132",
   "jp": "あまり専門的な知識はないんで、\\nよくわかりませんけど‥‥。",
-  "en": "",
+  "en": "I don't really have any expert knowledge, so I can't say for sure...",
   "box": "message"
  },
  {
   "id": "ev0148-133",
   "jp": "誰もそんなこと求めちゃいねーって。\\nお前の感じたママを言えよ。",
-  "en": "",
+  "en": "Nobody's askin' ya for that. Just say it the way ya felt it.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-135",
   "jp": "すごい！　このひと言に尽きます！",
-  "en": "",
+  "en": "Amazing! That one word says it all!",
   "box": "message"
  },
  {
   "id": "ev0148-136",
   "jp": "ああ、それで充分だ。",
-  "en": "",
+  "en": "Yeah, that's plenty.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-138",
   "jp": "なんつーか、心臓に悪かったですよ‥‥。\\n先輩がミスしないか心配で心配で‥‥。",
-  "en": "",
+  "en": "How do I put it, it was bad for my heart... I was so, so worried you'd make a mistake...",
   "box": "message"
  },
  {
   "id": "ev0148-139",
   "jp": "そんなに信用ないんだ、あたしって。\\nはあっ、連れて来なきゃよかったぜ。",
-  "en": "",
+  "en": "So that's how little ya trust me, huh. Haah, I shouldn't have brought ya along.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-142",
   "jp": "ああ、もういいよ。\\nお前の気持ちは、なんとなく伝わったからさ。",
-  "en": "",
+  "en": "Ahh, that's enough. I kinda get what you're tryin' to tell me.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-144",
   "jp": "‥‥にしても、知らなかったですよ。\\n襟沢先輩って、有名人なんですね。",
-  "en": "",
+  "en": "...Still, I had no idea. You're famous, aren't you, Erizawa-senpai?",
   "box": "message"
  },
  {
   "id": "ev0148-145",
   "jp": "今日みたいな連中ン中じゃ、それなりだけど、\\n一般的にはゼンゼンさ。",
-  "en": "",
+  "en": "With the kinda crowd we saw today, sorta. But to regular folks, not even close.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-147",
   "jp": "えっ？　そうなんですか？",
-  "en": "",
+  "en": "Huh? Really?",
   "box": "message"
  },
  {
   "id": "ev0148-148",
   "jp": "Ｅｉは一切のプロフィールを不明で通してるからな。\\n学園で知ってるのは、あたしの他じゃお前だけだろ。",
-  "en": "",
+  "en": "I keep all my personal info under wraps as Ei. Bet you're the only other one at the academy who knows it's me.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-150",
   "jp": "今日は付き合わせて悪かったな。\\nやっぱ、泳ぎたかったろ？",
-  "en": "",
+  "en": "Sorry for draggin' ya along today. Bet ya wanted to swim, huh?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-152",
   "jp": "いえ、自分の知らない世界に踏み込んだみたいで、\\n楽しかったですよ。",
-  "en": "",
+  "en": "No, I had fun. It was like stepping into a world I never knew about.",
   "box": "message"
  },
  {
   "id": "ev0148-153",
   "jp": "そっか。そいつはよかった。",
-  "en": "",
+  "en": "Yeah? Well, good.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-155",
   "jp": "ああ、それじゃ、僕はこの辺で。",
-  "en": "",
+  "en": "Oh, well then, I'll be going.",
   "box": "message"
  },
  {
   "id": "ev0148-156",
   "jp": "あっ、{p1}！",
-  "en": "",
+  "en": "Ah, {p1}!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-159",
   "jp": "今日あったコトは、ふたりだけの秘密な。",
-  "en": "",
+  "en": "What happened today's a secret, just between the two of us.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0148-161",
   "jp": "ははは、わかってますって！",
-  "en": "",
+  "en": "Hahaha, I know, I know!",
   "box": "message"
  },
  {
   "id": "ev0148-162",
   "jp": "（今日はいろんなことが目白押しだったよな‥‥。\\n　先輩との海、サマフェスでの先輩の歌‥‥。）",
-  "en": "",
+  "en": "(So much happened today, one thing after another... The beach with senpai, her singing at the Summer Fest...)",
   "box": "message"
  },
  {
   "id": "ev0148-163",
   "jp": "（そして締めは、ふたりだけの秘密ときたよ！）",
-  "en": "",
+  "en": "(And to top it all off, a secret just between the two of us!)",
   "box": "message"
  },
  {
   "id": "ev0148-164",
   "jp": "（あ～～っ、今夜、眠れっかなあ？）",
-  "en": "",
+  "en": "(Aaaah, am I even going to be able to sleep tonight?)",
   "box": "message"
  },
  {
   "id": "ev0148-281",
   "jp": "飛び入り出来るんですか？",
-  "en": "",
+  "en": "Can you really jump in?",
   "box": "choice"
  },
  {
   "id": "ev0148-282",
   "jp": "レベルが違う気が‥‥",
-  "en": "",
+  "en": "Isn't the level a bit...",
   "box": "choice"
  },
  {
   "id": "ev0148-283",
   "jp": "応援しますね！",
-  "en": "",
+  "en": "I'll cheer for you!",
   "box": "choice"
  },
  {
   "id": "ev0148-329",
   "jp": "最高でしたよ！",
-  "en": "",
+  "en": "It was the greatest!",
   "box": "choice"
  },
  {
   "id": "ev0148-330",
   "jp": "よくわかりません",
-  "en": "",
+  "en": "I can't really say",
   "box": "choice"
  },
  {
   "id": "ev0148-331",
   "jp": "心臓に悪かったです‥‥",
-  "en": "",
+  "en": "It was bad for my heart...",
   "box": "choice"
  }
 ]

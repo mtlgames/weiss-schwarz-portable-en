@@ -2,117 +2,117 @@
  {
   "id": "ev0523-19",
   "jp": "うふふ！　もう！　{family}君ったら！\\n冗談はやめてください。",
-  "en": "",
+  "en": "Ufufu! Goodness, {family}-kun! Please stop joking.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0523-23",
   "jp": "冗談じゃないんですってば！\\nこれは僕が小さい頃に体験した本当の話で！",
-  "en": "",
+  "en": "I'm telling you, I'm not joking! This is a true story! It really happened to me when I was little!",
   "box": "message"
  },
  {
   "id": "ev0523-26",
   "jp": "アッ！　アッ！　アッ！　アッ！",
-  "en": "",
+  "en": "Eek! Eek! Eek! Eek!",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0523-27",
   "jp": "アレクサンドロスもお腹を抱えて笑っていますわ。",
-  "en": "",
+  "en": "Alexandros is holding his sides laughing, too.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0523-28",
   "jp": "（放課後、呉尾先輩と二人で大いに盛り上がった。）",
-  "en": "",
+  "en": "(After school, Kureo-senpai and I had a great time talking, just the two of us.)",
   "box": "message"
  },
  {
   "id": "ev0523-29",
   "jp": "あら？　もうこんな時間‥‥。\\n楽しい時間は過ぎるのが早いですね。",
-  "en": "",
+  "en": "Oh? Is it this late already...? Time flies when you are having fun, doesn't it?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0523-30",
   "jp": "雷が鳴りましたね。",
-  "en": "",
+  "en": "That was thunder just now.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0523-31",
   "jp": "急に雨が降って来ましたね。\\n先輩は傘持っていますか？",
-  "en": "",
+  "en": "And now it's suddenly started raining. Do you have an umbrella, senpai?",
   "box": "message"
  },
  {
   "id": "ev0523-33",
   "jp": "僕もです。よかったですよ、カバンに入れておいて。\\nじゃあ、帰りますか。",
-  "en": "",
+  "en": "Me, too. Good thing I kept one in my bag. Well, shall we head home?",
   "box": "message"
  },
  {
   "id": "ev0523-34",
   "jp": "あれ、先輩？\\n傘を閉じてどうしたんですか？",
-  "en": "",
+  "en": "Huh, senpai? Why are you closing your umbrella?",
   "box": "message"
  },
  {
   "id": "ev0523-35",
   "jp": "{family}君‥‥。\\nあなたの傘に入れてもらえませんか？",
-  "en": "",
+  "en": "{family}-kun... Would you let me in under your umbrella?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0523-36",
   "jp": "いいですけど。",
-  "en": "",
+  "en": "Sure, I don't mind.",
   "box": "message"
  },
  {
   "id": "ev0523-37",
   "jp": "一緒に傘を差して歩いていたら、\\nあなたに雷が落ちてくるのでは、と心配で‥‥。",
-  "en": "",
+  "en": "I am worried that if we each walk with an umbrella of our own, a bolt of lightning may strike you...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0523-38",
   "jp": "こわっ！",
-  "en": "",
+  "en": "Yikes!",
   "box": "message"
  },
  {
   "id": "ev0523-39",
   "jp": "同じ傘に私が入れば、\\n雷が落ちることもないでしょうから‥‥。",
-  "en": "",
+  "en": "But if I am under the same umbrella, I do not think the lightning will strike it...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0523-40",
   "jp": "わ、わかりました。\\n先輩、濡れないように気をつけてくださいね。",
-  "en": "",
+  "en": "A-All right. Be careful not to get wet, senpai.",
   "box": "message"
  },
  {
   "id": "ev0523-41",
   "jp": "（先輩と相合傘をして帰った。）",
-  "en": "",
+  "en": "(Senpai and I walked home under one umbrella.)",
   "box": "message"
  },
  {
   "id": "ev0523-42",
   "jp": "（帰ってから、雷の直撃で男子寮が停電した時は、\\n　心の底から呉尾先輩に感謝をしたのだった‥‥。）",
-  "en": "",
+  "en": "(Later, when a direct lightning strike knocked out the power in the boys' dorm, I thanked Kureo-senpai from the bottom of my heart...)",
   "box": "message"
  }
 ]

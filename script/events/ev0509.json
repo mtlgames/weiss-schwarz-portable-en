@@ -2,130 +2,130 @@
  {
   "id": "ev0509-20",
   "jp": "（明日、いきなりテストだなんて勘弁して欲しいな。\\n　どこか静かな所で試験勉強しておくか。）",
-  "en": "",
+  "en": "(A test tomorrow, out of the blue? Give me a break. I'd better find someplace quiet to study.)",
   "box": "message"
  },
  {
   "id": "ev0509-24",
   "jp": "あら？　{family}君じゃないですか。\\nどうなさったんですか？",
-  "en": "",
+  "en": "Oh? If it isn't {family}-kun. What are you doing here?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0509-26",
   "jp": "あっ、呉尾先輩、お疲れさまです。\\n明日、急に試験になったので、自習しようと思って。",
-  "en": "",
+  "en": "Oh, hello, Kureo-senpai. We suddenly got a test tomorrow, so I was going to study by myself.",
   "box": "message"
  },
  {
   "id": "ev0509-27",
   "jp": "そうだったんですか。頑張ってくださいね。\\nでは、私はお邪魔でしょうから失礼しますね。",
-  "en": "",
+  "en": "I see. Please do your best. I would only be in your way, so I shall be going now.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0509-28",
   "jp": "先輩、もしよかったら勉強教えてもらえませんか？",
-  "en": "",
+  "en": "Senpai, if you don't mind, could you help me study?",
   "box": "message"
  },
  {
   "id": "ev0509-29",
   "jp": "はあ、構いませんけど。\\n私なんかでよろしいのですか？",
-  "en": "",
+  "en": "Well, I don't mind, but... are you sure you want someone like me?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0509-30",
   "jp": "ありがとうございます！\\n科目は生物なんですけど‥‥。",
-  "en": "",
+  "en": "Thank you so much! The subject is biology, but...",
   "box": "message"
  },
  {
   "id": "ev0509-31",
   "jp": "生物でしたら得意なので、\\nお役に立つことができるかもしれません。",
-  "en": "",
+  "en": "Biology is one of my best subjects, so I may be able to help you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0509-32",
   "jp": "‥‥これが、いわゆるマイクロキメリズムと\\n呼ばれる現象の一例になるんです。",
-  "en": "",
+  "en": "...And this is one example of the phenomenon known as microchimerism.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0509-33",
   "jp": "はあ、何となくわかった気がします。\\nしかし、やっぱりこの学校のレベルは高いですね。",
-  "en": "",
+  "en": "Uh-huh, I think I sort of get it. Man, this school really does work at a high level.",
   "box": "message"
  },
  {
   "id": "ev0509-34",
   "jp": "生物は宇多先生ですよね。だとしたら、この時期の\\n試験に出題されるのは間違いないはずです。",
-  "en": "",
+  "en": "Uda-sensei teaches you biology, doesn't he? Then I am certain this will be on a test at this time of year.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0509-35",
   "jp": "先輩、遅くまでありがとうございました。",
-  "en": "",
+  "en": "Senpai, thank you for staying so late.",
   "box": "message"
  },
  {
   "id": "ev0509-36",
   "jp": "どういたしまして。\\nそれでは、私はこれで失礼しますね。",
-  "en": "",
+  "en": "You are very welcome. Well then, I shall be going now.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0509-38",
   "jp": "（試験の出題範囲は呉尾先輩の読み通りだったな。\\n　本当にありがたかったな。）",
-  "en": "",
+  "en": "(The test covered exactly what Kureo-senpai said it would. She really saved me.)",
   "box": "message"
  },
  {
   "id": "ev0509-39",
   "jp": "（２０分で終わっちゃって、\\n　残りの３０分が暇で暇でしょうがなかったよ。）",
-  "en": "",
+  "en": "(I finished in 20 minutes, and I was bored out of my mind for the other 30.)",
   "box": "message"
  },
  {
   "id": "ev0509-41",
   "jp": "はい、あと１分だぞー。\\nちゃんと名前書いたかー。",
-  "en": "",
+  "en": "Okay, one minute left. Did you all write your names?",
   "box": "message",
   "speaker": "宇多"
  },
  {
   "id": "ev0509-42",
   "jp": "（名前、書き忘れるなんて凡ミスするはずないって。\\n　‥‥‥‥‥‥‥‥‥‥‥‥あーっ！）",
-  "en": "",
+  "en": "(Like I'd make a dumb mistake like forgetting to write my name... ......Aaah!)",
   "box": "message"
  },
  {
   "id": "ev0509-43",
   "jp": "（裏にも問題が印刷されてるなんて！）",
-  "en": "",
+  "en": "(There were questions printed on the back, too!)",
   "box": "message"
  },
  {
   "id": "ev0509-44",
   "jp": "はい、終了ー！　集めてー！",
-  "en": "",
+  "en": "Okay, time's up! Hand them in!",
   "box": "message",
   "speaker": "宇多"
  },
  {
   "id": "ev0509-45",
   "jp": "（トホホ‥‥。）",
-  "en": "",
+  "en": "(Boo-hoo...)",
   "box": "message"
  }
 ]

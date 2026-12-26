@@ -2,156 +2,156 @@
  {
   "id": "ev0565-19",
   "jp": "襟沢先輩‥‥、お疲れ様です。",
-  "en": "",
+  "en": "Erizawa-senpai... Hello.",
   "box": "message"
  },
  {
   "id": "ev0565-23",
   "jp": "おお‥‥。お前か。",
-  "en": "",
+  "en": "Oh... It's you.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0565-25",
   "jp": "どうしたんですか、先輩？\\n何か怒気が充満していますよ。",
-  "en": "",
+  "en": "What's wrong, senpai? The air's practically thick with rage around here.",
   "box": "message"
  },
  {
   "id": "ev0565-26",
   "jp": "いいフレーズが思い浮ばねえんだよ。\\nここんところ、ずっとなんだよ。",
-  "en": "",
+  "en": "I can't come up with a good phrase. It's been like this for a while now.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0565-27",
   "jp": "アーティストにはスランプが付き物ですから。",
-  "en": "",
+  "en": "Well, slumps are part of being an artist.",
   "box": "message"
  },
  {
   "id": "ev0565-28",
   "jp": "お前、何わかったような口聞いてんだよ。",
-  "en": "",
+  "en": "Don't talk like you know what it's like.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0565-29",
   "jp": "すいません。",
-  "en": "",
+  "en": "I'm sorry.",
   "box": "message"
  },
  {
   "id": "ev0565-30",
   "jp": "いや、こっちこそ悪い。\\nお前に当たったってしょうがねえよな‥‥。",
-  "en": "",
+  "en": "Nah, that's my bad. No point takin' it out on you...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0565-31",
   "jp": "それにこの前作った新曲‥‥時間が経てば経つほど、\\nあれで良かったのか不安になっちまってさ。",
-  "en": "",
+  "en": "Plus there's the new song I made the other day... The more time goes by, the more I worry if it was really okay like that.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0565-33",
   "jp": "なあ。\\n‥‥ちと一人にさせてくんねえ？",
-  "en": "",
+  "en": "Hey. ...Could ya leave me alone for a bit?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0565-35",
   "jp": "ちっ‥‥。うるせえ集団がやってきたなあ。",
-  "en": "",
+  "en": "Tch... Here comes a noisy bunch.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0565-37",
   "jp": "なあなあ！　ついにＥｉの新曲、公開されたべ？",
-  "en": "",
+  "en": "Hey, hey! Ei's new song finally got released, yeah?",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0565-39",
   "jp": "そうそう！　あの曲、やばくね？",
-  "en": "",
+  "en": "Yeah, yeah! Isn't that song sick?",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0565-41",
   "jp": "えー、何ー？　Ｅｉって誰？",
-  "en": "",
+  "en": "Huh, whaaat? Who's Ei?",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0565-43",
   "jp": "あんた、Ｅｉ知らないの？",
-  "en": "",
+  "en": "You don't know Ei?",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0565-44",
   "jp": "まじかよ、お前。絶対、聞いたほうがいいから。",
-  "en": "",
+  "en": "Seriously? You've absolutely got to hear it.",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0565-45",
   "jp": "そんな凄いの？　わかった、聞いてみるよー。",
-  "en": "",
+  "en": "Is it that amazing? Okay, I'll give it a listen.",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0565-46",
   "jp": "今までと雰囲気違ってて、面食らったんだけど、\\n聴き込むとＥｉっぽさは失われてないんだよ。",
-  "en": "",
+  "en": "It's got a different vibe from before, so it threw me at first, but once you really listen, it's still totally Ei.",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0565-47",
   "jp": "お前、なに音楽ヒョーロンカ気取ってんだよ。\\nでも、わかるわー。それ。",
-  "en": "",
+  "en": "Who do you think you are, some kinda music critic? But yeah, I get what you mean.",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0565-48",
   "jp": "{p1}よぉ‥‥、\\nお前、何笑ってこっち見てんだよ。",
-  "en": "",
+  "en": "Hey, {p1}... What're ya lookin' at me and grinnin' for?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0565-49",
   "jp": "‥‥先輩こそ、にやけてんじゃないすか。",
-  "en": "",
+  "en": "...You're the one with a smirk on your face, senpai.",
   "box": "message"
  },
  {
   "id": "ev0565-50",
   "jp": "んだと、このヤロー！\\n笑ってねえよ！",
-  "en": "",
+  "en": "What was that, ya li'l punk!? I ain't smilin'!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0565-52",
   "jp": "痛い痛い！　\\nオクトパスホールドは勘弁してください！",
-  "en": "",
+  "en": "Ow, ow, ow! Please, anything but the octopus hold!",
   "box": "message"
  }
 ]

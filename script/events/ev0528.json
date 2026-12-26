@@ -2,167 +2,167 @@
  {
   "id": "ev0528-20",
   "jp": "こ、こんにちは、{family}君。",
-  "en": "",
+  "en": "H-Hello, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0528-30",
   "jp": "もう！　アレクサンドロスもプトレマイオスも！\\nわかっていますったら！　ちゃんと言います。",
-  "en": "",
+  "en": "Goodness, Alexandros! And you too, Ptolemaios! I know, I know! I shall tell him properly.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0528-31",
   "jp": "どうしたんですか、先輩？",
-  "en": "",
+  "en": "What is it, senpai?",
   "box": "message"
  },
  {
   "id": "ev0528-32",
   "jp": "あの‥‥{family}君は、\\n今夜は何か予定がおありですか？",
-  "en": "",
+  "en": "Um... {family}-kun, do you have any plans for tonight?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0528-34",
   "jp": "いえ、別にないですけど。",
-  "en": "",
+  "en": "No, nothing in particular.",
   "box": "message"
  },
  {
   "id": "ev0528-35",
   "jp": "よろしければ、流星群を一緒に観ませんか？\\n今夜、最接近するそうなんです。",
-  "en": "",
+  "en": "If you like, would you watch the meteor shower with me? I hear it will be at its closest tonight.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0528-37",
   "jp": "あっ、最近話題の‥‥。今日でしたか。\\nいいですよ！　是非、ご一緒させてください！",
-  "en": "",
+  "en": "Oh, the one everyone's been talking about... So that's today. Sure! I'd love to watch it with you!",
   "box": "message"
  },
  {
   "id": "ev0528-38",
   "jp": "よかった！\\nでは、今夜、お会いしましょう。",
-  "en": "",
+  "en": "I am so glad! Then I shall see you tonight.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0528-39",
   "jp": "（あまりに楽しみで、授業に全く身が入らないよ！\\n　早く夜にならないかなあ。）",
-  "en": "",
+  "en": "(I'm looking forward to it so much, I can't concentrate in class at all! I wish it'd hurry up and get dark.)",
   "box": "message"
  },
  {
   "id": "ev0528-40",
   "jp": "こ、こんばんわ。呉尾先輩。",
-  "en": "",
+  "en": "G-Good evening, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0528-41",
   "jp": "{family}君、来てくれてありがとう。\\nここに座って待ちましょう。",
-  "en": "",
+  "en": "{family}-kun, thank you for coming. Let us sit here and wait.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0528-43",
   "jp": "は、はい。",
-  "en": "",
+  "en": "O-Okay.",
   "box": "message"
  },
  {
   "id": "ev0528-44",
   "jp": "（流星群が現れるまでの間、\\n　僕と呉尾先輩はたくさんのお喋りをした。）",
-  "en": "",
+  "en": "(Kureo-senpai and I talked about all sorts of things while we waited for the meteor shower to appear.)",
   "box": "message"
  },
  {
   "id": "ev0528-45",
   "jp": "（日本では見られないカメレオン座の話をした時は、\\n　プトレマイオスが胸を張って誇らしそうだった。）",
-  "en": "",
+  "en": "(When we got to the constellation Chamaeleon, which can't be seen from Japan, Ptolemaios puffed out his chest with pride.)",
   "box": "message"
  },
  {
   "id": "ev0528-46",
   "jp": "あっ！　{family}君！\\n見てください！　あそこ！",
-  "en": "",
+  "en": "Ah! {family}-kun! Look! Over there!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0528-47",
   "jp": "あー、あれですか！",
-  "en": "",
+  "en": "Ohh, is that it!?",
   "box": "message"
  },
  {
   "id": "ev0528-50",
   "jp": "えっと‥‥、爆発しましたね。",
-  "en": "",
+  "en": "Um... It exploded, didn't it?",
   "box": "message"
  },
  {
   "id": "ev0528-51",
   "jp": "はい‥‥。\\nすみません。",
-  "en": "",
+  "en": "Yes... I am sorry.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0528-53",
   "jp": "ど、どうして、先輩が謝るんですか！？",
-  "en": "",
+  "en": "Wh-Why are you apologizing, senpai!?",
   "box": "message"
  },
  {
   "id": "ev0528-54",
   "jp": "きっと私のせいです‥‥。",
-  "en": "",
+  "en": "I am sure that it was my fault...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0528-55",
   "jp": "んな訳ないじゃないですか！\\n（星を爆発させる不幸ってどんなだよ！）",
-  "en": "",
+  "en": "There's no way it was! (What kind of bad luck makes stars explode!?)",
   "box": "message"
  },
  {
   "id": "ev0528-56",
   "jp": "星の爆発なんてそうそう見られるものじゃないし、\\nそれに綺麗な光でした！",
-  "en": "",
+  "en": "You don't get to see a star explode every day, and besides, the light was beautiful!",
   "box": "message"
  },
  {
   "id": "ev0528-57",
   "jp": "僕は先輩と一緒に見ることが出来て、\\nとっても嬉しかったですよ！",
-  "en": "",
+  "en": "I'm really happy I got to see it with you, senpai!",
   "box": "message"
  },
  {
   "id": "ev0528-58",
   "jp": "私もです。\\n{family}君と一緒にいられてよかった‥‥。",
-  "en": "",
+  "en": "So am I. I am so glad that I could be with you, {family}-kun...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0528-59",
   "jp": "えーと、じゃあ、夜も遅いことですし、\\nここらでお開きにしますかね。",
-  "en": "",
+  "en": "Well, um, it's getting late, so maybe we should call it a night.",
   "box": "message"
  },
  {
   "id": "ev0528-60",
   "jp": "はい。\\nとっても楽しかったです。",
-  "en": "",
+  "en": "Yes. I had a lovely time.",
   "box": "message",
   "speaker": "菜々"
  }

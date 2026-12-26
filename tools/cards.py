@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.append(str(ROOT / "tools"))
 import brp  # noqa: E402
 import eboot  # noqa: E402
+import textcodec  # noqa: E402
 from gfx import FONTS, SS, gim  # noqa: E402
 
 W, H = 182, 256
@@ -33,23 +34,20 @@ def deck():
     """{code: {name, flavor, type, color, traits, abilities, jp: the Japanese flavor and abilities}} in English."""
     elf = eboot.Elf(eboot.load())
     refs = elf.refs()
-    texts = {}
-    for name in ("cards", "abilities", "system"):
-        for e in json.loads((ROOT / f"script/eboot/{name}.json").read_text(encoding="utf-8")):
-            texts[e["id"]] = e
+    english = {}  # by the Japanese: a text that occurs twice has one entry, under the first place's id
+    for path in (ROOT / "script").rglob("*.json"):
+        english.update((e["jp"], e["en"]) for e in json.loads(path.read_text(encoding="utf-8")))
+    rules = [textcodec.decode(raw) for raw, _ in eboot.abilities(elf, refs)]
     out = {}
     for at, fields in eboot.cards(elf, refs):
-        _, code, name, _, kind, _, *traits, flavor = fields
+        _, code, name, _, kind, _, *traits, flavor = (textcodec.decode(elf.cstr(f)).strip("　") for f in fields)
+        own = [rules[n - 1] for n in struct.unpack_from("<4h", elf.data, elf.offset(at) + 0x2C) if n > 0]
 
-        def text(vaddr, lang="en"):
-            e = texts.get(f"e:{vaddr:x}")
-            return e[lang] if e else ""
+        def text(jp):
+            return english.get(jp, jp)  # not in script/: already Latin
 
-        rules = [texts[f"a:{n}"] for n in struct.unpack_from("<4h", elf.data, elf.offset(at) + 0x2C) if f"a:{n}" in texts]
-        out[elf.cstr(code).decode("cp932")] = {
-            "name": text(name), "flavor": text(flavor), "traits": [t for t in map(text, traits) if t],
-            "type": elf.cstr(kind).decode("cp932"), "abilities": [r["en"] for r in rules],
-            "jp": (text(flavor, "jp"), [r["jp"] for r in rules])}
+        out[code] = {"name": text(name), "flavor": text(flavor), "traits": [text(t) for t in traits if t],
+                     "type": kind, "abilities": [text(r) for r in own], "jp": (flavor, own)}
     return out
 
 
@@ -74,12 +72,29 @@ def font(name, size):
     return f
 
 
+def runs(text, f):
+    """(piece of text, its font): the signs the Latin fonts lack come from M PLUS."""
+    for part in re.split(r"([☆★♪→◇≦≧]+)", text):
+        if part:
+            yield part, font("MPLUS1p-Bold.ttf", f.size) if part[0] in "☆★♪→◇≦≧" else f
+
+
+def length(text, f):
+    return sum(g.getlength(part) for part, g in runs(text, f))
+
+
+def write(draw, x, y, text, f, **look):
+    for part, g in runs(text, f):
+        draw.text((x, y), part, font=g, anchor="ls", **look)
+        x += g.getlength(part)
+
+
 def wrapped(text, f, width):
     lines = []
     for part in text.split("{br}"):
         line = ""
         for word in part.split():
-            if line and f.getlength(f"{line} {word}") > width:
+            if line and length(f"{line} {word}", f) > width:
                 lines.append(line)
                 line = word
             else:
@@ -91,7 +106,7 @@ def wrapped(text, f, width):
 def plain(text):
     for code, word in ICONS.items():
         text = text.replace(code, f"[{word}]" if word in ("AUTO", "CONT", "ACT", "COUNTER") else word)
-    return re.sub(r"\{[^}]*\}", "", text.replace("{br}", " "))
+    return re.sub(r"\{[^}]*\}", "", text.replace("{br}", " ")).replace("<<", "«").replace(">>", "»")
 
 
 def one_line(im, box, text, fontname, size, fill, stroke=None):
@@ -99,10 +114,10 @@ def one_line(im, box, text, fontname, size, fill, stroke=None):
     x, y, w, h = box
     f = font(fontname, size * SS)
     pad = 2 * SS if stroke else 0
-    layer = Image.new("RGBA", (int(f.getlength(text)) + 2 * pad + SS, h * SS), (*(stroke or fill), 0))
+    layer = Image.new("RGBA", (int(length(text, f)) + 2 * pad + SS, h * SS), (*(stroke or fill), 0))
     middle = h * SS / 2 - (f.getbbox("H", anchor="ls")[1]) / 2
-    ImageDraw.Draw(layer).text((pad, middle), text, font=f, fill=(*fill, 255), anchor="ls",
-                               stroke_width=SS // 2 if stroke else 0, stroke_fill=(*(stroke or fill), 255))
+    write(ImageDraw.Draw(layer), pad, middle, text, f, fill=(*fill, 255),
+          stroke_width=SS // 2 if stroke else 0, stroke_fill=(*(stroke or fill), 255))
     wide = min(w, max(1, layer.width // SS))
     layer = layer.resize((wide, h), Image.LANCZOS)
     im.alpha_composite(layer, (x + (w - wide) // 2, y))
@@ -149,8 +164,8 @@ def paragraph(im, box, blocks, fontname, limit, centred=False):
     layer = Image.new("RGBA", (w * SS, h * SS), (16, 16, 24, 0))
     top = (h - len(lines) * step) / 2 * SS
     for i, line in enumerate(lines):
-        left = (w * SS - f.getlength(line)) / 2 if centred else 2 * SS
-        ImageDraw.Draw(layer).text((left, top + (i + 0.8) * step * SS), line, font=f, fill=(16, 16, 24, 255), anchor="ls")
+        left = (w * SS - length(line, f)) / 2 if centred else 2 * SS
+        write(ImageDraw.Draw(layer), left, top + (i + 0.8) * step * SS, line, f, fill=(16, 16, 24, 255))
     im.alpha_composite(layer.resize((w, h), Image.LANCZOS), (x, y))
     return size
 
@@ -165,8 +180,7 @@ def face(code):
         im = im.rotate(90, expand=True)
     w, h = im.size
     if climax:  # name plate right of the panel, both at the bottom
-        name, inside, bottom, left = (149, 230 - 74, 92, 10), 82, h - 8, 7
-        name = (150, h - 23, 82, 10)
+        name, inside, bottom, left = (150, h - 23, 82, 10), 87, h - 8, 6
     else:
         event = card["type"] == "EV"
         name, inside, bottom, left = (70, 232, 78, 12) if event else (60, 226, 88, 10), W - 18, 224, 9
@@ -186,10 +200,13 @@ def face(code):
         size = paragraph(im, box, [plain(a) for a in card["abilities"]], "FiraSansExtraCondensed-Medium.ttf", 7)
         if size < 4.5:
             notes.append(f"{code}: ability at {size} px")
-    if flavor and card["flavor"] and not climax:
-        box = (left, bottom - ability - flavor - (1 if ability else 0), inside, flavor)
+    if flavor and card["flavor"]:
+        text, look = card["flavor"].replace("{br}", " "), "FiraSansCondensed-Medium.ttf"
+        x, wide, low = (100, 148, h - 25) if climax else (left, inside, bottom - ability - (1 if ability else 0))
+        flavor = max(flavor, round(6.5 * len(wrapped(text, font(look, round(6.5 * SS)), (wide - 4) * SS))) + 2)
+        box = (x, low - flavor, wide, flavor)
         panel(im, box, 0.6)
-        size = paragraph(im, box, [card["flavor"].replace("{br}", " ")], "FiraSansCondensed-Medium.ttf", 8, True)
+        size = paragraph(im, box, [text], look, 8, True)
         if size < 5:
             notes.append(f"{code}: flavor at {size} px")
     if climax:

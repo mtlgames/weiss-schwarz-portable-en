@@ -2,152 +2,152 @@
  {
   "id": "ev0552-23",
   "jp": "あ？　‥‥お前、{p1}だっけ？",
-  "en": "",
+  "en": "Huh? ...You're {p1}, right?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0552-25",
   "jp": "はい。\\nちょっと先輩に聞きたいことがあるんですけど。",
-  "en": "",
+  "en": "Yes. There's something I'd like to ask you, senpai.",
   "box": "message"
  },
  {
   "id": "ev0552-26",
   "jp": "別に構わねーけど。\\n何？",
-  "en": "",
+  "en": "Sure, I don't mind. What?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0552-27",
   "jp": "先輩って‥‥。",
-  "en": "",
+  "en": "Senpai, are you...",
   "box": "message"
  },
  {
   "id": "ev0552-28",
   "jp": "おお。どうした？",
-  "en": "",
+  "en": "Yeah? What is it?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0552-29",
   "jp": "‥‥先輩ってスケバンなんですか？",
-  "en": "",
+  "en": "...Are you a girl gang boss, senpai?",
   "box": "message"
  },
  {
   "id": "ev0552-30",
   "jp": "はあ！？",
-  "en": "",
+  "en": "Hahh!?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0552-31",
   "jp": "学校中、先輩が不良だって言ってるから。\\nこの前の‥‥他校の不良たちの件もあるし‥‥。",
-  "en": "",
+  "en": "The whole school says you're a delinquent. And there was that thing the other day... with those punks from another school...",
   "box": "message"
  },
  {
   "id": "ev0552-34",
   "jp": "つうか、不良だなんだとか、\\nそうゆうレッテル貼りなんて気にしたこたねーな。",
-  "en": "",
+  "en": "Look, delinquent or whatever, I've never cared about people stickin' labels like that on me.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0552-35",
   "jp": "そっすか。\\n気になっていて、変なこと聞いちゃいました。",
-  "en": "",
+  "en": "I see. It was on my mind, so I ended up asking something weird.",
   "box": "message"
  },
  {
   "id": "ev0552-36",
   "jp": "にしてもお前‥‥スケバンって！\\nいつの時代の話だよ！",
-  "en": "",
+  "en": "But seriously... a girl gang boss!? What decade are you livin' in!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0552-37",
   "jp": "古いですか？",
-  "en": "",
+  "en": "Is that old-fashioned?",
   "box": "message"
  },
  {
   "id": "ev0552-38",
   "jp": "古いっつうの！",
-  "en": "",
+  "en": "Hell yeah, it's old-fashioned!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0552-39",
   "jp": "‥‥お前さ、変な奴だな。",
-  "en": "",
+  "en": "...You're a weird guy, ya know that?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0552-40",
   "jp": "へっ？　何でです？",
-  "en": "",
+  "en": "Huh? Why's that?",
   "box": "message"
  },
  {
   "id": "ev0552-41",
   "jp": "面と向かって『不良ですか？』って聞く奴、\\nなかなかいないと思うぜ。",
-  "en": "",
+  "en": "Not many people would ask me 'Are you a delinquent?' right to my face.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0552-42",
   "jp": "根性据わってるのか。\\nなーんも考えてねえのか。",
-  "en": "",
+  "en": "Either ya got guts, or there's nothin' goin' on in that head of yours.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0552-43",
   "jp": "あー、確かにそうですね。",
-  "en": "",
+  "en": "Ahh, I guess you're right.",
   "box": "message"
  },
  {
   "id": "ev0552-44",
   "jp": "まっ、別にあたしは\\n他の奴らの言うことなんて気にしてねーよ。",
-  "en": "",
+  "en": "Well, I don't really care what everybody else says about me.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0552-45",
   "jp": "‥‥あたしはあたしだよ。",
-  "en": "",
+  "en": "...I'm me.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0552-46",
   "jp": "なんか色々とすんませんでした。",
-  "en": "",
+  "en": "I'm, uh, sorry about all that.",
   "box": "message"
  },
  {
   "id": "ev0552-47",
   "jp": "別にいいよ。\\nんじゃ、行くわ。",
-  "en": "",
+  "en": "Don't worry about it. Well, I'm off.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0552-49",
   "jp": "（あたしはあたしか‥‥。何かかっこいいな。\\n　襟沢先輩のこともっと知ってみたいかも。）",
-  "en": "",
+  "en": "('I'm me', huh... That's kind of cool. I think I'd like to get to know Erizawa-senpai better.)",
   "box": "message"
  }
 ]

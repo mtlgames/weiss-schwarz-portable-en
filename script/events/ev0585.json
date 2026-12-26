@@ -2,53 +2,53 @@
  {
   "id": "ev0585-19",
   "jp": "あれ？\\n先輩、どこかに行かれる所ですか？",
-  "en": "",
+  "en": "Huh? Are you on your way somewhere, senpai?",
   "box": "message"
  },
  {
   "id": "ev0585-23",
   "jp": "ああ。職員室にな。",
-  "en": "",
+  "en": "Yeah. The faculty room.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0585-25",
   "jp": "もしかして先生から呼び出し食らったとかですか？",
-  "en": "",
+  "en": "Did you get called in by a teacher, by any chance?",
   "box": "message"
  },
  {
   "id": "ev0585-26",
   "jp": "お前、すげえな。\\nどうしてわかったんだよ？",
-  "en": "",
+  "en": "Whoa, you're good. How'd ya know?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0585-27",
   "jp": "あっ、いや、たまたまです。当たっちゃいましたか。\\n（理由を言ったらぶっ飛ばされるからな。）",
-  "en": "",
+  "en": "Oh, uh, just a coincidence. So I got it right? (If I told her the reason, she'd send me flying.)",
   "box": "message"
  },
  {
   "id": "ev0585-28",
   "jp": "まあ、ちょっくらお小言を頂いてくるわ。\\nなーにヘッドホンしてりゃ、聞こえないからよ。",
-  "en": "",
+  "en": "Well, I'm off to get myself a li'l lecture. No biggie. Long as I got my headphones on, I won't hear it.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0585-29",
   "jp": "じゃあな、{p1}。",
-  "en": "",
+  "en": "See ya, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0585-31",
   "jp": "（怒られている最中にヘッドホンって！\\n　どんだけ反骨精神の塊なんだよ！）",
-  "en": "",
+  "en": "(Headphones in the middle of a scolding! Just how rebellious can one person get!)",
   "box": "message"
  }
 ]

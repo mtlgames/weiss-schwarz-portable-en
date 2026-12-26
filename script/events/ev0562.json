@@ -2,91 +2,91 @@
  {
   "id": "ev0562-20",
   "jp": "（あっ、襟沢先輩だ！）",
-  "en": "",
+  "en": "(Ah, it's Erizawa-senpai!)",
   "box": "message"
  },
  {
   "id": "ev0562-23",
   "jp": "（しかし、すげえノリノリだな！\\n　目を瞑っているし、危なくないのかな‥‥。）",
-  "en": "",
+  "en": "(Man, she's really grooving to it! But her eyes are closed. Isn't that dangerous...?)",
   "box": "message"
  },
  {
   "id": "ev0562-26",
   "jp": "（あーあ。言わんこっちゃない！）",
-  "en": "",
+  "en": "(Ohhh, man. What did I just say!)",
   "box": "message"
  },
  {
   "id": "ev0562-27",
   "jp": "ってー！",
-  "en": "",
+  "en": "Owww!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0562-29",
   "jp": "襟沢先輩、大丈夫ですか？",
-  "en": "",
+  "en": "Are you all right, Erizawa-senpai?",
   "box": "message"
  },
  {
   "id": "ev0562-30",
   "jp": "おお‥‥{p1}か。",
-  "en": "",
+  "en": "Oh... {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0562-32",
   "jp": "ったく誰だよ‥‥こんなトコに\\n荷物置きっぱなしにした奴はよー！",
-  "en": "",
+  "en": "Damn it, who was it...? Who's the jerk that left their stuff lyin' around in a place like this!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0562-33",
   "jp": "目閉じて、歩くの危ないですよ。",
-  "en": "",
+  "en": "It's dangerous to walk with your eyes closed.",
   "box": "message"
  },
  {
   "id": "ev0562-34",
   "jp": "んなこたぁ、わーってるよ！\\n‥‥あたしの好きなパートだったんだよ！",
-  "en": "",
+  "en": "I know that, all right!? ...It was my favorite part!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0562-35",
   "jp": "しかし、見事なすっ転びっぷりでしたね。",
-  "en": "",
+  "en": "Still, that was one spectacular wipeout.",
   "box": "message"
  },
  {
   "id": "ev0562-36",
   "jp": "あ゛？",
-  "en": "",
+  "en": "Hahhh?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0562-37",
   "jp": "見なかったことにします‥‥。",
-  "en": "",
+  "en": "I'll pretend I didn't see anything...",
   "box": "message"
  },
  {
   "id": "ev0562-38",
   "jp": "おお。賢明な判断だよ。",
-  "en": "",
+  "en": "Yeah. Smart choice.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0562-39",
   "jp": "（『きゃっ！』って、\\n　‥‥ちょっと可愛かったな。）",
-  "en": "",
+  "en": "('Eek!', huh... ...That was kind of cute.)",
   "box": "message"
  }
 ]

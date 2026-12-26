@@ -2,67 +2,67 @@
  {
   "id": "ev0487-20",
   "jp": "あの‥‥{family}君。",
-  "en": "",
+  "en": "Um... {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0487-24",
   "jp": "やあ、柴さん。\\nどうしたの？",
-  "en": "",
+  "en": "Hey, Shiba-san. What's up?",
   "box": "message"
  },
  {
   "id": "ev0487-25",
   "jp": "も、もしよかったらなのだが‥‥。\\n放課後一緒に帰らないか？",
-  "en": "",
+  "en": "I-If it is all right with you... Would you care to walk home together after school?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0487-27",
   "jp": "うん。構わないよ。",
-  "en": "",
+  "en": "Sure. I don't mind.",
   "box": "message"
  },
  {
   "id": "ev0487-28",
   "jp": "あ、ありがとう。だが、放課後に\\n体育館で稽古をしようと思っているんだ。",
-  "en": "",
+  "en": "Th-Thank you. However, I was thinking of training in the gym after school.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0487-30",
   "jp": "今日は剣道部の活動がなくて、\\n道場を一人で使える滅多にない日なんだ。",
-  "en": "",
+  "en": "The kendo club has no practice today, so it is one of those rare days when I can have the dojo to myself.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0487-31",
   "jp": "すまないが、何処かで時間を潰していてくれないか？",
-  "en": "",
+  "en": "I am sorry, but could you pass the time somewhere until then?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0487-32",
   "jp": "わかった。図書館で自習しているよ。\\n思う存分、稽古に励んでね！",
-  "en": "",
+  "en": "Okay. I'll be studying in the library. Go train to your heart's content!",
   "box": "message"
  },
  {
   "id": "ev0487-33",
   "jp": "ありがとう。\\nでは、体育館で落ち合おう。",
-  "en": "",
+  "en": "Thank you. Then let us meet at the gym.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0487-35",
   "jp": "（‥‥英語の課題も終わらせることが出来たし、\\n　ちょっと早いけど、体育館に向かうかな‥‥）",
-  "en": "",
+  "en": "(...I managed to finish my English homework, too. It's a bit early, but maybe I'll head to the gym...)",
   "box": "message"
  },
  {
@@ -76,121 +76,121 @@
  {
   "id": "ev0487-38",
   "jp": "（‥‥瞑想？　精神集中ってヤツかな。\\n　柴さんの周りの空気が張り詰めている気がする。）",
-  "en": "",
+  "en": "(...Is she meditating? Or focusing her mind? It feels like the air around Shiba-san is stretched tight.)",
   "box": "message"
  },
  {
   "id": "ev0487-39",
   "jp": "（邪魔しちゃ悪いよな。\\n　ここから静かに見守っていよう。）",
-  "en": "",
+  "en": "(I'd better not disturb her. I'll watch quietly from here.)",
   "box": "message"
  },
  {
   "id": "ev0487-41",
   "jp": "（目を開けた！）",
-  "en": "",
+  "en": "(She opened her eyes!)",
   "box": "message"
  },
  {
   "id": "ev0487-42",
   "jp": "（柴さんは傍らに置いていた木刀を手に取ると、\\n　凄まじい勢いの太刀筋を見せた。）",
-  "en": "",
+  "en": "(Shiba-san took up the wooden sword she'd laid at her side, and began to cut with tremendous speed.)",
   "box": "message"
  },
  {
   "id": "ev0487-43",
   "jp": "（切り払い、身体を翻し、振り下ろす。\\n　しなやかで力強い柴さんの動きに僕は魅入った。）",
-  "en": "",
+  "en": "(A sweeping cut, a turn of the body, a downward slash. I was spellbound by Shiba-san's supple, powerful movements.)",
   "box": "message"
  },
  {
   "id": "ev0487-44",
   "jp": "（何か巨大で強大な相手と激闘を繰り広げている。\\n　僕はそんな感覚に陥った‥‥。）",
-  "en": "",
+  "en": "(It's as if she's locked in a fierce battle with some huge, mighty opponent. That's how it felt to me...)",
   "box": "message"
  },
  {
   "id": "ev0487-46",
   "jp": "‥‥ふう。",
-  "en": "",
+  "en": "...Whew.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0487-47",
   "jp": "柴さん。",
-  "en": "",
+  "en": "Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0487-49",
   "jp": "僕だよ。",
-  "en": "",
+  "en": "It's me.",
   "box": "message"
  },
  {
   "id": "ev0487-50",
   "jp": "{family}君‥‥。\\n居るなら声をかけてくれればよかったのに。",
-  "en": "",
+  "en": "{family}-kun... If you were here, you should have called out to me.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0487-51",
   "jp": "とても声をかけられる雰囲気じゃなかったから。",
-  "en": "",
+  "en": "It really wasn't the kind of mood where I could call out.",
   "box": "message"
  },
  {
   "id": "ev0487-52",
   "jp": "す、すごいね。圧倒されちゃった。\\nごめんね。邪魔しちゃったかな。",
-  "en": "",
+  "en": "Th-That was amazing. You blew me away. Sorry, did I disturb you?",
   "box": "message"
  },
  {
   "id": "ev0487-53",
   "jp": "いや、そんなことはない。\\n今のが今日の稽古の締めだったから‥‥。",
-  "en": "",
+  "en": "No, not at all. That was the last of today's training...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0487-54",
   "jp": "柴さんの本気の剣さばき。\\nマジで鳥肌もんだったよ。",
-  "en": "",
+  "en": "So that's how you handle a sword when you're serious, Shiba-san. I seriously got goosebumps.",
   "box": "message"
  },
  {
   "id": "ev0487-55",
   "jp": "本気か‥‥。まだまだだよ。\\n柴の家に伝わる奥義を極めるには何かが足りない。",
-  "en": "",
+  "en": "Serious... I still have far to go. To master the secret art of the Shiba family, there is something that I lack.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0487-56",
   "jp": "私はそれを探している。",
-  "en": "",
+  "en": "I am searching for it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0487-57",
   "jp": "見つかるといいね。",
-  "en": "",
+  "en": "I hope you find it.",
   "box": "message"
  },
  {
   "id": "ev0487-60",
   "jp": "待たせて悪かった。\\nそれでは行こうか？",
-  "en": "",
+  "en": "I am sorry to have kept you waiting. Shall we go, then?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0487-61",
   "jp": "（柴さんと別れ、家に帰ってベッドに入ってからも、\\n　彼女の剣舞の美しさが脳裏から離れなかった。）",
-  "en": "",
+  "en": "(Even after we'd parted and I was home in bed, I couldn't get the beauty of Shiba-san's sword dance out of my head.)",
   "box": "message"
  }
 ]

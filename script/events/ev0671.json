@@ -2,168 +2,168 @@
  {
   "id": "ev0671-19",
   "jp": "（昨夜は疲れてたせいか、\\n　グッスリ眠れた気がする。）",
-  "en": "",
+  "en": "(Maybe because I was so tired last night, I feel like I slept like a log.)",
   "box": "message"
  },
  {
   "id": "ev0671-22",
   "jp": "（思い出せないけど、いい夢もみれた気がするし。）",
-  "en": "",
+  "en": "(I can't remember it, but I feel like I had a nice dream, too.)",
   "box": "message"
  },
  {
   "id": "ev0671-24",
   "jp": "おお、{given}ではないか。\\nおはようなのだ。",
-  "en": "",
+  "en": "Ooh, if it is not {given}. Good morning.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0671-26",
   "jp": "おはようアリア。なんだかご機嫌みたいだけど、\\nなにかいいことでもあった？",
-  "en": "",
+  "en": "Morning, Aria. You seem to be in a good mood. Did something nice happen?",
   "box": "message"
  },
  {
   "id": "ev0671-27",
   "jp": "うむ♪　とても素晴らしい夢をみたのだ。",
-  "en": "",
+  "en": "Mm!♪ I had a most wonderful dream.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0671-29",
   "jp": "夢？　へえ～、どんなの？",
-  "en": "",
+  "en": "A dream? Oh yeah? What kind?",
   "box": "message"
  },
  {
   "id": "ev0671-30",
   "jp": "{given}の夢だったのだ。",
-  "en": "",
+  "en": "It was a dream about you, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0671-31",
   "jp": "え、僕の？",
-  "en": "",
+  "en": "Huh? About me?",
   "box": "message"
  },
  {
   "id": "ev0671-32",
   "jp": "そうなのだ‥‥満天の星空を\\n{given}と一緒に見上げ‥‥",
-  "en": "",
+  "en": "It was... I was gazing up at a sky full of stars together with {given}...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0671-33",
   "jp": "無数の流れ星をながめている中、\\nそなたからプレゼントをもらったのだ‥‥。",
-  "en": "",
+  "en": "And as we watched countless shooting stars, you gave me a present...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0671-34",
   "jp": "‥‥という感じの、\\nとても素晴らしい夢だったのだ。",
-  "en": "",
+  "en": "...That is the kind of most wonderful dream it was.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0671-35",
   "jp": "へえ～、そんな夢に僕なんかが出ちゃっていいの？\\n（アリアにしては、ロマンチックな夢だな。）",
-  "en": "",
+  "en": "Huh, are you sure it's okay for me to be in a dream like that? (That's a pretty romantic dream for Aria.)",
   "box": "message"
  },
  {
   "id": "ev0671-36",
   "jp": "もちろんなのだ。なんといっても、\\nそなたはわたしの運命の人なのだからな。",
-  "en": "",
+  "en": "But of course. You are my destined one, after all.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0671-37",
   "jp": "ははは、ありがとう。でも、満天の星空だなんて\\n夢の中では夜空をふたりでながめてたんだね。",
-  "en": "",
+  "en": "Hahaha, thanks. A sky full of stars, though... So in the dream, we were looking at the night sky together, huh?",
   "box": "message"
  },
  {
   "id": "ev0671-38",
   "jp": "いや、時間的には夜ではなく昼間だったぞ。",
-  "en": "",
+  "en": "No, in terms of the hour, it was not night but daytime.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0671-39",
   "jp": "え？　それってどういう‥‥。",
-  "en": "",
+  "en": "Huh? What do you mean...?",
   "box": "message"
  },
  {
   "id": "ev0671-40",
   "jp": "夢の中の世界では、地球が宇宙大戦に\\n巻き込まれておってな。‥‥太陽が消滅したのだ。",
-  "en": "",
+  "en": "In the world of the dream, Earth was caught up in a great space war, you see. ...The sun had been annihilated.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0671-41",
   "jp": "な‥‥‥‥！\\n（ま、まさかの展開だぞ！？）",
-  "en": "",
+  "en": "Wha......! (I-I did not see that coming!)",
   "box": "message"
  },
  {
   "id": "ev0671-42",
   "jp": "敵の流星兵器群が太陽系を消滅させていくのを、\\n最後の生き残りのわたしたちがながめていて‥‥",
-  "en": "",
+  "en": "As the enemy's meteor weapons annihilated the solar system, we two, the last survivors, watched...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0671-43",
   "jp": "そんな中、そなたが起死回生の\\n惑星爆弾のスイッチをわたしに託して‥‥！",
-  "en": "",
+  "en": "And in the midst of it all, you entrusted me with the switch to the planet bomb that would turn the tide...!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0671-44",
   "jp": "（ぜ、前言撤回！　ロマンチックの欠片もないよ！）",
-  "en": "",
+  "en": "(I-I take it back! There's not one shred of romance in it!)",
   "box": "message"
  },
  {
   "id": "ev0671-45",
   "jp": "（アリアのトンデモな夢の話で、\\n　束の間の幸せ気分がフッ飛んだよ‥‥。）",
-  "en": "",
+  "en": "(Thanks to Aria's outrageous dream, my fleeting moment of happiness just got blown sky-high...)",
   "box": "message"
  },
  {
   "id": "ev0671-46",
   "jp": "（僕は幸せな夢をみたっていうのに‥‥。\\n　あれ？　なんだこの違和感‥‥？）",
-  "en": "",
+  "en": "(And here I'd had such a happy dream... Huh? Why does something feel off...?)",
   "box": "message"
  },
  {
   "id": "ev0671-47",
   "jp": "（なんか‥‥僕がみたのも、アリアが言ってた\\n　夢と同じ内容な気がしてきた‥‥。）",
-  "en": "",
+  "en": "(I'm starting to feel like... the dream I had was the same as the one Aria was talking about...)",
   "box": "message"
  },
  {
   "id": "ev0671-48",
   "jp": "（これは意識したことでの記憶の上書き？\\n　それとも本当にあの夢を僕もみてたのか？）",
-  "en": "",
+  "en": "(Is my memory being overwritten because I'm thinking about it? Or did I really have that dream, too?)",
   "box": "message"
  },
  {
   "id": "ev0671-49",
   "jp": "（うわーっ！？　どうなってんだ一体！）",
-  "en": "",
+  "en": "(Uwaaah!? What on earth is going on here!?)",
   "box": "message"
  }
 ]

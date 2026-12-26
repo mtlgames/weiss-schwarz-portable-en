@@ -2,503 +2,503 @@
  {
   "id": "ev0142-24",
   "jp": "（それはそうと、ひとりで回るのもなんだし、\\n　史緒ちゃんでも誘ってみようかな。）",
-  "en": "",
+  "en": "(Anyway, it'd be kinda sad to go around all by myself. Maybe I'll ask Shio-chan to come along.)",
   "box": "message"
  },
  {
   "id": "ev0142-25",
   "jp": "おはよう、史緒ちゃん。",
-  "en": "",
+  "en": "Good morning, Shio-chan.",
   "box": "message"
  },
  {
   "id": "ev0142-30",
   "jp": "うん！　私、文化祭大好き！\\n毎日が文化祭だったらいいのになあ！",
-  "en": "",
+  "en": "Yeah! I love the culture festival! I wish every day was the culture festival!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-32",
   "jp": "いや、さすがにそれはちょっと‥‥。\\nつか、既にそれ学校じゃない気がするし‥‥。",
-  "en": "",
+  "en": "No, that's going a bit too far... I mean, I don't think you could even call that a school anymore...",
   "box": "message"
  },
  {
   "id": "ev0142-33",
   "jp": "う～っ‥‥もう、ノリが悪いなあ！",
-  "en": "",
+  "en": "Urrrgh... Come on, you're no fun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-35",
   "jp": "ああ、ごめんごめん‥‥。",
-  "en": "",
+  "en": "Oh, sorry, sorry...",
   "box": "message"
  },
  {
   "id": "ev0142-36",
   "jp": "ああ、それはいいかもね！\\n射的とか、金魚すくいなら僕、割と得意だし！",
-  "en": "",
+  "en": "Oh, that might be nice! I'm actually pretty good at shooting galleries and goldfish scooping!",
   "box": "message"
  },
  {
   "id": "ev0142-37",
   "jp": "あはは‥‥やっぱり、だめかも。\\n私、得意じゃないし‥‥。",
-  "en": "",
+  "en": "Ahaha... On second thought, maybe not. I'm not very good at those...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-39",
   "jp": "ははは‥‥。\\n（なんだ、このグダグダな会話は‥‥。）",
-  "en": "",
+  "en": "Hahaha... (What kind of going-nowhere conversation is this...?)",
   "box": "message"
  },
  {
   "id": "ev0142-40",
   "jp": "ちっちっちっ、わかってないなあ、史緒ちゃんは。\\n１年に１回ってところがミソなんだよ。",
-  "en": "",
+  "en": "Tsk, tsk, tsk. You just don't get it, Shio-chan. Once a year is the whole point.",
   "box": "message"
  },
  {
   "id": "ev0142-41",
   "jp": "なんでー？",
-  "en": "",
+  "en": "But whyyy?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-43",
   "jp": "文化祭が当たり前になっちゃったら、\\n感動が薄まるだろ？　たまにあるトコがいいんだよ。",
-  "en": "",
+  "en": "If culture festivals were an everyday thing, they wouldn't be as exciting, right? They're best once in a while.",
   "box": "message"
  },
  {
   "id": "ev0142-44",
   "jp": "あーっ、なるほどねえ！\\nうん、確かにそうだよねえ！",
-  "en": "",
+  "en": "Aaah, I get it! Yeah, you're totally right!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-46",
   "jp": "すごいねえ、{given}君は！\\nはい、１０史緒ポイントあげる。",
-  "en": "",
+  "en": "You're so smart, {given}-kun! Here, have 10 Shio Points!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-48",
   "jp": "えっ？　あ、どーも‥‥。\\n（‥‥貯めるといいことあるの？）",
-  "en": "",
+  "en": "Huh? Oh, thanks... (...Do I get something for saving them up?)",
   "box": "message"
  },
  {
   "id": "ev0142-49",
   "jp": "ああ、そうそう。肝心なこと聞くの忘れてたよ。",
-  "en": "",
+  "en": "Oh, that's right. I forgot to ask you the important part.",
   "box": "message"
  },
  {
   "id": "ev0142-50",
   "jp": "肝心なことって？",
-  "en": "",
+  "en": "What important part?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-52",
   "jp": "よかったら、僕と一緒に回らないってこと。\\n‥‥どうかな？",
-  "en": "",
+  "en": "If you'd like to go around with me. ...What do you say?",
   "box": "message"
  },
  {
   "id": "ev0142-53",
   "jp": "もちろんいいよ！　行こ行こ！",
-  "en": "",
+  "en": "Of course I would! Let's go, let's go!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-55",
   "jp": "よーし、じゃあ、どっから見て回ろっかな。",
-  "en": "",
+  "en": "All right, so where should we start?",
   "box": "message"
  },
  {
   "id": "ev0142-56",
   "jp": "わくわく！",
-  "en": "",
+  "en": "I'm so excited!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-58",
   "jp": "（食べ物屋、射的、ヨーヨーすくいにお化け屋敷‥‥\\n　僕と史緒ちゃんはひと通り文化祭を回った。）",
-  "en": "",
+  "en": "(Food stalls, a shooting gallery, yo-yo fishing, a haunted house... Shio-chan and I did the whole culture festival.)",
   "box": "message"
  },
  {
   "id": "ev0142-59",
   "jp": "これで、だいたいは回ったかなあ。",
-  "en": "",
+  "en": "I think that's pretty much everything!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-61",
   "jp": "かなり駆け足で見てきたけどね。",
-  "en": "",
+  "en": "We did kind of rush through it, though.",
   "box": "message"
  },
  {
   "id": "ev0142-62",
   "jp": "どうだった？　面白かった？",
-  "en": "",
+  "en": "So, how was it? Was it fun?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-64",
   "jp": "そうだなあ‥‥。\\n確かに、どれもクオリティは高かったよね。",
-  "en": "",
+  "en": "Let me see... The quality was high everywhere, that's for sure.",
   "box": "message"
  },
  {
   "id": "ev0142-65",
   "jp": "ただ、メイド喫茶とか執事喫茶とか、\\n最近の定番ばかりで目新しいものはなかったかな。",
-  "en": "",
+  "en": "But it was all the usual stuff you see these days, like maid cafes and butler cafes. There wasn't really anything new.",
   "box": "message"
  },
  {
   "id": "ev0142-66",
   "jp": "相撲部と詩吟同好会のコラボ企画は新しかったよ？",
-  "en": "",
+  "en": "The Sumo Club's team-up with the Poetry Recital Circle was new!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-68",
   "jp": "ああ、あの『詩吟股割ショー』か‥‥。\\nでも、ニーズがないだろ、ニーズが。",
-  "en": "",
+  "en": "Oh, that 'Poetry Recital Splits Show'... But there's no demand for that. None.",
   "box": "message"
  },
  {
   "id": "ev0142-69",
   "jp": "お客さん、ドン引きしてたよねえ‥‥。",
-  "en": "",
+  "en": "The audience was totally weirded out, huh...?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-71",
   "jp": "まっ、ウチのクラスの連中も、\\n目新しくて面白い企画出せる奴いなかったけどさ。",
-  "en": "",
+  "en": "Well, nobody in my class could come up with a fresh, fun idea, either.",
   "box": "message"
  },
  {
   "id": "ev0142-72",
   "jp": "私のは却下されちゃったけど‥‥。",
-  "en": "",
+  "en": "They turned mine down...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-74",
   "jp": "えっ？　どんな企画出したの？",
-  "en": "",
+  "en": "Huh? What was your idea?",
   "box": "message"
  },
  {
   "id": "ev0142-75",
   "jp": "ヴァイスシュヴァルツ喫茶だよ！",
-  "en": "",
+  "en": "A Weiss Schwarz cafe!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-77",
   "jp": "どんな内容？",
-  "en": "",
+  "en": "How would that work?",
   "box": "message"
  },
  {
   "id": "ev0142-78",
   "jp": "お客さんが注文したものを目の前に置いて、\\n店員さんとヴァイスで対戦するの！",
-  "en": "",
+  "en": "You put the customer's order right in front of them, and then they play Weiss against the staff!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-80",
   "jp": "で、お客さんが勝ったら、無料で飲めて、\\n負けたら、飲めずにお金だけ取られるってわけ！",
-  "en": "",
+  "en": "If the customer wins, they get to drink it for free! If they lose, they don't get to drink it, and we take their money anyway!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-82",
   "jp": "あ、あのさ‥‥どこかおかしいと思わなかった？\\nそのどこを切っても悲しさが残るシステム。",
-  "en": "",
+  "en": "U-Um... Didn't you think something was off there? That system's sad no matter how you slice it.",
   "box": "message"
  },
  {
   "id": "ev0142-83",
   "jp": "ううん。",
-  "en": "",
+  "en": "Nope!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-85",
   "jp": "１ゲーム終わった頃にはコーヒー冷めてるよね？",
-  "en": "",
+  "en": "The coffee would be cold by the time they finished one game, wouldn't it?",
   "box": "message"
  },
  {
   "id": "ev0142-86",
   "jp": "おおっ！",
-  "en": "",
+  "en": "Ooh!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-88",
   "jp": "‥‥‥‥。\\n（これ以上、突っ込む気にはなれん‥‥。）",
-  "en": "",
+  "en": "... (I don't have it in me to poke any more holes in this...)",
   "box": "message"
  },
  {
   "id": "ev0142-89",
   "jp": "史緒ちゃんの企画っぽい出し物はないけど、\\n子ども相手のゲーム教室なら、もうすぐ始まるよ。",
-  "en": "",
+  "en": "There's nothing quite like your idea, Shio-chan, but there's a game class for kids starting soon.",
   "box": "message"
  },
  {
   "id": "ev0142-90",
   "jp": "どう？　行ってみる？",
-  "en": "",
+  "en": "What do you think? Want to go?",
   "box": "message"
  },
  {
   "id": "ev0142-91",
   "jp": "行くーっ！",
-  "en": "",
+  "en": "Let's gooo!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-93",
   "jp": "ははは、聞くまでもなかったか。",
-  "en": "",
+  "en": "Hahaha, I guess I didn't need to ask.",
   "box": "message"
  },
  {
   "id": "ev0142-94",
   "jp": "クロック置場に１枚置くと、\\n２枚カードが引けるんだよ。ほら、引いてみて。",
-  "en": "",
+  "en": "When you put 1 card in your clock, you get to draw 2 cards! Here, try drawing.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-97",
   "jp": "こう？",
-  "en": "",
+  "en": "Like this?",
   "box": "message",
   "speaker": "男の子"
  },
  {
   "id": "ev0142-98",
   "jp": "うん！　そうそう！",
-  "en": "",
+  "en": "Yep! Just like that!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-100",
   "jp": "あっ、すごいパワーのカードを引いたね！",
-  "en": "",
+  "en": "Ah, you drew a card with super high power!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-102",
   "jp": "このカード、そんなにすごいの？",
-  "en": "",
+  "en": "Is this card that good?",
   "box": "message",
   "speaker": "男の子"
  },
  {
   "id": "ev0142-103",
   "jp": "このパワーの値が大きいほど\\nつよーいキャラなんだよ！",
-  "en": "",
+  "en": "The bigger this power number is, the strooonger the character!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-105",
   "jp": "おおっ、すっげー！",
-  "en": "",
+  "en": "Ooh, that's awesome!",
   "box": "message",
   "speaker": "男の子"
  },
  {
   "id": "ev0142-106",
   "jp": "それで、次はどーするの？",
-  "en": "",
+  "en": "So, what do I do next?",
   "box": "message",
   "speaker": "男の子"
  },
  {
   "id": "ev0142-107",
   "jp": "先攻はひとりしかアタックすることができないの。\\nだから、ここはアタックだよ！　はいっ！",
-  "en": "",
+  "en": "On the very first turn, you can only attack with 1 character. So now you attack! Go!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-109",
   "jp": "アターック！！",
-  "en": "",
+  "en": "Attaaack!!",
   "box": "message",
   "speaker": "男の子"
  },
  {
   "id": "ev0142-110",
   "jp": "うん！　今の気合、ナイスだったよ！",
-  "en": "",
+  "en": "Yeah! That was some great fighting spirit just now!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-112",
   "jp": "えっへへ‥‥。",
-  "en": "",
+  "en": "Ehehe...",
   "box": "message",
   "speaker": "男の子"
  },
  {
   "id": "ev0142-113",
   "jp": "（史緒ちゃんたら、\\n　いつの間にかレクチャーする人になってるよ。）",
-  "en": "",
+  "en": "(Look at Shio-chan. Before I knew it, she'd turned into the instructor.)",
   "box": "message"
  },
  {
   "id": "ev0142-115",
   "jp": "おねーちゃん、今度はあたしに教えてえ。",
-  "en": "",
+  "en": "Miss, teach me nooow!",
   "box": "message",
   "speaker": "女の子"
  },
  {
   "id": "ev0142-116",
   "jp": "はいはーい♪　もうちょっと待っててねえ。",
-  "en": "",
+  "en": "Okaaay♪ Just wait a little longer!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-118",
   "jp": "（ははは、すっかり子どもたちの人気者だな。）",
-  "en": "",
+  "en": "(Hahaha, the kids just love her.)",
   "box": "message"
  },
  {
   "id": "ev0142-119",
   "jp": "（それに、史緒ちゃんも楽しそうだし。\\n　このブースに来てよかったな。）",
-  "en": "",
+  "en": "(And Shio-chan looks like she's having fun, too. I'm glad we came to this booth.)",
   "box": "message"
  },
  {
   "id": "ev0142-120",
   "jp": "おねーちゃんのこと、\\nこれから、シショーって呼んでもいい？",
-  "en": "",
+  "en": "Hey, miss, can I call you Master from now on?",
   "box": "message",
   "speaker": "男の子"
  },
  {
   "id": "ev0142-121",
   "jp": "師匠！？　もちろんＯＫだよ！　あっはっは！",
-  "en": "",
+  "en": "Master!? Of course you can! Ahahaha!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-124",
   "jp": "（‥‥どうか、このまま、\\n　史緒ちゃんが子どもと対戦しませんように‥‥。）",
-  "en": "",
+  "en": "(...Please, let it end like this, without Shio-chan playing a match against the kids...)",
   "box": "message"
  },
  {
   "id": "ev0142-125",
   "jp": "お疲れさん、史緒ちゃん師匠。",
-  "en": "",
+  "en": "Good work, Master Shio-chan.",
   "box": "message"
  },
  {
   "id": "ev0142-126",
   "jp": "いやあ、子どもたちがヴァイスシュヴァルツを\\n好きになってくれて、ほんとによかったよ！",
-  "en": "",
+  "en": "Wow, I'm so glad the kids took a liking to Weiss Schwarz!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-128",
   "jp": "それに、ちょっとだけ\\n伝道師気分が味わえて、すっごく楽しかったなあ！",
-  "en": "",
+  "en": "Plus, I got to feel like an evangelist for a little while, and it was sooo much fun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-130",
   "jp": "対戦できなかったのは残念だったけど‥‥。",
-  "en": "",
+  "en": "It's too bad I didn't get to play a match, though...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-132",
   "jp": "あ‥‥ほら、それは来年のお楽しみってことで‥‥。\\n（来年の今頃は、もっと強くなってる‥‥よね？）",
-  "en": "",
+  "en": "Ah... well, you can look forward to that next year... (She'll be better by this time next year... right?)",
   "box": "message"
  },
  {
   "id": "ev0142-133",
   "jp": "うん、そうだね。\\nあ～っ、来年の文化祭、早く来ないかなあ～。",
-  "en": "",
+  "en": "Yeah, you're right! Aaah, I wish next year's culture festival would hurry up and get here!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0142-136",
   "jp": "（それにしても、子どもたちにレクチャーしてた時の\\n　史緒ちゃん、本当に幸せそうだったよなあ‥‥。）",
-  "en": "",
+  "en": "(Still, Shio-chan looked really happy when she was teaching those kids...)",
   "box": "message"
  },
  {
   "id": "ev0142-137",
   "jp": "（あの子なら、\\n　きっといい伝道師になれるよ、うん。）",
-  "en": "",
+  "en": "(I bet she'd make a great evangelist. Yep.)",
   "box": "message"
  },
  {
   "id": "ev0142-226",
   "jp": "いや、さすがにそれは‥‥",
-  "en": "",
+  "en": "That's going a bit too far...",
   "box": "choice"
  },
  {
   "id": "ev0142-227",
   "jp": "それはいいかもね！",
-  "en": "",
+  "en": "That might be nice!",
   "box": "choice"
  },
  {
   "id": "ev0142-228",
   "jp": "たまにあるトコがいいんだ",
-  "en": "",
+  "en": "It's best once in a while",
   "box": "choice"
  }
 ]

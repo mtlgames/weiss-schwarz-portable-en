@@ -2,213 +2,213 @@
  {
   "id": "ev0293-26",
   "jp": "（ヘルト・ゼーレンに対抗する策は\\n　なにひとつ見出せないまま‥‥。）",
-  "en": "",
+  "en": "(And we still haven't found a single way to fight Held Seelen...)",
   "box": "message"
  },
  {
   "id": "ev0293-27",
   "jp": "（このままじゃ、\\n　むざむざやられに行くようなモンじゃないか。）",
-  "en": "",
+  "en": "(At this rate, it's like we're just walking in there to get slaughtered.)",
   "box": "message"
  },
  {
   "id": "ev0293-28",
   "jp": "（諦めないと誓ったはずなのに、\\n　気を許すとすぐこの言葉が脳裏をよぎる。）",
-  "en": "",
+  "en": "(I swore I wouldn't give up, but the moment I let my guard down, those words cross my mind.)",
   "box": "message"
  },
  {
   "id": "ev0293-29",
   "jp": "（くっそ、こんなんじゃ、\\n　キング決定戦すら危ういっての！）",
-  "en": "",
+  "en": "(Damn it. If I keep this up, I might not even make it through the match to decide the King!)",
   "box": "message"
  },
  {
   "id": "ev0293-30",
   "jp": "（とにかく、まずは目の前の、\\n　{kishi}との対決に集中しなくちゃな‥‥。）",
-  "en": "",
+  "en": "(Anyway, first of all, I've got to focus on what's right in front of me: my showdown with {kishi}...)",
   "box": "message"
  },
  {
   "id": "ev0293-31",
   "jp": "あれっ？\\n確か、ここで待ち合わせのハズなんだけど‥‥。",
-  "en": "",
+  "en": "Huh? I'm sure this is where we were supposed to meet...",
   "box": "message"
  },
  {
   "id": "ev0293-33",
   "jp": "ごめんなさーい！",
-  "en": "",
+  "en": "I am so sorryyy!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0293-35",
   "jp": "はあ、はあ、はあ‥‥。\\n思ったよりも時間が掛かってしまって‥‥。",
-  "en": "",
+  "en": "Haah, haah, haah... It took me longer than I expected...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0293-37",
   "jp": "時間って‥‥？　あの、なにしてたんです？",
-  "en": "",
+  "en": "What did...? Um, what were you doing?",
   "box": "message"
  },
  {
   "id": "ev0293-38",
   "jp": "はい、人払いの結界です。対戦者と最低限の\\nスタッフさん以外入れないように張り巡らせました。",
-  "en": "",
+  "en": "Oh, a barrier to keep people away. I put it up so that no one may enter but the players and the bare minimum of staff.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0293-40",
   "jp": "えっ？　なんでまた、そんなことを‥‥？",
-  "en": "",
+  "en": "Huh? What made you want to do that...?",
   "box": "message"
  },
  {
   "id": "ev0293-41",
   "jp": "ヘルト・ゼーレンは何をしてくるか、わかりません。\\nだから、観客に被害が出ないようにと思いまして。",
-  "en": "",
+  "en": "We do not know what Held Seelen may do. So I thought it best to keep the spectators from coming to any harm.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0293-43",
   "jp": "もっとも、私なんかを応援に来る人、\\nいないと思いますけどね‥‥。",
-  "en": "",
+  "en": "Not that I expect anyone would come to cheer for the likes of me...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0293-45",
   "jp": "『なんか』は禁止ですよ、先輩。",
-  "en": "",
+  "en": "'The likes of me' is banned, senpai.",
   "box": "message"
  },
  {
   "id": "ev0293-46",
   "jp": "それに、ヘルト・ゼーレンをやっつけちまえば、\\n今までみたいな不運も消えます。",
-  "en": "",
+  "en": "Besides, once we take down Held Seelen, the bad luck you've had all this time will vanish, too.",
   "box": "message"
  },
  {
   "id": "ev0293-47",
   "jp": "そうしたら、友達だってたくさんできますよ。",
-  "en": "",
+  "en": "And when that happens, you'll be able to make lots of friends.",
   "box": "message"
  },
  {
   "id": "ev0293-52",
   "jp": "うふふ、そうですね。みんなの仰る通りですわね。",
-  "en": "",
+  "en": "Ufufu, yes. It is just as you all say.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0293-54",
   "jp": "それじゃ、行きましょうか、そろそろ。",
-  "en": "",
+  "en": "Well then, shall we get going?",
   "box": "message"
  },
  {
   "id": "ev0293-61",
   "jp": "岸君！　戦いが終わったら、卒業式を台無しにした\\nお詫び、みんなの前でしてもらいますからね！",
-  "en": "",
+  "en": "Kishi-kun! When this battle is over, you shall apologize in front of everyone for ruining the graduation ceremony!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0293-63",
   "jp": "ほう、呉尾菜々がパートナーとはな。\\nフフッ、勝利の女神を放棄したか、{p2}。",
-  "en": "",
+  "en": "Oh? So Nana Kureo is your partner. Heh heh. Have you given up on the goddess of victory, {p2}?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0293-65",
   "jp": "勝利の女神がそっぽを向いたんなら、\\n振り向かせればいいだけのことだ！",
-  "en": "",
+  "en": "If the goddess of victory's turned her back on us, we just have to make her turn around!",
   "box": "message"
  },
  {
   "id": "ev0293-66",
   "jp": "そうです！　髪の毛、鷲掴みにして、\\n無理矢理にでも振り向かせますからねっ！",
-  "en": "",
+  "en": "That is right! We shall seize her by the hair and make her turn around, by force if we must!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0293-68",
   "jp": "‥‥わ、鷲掴みっスか！？",
-  "en": "",
+  "en": "...S-Seize her by the hair!?",
   "box": "message"
  },
  {
   "id": "ev0293-69",
   "jp": "‥‥と、プトレマイオスが言ってましたわ。",
-  "en": "",
+  "en": "...Or so Ptolemaios was saying.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0293-71",
   "jp": "‥‥はあ。\\n（‥‥心中察するよ、プトレマイオス。）",
-  "en": "",
+  "en": "...Right. (...You have my sympathies, Ptolemaios.)",
   "box": "message"
  },
  {
   "id": "ev0293-72",
   "jp": "それはそうと、おい、{kishi}。\\nお前のクイーンはどうしたんだ？",
-  "en": "",
+  "en": "Never mind that. Hey, {kishi}. What happened to your Queen?",
   "box": "message"
  },
  {
   "id": "ev0293-73",
   "jp": "ははっ、そっかそっか。卒業式をオジャンにした\\nお前につく生徒、いるわきゃねーか。",
-  "en": "",
+  "en": "Haha, oh, right, right. No way any student would side with you after you wrecked the graduation ceremony.",
   "box": "message"
  },
  {
   "id": "ev0293-75",
   "jp": "クイーンになれるのは生徒だけじゃないってこと、\\n気付いてないワケじゃないわよねェ？",
-  "en": "",
+  "en": "Students aren't the only ones who can become a Queen. Surely you haven't failed to notice thaaat?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0293-77",
   "jp": "えっ‥‥この声‥‥。",
-  "en": "",
+  "en": "Huh...? That voice...",
   "box": "message"
  },
  {
   "id": "ev0293-83",
   "jp": "こ、こら、アレクサンドロス。\\n薹が立ち過ぎてるなんて言ったら失礼ですよ？",
-  "en": "",
+  "en": "N-Now, Alexandros. It is rude to say that she is long past her prime, you know?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0293-85",
   "jp": "ぴきっ。",
-  "en": "",
+  "en": "Twitch.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0293-87",
   "jp": "フフフ‥‥\\n不戦勝にならなくて不運だったな、{p2}。",
-  "en": "",
+  "en": "Heh heh heh... How unlucky for you that it won't be a win by default, {p2}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0293-89",
   "jp": "不運？　逆だよ、{kishi}。",
-  "en": "",
+  "en": "Unlucky? It's the other way around, {kishi}.",
   "box": "message"
  }
 ]

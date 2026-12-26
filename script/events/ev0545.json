@@ -2,20 +2,20 @@
  {
   "id": "ev0545-23",
   "jp": "あら、{family}君。\\n私に何かご用ですか？",
-  "en": "",
+  "en": "Oh, {family}-kun. Did you need me for something?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0545-25",
   "jp": "よかったら、ランチを一緒に食べませんか？",
-  "en": "",
+  "en": "If you like, would you have lunch with me?",
   "box": "message"
  },
  {
   "id": "ev0545-26",
   "jp": "ランチですか？　私は構いませんけど‥‥。\\nあなたたちはどう？",
-  "en": "",
+  "en": "Lunch? I do not mind, but... What do you two think?",
   "box": "message",
   "speaker": "菜々"
  },
@@ -30,26 +30,26 @@
  {
   "id": "ev0545-31",
   "jp": "ごめんなさい‥‥{family}君。\\nこの子たちが嫌がっているようです。",
-  "en": "",
+  "en": "I am sorry... {family}-kun. These two do not seem to like the idea.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0545-33",
   "jp": "彼らの食事を邪魔するのも悪いんで、\\nまた誘いますよ。",
-  "en": "",
+  "en": "I don't want to get in the way of their meal, so I'll ask again another time.",
   "box": "message"
  },
  {
   "id": "ev0545-36",
   "jp": "（アレクサンドロスの奴、\\n　歯をむき出しにして嫌がっていたな。）",
-  "en": "",
+  "en": "(That Alexandros was baring his teeth at me. He really hated the idea.)",
   "box": "message"
  },
  {
   "id": "ev0545-37",
   "jp": "（今日は一人で食べるか‥‥。）",
-  "en": "",
+  "en": "(I guess I'm eating by myself today...)",
   "box": "message"
  }
 ]

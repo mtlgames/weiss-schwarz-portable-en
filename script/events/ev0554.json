@@ -2,65 +2,65 @@
  {
   "id": "ev0554-19",
   "jp": "襟沢先輩、おはようございます。",
-  "en": "",
+  "en": "Good morning, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0554-23",
   "jp": "ああ、お前か。",
-  "en": "",
+  "en": "Oh, it's you.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0554-25",
   "jp": "先輩のそのヘッドホンって高級そうですね。",
-  "en": "",
+  "en": "Those headphones of yours look expensive, senpai.",
   "box": "message"
  },
  {
   "id": "ev0554-26",
   "jp": "おお。これか。\\n５万もしたんだぜ。",
-  "en": "",
+  "en": "Oh, these? They cost me a whole 50000 yen.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0554-27",
   "jp": "バイトで稼いだ金を突っ込んだからな。",
-  "en": "",
+  "en": "I sank all the cash from my part-time job into 'em.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0554-28",
   "jp": "やっぱり音違いますか？\\n僕のイヤホンなんて安物中の安物で。",
-  "en": "",
+  "en": "Do they really sound different? My earphones are the cheapest of the cheap.",
   "box": "message"
  },
  {
   "id": "ev0554-29",
   "jp": "低音の効きが全然違うな。\\nこれを体験しちまうとランクは下げられねえな。",
-  "en": "",
+  "en": "The bass hits totally different. Once ya get a taste of this, ya can't go down a rank.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0554-30",
   "jp": "（襟沢先輩とダベった休み時間となった。）",
-  "en": "",
+  "en": "(And so I spent the break chatting with Erizawa-senpai.)",
   "box": "message"
  },
  {
   "id": "ev0554-31",
   "jp": "（バイトかあ。\\n　この学校はバイト公認だからな。）",
-  "en": "",
+  "en": "(A part-time job, huh. This school does officially allow them.)",
   "box": "message"
  },
  {
   "id": "ev0554-32",
   "jp": "（僕も頑張ってお金を溜めて、\\n　何か高いものを買ってみようかな。）",
-  "en": "",
+  "en": "(Maybe I should work hard, save up some money, and buy something expensive, too.)",
   "box": "message"
  }
 ]

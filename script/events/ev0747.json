@@ -2,66 +2,66 @@
  {
   "id": "ev0747-18",
   "jp": "あ、天珀さん。いま帰り？",
-  "en": "",
+  "en": "Oh, Ameku-san. Are you heading back now?",
   "box": "message"
  },
  {
   "id": "ev0747-22",
   "jp": "ええ、{family}君もそうみたいだけど。",
-  "en": "",
+  "en": "Yes, and it looks like you are too, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0747-24",
   "jp": "ああ、僕は購買部をちょっと覗いてから。",
-  "en": "",
+  "en": "Yeah, after I take a quick look in at the School Store.",
   "box": "message"
  },
  {
   "id": "ev0747-25",
   "jp": "あ、そうそう‥‥\\nよもや忘れてはいないわよね？",
-  "en": "",
+  "en": "Oh, that reminds me... Surely you haven't forgotten, have you?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0747-27",
   "jp": "なにを？",
-  "en": "",
+  "en": "Forgotten what?",
   "box": "message"
  },
  {
   "id": "ev0747-28",
   "jp": "宿題よ、化学のレポート。",
-  "en": "",
+  "en": "The homework. The chemistry report.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0747-29",
   "jp": "出されたのが２週間も前だから明日の提出の事、\\n頭から抜け落ちてないかと思ってね。",
-  "en": "",
+  "en": "It was assigned a full 2 weeks ago, so I wondered whether it had slipped your mind that it's due tomorrow.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0747-30",
   "jp": "それじゃあ、私はこれで。",
-  "en": "",
+  "en": "Well then, if you'll excuse me.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0747-32",
   "jp": "ああ、さよなら、天珀さん。",
-  "en": "",
+  "en": "Yeah, goodbye, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0747-34",
   "jp": "（完っ璧に忘れてた！\\n　ありがとう！　天珀大明神様ーっ！）",
-  "en": "",
+  "en": "(I completely forgot! Thank you! O great goddess Ameku-samaaa!)",
   "box": "message"
  }
 ]

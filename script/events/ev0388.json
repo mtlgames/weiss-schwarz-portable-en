@@ -2,165 +2,165 @@
  {
   "id": "ev0388-19",
   "jp": "（あ‥‥きれいな音色。誰が弾いてるんだろ？）",
-  "en": "",
+  "en": "(Oh... What a beautiful sound. I wonder who's playing?)",
   "box": "message"
  },
  {
   "id": "ev0388-22",
   "jp": "あっ、涼花。今のピアノ、もしかして？",
-  "en": "",
+  "en": "Oh, Suzuka. Was that you on the piano just now?",
   "box": "message"
  },
  {
   "id": "ev0388-24",
   "jp": "そうだよ。びっくりした？",
-  "en": "",
+  "en": "Yep. Surprised?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0388-26",
   "jp": "うん、子どもの頃の演奏しか知らないからね。\\nつっかえつっかえの曲が家から聞こえてきたっけ。",
-  "en": "",
+  "en": "Yeah, I only know how you played as a kid. I remember hearing it from your house, stumbling over every other note.",
   "box": "message"
  },
  {
   "id": "ev0388-27",
   "jp": "あのね、{given}くん‥‥。\\nもう、昔の話をするの、やめにしない？",
-  "en": "",
+  "en": "You know, {given}-kun... Could we stop talking about the old days?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0388-29",
   "jp": "えっ？　どうして？",
-  "en": "",
+  "en": "Huh? Why?",
   "box": "message"
  },
  {
   "id": "ev0388-30",
   "jp": "‥‥もう、そんな時間は戻ってこないんだよ。",
-  "en": "",
+  "en": "...Because those times aren't ever coming back.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0388-31",
   "jp": "振り向いてばかりいたら、\\nそこから先へは行けないんじゃないかな‥‥？",
-  "en": "",
+  "en": "If we're always looking back, I don't think we'll ever get any further than that, you know...?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0388-33",
   "jp": "私はね、今っていう時間をもっと楽しみたいんだよ。\\n‥‥だから‥‥ねっ？",
-  "en": "",
+  "en": "I want to enjoy the time we have now a lot more. ...So... okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0388-35",
   "jp": "うん、そうだね。涼花の言う通りかもしれない。\\n昔話するには、まだちょっと早いよね。",
-  "en": "",
+  "en": "Yeah, okay. Maybe you're right, Suzuka. It's still a bit early for us to be reminiscing.",
   "box": "message"
  },
  {
   "id": "ev0388-36",
   "jp": "そうだよ。\\nおじいさんになってから、いっぱいしよ。",
-  "en": "",
+  "en": "That's right. We'll do lots of that once you're an old man.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0388-37",
   "jp": "なんだよ、歳とるの、僕だけ？",
-  "en": "",
+  "en": "Hey, am I the only one getting old here?",
   "box": "message"
  },
  {
   "id": "ev0388-38",
   "jp": "あははっ、だって自分のおばあさん姿なんて\\n考えたくないもーん。",
-  "en": "",
+  "en": "Ahaha, well, I don't even want to imagine myself as an old lady!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0388-40",
   "jp": "こいつー。",
-  "en": "",
+  "en": "Why, you...",
   "box": "message"
  },
  {
   "id": "ev0388-41",
   "jp": "よくわかんないよ、涼花の言ってること。なんだか、\\nふたりの思い出を否定してるみたいに聞こえる。",
-  "en": "",
+  "en": "I don't really get what you're saying, Suzuka. It almost sounds like you're rejecting the memories we share.",
   "box": "message"
  },
  {
   "id": "ev0388-44",
   "jp": "‥‥でも、涼花があの頃の話をするのがつらいなら、\\nなるべく控えるようにするよ。",
-  "en": "",
+  "en": "...But if it hurts you to talk about those days, Suzuka, I'll try not to bring them up.",
   "box": "message"
  },
  {
   "id": "ev0388-47",
   "jp": "‥‥‥‥。\\n（なんで涼花はこんなことを‥‥？）",
-  "en": "",
+  "en": "...... (Why would Suzuka say something like this...?)",
   "box": "message"
  },
  {
   "id": "ev0388-48",
   "jp": "（さっきのセリフが言葉通りなら即答するんだけど、\\n　どうも引っ掛かるんだよなあ‥‥。）",
-  "en": "",
+  "en": "(If she meant exactly what she said, I'd say yes right away, but something about it bugs me...)",
   "box": "message"
  },
  {
   "id": "ev0388-49",
   "jp": "（でも、深くは聞けないよなあ‥‥。）",
-  "en": "",
+  "en": "(But I can't really press her about it, either...)",
   "box": "message"
  },
  {
   "id": "ev0388-50",
   "jp": "難しいこと、かな‥‥？",
-  "en": "",
+  "en": "Is that asking too much...?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0388-52",
   "jp": "ううん、わかった。\\nあの頃の話はなるべく控えるようにするよ。",
-  "en": "",
+  "en": "No, it's fine. I'll try not to bring up those days.",
   "box": "message"
  },
  {
   "id": "ev0388-53",
   "jp": "（涼花の提案を呑む形になったけど、\\n　幼馴染みの関係が崩れるわけじゃない‥‥。）",
-  "en": "",
+  "en": "(I ended up going along with what Suzuka wanted, but it's not like that changes the fact that we're childhood friends...)",
   "box": "message"
  },
  {
   "id": "ev0388-54",
   "jp": "（でも、なんだろう‥‥。\\n　この、言葉には出来ない妙な不安感は‥‥？）",
-  "en": "",
+  "en": "(But what is it...? This strange uneasiness that I can't put into words...?)",
   "box": "message"
  },
  {
   "id": "ev0388-55",
   "jp": "（気のせいだといいんだけど‥‥。）",
-  "en": "",
+  "en": "(I hope it's just my imagination...)",
   "box": "message"
  },
  {
   "id": "ev0388-148",
   "jp": "うん、そうだね",
-  "en": "",
+  "en": "Yeah, okay",
   "box": "choice"
  },
  {
   "id": "ev0388-149",
   "jp": "よくわかんないよ",
-  "en": "",
+  "en": "I don't really get it",
   "box": "choice"
  },
  {

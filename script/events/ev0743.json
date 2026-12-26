@@ -2,83 +2,83 @@
  {
   "id": "ev0743-18",
   "jp": "{family}君、ちょっといいかしら？",
-  "en": "",
+  "en": "{family}-kun, do you have a moment?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0743-22",
   "jp": "ん、なにかな？",
-  "en": "",
+  "en": "Hm? What is it?",
   "box": "message"
  },
  {
   "id": "ev0743-24",
   "jp": "最近、うちのクラスで遅刻が増えてきてるのは\\n知ってるわよね？",
-  "en": "",
+  "en": "You know that more and more people in our class have been late recently, don't you?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0743-25",
   "jp": "うん。\\n西田先生も、ホームルームで気にしたてたしね。",
-  "en": "",
+  "en": "Yeah. Nishida-sensei was worried about it in homeroom, too.",
   "box": "message"
  },
  {
   "id": "ev0743-26",
   "jp": "主な原因は寝坊‥‥{family}君はまだ遅刻は\\nないみたいだけど、注意は怠らないように。",
-  "en": "",
+  "en": "The main cause is oversleeping... It seems you haven't been late yet, {family}-kun, but don't neglect to be careful.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0743-27",
   "jp": "あ、ああ。\\n（それでわざわざ声かけたのか、ご苦労なこって。）",
-  "en": "",
+  "en": "S-Sure. (So she came to talk to me just for that? She sure goes to a lot of trouble.)",
   "box": "message"
  },
  {
   "id": "ev0743-28",
   "jp": "なら、よろしい。じゃあ、他のみんなにも\\n声をかけなきゃいけないから、私はこれで。",
-  "en": "",
+  "en": "Very good, then. I have to speak to everyone else as well, so if you'll excuse me.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0743-30",
   "jp": "それじゃあね。",
-  "en": "",
+  "en": "See you.",
   "box": "message"
  },
  {
   "id": "ev0743-31",
   "jp": "（正直、最近疲れ気味で\\n　起きるの辛かったんだよな‥‥。）",
-  "en": "",
+  "en": "(To be honest, I've been kind of tired lately, and getting up's been rough...)",
   "box": "message"
  },
  {
   "id": "ev0743-32",
   "jp": "（ついうっかり寝坊なんかして、天珀さんに\\n　雷落とされるの嫌だから、気をつけないと‥‥。）",
-  "en": "",
+  "en": "(I don't want to slip up, oversleep, and have Ameku-san blow up at me, so I'd better be careful...)",
   "box": "message"
  },
  {
   "id": "ev0743-33",
   "jp": "（天珀さんの声かけの効果もあってか、\\n　翌日クラスの皆は誰も遅刻しなかった。）",
-  "en": "",
+  "en": "(Maybe thanks to Ameku-san talking to everybody, not a single person in the class was late the next day.)",
   "box": "message"
  },
  {
   "id": "ev0743-34",
   "jp": "（ただ‥‥\\n　西田先生が二日酔いで大遅刻してきたが‥‥。）",
-  "en": "",
+  "en": "(Except... Nishida-sensei, who showed up incredibly late with a hangover...)",
   "box": "message"
  },
  {
   "id": "ev0743-35",
   "jp": "（あんなに頭を抱え込んだ天珀さんを見るの、\\n　初めてだったかも‥‥。）",
-  "en": "",
+  "en": "(I think that might've been the first time I ever saw Ameku-san with her head in her hands like that...)",
   "box": "message"
  }
 ]

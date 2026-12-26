@@ -244,64 +244,64 @@
  {
   "id": "ev0057-79",
   "jp": "あの‥‥あなたの方は、もう大丈夫なんですか？",
-  "en": "",
+  "en": "Um... And are you all right now yourself?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0057-81",
   "jp": "ははは、ぜんっぜん大丈夫っスよ。\\nほら、おいっちにっ、さんしっ、てなモンです！",
-  "en": "",
+  "en": "Hahaha, I'm tooootally fine. Look, one, two, three, four! See? Good as new!",
   "box": "message"
  },
  {
   "id": "ev0057-82",
   "jp": "うふふ、それはよかったです。集中治療室に入ったと\\n伺ってましたから、とても心配してました。",
-  "en": "",
+  "en": "Ufufu, I am so glad. I had heard you were put in intensive care, so I was terribly worried.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0057-84",
   "jp": "そうですか。\\n心配させちゃって、すいません。",
-  "en": "",
+  "en": "Oh, I see. I'm sorry for making you worry.",
   "box": "message"
  },
  {
   "id": "ev0057-85",
   "jp": "いえいえ、こちらこそ、すみませんでした。",
-  "en": "",
+  "en": "No, no, I am the one who should be sorry.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0057-87",
   "jp": "いやいや、先輩は悪くないですって。\\n悪いのは僕の運で‥‥。",
-  "en": "",
+  "en": "No, no, I'm telling you, it's not your fault, senpai. It's just my rotten luck...",
   "box": "message"
  },
  {
   "id": "ev0057-88",
   "jp": "（廊下での謝り合戦が人だかりを作るのに、\\n　そう時間は掛からなかった。）",
-  "en": "",
+  "en": "(It didn't take long for our apology battle in the hallway to draw a crowd.)",
   "box": "message"
  },
  {
   "id": "ev0057-175",
   "jp": "捕食されたのかも‥‥",
-  "en": "",
+  "en": "Maybe he got eaten...",
   "box": "choice"
  },
  {
   "id": "ev0057-176",
   "jp": "保護色で隠れてるとか？",
-  "en": "",
+  "en": "Maybe he's camouflaged?",
   "box": "choice"
  },
  {
   "id": "ev0057-177",
   "jp": "必ず見つけますから",
-  "en": "",
+  "en": "I'll find him, no matter what",
   "box": "choice"
  }
 ]

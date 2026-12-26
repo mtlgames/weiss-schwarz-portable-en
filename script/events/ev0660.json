@@ -2,197 +2,197 @@
  {
   "id": "ev0660-19",
   "jp": "あれ、アリア？\\n両手に抱えているのはなに？",
-  "en": "",
+  "en": "Huh, Aria? What's that you're carrying in both arms?",
   "box": "message"
  },
  {
   "id": "ev0660-23",
   "jp": "苗なのだ。中庭に植えようとして\\n運んでいる最中なのだ。",
-  "en": "",
+  "en": "They are seedlings. I am in the middle of carrying them to the courtyard to plant them.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0660-24",
   "jp": "（植物の苗か‥‥アリアにしては、\\n　えらく真っ当なことをしてるな、今日は。）",
-  "en": "",
+  "en": "(Plant seedlings, huh...? For Aria, she's doing something awfully respectable today.)",
   "box": "message"
  },
  {
   "id": "ev0660-25",
   "jp": "（そういういい傾向は、手助けして\\n　育てていってあげないと！）",
-  "en": "",
+  "en": "(When she shows a good tendency like that, I've got to lend a hand and help it grow!)",
   "box": "message"
  },
  {
   "id": "ev0660-26",
   "jp": "へえ～、それはいいね。\\n僕にも手伝わせてよ。",
-  "en": "",
+  "en": "Oh, that sounds nice. Let me help, too.",
   "box": "message"
  },
  {
   "id": "ev0660-27",
   "jp": "うむ、大歓迎なのだ！",
-  "en": "",
+  "en": "Mm, you are most welcome!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0660-29",
   "jp": "では、このあたりに植えるとしよう。",
-  "en": "",
+  "en": "Then let us plant them around here.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0660-31",
   "jp": "ちょうど、日当たりもいい所だし、\\n植物も喜ぶよ、きっと。",
-  "en": "",
+  "en": "It gets plenty of sun here, too. I'm sure the plants will be happy.",
   "box": "message"
  },
  {
   "id": "ev0660-32",
   "jp": "じゃあ僕が植えていくから、\\nアリアはどんどん手渡してね。",
-  "en": "",
+  "en": "Okay, I'll do the planting, so you just keep handing them to me, Aria.",
   "box": "message"
  },
  {
   "id": "ev0660-33",
   "jp": "了解なのだ。",
-  "en": "",
+  "en": "Understood.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0660-34",
   "jp": "（こんな感じで、どんどんと\\n　アリアが用意した苗を植えていった。）",
-  "en": "",
+  "en": "(And so, one after another, I planted the seedlings that Aria had prepared.)",
   "box": "message"
  },
  {
   "id": "ev0660-35",
   "jp": "（アリアとこういう健康的なことしてるって\\n　新鮮でちょっと楽しいな。）",
-  "en": "",
+  "en": "(Doing something this wholesome with Aria feels fresh, and it's kind of fun.)",
   "box": "message"
  },
  {
   "id": "ev0660-36",
   "jp": "（それにしても、なんの苗なんだろう、コレ？\\n　ずいぶんと太い根っこがついてるけど。）",
-  "en": "",
+  "en": "(But what kind of seedlings are these, anyway? They've got some really thick roots on them.)",
   "box": "message"
  },
  {
   "id": "ev0660-37",
   "jp": "ふう～っ、これでようやく最後だね。",
-  "en": "",
+  "en": "Phewww, this is finally the last one.",
   "box": "message"
  },
  {
   "id": "ev0660-38",
   "jp": "うむ、{given}に手伝ってもらって\\n予定よりもだいぶ早く終わったぞ。感謝なのだ。",
-  "en": "",
+  "en": "Mm, with your help, {given}, it was finished much sooner than planned. You have my gratitude.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0660-40",
   "jp": "ははは、僕も楽しかったからお礼はいいよ。\\nところで、これってなんの苗だったの？",
-  "en": "",
+  "en": "Hahaha, I had fun too, so there's no need to thank me. By the way, what were these seedlings of?",
   "box": "message"
  },
  {
   "id": "ev0660-41",
   "jp": "これは、マンドラゴラの苗なのだ。",
-  "en": "",
+  "en": "These are mandragora seedlings.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0660-42",
   "jp": "マ、マンドラゴラっ！？",
-  "en": "",
+  "en": "M-Mandragora!?",
   "box": "message"
  },
  {
   "id": "ev0660-44",
   "jp": "えーと‥‥マンドラゴラってさ、いわゆる\\n毒性の強い植物として知られてるアレだよね？",
-  "en": "",
+  "en": "Umm... By mandragora, you mean that plant that's known for being really poisonous, right?",
   "box": "message"
  },
  {
   "id": "ev0660-45",
   "jp": "違うのだ。わたしが呪術によって改良した\\n正真正銘のマンドラゴラなのだ。",
-  "en": "",
+  "en": "No. It is the genuine, authentic mandragora, which I have improved through sorcery.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0660-46",
   "jp": "そ、それって‥‥引っこ抜くと\\n人を死に追いやる叫び声をあげるっていうアレ‥‥？",
-  "en": "",
+  "en": "Y-You mean... the one that lets out a scream that drives people to their deaths when you pull it up...?",
   "box": "message"
  },
  {
   "id": "ev0660-47",
   "jp": "その通り、よく知っていたのだ。\\nわたしは嬉しいぞ。",
-  "en": "",
+  "en": "Exactly right. You are well informed. I am pleased.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0660-48",
   "jp": "今すぐ回収する。",
-  "en": "",
+  "en": "I'm digging them all up right now.",
   "box": "message"
  },
  {
   "id": "ev0660-49",
   "jp": "せっかく植えたというのに、どうしてなのだ！",
-  "en": "",
+  "en": "But we went to the trouble of planting them! Why!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0660-50",
   "jp": "しかも収穫できれば、\\n不老不死の薬がつくれるやもしれんのだぞ！",
-  "en": "",
+  "en": "What is more, if we can harvest them, we may be able to make an elixir of eternal youth and immortality!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0660-51",
   "jp": "（アリアには悪いけど、もし伝説のマンドラゴラなら\\n　ヘタしたら死人が出てしまう事態になる。）",
-  "en": "",
+  "en": "(I feel bad for Aria, but if these are the mandragora of legend, someone could actually end up dead.)",
   "box": "message"
  },
  {
   "id": "ev0660-52",
   "jp": "（普通に考えれば、そんなの出来るわけがないけど、\\n　相手はあのアリア‥‥）",
-  "en": "",
+  "en": "(Common sense says there's no way she could make that, but this is Aria we're talking about...)",
   "box": "message"
  },
  {
   "id": "ev0660-53",
   "jp": "（本当に成功している可能性は、ぬぐいきれない。）",
-  "en": "",
+  "en": "(I can't rule out the possibility that she actually pulled it off.)",
   "box": "message"
  },
  {
   "id": "ev0660-54",
   "jp": "（心を鬼にして、マンドラゴラの苗を処分した僕は、\\n　今度は怒るアリアをなだめるのに腐心する。）",
-  "en": "",
+  "en": "(I hardened my heart and got rid of the mandragora seedlings, and then I had my hands full calming down an angry Aria.)",
   "box": "message"
  },
  {
   "id": "ev0660-55",
   "jp": "（結果、別の呪術に必要な材料を買ってあげることで\\n　なんとか妥協してもらった‥‥。）",
-  "en": "",
+  "en": "(In the end, I got her to settle for me buying her the materials she needed for a different bit of sorcery...)",
   "box": "message"
  },
  {
   "id": "ev0660-56",
   "jp": "（はあ‥‥懐も心も‥‥寒い‥‥。）",
-  "en": "",
+  "en": "(Sigh... My wallet and my heart... both feel so empty...)",
   "box": "message"
  }
 ]

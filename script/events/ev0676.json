@@ -2,399 +2,399 @@
  {
   "id": "ev0676-19",
   "jp": "（よーし、\\n　今日は早く寮に帰ってゴロゴロするぞーっ！）",
-  "en": "",
+  "en": "(All right, today I'm going straight back to the dorms to laze around!)",
   "box": "message"
  },
  {
   "id": "ev0676-22",
   "jp": "（え？　アリア‥‥どうしちゃったんだよ。\\n　そんな、悲しそうな顔しちゃって‥‥。）",
-  "en": "",
+  "en": "(Huh? Aria... What's wrong? Why the sad face...?)",
   "box": "message"
  },
  {
   "id": "ev0676-23",
   "jp": "アリア‥‥なにか、あったの？",
-  "en": "",
+  "en": "Aria... Did something happen?",
   "box": "message"
  },
  {
   "id": "ev0676-25",
   "jp": "あ‥‥{given}。\\nな、なんでもないのだ‥‥。",
-  "en": "",
+  "en": "Ah... {given}. I-It is nothing...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0676-27",
   "jp": "なんでもないわけないだろ？\\n僕でよければ力になるから‥‥さ？",
-  "en": "",
+  "en": "It can't be nothing, can it? If there's anything I can do, I'll help... okay?",
   "box": "message"
  },
  {
   "id": "ev0676-28",
   "jp": "うむ‥‥{given}に黙っていても仕方ないな。\\n‥‥じ、実は‥‥。",
-  "en": "",
+  "en": "Mm... There is no use hiding it from you, {given}. ...Th-The truth is...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0676-30",
   "jp": "（アリアの元気がない理由‥‥\\n　それは、こんな感じの話だった。）",
-  "en": "",
+  "en": "(The reason Aria was feeling down... The story went something like this.)",
   "box": "message"
  },
  {
   "id": "ev0676-31",
   "jp": "（願いを叶える呪術の一種で、\\n　『願いを叶える本』というのがあるそうだ。）",
-  "en": "",
+  "en": "(There's supposedly a type of wish-granting magic called the 'wish-granting book'.)",
   "box": "message"
  },
  {
   "id": "ev0676-32",
   "jp": "（白紙の本の中央のページに叶えたい願い事を記入し\\n　それを誰にも見られずに１ヶ月間過ごす‥‥。）",
-  "en": "",
+  "en": "(You write your wish on the middle page of a blank book, then go one month without anyone seeing it...)",
   "box": "message"
  },
  {
   "id": "ev0676-33",
   "jp": "（すると、その願いが叶うのだという‥‥。）",
-  "en": "",
+  "en": "(Do that, and the wish is said to come true...)",
   "box": "message"
  },
  {
   "id": "ev0676-34",
   "jp": "（アリアはその呪術を実行中で、\\n　あと少しで期日という時に本を無くした‥‥）",
-  "en": "",
+  "en": "(Aria was in the middle of that spell, and with just a little time to go, she lost the book...)",
   "box": "message"
  },
  {
   "id": "ev0676-35",
   "jp": "（それで、落ち込んでいたということだ。\\n　ちょっとらしくないけど、気持ちは分かる。）",
-  "en": "",
+  "en": "(And that's what had her so depressed. It's not quite like her, but I know how she feels.)",
   "box": "message"
  },
  {
   "id": "ev0676-36",
   "jp": "（無くしたのは、革製のカバーにおおわれ、\\n　封の留め具がついた、黒色の本‥‥）",
-  "en": "",
+  "en": "(What she lost was a black book with a leather cover and a clasp to seal it shut...)",
   "box": "message"
  },
  {
   "id": "ev0676-37",
   "jp": "（無くした場所は、図書館。どうやら立派な\\n　装丁だったせいで一般図書と間違われたらしい。）",
-  "en": "",
+  "en": "(She lost it in the library. The binding was so fine that it apparently got mistaken for one of the library's own.)",
   "box": "message"
  },
  {
   "id": "ev0676-38",
   "jp": "（そんなわけで、歯切れの悪いアリアを連れて\\n　図書館にその『本』を探索しに来た‥‥。）",
-  "en": "",
+  "en": "(So, bringing along an oddly hesitant Aria, I came to the library to search for that 'book'...)",
   "box": "message"
  },
  {
   "id": "ev0676-39",
   "jp": "しかし‥‥こういうことになると、\\nこの図書館の誇るべき蔵書量は厄介だよな‥‥。",
-  "en": "",
+  "en": "Man... At times like this, this library's prized collection sure is a pain...",
   "box": "message"
  },
  {
   "id": "ev0676-40",
   "jp": "さて、どこから手をつけたものか‥‥。",
-  "en": "",
+  "en": "Now, where do we even start...?",
   "box": "message"
  },
  {
   "id": "ev0676-43",
   "jp": "や、やっぱり、いいのだ{given}よ‥‥。\\nこの図書館から一冊の未登録本を探すなど‥‥",
-  "en": "",
+  "en": "I-It is all right after all, {given}... To search this library for a single unregistered book...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0676-44",
   "jp": "海岸でひと粒の砂金を探すようなものなのだ‥‥。\\nそれに‥‥",
-  "en": "",
+  "en": "...is like searching for a single grain of gold dust on a beach... Besides...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0676-45",
   "jp": "きっともう誰かに、見られておる‥‥。\\n願いは‥‥叶わぬのだ‥‥。",
-  "en": "",
+  "en": "Somebody must have seen it already... My wish... will not come true...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0676-46",
   "jp": "駄目じゃないかアリア！\\nそんな弱気でどうするんだよ！",
-  "en": "",
+  "en": "That's no good, Aria! What's with that defeatist attitude!?",
   "box": "message"
  },
  {
   "id": "ev0676-47",
   "jp": "それだけ落ち込むってことは、\\nきっと大事な願いだったんだろ？",
-  "en": "",
+  "en": "If you're this down about it, it must've been an important wish, right?",
   "box": "message"
  },
  {
   "id": "ev0676-48",
   "jp": "なら希望がわずかでも残ってるなら、\\nそれを信じてみようよ、探そうよ！",
-  "en": "",
+  "en": "So if there's even a little hope left, let's believe in it! Let's look for it!",
   "box": "message"
  },
  {
   "id": "ev0676-50",
   "jp": "‥‥わ、わかったのだ。",
-  "en": "",
+  "en": "...A-All right.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0676-51",
   "jp": "うん。頑張ろう。",
-  "en": "",
+  "en": "Yeah. Let's do our best.",
   "box": "message"
  },
  {
   "id": "ev0676-52",
   "jp": "（そんな強気で、アリアを励ましてみたものの\\n　本は一向に見つからなかった‥‥。）",
-  "en": "",
+  "en": "(I'd talked tough to cheer Aria up, but there was no sign of the book anywhere...)",
   "box": "message"
  },
  {
   "id": "ev0676-53",
   "jp": "（当たり前だ、タグもＩＤも貸出カードもない本を\\n　簡単に探せるほど、世の中は甘くない。）",
-  "en": "",
+  "en": "(Of course not. The world's not so kind that you can easily find a book with no tag, no ID, and no lending card.)",
   "box": "message"
  },
  {
   "id": "ev0676-54",
   "jp": "（でも、諦めかけた時に、ふと思いついた‥‥\\n　逆に他の全ての本は管理されてるんだよな？）",
-  "en": "",
+  "en": "(But just as I was about to give up, it hit me... Every other book here is kept track of, right?)",
   "box": "message"
  },
  {
   "id": "ev0676-55",
   "jp": "（なら、管理されてない管理外な本って\\n　どう扱われるんだろう‥‥と。）",
-  "en": "",
+  "en": "(Then what do they do with a stray book that isn't on their records...?)",
   "box": "message"
  },
  {
   "id": "ev0676-56",
   "jp": "（僕は、この図書館の優秀さを信じて、\\n　その発想に望みを託してみることにした‥‥。）",
-  "en": "",
+  "en": "(Trusting in how good this library is, I decided to pin my hopes on that idea...)",
   "box": "message"
  },
  {
   "id": "ev0676-58",
   "jp": "ええ、そういう本なら、\\nたしかに１ヶ所に集められて保管されているわ。",
-  "en": "",
+  "en": "Yes, books like that are indeed collected and kept in one place.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0676-60",
   "jp": "それは本当！？　天珀さん！",
-  "en": "",
+  "en": "Really!? Ameku-san!",
   "box": "message"
  },
  {
   "id": "ev0676-61",
   "jp": "館内ではお静かに。",
-  "en": "",
+  "en": "Quiet in the library, please.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0676-62",
   "jp": "あ‥‥つい、ごめんなさい。",
-  "en": "",
+  "en": "Oh... Sorry, it just slipped out.",
   "box": "message"
  },
  {
   "id": "ev0676-63",
   "jp": "ただし、保管期間は３ヵ月程度よ。\\nそれを過ぎれば‥‥大抵は廃棄処分になるわね。",
-  "en": "",
+  "en": "However, they are only kept for about three months. After that... they are generally disposed of.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0676-64",
   "jp": "それは大丈夫。ここ一週間以内の紛失物だから。\\nよかったね、アリア。見つかるかもしれないよ。",
-  "en": "",
+  "en": "That's no problem. It was lost within the last week. Isn't that great, Aria? We might actually find it.",
   "box": "message"
  },
  {
   "id": "ev0676-65",
   "jp": "う、うむ‥‥そうなれば良いのだが‥‥。",
-  "en": "",
+  "en": "M-Mm... I hope that will be so...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0676-66",
   "jp": "それじゃ、ひと月以内に集められた不明本を\\nまとめて持ってきてもらうから。少々待っていて。",
-  "en": "",
+  "en": "Then I'll have them bring out all the unidentified books collected within the past month. Wait here a moment.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0676-67",
   "jp": "（ありがとう、天珀さん‥‥。\\n　今日ほど君が心強いと思った日はないよ。）",
-  "en": "",
+  "en": "(Thank you, Ameku-san... I've never been so glad to have you around as I am today.)",
   "box": "message"
  },
  {
   "id": "ev0676-68",
   "jp": "はい、これで全部。もしこの中にないとしたら、\\n残念だけど、私にはこれ以上アテがないわよ。",
-  "en": "",
+  "en": "Here, this is all of them. If it isn't among these, I'm sorry, but I have no other leads to offer.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0676-69",
   "jp": "いやいや充分だよ。感謝するよ、天珀さん。\\n‥‥で、どう、アリア？　それっぽいのは、ある？",
-  "en": "",
+  "en": "No, no, this is plenty. Thank you, Ameku-san. ...So, Aria? Is there anything that looks like it?",
   "box": "message"
  },
  {
   "id": "ev0676-70",
   "jp": "‥‥‥‥‥‥‥‥あった。",
-  "en": "",
+  "en": "........Here it is.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0676-71",
   "jp": "本当に！？　や、やっ‥‥！",
-  "en": "",
+  "en": "Really!? A-All ri...!",
   "box": "message"
  },
  {
   "id": "ev0676-72",
   "jp": "んっんー。ゴホン。",
-  "en": "",
+  "en": "Mm-hmm. Ahem.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0676-74",
   "jp": "あ‥‥。や、やったね、アリア。\\n（こ、小声。小声‥‥。）",
-  "en": "",
+  "en": "Oh... W-We did it, Aria. (Wh-Whisper. Whisper...)",
   "box": "message"
  },
  {
   "id": "ev0676-75",
   "jp": "でも‥‥駄目なのだ‥‥。\\n封が‥‥解かれておる‥‥。",
-  "en": "",
+  "en": "But... it is no good... The seal... has been undone...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0676-76",
   "jp": "あ‥‥‥‥。\\n（くそ！　せっかく見つけられたのに！）",
-  "en": "",
+  "en": "Oh...... (Damn it! And after we finally found it!)",
   "box": "message"
  },
  {
   "id": "ev0676-77",
   "jp": "え、なに？　どういうことなの？\\n説明してくれない、{family}君。",
-  "en": "",
+  "en": "Hm? What? What is this about? Would you explain, {family}-kun?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0676-78",
   "jp": "えーと、簡潔に言うとね‥‥\\n中身を見られちゃいけない本だったんだ。",
-  "en": "",
+  "en": "Um, to put it simply... Nobody was supposed to see what's inside that book.",
   "box": "message"
  },
  {
   "id": "ev0676-79",
   "jp": "なるほどね‥‥、でも記録帳によると\\n届けられた時点で封は解かれていたみたい。",
-  "en": "",
+  "en": "I see... But according to the log, the seal was already undone when it was handed in.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0676-80",
   "jp": "（そんな‥‥アリアが大切に思ってる\\n　願いだったのに‥‥ひどいよ。）",
-  "en": "",
+  "en": "(No... That wish meant so much to Aria... This is just cruel.)",
   "box": "message"
  },
  {
   "id": "ev0676-82",
   "jp": "（アリアがその本を落としてしまい、ページが\\n　めくれた。そこには、一文だけ記されていた。）",
-  "en": "",
+  "en": "(Aria dropped the book, and its pages flipped open. There was just one sentence written there.)",
   "box": "message"
  },
  {
   "id": "ev0676-83",
   "jp": "（『{family}{given}と夜月アリアが\\n　ずっと共に歩き続けられるように』‥‥と。）",
-  "en": "",
+  "en": "('May {given} {family} and Aria Yozuki walk side by side forever'...)",
   "box": "message"
  },
  {
   "id": "ev0676-84",
   "jp": "（僕の‥‥ことだったのか‥‥。）",
-  "en": "",
+  "en": "(It was... about me...)",
   "box": "message"
  },
  {
   "id": "ev0676-85",
   "jp": "みっ、見るな。見るでない！",
-  "en": "",
+  "en": "D-Do not look. I forbid you to look!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0676-87",
   "jp": "なーんだ、そういうことだったのか‥‥。",
-  "en": "",
+  "en": "Ohhh, so that's what it was...",
   "box": "message"
  },
  {
   "id": "ev0676-88",
   "jp": "な、な、なにを言っておるか！\\nそれ以上は、いくらそなたといえども‥‥",
-  "en": "",
+  "en": "Wh-Wh-What are you saying!? Any more than that, and even if it is you, I shall...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0676-89",
   "jp": "違うよ、アリア。この願い‥‥本の力が無くても\\n大丈夫‥‥きっと、叶う願いだから。",
-  "en": "",
+  "en": "That's not it, Aria. This wish... will be fine, even without the book's power... It's sure to come true.",
   "box": "message"
  },
  {
   "id": "ev0676-91",
   "jp": "ここに書かれた願いは叶うと思うよ、\\n僕が言ってるんだから、間違いないって。",
-  "en": "",
+  "en": "I think the wish written here will come true. And I'm the one saying it, so there's no doubt about it.",
   "box": "message"
  },
  {
   "id": "ev0676-92",
   "jp": "う、あ‥‥。\\n‥‥{given}‥‥っ。",
-  "en": "",
+  "en": "Uh, ah... ...{given}...!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0676-94",
   "jp": "（そのあと、僕とアリアは天珀さんへの感謝の\\n　気持ちとして、本の片付けを手伝った。）",
-  "en": "",
+  "en": "(After that, Aria and I helped put the books away to show Ameku-san our thanks.)",
   "box": "message"
  },
  {
   "id": "ev0676-95",
   "jp": "（でも、アリアって‥‥可愛らしい部分も\\n　いっぱい持ってる女の子だよな。）",
-  "en": "",
+  "en": "(You know, Aria... has a whole lot of cute sides to her, too.)",
   "box": "message"
  },
  {
   "id": "ev0676-96",
   "jp": "（あの約束を違えないよう、\\n　努力しないとね‥‥。）",
-  "en": "",
+  "en": "(I'd better work hard, so I never break that promise...)",
   "box": "message"
  }
 ]

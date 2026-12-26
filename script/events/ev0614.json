@@ -2,119 +2,119 @@
  {
   "id": "ev0614-19",
   "jp": "いよいよ‥‥。",
-  "en": "",
+  "en": "It's finally time...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0614-22",
   "jp": "卒業だね。",
-  "en": "",
+  "en": "Graduation, huh.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0614-25",
   "jp": "３年生がね。",
-  "en": "",
+  "en": "For the third-years.",
   "box": "message"
  },
  {
   "id": "ev0614-26",
   "jp": "うん、３年生が卒業するね。",
-  "en": "",
+  "en": "Yeah, the third-years are graduating.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0614-27",
   "jp": "なんで泣いてるの？",
-  "en": "",
+  "en": "Why are you crying?",
   "box": "message"
  },
  {
   "id": "ev0614-28",
   "jp": "花粉症だよ。\\nずずっ。",
-  "en": "",
+  "en": "It's hay fever. Sniffle.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0614-30",
   "jp": "はい、ポケットティッシュ。",
-  "en": "",
+  "en": "Here, have some tissues.",
   "box": "message"
  },
  {
   "id": "ev0614-31",
   "jp": "ありがと、{given}くん。",
-  "en": "",
+  "en": "Thanks, {given}-kun.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0614-34",
   "jp": "{given}くんと\\n同い年でよかったーって思って‥‥。",
-  "en": "",
+  "en": "I was just thinking, I'm so glad we're the same age, {given}-kun...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0614-35",
   "jp": "どうして？",
-  "en": "",
+  "en": "Why?",
   "box": "message"
  },
  {
   "id": "ev0614-36",
   "jp": "だって‥‥、",
-  "en": "",
+  "en": "Because...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0614-38",
   "jp": "ずっといっしょにいられるもん。",
-  "en": "",
+  "en": "We can be together forever.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0614-39",
   "jp": "う！？",
-  "en": "",
+  "en": "Urk!?",
   "box": "message"
  },
  {
   "id": "ev0614-40",
   "jp": "そ、そんなの分かんないよ。",
-  "en": "",
+  "en": "Y-You don't know that.",
   "box": "message"
  },
  {
   "id": "ev0614-41",
   "jp": "えーーー。",
-  "en": "",
+  "en": "Awwwww.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0614-42",
   "jp": "毎日カードゲームしよーよー。",
-  "en": "",
+  "en": "Let's play card games every daaay.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0614-43",
   "jp": "（白黒学園的にきっと非常に重要だと思われる、\\n　カードゲームの成績が、かなり心配なんだけど）",
-  "en": "",
+  "en": "(I'm pretty worried about her card game grades, which I bet matter an awful lot at Shirokuro Academy.)",
   "box": "message"
  },
  {
   "id": "ev0614-44",
   "jp": "（進級大丈夫？　史緒ちゃん‥‥。）",
-  "en": "",
+  "en": "(Will you make it to the next grade, Shio-chan...?)",
   "box": "message"
  }
 ]

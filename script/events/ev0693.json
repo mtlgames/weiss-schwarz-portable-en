@@ -2,207 +2,207 @@
  {
   "id": "ev0693-19",
   "jp": "（さてと、今日も今日とて我がお昼の供、\\n　焼きそばパンを食すとしますか。）",
-  "en": "",
+  "en": "(Well then, today like every day, time to eat my faithful lunch companion, yakisoba bread.)",
   "box": "message"
  },
  {
   "id": "ev0693-23",
   "jp": "あら、{family}君。",
-  "en": "",
+  "en": "Oh, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0693-26",
   "jp": "それは、昼食ですか？",
-  "en": "",
+  "en": "Is that your lunch?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0693-27",
   "jp": "うん、僕のイチオシ。\\nちなみに２番目はカツサンドかな。",
-  "en": "",
+  "en": "Yep, it's my top pick. My number two would be the cutlet sandwich, by the way.",
   "box": "message"
  },
  {
   "id": "ev0693-28",
   "jp": "ああ、学食で販売しているのでしたね、確か。\\n人気があるという話は聞いています。",
-  "en": "",
+  "en": "Ah, they sell those at the school cafeteria, if I'm not mistaken. I've heard that they are popular.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0693-29",
   "jp": "そう、手軽でおいしいんだ。まあ、たまには\\nもっと変わったのも食べたいけどね、はは。",
-  "en": "",
+  "en": "Yeah, they're quick and tasty. Though I'd like to eat something more unusual once in a while, haha.",
   "box": "message"
  },
  {
   "id": "ev0693-30",
   "jp": "変わったもの？　例えば？",
-  "en": "",
+  "en": "Something unusual? Such as?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0693-31",
   "jp": "そうだなあ‥‥ここの学食は基本優秀で満足だから、\\n学食では食べられないもの、とかかな。",
-  "en": "",
+  "en": "Let me think... The cafeteria here is great, I've got no complaints, so maybe something you can't get there.",
   "box": "message"
  },
  {
   "id": "ev0693-32",
   "jp": "そうだな～\\nどうせならいっそ、バーベキューとか。",
-  "en": "",
+  "en": "Let's seee... If I'm going to dream, why not go all the way? Like a barbecue.",
   "box": "message"
  },
  {
   "id": "ev0693-33",
   "jp": "バーベキュー‥‥ですって？",
-  "en": "",
+  "en": "A barbecue... you say?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0693-34",
   "jp": "ああ、みんなで網を囲んでワイワイやりながら、\\n串に刺した肉とか野菜とかを焼いてさ、楽しいよね。",
-  "en": "",
+  "en": "Yeah, everybody gathers around the grill and has a blast cooking skewers of meat and vegetables. It's so much fun.",
   "box": "message"
  },
  {
   "id": "ev0693-36",
   "jp": "それには、同意しかねます。",
-  "en": "",
+  "en": "I'm afraid I cannot agree with that.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0693-39",
   "jp": "野外での食事は、\\n衛生面での不安がありますから。",
-  "en": "",
+  "en": "Eating outdoors raises concerns in terms of hygiene.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0693-40",
   "jp": "特に焼くだけで食べる物に関しては、火通りの徹底が\\n不十分になりやすい危険が高いです。",
-  "en": "",
+  "en": "Especially with food that is merely grilled and eaten, there is a high risk that it won't be cooked through thoroughly.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0693-41",
   "jp": "まあそれは、注意するべきことだとは思うよ。\\nでも、それは普段でも同じだし。",
-  "en": "",
+  "en": "Well, sure, I think that's something to be careful about. But that's just as true any other time.",
   "box": "message"
  },
  {
   "id": "ev0693-42",
   "jp": "それと、\\n火を間近で扱う事での事故も見過ごせません。",
-  "en": "",
+  "en": "Moreover, one cannot overlook the accidents that come from handling fire at close range.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0693-43",
   "jp": "準備・調理・食事の場が一点に集まる事で、\\nどうしても人の注意力が散漫になってしまいますし。",
-  "en": "",
+  "en": "With preparation, cooking and eating all concentrated in one spot, people's attention inevitably wanders.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0693-44",
   "jp": "まあ、そう言われるとそれまでだけどさ。\\n（な、なんか、必要以上に否定されてる気が。）",
-  "en": "",
+  "en": "Well, if you put it like that, there's not much I can say. (I-I get the feeling she's shooting it down harder than she needs to.)",
   "box": "message"
  },
  {
   "id": "ev0693-45",
   "jp": "あと、個人的には肉や野菜を乱雑に焼いただけの物が\\nどうしても料理として単純に見えてしまうので。",
-  "en": "",
+  "en": "Also, personally, meat and vegetables grilled any old way can't help but strike me as rather simplistic cooking.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0693-46",
   "jp": "で、でもさ‥‥その場の雰囲気ってものが\\nあるんだよ。ただ食べるだけじゃなくてさ。",
-  "en": "",
+  "en": "B-But you know... there's the atmosphere of the whole thing. It's not just about eating.",
   "box": "message"
  },
  {
   "id": "ev0693-47",
   "jp": "そういうものなのかしら？\\n理解は全く出来ないけれど。",
-  "en": "",
+  "en": "Is that how it works? I can't understand it in the least.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0693-48",
   "jp": "そういうものだよ。あっ、天珀さん‥‥\\nもしかしてバーベキューした事ない？",
-  "en": "",
+  "en": "That's how it works. Oh, Ameku-san... have you never had a barbecue, by any chance?",
   "box": "message"
  },
  {
   "id": "ev0693-49",
   "jp": "そっ、そんな事どうでもいいでしょ！？\\n要詮索禁止！",
-  "en": "",
+  "en": "Wh-What does that matter!? Prying is prohibited!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0693-50",
   "jp": "（その態度と発言が、もうやったことないです、\\n　って白状してるようなものだよ、天珀さん‥‥。）",
-  "en": "",
+  "en": "(With that attitude and that answer, you're as good as confessing you've never done it, Ameku-san...)",
   "box": "message"
  },
  {
   "id": "ev0693-51",
   "jp": "とにかく一度試してみる事をオススメするよ。\\nできれば仲のいい人とさ。考え絶対変わるって。",
-  "en": "",
+  "en": "Anyway, I recommend you give it a try. With people you get along with, if you can. It'll change your mind, I guarantee it.",
   "box": "message"
  },
  {
   "id": "ev0693-52",
   "jp": "‥‥‥‥できればね。",
-  "en": "",
+  "en": "......If I can.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0693-53",
   "jp": "（素直じゃないなあ‥‥まったく。）",
-  "en": "",
+  "en": "(She's just not honest with herself... Good grief.)",
   "box": "message"
  },
  {
   "id": "ev0693-54",
   "jp": "（その日の夕食時、顔を合わせた僕と天珀さんの前に\\n　驚愕の学食メニューが姿を現した。）",
-  "en": "",
+  "en": "(At dinnertime that day, when Ameku-san and I ran into each other, a shocking cafeteria menu item appeared before us.)",
   "box": "message"
  },
  {
   "id": "ev0693-55",
   "jp": "（ＢＢＱ風串焼き定食‥‥。）",
-  "en": "",
+  "en": "(The BBQ-Style Skewer Set Meal...)",
   "box": "message"
  },
  {
   "id": "ev0693-56",
   "jp": "（違うそういうことじゃないんだよ、ただの串焼きが\\n　食べたいだけじゃあないんだ、と思う僕と‥‥）",
-  "en": "",
+  "en": "(There was me, thinking, 'No, that's not what I meant, it's not that I just want to eat grilled skewers'...)",
   "box": "message"
  },
  {
   "id": "ev0693-57",
   "jp": "（さっき散々否定したものが、みんなに\\n　大人気なのを目の当たりにした天珀さん‥‥）",
-  "en": "",
+  "en": "(And there was Ameku-san, witnessing how the very thing she'd just torn to shreds was a huge hit with everybody...)",
   "box": "message"
  },
  {
   "id": "ev0693-58",
   "jp": "（ふたりは、絶句した。）",
-  "en": "",
+  "en": "(The two of us were speechless.)",
   "box": "message"
  }
 ]

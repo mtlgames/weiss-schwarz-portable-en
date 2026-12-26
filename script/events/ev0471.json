@@ -2,77 +2,77 @@
  {
   "id": "ev0471-19",
   "jp": "‥‥うーん！",
-  "en": "",
+  "en": "...Nnngh!",
   "box": "message"
  },
  {
   "id": "ev0471-22",
   "jp": "（わっ！　まだ６時前か！\\n　どうすっかな。ばっちし目覚めちゃったよ。）",
-  "en": "",
+  "en": "(Whoa! It's not even 6 yet! What do I do? I'm wide awake now.)",
   "box": "message"
  },
  {
   "id": "ev0471-23",
   "jp": "（‥‥まあ、早起きは三文の得っていうしな。\\n　一番乗りで学校に繰り出してみるか！)",
-  "en": "",
+  "en": "(...Well, they say the early bird gets the worm. Maybe I'll go be the very first one at school!)",
   "box": "message"
  },
  {
   "id": "ev0471-24",
   "jp": "あれ？　柴さん、おはよう。\\n早いね。何か用事でもあったの？",
-  "en": "",
+  "en": "Huh? Good morning, Shiba-san. You're early. Did you have something to do?",
   "box": "message"
  },
  {
   "id": "ev0471-26",
   "jp": "{family}君じゃないか‥‥。おはよう。",
-  "en": "",
+  "en": "Why, it is {family}-kun... Good morning.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0471-28",
   "jp": "私は１時間ほどグラウンドで走りこんでいたんだ。\\n朝の運動は雑念を振り払えるからね。",
-  "en": "",
+  "en": "I have been running on the sports field for about an hour. Morning exercise drives away idle thoughts.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0471-29",
   "jp": "すごいな。\\n僕が１番乗りだと思ってたけど、甘かったよ。",
-  "en": "",
+  "en": "That's amazing. I thought I'd be the first one here, but I was way too optimistic.",
   "box": "message"
  },
  {
   "id": "ev0471-30",
   "jp": "君こそどうしたんだ？　こんな朝早くに。",
-  "en": "",
+  "en": "And what of you? What brings you here so early in the morning?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0471-31",
   "jp": "いやあ、何だか今朝は早くに目が覚めちゃって。\\n学内をぶらぶら回っていたんだよ。",
-  "en": "",
+  "en": "Oh, I just happened to wake up early today. I was wandering around the grounds.",
   "box": "message"
  },
  {
   "id": "ev0471-32",
   "jp": "誰もいない朝の学校って清々しいね。\\n普段とは違う雰囲気が新鮮だよ。",
-  "en": "",
+  "en": "School's so refreshing in the morning when nobody's here. It feels different from usual, like a whole new place.",
   "box": "message"
  },
  {
   "id": "ev0471-33",
   "jp": "まあな。私も朝の静寂とした空間が好きだよ。\\n普段の喧騒が嘘のようだからね。",
-  "en": "",
+  "en": "Indeed. I, too, am fond of the stillness of morning. It makes the usual clamor seem like a lie.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0471-35",
   "jp": "（授業が始まるまで、\\n　柴さんととりとめのない会話を楽しんだ。）",
-  "en": "",
+  "en": "(Until class started, I enjoyed chatting with Shiba-san about nothing in particular.)",
   "box": "message"
  }
 ]

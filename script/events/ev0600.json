@@ -2,105 +2,105 @@
  {
   "id": "ev0600-20",
   "jp": "（あれ、あそこにいるのは史緒ちゃんと呉尾先輩？\\n　珍しい取り合わせだなあ？）",
-  "en": "",
+  "en": "(Huh, is that Shio-chan and Kureo-senpai over there? That's an unusual pair.)",
   "box": "message"
  },
  {
   "id": "ev0600-24",
   "jp": "ありがとうございます～、菜々先輩～。",
-  "en": "",
+  "en": "Thank you so muuuch, Nana-senpai.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0600-27",
   "jp": "いえいえ、困った時はいつでも言って下さいね。\\nでは、ごきげんよう。",
-  "en": "",
+  "en": "Not at all. Please, tell me anytime you are in trouble. Well then, good day to you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0600-29",
   "jp": "どうしたの史緒ちゃん？",
-  "en": "",
+  "en": "What happened, Shio-chan?",
   "box": "message"
  },
  {
   "id": "ev0600-30",
   "jp": "お腹が減って行き倒れていたところを、\\n優しい菜々先輩に助けてもらったんだよ。",
-  "en": "",
+  "en": "I was so hungry that I collapsed by the wayside, and kind Nana-senpai came to my rescue.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0600-31",
   "jp": "菜々先輩の淹れる紅茶とお菓子って、\\n本当においしいんだよ～！",
-  "en": "",
+  "en": "The tea Nana-senpai makes and her sweets are really, really yummy!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0600-32",
   "jp": "お腹が減って行き倒れたって、ご飯食べてないの？\\nお腹壊しちゃった？",
-  "en": "",
+  "en": "You were so hungry you collapsed? Haven't you been eating? Did you have an upset stomach?",
   "box": "message"
  },
  {
   "id": "ev0600-33",
   "jp": "あ、あはは。　ちょっと経済的な理由があって\\n食費に回す分をごにょごにょ‥‥。",
-  "en": "",
+  "en": "A-Ahaha. For, um, certain economic reasons, the money that was supposed to go to food kind of, mumble, mumble...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0600-34",
   "jp": "どうせ「カードゲームに費やした」って\\n言うんでしょ？",
-  "en": "",
+  "en": "Let me guess, you're going to say you \"spent it on card games\", right?",
   "box": "message"
  },
  {
   "id": "ev0600-35",
   "jp": "ギクッ！　どうして分かるの？\\n{given}くんって、もしかしてエスパー！？",
-  "en": "",
+  "en": "Urk! How did you know? {given}-kun, are you maybe psychic!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0600-37",
   "jp": "（いやいやいや、そんな超能力とか無くっても\\n　史緒ちゃんの行動パターンは分かりやすいから）",
-  "en": "",
+  "en": "(No, no, no, I don't need psychic powers for that. You're just really easy to read, Shio-chan.)",
   "box": "message"
  },
  {
   "id": "ev0600-38",
   "jp": "とにかく。\\nご飯はちゃんと三度三度食べなきゃダメだよ。",
-  "en": "",
+  "en": "Anyway. You've got to eat three proper meals a day.",
   "box": "message"
  },
  {
   "id": "ev0600-39",
   "jp": "は～い。　さすがに１週間何にも食べないと、\\n目が回っちゃうよね。",
-  "en": "",
+  "en": "Okaaay. I guess if you don't eat anything for a whole week, your head really does start spinning.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0600-40",
   "jp": "１週間も！？　そんなに食べてなかったら\\n本当に身体壊しちゃうから！",
-  "en": "",
+  "en": "A whole week!? If you go that long without eating, you'll seriously ruin your health!",
   "box": "message"
  },
  {
   "id": "ev0600-41",
   "jp": "でもカードゲームで楽しい時間を過ごしてると\\nついつい忘れちゃうんだよね～。",
-  "en": "",
+  "en": "But when I'm having fun playing card games, I just end up forgetting all about iiit.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0600-43",
   "jp": "（お、恐るべし。　カードゲーム愛‥‥。）",
-  "en": "",
+  "en": "(Sh-She's a force to be feared. Her love of card games, I mean...)",
   "box": "message"
  }
 ]

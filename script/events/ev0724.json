@@ -2,119 +2,119 @@
  {
   "id": "ev0724-20",
   "jp": "翠子ちゃん、探してた本見つかったよ。\\nどうもありがとう！",
-  "en": "",
+  "en": "Suiko-chan, I found the book I was looking for. Thank you so much!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0724-24",
   "jp": "そう。それはよかったわ。\\nでも、わざわざお礼に来なくてもいいのに。",
-  "en": "",
+  "en": "I see. That's good. But you didn't need to come all this way just to thank me.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0724-26",
   "jp": "そういうわけにはいかないよ。でも‥‥\\nやっぱり図書館の事なら翠子ちゃんだよね！",
-  "en": "",
+  "en": "I couldn't just not thank you! But... when it comes to the library, you really are the one to ask, Suiko-chan!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0724-28",
   "jp": "人よりも少し詳しいだけよ。",
-  "en": "",
+  "en": "I merely know a little more than most people.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0724-30",
   "jp": "またまた～\\n謙遜しちゃって！",
-  "en": "",
+  "en": "Oh, youuu! Always so modest!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0724-31",
   "jp": "それよりも。\\nその本を使ってやる事があるのでしょう？",
-  "en": "",
+  "en": "Never mind that. Don't you have something to do with that book?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0724-33",
   "jp": "あ、そうだったよ、えへへ。\\nそれじゃ、またね～♪",
-  "en": "",
+  "en": "Oh, that's right, ehehe. Okay, see you laterrr♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0724-36",
   "jp": "涼‥‥３組の雪乃さんって、\\n天珀さんに本のこと、よく聞きに来るの？",
-  "en": "",
+  "en": "Suzu... I mean, does Yukino-san from Class 3 often come to ask you about books, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0724-37",
   "jp": "べつに言い直さなくても結構です。彼女から、\\nあなたたちが幼馴染だってことは聞いているから。",
-  "en": "",
+  "en": "You needn't correct yourself. She has already told me that you two are childhood friends.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0724-39",
   "jp": "あ‥‥そうなんだ‥‥。",
-  "en": "",
+  "en": "Oh... She has, huh...",
   "box": "message"
  },
  {
   "id": "ev0724-40",
   "jp": "初等部１年で一緒のクラスになった時、\\nよく話したりしてた関係が今でも続いて‥‥",
-  "en": "",
+  "en": "We were classmates our first year in the elementary school division. We talked quite often back then, and we still do...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0724-41",
   "jp": "‥‥って、あなたに話す程のことじゃないわ！\\nどうしても聞きたければ雪乃さんから聞きなさい。",
-  "en": "",
+  "en": "...Wait, this is nothing I need to tell you! If you absolutely must know, ask Yukino-san.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0724-43",
   "jp": "へいへい。\\n（あとで、涼花に天珀さんのこと聞いてみよっと。）",
-  "en": "",
+  "en": "Yeah, yeah. (I'll ask Suzuka about Ameku-san later.)",
   "box": "message"
  },
  {
   "id": "ev0724-44",
   "jp": "（放課後、さりげなく涼花に\\n　天珀さんとの仲を聞いてみた。）",
-  "en": "",
+  "en": "(After school, I casually asked Suzuka how close she and Ameku-san were.)",
   "box": "message"
  },
  {
   "id": "ev0724-45",
   "jp": "（想像してたよりも、昔からずいぶんと親しげな\\n　感じだったのは予想外だったよ。）",
-  "en": "",
+  "en": "(I didn't expect it, but it sounded like they'd been awfully close for a long time, more than I'd imagined.)",
   "box": "message"
  },
  {
   "id": "ev0724-46",
   "jp": "（そういえば、涼花の奴、子どもの頃、\\n　私にも、お姉ちゃんが欲しいって言ってたっけ。）",
-  "en": "",
+  "en": "(Come to think of it, when we were kids, Suzuka used to say she wanted a big sister too.)",
   "box": "message"
  },
  {
   "id": "ev0724-47",
   "jp": "（‥‥ずいぶんと厳しそうなお姉ちゃんだけど、\\n　それでもよかったのかな‥‥？）",
-  "en": "",
+  "en": "(...This big sister seems awfully strict, though. Is Suzuka really okay with that...?)",
   "box": "message"
  },
  {
   "id": "ev0724-48",
   "jp": "（あと‥‥天珀さんには、僕にも涼花への優しさの\\n　１０分の１でいいから、分けてほしいなあ‥‥。）",
-  "en": "",
+  "en": "(Also... I wish Ameku-san would share just a tenth of the kindness she shows Suzuka with me, too...)",
   "box": "message"
  }
 ]

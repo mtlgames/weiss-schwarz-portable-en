@@ -2,102 +2,102 @@
  {
   "id": "ev0736-19",
   "jp": "（今週は、クリーン週間。\\n　いわゆる清掃強化期間だ。）",
-  "en": "",
+  "en": "(This week is Clean Week. In other words, a period of intensive cleaning.)",
   "box": "message"
  },
  {
   "id": "ev0736-22",
   "jp": "（普段も綺麗な学園内を、より一層美化しようという\\n　極めて念入りな企画‥‥だと思う。）",
-  "en": "",
+  "en": "(It's an extremely thorough project to beautify the academy even more, when it's already clean to begin with... I think.)",
   "box": "message"
  },
  {
   "id": "ev0736-23",
   "jp": "（そんなイベントにひときわ熱心に取り組む生徒が、\\n　我がクラスには約１名いるわけで‥‥。）",
-  "en": "",
+  "en": "(And there's about one student in our class who throws herself into this event with exceptional zeal...)",
   "box": "message"
  },
  {
   "id": "ev0736-26",
   "jp": "はい、{family}君！\\nそこの端にゴミがありますよ。",
-  "en": "",
+  "en": "All right, {family}-kun! There is trash at the edge over there.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0736-28",
   "jp": "ああ、これだね。",
-  "en": "",
+  "en": "Oh, this, right?",
   "box": "message"
  },
  {
   "id": "ev0736-29",
   "jp": "こっちの隠れたところにも\\nゴミが落ちています。",
-  "en": "",
+  "en": "There is trash in this hidden spot over here, too.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0736-30",
   "jp": "はいはい、片付けたよっと。",
-  "en": "",
+  "en": "Yeah, yeah, all cleaned up.",
   "box": "message"
  },
  {
   "id": "ev0736-32",
   "jp": "まあ、ここはこれで大分治まったかしら。\\n‥‥まだ少し不満はあるけれど。",
-  "en": "",
+  "en": "Well, I suppose this area is more or less under control now. ...Though I'm still a little dissatisfied.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0736-34",
   "jp": "（僕の目には、完璧に清掃された場所にしか\\n　見えないんだけど‥‥。）",
-  "en": "",
+  "en": "(To my eyes, it looks like nothing but a perfectly cleaned area...)",
   "box": "message"
  },
  {
   "id": "ev0736-35",
   "jp": "では、{family}君。最後にゴミが残ってないか\\nチェックしたら上がってもいいわよ。",
-  "en": "",
+  "en": "Then, {family}-kun, once you've made a final check that there's no trash left, you may finish up.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0736-36",
   "jp": "りょーかい。",
-  "en": "",
+  "en": "Rooooger.",
   "box": "message"
  },
  {
   "id": "ev0736-37",
   "jp": "私はこれから、他の清掃箇所の確認に行かないと\\nいけないから、これで失礼するわね。",
-  "en": "",
+  "en": "I have to go check on the other cleaning areas now, so if you'll excuse me.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0736-39",
   "jp": "ああ、頑張って。",
-  "en": "",
+  "en": "Yeah, good luck.",
   "box": "message"
  },
  {
   "id": "ev0736-40",
   "jp": "（天珀さん‥‥燃えてるなあ。‥‥まあ、\\n　天珀さんのためにあるような企画とも言えるし。）",
-  "en": "",
+  "en": "(Ameku-san's... really fired up. ...Well, you could say this project was made for her.)",
   "box": "message"
  },
  {
   "id": "ev0736-41",
   "jp": "（掃除に対する情熱は、\\n　多分この学園一だと思うぞ。）",
-  "en": "",
+  "en": "(When it comes to passion for cleaning, I'd say she's probably number one in this academy.)",
   "box": "message"
  },
  {
   "id": "ev0736-42",
   "jp": "（でも、このクオリティへの要求が、これから１週間\\n　続くと思うと‥‥気が重いなあ‥‥。）",
-  "en": "",
+  "en": "(But when I think of these demands for quality going on for a whole week... my heart sinks...)",
   "box": "message"
  }
 ]

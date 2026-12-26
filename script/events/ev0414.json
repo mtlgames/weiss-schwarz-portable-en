@@ -2,58 +2,58 @@
  {
   "id": "ev0414-18",
   "jp": "やあ、涼花、もうすぐ学練だね。",
-  "en": "",
+  "en": "Hey, Suzuka. The Practice Meet's coming up soon, huh?",
   "box": "message"
  },
  {
   "id": "ev0414-22",
   "jp": "私は参加するけど、{given}くんは？",
-  "en": "",
+  "en": "I'm entering. How about you, {given}-kun?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0414-24",
   "jp": "う～～ん‥‥どうしよっかなあ‥‥。\\n今さら学練で稼いでもって気もするしなあ‥‥。",
-  "en": "",
+  "en": "Hmmm... What should I do...? I kind of feel like there's not much point in earning more at the Practice Meet now...",
   "box": "message"
  },
  {
   "id": "ev0414-25",
   "jp": "なになに、余裕？\\n『オレ様に勝てる相手はいないぜ！』って感じ？",
-  "en": "",
+  "en": "What's this? Feeling confident? Like, 'Nobody out there can beat the great me!'?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0414-27",
   "jp": "いや、そんな余裕はないけどさ‥‥。",
-  "en": "",
+  "en": "No, I'm not that confident or anything...",
   "box": "message"
  },
  {
   "id": "ev0414-28",
   "jp": "じゃあ、出ようよ。ねっ？",
-  "en": "",
+  "en": "Then come on, enter. Okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0414-30",
   "jp": "そうだね。まあ、考えとくよ。",
-  "en": "",
+  "en": "Yeah, okay. Well, I'll think about it.",
   "box": "message"
  },
  {
   "id": "ev0414-31",
   "jp": "（涼花にはああ言ったけど、\\n　実際、どうするかな‥‥？）",
-  "en": "",
+  "en": "(That's what I told Suzuka, but what am I actually going to do...?)",
   "box": "message"
  },
  {
   "id": "ev0414-32",
   "jp": "（ま、当日のノリで決めればいっか。）",
-  "en": "",
+  "en": "(Well, I'll just see how I feel on the day.)",
   "box": "message"
  }
 ]

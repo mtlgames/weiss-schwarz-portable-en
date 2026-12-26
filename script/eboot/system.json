@@ -2,271 +2,271 @@
  {
   "id": "e:10c4d8",
   "jp": "記録メディアが見つかりません。\\nインストールデータの読み込みを中止し\\nＵＭＤ",
-  "en": "",
+  "en": "The storage media was not found.{br}Loading of install data will stop.{br}The game will load from UMD",
   "box": "system"
  },
  {
   "id": "e:10c524",
   "jp": "インストールデータが壊れています。\\nデータインストールし直して下さい。\\nインストールデータの読み込みを中止し\\nＵＭＤ",
-  "en": "",
+  "en": "The install data is corrupted. Please install it again.{br}Loading of install data will stop.{br}The game will load from UMD",
   "box": "system"
  },
  {
   "id": "e:10c598",
   "jp": "インストールデータが見つかりません。\\nインストールデータの読み込みを中止し\\nＵＭＤ",
-  "en": "",
+  "en": "The install data was not found.{br}Loading of install data will stop.{br}The game will load from UMD",
   "box": "system"
  },
  {
   "id": "e:10c5ec",
   "jp": "インストールデータの読み込みに失敗しました。\\nインストールデータの読み込みを中止し\\nＵＭＤ",
-  "en": "",
+  "en": "The install data could not be loaded.{br}Loading of install data will stop.{br}The game will load from UMD",
   "box": "system"
  },
  {
   "id": "e:10c648",
   "jp": "読み込みに切り替えます。\\n\\nデータインストール設定をOFFにしました。",
-  "en": "",
+  "en": " instead.{br}{br}The Data Install setting has been turned OFF.",
   "box": "system"
  },
  {
   "id": "e:10c9b8",
   "jp": "手札交換をしない",
-  "en": "",
+  "en": "Don't exchange any cards in your hand",
   "box": "choice"
  },
  {
   "id": "e:10c9cc",
   "jp": "１枚以上手札交換する",
-  "en": "",
+  "en": "Exchange 1 or more cards in your hand",
   "box": "choice"
  },
  {
   "id": "e:10c9e4",
   "jp": "手札交換しない",
-  "en": "",
+  "en": "Don't exchange any cards in your hand",
   "box": "choice"
  },
  {
   "id": "e:10c9f4",
   "jp": "手札を全部交換する",
-  "en": "",
+  "en": "Exchange all the cards in your hand",
   "box": "choice"
  },
  {
   "id": "e:10ca08",
   "jp": "このクロックフェイズでカードを置く",
-  "en": "",
+  "en": "Put a card into your clock in this Clock Phase",
   "box": "choice"
  },
  {
   "id": "e:10ca2c",
   "jp": "このクロックフェイズでカードを置かない",
-  "en": "",
+  "en": "Don't put a card into your clock in this Clock Phase",
   "box": "choice"
  },
  {
   "id": "e:10ca54",
   "jp": "このメインフェイズ中はキャラを置かない",
-  "en": "",
+  "en": "Don't place any characters during this Main Phase",
   "box": "choice"
  },
  {
   "id": "e:10ca7c",
   "jp": "このメインフェイズ中に何かキャラを置く",
-  "en": "",
+  "en": "Place a character during this Main Phase",
   "box": "choice"
  },
  {
   "id": "e:10caa4",
   "jp": "このメインフェイズ中にイベントカードをプレイ",
-  "en": "",
+  "en": "Play an event card during this Main Phase",
   "box": "choice"
  },
  {
   "id": "e:10cad4",
   "jp": "このメインフェイズ中にイベントカードはプレイしない",
-  "en": "",
+  "en": "Don't play any event cards during this Main Phase",
   "box": "choice"
  },
  {
   "id": "e:10cb08",
   "jp": "このメインフェイズ中に２つ以上キャラを置く",
-  "en": "",
+  "en": "Place 2 or more characters during this Main Phase",
   "box": "choice"
  },
  {
   "id": "e:10cb34",
   "jp": "前列中央にキャラを置いてフェイズ終了",
-  "en": "",
+  "en": "End the phase with a character in the middle slot of the center stage",
   "box": "choice"
  },
  {
   "id": "e:10cb5c",
   "jp": "前列左にキャラを置いてフェイズ終了",
-  "en": "",
+  "en": "End the phase with a character in the left slot of the center stage",
   "box": "choice"
  },
  {
   "id": "e:10cb80",
   "jp": "前列右にキャラを置いてフェイズ終了",
-  "en": "",
+  "en": "End the phase with a character in the right slot of the center stage",
   "box": "choice"
  },
  {
   "id": "e:10cba4",
   "jp": "なにか起動効果を使う",
-  "en": "",
+  "en": "Use an ACT effect",
   "box": "choice"
  },
  {
   "id": "e:10cbbc",
   "jp": "起動効果を使わない",
-  "en": "",
+  "en": "Don't use any ACT effects",
   "box": "choice"
  },
  {
   "id": "e:10cbd0",
   "jp": "なにか起動能力を使う",
-  "en": "",
+  "en": "Use an ACT ability",
   "box": "choice"
  },
  {
   "id": "e:10cbe8",
   "jp": "起動能力を使わない",
-  "en": "",
+  "en": "Don't use any ACT abilities",
   "box": "choice"
  },
  {
   "id": "e:10cbfc",
   "jp": "前列どこかにキャラを置いてフェイズ終了",
-  "en": "",
+  "en": "End the phase with a character anywhere in the center stage",
   "box": "choice"
  },
  {
   "id": "e:10cc24",
   "jp": "後列どこかにキャラを置いてフェイズ終了",
-  "en": "",
+  "en": "End the phase with a character anywhere in the back stage",
   "box": "choice"
  },
  {
   "id": "e:10cc4c",
   "jp": "クライマックスカードを置かない",
-  "en": "",
+  "en": "Don't place a climax card",
   "box": "choice"
  },
  {
   "id": "e:10cc6c",
   "jp": "クライマックスカードを置く",
-  "en": "",
+  "en": "Place a climax card",
   "box": "choice"
  },
  {
   "id": "e:10cc88",
   "jp": "クライマックスカードは置かない",
-  "en": "",
+  "en": "Don't place a climax card",
   "box": "choice"
  },
  {
   "id": "e:10cca8",
   "jp": "このアタックフェイズでは全部アタックする",
-  "en": "",
+  "en": "Make every attack you can in this Attack Phase",
   "box": "choice"
  },
  {
   "id": "e:10ccd4",
   "jp": "このアタックフェイズで１ダメージ以上与える",
-  "en": "",
+  "en": "Deal 1 or more damage in this Attack Phase",
   "box": "choice"
  },
  {
   "id": "e:10cd00",
   "jp": "このアタックフェイズに１回以上サイドアタックする",
-  "en": "",
+  "en": "Make 1 or more Side Attacks in this Attack Phase",
   "box": "choice"
  },
  {
   "id": "e:10cd34",
   "jp": "このアタックフェイズに１回以上フロントアタックする",
-  "en": "",
+  "en": "Make 1 or more Front Attacks in this Attack Phase",
   "box": "choice"
  },
  {
   "id": "e:10cd68",
   "jp": "このアタックフェイズではフロントアタックしない",
-  "en": "",
+  "en": "Don't make any Front Attacks in this Attack Phase",
   "box": "choice"
  },
  {
   "id": "e:10cd98",
   "jp": "このアタックフェイズで相手キャラをリバースさせる",
-  "en": "",
+  "en": "Reverse an opponent's character in this Attack Phase",
   "box": "choice"
  },
  {
   "id": "e:10cdcc",
   "jp": "このアタックフェイズではサイドアタックしない",
-  "en": "",
+  "en": "Don't make any Side Attacks in this Attack Phase",
   "box": "choice"
  },
  {
   "id": "e:10cdfc",
   "jp": "このアタックフェイズではフロントアタックのみする",
-  "en": "",
+  "en": "Make only Front Attacks in this Attack Phase",
   "box": "choice"
  },
  {
   "id": "e:10ce30",
   "jp": "このアタックフェイズで計３ダメージ以上与える",
-  "en": "",
+  "en": "Deal a total of 3 or more damage in this Attack Phase",
   "box": "choice"
  },
  {
   "id": "e:10ce60",
   "jp": "このアタックフェイズでダメージキャンセルされない",
-  "en": "",
+  "en": "Don't get hit by a Damage Cancel in this Attack Phase",
   "box": "choice"
  },
  {
   "id": "e:10ce94",
   "jp": "このアタックフェイズで相手をレベルアップさせない",
-  "en": "",
+  "en": "Don't make your opponent level up in this Attack Phase",
   "box": "choice"
  },
  {
   "id": "e:10cec8",
   "jp": "このアタックフェイズで計４ダメージ以上与える",
-  "en": "",
+  "en": "Deal a total of 4 or more damage in this Attack Phase",
   "box": "choice"
  },
  {
   "id": "e:10cef8",
   "jp": "このアタックフェイズでトリガー効果を発生させる",
-  "en": "",
+  "en": "Activate a trigger effect in this Attack Phase",
   "box": "choice"
  },
  {
   "id": "e:10cf28",
   "jp": "カウンターor助太刀を使う",
-  "en": "",
+  "en": "Use a counter or Backup",
   "box": "choice"
  },
  {
   "id": "e:10cf44",
   "jp": "カウンターor助太刀を使わない",
-  "en": "",
+  "en": "Don't use a counter or Backup",
   "box": "choice"
  },
  {
   "id": "e:10cf64",
   "jp": "アンコールしないで",
-  "en": "",
+  "en": "Don't Encore",
   "box": "choice"
  },
  {
   "id": "e:10cf78",
   "jp": "アンコールしよう",
-  "en": "",
+  "en": "Let's Encore",
   "box": "choice"
  },
  {
@@ -318,19 +318,19 @@
  {
   "id": "e:140a90",
   "jp": "非難に耐えて、パラメータが上がった！",
-  "en": "",
+  "en": "You weathered the criticism. Your parameters rose!",
   "box": "system"
  },
  {
   "id": "e:140ab8",
   "jp": "次は頑張らないと…。パラメータが上がった！",
-  "en": "",
+  "en": "Gotta do better next time... Your parameters rose!",
   "box": "system"
  },
  {
   "id": "e:140ae4",
   "jp": "逆に励まされたような…。パラメータが上がった！",
-  "en": "",
+  "en": "Actually, that felt like encouragement... Your parameters rose!",
   "box": "system"
  },
  {
@@ -354,7 +354,7 @@
  {
   "id": "e:141330",
   "jp": "なし",
-  "en": "",
+  "en": "None",
   "box": "ui"
  },
  {

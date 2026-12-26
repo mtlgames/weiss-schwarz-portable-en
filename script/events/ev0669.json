@@ -2,176 +2,176 @@
  {
   "id": "ev0669-23",
   "jp": "（あ、アリアだ。\\n　なにか考え事でもしてるのかな？）",
-  "en": "",
+  "en": "(Oh, it's Aria. Is she thinking something over?)",
   "box": "message"
  },
  {
   "id": "ev0669-24",
   "jp": "（ちょっと待ってみるか‥‥。）",
-  "en": "",
+  "en": "(Maybe I'll wait a bit...)",
   "box": "message"
  },
  {
   "id": "ev0669-26",
   "jp": "‥‥‥‥うむ、これだ。",
-  "en": "",
+  "en": "......Mm, this is it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0669-28",
   "jp": "（なにか閃いたみたいだな‥‥。）",
-  "en": "",
+  "en": "(Looks like something just came to her...)",
   "box": "message"
  },
  {
   "id": "ev0669-30",
   "jp": "お、{given}ではないか。\\nちょうどよいところに。",
-  "en": "",
+  "en": "Oh, if it is not {given}. You have come at just the right time.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0669-32",
   "jp": "今度、わたしと一緒に京都に旅行へ行かぬか？",
-  "en": "",
+  "en": "Would you not like to go on a trip to Kyoto with me sometime soon?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0669-33",
   "jp": "え、京都‥‥？\\n（いつにも増して、いきなりだな‥‥。）",
-  "en": "",
+  "en": "Huh? Kyoto...? (This is even more out of the blue than usual...)",
   "box": "message"
  },
  {
   "id": "ev0669-34",
   "jp": "そうだ、わたしは京都事情には明るいのだぞ。\\n日本屈指のパワースポットの集合体であるからな。",
-  "en": "",
+  "en": "Indeed. I am well versed in all things Kyoto, you know. It has one of Japan's foremost concentrations of power spots.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0669-35",
   "jp": "そして、わたしの好きな神社仏閣が山とある上に、\\n妖怪やオカルトの類のエピソードも実に豊富だ。",
-  "en": "",
+  "en": "What is more, it has a mountain of the shrines and temples I love, and it is truly rich in tales of yokai and the occult.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0669-36",
   "jp": "まさに、夢のような土地なのだ。",
-  "en": "",
+  "en": "It is a veritable land of dreams.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0669-37",
   "jp": "（なるほど‥‥そう言われると、\\n　アリアがほっとくわけない場所だよな。）",
-  "en": "",
+  "en": "(I see... When you put it that way, there's no way Aria would leave a place like that alone.)",
   "box": "message"
  },
  {
   "id": "ev0669-38",
   "jp": "いま、今度行く予定の京都旅行のプランを\\n練っておったのだ。",
-  "en": "",
+  "en": "I was just now working out the plan for my upcoming trip to Kyoto.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0669-39",
   "jp": "せっかく行くのであれば、\\n運命の人と共に巡りたいと思うのが必然であろう？",
-  "en": "",
+  "en": "If I am going to make the trip, is it not inevitable that I should want to see the sights with my destined one?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0669-40",
   "jp": "そっか、京都か‥‥\\nいつの季節に訪れてもそれぞれの風情があるよね。",
-  "en": "",
+  "en": "Kyoto, huh...? It's got its own special charm whatever season you visit.",
   "box": "message"
  },
  {
   "id": "ev0669-41",
   "jp": "うむ、よくわかっておるのう。",
-  "en": "",
+  "en": "Mm, you understand it well.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0669-42",
   "jp": "人力車なんかに乗って、名所巡りしたら\\nきっと楽しいだろうな、もちろんアリアと一緒にね。",
-  "en": "",
+  "en": "I bet it'd be fun to ride around in a rickshaw and see the famous sights. With you, of course, Aria.",
   "box": "message"
  },
  {
   "id": "ev0669-43",
   "jp": "うむ！　わたしもそう思うのだ！",
-  "en": "",
+  "en": "Mm! I think so, too!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0669-45",
   "jp": "では、いざ京都へ共に行こうではないか！",
-  "en": "",
+  "en": "Then let us be off to Kyoto together!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0669-46",
   "jp": "ははは。‥‥で、アリア。\\nその旅行はいつ行く予定なの？",
-  "en": "",
+  "en": "Hahaha. ...So, Aria. When is this trip supposed to be?",
   "box": "message"
  },
  {
   "id": "ev0669-47",
   "jp": "明日から１週間の予定だ。",
-  "en": "",
+  "en": "It is planned for one week, starting tomorrow.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0669-48",
   "jp": "‥‥え～と‥‥。",
-  "en": "",
+  "en": "...Uhhh...",
   "box": "message"
  },
  {
   "id": "ev0669-49",
   "jp": "授業あるからダメだって！",
-  "en": "",
+  "en": "We can't! We've got class!",
   "box": "message"
  },
  {
   "id": "ev0669-50",
   "jp": "だ、駄目かのう？",
-  "en": "",
+  "en": "I-Is it no good?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0669-51",
   "jp": "ダ・メ！",
-  "en": "",
+  "en": "No. Good!",
   "box": "message"
  },
  {
   "id": "ev0669-52",
   "jp": "（‥‥というわけで、アリアとの京都巡りは\\n　予定のまま終わった。）",
-  "en": "",
+  "en": "(...And so, my tour of Kyoto with Aria never got past the planning stage.)",
   "box": "message"
  },
  {
   "id": "ev0669-53",
   "jp": "（でも、いつか本当に\\n　アリアと一緒に行けたらいいな。）",
-  "en": "",
+  "en": "(But I hope I really do get to go with Aria someday.)",
   "box": "message"
  },
  {
   "id": "ev0669-54",
   "jp": "（毎度のことで、怖い思いもするだろうけどさ、\\n　きっと、楽しいだろうなあ‥‥。）",
-  "en": "",
+  "en": "(I'm sure I'd get scared out of my wits like I always do, but I bet it'd be a lot of fun...)",
   "box": "message"
  }
 ]

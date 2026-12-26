@@ -2,110 +2,110 @@
  {
   "id": "ev0656-19",
   "jp": "（あ、あそこにいるのはアリアか。\\n　なにか本読んでるみたいだけど‥‥。）",
-  "en": "",
+  "en": "(Oh, that's Aria over there. Looks like she's reading some kind of book...)",
   "box": "message"
  },
  {
   "id": "ev0656-22",
   "jp": "やあアリア、読書？",
-  "en": "",
+  "en": "Hey, Aria. Doing some reading?",
   "box": "message"
  },
  {
   "id": "ev0656-24",
   "jp": "その通りなのだ。",
-  "en": "",
+  "en": "That is exactly right.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0656-26",
   "jp": "どんな本読んでるの？\\nよければ教えてよ。",
-  "en": "",
+  "en": "What kind of book is it? Tell me, if you don't mind.",
   "box": "message"
  },
  {
   "id": "ev0656-27",
   "jp": "運命の人に教えぬなどということはあり得ぬ。\\nこれなのだ。",
-  "en": "",
+  "en": "There is no way that I would not tell my destined one. It is this.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0656-28",
   "jp": "えーと‥‥『月刊　オカルトの夜』\\nへえ、不思議系の雑誌かあ。",
-  "en": "",
+  "en": "Let's see... 'Occult Nights Monthly'. Huh, so it's a magazine about strange phenomena.",
   "box": "message"
  },
  {
   "id": "ev0656-29",
   "jp": "そうなのだ。この雑誌は写真資料が多く、\\n記者の視点もユニークで、お勧め雑誌なのだ。",
-  "en": "",
+  "en": "It is. This magazine has many photographs, and its writers have a unique point of view. I recommend it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0656-31",
   "jp": "今月号の宇宙の膨張についての特集と、\\n知られざる未知の地下生物の記事が面白いぞ。",
-  "en": "",
+  "en": "In this month's issue, the special on the expansion of the universe and the article on unknown underground creatures are fun.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0656-32",
   "jp": "（昔はこういう雑誌を友達とワイワイやりながら\\n　回し読みしたっけなあ‥‥。）",
-  "en": "",
+  "en": "(I used to pass magazines like this around with my friends, all of us goofing off together...)",
   "box": "message"
  },
  {
   "id": "ev0656-33",
   "jp": "どうしたのだ？\\nもしや、その雑誌が気にいったのか？",
-  "en": "",
+  "en": "What is the matter? Could it be that you have taken a liking to that magazine?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0656-35",
   "jp": "え？　うん、まあ‥‥。",
-  "en": "",
+  "en": "Huh? Yeah, I guess...",
   "box": "message"
  },
  {
   "id": "ev0656-36",
   "jp": "おお、ならば貸すのだ！　{given}に\\nもっとオカルトに興味を持ってほしいしな。",
-  "en": "",
+  "en": "Ooh, then I shall lend it to you! I want you to take more of an interest in the occult, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0656-38",
   "jp": "あ、ありがとう‥‥アリア。",
-  "en": "",
+  "en": "Th-Thanks... Aria.",
   "box": "message"
  },
  {
   "id": "ev0656-39",
   "jp": "うむ！　返却はいつでもよいぞ！",
-  "en": "",
+  "en": "Mm! You may return it whenever you like!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0656-41",
   "jp": "（こんなわけで、\\n　アリアにお勧めオカルト雑誌を借りた。）",
-  "en": "",
+  "en": "(And that's how I came to borrow Aria's recommended occult magazine.)",
   "box": "message"
  },
  {
   "id": "ev0656-42",
   "jp": "（とても詳しくて面白い本だったけど、\\n　恐怖系の記事も粒ぞろいだった。）",
-  "en": "",
+  "en": "(It was really detailed and interesting, but every one of the scary articles was top-notch, too.)",
   "box": "message"
  },
  {
   "id": "ev0656-43",
   "jp": "（おかげでその日の夜中、冷蔵庫から鳴る駆動音に\\n　ビクッとして目を覚ましてしまった。）",
-  "en": "",
+  "en": "(Thanks to that, I jolted awake in the middle of the night at the hum of the refrigerator.)",
   "box": "message"
  }
 ]

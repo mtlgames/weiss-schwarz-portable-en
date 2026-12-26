@@ -2,67 +2,67 @@
  {
   "id": "ev0581-19",
   "jp": "あいた！",
-  "en": "",
+  "en": "Ouch!",
   "box": "message"
  },
  {
   "id": "ev0581-23",
   "jp": "いってーな。\\nどこ見て歩いてんだよ！？",
-  "en": "",
+  "en": "Owww. Watch where you're goin', will ya!?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0581-25",
   "jp": "すみません、襟沢先輩‥‥。",
-  "en": "",
+  "en": "I'm sorry, Erizawa-senpai...",
   "box": "message"
  },
  {
   "id": "ev0581-28",
   "jp": "あれ！？",
-  "en": "",
+  "en": "Huh!?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0581-29",
   "jp": "うし！\\n閃いたぞ、これだよ！",
-  "en": "",
+  "en": "All right! It just came to me. This is it!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0581-30",
   "jp": "えっと、先輩？",
-  "en": "",
+  "en": "Um, senpai?",
   "box": "message"
  },
  {
   "id": "ev0581-31",
   "jp": "ぶつかった拍子にパッと思いついたわ。\\nこれはいいフレーズだ。",
-  "en": "",
+  "en": "It just popped into my head when we bumped into each other. This is a good phrase.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0581-32",
   "jp": "サンキューな、{p1}！\\nお前もたまには役に立つじゃねえか！",
-  "en": "",
+  "en": "Thanks, {p1}! Even you come in handy once in a while!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0581-33",
   "jp": "急いで部屋に戻らねえと。\\nじゃあな！",
-  "en": "",
+  "en": "I gotta hurry back to my room. See ya!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0581-35",
   "jp": "（‥‥何だかよくわからないけれど、\\n　襟沢先輩に感謝をされた。）",
-  "en": "",
+  "en": "(...I don't really get what happened, but Erizawa-senpai thanked me.)",
   "box": "message"
  }
 ]

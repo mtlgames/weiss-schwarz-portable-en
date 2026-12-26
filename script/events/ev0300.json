@@ -2,232 +2,232 @@
  {
   "id": "ev0300-24",
   "jp": "こんにちは、襟沢先輩。",
-  "en": "",
+  "en": "Hello, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0300-25",
   "jp": "‥‥おお‥‥。",
-  "en": "",
+  "en": "...Mmph...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0300-27",
   "jp": "えーと‥‥どうかしたんですか？",
-  "en": "",
+  "en": "Um... Is something wrong?",
   "box": "message"
  },
  {
   "id": "ev0300-28",
   "jp": "‥‥あえあええんあよ。",
-  "en": "",
+  "en": "...Ah gah a cawh dwah.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0300-30",
   "jp": "あえあええんあっへ‥‥んがふふっ！",
-  "en": "",
+  "en": "Ah thaih, ah gah a cawh... Nghk-gulp!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0300-31",
   "jp": "だ、大丈夫ですか？",
-  "en": "",
+  "en": "A-Are you all right?",
   "box": "message"
  },
  {
   "id": "ev0300-32",
   "jp": "ぜえぜえ‥‥あーっ、たく‥‥\\nお前のせいで、のど飴飲み込んじまったろ！",
-  "en": "",
+  "en": "Hahh, hahh... Aaargh, damn it... You made me swallow my cough drop!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0300-33",
   "jp": "すいません、知らなかったもので‥‥。",
-  "en": "",
+  "en": "I'm sorry, I didn't know...",
   "box": "message"
  },
  {
   "id": "ev0300-34",
   "jp": "それより、のど飴って‥‥風邪でもひいたんですか？",
-  "en": "",
+  "en": "More importantly, a cough drop...? Did you catch a cold or something?",
   "box": "message"
  },
  {
   "id": "ev0300-35",
   "jp": "いや、そういうワケじゃねーんだ。\\n単にコンディションを整えてるだけだよ。",
-  "en": "",
+  "en": "Nah, it ain't like that. I'm just keepin' myself in condition.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0300-36",
   "jp": "つーか、この学園に入ってから、\\n１度もその手の病気に掛かったことねーんだよな。",
-  "en": "",
+  "en": "Actually, ever since I got into this academy, I haven't come down with anything like that even once.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0300-37",
   "jp": "へえー、襟沢先輩ってタフなんですね。",
-  "en": "",
+  "en": "Wow, you're tough, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0300-38",
   "jp": "まあ、そうなんだろうけどよ‥‥\\nこの学園で風邪ひいた奴の話、聞かねーんだよな‥‥。",
-  "en": "",
+  "en": "Well, I guess so, but... ya never hear about anybody catchin' a cold at this academy, y'know...?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0300-41",
   "jp": "みんながみんな、丈夫ってのも、\\nそれはそれで、なんか不気味だよな‥‥。",
-  "en": "",
+  "en": "When every last one of us is in perfect health, that's kinda creepy in its own way...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0300-42",
   "jp": "考えすぎですよ。\\nみんなが健康って、いいことじゃないですか。",
-  "en": "",
+  "en": "You're overthinking it. Isn't it a good thing that everybody's healthy?",
   "box": "message"
  },
  {
   "id": "ev0300-43",
   "jp": "‥‥まあな。",
-  "en": "",
+  "en": "...I guess.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0300-44",
   "jp": "おっと、もう休み時間もおしまいか。\\n‥‥ああ、そうだ、お前にもひとつやるよ。",
-  "en": "",
+  "en": "Whoops, is break over already? ...Oh yeah, here, I'll give ya one too.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0300-45",
   "jp": "あ、どうもです。\\nどんな味だろ？　‥‥ぱくっ。",
-  "en": "",
+  "en": "Oh, thanks. I wonder what it tastes like? ...Chomp.",
   "box": "message"
  },
  {
   "id": "ev0300-46",
   "jp": "にやり。",
-  "en": "",
+  "en": "Smirk.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0300-48",
   "jp": "へ？",
-  "en": "",
+  "en": "Huh?",
   "box": "message"
  },
  {
   "id": "ev0300-50",
   "jp": "おあああっ！？　‥‥んがふふっ！！\\n（リ、リベンジされた！？）",
-  "en": "",
+  "en": "Whoaaah!? ...Nghk-gulp!! (Sh-She got her revenge on me!?)",
   "box": "message"
  },
  {
   "id": "ev0300-52",
   "jp": "幸運がすごく上がった",
-  "en": "",
+  "en": "Luck rose a lot",
   "box": "message"
  },
  {
   "id": "ev0300-53",
   "jp": "（なんとかは風邪をひかない、\\n　なんて冗談を言ったら殺されるかな‥‥？）",
-  "en": "",
+  "en": "(They say idiots never catch colds... Would she kill me if I made that joke...?)",
   "box": "message"
  },
  {
   "id": "ev0300-54",
   "jp": "なんだ？　思うところがあるんなら、言ってみな。",
-  "en": "",
+  "en": "What? If ya got somethin' on your mind, let's hear it.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0300-56",
   "jp": "い、いえ、べつに‥‥。\\n（言えない‥‥。絶対に言えない‥‥。）",
-  "en": "",
+  "en": "N-No, it's nothing... (I can't say it... I absolutely can't say it...)",
   "box": "message"
  },
  {
   "id": "ev0300-57",
   "jp": "（‥‥という話をした５時間目休みだった。）",
-  "en": "",
+  "en": "(...And that's what we talked about on our break after fifth period.)",
   "box": "message"
  },
  {
   "id": "ev0300-60",
   "jp": "先輩ののど飴ですけど、美味しいですか？",
-  "en": "",
+  "en": "About that cough drop of yours, senpai, does it taste good?",
   "box": "message"
  },
  {
   "id": "ev0300-61",
   "jp": "ああ、あたしのオキニだ。\\n{p1}もなめてみるか？",
-  "en": "",
+  "en": "Yeah, they're my faves. Wanna try one, {p1}?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0300-63",
   "jp": "はい。\\n（どんな味なんだろ？）",
-  "en": "",
+  "en": "Sure. (I wonder what it tastes like?)",
   "box": "message"
  },
  {
   "id": "ev0300-64",
   "jp": "ほれ、口開けてみ。アーンて。",
-  "en": "",
+  "en": "Here, open your mouth. Say 'Aaah'.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0300-65",
   "jp": "え？　それは‥‥。\\n（なんか、恥ずかしいんだけど‥‥。）",
-  "en": "",
+  "en": "Huh? But that's... (This is kind of embarrassing...)",
   "box": "message"
  },
  {
   "id": "ev0300-66",
   "jp": "な、なに、赤い顔してんだよ！？　キモいな！",
-  "en": "",
+  "en": "Wh-What're ya turnin' red for!? That's gross!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0300-67",
   "jp": "いやっ、あのっ‥‥すいません！！\\n（‥‥なんで謝ってんだろ、自分？）",
-  "en": "",
+  "en": "No, I, um... I'm sorry!! (...Why am I apologizing?)",
   "box": "message"
  },
  {
   "id": "ev0300-156",
   "jp": "タフなんですね",
-  "en": "",
+  "en": "You're tough",
   "box": "choice"
  },
  {
   "id": "ev0300-157",
   "jp": "（なんとかは風邪を‥‥）",
-  "en": "",
+  "en": "(They say idiots never catch...)",
   "box": "choice"
  },
  {
   "id": "ev0300-158",
   "jp": "のど飴、美味しいですか？",
-  "en": "",
+  "en": "Do your cough drops taste good?",
   "box": "choice"
  }
 ]

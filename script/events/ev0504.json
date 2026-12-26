@@ -2,128 +2,128 @@
  {
   "id": "ev0504-19",
   "jp": "呉尾先輩、こんにちは。",
-  "en": "",
+  "en": "Hello, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0504-23",
   "jp": "あっ、{family}君。\\nごきげんよう。",
-  "en": "",
+  "en": "Ah, {family}-kun. Good day to you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0504-25",
   "jp": "先輩はＴＶとか観ますか？",
-  "en": "",
+  "en": "Do you ever watch TV, senpai?",
   "box": "message"
  },
  {
   "id": "ev0504-26",
   "jp": "ＴＶですか？\\nそうですね‥‥。",
-  "en": "",
+  "en": "TV? Let me see...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0504-28",
   "jp": "動物の生態を追ったドキュメンタリー番組を\\nよく観ますね。",
-  "en": "",
+  "en": "I often watch documentaries that follow the way animals live.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0504-29",
   "jp": "とても壮大ですし、生命の神秘に触れることが\\nできるので大好きですわ。",
-  "en": "",
+  "en": "They are so grand, and they let one touch the mysteries of life. I simply love them.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0504-30",
   "jp": "迫力がありますよね。\\nああいうドキュメントは僕も好きです。",
-  "en": "",
+  "en": "They're really powerful, aren't they? I like that kind of documentary, too.",
   "box": "message"
  },
  {
   "id": "ev0504-31",
   "jp": "製作者の方々の労力に敬意を表したいです。",
-  "en": "",
+  "en": "I have such respect for all the hard work of the people who make them.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0504-32",
   "jp": "どうやって撮っているのか、気になりますよね。\\n危険とかもあるだろうし。",
-  "en": "",
+  "en": "It makes you wonder how they film it all. It's got to be dangerous, too.",
   "box": "message"
  },
  {
   "id": "ev0504-33",
   "jp": "そういえば今夜、海外のＴＶ局が制作した番組が\\n放映されるようですよ。",
-  "en": "",
+  "en": "Come to think of it, I believe a program made by a foreign TV station is airing tonight.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0504-34",
   "jp": "本当ですか！　じゃあ、帰ったら観てみますよ。",
-  "en": "",
+  "en": "Really!? I'll watch it when I get back, then.",
   "box": "message"
  },
  {
   "id": "ev0504-35",
   "jp": "では、私はこれで失礼しますね。",
-  "en": "",
+  "en": "Well then, I shall be going now.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0504-37",
   "jp": "はい。先輩、ありがとうございました。",
-  "en": "",
+  "en": "Okay. Thank you, senpai.",
   "box": "message"
  },
  {
   "id": "ev0504-38",
   "jp": "（おっ、もうこんな時間か‥‥。）",
-  "en": "",
+  "en": "(Oh, is it that late already...?)",
   "box": "message"
  },
  {
   "id": "ev0504-39",
   "jp": "（呉尾先輩の言っていた番組、もうすぐ始まるな。）",
-  "en": "",
+  "en": "(The program Kureo-senpai told me about is about to start.)",
   "box": "message"
  },
  {
   "id": "ev0504-40",
   "jp": "（よいっしょ、っと。\\n　‥‥あれ？　ＴＶが点かないぞ？）",
-  "en": "",
+  "en": "(Heave-ho. ...Huh? The TV won't turn on...)",
   "box": "message"
  },
  {
   "id": "ev0504-41",
   "jp": "（故障かな！？\\n　まじかよ、ＴＶが故障は痛いぞ‥‥！）",
-  "en": "",
+  "en": "(Is it broken!? Seriously? A broken TV really hurts...!)",
   "box": "message"
  },
  {
   "id": "ev0504-42",
   "jp": "（ＴＶ鑑賞が僕の憩いの時間なのに！）",
-  "en": "",
+  "en": "(Watching TV is my time to unwind!)",
   "box": "message"
  },
  {
   "id": "ev0504-43",
   "jp": "（‥‥翌朝、もう一度ＴＶの電源を入れたら、\\n　ちゃんと作動した。）",
-  "en": "",
+  "en": "(...The next morning, I tried turning the TV on again, and it worked just fine.)",
   "box": "message"
  },
  {
   "id": "ev0504-44",
   "jp": "（とりあえずよかったけど‥‥、\\n　何だったんだろうな？）",
-  "en": "",
+  "en": "(I'm glad it's not broken, but... what was that all about?)",
   "box": "message"
  }
 ]

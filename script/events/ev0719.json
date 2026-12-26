@@ -2,150 +2,150 @@
  {
   "id": "ev0719-20",
   "jp": "（昼休みの残り時間‥‥\\n　どうしようかな。）",
-  "en": "",
+  "en": "(The rest of lunch break... What should I do?)",
   "box": "message"
  },
  {
   "id": "ev0719-24",
   "jp": "{given}よ、こんにちはなのだ。",
-  "en": "",
+  "en": "Hello to you, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0719-26",
   "jp": "そこでなにをしておったのだ？",
-  "en": "",
+  "en": "What were you doing there?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0719-28",
   "jp": "どこに行って過ごそうか迷ってたんだよ。",
-  "en": "",
+  "en": "I was trying to decide where to go to kill some time.",
   "box": "message"
  },
  {
   "id": "ev0719-29",
   "jp": "なるほどのう‥‥では、わたしが\\nどこに行けばよいか占ってやろうではないか。",
-  "en": "",
+  "en": "I see... Then I shall divine for you where you ought to go.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0719-31",
   "jp": "いやいや、いいって。\\n（とてつもない場所、指定されても困るし。）",
-  "en": "",
+  "en": "No, no, that's okay. (I'd be in trouble if she picked some outrageous place.)",
   "box": "message"
  },
  {
   "id": "ev0719-32",
   "jp": "遠慮せずに、わたしに占わせるのだ。\\nでは‥‥。",
-  "en": "",
+  "en": "Do not hold back. Let me tell your fortune. Now then...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0719-33",
   "jp": "（ああ、占いはじめちゃったよ。\\n　なんとか気をそらさないと‥‥なら！）",
-  "en": "",
+  "en": "(Ah, she's already started. I've got to distract her somehow... I know!)",
   "box": "message"
  },
  {
   "id": "ev0719-34",
   "jp": "占いじゃなくてさ、アリア自身がオススメする\\n場所ってある？　聞かせてほしいな。",
-  "en": "",
+  "en": "Never mind the fortune-telling. Is there a place you'd recommend yourself, Aria? I'd love to hear it.",
   "box": "message"
  },
  {
   "id": "ev0719-35",
   "jp": "なんと、そうなのか！\\nでは占いは中止だ。",
-  "en": "",
+  "en": "What, is that so!? Then the fortune-telling is canceled.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0719-37",
   "jp": "（ほっ、思い留まってくれたみたいだ。\\n　後は‥‥運を天に任せるか‥‥。）",
-  "en": "",
+  "en": "(Phew, looks like she gave up on it. The rest... I'll just have to leave to fate...)",
   "box": "message"
  },
  {
   "id": "ev0719-38",
   "jp": "そうだな‥‥聖櫃の間、かのう。",
-  "en": "",
+  "en": "Let me see... The Ark Chamber, perhaps.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0719-39",
   "jp": "聖櫃の間なの？",
-  "en": "",
+  "en": "The Ark Chamber?",
   "box": "message"
  },
  {
   "id": "ev0719-40",
   "jp": "うむ。\\nあの場所は、パワースポットとして注目しておる。",
-  "en": "",
+  "en": "Mm. I have had my eye on that place as a power spot.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0719-41",
   "jp": "霊的なパワーが集まりやすい\\n厳かな雰囲気がたまらぬのだ。",
-  "en": "",
+  "en": "It has a solemn air where spiritual power readily gathers. I simply cannot resist it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0719-42",
   "jp": "（なるほど‥‥森に囲まれてるし、\\n　落ち着くにはいい場所だよな。）",
-  "en": "",
+  "en": "(I see... It's surrounded by woods, so it's a good place to relax.)",
   "box": "message"
  },
  {
   "id": "ev0719-43",
   "jp": "あの場所で、各種儀式の類を行えれば\\nさぞや良い結果が出せるであろう‥‥。",
-  "en": "",
+  "en": "If I could perform my various rituals in that place, they would surely yield fine results...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0719-44",
   "jp": "したことないの？\\n（アリアにしては珍しいな。）",
-  "en": "",
+  "en": "You've never done one there? (That's unusual for Aria.)",
   "box": "message"
  },
  {
   "id": "ev0719-45",
   "jp": "以前しようとしたのだ‥‥。でも、教師連中に\\n見つかって、しこたま釘を刺されたのだ‥‥。",
-  "en": "",
+  "en": "I tried to once... But the teachers caught me and gave me a most severe warning...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0719-46",
   "jp": "なるほど‥‥。\\n（まあ、僕が先生だったとしても止めるだろうな。）",
-  "en": "",
+  "en": "I see... (Well, if I were a teacher, I'd stop her, too.)",
   "box": "message"
  },
  {
   "id": "ev0719-47",
   "jp": "だが！　いつの日か必ず、\\nかの地で大儀式を達成してみせようぞ！",
-  "en": "",
+  "en": "But! One day, without fail, I shall accomplish a great ritual in that very place!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0719-49",
   "jp": "こらこらこらこら！",
-  "en": "",
+  "en": "Hey, hey, hey, hey!",
   "box": "message"
  },
  {
   "id": "ev0719-50",
   "jp": "（その日の休み時間は、アリアの野望を\\n　諦めさせる説得に費やされて終わった。）",
-  "en": "",
+  "en": "(I spent the rest of that break trying to talk Aria into giving up on her ambition.)",
   "box": "message"
  }
 ]

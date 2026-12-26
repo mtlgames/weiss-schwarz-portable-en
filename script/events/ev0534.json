@@ -182,7 +182,7 @@
  {
   "id": "ev0534-54",
   "jp": "早速ストレートな質問ねえ。\\nここは「聖櫃の間」よ。",
-  "en": "Straight to the point, aren't youuu? This is the 'Ark Chamber.'",
+  "en": "Straight to the point, aren't youuu? This is the \"Ark Chamber.\"",
   "box": "message",
   "speaker": "西田"
  },
@@ -215,14 +215,14 @@
  {
   "id": "ev0534-60",
   "jp": "現在の「聖櫃」には、ヴァイスシュヴァルツの\\nカードが納められているわ。",
-  "en": "Right now, the 'Ark' holds Weiss Schwarz cards.",
+  "en": "Right now, the \"Ark\" holds Weiss Schwarz cards.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-61",
   "jp": "「現在の」と断ったのには理由があって、\\n聖櫃の中身はその時代時代によって違うの。",
-  "en": "There's a reason I said 'right now.' What's inside the Ark changes with each era.",
+  "en": "There's a reason I said \"right now.\" What's inside the Ark changes with each era.",
   "box": "message",
   "speaker": "西田"
  },
@@ -275,7 +275,7 @@
  {
   "id": "ev0534-70",
   "jp": "で、さっき言った通り聖櫃は「封印」されているわ。\\nそれを開くにはナイト候補生の成長が必要なの。",
-  "en": "So, like I said, the Ark is 'sealed.' Opening it takes growth on the part of a Knight candidate.",
+  "en": "So, like I said, the Ark is \"sealed.\" Opening it takes growth on the part of a Knight candidate.",
   "box": "message",
   "speaker": "西田"
  },
@@ -289,226 +289,226 @@
  {
   "id": "ev0534-72",
   "jp": "よりレアなカードの聖櫃には、さらに困難な条件が\\n課せられているという言い伝えもあるの。",
-  "en": "",
+  "en": "There's also a legend that the Arks holding rarer cards come with even tougher conditions.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-73",
   "jp": "はい、分かりました。\\n頑張って成長してみせます！",
-  "en": "",
+  "en": "Right, understood. I'll work hard and show you how much I can grow!",
   "box": "message"
  },
  {
   "id": "ev0534-74",
   "jp": "ただしー、聖櫃が開いたからって、タダで\\n貴重なカードが手に入るほど世の中甘くないわ。",
-  "en": "",
+  "en": "Buuut, just because an Ark opens doesn't mean you get precious cards for free. Life isn't that sweet, hon.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-75",
   "jp": "カードを拝領（入手）するためには、\\nそれに相応しい対価が必要になるの。",
-  "en": "",
+  "en": "To receive a card (that is, to get it), you have to offer something of fitting value in return.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-76",
   "jp": "えー！　やっぱりお金ですか。\\nしょせん庶民にはナイトなんて夢のまた夢‥‥。",
-  "en": "",
+  "en": "Whaaat!? So it's about money after all? I guess being a Knight is just a pipe dream for a commoner like me...",
   "box": "message"
  },
  {
   "id": "ev0534-77",
   "jp": "はい、そこ！\\n勝手に勘違いして落ち込まないように。",
-  "en": "",
+  "en": "Hey, you there! No jumping to conclusions and moping about it.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-78",
   "jp": "君がナイトとして相応しいかを表す尺度は、\\nお金じゃないわ。　その名もＣＶＰ！",
-  "en": "",
+  "en": "The measure of how worthy you are as a Knight isn't money. It's called CVP!",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-79",
   "jp": "ＣＶＰ？　そういえばカードファイトで勝つと\\n手に入るポイントだったような‥‥。",
-  "en": "",
+  "en": "CVP? Come to think of it, I think those were the points you get for winning Card Fights...",
   "box": "message"
  },
  {
   "id": "ev0534-80",
   "jp": "そう！　それがＣＶＰ。　正式には\\n「キャヴァルリーポイント」と呼ばれるものよ。",
-  "en": "",
+  "en": "Yes! That's CVP. The official name is \"Cavalry Points.\"",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-81",
   "jp": "いわゆる「騎士の誉れ」を数値化した白黒学園独自の\\nポイントで、これがカードの対価となるわ。",
-  "en": "",
+  "en": "They're Shirokuro Academy's very own points, a \"knight's honor\" turned into numbers, and they're what you pay for cards.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-82",
   "jp": "分かりました！\\nとにかくカードファイトで勝てばいいんですね。",
-  "en": "",
+  "en": "Got it! So I just have to win Card Fights, right?",
   "box": "message"
  },
  {
   "id": "ev0534-83",
   "jp": "ちっちっち。　だーかーらー、焦らないの。\\nただ勝てばいいってもんじゃないんだから。",
-  "en": "",
+  "en": "Tsk, tsk, tsk. Like I saaaid, don't be so hasty. It's not as if any old win will do.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-84",
   "jp": "ナイトに相応しく、ってのがポイントなの。",
-  "en": "",
+  "en": "The point is to do it in a way that's worthy of a Knight.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-85",
   "jp": "ナイトに相応しく？",
-  "en": "",
+  "en": "Worthy of a Knight?",
   "box": "message"
  },
  {
   "id": "ev0534-86",
   "jp": "そう。　ナイトと言えば、クイーンの剣となりて\\n彼女を守り、その願いを叶えることこそが栄誉。",
-  "en": "",
+  "en": "That's right. A Knight becomes his Queen's sword and protects her, and his glory lies in granting her wishes.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-87",
   "jp": "具体的には、カードファイトで\\nクイーン候補生をパートナーに設定すると、",
-  "en": "",
+  "en": "To be specific, when you set a Queen candidate as your partner in a Card Fight,",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-88",
   "jp": "パートナーから「お願い」や「トクベツなお願い」が\\n出されることがあるわ。",
-  "en": "",
+  "en": "your partner will sometimes make a \"Request\" or a \"Special Request\" of you.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-89",
   "jp": "その「お願い」を達成できたかどうかが、\\nＣＶＰを得られるかの重要ポイントになるわね。",
-  "en": "",
+  "en": "Whether or not you manage to fulfill that \"Request\" is the key to earning CVP.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-90",
   "jp": "なるほどー。",
-  "en": "",
+  "en": "I seee.",
   "box": "message"
  },
  {
   "id": "ev0534-91",
   "jp": "どうしても欲しいカードがあるのに、ＣＶＰが\\n足りないときにはカードを「寄進」する手もあるわ。",
-  "en": "",
+  "en": "And when there's a card you just have to have but you're short on CVP, you can also \"donate\" cards.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-92",
   "jp": "カードを「寄進」する？",
-  "en": "",
+  "en": "\"Donate\" cards?",
   "box": "message"
  },
  {
   "id": "ev0534-93",
   "jp": "君がこれまで苦労して集めたカードを、\\n惜しみなく学園に寄進するという高潔な行い。",
-  "en": "",
+  "en": "It's the noble act of giving the academy the cards you worked so hard to collect, without holding back.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-94",
   "jp": "それに対する勲功として\\n「騎士の誉れ＝ＣＶＰ」が与えられるの。",
-  "en": "",
+  "en": "In recognition of that service, you're awarded a \"knight's honor,\" in other words, CVP.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-95",
   "jp": "一度に一枚しか寄進できなかったり、\\n拝領時のＣＶＰの額より少なかったりするから、",
-  "en": "",
+  "en": "You can only donate one card at a time, and you get less CVP than it costs to receive one,",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-96",
   "jp": "むやみに利用するのはおススメしないわ。\\nご利用は計画的に、ってことね。",
-  "en": "",
+  "en": "so I don't recommend doing it recklessly. Please donate responsibly, as they saaay.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-97",
   "jp": "はい、気を付けます。\\n（ま、まだ寄進できるほどカードも持ってないけど）",
-  "en": "",
+  "en": "Okay, I'll be careful. (N-Not that I have enough cards to donate any yet)",
   "box": "message"
  },
  {
   "id": "ev0534-98",
   "jp": "じゃ、今日の特別講習はこれでおしまい！",
-  "en": "",
+  "en": "Well, that's it for today's special lesson!",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-100",
   "jp": "あー、疲れた疲れた。　特別ボーナスにつられて\\n慣れないことするもんじゃないわね。",
-  "en": "",
+  "en": "Aaah, I'm beat, I'm beat. That's what I get for doing something I'm not used to just for a special bonus.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-101",
   "jp": "じゃあねェ♪",
-  "en": "",
+  "en": "See you laterrr♪",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0534-102",
   "jp": "‥‥は、はあ。",
-  "en": "",
+  "en": "...R-Right.",
   "box": "message"
  },
  {
   "id": "ev0534-103",
   "jp": "（先生。　人にものを教えるのは、\\n　教師の本職なのではないでしょうか？）",
-  "en": "",
+  "en": "(Sensei. Isn't teaching people things supposed to be a teacher's actual job?)",
   "box": "message"
  },
  {
   "id": "ev0534-104",
   "jp": "（聖櫃の間のことならもうバッチリ知ってるよ。 \\n　大丈夫、問題なし！）",
-  "en": "",
+  "en": "(I already know all there is to know about the Ark Chamber. It's fine, no problem!)",
   "box": "message"
  },
  {
   "id": "ev0534-187",
   "jp": "聖櫃の間に行ってみる",
-  "en": "",
+  "en": "Go to the Ark Chamber",
   "box": "choice"
  },
  {
   "id": "ev0534-188",
   "jp": "聖櫃の間に行かない　 (聖櫃の間の説明を省略)",
-  "en": "",
+  "en": "Don't go to the Ark Chamber (skip the explanation)",
   "box": "choice"
  }
 ]

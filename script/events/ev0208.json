@@ -2,99 +2,99 @@
  {
   "id": "ev0208-24",
   "jp": "あ、{given}君、ちょっといい？",
-  "en": "",
+  "en": "Ah, {given}-kun, do you have a second?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0208-27",
   "jp": "ああ、史緒ちゃんか。なにか僕に用？",
-  "en": "",
+  "en": "Oh, it's you, Shio-chan. Do you need something from me?",
   "box": "message"
  },
  {
   "id": "ev0208-28",
   "jp": "あのね、今日はバレンタインデーなんだよ？\\nだから、{given}君に、これあげようと思って。",
-  "en": "",
+  "en": "Um, you know today's Valentine's Day, right? So I wanna give you this, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0208-30",
   "jp": "受け取ってくれる？　私からのチョコレート。",
-  "en": "",
+  "en": "Will you take it? It's chocolate, from me.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0208-32",
   "jp": "もちろんだよ。断るわけないだろ？",
-  "en": "",
+  "en": "Of course I will. Why would I say no?",
   "box": "message"
  },
  {
   "id": "ev0208-33",
   "jp": "あはっ、よかった‥‥。\\n今回のは特別な想いを込めたから‥‥。",
-  "en": "",
+  "en": "Aha, I'm so glad... I put some special feelings into this one, so...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0208-36",
   "jp": "ううん、こっちのこと！　‥‥は、はいっ！",
-  "en": "",
+  "en": "N-No, never mind! ...H-Here you go!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0208-38",
   "jp": "どうもありがとう、史緒ちゃん。嬉しいよ。",
-  "en": "",
+  "en": "Thank you very much, Shio-chan. I'm happy.",
   "box": "message"
  },
  {
   "id": "ev0208-39",
   "jp": "そ、それじゃ、しっかり食べるんだよ！",
-  "en": "",
+  "en": "O-Okay, make sure you eat it all up!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0208-41",
   "jp": "うん、わかった。\\n（史緒ちゃんからのチョコだもんな。）",
-  "en": "",
+  "en": "Okay, I will. (It's chocolate from Shio-chan, after all.)",
   "box": "message"
  },
  {
   "id": "ev0208-42",
   "jp": "食べ終わったら、歯ぁ磨くんだよ！",
-  "en": "",
+  "en": "And when you're done eating, brush your teeth!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0208-44",
   "jp": "う、うん。\\n（そうだよな。食後の歯磨きはしないとな‥‥。）",
-  "en": "",
+  "en": "O-Okay. (True, I do need to brush my teeth after eating...)",
   "box": "message"
  },
  {
   "id": "ev0208-45",
   "jp": "お風呂もちゃんと入るんだよ！",
-  "en": "",
+  "en": "And take a proper bath, too!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0208-47",
   "jp": "わ、わかった‥‥。\\n（チョコとは関係ないような‥‥。）",
-  "en": "",
+  "en": "G-Got it... (I don't think that has anything to do with chocolate...)",
   "box": "message"
  },
  {
   "id": "ev0208-48",
   "jp": "また来週～！",
-  "en": "",
+  "en": "See ya next weeeek!",
   "box": "message",
   "speaker": "史緒"
  }

@@ -2,84 +2,84 @@
  {
   "id": "ev0481-19",
   "jp": "あっ、柴さん。",
-  "en": "",
+  "en": "Oh, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0481-25",
   "jp": "次の家庭科、調理実習だね。\\n柴さんは料理ってできるの？",
-  "en": "",
+  "en": "We've got cooking practice in home ec next. Can you cook, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0481-26",
   "jp": "まあな。\\n小さい頃から母の手伝いをしていたんだ。",
-  "en": "",
+  "en": "I can. I have helped my mother since I was small.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0481-27",
   "jp": "へえ。そうなんだ。すごいね！",
-  "en": "",
+  "en": "Wow, really? That's great!",
   "box": "message"
  },
  {
   "id": "ev0481-28",
   "jp": "といっても、\\nあまり豪華なものは作ったことはないのだが‥‥。",
-  "en": "",
+  "en": "That said, I have never made anything especially lavish...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0481-29",
   "jp": "家庭的な料理が得意そうだよね。\\nお芋の煮っ転がしとか。",
-  "en": "",
+  "en": "You seem like you'd be good at home cooking. Like simmered potatoes.",
   "box": "message"
  },
  {
   "id": "ev0481-30",
   "jp": "家族以外に作る機会はないから、\\n美味しいかどうかはわからないな。",
-  "en": "",
+  "en": "I have no occasion to cook for anyone but my family, so I cannot say whether it is any good.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0481-31",
   "jp": "次の家庭科の調理実習の試食会でさ、\\n柴さんの作った料理、食べさせてよ。",
-  "en": "",
+  "en": "Let me try your cooking at the tasting in home ec next period, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0481-32",
   "jp": "あ、ああ‥‥わかった。",
-  "en": "",
+  "en": "Y-Yes... Very well.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0481-33",
   "jp": "やったね！　楽しみにしているよ。\\n代わりに僕の作ったのも味見してみてよ。",
-  "en": "",
+  "en": "All right! I'm looking forward to it. And you can have a taste of mine in return.",
   "box": "message"
  },
  {
   "id": "ev0481-34",
   "jp": "‥‥と思ったけど、\\n男子の手で触った料理は食べられないか。",
-  "en": "",
+  "en": "...Or so I thought, but I guess you can't eat food a boy's touched with his hands.",
   "box": "message"
  },
  {
   "id": "ev0481-35",
   "jp": "あ、ああ、すまないな‥‥。",
-  "en": "",
+  "en": "Y-Yes, I am sorry...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0481-36",
   "jp": "いいよ、いいよ！\\n次の時間、楽しみにしているからね！",
-  "en": "",
+  "en": "It's fine, it's fine! I'll be looking forward to next period!",
   "box": "message"
  }
 ]

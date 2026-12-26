@@ -2,193 +2,193 @@
  {
   "id": "ev0761-19",
   "jp": "ぬおおおおおおっ！\\n怒髪天ぜよー！！",
-  "en": "",
+  "en": "Nuooooooh! I'm so mad my hair's standin' on end, by thunderrr!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-23",
   "jp": "（{eg}が怒っている。\\n　‥‥すさまじい勢いで。）",
-  "en": "",
+  "en": "({eg} is angry. ...Incredibly angry.)",
   "box": "message"
  },
  {
   "id": "ev0761-25",
   "jp": "あの、{eg}？\\nなにをそんなに怒ってるの？",
-  "en": "",
+  "en": "Um, {eg}? What are you so angry about?",
   "box": "message"
  },
  {
   "id": "ev0761-26",
   "jp": "あっ、{given}さん！",
-  "en": "",
+  "en": "Oh, {given}-san!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-28",
   "jp": "世の中の不条理に怒りを覚えていたところなんす！\\nもう、ありえないレベルの理不尽っすよ！",
-  "en": "",
+  "en": "I was just feelin' rage at how absurd this world is! I mean, this is a downright impossible level of unfair!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-29",
   "jp": "それじゃ分からないって。\\n原因を説明してくれないと。",
-  "en": "",
+  "en": "That doesn't tell me anything. You have to explain what caused it.",
   "box": "message"
  },
  {
   "id": "ev0761-30",
   "jp": "うん、そうだね。でも‥‥聞いたらきっと\\n{given}さんも怒りまくること請け合いだよ！",
-  "en": "",
+  "en": "Yeah, you're right. But... once ya hear it, I guarantee you'll be hoppin' mad too, {given}-san!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-31",
   "jp": "事件は昨日の夜に起こったのです‥‥。\\nそう、あれは草木も眠る真夜中‥‥。",
-  "en": "",
+  "en": "The incident occurred last night... Yes, it was the dead of night, when even the trees and grass lie sleeping...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-32",
   "jp": "私は、深夜アニメを観るために、\\nＴＶの前で待機してました‥‥。",
-  "en": "",
+  "en": "I was standing by in front of my TV to watch a late-night anime...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-33",
   "jp": "その日の放送は、主人公の気弱な親友が\\n勇気を奮い起こし変身するという重要エピソード。",
-  "en": "",
+  "en": "That night's broadcast was a key episode, in which the hero's timid best friend musters his courage and transforms.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-34",
   "jp": "それはもう、私以外にも日本中のその作品の\\nファンたちが、心待ちにしていた回‥‥。",
-  "en": "",
+  "en": "Oh, not only I, but fans of the show all across Japan had been waiting for that episode with all their hearts...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-35",
   "jp": "そうして、遂に放送開始の時間は訪れて、\\n私たちはＴＶの前で手に汗握りました‥‥。",
-  "en": "",
+  "en": "And then, at long last, the hour of the broadcast came, and we sat before our TVs with sweaty palms...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-36",
   "jp": "（内容は普通の話なのに、{eg}の\\n　話し方が真剣なんで緊張するな‥‥。）",
-  "en": "",
+  "en": "(It's a perfectly ordinary story, but {eg}'s telling it so seriously that I'm getting nervous...)",
   "box": "message"
  },
  {
   "id": "ev0761-37",
   "jp": "時は進み、ついに！　その親友が変身するシーンに\\nなった時！　事件は起こったのです！",
-  "en": "",
+  "en": "Time moved on, and finally! We came to the scene where the best friend transforms! And that's when it happened!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-38",
   "jp": "ゴ、ゴクリ‥‥！\\n（な、なにが起きたんだ！？）",
-  "en": "",
+  "en": "G-Gulp...! (Wh-What happened!?)",
   "box": "message"
  },
  {
   "id": "ev0761-39",
   "jp": "明るい警告音が突然鳴りだしたと思ったら、\\n画面上部にニューステロップがあああああっ！！",
-  "en": "",
+  "en": "A cheery alert suddenly started ringin', and then a news ticker popped up at the top of the screeeeeen!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-42",
   "jp": "それは皮肉なことに、親友の超絶クオリティの\\n変身シーンから戦闘シーン全般に渡って表示され‥‥",
-  "en": "",
+  "en": "And the cruel irony is, it stayed up from the friend's insanely high-quality transformation right through the whole fight...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-43",
   "jp": "親友が敵を倒すと同時に終了したんだよ！！\\nもう最悪だってーの！！",
-  "en": "",
+  "en": "And it ended the very second he beat the enemy!! It was the absolute worst!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-44",
   "jp": "えーと‥‥{eg}？\\n気持ちは分かるけど、それは仕方ないような‥‥。",
-  "en": "",
+  "en": "Umm... {eg}? I know how you feel, but I don't think that can be helped...",
   "box": "message"
  },
  {
   "id": "ev0761-45",
   "jp": "否っ！　否、否、否ーっ！",
-  "en": "",
+  "en": "Nay! Nay, nay, naaay!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-46",
   "jp": "確かに！　気象や事故の類の情報なら\\n仕方ないのは承知なんだけどさあ！",
-  "en": "",
+  "en": "Sure! If it was the weather or some accident, I know it can't be helped!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-47",
   "jp": "そのニュース！　芸能人同士の\\n結婚を知らせる内容だったんだよ！？",
-  "en": "",
+  "en": "But that news! It was announcin' that two celebrities were gettin' married!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-48",
   "jp": "んなもん、速報で流すなってーの！！\\n朝の番組で事足りるっつーの！",
-  "en": "",
+  "en": "Don't run that kinda thing as breakin' news!! The mornin' shows would've been plenty!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-49",
   "jp": "（あ、そういえば、人気アイドル同士の\\n　電撃結婚報告ってニュース、今朝見たな。）",
-  "en": "",
+  "en": "(Oh, come to think of it, I did see something on the news this morning about two popular idols suddenly getting married.)",
   "box": "message"
  },
  {
   "id": "ev0761-50",
   "jp": "（あれか‥‥。）",
-  "en": "",
+  "en": "(So that was it...)",
   "box": "message"
  },
  {
   "id": "ev0761-51",
   "jp": "キー局１局放送だから、\\n録り直しもきかないんだよー！",
-  "en": "",
+  "en": "It only airs on the one key station, so I can't even re-record iiit!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0761-52",
   "jp": "（{eg}‥‥及び、全国のそのアニメのファンの\\n　人たち‥‥心中お察しするよ‥‥。）",
-  "en": "",
+  "en": "({eg}... and all you fans of that anime across the country... You have my deepest sympathies...)",
   "box": "message"
  },
  {
   "id": "ev0761-53",
   "jp": "（結局、{eg}の怒りを鎮めるために、\\n　僕は彼女にスイーツをオゴることになった‥‥。）",
-  "en": "",
+  "en": "(In the end, I had to treat {eg} to something sweet to calm her rage...)",
   "box": "message"
  },
  {
   "id": "ev0761-55",
   "jp": "￥５００を出費した",
-  "en": "",
+  "en": "You spent 500 yen",
   "box": "message"
  }
 ]

@@ -2,237 +2,237 @@
  {
   "id": "ev0097-22",
   "jp": "それで、今日の昼メシはどうする？",
-  "en": "",
+  "en": "So, what are you doing for lunch today?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0097-26",
   "jp": "そうだなあ、今日は日替わりランチにするかな。",
-  "en": "",
+  "en": "Let me see, I guess I'll have the Daily Lunch today.",
   "box": "message"
  },
  {
   "id": "ev0097-28",
   "jp": "んじゃ、一緒に行こうぜ。",
-  "en": "",
+  "en": "Then let's go together.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0097-32",
   "jp": "ねェ、ちょっといいかしら、{family}君。",
-  "en": "",
+  "en": "Say, do you have a minuuute, {family}-kun?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0097-35",
   "jp": "放課後、研究棟に来てほしいんだけど、\\nなにか予定とか入ってるかしら？",
-  "en": "",
+  "en": "I'd like you to come to the Research Building after school, hon. Do you have any plans?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0097-37",
   "jp": "いえ、べつに‥‥。",
-  "en": "",
+  "en": "No, not really...",
   "box": "message"
  },
  {
   "id": "ev0097-38",
   "jp": "強いて言えば、委員長に掃除のやり直しを\\n下知られるくらいってか？",
-  "en": "",
+  "en": "If anything, there's just the class rep ordering him to redo his cleaning duty, right?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0097-40",
   "jp": "うるさいなあ、もう‥‥。",
-  "en": "",
+  "en": "Oh, shut up...",
   "box": "message"
  },
  {
   "id": "ev0097-41",
   "jp": "じゃあ、よろしくねェ。",
-  "en": "",
+  "en": "See you there, theeen.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0097-43",
   "jp": "‥‥おい、なにやらかしたんだ、今度は？",
-  "en": "",
+  "en": "...Hey, what did you do this time?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0097-45",
   "jp": "いや、マジで身に覚えがないんだけど‥‥。\\n‥‥つか、『今度は』ってなんだよ？",
-  "en": "",
+  "en": "No, seriously, I have no idea... ...And what do you mean, 'this time'?",
   "box": "message"
  },
  {
   "id": "ev0097-46",
   "jp": "ははは、言葉の綾ってヤツだから気にすんなって。\\nそれよか、早く食堂行こうぜ？",
-  "en": "",
+  "en": "Hahaha, it's just a figure of speech, don't worry about it. Anyway, let's hurry to the cafeteria.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0097-48",
   "jp": "そうだな。",
-  "en": "",
+  "en": "Good idea.",
   "box": "message"
  },
  {
   "id": "ev0097-49",
   "jp": "（くっそ、{kishi}の奴、言霊呼びやがって！）",
-  "en": "",
+  "en": "(Damn you, {kishi}! You went and jinxed me with that kotodama!)",
   "box": "message"
  },
  {
   "id": "ev0097-50",
   "jp": "はあ‥‥はあ‥‥すいません、遅れまして！\\n‥‥って、史緒‥‥河遠さん？",
-  "en": "",
+  "en": "Haah... haah... Sorry I'm late! ...Wait, Shio... Kawato-san?",
   "box": "message"
  },
  {
   "id": "ev0097-51",
   "jp": "今日、ふたりを呼んだのは、\\nここで対戦してもらうためよ。",
-  "en": "",
+  "en": "I called you two here today so you could play a match.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0097-53",
   "jp": "ここでヴァイスシュヴァルツを？\\n（それに、仰々しい妙な機械もあるし‥‥。）",
-  "en": "",
+  "en": "Play Weiss Schwarz, here? (And there's some weird, over-the-top machine, too...)",
   "box": "message"
  },
  {
   "id": "ev0097-54",
   "jp": "なにか質問かしら？",
-  "en": "",
+  "en": "Any questions?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0097-56",
   "jp": "質問というか、理由がよくわからなくて‥‥。",
-  "en": "",
+  "en": "Not a question, exactly. I just don't really see why...",
   "box": "message"
  },
  {
   "id": "ev0097-58",
   "jp": "私はヴァイスができるんだったら、\\nいつでもどこでもＯＫですよ！",
-  "en": "",
+  "en": "If I get to play Weiss, I'm okay with anytime, anywhere!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0097-60",
   "jp": "女の子がそう言ってるのに、\\n男の子がごちゃごちゃ言うなんて、ちょっとねェ。",
-  "en": "",
+  "en": "The girl's all for it, and here's the boy making a fuss. That won't dooo, will it?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0097-62",
   "jp": "‥‥‥‥。\\n（対戦するだけだし、まあいっか‥‥。）",
-  "en": "",
+  "en": "... (Well, it's only a match, so I guess it's fine...)",
   "box": "message"
  },
  {
   "id": "ev0097-63",
   "jp": "‥‥わかりました。やります。",
-  "en": "",
+  "en": "...All right. I'll do it.",
   "box": "message"
  },
  {
   "id": "ev0097-64",
   "jp": "うん、それでこそ、男の子。\\nそれじゃ、時間がもったいないし、さっそく始めて。",
-  "en": "",
+  "en": "Mm-hm, that's a good boy. Now, let's not waste time. Get started right away.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0097-69",
   "jp": "ああうう‥‥また負けた。",
-  "en": "",
+  "en": "Awwwuuu... I lost again.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0097-71",
   "jp": "はい、そのまま続けてちょうだい。",
-  "en": "",
+  "en": "Good, just keep going like that, please.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0097-73",
   "jp": "あの、先生‥‥。今ので４回目ですよ？\\n僕たちはあと何回対戦すればいいんですか？",
-  "en": "",
+  "en": "Um, Sensei... That was our fourth one. How many more matches do we have to play?",
   "box": "message"
  },
  {
   "id": "ev0097-74",
   "jp": "そうねェ‥‥。\\nじゃあ、区切りよくあと１回ってことで。",
-  "en": "",
+  "en": "Let me seeee... Then let's round it off with just one more.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0097-76",
   "jp": "（今、決めたな、この人‥‥。）",
-  "en": "",
+  "en": "(She just decided that on the spot...)",
   "box": "message"
  },
  {
   "id": "ev0097-77",
   "jp": "はあううう‥‥またまた負けちゃったよ～。",
-  "en": "",
+  "en": "Hauuuuu... I lost again agaaain!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0097-79",
   "jp": "お疲れ様だったわねェ、ふたりとも。",
-  "en": "",
+  "en": "Good work, you twooo.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0097-81",
   "jp": "ええ、まあ‥‥。",
-  "en": "",
+  "en": "Uh, sure...",
   "box": "message"
  },
  {
   "id": "ev0097-82",
   "jp": "今日は協力してくれてありがとう。\\nもう充分データは採れたし、寮に帰っていいわよ。",
-  "en": "",
+  "en": "Thank you for your help today. I've collected plenty of data, so you can go back to your dorms.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0097-84",
   "jp": "あ、はい‥‥。\\n（データ？）",
-  "en": "",
+  "en": "Oh, okay... (Data?)",
   "box": "message"
  },
  {
   "id": "ev0097-85",
   "jp": "それでは失礼しまーす。",
-  "en": "",
+  "en": "Then we'll be going!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0097-87",
   "jp": "んふっ‥‥本当にいいデータが採れた。",
-  "en": "",
+  "en": "Mm-hmm... I really did get some nice data.",
   "box": "message",
   "speaker": "西田"
  }

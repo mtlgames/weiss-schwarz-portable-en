@@ -2,127 +2,127 @@
  {
   "id": "ev0619-20",
   "jp": "{given}くん！　{given}くん！\\n文化祭のアレ見た！？",
-  "en": "",
+  "en": "{given}-kun! {given}-kun! Did you see that thing at the Culture Festival!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0619-24",
   "jp": "アレ？　アレじゃ分からないよ。\\nここの文化祭はなにしろ規模が違うんだから‥‥",
-  "en": "",
+  "en": "That thing? 'That thing' doesn't tell me anything. The Culture Festival here is on a whole different scale, so...",
   "box": "message"
  },
  {
   "id": "ev0619-26",
   "jp": "{given}く～ん、分かってないなぁ。\\n文化祭のアレって言ったら答えは一つでしょ！",
-  "en": "",
+  "en": "{given}-kuuun, you just don't get it. When you say 'that thing at the Culture Festival', there's only one answer!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0619-27",
   "jp": "緑の地球は私が守る！",
-  "en": "",
+  "en": "I will protect our green Earth!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0619-29",
   "jp": "や、やぁ。　{family}君じゃないか。\\n奇遇だねえ。",
-  "en": "",
+  "en": "H-Hello there. If it is not {family}-kun. What a coincidence.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0619-31",
   "jp": "私はちょうど稽古帰りに通り掛かったところで、\\n偶然ばったり君を見掛けてね。",
-  "en": "",
+  "en": "I was just passing by on my way back from training, and happened to run into you by pure chance.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0619-32",
   "jp": "さ、私のことは気にせず、話を続けて続けて！",
-  "en": "",
+  "en": "Come, pay me no mind. Go on, go on with your talk!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0619-33",
   "jp": "（どうしたんだろう？　こんなに話しまくる\\n　柴さんを見るのは初めてじゃないかな？）",
-  "en": "",
+  "en": "(What's going on? I don't think I've ever seen Shiba-san talk this much.)",
   "box": "message"
  },
  {
   "id": "ev0619-34",
   "jp": "で、何の話だったっけ？",
-  "en": "",
+  "en": "So, what were we talking about again?",
   "box": "message"
  },
  {
   "id": "ev0619-35",
   "jp": "もぉ、聞いてなかったの～？\\n文化祭のステージだよ！",
-  "en": "",
+  "en": "Awww, weren't you listeniiing? The stage show at the Culture Festival!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0619-36",
   "jp": "（おや、柴さんのようすが‥‥）",
-  "en": "",
+  "en": "(What? Something's happening to Shiba-san...)",
   "box": "message"
  },
  {
   "id": "ev0619-37",
   "jp": "（こんなことを言ったら怒られそうだが、\\n　それからの柴さんの表情は見物だった。）",
-  "en": "",
+  "en": "(She'd probably be mad at me for saying this, but from then on, the look on Shiba-san's face was a sight to see.)",
   "box": "message"
  },
  {
   "id": "ev0619-38",
   "jp": "そこで悪者の攻撃！　強いヒーローを避けて\\n後ろの子供たちをねらうサイドアタックで‥‥",
-  "en": "",
+  "en": "Then the villain attacks! With a Side Attack that avoids the strong hero and goes for the children behind...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0619-39",
   "jp": "でもそれを予測していたかのごとく、\\n見事な剣さばきでキャンセルしてダメージ０！",
-  "en": "",
+  "en": "But, as if that was exactly what they'd predicted, they cancel it with some amazing swordplay for 0 damage!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0619-40",
   "jp": "いやー、もうカッコイイのなんの！\\n観客の子供たちも大喜び！",
-  "en": "",
+  "en": "Oh man, it was just so, so cool! The kids in the audience went wild!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0619-41",
   "jp": "子供たちだけじゃなくって、私も、\\nそこにしびれてあこがれちゃったなあ～。",
-  "en": "",
+  "en": "And not just the kids! I got all tingly with admiration, too.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0619-42",
   "jp": "も、もう、無理だ！",
-  "en": "",
+  "en": "I-I can bear no more!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0619-44",
   "jp": "どうしたんだろう？\\n体調でも悪いのかな？",
-  "en": "",
+  "en": "What's wrong with her? Is she not feeling well?",
   "box": "message"
  },
  {
   "id": "ev0619-45",
   "jp": "さぁ？",
-  "en": "",
+  "en": "Who knows?",
   "box": "message",
   "speaker": "史緒"
  }

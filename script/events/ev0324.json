@@ -2,200 +2,200 @@
  {
   "id": "ev0324-19",
   "jp": "かきかき、かきかき‥‥。",
-  "en": "",
+  "en": "Scribble, scribble, scribble...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0324-23",
   "jp": "やあ、{eg}。\\nさっきから、なにを熱心に書いてるの？",
-  "en": "",
+  "en": "Hey, {eg}. What have you been writing so intently all this time?",
   "box": "message"
  },
  {
   "id": "ev0324-24",
   "jp": "ああ、図書購入希望用紙だよーん！\\nこれに書いて提出すると、もれなく本が並ぶみたい！",
-  "en": "",
+  "en": "Oh, it's a book purchase request form! Seems that if ya fill one of these out, each and every book shows up on the shelves!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0324-26",
   "jp": "いや、もれなくってことはないと思うけど。",
-  "en": "",
+  "en": "No, I don't think it's each and every one.",
   "box": "message"
  },
  {
   "id": "ev0324-27",
   "jp": "えーっ、そうなの～！？\\nなーんか、残念なカンジ‥‥。",
-  "en": "",
+  "en": "Awww, is that riiight!? Man, that's kinda disappointin'...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0324-28",
   "jp": "んー‥‥でも、たくさん書けば、何冊かは入るかも。\\n‥‥って、既にビッシリ書き込んであるし！",
-  "en": "",
+  "en": "Hmm... But if you write down a lot, maybe a few will make it. ...Whoa, you've already filled the whole thing!",
   "box": "message"
  },
  {
   "id": "ev0324-29",
   "jp": "こんなの、まだまだ序の口っすよ。\\nもっともっと日本の本、読みたいし！",
-  "en": "",
+  "en": "This is still only the beginnin'. I wanna read lots and lots more Japanese books!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0324-30",
   "jp": "へえ、読書家なんだね、{eg}って。\\n‥‥で、どんな本を希望したの？",
-  "en": "",
+  "en": "Wow, you're quite the reader, {eg}. ...So, what kind of books did you ask for?",
   "box": "message"
  },
  {
   "id": "ev0324-31",
   "jp": "ふふん、こんな感じかにゃ。",
-  "en": "",
+  "en": "Heheh, somethin' like this, meow.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0324-33",
   "jp": "なになに‥‥月刊アニメフォレスト、ゲームアワー、\\n季刊特撮ライブラリー、アニメッセンジャー‥‥。",
-  "en": "",
+  "en": "Let's see... Monthly Anime Forest, Game Hour, Superhero Library Quarterly, Animessenger...",
   "box": "message"
  },
  {
   "id": "ev0324-34",
   "jp": "‥‥って、これぜんぶ、そっち系の雑誌？\\nあまり聞いたことないけど。",
-  "en": "",
+  "en": "...Wait, are all of these magazines for that sort of thing? I haven't really heard of any of them.",
   "box": "message"
  },
  {
   "id": "ev0324-35",
   "jp": "あたりきしゃりきのコンコンチキ。発行部数が\\nレッドデータアニマルズ状態のばかりだから！",
-  "en": "",
+  "en": "Natch, no doubt, you betcha! With print runs like theirs, they all belong on the endangered species list!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0324-36",
   "jp": "見たところ、メジャー誌はひと通りあったんだけど、\\nマイナー系は１冊も置いてないのよねぇ‥‥。",
-  "en": "",
+  "en": "From what I've seen, they've got all the major magazines, but not a single one of the minor ones...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0324-37",
   "jp": "ぜんぶはムリでも、このうちの半分‥‥せめて３割\\n入ってくれれば、私的にはウハウハなんだけど。",
-  "en": "",
+  "en": "All of 'em may be too much, but if they got half... or even just 30% of these, I'd be over the moon.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0324-38",
   "jp": "‥‥たぶん１割もムリじゃないかな‥‥。",
-  "en": "",
+  "en": "...I don't think you'll even get 10%...",
   "box": "message"
  },
  {
   "id": "ev0324-39",
   "jp": "ええーっ！？\\nアニメや特撮、ゲームは日本の文化なのに！？",
-  "en": "",
+  "en": "Whaaat!? But anime, superhero shows, and games are Japanese culture!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0324-41",
   "jp": "だからって、マイナー誌を読まなくても‥‥。",
-  "en": "",
+  "en": "That doesn't mean you have to read the minor magazines...",
   "box": "message"
  },
  {
   "id": "ev0324-42",
   "jp": "ここには入らないと思うけど、アニメ研究会とか、\\n漫画部なら、部費で読めるかもね。",
-  "en": "",
+  "en": "I don't think you'll get them in here, but if you joined the Anime Club or the Manga Club, maybe club funds would cover them.",
   "box": "message"
  },
  {
   "id": "ev0324-43",
   "jp": "おおっ、その手があったか！\\nさっすが、{given}さん、一日の長っすね！！",
-  "en": "",
+  "en": "Ooh, I never thought of that! That's {given}-san for ya! Guess even one extra day of experience pays off!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0324-45",
   "jp": "ははは‥‥ほんとに、そんなもんだけどね。",
-  "en": "",
+  "en": "Hahaha... A day's about all I've got on you, though.",
   "box": "message"
  },
  {
   "id": "ev0324-46",
   "jp": "メジャー誌は入ってるんだから、\\nそれで充分なんじゃない？",
-  "en": "",
+  "en": "They already have the major magazines, so isn't that enough?",
   "box": "message"
  },
  {
   "id": "ev0324-47",
   "jp": "その考えはアマゾン川だよ、明智くん！",
-  "en": "",
+  "en": "Think like that, and you're deep in de Nile, my dear Watson!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0324-49",
   "jp": "可愛い我が子がプロで初ホームランを打ったら、\\n親御さんは全国の新聞を買いあさるよね？",
-  "en": "",
+  "en": "If their darlin' child hit a first home run as a pro, any parents would buy up newspapers from all over the country, right?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0324-50",
   "jp": "私にとってアニメや特撮やゲームは、\\n我が子のような存在なのだよ！！",
-  "en": "",
+  "en": "To me, anime and superhero shows and games are like my very own children!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0324-52",
   "jp": "（{eg}がビッシリ書き込んだ図書購入希望用紙は\\n　ぜんぶで１２枚となった。）",
-  "en": "",
+  "en": "(The book purchase request forms that {eg} crammed full came to 12 sheets in all.)",
   "box": "message"
  },
  {
   "id": "ev0324-53",
   "jp": "（このうちの何冊が\\n　図書館に救済されるかはわからない‥‥。）",
-  "en": "",
+  "en": "(There's no telling how many of those titles will find salvation in the library...)",
   "box": "message"
  },
  {
   "id": "ev0324-54",
   "jp": "（ただひとつ言えることは、\\n　{eg}が完璧なオタクであるということだ。）",
-  "en": "",
+  "en": "(The one thing I can say for sure is that {eg} is a perfect otaku.)",
   "box": "message"
  },
  {
   "id": "ev0324-56",
   "jp": "学力が上がった\\n幸運が少し上がった",
-  "en": "",
+  "en": "Academics rose{br}Luck rose a little",
   "box": "message"
  },
  {
   "id": "ev0324-148",
   "jp": "ムリじゃない？",
-  "en": "",
+  "en": "Isn't that asking too much?",
   "box": "choice"
  },
  {
   "id": "ev0324-149",
   "jp": "部活に入ったら？",
-  "en": "",
+  "en": "Why not join a club?",
   "box": "choice"
  },
  {
   "id": "ev0324-150",
   "jp": "メジャー誌で充分",
-  "en": "",
+  "en": "The major ones are enough",
   "box": "choice"
  }
 ]

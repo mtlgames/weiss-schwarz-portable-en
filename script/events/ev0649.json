@@ -2,117 +2,117 @@
  {
   "id": "ev0649-18",
   "jp": "ふわあ～‥‥。\\n（布団が恋しいけど、遅刻はできないよな。）",
-  "en": "",
+  "en": "Yaaawn... (I miss my bed, but I can't be late.)",
   "box": "message"
  },
  {
   "id": "ev0649-22",
   "jp": "おはよう♪",
-  "en": "",
+  "en": "Good morning♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0649-24",
   "jp": "あ、涼花。おはよう。",
-  "en": "",
+  "en": "Ah, Suzuka. Morning.",
   "box": "message"
  },
  {
   "id": "ev0649-25",
   "jp": "今日も寝坊しないで関心感心。お寝坊さんだった\\n{given}くんも立派になったねえ。",
-  "en": "",
+  "en": "You didn't oversleep today either. I'm impressed. My little sleepyhead {given}-kun is all grown up.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0649-27",
   "jp": "ははは、いつの話だよ。\\nこれでも今は、白黒学園の生徒だしね。",
-  "en": "",
+  "en": "Hahaha, how long ago was that? I'm a Shirokuro Academy student now, you know.",
   "box": "message"
  },
  {
   "id": "ev0649-28",
   "jp": "ところでヴァイスの方はどう？\\nカード、順調に集まってる？",
-  "en": "",
+  "en": "By the way, how's Weiss going? Is your card collection coming along?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0649-30",
   "jp": "んーまあ、ぼちぼち‥‥かな。",
-  "en": "",
+  "en": "Mm, well, it's getting there... I guess.",
   "box": "message"
  },
  {
   "id": "ev0649-31",
   "jp": "頼りない答えだなあ。",
-  "en": "",
+  "en": "That's not a very reassuring answer.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0649-33",
   "jp": "いや、こればっかりは運もあるしさ‥‥。",
-  "en": "",
+  "en": "Well, there's some luck involved in this one...",
   "box": "message"
  },
  {
   "id": "ev0649-34",
   "jp": "‥‥じゃ、じゃあ、その分\\n私がしっかりサポートしてあげないとね♪",
-  "en": "",
+  "en": "...Th-Then I'll just have to give you lots of support to make up for it♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0649-35",
   "jp": "‥‥というわけで、ヴァイスの時は私を\\nパートナーに選んでくれると、嬉しいかなって。",
-  "en": "",
+  "en": "...So, when you play Weiss, I'd be happy if you'd choose me as your partner.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0649-37",
   "jp": "それは‥‥こちらからお願いしたいくらいだよ。",
-  "en": "",
+  "en": "I'm... the one who should be asking you that.",
   "box": "message"
  },
  {
   "id": "ev0649-38",
   "jp": "うん。その時は一緒に頑張ろうね。",
-  "en": "",
+  "en": "Yeah. When the time comes, let's do our best together.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0649-40",
   "jp": "ありがとう、涼花。",
-  "en": "",
+  "en": "Thank you, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0649-43",
   "jp": "あ、それよりもうすぐホームルーム始まる時間だよ？",
-  "en": "",
+  "en": "Ah, more importantly, homeroom's about to start, you know?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0649-45",
   "jp": "うん、そうだね。せっかく寝坊しなかったのに\\n遅刻したら意味ないしね。",
-  "en": "",
+  "en": "Yeah, you're right. There's no point in not oversleeping if I end up late anyway.",
   "box": "message"
  },
  {
   "id": "ev0649-46",
   "jp": "（涼花からパートナーのお誘いなんて、\\n　朝からすごい嬉しいぞ。）",
-  "en": "",
+  "en": "(Suzuka asked me to be her partner. What a great way to start the day.)",
   "box": "message"
  },
  {
   "id": "ev0649-47",
   "jp": "（よーし、今日も１日頑張るぞ！　おーっ！！）",
-  "en": "",
+  "en": "(All right, I'm gonna do my best today, too! Yeahhh!!)",
   "box": "message"
  }
 ]

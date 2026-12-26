@@ -2,144 +2,144 @@
  {
   "id": "ev0780-20",
   "jp": "（季節の魚定食、新鮮でおいしいなあ。）",
-  "en": "",
+  "en": "(The seasonal fish set meal is so fresh and tasty.)",
   "box": "message"
  },
  {
   "id": "ev0780-24",
   "jp": "隣、いいっすか？",
-  "en": "",
+  "en": "Mind if I sit next to ya?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0780-26",
   "jp": "ああ、{eg}。大丈夫だよ。",
-  "en": "",
+  "en": "Oh, {eg}. Sure, go ahead.",
   "box": "message"
  },
  {
   "id": "ev0780-27",
   "jp": "ありがとうっす。\\nではでは、遠慮なく～♪",
-  "en": "",
+  "en": "Thank ya kindly. Then don't mind if I dooo♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0780-29",
   "jp": "だんだんと春が近づいてきてるっすね♪",
-  "en": "",
+  "en": "Spring's gettin' closer and closer, isn't it♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0780-31",
   "jp": "寒いのは慣れてるから、暖かくなってもらった方が\\n色々な発見があって楽しいナリよ。",
-  "en": "",
+  "en": "I'm used to the cold, so it's more fun when it warms up. There's all sorts of new things to discover, there is.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0780-32",
   "jp": "そっか。でも、暖かくなると\\n嬉しい事ばかりでもないけどね。",
-  "en": "",
+  "en": "I see. But it's not all good news when it gets warmer.",
   "box": "message"
  },
  {
   "id": "ev0780-33",
   "jp": "なぬ？　それはなんぞなもし？",
-  "en": "",
+  "en": "Whazzat? What might ye be meanin' by that?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0780-34",
   "jp": "ほら、卒業式が近いだろ？　せっかく仲良くなった\\n先輩とも離れなきゃならないし。",
-  "en": "",
+  "en": "You know, graduation's coming up, right? We'll have to part with the senpai we've finally gotten to know.",
   "box": "message"
  },
  {
   "id": "ev0780-35",
   "jp": "おお、そうだったのでアル！　まさに春は\\n出会いと別れが交差する季節であったアルね。",
-  "en": "",
+  "en": "Ooh, so it is, so it is! Spring is truly the season when meetings and partings cross paths, yes, yes.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0780-36",
   "jp": "出会いと別れが交差する‥‥か。\\n上手いこと言うね。",
-  "en": "",
+  "en": "When meetings and partings cross paths, huh... That's a nice way to put it.",
   "box": "message"
  },
  {
   "id": "ev0780-37",
   "jp": "にゃはは。\\n実はアニメからの受け売りだったりして。",
-  "en": "",
+  "en": "Nyahaha. Actually, I might've borrowed that from an anime.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0780-38",
   "jp": "なるほど。\\n（{eg}らしいな。）",
-  "en": "",
+  "en": "I see. (That's just like {eg}.)",
   "box": "message"
  },
  {
   "id": "ev0780-39",
   "jp": "でも、だからこそ別れる先輩たちを快く送り出して\\nあげるのが、後輩の務めなんじゃないっすかねえ。",
-  "en": "",
+  "en": "But isn't that exactly why it's a junior's duty to give the departin' senpai a cheerful send-off?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0780-40",
   "jp": "‥‥卒業って素晴らしいことだと思うんだ。\\n少なくとも、私はそう思ってるっすよ‥‥。",
-  "en": "",
+  "en": "...I think graduatin' is a wonderful thing. At least, that's how I feel...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0780-41",
   "jp": "{eg}、それももしかして？",
-  "en": "",
+  "en": "{eg}, is that one from an anime, too?",
   "box": "message"
  },
  {
   "id": "ev0780-42",
   "jp": "うわー、ヒドいっすよ{given}さん！\\n今のは受け売りじゃないんだわさ！",
-  "en": "",
+  "en": "Hey, that's meeean, {given}-san! I didn't borrow that one, I'll have ya know!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0780-43",
   "jp": "えっ！？　そうだったの！？\\n‥‥ご、ごめん、つい流れでそうなんじゃないかと。",
-  "en": "",
+  "en": "Huh!? Really!? ...S-Sorry, the way things were going, I just figured it was.",
   "box": "message"
  },
  {
   "id": "ev0780-44",
   "jp": "もー、ノリがいいのも考えものっすよ？",
-  "en": "",
+  "en": "Jeez, playin' along too well can be a problem too, ya know?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0780-46",
   "jp": "本当にごめんね。",
-  "en": "",
+  "en": "I'm really sorry.",
   "box": "message"
  },
  {
   "id": "ev0780-47",
   "jp": "（でも、{eg}の言う通りだよな。）",
-  "en": "",
+  "en": "(But {eg}'s right.)",
   "box": "message"
  },
  {
   "id": "ev0780-48",
   "jp": "（先輩を快く送り出すのが後輩の務め、か。\\n　卒業式には心をこめて出席しないとな。）",
-  "en": "",
+  "en": "(It's a junior's duty to give the senpai a cheerful send-off, huh? I'll have to put my heart into attending graduation.)",
   "box": "message"
  }
 ]

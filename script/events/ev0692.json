@@ -2,128 +2,128 @@
  {
   "id": "ev0692-18",
   "jp": "（う～ん、‥‥ここでの乗換だと、ちょっと距離\\n　歩くかな。ここには普通しか止まらないし‥‥。）",
-  "en": "",
+  "en": "(Hmm... If I change trains here, it's a bit of a walk. Only the local trains stop here...)",
   "box": "message"
  },
  {
   "id": "ev0692-21",
   "jp": "（さて、どうしようか‥‥。）",
-  "en": "",
+  "en": "(Now, what should I do...?)",
   "box": "message"
  },
  {
   "id": "ev0692-23",
   "jp": "あら、{family}君。\\nこんにちは。",
-  "en": "",
+  "en": "Oh, {family}-kun. Hello.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0692-25",
   "jp": "あ、天珀さん、こんにちは。",
-  "en": "",
+  "en": "Oh, hello, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0692-26",
   "jp": "なにを読んでいるのかしら？\\n難しい顔をして。",
-  "en": "",
+  "en": "What are you reading? You have such a serious look on your face.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0692-27",
   "jp": "ああ、これね、時刻表だよ。\\n今度服を買いに行く時のルートを考えてて。",
-  "en": "",
+  "en": "Oh, this? It's a train timetable. I'm working out a route for when I go shopping for clothes.",
   "box": "message"
  },
  {
   "id": "ev0692-28",
   "jp": "どこに行く予定なの？",
-  "en": "",
+  "en": "Where do you plan to go?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0692-29",
   "jp": "こないだ新装オープンしたショッピングモールだよ。\\nついでにＴＣＧショップも覗いてみようと思ってさ。",
-  "en": "",
+  "en": "The shopping mall that just reopened after remodeling. I figured I'd check out the TCG shop while I'm at it.",
   "box": "message"
  },
  {
   "id": "ev0692-30",
   "jp": "なるほどね。\\nで、ここは何時頃発つの？",
-  "en": "",
+  "en": "I see. And around what time will you leave here?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0692-31",
   "jp": "日曜の１０時頃に外出する予定だけど。",
-  "en": "",
+  "en": "I'm planning to head out on Sunday at around ten.",
   "box": "message"
  },
  {
   "id": "ev0692-32",
   "jp": "なら‥‥１０時２６分の快速に間に合えば、\\n１番早くそこの駅の手前まで行けるはずです。",
-  "en": "",
+  "en": "Then... if you catch the 10:26 rapid train, it should get you to the station just before that one the fastest.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0692-33",
   "jp": "え？　‥‥あ、本当だ。この電車だと最終的に\\n先に発車してる普通電車を途中駅で追い越せるんだ。",
-  "en": "",
+  "en": "Huh? ...Oh, you're right. This train ends up passing the local that leaves ahead of it at a station along the way.",
   "box": "message"
  },
  {
   "id": "ev0692-34",
   "jp": "その駅で別の路線に乗り換えれば\\n一番時間的には有意義になると思うわ。",
-  "en": "",
+  "en": "If you change to another line at that station, I think you will make the best use of your time.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0692-35",
   "jp": "確かに‥‥、ほぼ待ち時間無しでいける！",
-  "en": "",
+  "en": "You're right... I can get there with almost no waiting!",
   "box": "message"
  },
  {
   "id": "ev0692-36",
   "jp": "すごいや天珀さん！　時刻表も読んでないのに、\\n電車の流れをバッチリ把握してるなんてさ。",
-  "en": "",
+  "en": "You're amazing, Ameku-san! You didn't even look at the timetable, and you know exactly how the trains run.",
   "box": "message"
  },
  {
   "id": "ev0692-37",
   "jp": "なにかあった時の事を考えて、\\n周辺の交通事情を漏らさず記憶しているだけよ。",
-  "en": "",
+  "en": "I have simply memorized all the transportation in the area, without omission, in case something should happen.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0692-39",
   "jp": "おお‥‥。\\n（脱帽するな、その完璧を目指す姿勢には。）",
-  "en": "",
+  "en": "Ooh... (I take my hat off to her. She really does aim for perfection.)",
   "box": "message"
  },
  {
   "id": "ev0692-40",
   "jp": "（天珀さんに気付かせてもらったルートなら\\n　思ってたよりもかなり早く到着できるぞ。）",
-  "en": "",
+  "en": "(With the route Ameku-san pointed out to me, I can get there a lot earlier than I thought.)",
   "box": "message"
  },
  {
   "id": "ev0692-41",
   "jp": "（とにかく感謝だよ、天珀さんには。\\n　なんかおみやげでも買っていこうかな。）",
-  "en": "",
+  "en": "(Anyway, I'm really grateful to Ameku-san. Maybe I'll buy her a souvenir or something.)",
   "box": "message"
  },
  {
   "id": "ev0692-42",
   "jp": "（一緒に行ってみない？\\n　って提案は、即却下されちゃったけど‥‥。）",
-  "en": "",
+  "en": "(I did suggest that she come along, but that was rejected on the spot...)",
   "box": "message"
  }
 ]

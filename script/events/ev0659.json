@@ -2,141 +2,141 @@
  {
   "id": "ev0659-20",
   "jp": "ねえ、アリア。{eg}って知ってるよね？\\n確か同じクラスだし、仲とか良かったりする？",
-  "en": "",
+  "en": "Hey, Aria. You know {eg}, right? I'm pretty sure you're in the same class. Do you two get along?",
   "box": "message"
  },
  {
   "id": "ev0659-24",
   "jp": "ああ、デカ乳の事か。確かに同じクラスであるが、\\nそれ以上の仲ではない。むしろ避けるくらいだぞ。",
-  "en": "",
+  "en": "Ah, you mean the big lummox. We are in the same class, yes, but we are no more than that. If anything, I avoid her.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0659-26",
   "jp": "ずいぶんな言い方じゃないか。\\nダメだぞアリア、ちゃんと仲良くしないと。",
-  "en": "",
+  "en": "That's a pretty harsh way to put it. That's no good, Aria. You've got to get along with her.",
   "box": "message"
  },
  {
   "id": "ev0659-27",
   "jp": "うむぅ‥‥そなたの頼みなら仕方がないのう‥‥。\\nしかし、難儀な注文だ‥‥。",
-  "en": "",
+  "en": "Mmgh... If it is you who asks, then I suppose I have no choice... But that is a tall order...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0659-29",
   "jp": "そんなにウマが合わないの？",
-  "en": "",
+  "en": "Do you two really clash that much?",
   "box": "message"
  },
  {
   "id": "ev0659-30",
   "jp": "そうだな。莫迦のくせに、妙に鋭いところがある。\\n油断ならぬ人間だ。",
-  "en": "",
+  "en": "We do. For a fool, she is strangely sharp at times. She is a human with whom one cannot let down one's guard.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0659-31",
   "jp": "バカなんて言ったらダメだよ。\\n優秀だから留学生になれたんだろうし。",
-  "en": "",
+  "en": "You shouldn't call her a fool. She must've gotten to be an exchange student because she's brilliant.",
   "box": "message"
  },
  {
   "id": "ev0659-32",
   "jp": "だが、『物質間で働く４つの力を答えよ』という\\n理科の基礎問題をあのデカ乳、なんと答えたと思う？",
-  "en": "",
+  "en": "But to the basic science problem 'Name the four forces that act between matter', what do you think that big lummox answered?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0659-33",
   "jp": "さあ？　‥‥で、なんて答えたの？\\n（『４つの力』ってなんだ？　習ってないぞ。）",
-  "en": "",
+  "en": "Beats me. ...So, what did she answer? (What are the 'four forces'? We never learned that.)",
   "box": "message"
  },
  {
   "id": "ev0659-34",
   "jp": "『中心になるもの、電気、重力、磁力』‥‥\\nあやつは堂々とそう答えおったのだ。",
-  "en": "",
+  "en": "'The one in the middle, electricity, gravity, and magnetism'... She gave that answer without a shred of shame.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0659-36",
   "jp": "‥‥でも、そんなに目くじらを立てなくても‥‥。\\n（で、正解はなんなんだ？　言ってくれ、アリア！）",
-  "en": "",
+  "en": "...Still, you don't have to get so worked up over it... (So, what's the right answer? Tell me, Aria!)",
   "box": "message"
  },
  {
   "id": "ev0659-37",
   "jp": "鋭いところって、どんな？",
-  "en": "",
+  "en": "Sharp in what way?",
   "box": "message"
  },
  {
   "id": "ev0659-38",
   "jp": "わたしの超常グッズには欠番があるのだが、\\nあやつは見事に『１２』と当ててきおったのだ。",
-  "en": "",
+  "en": "There is a number missing from my Paranormal Gadgets, and she guessed splendidly that it is '12'.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0659-39",
   "jp": "どうして知ってたんだろうね‥‥？\\n（それが{eg}の異能なのかな？）",
-  "en": "",
+  "en": "How did she know that, I wonder...? (Maybe that's {eg}'s Gift?)",
   "box": "message"
  },
  {
   "id": "ev0659-40",
   "jp": "油断ならないって‥‥\\nべつに命を狙ってくるわけじゃないんだし‥‥。",
-  "en": "",
+  "en": "Can't let down your guard...? It's not like she's out to take your life or anything...",
   "box": "message"
  },
  {
   "id": "ev0659-41",
   "jp": "だが、用心に越したことはなかろう。\\n{given}も気をつけるのだぞ？",
-  "en": "",
+  "en": "Even so, one can never be too careful. You be careful too, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0659-43",
   "jp": "え？　あ、うん‥‥。",
-  "en": "",
+  "en": "Huh? Oh, sure...",
   "box": "message"
  },
  {
   "id": "ev0659-44",
   "jp": "天啓ゆえ、わたしはもう行かねば‥‥。\\nでは、しばしの別れだ、{given}よ。",
-  "en": "",
+  "en": "A revelation from heaven bids me go now... Then we part for a little while, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0659-47",
   "jp": "（おっと、僕にも天啓がきたよ。）",
-  "en": "",
+  "en": "(Whoops, looks like I just got a revelation from heaven, too.)",
   "box": "message"
  },
  {
   "id": "ev0659-134",
   "jp": "バカって‥‥",
-  "en": "",
+  "en": "You call her a fool...?",
   "box": "choice"
  },
  {
   "id": "ev0659-135",
   "jp": "鋭いって‥‥",
-  "en": "",
+  "en": "Sharp, how...?",
   "box": "choice"
  },
  {
   "id": "ev0659-136",
   "jp": "油断って‥‥",
-  "en": "",
+  "en": "Let down your guard...?",
   "box": "choice"
  }
 ]

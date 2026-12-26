@@ -2,118 +2,118 @@
  {
   "id": "ev0727-18",
   "jp": "{family}君。\\nあなたが最後のようですが？",
-  "en": "",
+  "en": "{family}-kun. It appears that you are the last one.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0727-22",
   "jp": "ああ、ごめんごめん。\\nはい、これ課題の絵だよ。",
-  "en": "",
+  "en": "Oh, sorry, sorry. Here, this is my picture for the assignment.",
   "box": "message"
  },
  {
   "id": "ev0727-24",
   "jp": "確かに受け取りました。\\nじゃあ、あとで先生に提出するので。",
-  "en": "",
+  "en": "I have received it. Then I will submit it to the teacher later.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0727-26",
   "jp": "そうそう、提出といえば{family}君は、\\n文化祭のクラス展示の詩がまだでしたね？",
-  "en": "",
+  "en": "Oh, yes, speaking of which, {family}-kun, you haven't submitted your poem for our Culture Festival exhibit yet, have you?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0727-27",
   "jp": "あー‥‥、そう、だったっけ？",
-  "en": "",
+  "en": "Uhh... Haven't... I?",
   "box": "message"
  },
  {
   "id": "ev0727-28",
   "jp": "そ・う・で・す！",
-  "en": "",
+  "en": "No. You. Have. Not!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0727-30",
   "jp": "まあ、提出が遅いのは\\nあなたに限った話ではありませんが。",
-  "en": "",
+  "en": "Well, you are not the only one who is late handing it in.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0727-31",
   "jp": "（そりゃそうだよなあ‥‥、いきなり文化祭で\\n　展示する詩を書けって言われてもなあ‥‥。）",
-  "en": "",
+  "en": "(Well, of course not... I mean, being told out of the blue to write a poem to exhibit at the Culture Festival...)",
   "box": "message"
  },
  {
   "id": "ev0727-32",
   "jp": "（なんで天珀さん、よりにもよって\\n　クラスの出し物これに決めちゃったんだろ‥‥。）",
-  "en": "",
+  "en": "(Why did Ameku-san have to go and pick this, of all things, for our class project...?)",
   "box": "message"
  },
  {
   "id": "ev0727-35",
   "jp": "あ、いや‥‥文化祭が楽しみだな、と思って。\\n聞く話によると、豪華みたいらしいし。",
-  "en": "",
+  "en": "Oh, no... I was just thinking how I can't wait for the Culture Festival. From what I hear, it's pretty lavish.",
   "box": "message"
  },
  {
   "id": "ev0727-36",
   "jp": "た、確かに、外の基準に則ると、\\n豪華だという話‥‥らしいわね。",
-  "en": "",
+  "en": "I-It's true that, by the standards of the outside world, it is said to be lavish... or so I hear.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0727-37",
   "jp": "でも、だからと言ってハメを外さずに、\\n節度ある態度を心がけてください。",
-  "en": "",
+  "en": "Even so, please don't get carried away, and keep moderation in mind.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0727-38",
   "jp": "もちろんそのつもりだよ。",
-  "en": "",
+  "en": "Of course, that's the plan.",
   "box": "message"
  },
  {
   "id": "ev0727-39",
   "jp": "その心がけを忘れないように。",
-  "en": "",
+  "en": "See that you don't forget it.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0727-40",
   "jp": "あっ、もうこんな時間か。\\n早く教室に戻らないと。",
-  "en": "",
+  "en": "Oh, is it that late already? I'd better get back to the classroom.",
   "box": "message"
  },
  {
   "id": "ev0727-41",
   "jp": "ええ。では、私は先生に課題を提出してくるので\\n一足先に失礼するわね。",
-  "en": "",
+  "en": "Yes. Well, I'm going to submit the assignments to the teacher, so I'll be on my way first.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0727-43",
   "jp": "うん。また教室でね。",
-  "en": "",
+  "en": "Yeah. See you back in class.",
   "box": "message"
  },
  {
   "id": "ev0727-44",
   "jp": "（はやくつらい詩の提出を済ませちゃって、\\n　楽しい文化祭を迎える準備万端としたいよ‥‥。）",
-  "en": "",
+  "en": "(I want to get that painful poem handed in fast, so I'm all set for a fun Culture Festival...)",
   "box": "message"
  }
 ]

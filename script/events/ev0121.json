@@ -2,273 +2,273 @@
  {
   "id": "ev0121-19",
   "jp": "（ううっ、今日は昼間っからドン冷えだなあ‥‥。\\n　こういう日はつい温暖化を疑いたくなるよ。）",
-  "en": "",
+  "en": "(Brrr, it's freezing today, even in the middle of the day... Days like this make you doubt global warming.)",
   "box": "message"
  },
  {
   "id": "ev0121-22",
   "jp": "‥‥あれ？\\n（あそこにいるの、涼花？）",
-  "en": "",
+  "en": "...Huh? (Is that Suzuka over there?)",
   "box": "message"
  },
  {
   "id": "ev0121-23",
   "jp": "ずっと空を見上げてるみたいだけど、\\nなにしてるんだい？",
-  "en": "",
+  "en": "You've been staring up at the sky this whole time. What are you doing?",
   "box": "message"
  },
  {
   "id": "ev0121-25",
   "jp": "うん‥‥待ってるの。",
-  "en": "",
+  "en": "Oh... I'm waiting.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0121-27",
   "jp": "雪かあ。どうりで‥‥。",
-  "en": "",
+  "en": "Snow, huh? No wonder it's so...",
   "box": "message"
  },
  {
   "id": "ev0121-28",
   "jp": "なんとなく今日辺り降ると思ってたんだよね。\\n‥‥初雪。",
-  "en": "",
+  "en": "I just had a feeling it'd come down sometime around today. ...The first snow of the year.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0121-30",
   "jp": "待ってたって、もしかして‥‥？",
-  "en": "",
+  "en": "So when you said you were waiting, you meant...?",
   "box": "message"
  },
  {
   "id": "ev0121-31",
   "jp": "うん。‥‥私、雪が好き。",
-  "en": "",
+  "en": "Yeah. ...I love snow.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0121-33",
   "jp": "そりゃあ、僕も小学生までは大好きだったけどさ。\\nそういうのは、もう卒業しちゃったよ。",
-  "en": "",
+  "en": "Well, sure, I loved it too, up through grade school. But I've outgrown that kind of thing by now.",
   "box": "message"
  },
  {
   "id": "ev0121-34",
   "jp": "‥‥涼花はなんで好きなの？",
-  "en": "",
+  "en": "...Why do you like it, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0121-35",
   "jp": "薄汚れたものを、みんな覆い隠せるから、かな‥‥。\\nなにもかも真っ白にできるって、すごいと思わない？",
-  "en": "",
+  "en": "Because it can cover up everything that's dingy and dirty, I guess... Isn't it amazing how it turns it all pure white?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0121-37",
   "jp": "ははは、なんだか現実逃避っぽいよ、それ。",
-  "en": "",
+  "en": "Hahaha, that sounds kind of like running away from reality.",
   "box": "message"
  },
  {
   "id": "ev0121-38",
   "jp": "そう捉えるなら、それでいーけど、べつに。",
-  "en": "",
+  "en": "If that's how you want to take it, then fine. Whatever.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0121-40",
   "jp": "あっ、ごめん！　僕が悪かったよ。\\n怒らせるつもりで言ったんじゃないんだ‥‥。",
-  "en": "",
+  "en": "Oh, sorry! That was my fault. I didn't say it to make you mad...",
   "box": "message"
  },
  {
   "id": "ev0121-41",
   "jp": "‥‥ふふっ、なーんて。もう怒ってないよ。",
-  "en": "",
+  "en": "...Hehe, just kidding. I'm not mad anymore.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0121-43",
   "jp": "ほっ‥‥。\\n（よかった‥‥。）",
-  "en": "",
+  "en": "Phew... (Thank goodness...)",
   "box": "message"
  },
  {
   "id": "ev0121-44",
   "jp": "‥‥でも、素直に謝れるって、\\n{given}くんのいいところだよね。",
-  "en": "",
+  "en": "...You know, {given}-kun, being able to say sorry so easily is one of your good points.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0121-46",
   "jp": "‥‥そうかな？",
-  "en": "",
+  "en": "...You think so?",
   "box": "message"
  },
  {
   "id": "ev0121-49",
   "jp": "‥‥そろそろ戻ろ？",
-  "en": "",
+  "en": "...Shall we head back?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0121-52",
   "jp": "（薄汚れたもの‥‥か。）",
-  "en": "",
+  "en": "(Things that are dingy and dirty... huh.)",
   "box": "message"
  },
  {
   "id": "ev0121-53",
   "jp": "（涼花がなにを言いたかったのか、\\n　結局わからず仕舞いだったな‥‥。）",
-  "en": "",
+  "en": "(In the end, I never did figure out what Suzuka was trying to say...)",
   "box": "message"
  },
  {
   "id": "ev0121-54",
   "jp": "薄汚れたもの‥‥？　たとえば？",
-  "en": "",
+  "en": "Dingy and dirty...? Like what?",
   "box": "message"
  },
  {
   "id": "ev0121-55",
   "jp": "大人のエゴで壊されたもの‥‥かな。",
-  "en": "",
+  "en": "Things grown-ups ruined just to get their way... I guess.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0121-57",
   "jp": "ふうん‥‥。\\n（環境破壊のことかな‥‥？）",
-  "en": "",
+  "en": "Hmm... (Does she mean environmental destruction...?)",
   "box": "message"
  },
  {
   "id": "ev0121-58",
   "jp": "（なんか元気ないな、涼花‥‥。\\n　よし、それなら‥‥！）",
-  "en": "",
+  "en": "(Suzuka seems kind of down... All right, in that case...!)",
   "box": "message"
  },
  {
   "id": "ev0121-59",
   "jp": "でもさ、どうせ真っ白な世界にするんだったら、\\nソフトクリームの方がいいかなあ～。",
-  "en": "",
+  "en": "You know, if we're going to turn the whole world pure white, I think I'd rather do it with soft serve.",
   "box": "message"
  },
  {
   "id": "ev0121-60",
   "jp": "あはは、そうだね。その発想はなかったよ！",
-  "en": "",
+  "en": "Ahaha, good point. I never would've thought of that!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0121-62",
   "jp": "（一応、涼花っぽい発想に近づけたつもりの\\n　ネタだったんだけどな‥‥本人に否定されたか。）",
-  "en": "",
+  "en": "(That joke was supposed to be something Suzuka herself would think of... and I just got shot down by the real thing.)",
   "box": "message"
  },
  {
   "id": "ev0121-63",
   "jp": "よくわかんないけどさ、覆い隠しただけじゃ\\nリセットしたことにはならないんじゃないかな。",
-  "en": "",
+  "en": "I don't really get it, but just covering something up isn't the same as hitting reset, is it?",
   "box": "message"
  },
  {
   "id": "ev0121-66",
   "jp": "見たくないものって、完全に消さないと、\\nいつかまた出てきちゃうんだよね。",
-  "en": "",
+  "en": "If there's something you don't want to see, you've got to get rid of it completely, or it'll turn up again someday.",
   "box": "message"
  },
  {
   "id": "ev0121-67",
   "jp": "‥‥そうだよね。隠したって消えないもんね。",
-  "en": "",
+  "en": "...You're right. Hiding something doesn't make it go away, does it?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0121-69",
   "jp": "‥‥テストで何点採ったか知らないけどさ、\\n見られたくなかったら燃やしちゃった方がいいよ？",
-  "en": "",
+  "en": "...I don't know what you got on that test, but if you don't want anyone to see it, you're better off burning it, okay?",
   "box": "message"
  },
  {
   "id": "ev0121-70",
   "jp": "はあっ？",
-  "en": "",
+  "en": "Whaaat?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0121-72",
   "jp": "えっ‥‥違うの？",
-  "en": "",
+  "en": "Huh...? That's not it?",
   "box": "message"
  },
  {
   "id": "ev0121-73",
   "jp": "ぷくくっ‥‥あははは！\\nそれで{given}くん、慰めモードに？　あはは！",
-  "en": "",
+  "en": "Pfft, hehe... Ahahaha! So that's why you went into comforting mode, {given}-kun? Ahaha!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0121-75",
   "jp": "なんだ、違ったのか。考えてみれば\\n涼花が赤点なんて採るわけないか‥‥。ははは！",
-  "en": "",
+  "en": "Oh, so I was wrong. Come to think of it, there's no way you'd ever flunk a test, Suzuka... Hahaha!",
   "box": "message"
  },
  {
   "id": "ev0121-76",
   "jp": "あははは‥‥！\\nこんなに笑ったの‥‥久しぶりかも。",
-  "en": "",
+  "en": "Ahahaha...! I haven't laughed this hard... in a long time, I think.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0121-78",
   "jp": "（この休み時間、\\n　僕たちは頬の筋肉が痛むまで笑い続けた。）",
-  "en": "",
+  "en": "(We spent that whole break laughing, until our cheeks ached.)",
   "box": "message"
  },
  {
   "id": "ev0121-79",
   "jp": "（涼花が言いたいことはわからず仕舞いだったけど、\\n　予鈴で教室に戻る時の顔は晴れやかだった。）",
-  "en": "",
+  "en": "(I never did find out what Suzuka wanted to say, but when the warning bell sent us back to class, her face was bright.)",
   "box": "message"
  },
  {
   "id": "ev0121-82",
   "jp": "幸運がすごく上がった\\n魅力が少し上がった",
-  "en": "",
+  "en": "Luck rose a lot{br}Charm rose a little",
   "box": "message"
  },
  {
   "id": "ev0121-175",
   "jp": "現実逃避っぽいよ？",
-  "en": "",
+  "en": "Like running from reality?",
   "box": "choice"
  },
  {
   "id": "ev0121-176",
   "jp": "薄汚れたものって？",
-  "en": "",
+  "en": "What's dingy and dirty?",
   "box": "choice"
  },
  {
   "id": "ev0121-177",
   "jp": "リセットにはならないよ",
-  "en": "",
+  "en": "That's not a real reset",
   "box": "choice"
  }
 ]

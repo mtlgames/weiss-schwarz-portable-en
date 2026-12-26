@@ -2,86 +2,86 @@
  {
   "id": "ev0542-19",
   "jp": "呉尾先輩、お疲れ様です。",
-  "en": "",
+  "en": "Hello, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0542-25",
   "jp": "そういえば、もうそんなに経つのですね。",
-  "en": "",
+  "en": "Come to think of it, it has already been that long, hasn't it?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0542-26",
   "jp": "初めてお会いした時は、\\nこの子がご迷惑をおかけしましたね。",
-  "en": "",
+  "en": "This little one caused you such trouble when you and I first met.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0542-29",
   "jp": "（昼食のカツサンドを奪われたんだよなあ、確か。）",
-  "en": "",
+  "en": "(If I remember right, he stole the cutlet sandwich I was having for lunch.)",
   "box": "message"
  },
  {
   "id": "ev0542-30",
   "jp": "どうですか、先輩？\\n僕の印象って変わりましたか？",
-  "en": "",
+  "en": "So what do you think, senpai? Has your impression of me changed?",
   "box": "message"
  },
  {
   "id": "ev0542-31",
   "jp": "そうですね‥‥。",
-  "en": "",
+  "en": "Let me see...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0542-32",
   "jp": "いつも私に話しかけてくれて、\\n優しい‥‥いい人だと思いましたよ。",
-  "en": "",
+  "en": "You are always coming to talk to me. I thought you were kind... and a good person.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0542-35",
   "jp": "あら、プトレマイオス、そんなことを\\n言っては失礼ですよ！",
-  "en": "",
+  "en": "Oh, Ptolemaios, it is rude to say such a thing!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0542-36",
   "jp": "プトレマイオスは何と？",
-  "en": "",
+  "en": "What did Ptolemaios say?",
   "box": "message"
  },
  {
   "id": "ev0542-37",
   "jp": "いい人ってのは、どうでもいい人ってことだ。\\nそう言っていました‥‥。",
-  "en": "",
+  "en": "'Good, as in good for nothing.' That is what he said...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0542-38",
   "jp": "ど、どうでもいい人‥‥ですか。",
-  "en": "",
+  "en": "G-Good for nothing... huh?",
   "box": "message"
  },
  {
   "id": "ev0542-39",
   "jp": "ご、ごめんなさい！\\n私は、そんなこと思ってはいませんからね！",
-  "en": "",
+  "en": "I-I am so sorry! I do not think anything of the kind myself!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0542-41",
   "jp": "はい‥‥わかっています。大丈夫です。\\n（うー、切ない。）",
-  "en": "",
+  "en": "Yeah... I know. It's all right. (Ugh, this hurts.)",
   "box": "message"
  }
 ]

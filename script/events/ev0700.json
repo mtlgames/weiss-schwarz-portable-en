@@ -2,257 +2,257 @@
  {
   "id": "ev0700-24",
   "jp": "（天珀さんと{eg}‥‥\\n　これはいわゆる‥‥雷警報の予感だな。）",
-  "en": "",
+  "en": "(Ameku-san and {eg}... I sense what you might call... a thunderstorm warning.)",
   "box": "message"
  },
  {
   "id": "ev0700-25",
   "jp": "やあ、天珀さん。それと{eg}も。",
-  "en": "",
+  "en": "Hey, Ameku-san. And {eg}, too.",
   "box": "message"
  },
  {
   "id": "ev0700-27",
   "jp": "ああ、{family}君。",
-  "en": "",
+  "en": "Oh, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0700-30",
   "jp": "{given}さん！　助けてくださいヨオ！",
-  "en": "",
+  "en": "{given}-san! Help me out here, yooo!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0700-32",
   "jp": "え‥‥ど、どうしたの？\\n（大体想像はつくけど、一応は聞いてみよう。）",
-  "en": "",
+  "en": "Huh... Wh-What's wrong? (I can pretty much guess, but I'll ask just in case.)",
   "box": "message"
  },
  {
   "id": "ev0700-33",
   "jp": "翠子先輩が、うかつにあくびをするのは\\nたるんでる、とお怒りなんすヨオ。",
-  "en": "",
+  "en": "Suiko-senpai's mad at me, yooo! She says yawnin' without a care means I'm slackin' off!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0700-34",
   "jp": "当然の指摘です。",
-  "en": "",
+  "en": "It is a perfectly natural criticism.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0700-36",
   "jp": "でもでも、眠かったらあくびが出るのは、\\n仕方がないことですヨオねえ？",
-  "en": "",
+  "en": "But, but, when you're sleepy, ya can't help yawnin', right, yooo?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0700-38",
   "jp": "（え、なに？　{eg}、いつにも増して\\n　口調が所々怪しい気が‥‥。）",
-  "en": "",
+  "en": "(Huh, what's this? I feel like the way {eg} talks is even fishier than usual in places...)",
   "box": "message"
  },
  {
   "id": "ev0700-39",
   "jp": "では‥‥！\\nなぜ江賀さんは眠くなっていたのですか？",
-  "en": "",
+  "en": "Then...! Why were you sleepy, Ega-san?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0700-40",
   "jp": "うぐ‥‥それは‥‥そのぅ、昨夜のアニメが\\n盛り上がって朝までネットにて激論を‥‥。",
-  "en": "",
+  "en": "Urgh... That's... Um, last night's anime was so hype, I was up debatin' it online till mornin'...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0700-41",
   "jp": "問題外です！\\n娯楽と学業の優先順位ぐらいつけなさい！",
-  "en": "",
+  "en": "That is out of the question! Learn to put your studies before your amusements!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0700-43",
   "jp": "でも‥‥私にとっては、\\nアニメも同じぐらい大事なんだヨォ‥‥",
-  "en": "",
+  "en": "But... to me, anime's every bit as important, yooo...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0700-45",
   "jp": "要睡眠！　要生活改善！\\nそして、要大反省！　ですっ！",
-  "en": "",
+  "en": "You need sleep! You need a better lifestyle! And you need to deeply reflect on that!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0700-46",
   "jp": "（天珀さんの決め台詞３連発‥‥？！\\n　は、初めて聞いたぞ‥‥。）",
-  "en": "",
+  "en": "(Ameku-san's signature line, three in a row...?! Th-That's a first for me...)",
   "box": "message"
  },
  {
   "id": "ev0700-47",
   "jp": "‥‥ヨ‥‥ヨウ‥‥！？",
-  "en": "",
+  "en": "...Yo... \"You\"...!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0700-50",
   "jp": "ＹＯ！\\nそれは‥‥ラッパーの魂の叫びっす！",
-  "en": "",
+  "en": "YO! That's... the cry of a rapper's soul!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0700-53",
   "jp": "わかったヨオ、先輩！",
-  "en": "",
+  "en": "I get it now, yooo, Senpai!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0700-54",
   "jp": "ＹＯスイミン！　ＹＯセイカツカイゼン！\\nＹＯダイハンセイ！　だね♪",
-  "en": "",
+  "en": "YO need sleep! YO need a better lifestyle! YO need to deeply reflect! Right♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0700-55",
   "jp": "え、あ‥‥‥‥\\nな、なに‥‥？",
-  "en": "",
+  "en": "Huh, ah...... Wh-What...?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0700-56",
   "jp": "翠子先輩！　あんなツレないこと言って\\n実は昨夜のアニメ、観てたんすね～♪",
-  "en": "",
+  "en": "Suiko-senpai! You act all cold, but you were actually watchin' last night's anime, weren't ya♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0700-58",
   "jp": "な、なんのことを‥‥？\\nお、おかしな事を言わないでくれる！？",
-  "en": "",
+  "en": "Wh-What are you talking about...? C-Could you please not say such strange things!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0700-59",
   "jp": "だって、最新話の電光ラッパーラスト３分の活躍！\\n決死のＹＯ！　３連発の再現っすよ～♪",
-  "en": "",
+  "en": "I mean, that was Lightning Rapper's big moment, the last 3 minutes of the new episode! His do-or-die triple YO♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0700-60",
   "jp": "は、はあ！？\\n私はアニメの類を一切観ません！",
-  "en": "",
+  "en": "Wh-What!? I do not watch anime of any kind!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0700-61",
   "jp": "（{eg}‥‥よく分かんないけど、\\n　それは、壮大な勘違いだ‥‥多分。）",
-  "en": "",
+  "en": "({eg}... I don't really get it, but that's one spectacular misunderstanding... Probably.)",
   "box": "message"
  },
  {
   "id": "ev0700-62",
   "jp": "いやいやいや‥‥たとえ見ていなくとも、\\n魂で感じとって、口に出たんすよ、きっと。",
-  "en": "",
+  "en": "No, no, no... Even if ya didn't watch it, your soul sensed it, and it came right outta your mouth. Gotta be!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0700-63",
   "jp": "（それも違うと思うよ‥‥。）",
-  "en": "",
+  "en": "(I don't think that's it, either...)",
   "box": "message"
  },
  {
   "id": "ev0700-64",
   "jp": "とにかく、翠子先輩は言葉の歯切れもいいし、\\nラッパーの素質アリアリかもっすね！",
-  "en": "",
+  "en": "Anyway, your words have a real snap to 'em, Suiko-senpai. You just might have the makin's of a rapper!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0700-66",
   "jp": "ＹＯ！　の滑舌も、普段言いなれてていいし！",
-  "en": "",
+  "en": "And your 'YO!' comes out so crisp, since you're used to sayin' it all the time!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0700-67",
   "jp": "ＹＯ！　じゃなくて、要です、よ・う！",
-  "en": "",
+  "en": "It is not 'YO!' It is 'you'! Y, O, U!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0700-68",
   "jp": "わ、わ、訳の解らない事いうの禁止ーっ！！\\nよ、要静粛っ！",
-  "en": "",
+  "en": "N-N-No more of this incomprehensible nonsense!! Y-You, observe silence!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0700-70",
   "jp": "ほら、やっぱり♪",
-  "en": "",
+  "en": "See? Told ya♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0700-71",
   "jp": "うう‥‥っ。",
-  "en": "",
+  "en": "Ngh... Ugh.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0700-72",
   "jp": "（{eg}に謎のスイッチが入って困惑している\\n　うちに、天珀さんは戦意喪失していた‥‥。）",
-  "en": "",
+  "en": "(Some mysterious switch had flipped in {eg}, and in all the confusion, Ameku-san had lost the will to fight...)",
   "box": "message"
  },
  {
   "id": "ev0700-73",
   "jp": "（恐るべし、オタクパワー！？）",
-  "en": "",
+  "en": "(Is this the fearsome power of the otaku!?)",
   "box": "message"
  },
  {
   "id": "ev0700-74",
   "jp": "ね、ねえ‥‥{family}君。",
-  "en": "",
+  "en": "S-Say... {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0700-76",
   "jp": "『ラッパー』って‥‥一体なんなの？\\nよく分からないんだけれど‥‥。",
-  "en": "",
+  "en": "What in the world... is a 'rapper'? I don't really understand...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0700-78",
   "jp": "（正解を教えるべきか、秘するべきか‥‥\\n　僕は、どうしたらいいんだろうか？）",
-  "en": "",
+  "en": "(Should I tell her the right answer, or should I keep it a secret...? What am I supposed to do?)",
   "box": "message"
  }
 ]

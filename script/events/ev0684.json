@@ -2,97 +2,97 @@
  {
   "id": "ev0684-20",
   "jp": "（学年度末だから、備品の整理が大変だよな。）",
-  "en": "",
+  "en": "(It's the end of the school year, so sorting out all the equipment is a real chore.)",
   "box": "message"
  },
  {
   "id": "ev0684-23",
   "jp": "（クラスで借りてたままの化学室の機具、\\n　返しとかないと天珀さんに怒られちゃうよ‥‥。）",
-  "en": "",
+  "en": "(If I don't return the chemistry lab equipment our class borrowed, I'll get in trouble with Ameku-san...)",
   "box": "message"
  },
  {
   "id": "ev0684-25",
   "jp": "おお{given}よ、\\nそのような荷物を持って、どうしたのだ？",
-  "en": "",
+  "en": "Ooh, {given}, what are you doing with a load like that?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0684-27",
   "jp": "ああ、クラスに置いてあったのを\\n返しにきたんだよ。",
-  "en": "",
+  "en": "Oh, this was sitting in our classroom, so I came to return it.",
   "box": "message"
  },
  {
   "id": "ev0684-28",
   "jp": "ほら、もうすぐ年度末だからね。\\n新しい学年になる前に、整理しとかないとさ。",
-  "en": "",
+  "en": "You know, it's almost the end of the year. We've got to get things in order before we move up a grade.",
   "box": "message"
  },
  {
   "id": "ev0684-29",
   "jp": "おお、そうであった。来月からはわたしは２年生、\\n{given}は３年生になるのだったな。",
-  "en": "",
+  "en": "Ooh, that is right. From next month, I shall be a second-year, and you shall be a third-year, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0684-30",
   "jp": "うん。\\n新しい学年になってもよろしくね、アリア。",
-  "en": "",
+  "en": "Yeah. Let's keep getting along in the new school year, too, Aria.",
   "box": "message"
  },
  {
   "id": "ev0684-31",
   "jp": "無論だ。\\nそなたは、わたしの大切な運命の人であるからな。",
-  "en": "",
+  "en": "But of course. You are my precious destined one, after all.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0684-33",
   "jp": "（まだ続くんだ、その設定‥‥。）",
-  "en": "",
+  "en": "(So she's still going with that story...)",
   "box": "message"
  },
  {
   "id": "ev0684-34",
   "jp": "ゆくゆくは、手に手を取り合って、\\nオカルトの研究し、その真理を極め‥‥",
-  "en": "",
+  "en": "And in due time, hand in hand, we shall research the occult, master its truths, and...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0684-35",
   "jp": "あの～‥‥。",
-  "en": "",
+  "en": "Ummm...",
   "box": "message"
  },
  {
   "id": "ev0684-36",
   "jp": "偉大なるオカルトの力を用いて‥‥\\nいずれ世界をふたりのモノに‥‥！",
-  "en": "",
+  "en": "With the great power of the occult... one day, we shall make the world ours...!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0684-37",
   "jp": "そ、それは‥‥。\\n（雲行きが怪しくなってきた‥‥。）",
-  "en": "",
+  "en": "Th-That's... (This is starting to take a turn for the worse...)",
   "box": "message"
  },
  {
   "id": "ev0684-38",
   "jp": "そのためにも！　今まで以上に親密になり\\n共に歩んでいこうぞ、{given}よ！",
-  "en": "",
+  "en": "And to that end! Let us grow closer than ever and walk this path together, {given}!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0684-40",
   "jp": "あ、ははは‥‥。\\n（アリア‥‥ずっとこんな調子なのかな‥‥はあ。）",
-  "en": "",
+  "en": "A-Ahaha... (Aria... Is she going to be like this forever...? Haah...)",
   "box": "message"
  }
 ]

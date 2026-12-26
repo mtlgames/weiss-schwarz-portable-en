@@ -2,73 +2,73 @@
  {
   "id": "ev0446-22",
   "jp": "呉尾先輩、こんにちは。\\n絵ですか？",
-  "en": "",
+  "en": "Hello, Kureo-senpai. Are you painting?",
   "box": "message"
  },
  {
   "id": "ev0446-24",
   "jp": "はい、{family}君。\\n描きかけの絵を仕上げようと思って。",
-  "en": "",
+  "en": "Yes, {family}-kun. I thought I would finish a picture I had left half done.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0446-28",
   "jp": "アレクサンドロスも、絵の完成が\\n楽しみだ、と言ってます。",
-  "en": "",
+  "en": "Alexandros says he is looking forward to seeing it finished, too.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0446-29",
   "jp": "あれ？　呉尾先輩。\\nどうしたんですか？",
-  "en": "",
+  "en": "Huh? Kureo-senpai. What brings you here?",
   "box": "message"
  },
  {
   "id": "ev0446-30",
   "jp": "{family}君、ごきげんよう。\\n必要な書類を取りに来たんですよ。",
-  "en": "",
+  "en": "Good day to you, {family}-kun. I came to pick up some papers I need.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0446-32",
   "jp": "そのついでに、描きかけの絵を\\n仕上げて持ち帰ろうかと思って。",
-  "en": "",
+  "en": "And while I was at it, I thought I would finish a picture I had left half done and take it home.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0446-33",
   "jp": "そうですか‥‥その絵、\\n優しげな色合いで心が落ち着きますね。",
-  "en": "",
+  "en": "Oh, I see... Your picture has such gentle colors. It's really calming.",
   "box": "message"
  },
  {
   "id": "ev0446-34",
   "jp": "あ、それが描き上がるまで、\\n見学させてもらっても‥‥いいですか？",
-  "en": "",
+  "en": "Oh, um, would it be okay... if I stayed and watched until you finish it?",
   "box": "message"
  },
  {
   "id": "ev0446-37",
   "jp": "ええ、どうぞ。プトレマイオスも\\n絵の完成を一緒に待とうと言っていますよ。",
-  "en": "",
+  "en": "Yes, please do. Ptolemaios says that the two of you should wait for it together, too.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0446-41",
   "jp": "あらあら。",
-  "en": "",
+  "en": "Oh my, oh my.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0446-42",
   "jp": "（‥‥と、呉尾先輩が絵を描くのを\\n　ゆったりと見学して過ごした午後だった。）",
-  "en": "",
+  "en": "(...And so I spent a lazy afternoon watching Kureo-senpai paint her picture.)",
   "box": "message"
  }
 ]

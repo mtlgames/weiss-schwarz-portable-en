@@ -2,43 +2,43 @@
  {
   "id": "battlefield_components_cardinfowindow.0-44",
   "jp": "追加パワー：",
-  "en": "",
+  "en": "Added Power: ",
   "box": "ui"
  },
  {
   "id": "battlefield_components_cardinfowindow.0-47",
   "jp": "追加ソウル：",
-  "en": "",
+  "en": "Added Soul: ",
   "box": "ui"
  },
  {
   "id": "battlefield_components_cardinfowindow.0-49",
   "jp": "追加レベル：",
-  "en": "",
+  "en": "Added Level: ",
   "box": "ui"
  },
  {
   "id": "battlefield_components_cardinfowindow.0-51",
   "jp": "追加特徴：",
-  "en": "",
+  "en": "Added Traits: ",
   "box": "ui"
  },
  {
   "id": "battlefield_components_cardinfowindow.0-70",
   "jp": "追加能力：",
-  "en": "",
+  "en": "Added Abilities: ",
   "box": "ui"
  },
  {
   "id": "battlefield_tutorial_t3phase6step3counter-127",
   "jp": "{i:ea43} このカードは、あなたの《音楽》のキャラがいないなら、手札からプレイできない。\\nあなたは自分のキャラを1枚選び、そのターン中、パワーを＋4000。",
-  "en": "",
+  "en": "{i:ea43} If you have no <<Music>> characters, this card cannot be played from hand.{br}Choose 1 of your characters, and that character gets +4000 power until end of turn.",
   "box": "ability"
  },
  {
   "id": "battlefield_tutorial_tutorialwindow-56",
   "jp": "そうじゃないよ！",
-  "en": "",
+  "en": "No, not like that!",
   "box": "message",
   "speaker": "史緒"
  }

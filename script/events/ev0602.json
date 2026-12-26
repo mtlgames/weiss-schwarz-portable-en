@@ -2,163 +2,163 @@
  {
   "id": "ev0602-22",
   "jp": "（おや？　あれは史緒ちゃん。\\n　どうしたんだろう。　なんだか元気がないなあ）",
-  "en": "",
+  "en": "(Oh? That's Shio-chan. I wonder what's wrong. She looks kind of down.)",
   "box": "message"
  },
  {
   "id": "ev0602-27",
   "jp": "（様子がおかしい。　ついて行ってみよう。）",
-  "en": "",
+  "en": "(She's not acting like herself. I'd better follow her.)",
   "box": "message"
  },
  {
   "id": "ev0602-28",
   "jp": "やあ、史緒ちゃん。　‥‥史緒ちゃん？\\n史緒ちゃーん？　聞こえてますかー？",
-  "en": "",
+  "en": "Hey, Shio-chan. ...Shio-chan? Shio-chaaan? Can you hear meee?",
   "box": "message"
  },
  {
   "id": "ev0602-29",
   "jp": "あぁ、{given}くんか‥‥。\\nごめんね、ちょっと考え事してて。",
-  "en": "",
+  "en": "Oh, it's you, {given}-kun... Sorry, I was just thinking about something.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0602-31",
   "jp": "大丈夫？",
-  "en": "",
+  "en": "Are you okay?",
   "box": "message"
  },
  {
   "id": "ev0602-32",
   "jp": "大丈夫だよ、{given}くん。",
-  "en": "",
+  "en": "I'm okay, {given}-kun.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0602-33",
   "jp": "もしかして、カードゲームに負けて\\nレアなカード巻き上げられたりした？",
-  "en": "",
+  "en": "Did you maybe lose a card game and get fleeced out of a rare card?",
   "box": "message"
  },
  {
   "id": "ev0602-34",
   "jp": "ぎく！",
-  "en": "",
+  "en": "Urk!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0602-35",
   "jp": "（図星か‥‥。）",
-  "en": "",
+  "en": "(Bull's-eye...)",
   "box": "message"
  },
  {
   "id": "ev0602-36",
   "jp": "いくら勝ったからって、大切なカードを\\n取り上げるのはあんまりだよな。",
-  "en": "",
+  "en": "Even if they won, taking away a card you treasure is just too cruel.",
   "box": "message"
  },
  {
   "id": "ev0602-37",
   "jp": "{given}くん‥‥。　私なら大丈夫。\\nあれは真剣勝負の結果だったんだから。",
-  "en": "",
+  "en": "{given}-kun... I'm okay. It was the result of a serious match.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0602-38",
   "jp": "私がこれから頑張って強くなれば、\\nあんなこともなくなるわけだし。",
-  "en": "",
+  "en": "And if I work hard and get strong from now on, that kind of thing won't happen anymore.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0602-39",
   "jp": "‥‥うん、そうだね。",
-  "en": "",
+  "en": "...Yeah, you're right.",
   "box": "message"
  },
  {
   "id": "ev0602-40",
   "jp": "それに、あそこで勝っていたら、\\nカードをもらっていたのは私だったんだよ。",
-  "en": "",
+  "en": "Besides, if I'd won back there, I'm the one who would have gotten a card.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0602-41",
   "jp": "史緒ちゃん‥‥。",
-  "en": "",
+  "en": "Shio-chan...",
   "box": "message"
  },
  {
   "id": "ev0602-42",
   "jp": "お！　たった今神デッキのアイデア\\nひらめいたから、お先に帰るね！",
-  "en": "",
+  "en": "Oh! I just had an idea for a god-tier deck, so I'm going home ahead of you!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0602-44",
   "jp": "ふわぁ～。　ったくうっせーなぁ。\\n昼寝も満足にできねーのかよ。",
-  "en": "",
+  "en": "Fwaaah. Jeez, you're so damn noisy. Can't a person take a decent nap around here?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0602-46",
   "jp": "うわ！　襟沢先輩？\\nもしかして聞いてたんすか？　今の。",
-  "en": "",
+  "en": "Whoa! Erizawa-senpai? Were you listening just now?",
   "box": "message"
  },
  {
   "id": "ev0602-48",
   "jp": "人聞きの悪いこと言うなよ。",
-  "en": "",
+  "en": "Don't make it sound like I was snoopin'.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0602-49",
   "jp": "お前らが勝手に人が昼寝してるところにやって来て\\nうだうだしゃべってたんだろーが。",
-  "en": "",
+  "en": "I was nappin', and you two showed up on your own and started yammerin' away.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0602-50",
   "jp": "す、すみません。",
-  "en": "",
+  "en": "S-Sorry.",
   "box": "message"
  },
  {
   "id": "ev0602-51",
   "jp": "でもよ、さっきのアイツ。\\nなかなかいい根性してんじゃん！",
-  "en": "",
+  "en": "Still, that girl just now. She's got some real guts!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0602-52",
   "jp": "ええ、僕もそう思います。",
-  "en": "",
+  "en": "Yes, I think so, too.",
   "box": "message"
  },
  {
   "id": "ev0602-53",
   "jp": "だよな。　願い続けていれば夢は叶うぜ！\\nＡ　ＤＲＥＡＭ　ＣＯＭＥＳ　ＴＲＵＥ　だな。",
-  "en": "",
+  "en": "Right? Keep on wishin', and your dreams'll come true! It's A DREAM COMES TRUE, ya know?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0602-54",
   "jp": "（うん、頑張ろうね。　史緒ちゃん。）",
-  "en": "",
+  "en": "(Yeah, let's do our best. Right, Shio-chan?)",
   "box": "message"
  }
 ]

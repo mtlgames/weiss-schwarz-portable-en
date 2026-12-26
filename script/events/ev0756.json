@@ -2,242 +2,242 @@
  {
   "id": "ev0756-20",
   "jp": "{given}さん、こんにちはっす。\\n元気でしたっすか？",
-  "en": "",
+  "en": "Hello there, {given}-san. Have ya been well?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-24",
   "jp": "あ、{eg}こんにちは。\\nははは、まあ見ての通りさ。",
-  "en": "",
+  "en": "Oh, hello, {eg}. Hahaha, well, just as you can see.",
   "box": "message"
  },
  {
   "id": "ev0756-26",
   "jp": "じぃ～‥‥。",
-  "en": "",
+  "en": "Staaare...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-27",
   "jp": "ど、どうしたの、いきなり！？\\n（かっ、顔がすごい近いよ‥‥！？）",
-  "en": "",
+  "en": "Wh-What's with you, all of a sudden!? (H-Her face is really close...!?)",
   "box": "message"
  },
  {
   "id": "ev0756-28",
   "jp": "あ、いや‥‥見ての通りと仰ったので、ならば\\n凝視せねば、と使命感に燃えたりなんかしたりして。",
-  "en": "",
+  "en": "Oh, well... Ya said \"as you can see,\" so I got all fired up with a sense of mission that I'd better look real hard.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-29",
   "jp": "使命じゃないから、使命感はいいって！\\n（か、顔赤くなってないだろうな、僕？）",
-  "en": "",
+  "en": "It's not a mission, so you can skip the sense of mission! (M-My face isn't turning red, is it?)",
   "box": "message"
  },
  {
   "id": "ev0756-30",
   "jp": "にゃはは♪　それもそうっすね。\\nこいつは失礼したでござんす。",
-  "en": "",
+  "en": "Nyahaha♪ Guess you're right. I do beg your pardon, guv'nor.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-32",
   "jp": "ところで{given}の旦那ぁ。\\nその手に持ってるのは地図帳ですかいな？",
-  "en": "",
+  "en": "By the way, {given}, guv'nor, would that there in your hand be an atlas?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-33",
   "jp": "ああ、うん。授業で使ったんでね。\\n見てみる？",
-  "en": "",
+  "en": "Oh, yeah. I used it in class. Want to take a look?",
   "box": "message"
  },
  {
   "id": "ev0756-34",
   "jp": "見せて見せてー！",
-  "en": "",
+  "en": "Lemme see, lemme seeee!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-35",
   "jp": "ほうほう、日本地図に世界地図、\\n結構な情報量ですなあ。",
-  "en": "",
+  "en": "Well, well, maps of Japan, maps of the world... That's a fair bit of information, I must say.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-36",
   "jp": "白黒学園指定の２年生用の地図帳だからね。\\n１年生用よりも内容が詳しいのかもね。",
-  "en": "",
+  "en": "It's the atlas Shirokuro Academy assigns to second-years. Maybe it goes into more detail than the first-year one.",
   "box": "message"
  },
  {
   "id": "ev0756-37",
   "jp": "お！　我が故国ロシアの地図も\\nバッチリ詳細に載ってるね。へえ～。",
-  "en": "",
+  "en": "Oh! There's a map of my homeland, Russia, too, with all the details down pat. Neeeat.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-38",
   "jp": "では{given}さんに問題です！",
-  "en": "",
+  "en": "And now, {given}-san, it's quiz time!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-39",
   "jp": "え？　いきなり！？",
-  "en": "",
+  "en": "Huh? Out of nowhere!?",
   "box": "message"
  },
  {
   "id": "ev0756-40",
   "jp": "そうっす！　抜き打ちロシアテストっすよ！\\nちなみに正解すれば１００ポイント進呈っす♪",
-  "en": "",
+  "en": "That's right! It's a surprise Russia test! By the way, if you get it right, you'll be awarded 100 points♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-41",
   "jp": "（それはきっと最終問題なんだね‥‥\\n　第１問目なのに。）",
-  "en": "",
+  "en": "(So this has to be the final question... even though it's the first one.)",
   "box": "message"
  },
  {
   "id": "ev0756-42",
   "jp": "では、問題文！　ジャジャジャン！",
-  "en": "",
+  "en": "And here's the question! Ta-da-da-dum!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-43",
   "jp": "シベリア地方などに広がる降水量が少なく、\\n一年中氷雪の溶けることのない地域といったら？",
-  "en": "",
+  "en": "What's the climate called in places like Siberia, where there's little rain or snow and the ice never melts all year round?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-44",
   "jp": "さあさ、お答えくだされーっ！",
-  "en": "",
+  "en": "Come, come, thy answer, if thou pleeease!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-45",
   "jp": "ブ、ブリザード気候‥‥？",
-  "en": "",
+  "en": "B-Blizzard climate...?",
   "box": "message"
  },
  {
   "id": "ev0756-46",
   "jp": "大ハズレっす。\\n正解はツンドラ気候！",
-  "en": "",
+  "en": "Way off. The correct answer is tundra climate!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-48",
   "jp": "そんなベタなファンタジーＲＰＧにも\\n出てきそうにない名称は、実在しないよ！",
-  "en": "",
+  "en": "There's no such thing! Ya wouldn't even find a name like that in some corny fantasy RPG!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-49",
   "jp": "ま、まあ、そうだよね‥‥。\\n（これは大恥かいたかも‥‥。）",
-  "en": "",
+  "en": "Y-Yeah, I guess not... (I may have just made a complete fool of myself...)",
   "box": "message"
  },
  {
   "id": "ev0756-50",
   "jp": "ツンデレ気候だー！",
-  "en": "",
+  "en": "Tsundere climate!",
   "box": "message"
  },
  {
   "id": "ev0756-51",
   "jp": "ナイスジョーク、と言いたいところっすけど、\\n真面目に答えてほしかった！　正解はツンドラ気候！",
-  "en": "",
+  "en": "I'd love to say \"Nice joke,\" but I wanted a serious answer! The correct answer is tundra climate!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-53",
   "jp": "そんな気候があったら、是非私も行きたいっす！\\n例えば翠子先輩とか連れて♪",
-  "en": "",
+  "en": "If there was a climate like that, I'd love to go there myself! And take, say, Suiko-senpai along♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-54",
   "jp": "（本家ツンドラ気候は、天珀ツンツン気候に\\n　果たして勝てるのだろうか‥‥？）",
-  "en": "",
+  "en": "(Could the original tundra climate ever hold its own against the frosty Ameku climate, I wonder...?)",
   "box": "message"
  },
  {
   "id": "ev0756-55",
   "jp": "ツンドラ気候だよね。",
-  "en": "",
+  "en": "Tundra climate, right?",
   "box": "message"
  },
  {
   "id": "ev0756-56",
   "jp": "ピンポンピンポン♪　大正解ー♪\\n{given}さんには、１００ポイント進呈っす♪",
-  "en": "",
+  "en": "Ding-ding-ding-ding♪ That's exactly riiight♪ {given}-san is hereby awarded 100 points♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-58",
   "jp": "いや、実際行くと寒いんすよ、冗談抜きで。\\n言葉の通り、寒さが身にしみるっすよ。",
-  "en": "",
+  "en": "Man, when ya actually go there, it's cold, no jokin'. The chill gets right into your bones, just like they say.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0756-59",
   "jp": "ははは。それじゃ僕には厳しいかな。",
-  "en": "",
+  "en": "Hahaha. That might be too harsh for me, then.",
   "box": "message"
  },
  {
   "id": "ev0756-60",
   "jp": "（僕は、なにかの１００ポイントを手に入れた\\n　‥‥みたいだ。）",
-  "en": "",
+  "en": "(So I got 100 points of something... apparently.)",
   "box": "message"
  },
  {
   "id": "ev0756-61",
   "jp": "（‥‥と、{eg}にロシアのクイズを\\n　出題してもらった休み時間だった。）",
-  "en": "",
+  "en": "(...And so, I spent the break with {eg} quizzing me about Russia.)",
   "box": "message"
  },
  {
   "id": "ev0756-160",
   "jp": "ブリザード気候だ",
-  "en": "",
+  "en": "Blizzard climate",
   "box": "choice"
  },
  {
   "id": "ev0756-161",
   "jp": "ツンデレ気候だ",
-  "en": "",
+  "en": "Tsundere climate",
   "box": "choice"
  },
  {
   "id": "ev0756-162",
   "jp": "ツンドラ気候だ",
-  "en": "",
+  "en": "Tundra climate",
   "box": "choice"
  }
 ]

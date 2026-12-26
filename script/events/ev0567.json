@@ -2,143 +2,143 @@
  {
   "id": "ev0567-20",
   "jp": "（ふー、昼休みもまだたっぷりあるな。\\n　気分転換にプールでも行ってみるかな。）",
-  "en": "",
+  "en": "(Phew, there's still plenty of lunch break left. Maybe I'll go to the pool for a change of pace.)",
   "box": "message"
  },
  {
   "id": "ev0567-23",
   "jp": "（あそこは冬でも暖かいし、穴場なんだよな。）",
-  "en": "",
+  "en": "(It's warm in there even in winter, and hardly anybody knows it.)",
   "box": "message"
  },
  {
   "id": "ev0567-25",
   "jp": "あれ？　{p1}じゃねえか。",
-  "en": "",
+  "en": "Huh? If it ain't {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0567-27",
   "jp": "襟沢先輩？\\nどうしたんですか？",
-  "en": "",
+  "en": "Erizawa-senpai? What are you doing here?",
   "box": "message"
  },
  {
   "id": "ev0567-28",
   "jp": "見りゃわかるだろ？　泳いでたんだよ。\\nお前は？",
-  "en": "",
+  "en": "What's it look like? I was swimmin'. How about you?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0567-29",
   "jp": "実は、自分も。\\nでも、珍しいですね、先輩がプールなんて。",
-  "en": "",
+  "en": "I came to swim too, actually. But it's unusual to see you at the pool, senpai.",
   "box": "message"
  },
  {
   "id": "ev0567-30",
   "jp": "作曲に煮詰まっちまってよ。気分転換だよ。",
-  "en": "",
+  "en": "I hit a wall with my songwritin'. Needed a change of pace.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0567-31",
   "jp": "もし、お邪魔だったら出直しますけど？",
-  "en": "",
+  "en": "If I'm in your way, I could come back another time.",
   "box": "message"
  },
  {
   "id": "ev0567-32",
   "jp": "いや、お前なら別に構わねえよ。",
-  "en": "",
+  "en": "Nah, if it's you, I don't mind.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0567-34",
   "jp": "おい、{p1}よお。",
-  "en": "",
+  "en": "Hey, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0567-35",
   "jp": "何ですか、先輩？",
-  "en": "",
+  "en": "What is it, senpai?",
   "box": "message"
  },
  {
   "id": "ev0567-36",
   "jp": "やるか？　５０ｍ一本勝負。",
-  "en": "",
+  "en": "Wanna go? 50 meters, one race, winner takes all.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0567-38",
   "jp": "いいっすね！　望む所ですよ。\\n僕、水泳は得意なんですから。",
-  "en": "",
+  "en": "Sounds good! Bring it on. I'm a good swimmer, you know.",
   "box": "message"
  },
  {
   "id": "ev0567-39",
   "jp": "よーし！　じゃ、行くぜ！\\nヨーイ！　スタート！",
-  "en": "",
+  "en": "All right! Let's do it, then! On your mark! Get set! Go!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0567-40",
   "jp": "うっしゃあー！　危ねえ！",
-  "en": "",
+  "en": "Hell yeaaah! That was close!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0567-41",
   "jp": "くっそー！　タッチの差で負けたあ！",
-  "en": "",
+  "en": "Damn iiit! I lost by a fingertip!",
   "box": "message"
  },
  {
   "id": "ev0567-42",
   "jp": "お前、やるな。\\n見かけによらず、速いじゃねえか。",
-  "en": "",
+  "en": "Not bad. You're faster than ya look.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0567-44",
   "jp": "言ったでしょう。水泳は得意なんですよ。\\nでも、やっぱり襟沢先輩、凄いっすねえ。",
-  "en": "",
+  "en": "I told you, I'm a good swimmer. But you really are amazing, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0567-45",
   "jp": "やべっ！　昼休み、終わっちまった！",
-  "en": "",
+  "en": "Crap! Lunch break's over!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0567-46",
   "jp": "行きましょう、先輩。\\n楽しかったっす！　それじゃ！",
-  "en": "",
+  "en": "Let's go, senpai. That was fun! See you!",
   "box": "message"
  },
  {
   "id": "ev0567-48",
   "jp": "（襟沢先輩にタッチの差？\\n　ってことは、水泳部主将に勝ってるの！？）",
-  "en": "",
+  "en": "(I was a fingertip behind Erizawa-senpai? Does that mean I'm faster than the captain of the Swim Club!?)",
   "box": "message"
  },
  {
   "id": "ev0567-49",
   "jp": "（やるじゃん、自分！）",
-  "en": "",
+  "en": "(Not bad, me!)",
   "box": "message"
  }
 ]

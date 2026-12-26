@@ -2,97 +2,97 @@
  {
   "id": "ev0574-19",
   "jp": "あれ？　襟沢先輩。",
-  "en": "",
+  "en": "Huh? Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0574-23",
   "jp": "ああ、{p1}か。",
-  "en": "",
+  "en": "Oh, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0574-25",
   "jp": "今、登校ですか？　もう３時間目ですよ？",
-  "en": "",
+  "en": "Are you only getting to school now? It's already third period, you know.",
   "box": "message"
  },
  {
   "id": "ev0574-27",
   "jp": "寝坊ですね。",
-  "en": "",
+  "en": "You overslept, didn't you?",
   "box": "message"
  },
  {
   "id": "ev0574-28",
   "jp": "んだよ、当たり前のように言いやがって！",
-  "en": "",
+  "en": "What the hell, don't say it like it's a given!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0574-29",
   "jp": "違うんですか？",
-  "en": "",
+  "en": "Am I wrong?",
   "box": "message"
  },
  {
   "id": "ev0574-30",
   "jp": "いや、寝坊だよ。\\n寝たの朝方だったからな。",
-  "en": "",
+  "en": "Nah, I overslept. It was near dawn when I got to bed.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0574-31",
   "jp": "そんな時間まで何してたんですか？",
-  "en": "",
+  "en": "What were you doing up that late?",
   "box": "message"
  },
  {
   "id": "ev0574-32",
   "jp": "イギリスのバンドのライブ中継があってさ。\\nすっげー尊敬してんだよね。",
-  "en": "",
+  "en": "There was a live broadcast of this British band. I've got mad respect for 'em.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0574-33",
   "jp": "へえ。よかったら今度ＣＤ貸してくださいよ。",
-  "en": "",
+  "en": "Oh yeah? If you don't mind, please lend me one of their CDs sometime.",
   "box": "message"
  },
  {
   "id": "ev0574-34",
   "jp": "アタシが持ってんのは、プレミア盤だからムリだわ。\\nすまねーな。",
-  "en": "",
+  "en": "Can't. The one I got is a rare collector's edition. Sorry.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0574-35",
   "jp": "それなら仕方ないっすね。",
-  "en": "",
+  "en": "I guess it can't be helped, then.",
   "box": "message"
  },
  {
   "id": "ev0574-36",
   "jp": "先に行きな。\\nどうせアタシは遅刻なんだ。構いやしねーよ。",
-  "en": "",
+  "en": "You go on ahead. I'm late anyway. Makes no difference to me.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0574-37",
   "jp": "じゃ、失礼します！",
-  "en": "",
+  "en": "See you later, then!",
   "box": "message"
  },
  {
   "id": "ev0574-38",
   "jp": "（結局、襟沢先輩と立ち話したのが原因で\\n　次の授業に遅刻してしまった‥‥。トホホ。）",
-  "en": "",
+  "en": "(In the end, because I'd stood around talking with Erizawa-senpai, I was late for my next class... Sob, sob.)",
   "box": "message"
  }
 ]

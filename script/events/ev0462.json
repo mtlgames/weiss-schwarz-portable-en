@@ -2,59 +2,59 @@
  {
   "id": "ev0462-19",
   "jp": "襟沢先輩、お疲れ様です。",
-  "en": "",
+  "en": "Hello, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0462-23",
   "jp": "よお、お前か。",
-  "en": "",
+  "en": "Yo, it's you.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0462-25",
   "jp": "もうすぐ卒業式ですね。\\nお世話になりました。",
-  "en": "",
+  "en": "It's almost graduation, isn't it? Thank you for looking after me.",
   "box": "message"
  },
  {
   "id": "ev0462-26",
   "jp": "何言ってんだよ。\\nあたしはお前の世話なんてしてねーよ。",
-  "en": "",
+  "en": "What're ya talkin' about? I never looked after ya.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0462-27",
   "jp": "でも、僕には数少ない上級生の知り合いですから。",
-  "en": "",
+  "en": "But you're one of the few upperclassmen I know.",
   "box": "message"
  },
  {
   "id": "ev0462-28",
   "jp": "しかし、やっと卒業だー。\\nすげえ解放された気分だぜ。",
-  "en": "",
+  "en": "Man, I'm finally graduatin'! I feel so damn free.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0462-29",
   "jp": "嬉しそうですねー。",
-  "en": "",
+  "en": "You sure look happy.",
   "box": "message"
  },
  {
   "id": "ev0462-30",
   "jp": "ハハハ、まあな。",
-  "en": "",
+  "en": "Hahaha, guess so.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0462-32",
   "jp": "（先輩はこの学園に思い入れがなさそうだな‥‥。\\n　すごく晴れ晴れとした顔をしている。）",
-  "en": "",
+  "en": "(I guess senpai has no real attachment to this academy... She looks like a huge weight's been lifted off her.)",
   "box": "message"
  }
 ]

@@ -2,156 +2,156 @@
  {
   "id": "ev0356-19",
   "jp": "（転校してきてから２ヶ月か‥‥。\\n　ここの生活にもだいぶ慣れてきたよな。）",
-  "en": "",
+  "en": "(It's been two months since I transferred here, huh...? I've gotten pretty used to life here.)",
   "box": "message"
  },
  {
   "id": "ev0356-23",
   "jp": "{given}君、どーしたの？\\nボサっとしちゃって。",
-  "en": "",
+  "en": "What's wrong, {given}-kun? You're all spaced out.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0356-25",
   "jp": "ああ、史緒ちゃんか。\\nいや、僕も学園にだいぶ慣れてきたなあって‥‥。",
-  "en": "",
+  "en": "Oh, it's you, Shio-chan. No, I was just thinking that I've gotten pretty used to the academy, too...",
   "box": "message"
  },
  {
   "id": "ev0356-26",
   "jp": "それはキケンな兆候だよ！\\n慣れてきたと思った時に事故は起きるんだよ！",
-  "en": "",
+  "en": "That's a dangerous sign! Accidents happen right when you think you've gotten used to things!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0356-27",
   "jp": "そ、そうなの！？\\n（そういえば、そんな話も聞いたことが‥‥。）",
-  "en": "",
+  "en": "R-Really!? (Come to think of it, I have heard something like that...)",
   "box": "message"
  },
  {
   "id": "ev0356-28",
   "jp": "そろそろ、{given}君にも、\\nアレを伝える時が来たのかも‥‥。",
-  "en": "",
+  "en": "Maybe the time has come to pass THAT on to you, {given}-kun...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0356-29",
   "jp": "アレ？　‥‥アレってなんだい？",
-  "en": "",
+  "en": "THAT? ...What's THAT?",
   "box": "message"
  },
  {
   "id": "ev0356-30",
   "jp": "アレと言ったら、\\nヴァイスシュヴァルツの心得に決まってるでしょ！？",
-  "en": "",
+  "en": "When I say THAT, I obviously mean the Principles of Weiss Schwarz!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0356-31",
   "jp": "（決まってたのか‥‥。）",
-  "en": "",
+  "en": "(It was obvious, huh...?)",
   "box": "message"
  },
  {
   "id": "ev0356-32",
   "jp": "それで、その心得ってどんなの？",
-  "en": "",
+  "en": "So, what are these principles?",
   "box": "message"
  },
  {
   "id": "ev0356-33",
   "jp": "ひとーつ！　常に目的意識（目標）を持つこと！\\nただバクゼンとやってたって上達はしないからね！",
-  "en": "",
+  "en": "Number ooone! Always have a sense of purpose (a goal)! You won't get any better if you just play without thinking!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0356-34",
   "jp": "な、なるほど‥‥真理だ。",
-  "en": "",
+  "en": "I-I see... How true.",
   "box": "message"
  },
  {
   "id": "ev0356-35",
   "jp": "ふたーつ！　思い込みを捨てること！",
-  "en": "",
+  "en": "Number twooo! Throw away your assumptions!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0356-36",
   "jp": "自分の価値観に縛られちゃうと、\\n貴重なアドバイスを聞き逃す時もあるからね。",
-  "en": "",
+  "en": "If you're all tied up in your own values, sometimes you'll miss out on precious advice.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0356-37",
   "jp": "うんうん‥‥真理だ。",
-  "en": "",
+  "en": "Yeah, yeah... How true.",
   "box": "message"
  },
  {
   "id": "ev0356-38",
   "jp": "みーっつ！　過信でない、本当の自信をつけること！\\nこれには、相当なやり込みが必要だよ。",
-  "en": "",
+  "en": "Number threee! Build real confidence, not overconfidence! You've gotta play a whole lot for this one.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0356-39",
   "jp": "確かに経験は自信につながるよな。‥‥真理だ。",
-  "en": "",
+  "en": "Experience does lead to confidence, all right. ...How true.",
   "box": "message"
  },
  {
   "id": "ev0356-40",
   "jp": "よーっつ！　カードを愛すること！\\nカードを愛さないと、カードからも愛されないよ。",
-  "en": "",
+  "en": "Number fouuur! Love your cards! If you don't love your cards, your cards won't love you back.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0356-41",
   "jp": "愛が幸運を招くわけか。‥‥真理だ。",
-  "en": "",
+  "en": "So love brings good luck. ...How true.",
   "box": "message"
  },
  {
   "id": "ev0356-42",
   "jp": "いつーつ！　のんびりいくことも重要だよ！",
-  "en": "",
+  "en": "Number fiiive! It's important to take it easy, too!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0356-43",
   "jp": "確かに焦るとロクなことにはならないよね。\\n‥‥真理だ！",
-  "en": "",
+  "en": "Rushing things never does lead to anything good. ...How true!",
   "box": "message"
  },
  {
   "id": "ev0356-44",
   "jp": "以上！\\n‥‥ってことで、カードゲームしよ！",
-  "en": "",
+  "en": "That's all! ...And so, let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0356-46",
   "jp": "（史緒ちゃんに叩き込まれた５つの心得のおかげで、\\n　少し強くなった気がするぞ！）",
-  "en": "",
+  "en": "(Thanks to the five principles Shio-chan drilled into me, I feel like I've gotten a little stronger!)",
   "box": "message"
  },
  {
   "id": "ev0356-47",
   "jp": "（‥‥当社比１０５％くらい！）",
-  "en": "",
+  "en": "(...About 105% compared to our previous model!)",
   "box": "message"
  }
 ]

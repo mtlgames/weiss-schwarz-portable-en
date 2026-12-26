@@ -2,60 +2,60 @@
  {
   "id": "ev0617-19",
   "jp": "史緒ちゃん、体育祭はお疲れさまだったね。",
-  "en": "",
+  "en": "Good work at the Sports Festival, Shio-chan.",
   "box": "message"
  },
  {
   "id": "ev0617-23",
   "jp": "あっ、{given}くん♪\\n体育祭は頑張ってたみたいじゃん。見てたよー。",
-  "en": "",
+  "en": "Ah, {given}-kun♪ Looks like you worked hard at the Sports Festival. I was watching.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0617-25",
   "jp": "周りは運動エリートばかりだけどさ、\\n僕だって必死に食らいついて貢献したつもりだよ。",
-  "en": "",
+  "en": "Everyone around me's an elite athlete, but I hung on for dear life, and I like to think I did my part, too.",
   "box": "message"
  },
  {
   "id": "ev0617-26",
   "jp": "うんうん♪\\n{given}くんの活躍を例えて言うなら‥‥",
-  "en": "",
+  "en": "Mm-hmm♪ If I had to compare how you did to something, {given}-kun...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0617-27",
   "jp": "レベル１のカードなのにレベル３の相手にフロント\\nアタックを仕掛けて控え室送りになっても‥‥",
-  "en": "",
+  "en": "You're only a level 1 card, but you make a Front Attack on a level 3 opponent, and even when you're sent to the waiting room...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0617-28",
   "jp": "アンコールで不死鳥のような復活を繰り返す‥‥。",
-  "en": "",
+  "en": "You Encore and come back like a phoenix, over and over again...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0617-29",
   "jp": "‥‥そんな頑張りだったよ、{given}くんは！",
-  "en": "",
+  "en": "...That's how hard you fought, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0617-30",
   "jp": "（わかりにくい例えだったけど‥‥、\\n　史緒ちゃん、一つだけツッコミを入れたい。）",
-  "en": "",
+  "en": "(It wasn't an easy comparison to follow, but... Shio-chan, there's just one thing I want to say.)",
   "box": "message"
  },
  {
   "id": "ev0617-31",
   "jp": "（僕ってレベル１ですか！！）",
-  "en": "",
+  "en": "(I'm level 1!?)",
   "box": "message"
  }
 ]

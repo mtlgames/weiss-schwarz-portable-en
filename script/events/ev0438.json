@@ -2,33 +2,33 @@
  {
   "id": "ev0438-31",
   "jp": "わたしの運命の人への愛が詰められておる。\\n心して食すがよい。",
-  "en": "",
+  "en": "It is filled with my love for my destined one. Savor it with all due reverence.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0438-33",
   "jp": "そ、そうなんだ。\\nじゃあ、そのように食べるよ。",
-  "en": "",
+  "en": "I-Is that right? Then I'll be sure to eat it that way.",
   "box": "message"
  },
  {
   "id": "ev0438-34",
   "jp": "うむ。‥‥ではまたな、{given}よ。",
-  "en": "",
+  "en": "Mm. ...Then until next time, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0438-36",
   "jp": "（アリアからのチョコをもらえるなんて、\\n　嬉しいよな‥‥。）",
-  "en": "",
+  "en": "(Getting chocolate from Aria sure makes me happy...)",
   "box": "message"
  },
  {
   "id": "ev0438-37",
   "jp": "（‥‥取り扱いマニュアルが付いてるのが、\\n　気になるけど。）",
-  "en": "",
+  "en": "(...Though it bothers me that it came with an instruction manual.)",
   "box": "message"
  }
 ]

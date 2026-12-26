@@ -2,164 +2,164 @@
  {
   "id": "ev0068-20",
   "jp": "（おっ、いたいた‥‥。）",
-  "en": "",
+  "en": "(Oh, there she is...)",
   "box": "message"
  },
  {
   "id": "ev0068-23",
   "jp": "やっぱり、ここでしたか、呉尾先輩。",
-  "en": "",
+  "en": "I thought I'd find you here, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0068-25",
   "jp": "あっ、{family}君。なにか、ご用でしょうか？",
-  "en": "",
+  "en": "Ah, {family}-kun. Is there something I can do for you?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0068-27",
   "jp": "今日、ホワイトデーでしょう？\\nだから、はい、これ、チョコのお返しです。",
-  "en": "",
+  "en": "Today's White Day, right? So here, this is to thank you for the chocolate.",
   "box": "message"
  },
  {
   "id": "ev0068-28",
   "jp": "ありがとうございます。\\nこんないい物を頂いてしまって‥‥。",
-  "en": "",
+  "en": "Thank you very much. What a lovely thing to give me...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0068-30",
   "jp": "あ‥‥それじゃ、僕はこれで。",
-  "en": "",
+  "en": "Ah... Well, I'll be off, then.",
   "box": "message"
  },
  {
   "id": "ev0068-31",
   "jp": "うっ‥‥！？",
-  "en": "",
+  "en": "Ow...!?",
   "box": "message"
  },
  {
   "id": "ev0068-34",
   "jp": "あ、いえ‥‥ご心配なく。\\nちょっと目にゴミが入っただけですから‥‥。",
-  "en": "",
+  "en": "Ah, no... Please don't worry. I just got something in my eye, that's all...",
   "box": "message"
  },
  {
   "id": "ev0068-35",
   "jp": "見せてください。",
-  "en": "",
+  "en": "Please let me see.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0068-37",
   "jp": "え？　あ、はい‥‥。",
-  "en": "",
+  "en": "Huh? Ah, okay...",
   "box": "message"
  },
  {
   "id": "ev0068-40",
   "jp": "（うわ‥‥先輩の顔が近い‥‥。）",
-  "en": "",
+  "en": "(Whoa... Senpai's face is so close...)",
   "box": "message"
  },
  {
   "id": "ev0068-41",
   "jp": "ああ‥‥これですね。\\nこれくらいでしたら、すぐ洗い流せるかと思います。",
-  "en": "",
+  "en": "Ah... Here it is. Something this small should wash right out, I think.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0068-43",
   "jp": "そ、そうですか‥‥。\\nそれはよかった‥‥ははは‥‥。",
-  "en": "",
+  "en": "O-Oh, really...? That's a relief... Hahaha...",
   "box": "message"
  },
  {
   "id": "ev0068-44",
   "jp": "あ、私、新品の目薬を持ってますから、\\n差してあげますね。",
-  "en": "",
+  "en": "Oh, I have some brand-new eye drops with me, so let me put them in for you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0068-46",
   "jp": "あ、こんなの水で充分っスから‥‥。\\n（他の人に目薬差されるの、苦手なんだよな‥‥。）",
-  "en": "",
+  "en": "Ah, water will do just fine for this... (I can't stand having someone else put drops in my eyes...)",
   "box": "message"
  },
  {
   "id": "ev0068-47",
   "jp": "そんな遠慮なさらずに‥‥。",
-  "en": "",
+  "en": "Please, there is no need to hold back...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0068-49",
   "jp": "えっ？　あっ、いやっ、その‥‥。",
-  "en": "",
+  "en": "Huh? Oh, no, it's just, um...",
   "box": "message"
  },
  {
   "id": "ev0068-50",
   "jp": "！？\\n（足元が‥‥ツルン‥‥と‥‥した？）",
-  "en": "",
+  "en": "!? (Did my foot just... go... whoops...?)",
   "box": "message"
  },
  {
   "id": "ev0068-51",
   "jp": "‥‥って、おっとっとっと‥‥。",
-  "en": "",
+  "en": "...Whoa, whoa, whoa, whoa...",
   "box": "message"
  },
  {
   "id": "ev0068-52",
   "jp": "あっ、危ないですわ！",
-  "en": "",
+  "en": "Oh, look out!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0068-54",
   "jp": "う、うわわっ‥‥！？",
-  "en": "",
+  "en": "Wh-Whoooa...!?",
   "box": "message"
  },
  {
   "id": "ev0068-55",
   "jp": "（プールへ落ちたせいで、目のゴミは取れたものの、\\n　他のお返し分は、渡すには忍びない姿と化した。）",
-  "en": "",
+  "en": "(Falling into the pool did wash out my eye, but it left the rest of my return gifts in no state to give to anyone.)",
   "box": "message"
  },
  {
   "id": "ev0068-56",
   "jp": "（‥‥まあ、呉尾先輩に返せただけでも、\\n　よしとするか‥‥。）",
-  "en": "",
+  "en": "(...Well, at least I got to give Kureo-senpai hers. I'll count that as a win...)",
   "box": "message"
  },
  {
   "id": "ev0068-57",
   "jp": "（‥‥とまあ、こんな感じに\\n　ホワイトデーは終わっていった‥‥。）",
-  "en": "",
+  "en": "(...And so, that's more or less how White Day came to an end...)",
   "box": "message"
  },
  {
   "id": "ev0068-58",
   "jp": "（ちなみに、渡せなくなったお菓子は、\\n　僕が美味しく頂きました。）",
-  "en": "",
+  "en": "(By the way, the sweets I couldn't give away were enjoyed to the last crumb. By me.)",
   "box": "message"
  },
  {
   "id": "ev0068-61",
   "jp": "体力が少し上がった\\n魅力が少し上がった",
-  "en": "",
+  "en": "Stamina rose a little{br}Charm rose a little",
   "box": "message"
  }
 ]

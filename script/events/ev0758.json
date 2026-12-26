@@ -2,235 +2,235 @@
  {
   "id": "ev0758-22",
   "jp": "（借りてた本を今日中に返さないとな。\\n　でないと明日天珀さんに怒られちゃうよ。）",
-  "en": "",
+  "en": "(I've got to return the book I borrowed by the end of today. Otherwise, Ameku-san will be mad at me tomorrow.)",
   "box": "message"
  },
  {
   "id": "ev0758-26",
   "jp": "{given}さん！\\nここで会ったが百年目っす！",
-  "en": "",
+  "en": "{given}-san! At last we meet! This is where ya meet your end!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0758-28",
   "jp": "え？　いつから僕、\\n{eg}の仇になっちゃったの？",
-  "en": "",
+  "en": "Huh? Since when am I your sworn enemy, {eg}?",
   "box": "message"
  },
  {
   "id": "ev0758-29",
   "jp": "にゃはは♪　昨日見た時代劇のセリフっすよ。\\n誰かに言ってみたくて、つい。",
-  "en": "",
+  "en": "Nyahaha♪ It's a line from a samurai drama I saw yesterday. I was just itchin' to say it to somebody.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0758-31",
   "jp": "なるほど、まあ僕相手なら別に構わないよ。",
-  "en": "",
+  "en": "I see. Well, I don't mind if it's me.",
   "box": "message"
  },
  {
   "id": "ev0758-32",
   "jp": "（これは、カンフー映画見た後に\\n　思わず真似したくなるのと同じ心理だな。）",
-  "en": "",
+  "en": "(It's like how you can't help imitating the moves after you watch a kung fu movie.)",
   "box": "message"
  },
  {
   "id": "ev0758-33",
   "jp": "ああ、僕はこれからこの本返しに行くんだけど、\\n{eg}も一緒にどう？",
-  "en": "",
+  "en": "Oh, I'm on my way to return this book. Want to come with me, {eg}?",
   "box": "message"
  },
  {
   "id": "ev0758-34",
   "jp": "御同行させてもらうでござんす。あちきも、\\n雑誌の最新号読みに行く予定だったんでさぁ。",
-  "en": "",
+  "en": "I'd be right honored to ride along, pardner. I was fixin' to go read the latest issue of a magazine myself.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0758-35",
   "jp": "そっか、なら行こうか。",
-  "en": "",
+  "en": "Okay, let's go, then.",
   "box": "message"
  },
  {
   "id": "ev0758-36",
   "jp": "へい！",
-  "en": "",
+  "en": "Aye aye!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0758-37",
   "jp": "（これで肩の荷が下りたな。\\n　{eg}は最新雑誌コーナーだっけ？）",
-  "en": "",
+  "en": "(That's a load off my shoulders. {eg}'s in the new magazine corner, I think?)",
   "box": "message"
  },
  {
   "id": "ev0758-38",
   "jp": "（あ‥‥{eg}とアリア‥‥。\\n　雑誌コーナーにふたりきりとは‥‥。）",
-  "en": "",
+  "en": "(Ah... {eg} and Aria... Just the two of them, in the magazine corner...)",
   "box": "message"
  },
  {
   "id": "ev0758-39",
   "jp": "お待たせ、{eg}。アリアと一緒だったんだ。\\nアリアもこんにちは。",
-  "en": "",
+  "en": "Sorry to keep you waiting, {eg}. So you were with Aria. Hello to you too, Aria.",
   "box": "message"
  },
  {
   "id": "ev0758-40",
   "jp": "いえいえ、全然待ってないっすよ。\\nそもそもここで雑誌読むのが目的ですし。",
-  "en": "",
+  "en": "Nah, I wasn't waitin' at all. I came here to read magazines in the first place, ya know.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0758-43",
   "jp": "おお、{given}ではないか。こんな所で\\n出会うとは、さすがは我が運命の人なのだ。",
-  "en": "",
+  "en": "Oho, if it is not {given}. To meet you in a place like this... That is my destined one for you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0758-45",
   "jp": "{eg}は‥‥読んでるのは特撮雑誌か。\\nで、アリアは‥‥オカルト雑誌、かな？",
-  "en": "",
+  "en": "{eg}, you're reading... a superhero show magazine. And Aria's is... an occult magazine, maybe?",
   "box": "message"
  },
  {
   "id": "ev0758-46",
   "jp": "そうなのだ。この本はオカルトの見地から世の中の\\nあらゆる事象を検証している良書なのだ。",
-  "en": "",
+  "en": "Indeed. This is a fine publication that examines every phenomenon in the world from the standpoint of the occult.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0758-47",
   "jp": "と、いう訳で、{given}はこちらに来て\\nわたしと共にこの本を読むのがよかろう。",
-  "en": "",
+  "en": "And so, {given}, you had best come over here and read it together with me.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0758-48",
   "jp": "なら、{given}さんもアリアちゃんも私と\\n映画化する特撮の最新情報をチェックするっす。",
-  "en": "",
+  "en": "Then {given}-san and Aria-chan should both join me and check out the latest on the superhero shows gettin' movies!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0758-49",
   "jp": "映画なら普段観てない人でも、気軽に観れる上に\\n魅力がギュッと凝縮されてて楽しいっすよ♪",
-  "en": "",
+  "en": "With a movie, even folks who don't usually watch can jump right in, and all the charm's packed in tight, so it's fun♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0758-50",
   "jp": "いや、デカ乳のいうことなどに惑わされるでない。\\nこの『恐怖！吸血生物特集』などは‥‥",
-  "en": "",
+  "en": "No, do not be led astray by the likes of this big lummox. This 'Terror! Bloodsucking Creatures Special,' for one...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0758-51",
   "jp": "全世界の吸血生物及び吸血伝承が網羅された\\n永久保存必死の特集なのだぞ！",
-  "en": "",
+  "en": "is a feature to be preserved for all eternity, covering every bloodsucking creature and vampire legend in the world!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0758-52",
   "jp": "第一、何故わたしが特撮雑誌を読まねばならんのだ。",
-  "en": "",
+  "en": "In the first place, why must I read a superhero show magazine?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0758-53",
   "jp": "そんなつれないっすよ～。\\nこれならきっとアリアちゃんも気にいると思うよ♪",
-  "en": "",
+  "en": "Awww, don't be so cooold! I bet even you'd like this one, Aria-chan♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0758-54",
   "jp": "この、悲劇の吸血植物怪人が大暴れする\\n感動巨編、『帰ってきた第７２号』っす！",
-  "en": "",
+  "en": "It's 'The Return of No. 72,' a movin' epic where a tragic bloodsuckin' plant monster goes on a rampage!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0758-55",
   "jp": "１０２分に凝縮された愛と勇気と涙とアクションに\\n夢中になること間違いなしの名作だっちゃ♪",
-  "en": "",
+  "en": "Love, courage, tears and action, all packed into 102 minutes! It's a masterpiece that'll hook ya for sure, darlin'♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0758-56",
   "jp": "なので{given}さん、アリアちゃんと一緒に\\nこの雑誌を読むのがいいっすよ♪",
-  "en": "",
+  "en": "So, {given}-san, you oughta read this magazine together with Aria-chan♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0758-57",
   "jp": "いいや、こっちなのだ。",
-  "en": "",
+  "en": "No, it shall be this one.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0758-58",
   "jp": "え～と‥‥。\\n（もう帰ろうと思ってたんだけど‥‥どうしよう。）",
-  "en": "",
+  "en": "Ummm... (I was thinking of heading home already... What do I do?)",
   "box": "message"
  },
  {
   "id": "ev0758-59",
   "jp": "（結局、どちらかを無下にするわけにもいかず、\\n　両方の雑誌を３人で読むことになった。）",
-  "en": "",
+  "en": "(In the end, I couldn't just brush either of them off, so the three of us read both magazines.)",
   "box": "message"
  },
  {
   "id": "ev0758-60",
   "jp": "（そして、専門家レベルで詳しいふたりの解説者の\\n　分かりやすくも濃い説明を受けているうちに‥‥）",
-  "en": "",
+  "en": "(And while I listened to the clear but intense explanations of two commentators with expert-level knowledge...)",
   "box": "message"
  },
  {
   "id": "ev0758-61",
   "jp": "（閉館時間を迎えてしまった‥‥。）",
-  "en": "",
+  "en": "(closing time rolled around...)",
   "box": "message"
  },
  {
   "id": "ev0758-62",
   "jp": "（そんな最中、感じたことは‥‥）",
-  "en": "",
+  "en": "(And in the middle of all that, what I felt was...)",
   "box": "message"
  },
  {
   "id": "ev0758-63",
   "jp": "（{eg}は、アリアと\\n　仲良くしようとしている気がするけど‥‥）",
-  "en": "",
+  "en": "(that {eg} seems to be trying to get along with Aria...)",
   "box": "message"
  },
  {
   "id": "ev0758-64",
   "jp": "（逆にアリアは、{eg}を遠ざけようと\\n　しているように思えた、ということ。）",
-  "en": "",
+  "en": "(while Aria, on the other hand, seemed to be trying to keep {eg} at a distance.)",
   "box": "message"
  },
  {
   "id": "ev0758-65",
   "jp": "（同じクラスなんだし、\\n　仲良くしてくれればいいんだけどなあ‥‥。）",
-  "en": "",
+  "en": "(They're in the same class, so I wish they'd just be friends...)",
   "box": "message"
  }
 ]

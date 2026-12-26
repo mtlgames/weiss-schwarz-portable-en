@@ -2,156 +2,156 @@
  {
   "id": "ev0653-23",
   "jp": "‥‥くん‥‥。",
-  "en": "",
+  "en": "...-kun...",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0653-24",
   "jp": "（‥‥ん？　今、涼花の声が聞こえたような‥‥。）",
-  "en": "",
+  "en": "(...Hm? I thought I just heard Suzuka's voice...)",
   "box": "message"
  },
  {
   "id": "ev0653-25",
   "jp": "‥‥そろそろ起きてよ。",
-  "en": "",
+  "en": "...Come on, wake up already.",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0653-27",
   "jp": "んっん～～‥‥あれ？",
-  "en": "",
+  "en": "Mmm, mmmmm... Huh?",
   "box": "message"
  },
  {
   "id": "ev0653-29",
   "jp": "あ‥‥やっと起きた。\\n次、{given}くんのターンだよ。",
-  "en": "",
+  "en": "Ah... You're finally awake. It's your turn next, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0653-31",
   "jp": "‥‥ああ、そうか。\\n僕、思考中に眠っちゃったのか‥‥。ごめんよ。",
-  "en": "",
+  "en": "...Oh, right. I fell asleep while I was thinking... Sorry.",
   "box": "message"
  },
  {
   "id": "ev0653-32",
   "jp": "だいぶ疲れてるみたいだけど大丈夫？",
-  "en": "",
+  "en": "You seem really tired. Are you okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0653-33",
   "jp": "もうすぐカップ戦だから。\\n自主トレに気合が入りすぎちゃったのかも‥‥。",
-  "en": "",
+  "en": "The Cup Tournament's coming up soon. Maybe I got a little too fired up with my training...",
   "box": "message"
  },
  {
   "id": "ev0653-34",
   "jp": "でも、体調崩したら本番で力出せないよ？",
-  "en": "",
+  "en": "But if you make yourself sick, you won't be able to do your best when it counts, you know?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0653-36",
   "jp": "わかってるよ‥‥。\\nでもさ、どんなにイメトレしても不安なんだよ。",
-  "en": "",
+  "en": "I know... But no matter how much mental training I do, I'm still worried.",
   "box": "message"
  },
  {
   "id": "ev0653-37",
   "jp": "じゃあ、{given}くんに、\\nとっておきのものを貸してあげるね。",
-  "en": "",
+  "en": "Then I'll lend you something really special, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0653-39",
   "jp": "これって‥‥鈴のキーホルダー？",
-  "en": "",
+  "en": "Is this... a bell keychain?",
   "box": "message"
  },
  {
   "id": "ev0653-40",
   "jp": "うん。私の幸運のお守り。\\n{given}くんに持っててもらいたいんだ。",
-  "en": "",
+  "en": "Yep. It's my lucky charm. I want you to hold on to it, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0653-42",
   "jp": "幸運の‥‥。",
-  "en": "",
+  "en": "Your lucky...",
   "box": "message"
  },
  {
   "id": "ev0653-43",
   "jp": "返品は受け付けないから。\\nだから、きちんと休養は取ること！　いい？",
-  "en": "",
+  "en": "No returns accepted. So make sure you get some proper rest! Okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0653-45",
   "jp": "ああ、うん‥‥わかったよ。\\nありがとう、涼花。この見返りは‥‥",
-  "en": "",
+  "en": "Oh, yeah... Okay. Thank you, Suzuka. To repay you for this, I'll...",
   "box": "message"
  },
  {
   "id": "ev0653-46",
   "jp": "見返りは、私に勝利をプレゼントすること！\\n‥‥で、どうかな？",
-  "en": "",
+  "en": "You can repay me by giving me a victory! ...So, how about it?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0653-47",
   "jp": "こっちとしても、最初からそのつもりさ！",
-  "en": "",
+  "en": "That's what I was planning to do from the start!",
   "box": "message"
  },
  {
   "id": "ev0653-48",
   "jp": "ふふ‥‥頼もしいね。\\n{given}くんと一緒ならきっと勝てるよ‥‥。",
-  "en": "",
+  "en": "Hehe... That's reassuring. I'm sure we can win if I'm with you, {given}-kun...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0653-50",
   "jp": "誰がなんと言おうと、そう思える。だって、絶対に\\n揺るがないもの。私の‥‥一番大事なこの想いは。",
-  "en": "",
+  "en": "No matter what anybody says, I believe that. Because it'll never, ever waver. This feeling of mine... the one I treasure most.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0653-51",
   "jp": "涼花‥‥ありがとう。\\n僕も涼花と力を合わせるなら、もう迷わない。",
-  "en": "",
+  "en": "Suzuka... Thank you. If I'm joining forces with you, I won't hesitate anymore, either.",
   "box": "message"
  },
  {
   "id": "ev0653-53",
   "jp": "（‥‥‥‥涼花。）",
-  "en": "",
+  "en": "(.........Suzuka.)",
   "box": "message"
  },
  {
   "id": "ev0653-54",
   "jp": "（こうして、僕は\\n　新たな決意を胸にカップ戦へ挑むことになった。）",
-  "en": "",
+  "en": "(And so, with a new resolve in my heart, I went on to take on the Cup Tournament.)",
   "box": "message"
  },
  {
   "id": "ev0653-55",
   "jp": "（涼花と一緒に戦うんだ、\\n　無様な姿は見せられないよな、絶対！）",
-  "en": "",
+  "en": "(I'll be fighting alongside Suzuka. No way can I let her see me looking pathetic!)",
   "box": "message"
  }
 ]

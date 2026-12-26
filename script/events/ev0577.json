@@ -2,72 +2,72 @@
  {
   "id": "ev0577-19",
   "jp": "あっ、襟沢先輩。",
-  "en": "",
+  "en": "Ah, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0577-23",
   "jp": "ああ、えーと‥‥。\\n{p1}だったか。",
-  "en": "",
+  "en": "Oh, uh... {p1}, was it?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0577-25",
   "jp": "出来れば、名前を覚えて頂けると嬉しいっす。",
-  "en": "",
+  "en": "It'd make me happy if you could remember my name.",
   "box": "message"
  },
  {
   "id": "ev0577-26",
   "jp": "で、あたしに何か用か？",
-  "en": "",
+  "en": "So, ya need me for somethin'?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0577-27",
   "jp": "いや、こんな場所で会うなんて珍しいなと思って。\\n先輩の次の授業って何ですか？",
-  "en": "",
+  "en": "No, I just thought it was unusual to run into you in a place like this. What class do you have next, senpai?",
   "box": "message"
  },
  {
   "id": "ev0577-28",
   "jp": "あー、まあ自己学習ってヤツだな。",
-  "en": "",
+  "en": "Ahh, well, it's what ya might call self-study.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0577-29",
   "jp": "サボりっすか？",
-  "en": "",
+  "en": "You're skipping?",
   "box": "message"
  },
  {
   "id": "ev0577-30",
   "jp": "単位は足りているし、どうってことねえよ。",
-  "en": "",
+  "en": "I got enough credits, so it's no big deal.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0577-31",
   "jp": "ほどほどにしてくださいよ。",
-  "en": "",
+  "en": "Please don't overdo it.",
   "box": "message"
  },
  {
   "id": "ev0577-32",
   "jp": "わーってるって。\\nじゃあ、あたしは行くわ。",
-  "en": "",
+  "en": "I know, I know. Well, I'm off.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0577-34",
   "jp": "お疲れさまでーす。",
-  "en": "",
+  "en": "See you, senpai.",
   "box": "message"
  }
 ]

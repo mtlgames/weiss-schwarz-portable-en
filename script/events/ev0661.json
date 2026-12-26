@@ -2,193 +2,193 @@
  {
   "id": "ev0661-23",
   "jp": "あれ？　アリアなにしてるの？",
-  "en": "",
+  "en": "Huh? What are you doing, Aria?",
   "box": "message"
  },
  {
   "id": "ev0661-24",
   "jp": "下に紫色の布なんて敷いたり、\\nろうそくなんて立ててさ。",
-  "en": "",
+  "en": "You've got a purple cloth spread out under you, and candles set up, and everything.",
   "box": "message"
  },
  {
   "id": "ev0661-26",
   "jp": "失敗‥‥したのだ。",
-  "en": "",
+  "en": "It has... failed.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0661-28",
   "jp": "え？　も、もしかして、僕が声かけたせいで\\nなにか間違えちゃった？",
-  "en": "",
+  "en": "Huh? D-Don't tell me I made you mess something up by talking to you?",
   "box": "message"
  },
  {
   "id": "ev0661-29",
   "jp": "ごめん、アリア！",
-  "en": "",
+  "en": "I'm sorry, Aria!",
   "box": "message"
  },
  {
   "id": "ev0661-30",
   "jp": "いや、いいのだ。{given}の声を聞いて、\\nつい嬉しくなってしまったわたしが悪いのだ。",
-  "en": "",
+  "en": "No, it is all right. I am the one at fault, for growing happy when I heard your voice, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0661-31",
   "jp": "それでも、なんか悪いよ。\\n‥‥それで、なにしてたの？",
-  "en": "",
+  "en": "I still feel kind of bad about it. ...So, what were you doing?",
   "box": "message"
  },
  {
   "id": "ev0661-32",
   "jp": "降霊術を試していたのだ。\\nここでするとよいと、天啓を受けてな。",
-  "en": "",
+  "en": "I was attempting a seance. I received a revelation from heaven that this would be a good place for it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0661-33",
   "jp": "降霊術？",
-  "en": "",
+  "en": "A seance?",
   "box": "message"
  },
  {
   "id": "ev0661-34",
   "jp": "霊を呼び寄せて、その声を聞く術だ。",
-  "en": "",
+  "en": "It is the art of summoning a spirit and hearing its voice.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0661-35",
   "jp": "そっか。",
-  "en": "",
+  "en": "I see.",
   "box": "message"
  },
  {
   "id": "ev0661-36",
   "jp": "（本当に悪いことしちゃったな、理解できないけど\\n　アリアには大切なことだったんだろうし。）",
-  "en": "",
+  "en": "(I really did a bad thing. I don't understand it, but I'm sure it was important to Aria.)",
   "box": "message"
  },
  {
   "id": "ev0661-37",
   "jp": "ああ、それじゃあまたね、アリア。\\n今度埋め合わせに食堂でおごるよ。",
-  "en": "",
+  "en": "Well, I'll see you later, Aria. I'll treat you at the cafeteria sometime to make it up to you.",
   "box": "message"
  },
  {
   "id": "ev0661-38",
   "jp": "そうか、そういうことなら\\nごちそうになるのだ。楽しみなのだ！",
-  "en": "",
+  "en": "I see. If that is so, then I shall let you treat me. I look forward to it!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0661-39",
   "jp": "はは、それじゃあね。",
-  "en": "",
+  "en": "Haha, see you, then.",
   "box": "message"
  },
  {
   "id": "ev0661-40",
   "jp": "ん‥‥？\\nこのろうそくの溶け方‥‥成功‥‥していた？",
-  "en": "",
+  "en": "Hm...? The way these candles have melted... Did it... succeed?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0661-42",
   "jp": "（その後、授業を受けていると\\n　急にカタカタという音が教室中に鳴り響いた。）",
-  "en": "",
+  "en": "(Later, while I was in class, a rattling sound suddenly rang out all through the room.)",
   "box": "message"
  },
  {
   "id": "ev0661-43",
   "jp": "（落ち着けと声を上げる先生の横で、チョークと\\n　黒板消しが飛び上がり、先生の腰は抜けた。）",
-  "en": "",
+  "en": "(As the teacher called for calm, the chalk and erasers flew up nearby. The teacher's knees buckled.)",
   "box": "message"
  },
  {
   "id": "ev0661-44",
   "jp": "（それからはもう、しっちゃかめっちゃかだった。）",
-  "en": "",
+  "en": "(After that, it was total pandemonium.)",
   "box": "message"
  },
  {
   "id": "ev0661-45",
   "jp": "（ノートや教科書は飛び交い、椅子はダンスを始め、\\n　掃除用具は暴れ出してガラスを割った。）",
-  "en": "",
+  "en": "(Notebooks and textbooks flew around, chairs started to dance, and the cleaning tools went wild and broke the windows.)",
   "box": "message"
  },
  {
   "id": "ev0661-46",
   "jp": "（誰にも触れられていない物が動き出す、\\n　ポルターガイスト現象が起きたのだ。）",
-  "en": "",
+  "en": "(Things nobody was touching had started to move. It was a poltergeist.)",
   "box": "message"
  },
  {
   "id": "ev0661-47",
   "jp": "（そんな中でも、必死にみんなをまとめて\\n　パニックを防いでいた天珀さんと‥‥）",
-  "en": "",
+  "en": "(Even in the middle of all that, Ameku-san did all she could to keep everyone together and prevent a panic...)",
   "box": "message"
  },
  {
   "id": "ev0661-48",
   "jp": "（飛び交う物たちを片っ端から迎撃して、\\n　みんなを守り抜いた柴さんの活躍もあって‥‥）",
-  "en": "",
+  "en": "(And Shiba-san struck down the flying objects one after another, and protected everyone to the end...)",
   "box": "message"
  },
  {
   "id": "ev0661-49",
   "jp": "（被害はなんとか、奇跡的に物だけに止まった。）",
-  "en": "",
+  "en": "(Thanks to the two of them, by some miracle, only objects got damaged.)",
   "box": "message"
  },
  {
   "id": "ev0661-50",
   "jp": "（そのせいで、２年２組は臨時休校となって\\n　その日は早々と寮に戻った。）",
-  "en": "",
+  "en": "(Because of it, Class 2-2 was let out for the day, and I went back to the dorm early.)",
   "box": "message"
  },
  {
   "id": "ev0661-51",
   "jp": "（翌日、そのことをアリアに話すと、\\n　珍しくバツが悪そうに話してくれた。）",
-  "en": "",
+  "en": "(When I told Aria about it the next day, she explained, looking uncharacteristically guilty.)",
   "box": "message"
  },
  {
   "id": "ev0661-52",
   "jp": "（昼休みの時に、呼び寄せていた霊が\\n　僕にくっついて行ってしまって‥‥）",
-  "en": "",
+  "en": "(The spirit she'd summoned during lunch break must have latched on to me and come along...)",
   "box": "message"
  },
  {
   "id": "ev0661-53",
   "jp": "（教室で大暴れしてしまったのだろうと。）",
-  "en": "",
+  "en": "(And then gone on a rampage in the classroom, she said.)",
   "box": "message"
  },
  {
   "id": "ev0661-55",
   "jp": "（その日から一週間、僕は朝早く起きて\\n　教室の掃除をすることに決めた。）",
-  "en": "",
+  "en": "(I decided that for a week from that day, I'd get up early every morning and clean the classroom.)",
   "box": "message"
  },
  {
   "id": "ev0661-56",
   "jp": "（なんと、その話をした翌日から、アリアも一緒に\\n　手伝ってくれたのは、嬉しい誤算だった。）",
-  "en": "",
+  "en": "(And to my happy surprise, starting the day after we had that talk, Aria came and helped me, too.)",
   "box": "message"
  },
  {
   "id": "ev0661-57",
   "jp": "（天珀さんは、その光景を見て\\n　首を傾げていたけど。）",
-  "en": "",
+  "en": "(Though Ameku-san tilted her head in puzzlement at the sight.)",
   "box": "message"
  }
 ]

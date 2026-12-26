@@ -2,160 +2,160 @@
  {
   "id": "ev0517-21",
   "jp": "{family}君、ごきげんよう。\\n今、お時間ありますか？",
-  "en": "",
+  "en": "Good day to you, {family}-kun. Do you have a moment?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0517-25",
   "jp": "あっ、呉尾先輩、こんにちは。\\n大丈夫ですよ。何か用事ですか？",
-  "en": "",
+  "en": "Oh, hello, Kureo-senpai. Sure. Did you need something?",
   "box": "message"
  },
  {
   "id": "ev0517-27",
   "jp": "実はこれをお渡ししようと思って。\\n実家から送られてきたのですが、余ってしまって。",
-  "en": "",
+  "en": "You see, I wanted to give you this. My family sent it to me, but there was more than I could use.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0517-29",
   "jp": "はあ、ありがとうございます。\\n（お、重っ。）",
-  "en": "",
+  "en": "Oh, uh, thank you. (Th-This is heavy.)",
   "box": "message"
  },
  {
   "id": "ev0517-30",
   "jp": "実家が所有している山で採れたマツタケです。",
-  "en": "",
+  "en": "They are matsutake mushrooms, picked on a mountain my family owns.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0517-32",
   "jp": "あ、ありがとうございます。",
-  "en": "",
+  "en": "Th-Thank you.",
   "box": "message"
  },
  {
   "id": "ev0517-33",
   "jp": "（見たこともないような量のマツタケだ。\\n　所有している山って‥‥どんだけ広いんだ！？）",
-  "en": "",
+  "en": "(I've never seen this many matsutake in my life. And a mountain they own...? How much land do they have!?)",
   "box": "message"
  },
  {
   "id": "ev0517-34",
   "jp": "私には量が多くて、お裾わけしようと思ったんです。\\nご迷惑でしたか？",
-  "en": "",
+  "en": "They were too many for me, so I thought I would share them. Is it a bother?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0517-35",
   "jp": "いやいや、マツタケなんて全然食べたことないので、\\nめちゃくちゃ嬉しいですよ！",
-  "en": "",
+  "en": "No, no, not at all! I've never even eaten matsutake before, so I'm super happy!",
   "box": "message"
  },
  {
   "id": "ev0517-36",
   "jp": "本当にいいんですか？",
-  "en": "",
+  "en": "Is it really okay?",
   "box": "message"
  },
  {
   "id": "ev0517-37",
   "jp": "はい。いつも{family}君には、\\nお世話になっていますから。",
-  "en": "",
+  "en": "Yes. You are always so good to me, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0517-38",
   "jp": "ありがとうございます！\\n早速、寮に戻って頂こうと思います。",
-  "en": "",
+  "en": "Thank you! I'm going to go right back to the dorm and dig in.",
   "box": "message"
  },
  {
   "id": "ev0517-39",
   "jp": "（しかし、すごい量のマツタケだな。\\n　贅沢に独り占めしちゃいますかね！）",
-  "en": "",
+  "en": "(Still, that's an incredible amount of matsutake. I think I'll treat myself and have them all to myself!)",
   "box": "message"
  },
  {
   "id": "ev0517-40",
   "jp": "（焼いて香りを楽しみ、醤油で食しますかね！\\n　確か、押入れに網があったよな‥‥。）",
-  "en": "",
+  "en": "(I'll grill them, savor the aroma, and eat them with soy sauce! I'm pretty sure there was a grill in the closet...)",
   "box": "message"
  },
  {
   "id": "ev0517-41",
   "jp": "（さあ、頂いちゃいますかね！）",
-  "en": "",
+  "en": "(All right, time to dig in!)",
   "box": "message"
  },
  {
   "id": "ev0517-42",
   "jp": "（こんな時間に誰だ？\\n　いいところなのに！）",
-  "en": "",
+  "en": "(Who is it at this hour? Just when I was getting to the good part!)",
   "box": "message"
  },
  {
   "id": "ev0517-43",
   "jp": "はーい。今行きますよー。",
-  "en": "",
+  "en": "Yeah, yeah. I'm coming.",
   "box": "message"
  },
  {
   "id": "ev0517-44",
   "jp": "あれ、{kishi}？",
-  "en": "",
+  "en": "Oh, {kishi}?",
   "box": "message"
  },
  {
   "id": "ev0517-46",
   "jp": "よー、{p2}。\\nお前の部屋から凄いイイ匂いが漂ってくるんだけど？",
-  "en": "",
+  "en": "Hey, {p2}. There's an amazing smell coming from your room, you know?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0517-47",
   "jp": "一体、何を‥‥。",
-  "en": "",
+  "en": "What the heck are you...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0517-48",
   "jp": "うおっ！　何だこのマツタケの量は！？",
-  "en": "",
+  "en": "Whoa! What's with all this matsutake!?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0517-49",
   "jp": "いや‥‥これは‥‥、\\n決して独り占めしようとしていた訳ではなく‥‥。",
-  "en": "",
+  "en": "No... This is... I definitely wasn't trying to keep it all to myself or anything...",
   "box": "message"
  },
  {
   "id": "ev0517-50",
   "jp": "おーい、皆ー！\\n聞いてくれー！",
-  "en": "",
+  "en": "Heyyy, everybody! Listen up!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0517-51",
   "jp": "（学生寮の皆が僕の部屋に押し掛けて、\\n　全員にマツタケを振る舞うことになった‥‥。）",
-  "en": "",
+  "en": "(Everyone in the dorm came barging into my room, and I ended up treating the whole lot of them to matsutake...)",
   "box": "message"
  },
  {
   "id": "ev0517-52",
   "jp": "（僕の分は最後に残った焦げた一切れ‥‥。\\n　うー、切ない。）",
-  "en": "",
+  "en": "(All that was left for me was one last burnt slice... Ugh, this hurts.)",
   "box": "message"
  }
 ]

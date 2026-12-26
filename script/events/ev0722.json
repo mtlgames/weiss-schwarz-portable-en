@@ -2,218 +2,218 @@
  {
   "id": "ev0722-21",
   "jp": "（さてと‥‥現国の先生に頼まれた用事、\\n　早く片付けないとな‥‥。）",
-  "en": "",
+  "en": "(All right... I'd better hurry up and finish this errand for the modern Japanese teacher...)",
   "box": "message"
  },
  {
   "id": "ev0722-25",
   "jp": "あら？　{family}君じゃない。",
-  "en": "",
+  "en": "Oh? If it isn't {family}-kun.",
   "box": "message",
   "speaker": "翠子の声"
  },
  {
   "id": "ev0722-27",
   "jp": "ああ、天珀さん。今から帰り？",
-  "en": "",
+  "en": "Oh, Ameku-san. Are you heading back now?",
   "box": "message"
  },
  {
   "id": "ev0722-29",
   "jp": "ええ。‥‥あ、よければ‥‥あくまで\\nよければでいいのだけれど、一緒に帰らない？",
-  "en": "",
+  "en": "Yes. ...Oh, if you'd like... and only if you'd like, mind you, shall we go back together?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0722-31",
   "jp": "残念。ちょっとこれから用事があるんだ。\\n現国の先生に頼まれちゃってさ。",
-  "en": "",
+  "en": "Too bad. I've got something to take care of now. The modern Japanese teacher asked me to do an errand.",
   "box": "message"
  },
  {
   "id": "ev0722-32",
   "jp": "そう‥‥それは残念ね。",
-  "en": "",
+  "en": "Oh... That's a shame.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0722-33",
   "jp": "うん‥‥じゃあ、また今度ね。",
-  "en": "",
+  "en": "Yeah... Well, some other time, then.",
   "box": "message"
  },
  {
   "id": "ev0722-34",
   "jp": "用事、頑張りなさいよ。",
-  "en": "",
+  "en": "Do your best with your errand.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0722-36",
   "jp": "（珍しく天珀さんから帰りのお誘いがあったのに、\\n　よりにもよって用事とは、ついてないな‥‥。）",
-  "en": "",
+  "en": "(Ameku-san hardly ever asks me to go back with her, and today of all days I've got an errand. Just my luck...)",
   "box": "message"
  },
  {
   "id": "ev0722-37",
   "jp": "（ふう～、ようやく終わったよ。\\n　日もだいぶ傾いちゃったな‥‥。）",
-  "en": "",
+  "en": "(Phewww, finally finished. The sun's already pretty low...)",
   "box": "message"
  },
  {
   "id": "ev0722-40",
   "jp": "ようやく終わったようね、用事。",
-  "en": "",
+  "en": "It seems you've finally finished your errand.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0722-41",
   "jp": "うん、そうなんだよ。\\n意外と手間取っちゃってさ。",
-  "en": "",
+  "en": "Yeah, finally. It took me longer than I expected.",
   "box": "message"
  },
  {
   "id": "ev0722-42",
   "jp": "まあ、今まで掛ってたんだもの、\\n苦戦していたのは想像に難くないわ。",
-  "en": "",
+  "en": "Well, it kept you until now. It isn't hard to imagine that you were struggling.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0722-43",
   "jp": "それより、天珀さんはどうしたの？\\nもうとっくに帰ったと思ったけど‥‥。",
-  "en": "",
+  "en": "Never mind that, what are you doing here, Ameku-san? I figured you'd gone back ages ago...",
   "box": "message"
  },
  {
   "id": "ev0722-44",
   "jp": "購買部で買い物するのを忘れててね。\\n戻ってまた急いで出直してきたの。",
-  "en": "",
+  "en": "I forgot that I had shopping to do at the School Store. I went back, then hurried all the way here again.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0722-45",
   "jp": "なんだ、それじゃ二度手間だったんだ。",
-  "en": "",
+  "en": "Oh, so you had to make the trip twice.",
   "box": "message"
  },
  {
   "id": "ev0722-46",
   "jp": "そうね、まったく自分が情けないわ、\\n帰る途中で思い出せないなんて。",
-  "en": "",
+  "en": "Yes. I'm honestly ashamed of myself, not remembering it on the way back.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0722-48",
   "jp": "（天珀さんでもそんなことあるんだ、意外だな。\\n　‥‥よーし、ちょっとからかってみるか。）",
-  "en": "",
+  "en": "(Even Ameku-san does things like that, huh? What a surprise. ...All right, let's tease her a little.)",
   "box": "message"
  },
  {
   "id": "ev0722-49",
   "jp": "ははは、なーんだ、僕と帰れなかったのが\\nそんなにショックだったのか。",
-  "en": "",
+  "en": "Hahaha, oh, I get it. Not getting to go back with me was that much of a shock, was it?",
   "box": "message"
  },
  {
   "id": "ev0722-51",
   "jp": "買い物を忘れちゃうほどに！",
-  "en": "",
+  "en": "So much that you forgot your shopping!",
   "box": "message"
  },
  {
   "id": "ev0722-53",
   "jp": "‥‥‥‥なんてね。\\nあ、ゴ、ゴメン‥‥怒らないで、謝るから。",
-  "en": "",
+  "en": "......Just kidding. Oh, s-sorry... Don't be mad, I apologize.",
   "box": "message"
  },
  {
   "id": "ev0722-56",
   "jp": "‥‥‥‥あ、天珀さん？\\n（ど、どうして黙ってるの！？）",
-  "en": "",
+  "en": "......A-Ameku-san? (Wh-Why isn't she saying anything!?)",
   "box": "message"
  },
  {
   "id": "ev0722-57",
   "jp": "‥‥‥‥‥‥う。\\n‥‥あ‥‥。",
-  "en": "",
+  "en": ".........Ugh. ...Ah...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0722-58",
   "jp": "（も、もしかして‥‥図星ですかあ！？）",
-  "en": "",
+  "en": "(D-Don't tell me... I hit the nail on the head!?)",
   "box": "message"
  },
  {
   "id": "ev0722-59",
   "jp": "ち、違うから！　断じて違うから！\\nよ、要誤解禁止！",
-  "en": "",
+  "en": "Y-You're wrong! You are absolutely wrong! M-Misunderstandings are prohibited!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0722-61",
   "jp": "落胆して歩き始めて、気付いたらもう\\n部屋に着いてたなんて、絶対にそんな事ないから！",
-  "en": "",
+  "en": "That I walked off dejected, and before I knew it I was already at my room? Nothing of the sort ever happened, ever!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0722-62",
   "jp": "（天珀さん‥‥聞いてるこっちの顔から\\n　火が噴き出そうだよ‥‥。）",
-  "en": "",
+  "en": "(Ameku-san... Just listening to you is making my face burn up...)",
   "box": "message"
  },
  {
   "id": "ev0722-63",
   "jp": "{family}君、いますぐ納得して！\\n私がそうじゃないって！",
-  "en": "",
+  "en": "{family}-kun, accept it this instant! That it isn't like that!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0722-64",
   "jp": "あ、あ、あなたの口から否定してくれないと、\\nど、どうにもならないじゃないの！",
-  "en": "",
+  "en": "I-I-If I don't hear you deny it from your own mouth, th-there's nothing I can do about this, is there!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0722-65",
   "jp": "あ‥‥それは‥‥その‥‥。\\n‥‥‥‥なんだ‥‥。",
-  "en": "",
+  "en": "Uh... Well... I mean... ......You know...",
   "box": "message"
  },
  {
   "id": "ev0722-66",
   "jp": "（結局、ふたりでしばらくしどろもどろを繰り返して\\n　ようやく気持ちが落ち着いた。）",
-  "en": "",
+  "en": "(In the end, we both kept stammering and stumbling over our words for a while, until we finally calmed down.)",
   "box": "message"
  },
  {
   "id": "ev0722-67",
   "jp": "（そして、当初の予定よりもだいぶ遠回りしたものの\\n　僕と天珀さんは夕日に照らされながら下校した。）",
-  "en": "",
+  "en": "(And so, though it was quite a detour from the original plan, Ameku-san and I walked back in the light of the setting sun.)",
   "box": "message"
  },
  {
   "id": "ev0722-68",
   "jp": "（夕暮れ時で助かったよ、\\n　顔の赤さが誤魔化せたから‥‥。）",
-  "en": "",
+  "en": "(I was saved by the sunset. It covered up how red my face was...)",
   "box": "message"
  },
  {
   "id": "ev0722-69",
   "jp": "（これはたぶん、\\n　天珀さんも同意見だと思うけど‥‥。）",
-  "en": "",
+  "en": "(And I think Ameku-san would probably agree with me on that...)",
   "box": "message"
  }
 ]

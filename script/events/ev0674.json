@@ -2,255 +2,255 @@
  {
   "id": "ev0674-20",
   "jp": "（さて、今日はどこで食べようかな。\\n　焼きそばパン。）",
-  "en": "",
+  "en": "(Now then, where should I eat my yakisoba bread today?)",
   "box": "message"
  },
  {
   "id": "ev0674-24",
   "jp": "{given}よ、\\nお昼を一緒に食べようではないか。",
-  "en": "",
+  "en": "{given}, let us have lunch together.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-26",
   "jp": "あ、アリアか。\\n残念、もう買っちゃってるんだ、ほら。",
-  "en": "",
+  "en": "Oh, hey, Aria. Too bad, I've already bought mine. See?",
   "box": "message"
  },
  {
   "id": "ev0674-27",
   "jp": "ふむ、そうであるか。でもなんの問題もないぞ。\\nこれを見るのだ。",
-  "en": "",
+  "en": "Hmm, is that so? But that is no problem at all. Look at this.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-28",
   "jp": "ん‥‥？\\n‥‥あ、それは焼きそばパン！？",
-  "en": "",
+  "en": "Hm...? ...Oh, that's yakisoba bread!?",
   "box": "message"
  },
  {
   "id": "ev0674-29",
   "jp": "そうなのだ。いつも{given}が\\n食べておるのは調査済みだからな。",
-  "en": "",
+  "en": "Indeed. My investigations have shown that it is what you always eat, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-30",
   "jp": "そっか、今日は一緒なんだね。",
-  "en": "",
+  "en": "Oh, so we're having the same thing today.",
   "box": "message"
  },
  {
   "id": "ev0674-31",
   "jp": "う、うむ‥‥おそろい、なのだ。",
-  "en": "",
+  "en": "M-Mm... We match.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-32",
   "jp": "（アリアが購買でパン買うなんて今まで聞いたこと\\n　ないよな。‥‥もしかして、僕に合わせて？）",
-  "en": "",
+  "en": "(I've never heard of Aria buying bread at the school store before. ...Could it be she did it to match me?)",
   "box": "message"
  },
  {
   "id": "ev0674-33",
   "jp": "だ、だから‥‥これならどこででも\\nふたりでランチとしゃれこめるのだ。",
-  "en": "",
+  "en": "S-So... with this, the two of us can enjoy a nice lunch together anywhere we please.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-34",
   "jp": "そうだね、じゃあ一緒に焼きそばパン、しよっか？",
-  "en": "",
+  "en": "Yeah, you're right. Then how about we go do yakisoba bread together?",
   "box": "message"
  },
  {
   "id": "ev0674-35",
   "jp": "うむ♪\\nでは、わたしの選んだ場所で食べるのだ。",
-  "en": "",
+  "en": "Mm!♪ Then let us eat at the place that I have chosen.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-37",
   "jp": "（やってきたのは、中庭のベンチの一角。\\n　日当たりのよい、絶好の昼食スポットだ。）",
-  "en": "",
+  "en": "(We've come to a bench in a corner of the courtyard. It's nice and sunny, a perfect spot for lunch.)",
   "box": "message"
  },
  {
   "id": "ev0674-38",
   "jp": "では、さっそく食べようではないか。",
-  "en": "",
+  "en": "Then let us eat at once.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-39",
   "jp": "うん、それじゃあ‥‥いただきます！",
-  "en": "",
+  "en": "Yeah, okay... Let's dig in!",
   "box": "message"
  },
  {
   "id": "ev0674-40",
   "jp": "いただきますなのだ！",
-  "en": "",
+  "en": "Let us dig in!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-41",
   "jp": "はむはむはむ‥‥っ。\\n（いつもと同じ焼きそばパンだけど‥‥）",
-  "en": "",
+  "en": "Munch, munch, munch... (It's the same yakisoba bread as always, but...)",
   "box": "message"
  },
  {
   "id": "ev0674-42",
   "jp": "もぐもぐ‥‥。",
-  "en": "",
+  "en": "Chew, chew...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-43",
   "jp": "はむはむはむ。\\n（いつもよりも美味しく感じる‥‥。）",
-  "en": "",
+  "en": "Munch, munch, munch. (It tastes better than usual...)",
   "box": "message"
  },
  {
   "id": "ev0674-44",
   "jp": "はむっ‥‥もぐもぐ。",
-  "en": "",
+  "en": "Chomp... Chew, chew.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-45",
   "jp": "はむはむはむ‥‥ごくん。\\n（きっと‥‥アリアと一緒に食べてるからだな。）",
-  "en": "",
+  "en": "Munch, munch, munch... Gulp. (It must be... because I'm eating it with Aria.)",
   "box": "message"
  },
  {
   "id": "ev0674-46",
   "jp": "これは意外と美味しいのだ。今まで\\n食べたことはなかったが、新たな発見なのだ。",
-  "en": "",
+  "en": "This is surprisingly tasty. I had never eaten it until now, but this is a new discovery.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-48",
   "jp": "ああ、学食屈指の人気メニューだからね。\\nじゃあ僕は２個目、いこうかなっと。",
-  "en": "",
+  "en": "Yeah, it's one of the most popular things on the school menu. Well, I think I'll move on to my second one.",
   "box": "message"
  },
  {
   "id": "ev0674-49",
   "jp": "{given}と一緒のモノを\\n食べようと思いついて、よかったのだ‥‥。",
-  "en": "",
+  "en": "I am glad I thought of eating the same thing as you, {given}...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-50",
   "jp": "（アリア‥‥。）",
-  "en": "",
+  "en": "(Aria...)",
   "box": "message"
  },
  {
   "id": "ev0674-52",
   "jp": "ねえ、見てあそこ。ふたりで同じもの食べてるよ。\\n‥‥ぼそぼそ。",
-  "en": "",
+  "en": "Hey, look over there. Those two are eating the same thing. ...Murmur, murmur.",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0674-54",
   "jp": "うんうん。なんか可愛いね―。\\n仲のいい兄妹みたいで。‥‥ぼそぼそ。",
-  "en": "",
+  "en": "Yeah, I see. Aww, they're kinda cute. Like a brother and sister who get along really well. ...Murmur, murmur.",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0674-55",
   "jp": "だよねー。やっぱりそう見えるよね。\\n‥‥ぼそぼそ。",
-  "en": "",
+  "en": "I know, right? That's totally what they look like. ...Murmur, murmur.",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0674-57",
   "jp": "のう‥‥{given}よ‥‥。",
-  "en": "",
+  "en": "Say... {given}...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-59",
   "jp": "わたしたちは‥‥その‥‥傍から見たら、\\n兄妹のようにしか‥‥見えぬのかの‥‥？",
-  "en": "",
+  "en": "To the eyes of others... do we... only look like... brother and sister...?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-60",
   "jp": "‥‥‥‥。\\n（アリア、それは‥‥。）",
-  "en": "",
+  "en": "......(Aria, that's...)",
   "box": "message"
  },
  {
   "id": "ev0674-61",
   "jp": "どうだろう？　人がどう見てるかなんて‥‥\\n分からないし、知らないよ。‥‥でもね。",
-  "en": "",
+  "en": "Who knows? How other people see us is... I can't tell, and I don't care. ...But you know...",
   "box": "message"
  },
  {
   "id": "ev0674-62",
   "jp": "でも‥‥？",
-  "en": "",
+  "en": "But...?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-63",
   "jp": "少なくとも僕は、そうは思ってないよ。\\nアリアのことは‥‥。",
-  "en": "",
+  "en": "I don't see it that way, at least. To me, Aria, you're...",
   "box": "message"
  },
  {
   "id": "ev0674-65",
   "jp": "だから、気にすることなんてないさ。\\n僕らは僕ら、なんだしさ。",
-  "en": "",
+  "en": "So there's no need to let it bother you. We are who we are, right?",
   "box": "message"
  },
  {
   "id": "ev0674-67",
   "jp": "うむ、そうであるな。\\nではランチの続きといくのだ♪",
-  "en": "",
+  "en": "Mm, you are quite right. Then let us continue our lunch!♪",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-70",
   "jp": "（‥‥と、こんな感じで、アリアとふたりきりの\\n　焼きそばパンランチを楽しんだ。）",
-  "en": "",
+  "en": "(...And that's how I enjoyed a yakisoba bread lunch, just the two of us, me and Aria.)",
   "box": "message"
  },
  {
   "id": "ev0674-71",
   "jp": "{given}よ！\\n次もまた、共にパンを食べようではないか！",
-  "en": "",
+  "en": "{given}! Let us eat bread together again next time!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0674-72",
   "jp": "ああ、そうだね。\\n（学食のパン、全制覇するまで続いたりして。）",
-  "en": "",
+  "en": "Yeah, let's. (Watch this go on until we've conquered every last bread they sell here.)",
   "box": "message"
  }
 ]

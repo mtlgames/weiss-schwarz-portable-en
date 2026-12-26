@@ -2,60 +2,60 @@
  {
   "id": "ev0620-19",
   "jp": "こんにちは、{given}くん。",
-  "en": "",
+  "en": "Hello, {given}-kun.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0620-25",
   "jp": "もうすぐ冬休みだね。\\n{given}くんは実家に戻る感じ？",
-  "en": "",
+  "en": "It's almost winter break. Are you going back home to your family, {given}-kun?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0620-26",
   "jp": "そうだね。\\nこの学園って帰省できるチャンスが少ないからね。",
-  "en": "",
+  "en": "Yeah. There aren't many chances to go home at this academy, after all.",
   "box": "message"
  },
  {
   "id": "ev0620-27",
   "jp": "久しぶりに家でくつろぎたいよ。\\n史緒ちゃんも実家に？",
-  "en": "",
+  "en": "I want to relax at home for the first time in a while. Are you going home, too, Shio-chan?",
   "box": "message"
  },
  {
   "id": "ev0620-28",
   "jp": "うん！　私もそうするつもり！",
-  "en": "",
+  "en": "Yeah! I'm planning on it, too!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0620-29",
   "jp": "やっぱり年末年始といえば、お年玉だよねえ♪",
-  "en": "",
+  "en": "When you say New Year's, you say New Year's money, right♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0620-30",
   "jp": "ははは！　そうだね。\\n高校生の数少ない貴重な収入源だよね。",
-  "en": "",
+  "en": "Hahaha! That's true. It's one of the few precious sources of income a high schooler has.",
   "box": "message"
  },
  {
   "id": "ev0620-31",
   "jp": "今から何に使うか考えちゃうよ～♪\\nアレもコレも欲しいんだよね～♪　楽しみ！",
-  "en": "",
+  "en": "I'm already thinking about what to spend it ooon♪ I want this, and I want thaaat♪ I can't wait!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0620-33",
   "jp": "（史緒ちゃんのアレもコレも、っていうのは\\n　全部ヴァイスシュヴァルツ関係なんだろうなあ。）",
-  "en": "",
+  "en": "(Shio-chan's 'this' and 'that' are probably all Weiss Schwarz stuff.)",
   "box": "message"
  }
 ]

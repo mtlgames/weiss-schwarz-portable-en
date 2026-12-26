@@ -2,97 +2,97 @@
  {
   "id": "ev0622-20",
   "jp": "もうすぐ、卒業だね。",
-  "en": "",
+  "en": "It's almost graduation, huh.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0622-24",
   "jp": "３年生がな。",
-  "en": "",
+  "en": "For the third-years, yeah.",
   "box": "message"
  },
  {
   "id": "ev0622-26",
   "jp": "なんで泣いてんの？",
-  "en": "",
+  "en": "What're you crying for?",
   "box": "message"
  },
  {
   "id": "ev0622-27",
   "jp": "花粉症だよ。",
-  "en": "",
+  "en": "It's hay fever.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0622-29",
   "jp": "あ、そ。",
-  "en": "",
+  "en": "Ah, okay.",
   "box": "message"
  },
  {
   "id": "ev0622-30",
   "jp": "あ、襟沢先輩！",
-  "en": "",
+  "en": "Ah, Erizawa-senpai!",
   "box": "message"
  },
  {
   "id": "ev0622-34",
   "jp": "もうすぐ卒業式ですね。",
-  "en": "",
+  "en": "It's almost the graduation ceremony, isn't it?",
   "box": "message"
  },
  {
   "id": "ev0622-35",
   "jp": "なんだよ、やけに嬉しそうじゃねーか。\\nそんなにあたしが邪魔だったのかよ！",
-  "en": "",
+  "en": "What, you sound awful happy about it. Was I that much of a pain to ya!?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0622-36",
   "jp": "んなワケないじゃないっすか。\\nカンベンしてくださいよー。",
-  "en": "",
+  "en": "Of course not. Come on, give me a breeeak.",
   "box": "message"
  },
  {
   "id": "ev0622-37",
   "jp": "あはは。　んじゃな。",
-  "en": "",
+  "en": "Ahaha. See ya.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0622-39",
   "jp": "はい。　失礼します！",
-  "en": "",
+  "en": "Yes. See you, senpai!",
   "box": "message"
  },
  {
   "id": "ev0622-40",
   "jp": "まさか、\\n{given}くんの好きな相手って！？",
-  "en": "",
+  "en": "Don't tell me... the one {given}-kun likes is...!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0622-41",
   "jp": "えー！",
-  "en": "",
+  "en": "Whaaat!?",
   "box": "message"
  },
  {
   "id": "ev0622-42",
   "jp": "どうなのどうなの？",
-  "en": "",
+  "en": "Well? Well? Is it?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0622-44",
   "jp": "（カンベンしてくださいよー！）",
-  "en": "",
+  "en": "(Give me a breeeak!)",
   "box": "message"
  }
 ]

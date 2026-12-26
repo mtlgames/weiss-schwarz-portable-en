@@ -2,227 +2,227 @@
  {
   "id": "ev0305-19",
   "jp": "（唐揚げって、こんなに美味いモンだったんだ‥‥。\\n　やっぱりプロの味は、ひと味もふた味も違うな。）",
-  "en": "",
+  "en": "(I never knew fried chicken could taste this good... When a pro makes it, it really is on a whole other level.)",
   "box": "message"
  },
  {
   "id": "ev0305-23",
   "jp": "よお、相席いいか？",
-  "en": "",
+  "en": "Yo, mind if I sit here?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0305-26",
   "jp": "‥‥って、襟沢先輩！？",
-  "en": "",
+  "en": "...Wait, Erizawa-senpai!?",
   "box": "message"
  },
  {
   "id": "ev0305-28",
   "jp": "あンだよ？　あたしがここに来ちゃイヤなのかよ？",
-  "en": "",
+  "en": "What? Ya got a problem with me comin' here?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0305-30",
   "jp": "いえいえ、そうじゃなくって！\\n先輩と食堂で会うのって、珍しいなと‥‥。",
-  "en": "",
+  "en": "No, no, that's not it! I just thought it's unusual to run into you in the cafeteria, senpai...",
   "box": "message"
  },
  {
   "id": "ev0305-31",
   "jp": "まあ、群れンのは嫌いだからな。",
-  "en": "",
+  "en": "Well, I do hate runnin' with a pack.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0305-32",
   "jp": "‥‥でもま、\\n１回くらいは、ここで食ったっていいだろ？",
-  "en": "",
+  "en": "...But hey, it can't hurt to eat here at least once, right?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0305-33",
   "jp": "えっ？　初めてなんですか‥‥？",
-  "en": "",
+  "en": "Huh? You mean this is your first time...?",
   "box": "message"
  },
  {
   "id": "ev0305-34",
   "jp": "ああ。\\n‥‥で、どうやって注文するんだ？",
-  "en": "",
+  "en": "Yeah. ...So, how do ya order?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0305-35",
   "jp": "ええっと‥‥あのカウンターで頼むんですけど。",
-  "en": "",
+  "en": "Um... You order at that counter over there.",
   "box": "message"
  },
  {
   "id": "ev0305-36",
   "jp": "そうなのか‥‥。\\nどうりでウエイトレスがいねーと思った。",
-  "en": "",
+  "en": "Oh, is that how it works...? No wonder I didn't see any waitresses.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0305-37",
   "jp": "（後輩、且つ転校生の僕が、\\n　先輩に教えることになろうとは思わなかったな。）",
-  "en": "",
+  "en": "(I'm her junior, and a transfer student on top of that. I never thought I'd be the one teaching senpai something.)",
   "box": "message"
  },
  {
   "id": "ev0305-38",
   "jp": "じゃあ、なににすっかな‥‥？\\n‥‥なあ、{p1}のオススメってなんだ？",
-  "en": "",
+  "en": "So, what should I get...? ...Hey, {p1}, what d'ya recommend?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0305-39",
   "jp": "みそラーメンなんてどうです？",
-  "en": "",
+  "en": "How about the miso ramen?",
   "box": "message"
  },
  {
   "id": "ev0305-40",
   "jp": "ああ、それは朝、食ったからパス。",
-  "en": "",
+  "en": "Ahh, I had that this mornin', so I'll pass.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0305-42",
   "jp": "そうですか‥‥。\\n（‥‥インスタントラーメン作ったのかな？）",
-  "en": "",
+  "en": "I see... (...Did she make herself instant ramen?)",
   "box": "message"
  },
  {
   "id": "ev0305-43",
   "jp": "ん？　お前の食ってるのは唐揚げか？",
-  "en": "",
+  "en": "Hm? Is that fried chicken you're eatin'?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0305-44",
   "jp": "はい、唐揚げ定食です。これも美味しいですよ。",
-  "en": "",
+  "en": "Yes, it's the fried chicken set meal. This is really good, too.",
   "box": "message"
  },
  {
   "id": "ev0305-45",
   "jp": "なら、あたしもそれにすっかな。",
-  "en": "",
+  "en": "Then maybe I'll have that too.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0305-46",
   "jp": "どれもこれも、みんな美味しいですよ。",
-  "en": "",
+  "en": "Everything here is good, every last bit of it.",
   "box": "message"
  },
  {
   "id": "ev0305-47",
   "jp": "あたしは、お前のオススメを聞いてんだよ。\\n男らしくスパッと答えろっての！",
-  "en": "",
+  "en": "I'm askin' ya what YOU recommend. Be a man and gimme a straight answer!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0305-49",
   "jp": "すいません！　唐揚げ定食、イケるっス！",
-  "en": "",
+  "en": "I'm sorry! The fried chicken set meal is awesome!",
   "box": "message"
  },
  {
   "id": "ev0305-50",
   "jp": "んじゃ、そいつにすっかな。",
-  "en": "",
+  "en": "Then I guess I'll go with that.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0305-51",
   "jp": "唐揚げ定食はどうです？\\nどれも美味いですけど、これは特にオススメです。",
-  "en": "",
+  "en": "How about the fried chicken set meal? Everything's good, but I especially recommend this one.",
   "box": "message"
  },
  {
   "id": "ev0305-52",
   "jp": "そうか。\\nなら、そいつに決まりだな。",
-  "en": "",
+  "en": "Yeah? Then that settles it.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0305-54",
   "jp": "いやあ～\\nかなりイケてたな、唐揚げ。",
-  "en": "",
+  "en": "Maaan, that fried chicken was pretty damn good.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0305-55",
   "jp": "レベル高いですよね、この食堂。",
-  "en": "",
+  "en": "This cafeteria sets a high bar, doesn't it?",
   "box": "message"
  },
  {
   "id": "ev0305-56",
   "jp": "ああ。\\n‥‥だから、もう当分、来ない方がいいな‥‥。",
-  "en": "",
+  "en": "Yeah. ...Which is why I'd better not come back for a good long while...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0305-57",
   "jp": "え？　どうしてです？",
-  "en": "",
+  "en": "Huh? Why not?",
   "box": "message"
  },
  {
   "id": "ev0305-58",
   "jp": "こんな味に慣れちまったら、\\nマズいメシが食えなくなんだろ？",
-  "en": "",
+  "en": "If I get used to food like this, I won't be able to eat the lousy stuff anymore, right?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0305-59",
   "jp": "えーと‥‥。\\n（なんで食に対して、そこまでストイックなんだ？）",
-  "en": "",
+  "en": "Um... (Why is she so hard on herself when it comes to food?)",
   "box": "message"
  },
  {
   "id": "ev0305-60",
   "jp": "（てな感じに、\\n　今日のお昼は襟沢先輩と一緒に食べた。）",
-  "en": "",
+  "en": "(And that's how I ended up having lunch with Erizawa-senpai today.)",
   "box": "message"
  },
  {
   "id": "ev0305-148",
   "jp": "みそラーメンはどうです？",
-  "en": "",
+  "en": "How about the miso ramen?",
   "box": "choice"
  },
  {
   "id": "ev0305-149",
   "jp": "どれも美味しいですよ",
-  "en": "",
+  "en": "Everything here is good",
   "box": "choice"
  },
  {
   "id": "ev0305-150",
   "jp": "唐揚げ定食はどうです？",
-  "en": "",
+  "en": "How about the fried chicken set meal?",
   "box": "choice"
  }
 ]

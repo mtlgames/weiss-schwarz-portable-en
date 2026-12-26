@@ -2,46 +2,46 @@
  {
   "id": "ev0419-20",
   "jp": "（ふう‥‥ようやっと解放された‥‥。\\n　ったく、天珀さん、掃除の鬼だよな‥‥。）",
-  "en": "",
+  "en": "(Phew... Free at last... Sheesh, Ameku-san is a real demon about cleaning...)",
   "box": "message"
  },
  {
   "id": "ev0419-23",
   "jp": "（ん‥‥あそこにいるのって、{kishi}と‥‥）",
-  "en": "",
+  "en": "(Hm...? Those two over there, that's {kishi} and...)",
   "box": "message"
  },
  {
   "id": "ev0419-25",
   "jp": "例の件の答え、そろそろ聞きたいんだけど？",
-  "en": "",
+  "en": "I'd like to hear your answer on that matter sometime soon, you know?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0419-27",
   "jp": "フッ‥‥聞くまでもないでしょう。",
-  "en": "",
+  "en": "Heh... Surely you needn't even ask.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0419-28",
   "jp": "ふふっ‥‥そう。\\nわかったわ。じゃあ、それで動くわね。",
-  "en": "",
+  "en": "Hehe... I see. Very well. Then I'll proceed on that basis.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0419-31",
   "jp": "（なんの話だかわかんないけど、\\n　とにかく立ち聞きってのはよくないよな、うん。）",
-  "en": "",
+  "en": "(I have no idea what they're talking about, but anyway, eavesdropping isn't right. Nope.)",
   "box": "message"
  },
  {
   "id": "ev0419-32",
   "jp": "（見つからないように立ち去らなきゃ‥‥。）",
-  "en": "",
+  "en": "(I've got to get out of here before they spot me...)",
   "box": "message"
  }
 ]

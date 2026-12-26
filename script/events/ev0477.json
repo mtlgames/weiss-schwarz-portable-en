@@ -2,88 +2,88 @@
  {
   "id": "ev0477-24",
   "jp": "ああ。{family}君か。",
-  "en": "",
+  "en": "Ah, {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0477-26",
   "jp": "柴さんはＴＶドラマとか見る？",
-  "en": "",
+  "en": "Do you watch TV dramas and stuff, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0477-27",
   "jp": "ＴＶドラマか。\\n時間がある時にたしなむ程度だが。",
-  "en": "",
+  "en": "TV dramas? Only in moderation, when I have the time.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0477-28",
   "jp": "どんなのが好きなの？\\n恋愛ドラマとかは？",
-  "en": "",
+  "en": "What kind do you like? How about love stories?",
   "box": "message"
  },
  {
   "id": "ev0477-29",
   "jp": "れ、恋愛ドラマなんて観ていないぞ。\\nなんと汚らしい。",
-  "en": "",
+  "en": "L-Love stories? I do not watch such things. How indecent.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0477-31",
   "jp": "男と女がクリスマスツリーの下で抱き合って\\n口づけを交わしたり！",
-  "en": "",
+  "en": "A man and a woman embracing beneath a Christmas tree and sharing a kiss!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0477-32",
   "jp": "駅のホームで閉まったドア越しに\\n口づけを交わしたり！",
-  "en": "",
+  "en": "Or sharing a kiss through the closed door of a train at the station platform!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0477-33",
   "jp": "緊急治療室で生死の境をさ迷っている幼馴染に\\n口づけを交わしたり！",
-  "en": "",
+  "en": "Or sharing a kiss with a childhood friend who hovers between life and death in the emergency room!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0477-34",
   "jp": "スパイに恋したＯＬが銃撃戦の最中に\\n口づけを交わしたり！",
-  "en": "",
+  "en": "Or an office lady in love with a spy, sharing a kiss in the middle of a gunfight!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0477-35",
   "jp": "し、柴さん、落ち着いて！",
-  "en": "",
+  "en": "Sh-Shiba-san, calm down!",
   "box": "message"
  },
  {
   "id": "ev0477-36",
   "jp": "うっ！‥‥すまない。\\nとにかく私は恋愛ドラマなど観てないからな！",
-  "en": "",
+  "en": "Urk! ...Forgive me. In any case, I do not watch love stories!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0477-37",
   "jp": "私がよく観るのは、時代劇だ！\\nそれでは失礼する！",
-  "en": "",
+  "en": "What I often watch are samurai dramas! Now, if you will excuse me!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0477-38",
   "jp": "（名作ドラマの場面がいっぱいだったんだけど‥‥。\\n　もしかして柴さんは恋愛ドラマが好きなのかな。）",
-  "en": "",
+  "en": "(That was one scene after another from famous dramas... Does Shiba-san actually like love stories?)",
   "box": "message"
  }
 ]

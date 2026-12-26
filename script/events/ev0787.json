@@ -2,123 +2,123 @@
  {
   "id": "ev0787-20",
   "jp": "（ん‥‥？\\n　あそこにいるのは{eg}かな。）",
-  "en": "",
+  "en": "(Hm...? Is that {eg} over there?)",
   "box": "message"
  },
  {
   "id": "ev0787-23",
   "jp": "（な、なんだ！？\\n　どうしたんだろう一体‥‥。）",
-  "en": "",
+  "en": "(Wh-Whoa!? What in the world happened to her...?)",
   "box": "message"
  },
  {
   "id": "ev0787-24",
   "jp": "大丈夫？　{eg}！",
-  "en": "",
+  "en": "Are you all right, {eg}!?",
   "box": "message"
  },
  {
   "id": "ev0787-26",
   "jp": "あ、あうう‥‥{given}さん‥‥。\\nわ、私はもうダメなのですじゃ‥‥。",
-  "en": "",
+  "en": "A-Auuugh... {given}-san... I-I'm done for, sonny...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0787-28",
   "jp": "な、なに言ってんだよ。\\nどうしたの！？　怪我？　それともイジメ？",
-  "en": "",
+  "en": "Wh-What are you saying? What happened!? Are you hurt? Or is somebody bullying you?",
   "box": "message"
  },
  {
   "id": "ev0787-29",
   "jp": "ううう‥‥。",
-  "en": "",
+  "en": "Uuugh...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0787-31",
   "jp": "じ、実は‥‥。",
-  "en": "",
+  "en": "Th-The truth is...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0787-32",
   "jp": "実は？",
-  "en": "",
+  "en": "The truth is?",
   "box": "message"
  },
  {
   "id": "ev0787-33",
   "jp": "さっき食堂でキツネうどんを頼んだっす‥‥。\\nそしたら‥‥。",
-  "en": "",
+  "en": "I ordered kitsune udon in the cafeteria just now... And then...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0787-34",
   "jp": "そしたら？",
-  "en": "",
+  "en": "And then?",
   "box": "message"
  },
  {
   "id": "ev0787-35",
   "jp": "ふりかけようとした、唐辛子のフタが外れて\\n中身が全部ドバァーっと‥‥。",
-  "en": "",
+  "en": "I was gonna sprinkle on some chili pepper, but the lid came off, and the whole thing went whoooosh...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0787-37",
   "jp": "真っ赤なキツネうどんになったんだけど、\\nその‥‥勿体無いんで、全部食べたら‥‥。",
-  "en": "",
+  "en": "So I had bright red kitsune udon, but, well... I didn't wanna waste it, so I ate it all, and...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0787-38",
   "jp": "か、辛くて熱くて‥‥もうダメっす～っ！",
-  "en": "",
+  "en": "I-It's so spicy and so hot... I'm done fooor!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0787-39",
   "jp": "そ、そうなんだ‥‥。\\n（心配して損した。）",
-  "en": "",
+  "en": "O-Oh, I see... (I worried for nothing.)",
   "box": "message"
  },
  {
   "id": "ev0787-40",
   "jp": "今なら忍法・火遁の術もきっと余裕でできるナリよ！\\nニンジャキングに私はなるでゴザルよ～！",
-  "en": "",
+  "en": "Right now, I bet I could do Ninja Art: Fire Style with ease! I shall become the King of the Ninjaaas!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0787-42",
   "jp": "とりあえず‥‥水、飲もうよ。",
-  "en": "",
+  "en": "First of all... let's get you some water.",
   "box": "message"
  },
  {
   "id": "ev0787-43",
   "jp": "（水をたくさん飲んだことで、{eg}の\\n　口の辛さはなんとか治まった‥‥。）",
-  "en": "",
+  "en": "(After drinking lots of water, {eg}'s burning mouth finally settled down...)",
   "box": "message"
  },
  {
   "id": "ev0787-44",
   "jp": "（‥‥が、今度は忍法・水遁の術が\\n　マスターできそうな状態に陥った‥‥。）",
-  "en": "",
+  "en": "(...But then she ended up in a state where she could've mastered Ninja Art: Water Style...)",
   "box": "message"
  },
  {
   "id": "ev0787-45",
   "jp": "（{eg}‥‥なにごとも、\\n　やり過ぎは駄目でござるよ‥‥。）",
-  "en": "",
+  "en": "({eg}... Verily, one must not overdo anything...)",
   "box": "message"
  }
 ]

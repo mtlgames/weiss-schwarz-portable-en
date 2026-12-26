@@ -2,421 +2,421 @@
  {
   "id": "ev0069-22",
   "jp": "（いったい、どこに落としたんだろ、\\n　携帯ストラップ‥‥。）",
-  "en": "",
+  "en": "(Where on earth did I drop my phone strap...?)",
   "box": "message"
  },
  {
   "id": "ev0069-25",
   "jp": "（中庭にも、食堂にもなかったし、\\n　あと考えられるのは‥‥。）",
-  "en": "",
+  "en": "(It wasn't in the courtyard or the cafeteria, so the only other place I can think of is...)",
   "box": "message"
  },
  {
   "id": "ev0069-26",
   "jp": "あれ、呉尾先輩‥‥。\\n‥‥どうしたんですか、こんな所で？",
-  "en": "",
+  "en": "Oh, Kureo-senpai... What are you doing in a place like this?",
   "box": "message"
  },
  {
   "id": "ev0069-28",
   "jp": "あっ、{family}君。\\nあなたの方こそ、どうしたんですか？",
-  "en": "",
+  "en": "Ah, {family}-kun. I might ask you the same question.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-30",
   "jp": "僕はちょっと探し物を‥‥。あ、そうだ、\\nここにネコのストラップ、落ちてなかったですか？",
-  "en": "",
+  "en": "I'm just looking for something... Oh, that's right. You didn't happen to see a cat strap lying around here, did you?",
   "box": "message"
  },
  {
   "id": "ev0069-31",
   "jp": "ネコの？　もしかして、これでしょうか？",
-  "en": "",
+  "en": "A cat? Could it be this one?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-33",
   "jp": "あっ、それです！",
-  "en": "",
+  "en": "Oh, that's it!",
   "box": "message"
  },
  {
   "id": "ev0069-34",
   "jp": "さっき偶然、\\n椅子に引っ掛かっていたのを見つけたんです。",
-  "en": "",
+  "en": "I happened to find it just a moment ago. It was caught on a chair.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-36",
   "jp": "捨てられたら可哀想なので、私が持ってたのですが、\\n持ち主が現れてよかったですわ。‥‥はい。",
-  "en": "",
+  "en": "I kept it with me, as it would be a shame if it were thrown away. I am so glad its owner turned up. ...Here you are.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-39",
   "jp": "えーと‥‥それで話は振り出しに戻るんですけど、\\n呉尾先輩はここでなにを‥‥？",
-  "en": "",
+  "en": "Um... So, going back to my first question, what are you doing here, Kureo-senpai...?",
   "box": "message"
  },
  {
   "id": "ev0069-40",
   "jp": "‥‥もうすぐ卒業なので、\\nこの音楽堂にお別れを言いに来てたんですよ。",
-  "en": "",
+  "en": "...I will be graduating soon, so I came to say goodbye to this concert hall.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-42",
   "jp": "ピアノにも、バッハにもお別れを言って‥‥。",
-  "en": "",
+  "en": "I said goodbye to the piano, and to Bach...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-44",
   "jp": "ピアノたちにもお別れを言って‥‥。",
-  "en": "",
+  "en": "I said goodbye to the piano and all the others...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-46",
   "jp": "そうしたら、急に名残惜しくなってしまって‥‥。",
-  "en": "",
+  "en": "And then, all of a sudden, I found it hard to leave...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-48",
   "jp": "まあ、なんとなくわかりますよ。\\n１２年間の愛着がありますものね‥‥。",
-  "en": "",
+  "en": "Well, I think I get it. You've had 12 years to grow attached to this place, after all...",
   "box": "message"
  },
  {
   "id": "ev0069-52",
   "jp": "ああ、ここにいたのね、呉尾さん。",
-  "en": "",
+  "en": "Ah, so this is where you were, Kureo-san.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0069-54",
   "jp": "西田先生‥‥。\\n‥‥あの、私になにか？",
-  "en": "",
+  "en": "Nishida-sensei... ...Um, did you want me for something?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-56",
   "jp": "あなたに、クイーン候補として、\\n卒業生代表の答辞をお願いしに来たのよ。",
-  "en": "",
+  "en": "I came to ask you to give the graduates' reply at the ceremony, as a Queen candidate.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0069-58",
   "jp": "ええっ？　私がですか‥‥？",
-  "en": "",
+  "en": "Oh? You want me to...?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-60",
   "jp": "知っての通り、ここ数年、クイーンは\\n出てないんだけど、今年は優秀な生徒が多くてねェ。",
-  "en": "",
+  "en": "As you know, there hasn't been a Queen these past few years, but we've got so many excellent students this yearrr.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0069-62",
   "jp": "まだ、クイーン確定とは言い切れないんだけど、\\n今ンとこ、現３年生の中では、あなたが１番近いの。",
-  "en": "",
+  "en": "We can't say for sure you'll be Queen yet, but right now, out of all the third-years, you're the closest.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0069-64",
   "jp": "すごいじゃないですか、呉尾先輩！",
-  "en": "",
+  "en": "That's amazing, Kureo-senpai!",
   "box": "message"
  },
  {
   "id": "ev0069-65",
   "jp": "で、でも、クイーン発表は卒業式当日ですから、\\n他の人になる可能性もまだあるわけで‥‥。",
-  "en": "",
+  "en": "B-But the Queen is not announced until the day of the ceremony, so it could still turn out to be someone else...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-67",
   "jp": "それに、該当者なしっていうことも\\n充分考えられるわねェ。ここんとこ、毎年だったし。",
-  "en": "",
+  "en": "And it's perfectly possible that nobody will qualify, tooo. That's how it's gone every year lately.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0069-69",
   "jp": "‥‥でも、これ以上、土壇場になって依頼するのも、\\nひどい話っしょ？　だから今日のうちに決めたくて。",
-  "en": "",
+  "en": "...But it'd be awful to spring this on you any later than now, riiight? So I wanted to get it settled today.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0069-71",
   "jp": "で、どうかしら、呉尾さん。引き受けてもらえない？",
-  "en": "",
+  "en": "So, how about it, Kureo-san? Won't you do it for us?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0069-73",
   "jp": "は、はい、わかりました！\\n呉尾菜々、答辞の件、お引き受け致します！",
-  "en": "",
+  "en": "Y-Yes, of course! I, Nana Kureo, accept the honor of giving the graduates' reply!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-75",
   "jp": "んじゃ、決まりねェ。\\n‥‥はあ、私の肩の荷がひとつ下りたわよ。",
-  "en": "",
+  "en": "Then it's settled, hon. ...Phew, that's one load off my shoulders.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0069-77",
   "jp": "ああ、これから重要な会議に出なきゃいけないし、\\n私はこれで失礼するわねェ。",
-  "en": "",
+  "en": "Oh, I've got an important meeting to get to, so I'll be going nowww.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0069-81",
   "jp": "とりあえず、おめでとうございます！",
-  "en": "",
+  "en": "Anyway, congratulations!",
   "box": "message"
  },
  {
   "id": "ev0069-83",
   "jp": "アッ、アッ、アッ！",
-  "en": "",
+  "en": "Eek, eek, eek!",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0069-87",
   "jp": "ええっと‥‥どうしたんですか？",
-  "en": "",
+  "en": "Um... Is something wrong?",
   "box": "message"
  },
  {
   "id": "ev0069-88",
   "jp": "あ‥‥いえ、あまりにも夢みたいな話だったもので、\\n実感がどうも湧かなくて‥‥。",
-  "en": "",
+  "en": "Ah... No, it is just so much like a dream that it does not feel real to me yet...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-90",
   "jp": "あの、すみませんが、\\n私の頬をつねってみては頂けないでしょうか？",
-  "en": "",
+  "en": "Um, I am sorry to ask, but would you please try pinching my cheek?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-92",
   "jp": "いやいやいや、さすがに年上の、\\nしかも女の人の頬をつねるのはちょっと‥‥。",
-  "en": "",
+  "en": "No, no, no, I can't go pinching the cheek of someone older than me, and a girl on top of that...",
   "box": "message"
  },
  {
   "id": "ev0069-93",
   "jp": "確かに、抵抗はありますよね‥‥。\\nご無理を言って、ごめんなさい‥‥。",
-  "en": "",
+  "en": "You are right, of course you would be reluctant... I am sorry for asking the impossible...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-97",
   "jp": "あの、呉尾先輩‥‥。\\n逆に先輩が僕の頬をつねるってのはどうですか？",
-  "en": "",
+  "en": "Um, Kureo-senpai... What if we do it the other way around, and you pinch my cheek?",
   "box": "message"
  },
  {
   "id": "ev0069-100",
   "jp": "僕が夢でないかどうか、証言しますから。",
-  "en": "",
+  "en": "I'll testify whether it's a dream or not.",
   "box": "message"
  },
  {
   "id": "ev0069-101",
   "jp": "よろしいのですか？",
-  "en": "",
+  "en": "Are you sure?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-103",
   "jp": "これもナイトの務めっスから！　なあんて。",
-  "en": "",
+  "en": "It's all part of a Knight's duty! ...Just kidding.",
   "box": "message"
  },
  {
   "id": "ev0069-104",
   "jp": "わ、わかりました。ご協力、感謝します。",
-  "en": "",
+  "en": "V-Very well. Thank you for your cooperation.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-106",
   "jp": "で、では、いきますよ？",
-  "en": "",
+  "en": "W-Well then, here I go, all right?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-108",
   "jp": "‥‥もっと思いっ切りやってください。\\nぜんぜん痛くないんですけど‥‥。",
-  "en": "",
+  "en": "...Please do it a lot harder. It doesn't hurt at all...",
   "box": "message"
  },
  {
   "id": "ev0069-109",
   "jp": "じゃ、じゃあ、これで‥‥！",
-  "en": "",
+  "en": "Th-Then, how is this...!?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-111",
   "jp": "‥‥もっと、ふよくお願いひまふ。",
-  "en": "",
+  "en": "...Hahder, pleathe.",
   "box": "message"
  },
  {
   "id": "ev0069-112",
   "jp": "これなら、どうです‥‥！？",
-  "en": "",
+  "en": "And how about this...!?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-114",
   "jp": "いへへへへ！　ふへひゃあひはひぇんお！\\n（いてててて！　夢じゃありませんよ！）",
-  "en": "",
+  "en": "Owowowow! Ish nog a hweam! (Owowowow! It's not a dream!)",
   "box": "message"
  },
  {
   "id": "ev0069-115",
   "jp": "その痛み、やっぱり分かち合いたいです。\\nお願いです、私の頬もつねってください‥‥。",
-  "en": "",
+  "en": "I want to share that pain with you after all. Please, I beg of you, pinch my cheek, too...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-117",
   "jp": "わ、わひゃりまひは‥‥。\\n（わ、わかりました‥‥。）",
-  "en": "",
+  "en": "O-Ohay, ith you thay tho... (O-Okay, if you say so...)",
   "box": "message"
  },
  {
   "id": "ev0069-118",
   "jp": "はひひゃに、いはいへふへぇ‥‥。\\n（確かに、痛いですねぇ‥‥。）",
-  "en": "",
+  "en": "Ih thertainly doeth hurh... (It certainly does hurt...)",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-120",
   "jp": "ほのへんに、ひときまひょう‥‥。\\n（この辺に、しときましょう‥‥。）",
-  "en": "",
+  "en": "Leth thtop heah... (Let's stop here...)",
   "box": "message"
  },
  {
   "id": "ev0069-121",
   "jp": "ふぁい‥‥。\\n（はい‥‥。）",
-  "en": "",
+  "en": "Yeth... (Yes...)",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-123",
   "jp": "これで夢じゃないってこと、わかりましたか？",
-  "en": "",
+  "en": "So now do you believe it's not a dream?",
   "box": "message"
  },
  {
   "id": "ev0069-124",
   "jp": "はい。ありがとうございました。",
-  "en": "",
+  "en": "Yes. Thank you very much.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-126",
   "jp": "‥‥これで、ちゃんと使命が果たせる‥‥。",
-  "en": "",
+  "en": "...Now I can carry out my mission as I should...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-128",
   "jp": "え？　‥‥今、なんて？",
-  "en": "",
+  "en": "Huh? ...What did you just say?",
   "box": "message"
  },
  {
   "id": "ev0069-129",
   "jp": "あ、いえ‥‥なんでもありません。\\n‥‥それより、そろそろここを出ましょうか？",
-  "en": "",
+  "en": "Oh, no... It was nothing. ...More importantly, shall we be leaving soon?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0069-132",
   "jp": "（呉尾先輩が答辞かあ‥‥。\\n　なんか、卒業式が楽しみになってきたかも。）",
-  "en": "",
+  "en": "(So Kureo-senpai's giving the graduates' reply, huh... I think I'm actually starting to look forward to the ceremony.)",
   "box": "message"
  },
  {
   "id": "ev0069-133",
   "jp": "（それに、もしかしたら、\\n　クイーンになれるかもしれないし！）",
-  "en": "",
+  "en": "(And who knows, she might even get to be Queen!)",
   "box": "message"
  },
  {
   "id": "ev0069-134",
   "jp": "（あ‥‥でも、ダメだった時のことを考えると、\\n　過度の期待は禁物だよな‥‥。）",
-  "en": "",
+  "en": "(Ah... But if I think about what happens if she doesn't, I'd better not get my hopes up too high...)",
   "box": "message"
  },
  {
   "id": "ev0069-135",
   "jp": "（この時はまだ、翌日、とある噂に翻弄されるなど、\\n　夢にも思わなかった‥‥。）",
-  "en": "",
+  "en": "(At this point, I never dreamed that the very next day, a certain rumor would be turning my life upside down...)",
   "box": "message"
  },
  {
   "id": "ev0069-136",
   "jp": "（僕が呉尾先輩と音楽堂で変態プレイをしてたという\\n　明らかに誤解を狙ったかのような噂‥‥。）",
-  "en": "",
+  "en": "(A rumor that Kureo-senpai and I had been up to something weird in the concert hall, clearly meant to give people the wrong idea...)",
   "box": "message"
  },
  {
   "id": "ev0069-137",
   "jp": "（あのつねりっこ、ウチのクラスのパパラッチが\\n　見てやがったんだな‥‥。くっそ～！）",
-  "en": "",
+  "en": "(So the paparazzi in our class were watching our little pinching session... Damn iiit!)",
   "box": "message"
  },
  {
   "id": "ev0069-139",
   "jp": "魅力が上がった",
-  "en": "",
+  "en": "Charm rose",
   "box": "message"
  }
 ]

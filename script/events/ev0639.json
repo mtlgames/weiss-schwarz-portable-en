@@ -2,207 +2,207 @@
  {
   "id": "ev0639-19",
   "jp": "（今日はちょうどいい天気だし。\\n　どこでも気持ちよく昼寝できそうだぞ。）",
-  "en": "",
+  "en": "(The weather's just right today. I bet I could take a nice nap just about anywhere.)",
   "box": "message"
  },
  {
   "id": "ev0639-25",
   "jp": "こんにちは、涼花。",
-  "en": "",
+  "en": "Hi, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0639-26",
   "jp": "あれ？\\n手に持ってる瓶って、なに？",
-  "en": "",
+  "en": "Huh? What's that jar you're holding?",
   "box": "message"
  },
  {
   "id": "ev0639-27",
   "jp": "ああ、これね。手作りの梅ぼしなんだよ。\\n友達が実家から送ってもらったのの、おすそわけ。",
-  "en": "",
+  "en": "Oh, this? They're homemade pickled plums. My friend's family sent her some, and she shared them with me.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0639-28",
   "jp": "へえ～。手作りなんて珍しいね。\\n市販品しか食べたことないや。",
-  "en": "",
+  "en": "Wow. Homemade, huh? That's rare. I've only ever had store-bought ones.",
   "box": "message"
  },
  {
   "id": "ev0639-29",
   "jp": "すっごくおいしいんだよ！\\n{given}くんも、ひとつどう？",
-  "en": "",
+  "en": "They're sooo good! Want to try one, {given}-kun?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0639-31",
   "jp": "あ、じゃあいただくよ。\\nどれどれ‥‥。",
-  "en": "",
+  "en": "Oh, sure, I'll have one. Let's see...",
   "box": "message"
  },
  {
   "id": "ev0639-32",
   "jp": "お！　これは美味い！\\n梅の香りが口の中に広がるね！",
-  "en": "",
+  "en": "Oh! This is delicious! The scent of plum fills your whole mouth!",
   "box": "message"
  },
  {
   "id": "ev0639-33",
   "jp": "でしょ？　それに塩分もひかえ目で\\nあんまりしょっぱくないのもいいよね。",
-  "en": "",
+  "en": "Right? And they went easy on the salt, so it's nice that they're not too salty, either.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0639-35",
   "jp": "うんうん。",
-  "en": "",
+  "en": "Yeah, yeah.",
   "box": "message"
  },
  {
   "id": "ev0639-36",
   "jp": "それに、梅ぼしは健康食だから\\n食べると体にいいんだ。",
-  "en": "",
+  "en": "Plus, pickled plums are a health food, so eating them is good for you.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0639-37",
   "jp": "へえ、どんな感じなの？",
-  "en": "",
+  "en": "Really? Good how?",
   "box": "message"
  },
  {
   "id": "ev0639-38",
   "jp": "疲労回復効果とかカルシウムの吸収を助ける\\n効果のある、クエン酸を含んでるの。",
-  "en": "",
+  "en": "They've got citric acid in them, which helps you recover from fatigue and absorb calcium.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0639-40",
   "jp": "あと、肝機能を高めたり、お腹の調子を整えてくれる\\nピルビン酸も含まれてるんだよ？",
-  "en": "",
+  "en": "And they've also got pyruvic acid, which boosts your liver and keeps your stomach in good shape, you know?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0639-41",
   "jp": "もちろん、どの食べ物もそうだけど\\n食べすぎには注意、だけどね。",
-  "en": "",
+  "en": "Of course, like with any food, you have to be careful not to eat too many, though.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0639-42",
   "jp": "（ふーん、なるほど。\\n　梅ぼしについてひとつ賢くなったぞ。）",
-  "en": "",
+  "en": "(Huh, I see. I just got a little wiser about pickled plums.)",
   "box": "message"
  },
  {
   "id": "ev0639-43",
   "jp": "それにしても、子どもの頃はすっぱいからなんとなく\\n敬遠してたけど、いま食べるとなかなかどうして。",
-  "en": "",
+  "en": "You know, as a kid I kind of kept away from them because they're sour, but now that I try one, it's actually pretty great.",
   "box": "message"
  },
  {
   "id": "ev0639-44",
   "jp": "苦手だったものがおいしく食べられるようになると、\\nすこし成長したかな、って思うよね。",
-  "en": "",
+  "en": "When something you couldn't stand starts to taste good, it makes you feel like you've grown up a little, doesn't it?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0639-45",
   "jp": "ははは、そうだね。\\n大人の味覚ってヤツ？",
-  "en": "",
+  "en": "Hahaha, yeah. Is that what they call a grown-up palate?",
   "box": "message"
  },
  {
   "id": "ev0639-46",
   "jp": "そうそう。いろんなものが\\n楽しめるようになるっていいよね！",
-  "en": "",
+  "en": "Yep, yep. It's great when you get to enjoy all kinds of different things!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0639-47",
   "jp": "まったく、涼花は食いしん坊だなあ。",
-  "en": "",
+  "en": "Honestly, Suzuka, you're such a glutton.",
   "box": "message"
  },
  {
   "id": "ev0639-48",
   "jp": "あー、いってくれましたなー？\\nじゃあ{given}くんにはあげないんだから！",
-  "en": "",
+  "en": "Ohhh, now you've said it, mister! Then I'm not giving you any, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0639-50",
   "jp": "え？　なにを？\\n梅ぼしならもう食べちゃったよ。",
-  "en": "",
+  "en": "Huh? Any what? If you mean the pickled plum, I already ate it.",
   "box": "message"
  },
  {
   "id": "ev0639-51",
   "jp": "この梅ぼしを使って、\\n梅ぼしのゼリーを作ろうかなーと思ってたんだけど。",
-  "en": "",
+  "en": "I was just thinking I'd use these pickled plums to make some pickled plum jelly.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0639-52",
   "jp": "{given}くんは、あいにく食いしん坊じゃ\\nないみたいだから、いらないみたいで。",
-  "en": "",
+  "en": "But unfortunately, it looks like you're not a glutton, {given}-kun, so I guess you don't want any.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0639-54",
   "jp": "え！？　ちょっと待って涼花！",
-  "en": "",
+  "en": "Huh!? Wait a second, Suzuka!",
   "box": "message"
  },
  {
   "id": "ev0639-55",
   "jp": "残念だな―、{given}くんにも\\n食べてほしかったのになー。あーあ。",
-  "en": "",
+  "en": "What a shaaame. And I really wanted you to try some, {given}-kun. Oh, welllll.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0639-57",
   "jp": "ご、ごめん！　ごめんなさい！\\nいる、ほしいよ、食べたいって！！",
-  "en": "",
+  "en": "S-Sorry! I'm so sorry! I do, I want some, I really want to eat it!!",
   "box": "message"
  },
  {
   "id": "ev0639-58",
   "jp": "‥‥ふふ、素直でよろしい！\\nじゃあ‥‥ゆるしてあげる♪",
-  "en": "",
+  "en": "...Hehe, that's a good, honest boy! Then... I'll forgive you♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0639-60",
   "jp": "ははは、ありがとう涼花。",
-  "en": "",
+  "en": "Hahaha, thanks, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0639-61",
   "jp": "（とまあ、涼花とこんな話をして\\n　昼休みを過ごした。）",
-  "en": "",
+  "en": "(And so, I spent my lunch break talking with Suzuka about things like that.)",
   "box": "message"
  },
  {
   "id": "ev0639-62",
   "jp": "（涼花の作る梅ぼしのゼリー‥‥\\n　今から楽しみだなあ。）",
-  "en": "",
+  "en": "(Suzuka's homemade pickled plum jelly... I can't wait.)",
   "box": "message"
  }
 ]

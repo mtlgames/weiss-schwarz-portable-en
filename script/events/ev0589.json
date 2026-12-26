@@ -2,46 +2,46 @@
  {
   "id": "ev0589-22",
   "jp": "やあ、アリア。\\nなに運んでるの？",
-  "en": "",
+  "en": "Hey, Aria. What are you carrying?",
   "box": "message"
  },
  {
   "id": "ev0589-24",
   "jp": "おお、{given}ではないか。今からわたしの\\n超常グッズを、天日干しにしようと思ってな。",
-  "en": "",
+  "en": "Ooh, if it is not {given}. I was just about to air out my Paranormal Gadgets in the sun.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0589-26",
   "jp": "そっか‥‥結構な量だね、それ。\\nなら、僕も一緒に手伝おうか？",
-  "en": "",
+  "en": "I see... That's quite a load you've got there. Want me to give you a hand?",
   "box": "message"
  },
  {
   "id": "ev0589-27",
   "jp": "うむ。さすがは我が運命の人、\\nもちろんオーケーなのだ。",
-  "en": "",
+  "en": "Mm. That is my destined one for you. It is okay, of course!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0589-31",
   "jp": "‥‥‥‥あ。",
-  "en": "",
+  "en": "......Ah.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0589-33",
   "jp": "え‥‥？\\nちょ‥‥うわあ～っ！？",
-  "en": "",
+  "en": "Huh...? Wai... Whoaaa!?",
   "box": "message"
  },
  {
   "id": "ev0589-34",
   "jp": "（‥‥と、アリアを手伝って、いつものように\\n　ドタバタと過ごした午後だった。）",
-  "en": "",
+  "en": "(...And so I helped Aria out, and it turned into yet another hectic afternoon, same as always.)",
   "box": "message"
  }
 ]

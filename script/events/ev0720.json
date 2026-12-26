@@ -2,286 +2,286 @@
  {
   "id": "ev0720-18",
   "jp": "（今日の午後にある音楽の授業では、\\n　歌唱のテストがある。）",
-  "en": "",
+  "en": "(In music class this afternoon, there's a singing test.)",
   "box": "message"
  },
  {
   "id": "ev0720-21",
   "jp": "（みんなの前で失態は晒せないぞ。\\n　気合入れないとな‥‥。）",
-  "en": "",
+  "en": "(I can't make a fool of myself in front of everybody. I've got to psych myself up...)",
   "box": "message"
  },
  {
   "id": "ev0720-23",
   "jp": "{family}君、浮かない顔してどうしたの？",
-  "en": "",
+  "en": "{family}-kun, what's the matter? You look glum.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-25",
   "jp": "あ、いや‥‥なんでもないよ。",
-  "en": "",
+  "en": "Oh, no... It's nothing.",
   "box": "message"
  },
  {
   "id": "ev0720-26",
   "jp": "なんでもないわけないでしょう？\\n言ってみてよ、力になれるかも。",
-  "en": "",
+  "en": "It is obviously not nothing. Tell me about it. I may be able to help.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-27",
   "jp": "そ、そんなに困った顔してた？",
-  "en": "",
+  "en": "D-Did I really look that troubled?",
   "box": "message"
  },
  {
   "id": "ev0720-28",
   "jp": "ええ、少なくとも夕食を何にしようか、\\nなんてレベルの悩み顔ではなかったわね。",
-  "en": "",
+  "en": "Yes. At the very least, it was not a 'what shall I have for dinner' level of troubled.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-30",
   "jp": "天珀さんには敵わないな。\\n実は‥‥。",
-  "en": "",
+  "en": "I'm no match for you, Ameku-san. The truth is...",
   "box": "message"
  },
  {
   "id": "ev0720-31",
   "jp": "なるほど。\\n次の時間の歌唱テストで悩んでたのね。",
-  "en": "",
+  "en": "I see. So you were worrying about the singing test next period.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-32",
   "jp": "うん、上手く歌うコツとかがあればいいんだけど。",
-  "en": "",
+  "en": "Yeah. I wish there were some kind of trick to singing well.",
   "box": "message"
  },
  {
   "id": "ev0720-33",
   "jp": "まあ、そう簡単にはいかないわよね。\\nそんな方法があったら誰しも歌手になれるもの。",
-  "en": "",
+  "en": "Well, it isn't as easy as that. If there were such a method, anyone could become a singer.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-34",
   "jp": "ごもっとも。",
-  "en": "",
+  "en": "Good point.",
   "box": "message"
  },
  {
   "id": "ev0720-35",
   "jp": "でも、よく言われているものだけれど、\\n心掛ける事項はいくつかあるわよ。",
-  "en": "",
+  "en": "But there are a few things to bear in mind, though they're commonly known.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-36",
   "jp": "え？　それってどんなの？\\nよければ教えてよ、お願い！",
-  "en": "",
+  "en": "Huh? Like what? Tell me, if you don't mind! Please!",
   "box": "message"
  },
  {
   "id": "ev0720-37",
   "jp": "わらをも掴むって感じね‥‥\\nまあ、参考程度に聞いてみておいて。",
-  "en": "",
+  "en": "You really are grasping at straws, aren't you...? Well, just take this as a rough guide.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-38",
   "jp": "まずは、歌い始め。なるべく大きな声で。\\n第一声って予想しにくくて、聞き取りにくいから。",
-  "en": "",
+  "en": "First, how you begin. Be as loud as you can. The first note is hard to anticipate, so it's hard to make out.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-39",
   "jp": "次は、弱く歌う所はあまり弱くし過ぎずに、\\n強く歌う所はしっかり強く。",
-  "en": "",
+  "en": "Next, don't sing the soft parts too softly, and sing the strong parts good and strong.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-40",
   "jp": "指定に対して素直に強弱をつけると、弱い部分って\\n本当に単に聞き取りにくいだけになるから。",
-  "en": "",
+  "en": "If you follow the dynamics to the letter, the soft parts simply end up being hard to hear.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-41",
   "jp": "逆に、強く歌う所はしっかり強く、基本歌声って\\n他人に聞かせる為に強めに歌ってるので。",
-  "en": "",
+  "en": "The strong parts, on the other hand, should be truly strong. One basically sings on the strong side so that others can hear.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-42",
   "jp": "あとは、息継ぎする箇所を間違えない、かしら。\\n全体の流れを考えてタイミングに慣れておくこと。",
-  "en": "",
+  "en": "And lastly, don't breathe in the wrong places, I suppose. Consider the overall flow, and get used to the timing.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-43",
   "jp": "‥‥まあ、素人の付け焼刃みたいな知識だけど\\nこれで{family}君の気が楽になれば、ね。",
-  "en": "",
+  "en": "...Well, it's only an amateur's hastily acquired knowledge, but if it puts your mind at ease, {family}-kun...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-44",
   "jp": "ありがとう、色々と参考になったよ。\\nよーし、今から練習するぞ！",
-  "en": "",
+  "en": "Thank you, that was a big help. All riiight, I'm going to start practicing now!",
   "box": "message"
  },
  {
   "id": "ev0720-45",
   "jp": "昼休み中に音楽堂で自主練だ！",
-  "en": "",
+  "en": "I'll train on my own at the Concert Hall during lunch break!",
   "box": "message"
  },
  {
   "id": "ev0720-46",
   "jp": "じゃあ、私も練習したいし、付き合うわ。",
-  "en": "",
+  "en": "Then I'll keep you company. I'd like to practice, too.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-47",
   "jp": "ああ、ありがとう。じゃあ今からさっそく！",
-  "en": "",
+  "en": "Oh, thank you. Then let's start right now!",
   "box": "message"
  },
  {
   "id": "ev0720-48",
   "jp": "（そんな流れで、天珀さんと歌の練習をして、\\n　５時限目の音楽の歌唱テストを迎えた。）",
-  "en": "",
+  "en": "(And so I practiced singing with Ameku-san, and then came the singing test in fifth period music class.)",
   "box": "message"
  },
  {
   "id": "ev0720-49",
   "jp": "（天珀さんのアドバイスを念頭に置いて、\\n　課題曲を歌い上げる。）",
-  "en": "",
+  "en": "(Keeping Ameku-san's advice in mind, I sang the assigned song all the way through.)",
   "box": "message"
  },
  {
   "id": "ev0720-50",
   "jp": "（すると、思いの外上手くいったのか、\\n　クラスの皆や先生から褒められる結果を得た。）",
-  "en": "",
+  "en": "(And maybe it went better than I expected, because I ended up getting praised by the whole class and the teacher.)",
   "box": "message"
  },
  {
   "id": "ev0720-51",
   "jp": "（ありがとう、天珀さん！）",
-  "en": "",
+  "en": "(Thank you, Ameku-san!)",
   "box": "message"
  },
  {
   "id": "ev0720-52",
   "jp": "上手くいったじゃない。\\nすごくよかったわよ、歌い方。",
-  "en": "",
+  "en": "See? It went well. Your singing was very good.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-54",
   "jp": "ああ、ありがとう。これも全部\\n天珀さんの的確なアドバイスのおかげだよ。",
-  "en": "",
+  "en": "Oh, thank you. I owe it all to your spot-on advice, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0720-55",
   "jp": "お、おかしな事を言わないでちょうだい。\\n私はただ教えただけ、さっきも言ったでしょう。",
-  "en": "",
+  "en": "D-Don't say such strange things. All I did was teach you. I told you before, didn't I?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-56",
   "jp": "言われた事を気をつけるだけで上手くなるなら\\n誰でも歌手になれるって。",
-  "en": "",
+  "en": "If all it took to improve was minding what you're told, anyone could become a singer.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-57",
   "jp": "それを実践して結果を残したのは\\n間違いなく{family}君の自力よ。",
-  "en": "",
+  "en": "You put it into practice and got results. That was without a doubt your own ability, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-58",
   "jp": "でも、その指針を授けてくれたのは\\n天珀さんだよ、だから感謝だって。",
-  "en": "",
+  "en": "But you're the one who pointed me in the right direction, Ameku-san. That's why I'm grateful.",
   "box": "message"
  },
  {
   "id": "ev0720-59",
   "jp": "そ、そう‥‥。なら、ひとつ‥‥\\n私のお願い、聞いてくれるかしら。",
-  "en": "",
+  "en": "I-I see... In that case... would you listen to one request of mine?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-61",
   "jp": "え？　うん、いいけど‥‥どんなこと？\\n（意外だな、天珀さんがお願いだなんて。）",
-  "en": "",
+  "en": "Huh? Yeah, sure... What is it? (That's a surprise. Ameku-san, asking me for something.)",
   "box": "message"
  },
  {
   "id": "ev0720-62",
   "jp": "いつか、私をカラオケに連れて行って。\\nもちろん、行けるようになったら‥‥だけどね。",
-  "en": "",
+  "en": "Someday, take me to karaoke. Once I'm able to go... that is, of course.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-63",
   "jp": "以上！",
-  "en": "",
+  "en": "That is all!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0720-64",
   "jp": "ああ、承知したよ！",
-  "en": "",
+  "en": "Yeah, you got it!",
   "box": "message"
  },
  {
   "id": "ev0720-65",
   "jp": "（いつか‥‥天珀さんと一緒に、\\n　カラオケ‥‥行けたらいいなあ、本当に。）",
-  "en": "",
+  "en": "(Someday... going to karaoke... together with Ameku-san... I really hope we can.)",
   "box": "message"
  },
  {
   "id": "ev0720-66",
   "jp": "（そしたら、色んな歌を歌って\\n　天珀さんを驚かせてやるんだ！）",
-  "en": "",
+  "en": "(And when we do, I'll sing all kinds of songs and blow Ameku-san away!)",
   "box": "message"
  },
  {
   "id": "ev0720-67",
   "jp": "（要歌唱力向上！　だな！）",
-  "en": "",
+  "en": "(Improve my singing! That's what's required!)",
   "box": "message"
  },
  {
   "id": "ev0720-69",
   "jp": "学力がすごく上がった\\n魅力が少し上がった",
-  "en": "",
+  "en": "Academics rose a lot{br}Charm rose a little",
   "box": "message"
  }
 ]

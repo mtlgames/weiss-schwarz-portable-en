@@ -2,90 +2,90 @@
  {
   "id": "ev0429-18",
   "jp": "（あそこで難しそうな顔してんのって、涼花だよな。\\n　いったい、どうしたんだろ？）",
-  "en": "",
+  "en": "(That's Suzuka over there with the serious look on her face, right? What could be wrong?)",
   "box": "message"
  },
  {
   "id": "ev0429-21",
   "jp": "おおーい、涼花ー？",
-  "en": "",
+  "en": "Heeey, Suzukaaa?",
   "box": "message"
  },
  {
   "id": "ev0429-23",
   "jp": "あ、{given}くん‥‥。　なあに？",
-  "en": "",
+  "en": "Ah, {given}-kun... What is it?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0429-25",
   "jp": "べつに用ってわけじゃないんだけど‥‥\\nなんか、すごく難しそうな顔して突っ立ってたから。",
-  "en": "",
+  "en": "It's not like I need anything... You were just standing there with this really serious look on your face.",
   "box": "message"
  },
  {
   "id": "ev0429-26",
   "jp": "ちょっと今、考え事してたんだよね‥‥。",
-  "en": "",
+  "en": "I was just thinking about something...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0429-28",
   "jp": "考え事って、どんな？",
-  "en": "",
+  "en": "Thinking about what?",
   "box": "message"
  },
  {
   "id": "ev0429-29",
   "jp": "『将来の夢』ってとこかな。漠然としてるけど。",
-  "en": "",
+  "en": "'My dream for the future,' I guess you could say. It's still pretty vague, though.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0429-31",
   "jp": "なにかやりたい仕事とかあるの？",
-  "en": "",
+  "en": "Is there some job you want to do?",
   "box": "message"
  },
  {
   "id": "ev0429-32",
   "jp": "う～ん、まあ、それなりに、ね‥‥。",
-  "en": "",
+  "en": "Hmm, well, sort of, yeah...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0429-34",
   "jp": "でも、やりたいことがあっても、\\nそれをやり遂げるのって難しいよね‥‥。",
-  "en": "",
+  "en": "But even when there's something you want to do, it's hard to see it through to the end, isn't it...?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0429-36",
   "jp": "えっ？　うん、まあね‥‥。",
-  "en": "",
+  "en": "Huh? Yeah, I guess so...",
   "box": "message"
  },
  {
   "id": "ev0429-37",
   "jp": "（なにひとつやり遂げてない僕からは\\n　それ以上のコメントできないよ‥‥。）",
-  "en": "",
+  "en": "(I've never seen a single thing through to the end, so that's about all I can say on the subject...)",
   "box": "message"
  },
  {
   "id": "ev0429-38",
   "jp": "（シリアスムードだったな、今日の涼花‥‥。）",
-  "en": "",
+  "en": "(Suzuka was in a serious mood today...)",
   "box": "message"
  },
  {
   "id": "ev0429-39",
   "jp": "（ま、誰しもこういう日ってあるか。）",
-  "en": "",
+  "en": "(Oh well, I guess everybody has days like that.)",
   "box": "message"
  }
 ]

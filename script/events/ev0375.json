@@ -2,184 +2,184 @@
  {
   "id": "ev0375-24",
   "jp": "（この個性的な建物ン中に、あえてノスタルジックに\\n　作られたって話だけど‥‥どんなんだろ？）",
-  "en": "",
+  "en": "(I heard they made this room nostalgic on purpose, inside such a quirky building... I wonder what it's like?)",
   "box": "message"
  },
  {
   "id": "ev0375-29",
   "jp": "ふむふむ‥‥なるほどのう‥‥。",
-  "en": "",
+  "en": "Hmm, hmm... I see, so that is how it was...",
   "box": "message",
   "speaker": "アリアの声"
  },
  {
   "id": "ev0375-31",
   "jp": "（ん？　この声はアリア‥‥？）",
-  "en": "",
+  "en": "(Hm? Is that Aria's voice...?)",
   "box": "message"
  },
  {
   "id": "ev0375-34",
   "jp": "‥‥そなたも苦労したのだな。",
-  "en": "",
+  "en": "...You have been through much as well.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0375-35",
   "jp": "あの、アリア‥‥。さっきから誰と喋ってんの？",
-  "en": "",
+  "en": "Um, Aria...? Who have you been talking to all this time?",
   "box": "message"
  },
  {
   "id": "ev0375-36",
   "jp": "おお、{given}か。\\n今、バッハと話しておったのだ。",
-  "en": "",
+  "en": "Ooh, {given}. I was just now speaking with Bach.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0375-38",
   "jp": "バ、バッハ！？　この肖像画と話せるの！？",
-  "en": "",
+  "en": "B-Bach!? You can talk to this portrait!?",
   "box": "message"
  },
  {
   "id": "ev0375-39",
   "jp": "うむ。\\n特別に彼だけ話せるようにしてあげたのだ。",
-  "en": "",
+  "en": "Mm. I made it so that he alone can speak, as a special favor.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0375-41",
   "jp": "（なんでバッハだけ？）",
-  "en": "",
+  "en": "(Why only Bach?)",
   "box": "message"
  },
  {
   "id": "ev0375-42",
   "jp": "どうだ？　そなたも話してみたいか？",
-  "en": "",
+  "en": "What say you? Would you like to try speaking with him, too?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0375-44",
   "jp": "い、いや‥‥遠慮しとくよ‥‥。",
-  "en": "",
+  "en": "N-No... I think I'll pass...",
   "box": "message"
  },
  {
   "id": "ev0375-45",
   "jp": "そうか‥‥。残念だのう‥‥。\\n肖像画もがっかりしておるぞ。",
-  "en": "",
+  "en": "I see... That is a pity... The portrait is disappointed as well.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0375-49",
   "jp": "ギロッ。",
-  "en": "",
+  "en": "Glare.",
   "box": "message",
   "speaker": "バッハ"
  },
  {
   "id": "ev0375-50",
   "jp": "（うっ‥‥！？　こっちを睨んでるよ‥‥！！\\n　超絶に怖えーんですけど！！）",
-  "en": "",
+  "en": "(Urk...!? He's glaring at me...!! That's insanely scary!!)",
   "box": "message"
  },
  {
   "id": "ev0375-51",
   "jp": "本物のバッハとならともかく、肖像画ならいいや。",
-  "en": "",
+  "en": "If it was the real Bach, maybe, but I'm good on the portrait.",
   "box": "message"
  },
  {
   "id": "ev0375-52",
   "jp": "そなた、失礼にも程があるぞ！\\n肖像画が怒っておる！　謝らぬか！",
-  "en": "",
+  "en": "There are limits to how rude one may be! The portrait is furious! Apologize to him!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0375-54",
   "jp": "なんで紙っぺらなんぞに謝らなきゃいけないん‥‥",
-  "en": "",
+  "en": "Why do I have to apologize to some flimsy piece of pap...",
   "box": "message"
  },
  {
   "id": "ev0375-55",
   "jp": "（い、今、目が動いたような‥‥？）",
-  "en": "",
+  "en": "(D-Did its eyes just move...?)",
   "box": "message"
  },
  {
   "id": "ev0375-58",
   "jp": "い、いや‥‥なんでも‥‥。",
-  "en": "",
+  "en": "N-No... It's nothing...",
   "box": "message"
  },
  {
   "id": "ev0375-59",
   "jp": "まあ、肖像画と話す機会なんて、\\nそうはないだろうし、ちょっとだけなら‥‥。",
-  "en": "",
+  "en": "Well, I probably won't get many chances to talk to a portrait, so maybe just a little...",
   "box": "message"
  },
  {
   "id": "ev0375-60",
   "jp": "そうであろうそうであろう。\\nちょっとと言わず、とくと話すがよい。",
-  "en": "",
+  "en": "Just so, just so. Why stop at a little? Speak with him as much as you please.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0375-62",
   "jp": "えっ？　あ‥‥うん‥‥。",
-  "en": "",
+  "en": "Huh? Oh... Okay...",
   "box": "message"
  },
  {
   "id": "ev0375-63",
   "jp": "えーと、こんにちは‥‥。\\n（と言ったものの、なに話しゃいいんだよ‥‥？）",
-  "en": "",
+  "en": "Umm, hello there... (That's all well and good, but what am I supposed to talk about...?)",
   "box": "message"
  },
  {
   "id": "ev0375-64",
   "jp": "（ひい～～～～～～っ！！　こっち、睨んだよ！！\\n　これ以上のコンタクト、ムリムリムリムリ！！）",
-  "en": "",
+  "en": "(Eeeeeeeek!! He glared at me!! Keep talking to him!? Nope, nope, nope, nope!!)",
   "box": "message"
  },
  {
   "id": "ev0375-65",
   "jp": "（アリアに頼み込み、バッハの肖像画は\\n　元通りのただの肖像画に戻った。）",
-  "en": "",
+  "en": "(I begged Aria, and the portrait of Bach went back to being just an ordinary portrait.)",
   "box": "message"
  },
  {
   "id": "ev0375-66",
   "jp": "（にしても、トラウマになりそうな体験だったよな。\\n　今夜は電気点けっぱで寝よっと‥‥。）",
-  "en": "",
+  "en": "(Still, that experience could leave me traumatized. I'm sleeping with the lights on tonight...)",
   "box": "message"
  },
  {
   "id": "ev0375-173",
   "jp": "遠慮しとくよ‥‥",
-  "en": "",
+  "en": "I think I'll pass...",
   "box": "choice"
  },
  {
   "id": "ev0375-174",
   "jp": "本物じゃないのか‥‥",
-  "en": "",
+  "en": "So it's not the real one...",
   "box": "choice"
  },
  {
   "id": "ev0375-175",
   "jp": "ちょっとだけなら‥‥",
-  "en": "",
+  "en": "Maybe just a little...",
   "box": "choice"
  }
 ]

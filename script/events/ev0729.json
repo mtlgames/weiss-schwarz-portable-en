@@ -2,117 +2,117 @@
  {
   "id": "ev0729-19",
   "jp": "はい、この辺りのゴミは全部拾ったよ。\\n落ち葉とかも集めておいたから、ここに。",
-  "en": "",
+  "en": "There, I've picked up all the trash around here. I gathered up the fallen leaves and stuff, too. They're over here.",
   "box": "message"
  },
  {
   "id": "ev0729-23",
   "jp": "ええ。\\nでは、チェックします。",
-  "en": "",
+  "en": "Very well. Then I will check it.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0729-24",
   "jp": "見たところ、問題点は見当たらないわね‥‥。\\nええ、これで終了していいわよ。",
-  "en": "",
+  "en": "From what I can see, there are no problems... Yes, you may finish here.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0729-26",
   "jp": "はは、よかったよかった。\\n（寒いから早く終わらせたかったんだよな。）",
-  "en": "",
+  "en": "Haha, great, great. (It's cold, so I wanted to get it over with fast.)",
   "box": "message"
  },
  {
   "id": "ev0729-27",
   "jp": "（それに、今日は天珀さんと同じ場所担当だから、\\n　下手な真似はできない緊張感が‥‥。）",
-  "en": "",
+  "en": "(Plus, I'm assigned to the same spot as Ameku-san today, so I've been tense, knowing I can't do a sloppy job...)",
   "box": "message"
  },
  {
   "id": "ev0729-28",
   "jp": "いつもこれぐらいの頑張りでやってくれたら\\nやり直しも少なくなるんだけどね。",
-  "en": "",
+  "en": "If you always put in this much effort, you wouldn't have to do it over so often, you know.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0729-29",
   "jp": "善処します。はい。",
-  "en": "",
+  "en": "I'll do my best to improve, ma'am.",
   "box": "message"
  },
  {
   "id": "ev0729-30",
   "jp": "ところで{family}君。\\nもうすぐ冬休みですね。",
-  "en": "",
+  "en": "By the way, {family}-kun. It will soon be winter break.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0729-32",
   "jp": "ああ、いまから家に帰るのが楽しみだよ。\\n久しぶりの我が家だし。",
-  "en": "",
+  "en": "Yeah, I'm already looking forward to going home. It's been a while.",
   "box": "message"
  },
  {
   "id": "ev0729-33",
   "jp": "そうですか‥‥。\\nそれはそうですよね。",
-  "en": "",
+  "en": "I see... Yes, of course you are.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0729-34",
   "jp": "でも！　実家に帰っての年末年始ということで、\\n気が緩んでの食べ過ぎには、要警戒！　です。",
-  "en": "",
+  "en": "But! Just because you're home for the New Year holidays, don't let your guard down and overeat. Be on the alert!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0729-35",
   "jp": "ははは、正月太りは僕も嫌だからね。\\nその言葉、よーく胸に刻んでおくよ。",
-  "en": "",
+  "en": "Hahaha, I don't want to put on New Year's weight, either. I'll engrave those words deep in my heart.",
   "box": "message"
  },
  {
   "id": "ev0729-36",
   "jp": "そうだ、そういうことなら天珀さんこそ\\n要油断大敵！　‥‥って、なんてね。",
-  "en": "",
+  "en": "Hey, if that's how it is, then you too, Ameku-san. Beware of carelessness! ...Just kidding.",
   "box": "message"
  },
  {
   "id": "ev0729-37",
   "jp": "やっぱり僕じゃサマにはならないなあ。",
-  "en": "",
+  "en": "Yeah, it just doesn't have the same ring when I do it.",
   "box": "message"
  },
  {
   "id": "ev0729-38",
   "jp": "安心して。\\n私はその点、大丈夫‥‥だから。",
-  "en": "",
+  "en": "Don't worry. In that respect, I'll be... just fine.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0729-39",
   "jp": "だよね、やっぱり。\\n天珀さんが油断なんてするはずないしね。",
-  "en": "",
+  "en": "Yeah, I figured. There's no way you'd ever get careless, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0729-40",
   "jp": "まあ、そういうことです。\\nじゃあ、集めたゴミを持って行きましょうか。",
-  "en": "",
+  "en": "Well, that's how it is. Now then, shall we take away the trash we collected?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0729-42",
   "jp": "了解、了解。",
-  "en": "",
+  "en": "Roger, roger.",
   "box": "message"
  }
 ]

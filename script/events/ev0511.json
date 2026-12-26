@@ -2,71 +2,71 @@
  {
   "id": "ev0511-20",
   "jp": "あっ、呉尾先輩、お疲れさまです。",
-  "en": "",
+  "en": "Oh, hello, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0511-24",
   "jp": "{family}君、こんにちは。",
-  "en": "",
+  "en": "Hello, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0511-26",
   "jp": "（あっ、呉尾先輩の手に蚊が止まってる‥‥。）",
-  "en": "",
+  "en": "(Oh, there's a mosquito on Kureo-senpai's hand...)",
   "box": "message"
  },
  {
   "id": "ev0511-27",
   "jp": "先輩、手に蚊が止まっていますよ？",
-  "en": "",
+  "en": "Senpai, there's a mosquito on your hand.",
   "box": "message"
  },
  {
   "id": "ev0511-28",
   "jp": "あら？　本当ですわ。",
-  "en": "",
+  "en": "Oh? So there is.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0511-29",
   "jp": "あっ！　飛び立ちましたよ。\\nえいっ！",
-  "en": "",
+  "en": "Ah! It's flying off. Take that!",
   "box": "message"
  },
  {
   "id": "ev0511-30",
   "jp": "や、やめてください！　{family}君！",
-  "en": "",
+  "en": "P-Please stop! {family}-kun!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0511-33",
   "jp": "蚊も生きているんですよ。\\n叩いたりしたら可哀想です‥‥。",
-  "en": "",
+  "en": "Mosquitoes are living things, too. The poor thing, you mustn't swat it...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0511-34",
   "jp": "す、すみません‥‥。",
-  "en": "",
+  "en": "S-Sorry...",
   "box": "message"
  },
  {
   "id": "ev0511-35",
   "jp": "（呉尾先輩の優しさに触れた‥‥、\\n　そんな休み時間だった。）",
-  "en": "",
+  "en": "(It was a break that showed me just how kind Kureo-senpai is...)",
   "box": "message"
  },
  {
   "id": "ev0511-36",
   "jp": "うーーん！　眠れない！\\n（何でこんなに蚊が大量発生してるんだよー！）",
-  "en": "",
+  "en": "Aaargh! I can't sleep! (Why are there so many mosquitoes in here!?)",
   "box": "message"
  }
 ]

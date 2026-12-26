@@ -27,6 +27,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   lines, 1,135 card names), about 1,147 cards with text printed on three image sizes, and 518 UI textures.
 - **Check:** `tools/check.py` runs the test files, the width gate and the batch lint side by side and skips tests marked
   `slow` (the phase 3 disc rebuild: run `tests/test_identity.py` itself for it).
+- **Textures (`tools/gfx.py`, `gfx/*.tsv`, `docs/graphics-brief.md`) and cards (`tools/cards.py`)** are drawn into
+  `work/gfx/en` and `work/gfx/cards`; phase 7 encodes them into every copy of the GIM (large cards are RGB565 without a
+  palette). Pieces the game puts together at run time need a look in the game: `11259_3EE7C` ("Game Sta" / "rt!"), the
+  separate "Phase" and "Step" of themes 10469, 11259, 7265 and 7749, the pop-ups of 11259.
 - **For later phases:** the ability icons in the font ({i:ea40} 自, {i:ea41} 永, {i:ea42} 起) are Japanese letters: redraw them in
   `gamefont.py` as AUTO, CONT, ACT. Extend `gim.py` for 1,241 unsupported images (before phase 7). The card search window
   (titles, traits, colors) and the menus' titles are pictures. Phase 8: boot the data install with a changed archive;

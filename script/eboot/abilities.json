@@ -2003,7 +2003,7 @@
  {
   "id": "a:291",
   "jp": "{i:ea40} [①] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を見てカード名に「椎菜」を含むキャラを1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "{i:ea40} [(1)] When this card is placed on the stage from your hand, you may pay the cost. If you do, search your deck for up to 1 character with \"Shiina\" in the card name, show it to your opponent, put it into your hand, and shuffle your deck.",
+  "en": "{i:ea40} [(1)] When this card is placed on the stage from your hand, you may pay the cost. If you do, search your deck for up to 1 character with \"Shiina\" in the card name (Kud Wafter only), show it to your opponent, put it into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "KW/W11-044"
  },
@@ -4053,3490 +4053,3490 @@
  {
   "id": "a:588",
   "jp": "{i:ea40} 絆／「浴衣のキョン」 [あなたの山札の上から1枚をクロック置場に置く] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「浴衣のキョン」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Kyon in a Yukata\" [Put the top card of your deck into your clock] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Kyon in a Yukata\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "SY/W08-053S"
  },
  {
   "id": "a:589",
   "jp": "{i:ea42} [①] あなたは自分の《和服》のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea42} [(1)] Choose 1 of your <<Japanese Clothes>> characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "SY/W08-053S"
  },
  {
   "id": "a:590",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「情報制御空間の死闘」があるなら、 あなたの《宇宙人》のキャラすべてに、そのターン中、次の能力を与える。『{i:ea40}［①］ このカードとバトル中のキャラが{i:ea47}した時、あなたはコストを払ってよい。そうしたら、あなたは1枚引く。』",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Death Match in Data-Controlled Space\" is in the climax area, all your <<Alien>> characters get the following ability until end of turn. \"{i:ea40} [(1)] When this card's battle opponent becomes {i:ea47}, you may pay the cost. If you do, draw 1 card.\"",
   "box": "ability",
   "card": "SY/W08-079S"
  },
  {
   "id": "a:591",
   "jp": "{i:ea40} [①] このカードとバトル中のキャラが{i:ea47}した時、 あなたはコストを払ってよい。 そうしたら、あなたは1枚引く。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card's battle opponent becomes {i:ea47}, you may pay the cost. If you do, draw 1 card.",
   "box": "ability"
  },
  {
   "id": "a:592",
   "jp": "{i:ea41} 相手のターン中、 他のあなたの《宇宙人》のキャラ1枚につき、このカードのパワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} During your opponent's turn, for each of your other <<Alien>> characters, this card gets +500 power.",
   "box": "ability",
   "card": "SY/W08-082S"
  },
  {
   "id": "a:593",
   "jp": "{i:ea40} [⑤] この能力は1ターンにつき1回まで発動する。 このカードとバトル中のキャラが{i:ea47}した時、 他のあなたの《SOS団》のキャラが4枚以上なら、あなたはコストを払ってよい。 そうしたら、このカードを{i:ea45}する。",
-  "en": "",
+  "en": "{i:ea40} [(5)] This ability activates up to once per turn. When this card's battle opponent becomes {i:ea47}, if you have 4 or more other <<SOS Brigade>> characters, you may pay the cost. If you do, {i:ea45} this card.",
   "box": "ability",
   "card": "SY/W08-002"
  },
  {
   "id": "a:594",
   "jp": "{i:ea40} このカードがフロントアタックされた時、 あなたは自分の山札を上から1枚見て、山札の上か控え室に置く。",
-  "en": "",
+  "en": "{i:ea40} When this card is front attacked, look at the top card of your deck, and put it on the top of the deck or into your waiting room.",
   "box": "ability",
   "card": "SY/W08-002"
  },
  {
   "id": "a:595",
   "jp": "{i:ea40} あなたのアンコールステップの始めに、 クライマックス置場に「涼宮ハルヒの朗報」があるなら、 あなたはこのカードを思い出にしてよい。そうしたら、次のあなたのドローフェイズの始めに、あなたは自分の思い出置場の「見えざる信頼関係 ハルヒ＆キョン」を1枚選び、舞台の好きな枠に置き、そのターン中、そのキャラのパワーを＋3000。",
-  "en": "",
+  "en": "{i:ea40} At the beginning of your encore step, if \"The Good News of Haruhi Suzumiya\" is in the climax area, you may put this card into your memory. If you do, at the beginning of your next draw phase, choose 1 \"Haruhi & Kyon, Unseen Bond of Trust\" in your memory, put it in any slot on the stage, and that character gets +3000 power until end of turn.",
   "box": "ability",
   "card": "SY/W08-005"
  },
  {
   "id": "a:596",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「sleeping beauty_」があるなら、 あなたは自分の山札を見て《SOS団》のキャラを1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"sleeping beauty_\" is in the climax area, search your deck for up to 1 <<SOS Brigade>> character, show it to your opponent, put it into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "SY/W08-006"
  },
  {
   "id": "a:597",
   "jp": "{i:ea41} 他のあなたの《メイド》のキャラすべてに、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} All your other <<Maid>> characters get +500 power.",
   "box": "ability",
   "card": "SY/W08-008"
  },
  {
   "id": "a:598",
   "jp": "{i:ea42} [このカードを{i:ea46}する] あなたは自分の《メイド》のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} this card] Choose 1 of your <<Maid>> characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "SY/W08-008"
  },
  {
   "id": "a:599",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 そのターン中、このカードのパワーを＋1500。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, this card gets +1500 power until end of turn.",
   "box": "ability",
   "card": "SY/W08-009"
  },
  {
   "id": "a:600",
   "jp": "{i:ea40} チェンジ [このカードをクロック置場に置く] あなたのアンコールステップの始めに、 このカードが{i:ea46}しているなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「“いつも”のキョン」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [Put this card into your clock] At the beginning of your encore step, if this card is {i:ea46}, you may pay the cost. If you do, choose 1 \"The \"Usual\" Kyon\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "SY/W08-010"
  },
  {
   "id": "a:601",
   "jp": "{i:ea41} あなたのターン中、 他のあなたの《SOS団》のキャラ1枚につき、このカードのパワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} During your turn, for each of your other <<SOS Brigade>> characters, this card gets +500 power.",
   "box": "ability",
   "card": "SY/W08-011"
  },
  {
   "id": "a:602",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「閉鎖空間」があるなら、 あなたは相手のキャラを1枚選び、手札に戻してよい。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Closed Space\" is in the climax area, you may choose 1 of your opponent's characters, and return it to their hand.",
   "box": "ability",
   "card": "SY/W08-011"
  },
  {
   "id": "a:603",
   "jp": "{i:ea40} [手札を1枚控え室に置く] あなたがこのカードの『助太刀』を使った時、 あなたはコストを払ってよい。 そうしたら、あなたは相手の控え室のカードを2枚まで選び、山札に戻す。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} [Discard a card from your hand to the waiting room] When you use this card's \"Backup\", you may pay the cost. If you do, choose up to 2 cards in your opponent's waiting room, and return them to their deck. Shuffle that deck.",
   "box": "ability",
   "card": "SY/W08-012"
  },
  {
   "id": "a:604",
   "jp": "{i:ea41} アラーム このカードがクロックの1番上にあるなら、 あなたの特徴を持たないキャラすべてに、次の能力を与える。『{i:ea40}［①］ このカードとバトル中のキャラが{i:ea47}した時、あなたはコストを払ってよい。そうしたら、あなたは自分の山札を見て特徴を持たないキャラを1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。』",
-  "en": "",
+  "en": "{i:ea41} Alarm: If this card is the top card of your clock, all your characters with no traits get the following ability. \"{i:ea40} [(1)] When this card's battle opponent becomes {i:ea47}, you may pay the cost. If you do, search your deck for up to 1 character with no traits, show it to your opponent, put it into your hand, and shuffle your deck.\"",
   "box": "ability",
   "card": "SY/W08-013"
  },
  {
   "id": "a:605",
   "jp": "{i:ea40} [①] このカードとバトル中のキャラが{i:ea47}した時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を見て特徴を持たないキャラを1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card's battle opponent becomes {i:ea47}, you may pay the cost. If you do, search your deck for up to 1 character with no traits, show it to your opponent, put it into your hand, and shuffle your deck.",
   "box": "ability"
  },
  {
   "id": "a:606",
   "jp": "{i:ea40} 相手が『集中』を使った時、その効果でクライマックスが控え室に置かれたなら、 あなたは自分のキャラを1枚選び、そのターン中、パワーを＋2000。",
-  "en": "",
+  "en": "{i:ea40} When your opponent uses \"Brainstorm\", if a climax is put into the waiting room by that effect, choose 1 of your characters, and that character gets +2000 power until end of turn.",
   "box": "ability",
   "card": "SY/W08-014"
  },
  {
   "id": "a:607",
   "jp": "{i:ea41} 他のあなたの《団長》のキャラがいるなら、 このカードのパワーを＋2000。",
-  "en": "",
+  "en": "{i:ea41} If you have another <<Brigade Chief>> character, this card gets +2000 power.",
   "box": "ability",
   "card": "SY/W08-015"
  },
  {
   "id": "a:608",
   "jp": "{i:ea40} あなたのキャラのトリガーチェックでクライマックスがでた時、 あなたは自分のキャラを1枚選び、そのターン中、パワーを＋2000。",
-  "en": "",
+  "en": "{i:ea40} When a climax is revealed during your character's trigger check, choose 1 of your characters, and that character gets +2000 power until end of turn.",
   "box": "ability",
   "card": "SY/W08-018"
  },
  {
   "id": "a:609",
   "jp": "あなたは自分の山札の上から1枚を公開する。そのカードが《SOS団》のキャラなら、あなたは1枚引いてよい。（そうでないなら元に戻す）",
-  "en": "",
+  "en": "Reveal the top card of your deck. If that card is a <<SOS Brigade>> character, you may draw 1 card. (If not, put it back)",
   "box": "ability",
   "card": "SY/W08-020"
  },
  {
   "id": "a:610",
   "jp": "あなたの《SOS団》のキャラすべてに、そのターン中、ソウルを＋1。",
-  "en": "",
+  "en": "All your <<SOS Brigade>> characters get +1 soul until end of turn.",
   "box": "ability",
   "card": "SY/W08-020"
  },
  {
   "id": "a:611",
   "jp": "{i:ea43} このカードは、あなたの前列のキャラが3枚以上なら、 手札からプレイできない。",
-  "en": "",
+  "en": "{i:ea43} If you have 3 or more characters in the center stage, this card cannot be played from hand.",
   "box": "ability",
   "card": "SY/W08-021"
  },
  {
   "id": "a:612",
   "jp": "あなたのキャラすべてに、そのターン中、パワーを＋2500。",
-  "en": "",
+  "en": "All your characters get +2500 power until end of turn.",
   "box": "ability",
   "card": "SY/W08-021"
  },
  {
   "id": "a:613",
   "jp": "あなたは相手の前列のレベル3以下のキャラを1枚選び、ストック置場に置く。",
-  "en": "",
+  "en": "Choose 1 of your opponent's level 3 or lower characters in the center stage, and put it into their stock.",
   "box": "ability",
   "card": "SY/W08-022"
  },
  {
   "id": "a:614",
   "jp": "（{i:ea4d}：このカードがトリガーした時、そのバトル中、あなたのキャラが次に与えたダメージがキャンセルされた時、相手に1ダメージを与える。）",
-  "en": "",
+  "en": "({i:ea4d}: When this card triggers, during this battle, when the next damage dealt by your character is canceled, deal 1 damage to your opponent)",
   "box": "ability"
  },
  {
   "id": "a:615",
   "jp": "{i:ea41} 応援 このカードの前のあなたのキャラすべてに、パワーを＋1500。",
-  "en": "",
+  "en": "{i:ea41} Assist: All your characters in front of this card get +1500 power.",
   "box": "ability",
   "card": "SY/W08-027"
  },
  {
   "id": "a:616",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 他のあなたの《時間》のキャラが2枚以上なら、 あなたは自分の山札の上から1枚を、ストック置場に置いてよい",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, if you have 2 or more other <<Time>> characters, you may put the top card of your deck into your stock.",
   "box": "ability",
   "card": "SY/W08-027"
  },
  {
   "id": "a:617",
   "jp": "{i:ea40} [②] あなたのアンコールステップの始めに、 あなたはコストを払ってよい。 そうしたら、あなたは自分のキャラを1枚と、このカードを選び、思い出にする。次のあなたのドローフェイズの始めに、あなたは自分の思い出置場のそれらのキャラを、舞台の別々の枠に置き、そのターン中、それらのキャラのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} [(2)] At the beginning of your encore step, you may pay the cost. If you do, choose 1 of your characters and this card, and put them into your memory. At the beginning of your next draw phase, put those characters from your memory in separate slots on the stage, and those characters get +1000 power until end of turn.",
   "box": "ability",
   "card": "SY/W08-029"
  },
  {
   "id": "a:618",
   "jp": "{i:ea42} 集中 [②] あなたは自分の山札の上から4枚をめくり、控え室に置く。それらのカードのクライマックス1枚につき、あなたは相手のキャラを1枚選び、そのターン中、パワーを－2000。",
-  "en": "",
+  "en": "{i:ea42} Brainstorm: [(2)] Flip over the top 4 cards of your deck, and put them into your waiting room. For each climax revealed among those cards, choose 1 of your opponent's characters, and that character gets -2000 power until end of turn.",
   "box": "ability",
   "card": "SY/W08-030"
  },
  {
   "id": "a:619",
   "jp": "{i:ea41} 他のあなたの《SOS団》のキャラすべてに、レベルを＋1し、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} All your other <<SOS Brigade>> characters get +1 level and +500 power.",
   "box": "ability",
   "card": "SY/W08-033"
  },
  {
   "id": "a:620",
   "jp": "{i:ea40} [手札を1枚控え室に置く] 相手が『集中』を使った時、その効果でクライマックスが控え室に置かれたなら、 あなたはコストを払ってよい。 そうしたら、あなたは相手のキャラを1枚選び、そのターン中、パワーを－2000。",
-  "en": "",
+  "en": "{i:ea40} [Discard a card from your hand to the waiting room] When your opponent uses \"Brainstorm\", if a climax is put into the waiting room by that effect, you may pay the cost. If you do, choose 1 of your opponent's characters, and that character gets -2000 power until end of turn.",
   "box": "ability",
   "card": "SY/W08-033"
  },
  {
   "id": "a:621",
   "jp": "{i:ea40} [①] あなたのキャラのトリガーチェックでクライマックスがでた時、 そのカードのトリガーアイコンが{i:ea4a}なら、あなたはコストを払ってよい。 そうしたら、あなたは相手のキャラを1枚選び、そのターン中、パワーを－1000。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When a climax is revealed during your character's trigger check, if that card's trigger icon is {i:ea4a}, you may pay the cost. If you do, choose 1 of your opponent's characters, and that character gets -1000 power until end of turn.",
   "box": "ability",
   "card": "SY/W08-034"
  },
  {
   "id": "a:622",
   "jp": "{i:ea40} 絆／「ネコミミ みくる」 [①] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「ネコミミ みくる」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Mikuru in Cat Ears\" [(1)] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Mikuru in Cat Ears\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "SY/W08-034"
  },
  {
   "id": "a:623",
   "jp": "{i:ea41} 他のあなたの《時間》のキャラ1枚につき、このカードのパワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} For each of your other <<Time>> characters, this card gets +500 power.",
   "box": "ability",
   "card": "SY/W08-036"
  },
  {
   "id": "a:624",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「もうボロ儲けだよっ！」があるなら、 あなたは相手のキャラを1枚選び、そのターン中、パワーを－Ｘ。Ｘはあなたの《時間》のキャラの枚数×1000に等しい。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"We're Rakin' It In!\" is in the climax area, choose 1 of your opponent's characters, and that character gets -X power until end of turn. X is equal to the number of your <<Time>> characters x1000.",
   "box": "ability",
   "card": "SY/W08-036"
  },
  {
   "id": "a:625",
   "jp": "{i:ea40} [①] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、次の相手のターンの終わりまで、相手はクライマックスを手札からプレイできない。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card is placed on the stage from your hand, you may pay the cost. If you do, your opponent cannot play climaxes from hand until the end of your opponent's next turn.",
   "box": "ability",
   "card": "SY/W08-037"
  },
  {
   "id": "a:626",
   "jp": "{i:ea42} [手札のクライマックスを1枚控え室に置き、あなたのキャラを2枚{i:ea46}する] あなたは自分の山札を見て《時間》のキャラを1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea42} [Put a climax from your hand into the waiting room, and {i:ea46} 2 of your characters] Search your deck for up to 1 <<Time>> character, show it to your opponent, put it into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "SY/W08-038"
  },
  {
   "id": "a:627",
   "jp": "{i:ea40} 他のあなたの《SOS団》のキャラが手札か思い出置場から舞台に置かれた時、 そのターン中、そのキャラのパワーを＋1000し、《お茶》を与える。",
-  "en": "",
+  "en": "{i:ea40} When another of your <<SOS Brigade>> characters is placed on the stage from your hand or memory, that character gets +1000 power and <<Tea>> until end of turn.",
   "box": "ability",
   "card": "SY/W08-039"
  },
  {
   "id": "a:628",
   "jp": "{i:ea40} チェンジ [このカードをクロック置場に置く] あなたのアンコールステップの始めに、 このカードが{i:ea46}しているなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「未来から来たみくる」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [Put this card into your clock] At the beginning of your encore step, if this card is {i:ea46}, you may pay the cost. If you do, choose 1 \"Mikuru from the Future\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "SY/W08-040"
  },
  {
   "id": "a:629",
   "jp": "{i:ea41} あなたのストックが5枚以上なら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If there are 5 or more cards in your stock, this card gets +1000 power.",
   "box": "ability",
   "card": "SY/W08-042"
  },
  {
   "id": "a:630",
   "jp": "{i:ea40} [①] このカードが舞台から控え室に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「ウェイトレスみくる」を1枚選び、このカードがいた枠に{i:ea46}して置く。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card is put into the waiting room from the stage, you may pay the cost. If you do, choose 1 \"Waitress Mikuru\" in your waiting room, and put it {i:ea46} in the slot this card was in.",
   "box": "ability",
   "card": "SY/W08-042"
  },
  {
   "id": "a:631",
   "jp": "{i:ea41} 相手のキャラが4枚以上なら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If your opponent has 4 or more characters, this card gets +1000 power.",
   "box": "ability",
   "card": "SY/W08-043"
  },
  {
   "id": "a:632",
   "jp": "このカードは、あなたの《時間》のキャラがいないなら、 手札からプレイできない。",
-  "en": "",
+  "en": "If you have no <<Time>> characters, this card cannot be played from hand.",
   "box": "ability",
   "card": "SY/W08-045"
  },
  {
   "id": "a:633",
   "jp": "あなたは自分のクロック置場のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "Choose 1 character in your clock, and return it to your hand.",
   "box": "ability",
   "card": "SY/W08-045"
  },
  {
   "id": "a:634",
   "jp": "あなたは相手のキャラを1枚選び、そのターン中、パワーを－1000。",
-  "en": "",
+  "en": "Choose 1 of your opponent's characters, and that character gets -1000 power until end of turn.",
   "box": "ability",
   "card": "SY/W08-045"
  },
  {
   "id": "a:635",
   "jp": "このカードをクロック置場に置く。",
-  "en": "",
+  "en": "Put this card into your clock.",
   "box": "ability",
   "card": "SY/W08-045"
  },
  {
   "id": "a:636",
   "jp": "あなたは自分のクロック置場のレベル2以下の《SOS団》のキャラを1枚選び、舞台の好きな枠に置く。このカードをクロック置場に置く。",
-  "en": "",
+  "en": "Choose 1 level 2 or lower <<SOS Brigade>> character in your clock, and put it in any slot on the stage. Put this card into your clock.",
   "box": "ability",
   "card": "SY/W08-046"
  },
  {
   "id": "a:637",
   "jp": "{i:ea43} あなたは自分のキャラを1枚選び、そのターン中、パワーを＋Ｘ。Ｘはあなたのストックの枚数×500に等しい。",
-  "en": "",
+  "en": "{i:ea43} Choose 1 of your characters, and that character gets +X power until end of turn. X is equal to the number of cards in your stock x500.",
   "box": "ability",
   "card": "SY/W08-047"
  },
  {
   "id": "a:638",
   "jp": "{i:ea41} 他のあなたの《団長》のキャラすべてに、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} All your other <<Brigade Chief>> characters get +1000 power.",
   "box": "ability",
   "card": "SY/W08-051"
  },
  {
   "id": "a:639",
   "jp": "{i:ea40} バトル中のこのカードが{i:ea47}した時、 あなたは自分の《SOS団》のキャラを1枚選び、そのターン中、パワーを＋1500。",
-  "en": "",
+  "en": "{i:ea40} When this card becomes {i:ea47} in battle, choose 1 of your <<SOS Brigade>> characters, and that character gets +1500 power until end of turn.",
   "box": "ability",
   "card": "SY/W08-054"
  },
  {
   "id": "a:640",
   "jp": "{i:ea41} あなたのキャラすべての持つ異なる特徴１つにつき、このカードのパワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} For each different trait among all your characters, this card gets +500 power.",
   "box": "ability",
   "card": "SY/W08-057"
  },
  {
   "id": "a:641",
   "jp": "{i:ea40} 他のあなたのバトル中の《本》のキャラが{i:ea47}した時、 あなたは自分のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When another of your <<Book>> characters in battle becomes {i:ea47}, choose 1 of your characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "SY/W08-058"
  },
  {
   "id": "a:642",
   "jp": "{i:ea40} [①] 相手が『集中』を使った時、その効果でクライマックスが控え室に置かれたなら、 あなたはコストを払ってよい。 そうしたら、相手に1ダメージを与える。（ダメージキャンセルは発生する）",
-  "en": "",
+  "en": "{i:ea40} [(1)] When your opponent uses \"Brainstorm\", if a climax is put into the waiting room by that effect, you may pay the cost. If you do, deal 1 damage to your opponent. (Damage cancel can occur)",
   "box": "ability",
   "card": "SY/W08-058"
  },
  {
   "id": "a:643",
   "jp": "{i:ea40} このカードとバトル中のキャラが{i:ea47}した時、 あなたは他の自分のキャラを1枚選び、{i:ea46}し、後列のキャラのいない枠に動かす。",
-  "en": "",
+  "en": "{i:ea40} When this card's battle opponent becomes {i:ea47}, choose 1 of your other characters, {i:ea46} it, and move it to an empty slot in the back stage.",
   "box": "ability",
   "card": "SY/W08-059"
  },
  {
   "id": "a:644",
   "jp": "{i:ea40} [⑥] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の、《宇宙人》のキャラと《時間》のキャラと《超能力》のキャラを1枚ずつ選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea40} [(6)] When this card is placed on the stage from your hand, you may pay the cost. If you do, choose 1 <<Alien>> character, 1 <<Time>> character, and 1 <<Psychic>> character in your waiting room, and return them to your hand.",
   "box": "ability",
   "card": "SY/W08-060"
  },
  {
   "id": "a:645",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「Happy Valentine」があるなら、 あなたは他の自分のキャラを1枚選び、そのターン中、次の能力を与える。『{i:ea40} このカードとバトル中のキャラが{i:ea47}した時、あなたは自分の控え室のキャラを1枚選び、手札に戻してよい。』",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Happy Valentine\" is in the climax area, choose 1 of your other characters, and that character gets the following ability until end of turn. \"{i:ea40} When this card's battle opponent becomes {i:ea47}, you may choose 1 character in your waiting room, and return it to your hand.\"",
   "box": "ability",
   "card": "SY/W08-062"
  },
  {
   "id": "a:646",
   "jp": "あなたは自分の山札の上から5枚を裏向きのまま思い出にする。相手はそれらのカードを見て2枚と3枚に分ける。あなたは裏向きのまま一方を選び、手札に加える。残りのカードを山札に戻す。その山札をシャッフルする。",
-  "en": "",
+  "en": "Put the top 5 cards of your deck face down into your memory. Your opponent looks at those cards, and separates them into a pile of 2 and a pile of 3. Choose 1 of those piles while they are face down, and put it into your hand. Return the rest of the cards to your deck. Shuffle that deck.",
   "box": "ability",
   "card": "SY/W08-070"
  },
  {
   "id": "a:647",
   "jp": "あなたは自分のレベル1以上のキャラを1枚選び、控え室に置いてよい。そうしたら、あなたは自分の控え室のレベル0以下の《団長》のキャラを1枚まで選び、舞台の好きな枠に置き、あなたは自分の控え室のキャラを2枚まで選び、手札に戻す。",
-  "en": "",
+  "en": "You may choose 1 of your level 1 or higher characters, and put it into your waiting room. If you do, choose up to 1 level 0 or lower <<Brigade Chief>> character in your waiting room, put it in any slot on the stage, choose up to 2 characters in your waiting room, and return them to your hand.",
   "box": "ability"
  },
  {
   "id": "a:648",
   "jp": "このカードは、あなたの《団長》のキャラがいないなら、 手札からプレイできない。",
-  "en": "",
+  "en": "If you have no <<Brigade Chief>> characters, this card cannot be played from hand.",
   "box": "ability",
   "card": "SY/W08-072"
  },
  {
   "id": "a:649",
   "jp": "あなたは自分の山札を見て《SOS団》のキャラを2枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。あなたは自分の手札を1枚選び、控え室に置く。",
-  "en": "",
+  "en": "Search your deck for up to 2 <<SOS Brigade>> characters, show them to your opponent, put them into your hand, and shuffle your deck. Choose 1 card in your hand, and put it into your waiting room.",
   "box": "ability",
   "card": "SY/W08-072"
  },
  {
   "id": "a:650",
   "jp": "{i:ea41} 相手のターン中、 このカードのパワーを＋2000。",
-  "en": "",
+  "en": "{i:ea41} During your opponent's turn, this card gets +2000 power.",
   "box": "ability",
   "card": "SY/W08-078"
  },
  {
   "id": "a:651",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「うん、それ無理」があるなら、 そのターン中、このカードのパワーを＋1500し、このカードは次の能力を得る。『{i:ea40} このカードとバトル中のキャラが{i:ea47}した時、あなたはそのキャラを山札の下に置いてよい。』",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Yeah, That's Impossible\" is in the climax area, this card gets +1500 power and the following ability until end of turn. \"{i:ea40} When this card's battle opponent becomes {i:ea47}, you may put that character on the bottom of the deck.\"",
   "box": "ability",
   "card": "SY/W08-080"
  },
  {
   "id": "a:652",
   "jp": "{i:ea40} このカードとバトル中のキャラが{i:ea47}した時、 あなたはそのキャラを山札の下に置いてよい。",
-  "en": "",
+  "en": "{i:ea40} When this card's battle opponent becomes {i:ea47}, you may put that character on the bottom of the deck.",
   "box": "ability"
  },
  {
   "id": "a:653",
   "jp": "{i:ea40} チェンジ [このカードを控え室に置く] あなたのアンコールステップの始めに、 このカードが{i:ea46}しているなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「チャイナドレスの長門」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [Put this card into the waiting room] At the beginning of your encore step, if this card is {i:ea46}, you may pay the cost. If you do, choose 1 \"Nagato in a China Dress\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "SY/W08-081"
  },
  {
   "id": "a:654",
   "jp": "{i:ea42} 集中 [④] あなたは自分の山札の上から4枚をめくり、控え室に置く。それらのカードの《宇宙人》のキャラ1枚につき、あなたは自分の控え室のレベル0以下のキャラを1枚まで選び、舞台の別々の枠に置く。",
-  "en": "",
+  "en": "{i:ea42} Brainstorm: [(4)] Flip over the top 4 cards of your deck, and put them into your waiting room. For each <<Alien>> character revealed among those cards, choose up to 1 level 0 or lower character in your waiting room, and put them in separate slots on the stage.",
   "box": "ability",
   "card": "SY/W08-081"
  },
  {
   "id": "a:655",
   "jp": "{i:ea40} [①] あなたがこのカードの『助太刀』を使った時、 あなたの《団長》のキャラがいるなら、あなたはコストを払ってよい。 そうしたら、あなたは1枚引く。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When you use this card's \"Backup\", if you have a <<Brigade Chief>> character, you may pay the cost. If you do, draw 1 card.",
   "box": "ability",
   "card": "SY/W08-085"
  },
  {
   "id": "a:656",
   "jp": "{i:ea41} 相手のターン中、 他のあなたのキャラすべてに、パワーを＋Ｘ。Ｘはそのキャラのレベル×500に等しい。",
-  "en": "",
+  "en": "{i:ea41} During your opponent's turn, all your other characters get +X power. X is equal to that character's level x500.",
   "box": "ability",
   "card": "SY/W08-086"
  },
  {
   "id": "a:657",
   "jp": "{i:ea40} あなたのキャラのトリガーチェックでクライマックスがでた時、 そのカードのトリガーアイコンが{i:ea4c}なら、 あなたは1枚引いてよい。そうしたら、あなたは自分の手札を1枚選び、控え室に置く。",
-  "en": "",
+  "en": "{i:ea40} When a climax is revealed during your character's trigger check, if that card's trigger icon is {i:ea4c}, you may draw 1 card. If you do, choose 1 card in your hand, and put it into your waiting room.",
   "box": "ability",
   "card": "SY/W08-086"
  },
  {
   "id": "a:658",
   "jp": "{i:ea41} 他のあなたの、「“スリーカード”トゥエンティ」と「“スリーカード”ストーンリバー」と「“スリーカード”ラット」すべてに、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} All your other \"\"Three Card\" Twenty\", \"\"Three Card\" Stone River\", and \"\"Three Card\" Rat\" get +1000 power.",
   "box": "ability",
   "card": "MK/S11-084"
  },
  {
   "id": "a:659",
   "jp": "{i:ea40} 絆／「浴衣のキョン」 [①] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「浴衣のキョン」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Kyon in a Yukata\" [(1)] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Kyon in a Yukata\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "SY/W08-089"
  },
  {
   "id": "a:660",
   "jp": "{i:ea41} 他のあなたの《本》のキャラすべてに、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} All your other <<Book>> characters get +500 power.",
   "box": "ability",
   "card": "SY/W08-090"
  },
  {
   "id": "a:661",
   "jp": "{i:ea42} [① あなたのキャラを2枚{i:ea46}する] 他のあなたの《本》のキャラが3枚以上なら、 あなたは1枚引く。",
-  "en": "",
+  "en": "{i:ea42} [(1) {i:ea46} 2 of your characters] If you have 3 or more other <<Book>> characters, draw 1 card.",
   "box": "ability",
   "card": "SY/W08-090"
  },
  {
   "id": "a:662",
   "jp": "{i:ea41} アラーム このカードがクロックの1番上にあるなら、 あなたの、《宇宙人》か《生徒会》のキャラすべてに、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} Alarm: If this card is the top card of your clock, all your <<Alien>> or <<Student Council>> characters get +1000 power.",
   "box": "ability",
   "card": "SY/W08-093"
  },
  {
   "id": "a:663",
   "jp": "{i:ea40} [①] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分のキャラを1枚選び、そのターン中、次の能力を与える。『{i:ea40} このカードとバトル中のキャラが{i:ea47}した時、あなたは1枚引いてよい。』",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card is placed on the stage from your hand, you may pay the cost. If you do, choose 1 of your characters, and that character gets the following ability until end of turn. \"{i:ea40} When this card's battle opponent becomes {i:ea47}, you may draw 1 card.\"",
   "box": "ability",
   "card": "SY/W08-093"
  },
  {
   "id": "a:664",
   "jp": "{i:ea40} このカードとバトル中のキャラが{i:ea47}した時、 あなたは1枚引いてよい。",
-  "en": "",
+  "en": "{i:ea40} When this card's battle opponent becomes {i:ea47}, you may draw 1 card.",
   "box": "ability"
  },
  {
   "id": "a:665",
   "jp": "このカードは、あなたの《宇宙人》のキャラがいないなら、 手札からプレイできない。",
-  "en": "",
+  "en": "If you have no <<Alien>> characters, this card cannot be played from hand.",
   "box": "ability",
   "card": "SY/W08-095"
  },
  {
   "id": "a:666",
   "jp": "あなたは1枚引いてよい。そうしたら、あなたは自分の手札を1枚選び、控え室に置く。",
-  "en": "",
+  "en": "You may draw 1 card. If you do, choose 1 card in your hand, and put it into your waiting room.",
   "box": "ability",
   "card": "SY/W08-095"
  },
  {
   "id": "a:667",
   "jp": "あなたは自分のクロックの上から1枚を、控え室に置いてよい。",
-  "en": "",
+  "en": "You may put the top card of your clock into your waiting room.",
   "box": "ability",
   "card": "SY/W08-095"
  },
  {
   "id": "a:668",
   "jp": "{i:ea43} あなたは自分のキャラを1枚選び、そのターン中、パワーを＋2000し、次の能力を与える。『{i:ea40} このカードとバトル中のキャラが{i:ea47}した時、あなたはそのキャラを山札の下に置いてよい。』",
-  "en": "",
+  "en": "{i:ea43} Choose 1 of your characters, and that character gets +2000 power and the following ability until end of turn. \"{i:ea40} When this card's battle opponent becomes {i:ea47}, you may put that character on the bottom of the deck.\"",
   "box": "ability",
   "card": "SY/W08-096"
  },
  {
   "id": "a:670",
   "jp": "{i:ea40} バトル中のこのカードが{i:ea47}した時、 あなたは自分の山札の上から1枚を、クロック置場に置く。",
-  "en": "",
+  "en": "{i:ea40} When this card becomes {i:ea47} in battle, put the top card of your deck into your clock.",
   "box": "ability",
   "card": "MF/S13-026"
  },
  {
   "id": "a:671",
   "jp": "{i:ea40} 絆／「母を想うフェイト」 [あなたの山札の上から1枚をクロック置場に置く] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「母を想うフェイト」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Fate, Thinking of Her Mother\" [Put the top card of your deck into your clock] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Fate, Thinking of Her Mother\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "N1/WE06-02"
  },
  {
   "id": "a:672",
   "jp": "{i:ea40} チェンジ [② 手札を1枚控え室に置き、このカードを控え室に置く] あなたのクライマックスフェイズの始めに、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「狼形態アルフ」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [(2) Discard a card from your hand to the waiting room, and put this card into the waiting room] At the beginning of your climax phase, you may pay the cost. If you do, choose 1 \"Arf, Wolf Form\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "N1/WE06-02"
  },
  {
   "id": "a:673",
   "jp": "{i:ea40} チェンジ [② 手札を1枚控え室に置き、このカードを控え室に置く] あなたのクライマックスフェイズの始めに、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「母を想うフェイト」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [(2) Discard a card from your hand to the waiting room, and put this card into the waiting room] At the beginning of your climax phase, you may pay the cost. If you do, choose 1 \"Fate, Thinking of Her Mother\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "N1/WE06-03"
  },
  {
   "id": "a:674",
   "jp": "{i:ea41} 他のあなたの《魔法》のキャラすべてに、パワーを＋1500。",
-  "en": "",
+  "en": "{i:ea41} All your other <<Magic>> characters get +1500 power.",
   "box": "ability",
   "card": "N1/WE06-04"
  },
  {
   "id": "a:675",
   "jp": "{i:ea40} あなたのドローフェイズの始めに、 あなたは自分の山札の上から1枚を、クロック置場に置いてよい。そうしないなら、このカードを思い出にする。",
-  "en": "",
+  "en": "{i:ea40} At the beginning of your draw phase, you may put the top card of your deck into your clock. If you do not, put this card into your memory.",
   "box": "ability",
   "card": "N1/WE06-04"
  },
  {
   "id": "a:676",
   "jp": "{i:ea41} このカードの下のマーカー1枚につき、このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} For each marker under this card, this card gets +1000 power.",
   "box": "ability",
   "card": "MK/S11-037"
  },
  {
   "id": "a:677",
   "jp": "{i:ea40} 他のあなたのカード名に「フェイト」を含むキャラとバトル中のキャラが{i:ea47}した時、 あなたは自分の山札の上から1枚を、このカードの下にマーカーとして置いてよい。",
-  "en": "",
+  "en": "{i:ea40} When the battle opponent of another of your characters with \"Fate\" in the card name becomes {i:ea47}, you may put the top card of your deck under this card as a marker.",
   "box": "ability",
   "card": "N1/WE06-05"
  },
  {
   "id": "a:678",
   "jp": "{i:ea40} [③] バトル中のこのカードが{i:ea47}した時、 あなたはコストを払ってよい。 そうしたら、このカードを{i:ea46}する。",
-  "en": "",
+  "en": "{i:ea40} [(3)] When this card becomes {i:ea47} in battle, you may pay the cost. If you do, {i:ea46} this card.",
   "box": "ability",
   "card": "N1/WE06-05"
  },
  {
   "id": "a:679",
   "jp": "{i:ea40} [あなたの舞台のカード名に「フェイト」を含むキャラを1枚クロック置場に置き、このカードを思い出にする] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を見て「もうひとりの魔法少女フェイト」を1枚まで選び、後列の好きな枠に置く。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} [Put a character with \"Fate\" in the card name from your stage into your clock, and put this card into your memory] When this card is placed on the stage from your hand, you may pay the cost. If you do, search your deck for up to 1 \"Fate, the Other Magical Girl\", put it in any slot in the back stage, and shuffle your deck.",
   "box": "ability",
   "card": "N1/WE06-06"
  },
  {
   "id": "a:680",
   "jp": "{i:ea41} 他のあなたのカード名に「フェイト」を含むキャラすべてに、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} All your other characters with \"Fate\" in the card name get +1000 power.",
   "box": "ability",
   "card": "N1/WE06-08"
  },
  {
   "id": "a:681",
   "jp": "{i:ea41} 他のあなたの《使い魔》のキャラがいるなら、 このカードのパワーを＋2000。",
-  "en": "",
+  "en": "{i:ea41} If you have another <<Familiar>> character, this card gets +2000 power.",
   "box": "ability",
   "card": "N1/WE06-09"
  },
  {
   "id": "a:682",
   "jp": "{i:ea40} [⑥] このカードがアタックした時、 クライマックス置場に「ファランクスシフト」があるなら、あなたはコストを払ってよい。 そうしたら、あなたの「母を想うフェイト」1枚につき、次の行動を行う。『相手に1ダメージを与える。』（ダメージキャンセルは発生する）",
-  "en": "",
+  "en": "{i:ea40} [(6)] When this card attacks, if \"Phalanx Shift\" is in the climax area, you may pay the cost. If you do, for each of your \"Fate, Thinking of Her Mother\", perform the following action. \"Deal 1 damage to your opponent.\" (Damage cancel can occur)",
   "box": "ability",
   "card": "N1/WE06-09"
  },
  {
   "id": "a:683",
   "jp": "{i:ea41} 他のあなたのカード名に「なのは」を含むキャラすべてに、『{i:ea40} アンコール ［手札のキャラを1枚控え室に置く］』を与える。",
-  "en": "",
+  "en": "{i:ea41} All your other characters with \"Nanoha\" in the card name get \"{i:ea40} Encore [Put a character from your hand into the waiting room]\".",
   "box": "ability",
   "card": "N1/WE06-11"
  },
  {
   "id": "a:684",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは自分のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, choose 1 of your characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "N1/WE06-11"
  },
  {
   "id": "a:685",
   "jp": "{i:ea42} [このカードを{i:ea46}する] あなたは自分のカード名に「なのは」を含むキャラを1枚選び、そのターン中、レベルを＋1。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} this card] Choose 1 of your characters with \"Nanoha\" in the card name, and that character gets +1 level until end of turn.",
   "box": "ability",
   "card": "N1/WE06-13"
  },
  {
   "id": "a:686",
   "jp": "{i:ea41} アラーム このカードがクロックの1番上にあるなら、 あなたの《魔法》のキャラすべてに、次の能力を与える。『{i:ea42}［①］ そのターン中、このカードのパワーを＋2000。』",
-  "en": "",
+  "en": "{i:ea41} Alarm: If this card is the top card of your clock, all your <<Magic>> characters get the following ability. \"{i:ea42} [(1)] This card gets +2000 power until end of turn.\"",
   "box": "ability",
   "card": "N1/WE06-14"
  },
  {
   "id": "a:687",
   "jp": "{i:ea40} [手札を1枚控え室に置く] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を見て《動物》のキャラを1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} [Discard a card from your hand to the waiting room] When this card is placed on the stage from your hand, you may pay the cost. If you do, search your deck for up to 1 <<Animal>> character, show it to your opponent, put it into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "N1/WE06-15"
  },
  {
   "id": "a:688",
   "jp": "{i:ea41} 他のあなたのカード名に「なのは」を含むキャラがいるなら、 このカードは次の能力を得る。『{i:ea40} このカードとバトル中のキャラが{i:ea47}した時、あなたは自分の山札の上から1枚を、ストック置場に置いてよい。』",
-  "en": "",
+  "en": "{i:ea41} If you have another character with \"Nanoha\" in the card name, this card gets the following ability. \"{i:ea40} When this card's battle opponent becomes {i:ea47}, you may put the top card of your deck into your stock.\"",
   "box": "ability",
   "card": "N1/WE06-16"
  },
  {
   "id": "a:689",
   "jp": "{i:ea40} [②] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、次の相手のターンの終わりまで、相手は舞台にいるキャラの{i:ea42}を使えない。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card is placed on the stage from your hand, you may pay the cost. If you do, your opponent cannot use the {i:ea42} of characters on the stage until the end of your opponent's next turn.",
   "box": "ability",
   "card": "N1/WE06-17"
  },
  {
   "id": "a:690",
   "jp": "{i:ea40} このカードとバトル中のレベル2以上のキャラが{i:ea47}した時、 あなたは自分の山札の上から1枚を、ストック置場に置いてよい。",
-  "en": "",
+  "en": "{i:ea40} When this card's level 2 or higher battle opponent becomes {i:ea47}, you may put the top card of your deck into your stock.",
   "box": "ability",
   "card": "N1/WE06-18"
  },
  {
   "id": "a:691",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「ディバインバスター」があるなら、 あなたは自分のカード名に「フェイト」を含むキャラを1枚選び、そのターン中、パワーを＋2000し、このカードのパワーを＋2000。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Divine Buster\" is in the climax area, choose 1 of your characters with \"Fate\" in the card name, and that character gets +2000 power and this card gets +2000 power until end of turn.",
   "box": "ability",
   "card": "N1/WE06-19"
  },
  {
   "id": "a:692",
   "jp": "{i:ea40} 絆／「紅茶好き コーデリア」 [あなたの山札の上から1枚をクロック置場に置く] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「紅茶好き コーデリア」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Cordelia, Tea Lover\" [Put the top card of your deck into your clock] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Cordelia, Tea Lover\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "MK/S11-083"
  },
  {
   "id": "a:693",
   "jp": "{i:ea41} 他のあなたの「分け合う気持ち なのは＆フェイト」すべてに、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} All your other \"Nanoha & Fate, Shared Feelings\" get +1000 power.",
   "box": "ability",
   "card": "N1/WE06-21"
  },
  {
   "id": "a:694",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは自分の控え室の《魔法》のキャラを1枚選び、手札に戻してよい。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, you may choose 1 <<Magic>> character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "N1/WE06-21"
  },
  {
   "id": "a:695",
   "jp": "{i:ea41} 他のあなたの、《魔法》か《動物》のキャラが2枚以上なら、 このカードのパワーを＋1500。",
-  "en": "",
+  "en": "{i:ea41} If you have 2 or more other <<Magic>> or <<Animal>> characters, this card gets +1500 power.",
   "box": "ability",
   "card": "N1/WE06-22"
  },
  {
   "id": "a:696",
   "jp": "{i:ea42} [① このカードを{i:ea46}する] あなたは自分のカード名に「なのは」を含むキャラを1枚選び、そのターン中、次の能力を与える。『{i:ea40} このカードとバトル中のキャラが{i:ea47}した時、あなたは自分の控え室のキャラを1枚選び、手札に戻してよい。』",
-  "en": "",
+  "en": "{i:ea42} [(1) {i:ea46} this card] Choose 1 of your characters with \"Nanoha\" in the card name, and that character gets the following ability until end of turn. \"{i:ea40} When this card's battle opponent becomes {i:ea47}, you may choose 1 character in your waiting room, and return it to your hand.\"",
   "box": "ability",
   "card": "N1/WE06-23"
  },
  {
   "id": "a:697",
   "jp": "{i:ea40} チェンジ [手札を1枚控え室に置き、このカードをクロック置場に置く] あなたのクライマックスフェイズの始めに、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「信じた思い なのは」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [Discard a card from your hand to the waiting room, and put this card into your clock] At the beginning of your climax phase, you may pay the cost. If you do, choose 1 \"Nanoha, Trusting Heart\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "N1/WE06-24"
  },
  {
   "id": "a:698",
   "jp": "{i:ea40} [① 手札を1枚控え室に置き、このカードを控え室に置く] あなたのクライマックス置場に「ミミック遠坂」が置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室のコスト1以下のカード名に「凛」を含むキャラを1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} [(1) Discard a card from your hand to the waiting room, and put this card into the waiting room] When \"Mimic Tohsaka\" is placed in your climax area, you may pay the cost. If you do, choose 1 cost 1 or lower character with \"Rin\" in the card name in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "FH/SE03-028"
  },
  {
   "id": "a:699",
   "jp": "{i:ea42} 集中 [①] あなたは自分の山札の上から4枚をめくり、控え室に置く。あなたは自分の山札を見てカード名に「凛」を含むキャラをＸ枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。あなたは自分の手札をＸ枚選び、控え室に置く。Ｘはそれらのカードのクライマックスの枚数に等しい。",
-  "en": "",
+  "en": "{i:ea42} Brainstorm: [(1)] Flip over the top 4 cards of your deck, and put them into your waiting room. X is equal to the number of climaxes revealed among those cards. Search your deck for up to X characters with \"Rin\" in the card name, show them to your opponent, put them into your hand, and shuffle your deck. Choose X cards in your hand, and put them into your waiting room.",
   "box": "ability",
   "card": "FH/SE03-028"
  },
  {
   "id": "a:700",
   "jp": "{i:ea40} [②] あなたのクライマックス置場に「決戦！　デッドブリッジ」が置かれた時、 あなたはコストを払ってよい。 そうしたら、そのターン中、このカードは次の能力を得る。『{i:ea41} このカードがアタックする時、あなたはかわりに相手の後列のキャラを1枚選び、このカードはそのキャラを防御キャラとしてフロントアタックしてよい。』",
-  "en": "",
+  "en": "{i:ea40} [(2)] When \"Showdown! Dead Bridge\" is placed in your climax area, you may pay the cost. If you do, this card gets the following ability until end of turn. \"{i:ea41} When this card attacks, you may instead choose 1 of your opponent's characters in the back stage, and this card front attacks with that character as the defending character.\"",
   "box": "ability",
   "card": "FH/SE03-001"
  },
  {
   "id": "a:701",
   "jp": "{i:ea40} このカードとバトル中のキャラが{i:ea47}した時、 あなたはそのキャラをストック置場に置く。",
-  "en": "",
+  "en": "{i:ea40} When this card's battle opponent becomes {i:ea47}, put that character into your opponent's stock.",
   "box": "ability",
   "card": "FH/SE03-001"
  },
  {
   "id": "a:702",
   "jp": "{i:ea41} このカードがアタックする時、 あなたはかわりに相手の後列のキャラを1枚選び、このカードはそのキャラを防御キャラとしてフロントアタックしてよい。",
-  "en": "",
+  "en": "{i:ea41} When this card attacks, you may instead choose 1 of your opponent's characters in the back stage, and this card front attacks with that character as the defending character.",
   "box": "ability"
  },
  {
   "id": "a:703",
   "jp": "{i:ea40} [① このカードを控え室に置く] あなたのクライマックス置場に「天地乖離す開闢の星」が置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を見て自分のレベル以下のレベルの《サーヴァント》のキャラを1枚まで選び、このカードがいた枠に置く。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} [(1) Put this card into the waiting room] When \"Star of Creation that Split Heaven & Earth\" is placed in your climax area, you may pay the cost. If you do, search your deck for up to 1 <<Servant>> character with a level equal to or lower than your level, put it in the slot this card was in, and shuffle your deck.",
   "box": "ability",
   "card": "FH/SE03-002"
  },
  {
   "id": "a:704",
   "jp": "{i:ea40} [③] このカードのバトル中、あなたの受けたダメージがキャンセルされなかった時、 あなたはコストを払ってよい。 そうしたら、相手に同じダメージを与える。（ダメージキャンセルは発生する）",
-  "en": "",
+  "en": "{i:ea40} [(3)] During this card's battle, when damage you take is not canceled, you may pay the cost. If you do, deal the same amount of damage to your opponent. (Damage cancel can occur)",
   "box": "ability",
   "card": "FH/SE03-003"
  },
  {
   "id": "a:705",
   "jp": "{i:ea41} 他のあなたの《マスター》のキャラが2枚以上なら、 このカードは《マスター》を得て、このカードのカード名は「衛宮 士郎」としても扱う。",
-  "en": "",
+  "en": "{i:ea41} If you have 2 or more other <<Master>> characters, this card gets <<Master>>, and this card's card name is also treated as \"Shirou Emiya\".",
   "box": "ability",
   "card": "FH/SE03-004"
  },
  {
   "id": "a:706",
   "jp": "{i:ea41} 他のあなたの《マスター》のキャラすべてに、『{i:ea40} アンコール ［あなたの山札の上から1枚をクロック置場に置く］』を与える。",
-  "en": "",
+  "en": "{i:ea41} All your other <<Master>> characters get \"{i:ea40} Encore [Put the top card of your deck into your clock]\".",
   "box": "ability",
   "card": "FH/SE03-004"
  },
  {
   "id": "a:707",
   "jp": "{i:ea41} 応援 このカードの前のあなたのキャラすべてに、レベルを＋1。",
-  "en": "",
+  "en": "{i:ea41} Assist: All your characters in front of this card get +1 level.",
   "box": "ability",
   "card": "FH/SE03-005"
  },
  {
   "id": "a:708",
   "jp": "{i:ea40} あなたがレベルアップした時、 あなたは自分のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When you level up, choose 1 of your characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "FH/SE03-005"
  },
  {
   "id": "a:709",
   "jp": "{i:ea41} あなたの控え室のクライマックスが1枚以下なら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If there are 1 or fewer climaxes in your waiting room, this card gets +1000 power.",
   "box": "ability",
   "card": "FH/SE03-006"
  },
  {
   "id": "a:710",
   "jp": "{i:ea40} チェンジ [このカードをクロック置場に置く] あなたのドローフェイズの始めに、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「水辺の王様セイバー」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [Put this card into your clock] At the beginning of your draw phase, you may pay the cost. If you do, choose 1 \"Saber, King of the Waterside\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "FH/SE03-007"
  },
  {
   "id": "a:711",
   "jp": "{i:ea40} このカードがアタックした時、 先攻プレイヤーの第１ターンなら、 そのターン中、あなたは2枚までアタックできる。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if it is the first turn of the player who goes first, you can attack with up to 2 characters until end of turn.",
   "box": "ability",
   "card": "FH/SE03-011"
  },
  {
   "id": "a:712",
   "jp": "{i:ea40} バトル中のこのカードが{i:ea47}した時、 あなたに2ダメージを与える。（ダメージキャンセルは発生する）",
-  "en": "",
+  "en": "{i:ea40} When this card becomes {i:ea47} in battle, deal 2 damage to yourself. (Damage cancel can occur)",
   "box": "ability",
   "card": "FH/SE03-011"
  },
  {
   "id": "a:713",
   "jp": "{i:ea41} 他のあなたの「ステンノ＆エウリュアレ」がいるなら、 他のあなたのカード名に「ライダー」を含むキャラすべてに、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If you have another \"Stheno & Euryale\", all your other characters with \"Rider\" in the card name get +1000 power.",
   "box": "ability",
   "card": "FH/SE03-012"
  },
  {
   "id": "a:714",
   "jp": "{i:ea41} 他のあなたのカード名に「ライダー」を含むキャラすべてに、次の能力を与える。『{i:ea41} このカードは相手のキャラの{i:ea40}の効果によって{i:ea47}されない。このカードはサイドアタックできない。』",
-  "en": "",
+  "en": "{i:ea41} All your other characters with \"Rider\" in the card name get the following ability. \"{i:ea41} This card cannot become {i:ea47} by the {i:ea40} effects of your opponent's characters. This card cannot side attack.\"",
   "box": "ability",
   "card": "FH/SE03-012"
  },
  {
   "id": "a:715",
   "jp": "{i:ea41} このカードは相手のキャラの{i:ea40}の効果によって{i:ea47}されない。このカードはサイドアタックできない。",
-  "en": "",
+  "en": "{i:ea41} This card cannot become {i:ea47} by the {i:ea40} effects of your opponent's characters. This card cannot side attack.",
   "box": "ability"
  },
  {
   "id": "a:716",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「大切な場所」があるなら、 あなたのキャラすべてに、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"A Precious Place\" is in the climax area, all your characters get +1000 power until end of turn.",
   "box": "ability",
   "card": "FH/SE03-013"
  },
  {
   "id": "a:717",
   "jp": "{i:ea40} [①] このカードとバトル中のキャラが{i:ea47}した時、 あなたはコストを払ってよい。 そうしたら、相手は自分の控え室のカードすべてを、山札に戻す。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card's battle opponent becomes {i:ea47}, you may pay the cost. If you do, your opponent returns all cards in their waiting room to their deck and shuffles their deck.",
   "box": "ability",
   "card": "FH/SE03-014"
  },
  {
   "id": "a:718",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「お気に入りの空間」があるなら、 そのターン中、このカードのパワーを＋1500し、このカードは次の能力を得る。『{i:ea40} このカードとバトル中のキャラが{i:ea47}した時、あなたは自分の山札の上からＸ枚までを、ストック置場に置く。Ｘはそのキャラのレベルに等しい。』",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"A Favorite Spot\" is in the climax area, this card gets +1500 power and the following ability until end of turn. \"{i:ea40} When this card's battle opponent becomes {i:ea47}, put up to X cards from the top of your deck into your stock. X is equal to that character's level.\"",
   "box": "ability",
   "card": "FH/SE03-015"
  },
  {
   "id": "a:719",
   "jp": "{i:ea42} [あなたの舞台の、《サーヴァント》か《武器》のキャラを1枚クロック置場に置く] そのターン中、このカードのパワーを＋5000。",
-  "en": "",
+  "en": "{i:ea42} [Put a <<Servant>> or <<Weapon>> character from your stage into your clock] This card gets +5000 power until end of turn.",
   "box": "ability",
   "card": "FH/SE03-015"
  },
  {
   "id": "a:720",
   "jp": "{i:ea40} このカードとバトル中のキャラが{i:ea47}した時、 あなたは自分の山札の上からＸ枚までを、ストック置場に置く。Ｘはそのキャラのレベルに等しい。",
-  "en": "",
+  "en": "{i:ea40} When this card's battle opponent becomes {i:ea47}, put up to X cards from the top of your deck into your stock. X is equal to that character's level.",
   "box": "ability"
  },
  {
   "id": "a:721",
   "jp": "{i:ea42} [①] あなたは他の自分のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea42} [(1)] Choose 1 of your other characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "FH/SE03-016"
  },
  {
   "id": "a:722",
   "jp": "{i:ea40} [②] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を見て「水着の凛」を1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card is placed on the stage from your hand, you may pay the cost. If you do, search your deck for up to 1 \"Rin in a Swimsuit\", show it to your opponent, put it into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "FH/SE03-017"
  },
  {
   "id": "a:723",
   "jp": "{i:ea40} 絆／「水着のライダー」 [①] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「水着のライダー」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Rider in a Swimsuit\" [(1)] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Rider in a Swimsuit\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "FH/SE03-017"
  },
  {
   "id": "a:724",
   "jp": "{i:ea41} あなたの控え室のカードが6枚以下なら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If there are 6 or fewer cards in your waiting room, this card gets +1000 power.",
   "box": "ability",
   "card": "FH/SE03-018"
  },
  {
   "id": "a:725",
   "jp": "{i:ea40} あなたがこのカードの『助太刀』を使った時、 あなたは自分の《マスター》のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When you use this card's \"Backup\", choose 1 of your <<Master>> characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "FH/SE03-019"
  },
  {
   "id": "a:726",
   "jp": "{i:ea42} {i:ea43} 助太刀1000 レベル1 [手札のこのカードを控え室に置く] （あなたは自分のフロントアタックされているキャラを1枚選び、そのターン中、パワーを＋1000）",
-  "en": "",
+  "en": "{i:ea42} {i:ea43} Backup +1000, Level 1 [Discard this card from your hand to the waiting room] (Choose 1 of your characters being front attacked, and that character gets +1000 power until end of turn)",
   "box": "ability",
   "card": "FH/SE03-019"
  },
  {
   "id": "a:727",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「エスコート」があるなら、 あなたは他の自分のキャラを1枚選び、そのターン中、パワーを＋1500し、このカードのパワーを＋1500。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Escort\" is in the climax area, choose 1 of your other characters, and that character gets +1500 power and this card gets +1500 power until end of turn.",
   "box": "ability",
   "card": "FH/SE03-020"
  },
  {
   "id": "a:728",
   "jp": "{i:ea40} あなたのクライマックス置場に「斬り抉る戦神の剣」が置かれた時、 あなたは自分の山札の上から1枚を、このカードの下にマーカーとして置いてよい。",
-  "en": "",
+  "en": "{i:ea40} When \"Gouging Sword of the War God\" is placed in your climax area, you may put the top card of your deck under this card as a marker.",
   "box": "ability",
   "card": "FH/SE03-021"
  },
  {
   "id": "a:729",
   "jp": "{i:ea40} [③ このカードの下のマーカーを1枚控え室に置く] 相手のクライマックスがクライマックス置場に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたはこのカードの正面のキャラを1枚選び、控え室に置く。",
-  "en": "",
+  "en": "{i:ea40} [(3) Put 1 marker from under this card into the waiting room] When your opponent's climax is placed in the climax area, you may pay the cost. If you do, choose 1 character facing this card, and put it into their waiting room.",
   "box": "ability",
   "card": "FH/SE03-021"
  },
  {
   "id": "a:730",
   "jp": "{i:ea42} [あなたの《マスター》のキャラを1枚{i:ea46}する] そのターン中、このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} 1 of your <<Master>> characters] This card gets +1000 power until end of turn.",
   "box": "ability",
   "card": "FH/SE03-022"
  },
  {
   "id": "a:731",
   "jp": "{i:ea40} [① 手札を2枚控え室に置く] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室のカード名に「セイバー」を含むキャラを2枚まで選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea40} [(1) Discard 2 cards from your hand to the waiting room] When this card is placed on the stage from your hand, you may pay the cost. If you do, choose up to 2 characters with \"Saber\" in the card name in your waiting room, and return them to your hand.",
   "box": "ability",
   "card": "FH/SE03-027"
  },
  {
   "id": "a:732",
   "jp": "{i:ea40} [①] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、相手に1ダメージを与える。（ダメージキャンセルは発生する）",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card is placed on the stage from your hand, you may pay the cost. If you do, deal 1 damage to your opponent. (Damage cancel can occur)",
   "box": "ability",
   "card": "FH/SE03-029"
  },
  {
   "id": "a:733",
   "jp": "{i:ea40} このカードが、アタックした時かアタックされた時、 あなたは自分のストックの上から1枚を、このカードの下にマーカーとして置く。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks or is attacked, put the top card of your stock under this card as a marker.",
   "box": "ability",
   "card": "FH/SE03-029"
  },
  {
   "id": "a:734",
   "jp": "{i:ea42} [このカードの下のマーカーを2枚控え室に置く] 相手に1ダメージを与える。（ダメージキャンセルは発生する）",
-  "en": "",
+  "en": "{i:ea42} [Put 2 markers from under this card into the waiting room] Deal 1 damage to your opponent. (Damage cancel can occur)",
   "box": "ability",
   "card": "FH/SE03-029"
  },
  {
   "id": "a:735",
   "jp": "{i:ea41} あなたの控え室の「遠坂神社の巫女 凛」が3枚以上なら、 このカードのパワーを＋1500。",
-  "en": "",
+  "en": "{i:ea41} If there are 3 or more \"Rin, Tohsaka Shrine Maiden\" in your waiting room, this card gets +1500 power.",
   "box": "ability",
   "card": "FH/SE03-031"
  },
  {
   "id": "a:736",
   "jp": "{i:ea40} この能力は1ターンにつき1回まで発動する。 あなたが{i:ea42}を使った時、 そのターン中、このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} This ability activates up to once per turn. When you use {i:ea42}, this card gets +1000 power until end of turn.",
   "box": "ability",
   "card": "FH/SE03-032"
  },
  {
   "id": "a:737",
   "jp": "{i:ea41} あなたの控え室の「月下の紅 凛＆アーチャー」1枚につき、このカードのパワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} For each \"Rin & Archer, Crimson Beneath the Moon\" in your waiting room, this card gets +500 power.",
   "box": "ability",
   "card": "FH/SE03-033"
  },
  {
   "id": "a:738",
   "jp": "{i:ea40} この能力は1ターンにつき1回まで発動する。 あなたが{i:ea42}を使った時、 あなたは自分のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} This ability activates up to once per turn. When you use {i:ea42}, choose 1 of your characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "FH/SE03-035"
  },
  {
   "id": "a:739",
   "jp": "{i:ea40} [②] あなたがレベルアップした時、 あなたはコストを払ってよい。 そうしたら、あなたは1枚引く。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When you level up, you may pay the cost. If you do, draw 1 card.",
   "box": "ability",
   "card": "FH/SE03-035"
  },
  {
   "id": "a:740",
   "jp": "{i:ea40} あなたのクライマックス置場に「おやすみの夜」が置かれた時、 そのターン中、このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When \"A Night to Say Good Night\" is placed in your climax area, this card gets +1000 power until end of turn.",
   "box": "ability",
   "card": "FH/SE03-036"
  },
  {
   "id": "a:741",
   "jp": "{i:ea40} [④] あなたのクライマックス置場に「おやすみの夜」が置かれた時、 前列にこのカードがいるなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の手札のレベル2以下の《サーヴァント》のキャラを1枚まで選び、舞台の好きな枠に置く。",
-  "en": "",
+  "en": "{i:ea40} [(4)] When \"A Night to Say Good Night\" is placed in your climax area, if this card is in the center stage, you may pay the cost. If you do, choose up to 1 level 2 or lower <<Servant>> character in your hand, and put it in any slot on the stage.",
   "box": "ability",
   "card": "FH/SE03-036"
  },
  {
   "id": "a:742",
   "jp": "{i:ea40} [②] このカードがアタックした時、 クライマックス置場に「魔女の鉄槌」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは相手の前列のコスト1以下のキャラを1枚選び、山札の下に置き、相手の前列のそのキャラと同じカード名のキャラを1枚まで選び、山札の下に置く。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card attacks, if \"Hammer of the Witch\" is in the climax area, you may pay the cost. If you do, choose 1 of your opponent's cost 1 or lower characters in the center stage, put it on the bottom of the deck, choose up to 1 of your opponent's characters in the center stage with the same card name as that character, and put it on the bottom of the deck.",
   "box": "ability",
   "card": "FH/SE03-037"
  },
  {
   "id": "a:743",
   "jp": "{i:ea41} 他のあなたの『{i:ea40} アンコール ［あなたの山札の上から1枚をクロック置場に置く］』を持つキャラすべてに、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} All your other characters with \"{i:ea40} Encore [Put the top card of your deck into your clock]\" get +500 power.",
   "box": "ability",
   "card": "FH/SE03-038"
  },
  {
   "id": "a:744",
   "jp": "{i:ea40} 絆／「破城槌 イリヤ＆バーサーカー」 [①] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「破城槌 イリヤ＆バーサーカー」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Illya & Berserker, Battering Ram\" [(1)] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Illya & Berserker, Battering Ram\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "FH/SE03-038"
  },
  {
   "id": "a:745",
   "jp": "{i:ea40} [②] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは相手のレベル3以下のキャラを1枚選ぶ。そのキャラは次の相手のスタンドフェイズに{i:ea45}しない。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card is placed on the stage from your hand, you may pay the cost. If you do, choose 1 of your opponent's level 3 or lower characters. That character does not {i:ea45} during your opponent's next stand phase.",
   "box": "ability",
   "card": "FH/SE03-039"
  },
  {
   "id": "a:746",
   "jp": "{i:ea41} このカードのバトル中、このカードとバトル中のキャラが《悪魔》なら、 このカードのパワーを＋Ｘ。Ｘはそのキャラのレベル×1500に等しい。",
-  "en": "",
+  "en": "{i:ea41} During this card's battle, if this card's battle opponent is <<Demon>>, this card gets +X power. X is equal to that character's level x1500.",
   "box": "ability",
   "card": "FH/SE03-041"
  },
  {
   "id": "a:747",
   "jp": "{i:ea40} [②] このカードがアタックした時、 クライマックス置場に「スパイラル・ラダー」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは自分のクロックの上から1枚までを、控え室に置き、他の自分のキャラを1枚選び、そのターン中、次の能力を与える。『{i:ea41} このカードはサイドアタックしてもソウルが減少しない。』",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card attacks, if \"Spiral Ladder\" is in the climax area, you may pay the cost. If you do, put up to 1 card from the top of your clock into your waiting room, choose 1 of your other characters, and that character gets the following ability until end of turn. \"{i:ea41} This card's soul does not decrease when it side attacks.\"",
   "box": "ability",
   "card": "FH/SE03-041"
  },
  {
   "id": "a:748",
   "jp": "{i:ea41} このカードはサイドアタックしてもソウルが減少しない。",
-  "en": "",
+  "en": "{i:ea41} This card's soul does not decrease when it side attacks.",
   "box": "ability"
  },
  {
   "id": "a:749",
   "jp": "{i:ea42} [手札を1枚控え室に置く] そのターン中、このカードのパワーを＋2500。",
-  "en": "",
+  "en": "{i:ea42} [Discard a card from your hand to the waiting room] This card gets +2500 power until end of turn.",
   "box": "ability",
   "card": "FH/SE03-042"
  },
  {
   "id": "a:750",
   "jp": "{i:ea43} あなたは自分の《パイロット》のキャラを1枚選び、そのターン中、パワーを＋3500。",
-  "en": "",
+  "en": "{i:ea43} Choose 1 of your <<Pilot>> characters, and that character gets +3500 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-096"
  },
  {
   "id": "a:751",
   "jp": "{i:ea40} [①] このカードがアタックした時、 クライマックス置場に「ギター狙撃」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは相手の前列のレベル1以下のキャラを1枚選び、山札の下に置く。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card attacks, if \"Guitar Sniping\" is in the climax area, you may pay the cost. If you do, choose 1 of your opponent's level 1 or lower characters in the center stage, and put it on the bottom of the deck.",
   "box": "ability",
   "card": "MF/S13-093"
  },
  {
   "id": "a:752",
   "jp": "{i:ea40} [②] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を見て『経験』を持つキャラを1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card is placed on the stage from your hand, you may pay the cost. If you do, search your deck for up to 1 character with \"Experience\", show it to your opponent, put it into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "MF/S13-092"
  },
  {
   "id": "a:753",
   "jp": "{i:ea42} [①] そのターン中、このカードのレベルを＋1し、パワーを＋1500。",
-  "en": "",
+  "en": "{i:ea42} [(1)] This card gets +1 level and +1500 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-089"
  },
  {
   "id": "a:754",
   "jp": "{i:ea40} [③] このカードが手札から舞台に置かれた時、 あなたは自分の山札の上から1枚を公開する。そのカードが自分のレベル以下のレベルの《パイロット》のキャラなら、あなたはコストを払ってよい。 そうしたら、あなたはそのキャラを舞台の好きな枠に置く。（そうしないなら元に戻す）",
-  "en": "",
+  "en": "{i:ea40} [(3)] When this card is placed on the stage from your hand, reveal the top card of your deck. If that card is a <<Pilot>> character with a level equal to or lower than your level, you may pay the cost. If you do, put that character in any slot on the stage. (If not, put it back)",
   "box": "ability",
   "card": "MF/S13-087"
  },
  {
   "id": "a:755",
   "jp": "{i:ea41} 他のあなたのカード名に「オズマ」を含むキャラすべてに、『{i:ea40} アンコール ［②］』を与える。",
-  "en": "",
+  "en": "{i:ea41} All your other characters with \"Ozma\" in the card name get \"{i:ea40} Encore [(2)]\".",
   "box": "ability",
   "card": "MF/S13-088"
  },
  {
   "id": "a:756",
   "jp": "{i:ea42} [あなたのキャラを2枚{i:ea46}する] あなたは自分の山札を上から1枚見て、山札の上か下に置く。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} 2 of your characters] Look at the top card of your deck, and put it on the top or the bottom of the deck.",
   "box": "ability",
   "card": "MF/S13-088"
  },
  {
   "id": "a:757",
   "jp": "{i:ea41} 経験 あなたのレベル置場のカードのレベルの合計が2以上なら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} Experience: If the total level of the cards in your level zone is 2 or higher, this card gets +1000 power.",
   "box": "ability",
   "card": "MF/S13-001"
  },
  {
   "id": "a:758",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「奇跡の生還」があるなら、 あなたは1枚引き、自分の手札を1枚選び、控え室に置き、そのターン中、このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Miraculous Survival\" is in the climax area, draw 1 card, choose 1 card in your hand, put it into your waiting room, and this card gets +1000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-080"
  },
  {
   "id": "a:759",
   "jp": "{i:ea40} チェンジ [② このカードを控え室に置く] あなたのアンコールステップの始めに、 このカードが{i:ea46}しているなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「いつもの笑顔 クラン」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [(2) Put this card into the waiting room] At the beginning of your encore step, if this card is {i:ea46}, you may pay the cost. If you do, choose 1 \"Klan, the Usual Smile\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "MF/S13-080"
  },
  {
   "id": "a:760",
   "jp": "{i:ea41} 経験 あなたのレベル置場のカードのレベルの合計が2以上なら、 他のあなたの《パイロット》のキャラすべてに、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} Experience: If the total level of the cards in your level zone is 2 or higher, all your other <<Pilot>> characters get +500 power.",
   "box": "ability",
   "card": "MF/S13-081"
  },
  {
   "id": "a:761",
   "jp": "{i:ea41} 他のあなたの《パイロット》のキャラ1枚につき、このカードのパワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} For each of your other <<Pilot>> characters, this card gets +500 power.",
   "box": "ability",
   "card": "MF/S13-082"
  },
  {
   "id": "a:762",
   "jp": "{i:ea41} 他のあなたの「悲しみに暮れるクラン」すべてに、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} All your other \"Klan, Overcome with Grief\" get +1000 power.",
   "box": "ability",
   "card": "MF/S13-083"
  },
  {
   "id": "a:763",
   "jp": "{i:ea40} 絆／「悲しみに暮れるクラン」 [①] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「悲しみに暮れるクラン」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Klan, Overcome with Grief\" [(1)] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Klan, Overcome with Grief\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "MF/S13-083"
  },
  {
   "id": "a:764",
   "jp": "{i:ea41} 他のあなたの{i:ea46}しているキャラ1枚につき、このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} For each of your other {i:ea46} characters, this card gets +1000 power.",
   "box": "ability",
   "card": "MF/S13-084"
  },
  {
   "id": "a:765",
   "jp": "{i:ea40} 相手のキャラが手札から舞台に置かれた時、 そのターン中、このカードのパワーを＋500。",
-  "en": "",
+  "en": "{i:ea40} When your opponent's character is placed on the stage from hand, this card gets +500 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-085"
  },
  {
   "id": "a:766",
   "jp": "{i:ea41} 他のあなたの《パイロット》のキャラすべてに、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} All your other <<Pilot>> characters get +1000 power.",
   "box": "ability",
   "card": "MF/S13-086"
  },
  {
   "id": "a:767",
   "jp": "{i:ea41} 経験 あなたのレベル置場のカードのレベルの合計が3以上なら、 このカードは『{i:ea40} アンコール ［手札のキャラを1枚控え室に置く］』を得る。",
-  "en": "",
+  "en": "{i:ea41} Experience: If the total level of the cards in your level zone is 3 or higher, this card gets \"{i:ea40} Encore [Put a character from your hand into the waiting room]\".",
   "box": "ability",
   "card": "MK/S11-086"
  },
  {
   "id": "a:768",
   "jp": "{i:ea41} 他のあなたの《バジュラ》のキャラすべてに、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} All your other <<Vajra>> characters get +1000 power.",
   "box": "ability",
   "card": "MF/S13-036"
  },
  {
   "id": "a:769",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 他のあなたの《バジュラ》のキャラが4枚以上なら、 あなたのキャラすべてに、そのターン中、パワーを＋6000。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, if you have 4 or more other <<Vajra>> characters, all your characters get +6000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-036"
  },
  {
   "id": "a:770",
   "jp": "{i:ea42} [①] あなたは自分のキャラを1枚選び、そのターン中、パワーを＋Ｘ。Ｘはそのキャラのレベル×500に等しい。",
-  "en": "",
+  "en": "{i:ea42} [(1)] Choose 1 of your characters, and that character gets +X power until end of turn. X is equal to that character's level x500.",
   "box": "ability",
   "card": "MF/S13-037"
  },
  {
   "id": "a:771",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「アルカトラズ慰問ライブ」があるなら、 他のあなたのキャラすべてに、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Concert for the Alcatraz Inmates\" is in the climax area, all your other characters get +1000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-076S"
  },
  {
   "id": "a:772",
   "jp": "{i:ea42} [①] あなたは自分の《音楽》のキャラを1枚選び、そのターン中、レベルを＋1。",
-  "en": "",
+  "en": "{i:ea42} [(1)] Choose 1 of your <<Music>> characters, and that character gets +1 level until end of turn.",
   "box": "ability",
   "card": "MF/S13-038"
  },
  {
   "id": "a:773",
   "jp": "{i:ea40} 絆／「超時空シンデレラ ランカ・リー」 [①] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「超時空シンデレラ ランカ・リー」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Ranka Lee, Super Dimension Cinderella\" [(1)] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Ranka Lee, Super Dimension Cinderella\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "MF/S13-039"
  },
  {
   "id": "a:774",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは自分の《バジュラ》のキャラを1枚選び、そのターン中、パワーを＋1500。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, choose 1 of your <<Vajra>> characters, and that character gets +1500 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-040"
  },
  {
   "id": "a:775",
   "jp": "あなたは自分の{i:ea45}しているキャラを2枚選び{i:ea46}する。2枚{i:ea46}したなら、あなたは自分の山札を見て《音楽》のキャラを1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "Choose 2 of your {i:ea45} characters, and {i:ea46} them. If you {i:ea46} 2 characters, search your deck for up to 1 <<Music>> character, show it to your opponent, put it into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "MF/S13-047"
  },
  {
   "id": "a:776",
   "jp": "{i:ea40} 絆／「YF-29デュランダル（アルト機）」 [①] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「YF-29デュランダル（アルト機）」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"YF-29 Durandal (Alto's Unit)\" [(1)] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"YF-29 Durandal (Alto's Unit)\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "MF/S13-063"
  },
  {
   "id": "a:777",
   "jp": "{i:ea40} このカードのバトル相手が{i:ea47}した時、 あなたは自分の控え室のキャラを1枚選び、手札に戻してよい。",
-  "en": "",
+  "en": "{i:ea40} When this card's battle opponent becomes {i:ea47}, you may choose 1 character in your waiting room, and return it to your hand.",
   "box": "ability"
  },
  {
   "id": "a:778",
   "jp": "{i:ea41} 他のあなたのカード名に「シェリル」か「ランカ」を含むキャラすべてに、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} All your other characters with \"Sheryl\" or \"Ranka\" in the card name get +500 power.",
   "box": "ability",
   "card": "MF/S13-051"
  },
  {
   "id": "a:779",
   "jp": "{i:ea42} [このカードを{i:ea46}する] あなたは自分のカード名に「シェリル」か「ランカ」を含むキャラを1枚選び、そのターン中、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} this card] Choose 1 of your characters with \"Sheryl\" or \"Ranka\" in the card name, and that character gets +500 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-051"
  },
  {
   "id": "a:780",
   "jp": "{i:ea41} 他のあなたの「バジュラから逃げるアルト＆シェリル」1枚につき、このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} For each of your other \"Alto & Sheryl, Fleeing the Vajra\", this card gets +1000 power.",
   "box": "ability",
   "card": "MF/S13-053"
  },
  {
   "id": "a:781",
   "jp": "{i:ea40} 経験 他のあなたのバトル中のキャラが{i:ea47}した時、 あなたのレベル置場のカードのレベルの合計が2以上なら、 そのターン中、このカードのパワーを＋2000。",
-  "en": "",
+  "en": "{i:ea40} Experience: When another of your characters in battle becomes {i:ea47}, if the total level of the cards in your level zone is 2 or higher, this card gets +2000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-053"
  },
  {
   "id": "a:782",
   "jp": "{i:ea41} 他のあなたの「至近距離 アルト＆ランカ」1枚につき、このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} For each of your other \"Alto & Ranka, Point-Blank Range\", this card gets +1000 power.",
   "box": "ability",
   "card": "MF/S13-054"
  },
  {
   "id": "a:783",
   "jp": "{i:ea40} [②] あなたがこのカードの『助太刀』を使った時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の《音楽》のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When you use this card's \"Backup\", you may pay the cost. If you do, choose 1 <<Music>> character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "MF/S13-055"
  },
  {
   "id": "a:784",
   "jp": "{i:ea40} [①] このカードのバトル相手が{i:ea47}した時、 あなたのクライマックス置場に「マクロス・アタック」があるなら、あなたはコストを払ってよい。 そうしたら、相手にＸダメージを与える。Ｘはそのキャラのコストに等しい。（ダメージキャンセルは発生する）",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card's battle opponent becomes {i:ea47}, if \"Macross Attack\" is in your climax area, you may pay the cost. If you do, deal X damage to your opponent. X is equal to that character's cost. (Damage cancel can occur)",
   "box": "ability",
   "card": "MF/S13-056S"
  },
  {
   "id": "a:785",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時か『チェンジ』で舞台に置かれた時、 あなたは1枚引いてよい。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand or by \"Change\", you may draw 1 card.",
   "box": "ability",
   "card": "MF/S13-057r"
  },
  {
   "id": "a:786",
   "jp": "{i:ea40} [このカードを手札に戻す] このカードのバトル相手が{i:ea47}した時、 あなたのクライマックス置場に「サヨナラノツバサ」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の前列の{i:ea45}しているキャラすべてを、手札に戻す。1枚以上手札に戻したなら、あなたは自分の手札の「三角関係 アルト」を1枚まで選び、キャラのいない枠に置く。",
-  "en": "",
+  "en": "{i:ea40} [Return this card to your hand] When this card's battle opponent becomes {i:ea47}, if \"The Wings of Goodbye\" is in your climax area, you may pay the cost. If you do, return all your {i:ea45} characters in the center stage to your hand. If you return 1 or more cards to your hand, choose up to 1 \"Alto, Love Triangle\" in your hand, and put it in an empty slot on the stage.",
   "box": "ability",
   "card": "MF/S13-057r"
  },
  {
   "id": "a:787",
   "jp": "{i:ea41} 他のあなたの《パイロット》のキャラすべてに、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} All your other <<Pilot>> characters get +500 power.",
   "box": "ability",
   "card": "MF/S13-058"
  },
  {
   "id": "a:788",
   "jp": "{i:ea41} 他のあなたの「VB-6ケーニッヒモンスター（カナリア機）」すべてに、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} All your other \"VB-6 Koenig Monster (Canaria's Unit)\" get +1000 power.",
   "box": "ability",
   "card": "MF/S13-059"
  },
  {
   "id": "a:789",
   "jp": "{i:ea42} 集中 [① このカードを{i:ea46}する] あなたは自分の山札の上から4枚をめくり、控え室に置く。それらのカードのクライマックス1枚につき、あなたは自分の控え室のキャラを1枚まで選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea42} Brainstorm: [(1) {i:ea46} this card] Flip over the top 4 cards of your deck, and put them into your waiting room. For each climax revealed among those cards, choose up to 1 character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "MF/S13-059"
  },
  {
   "id": "a:790",
   "jp": "{i:ea40} [④ 手札を1枚控え室に置く] このカードがアタックした時、 あなたはコストを払ってよい。 そうしたら、あなたは相手の前列のレベル1以下のキャラすべてを、控え室に置く。",
-  "en": "",
+  "en": "{i:ea40} [(4) Discard a card from your hand to the waiting room] When this card attacks, you may pay the cost. If you do, put all your opponent's level 1 or lower characters in the center stage into their waiting room.",
   "box": "ability",
   "card": "MF/S13-061"
  },
  {
   "id": "a:791",
   "jp": "{i:ea40} チェンジ [② このカードを控え室に置く] あなたのアンコールステップの始めに、 このカードが{i:ea46}しているなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「三角関係 アルト」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [(2) Put this card into the waiting room] At the beginning of your encore step, if this card is {i:ea46}, you may pay the cost. If you do, choose 1 \"Alto, Love Triangle\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "MF/S13-062"
  },
  {
   "id": "a:792",
   "jp": "{i:ea40} [②] このカードがアタックした時、 クライマックス置場に「ライオン」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは他の自分のキャラを2枚まで選び、そのターン中、次の能力を与える。『{i:ea40} このカードのバトル相手が{i:ea47}した時、あなたは自分の控え室のキャラを1枚選び、手札に戻してよい。』",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card attacks, if \"Lion\" is in the climax area, you may pay the cost. If you do, choose up to 2 of your other characters, and those characters get the following ability until end of turn. \"{i:ea40} When this card's battle opponent becomes {i:ea47}, you may choose 1 character in your waiting room, and return it to your hand.\"",
   "box": "ability",
   "card": "MF/S13-052"
  },
  {
   "id": "a:793",
   "jp": "{i:ea40} [①] このカードの与えたダメージがキャンセルされた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室のキャラを1枚選び、手札に戻し、自分の手札を1枚選び、控え室に置く。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When damage dealt by this card is canceled, you may pay the cost. If you do, choose 1 character in your waiting room, return it to your hand, choose 1 card in your hand, and put it into your waiting room.",
   "box": "ability",
   "card": "MF/S13-065"
  },
  {
   "id": "a:794",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは他の自分の《パイロット》のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, choose 1 of your other <<Pilot>> characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-066"
  },
  {
   "id": "a:795",
   "jp": "{i:ea40} このカードがアタックした時、 あなたは他の自分の《メカ》のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, choose 1 of your other <<Mecha>> characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-069"
  },
  {
   "id": "a:796",
   "jp": "あなたは自分のキャラを1枚選び、そのターン中、次の能力を与える。『{i:ea40} このカードが{i:ea47}した時、このカードのバトル相手のレベルがこのカードのレベル以下なら、あなたはそのキャラを{i:ea47}してよい。』",
-  "en": "",
+  "en": "Choose 1 of your characters, and that character gets the following ability until end of turn. \"{i:ea40} When this card becomes {i:ea47}, if the level of this card's battle opponent is equal to or lower than this card's level, you may {i:ea47} that character.\"",
   "box": "ability",
   "card": "MF/S13-072"
  },
  {
   "id": "a:797",
   "jp": "あなたは自分の控え室のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "Choose 1 character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "MF/S13-071"
  },
  {
   "id": "a:798",
   "jp": "あなたは自分のキャラを1枚選び、そのターン中、パワーを＋2000。",
-  "en": "",
+  "en": "Choose 1 of your characters, and that character gets +2000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-071"
  },
  {
   "id": "a:799",
   "jp": "{i:ea40} チェンジ [② このカードを控え室に置く] あなたのアンコールステップの始めに、 このカードが{i:ea46}しているなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「“歌は魔法”ランカ」を1枚選び、このカードがいた枠に置く。（アンコールステップの始めにこのカードがいないなら発動しない）",
-  "en": "",
+  "en": "{i:ea40} Change [(2) Put this card into the waiting room] At the beginning of your encore step, if this card is {i:ea46}, you may pay the cost. If you do, choose 1 \"\"Song Is Magic\" Ranka\" in your waiting room, and put it in the slot this card was in. (If this card is not on the stage at the beginning of the encore step, this ability does not activate)",
   "box": "ability",
   "card": "MF/S13-037"
  },
  {
   "id": "a:800",
   "jp": "{i:ea40} [①] このカードがアタックした時、 クライマックス置場に「アルカトラズ慰問ライブ」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは1枚引く。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card attacks, if \"Concert for the Alcatraz Inmates\" is in the climax area, you may pay the cost. If you do, draw 1 card.",
   "box": "ability",
   "card": "MF/S13-076S"
  },
  {
   "id": "a:801",
   "jp": "{i:ea41} 経験 あなたのレベル置場のカードのレベルの合計が4以上なら、 他のあなたの《パイロット》のキャラすべてに、『{i:ea40} アンコール ［手札のキャラを1枚控え室に置く］』を与える。",
-  "en": "",
+  "en": "{i:ea41} Experience: If the total level of the cards in your level zone is 4 or higher, all your other <<Pilot>> characters get \"{i:ea40} Encore [Put a character from your hand into the waiting room]\".",
   "box": "ability",
   "card": "MF/S13-077"
  },
  {
   "id": "a:802",
   "jp": "{i:ea42} [あなたのキャラを2枚{i:ea46}する] あなたは自分の《パイロット》のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} 2 of your characters] Choose 1 of your <<Pilot>> characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-078"
  },
  {
   "id": "a:803",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは自分の山札を上から1枚見て、山札の上か下に置く。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, look at the top card of your deck, and put it on the top or the bottom of the deck.",
   "box": "ability",
   "card": "MF/S13-079"
  },
  {
   "id": "a:804",
   "jp": "{i:ea40} [①] このカードが舞台から控え室に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分のレベル置場のカードと控え室のカードを1枚ずつ選び、入れ替える。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card is put into the waiting room from the stage, you may pay the cost. If you do, choose 1 card in your level zone and 1 card in your waiting room, and swap them.",
   "box": "ability",
   "card": "MF/S13-079"
  },
  {
   "id": "a:805",
   "jp": "{i:ea41} 他のあなたの、「はじめてのＣＭソング ランカ」と「開拓重機 ランカ」すべてに、パワーを＋500し、『{i:ea40} アンコール ［手札のキャラを1枚控え室に置く］』を与える。",
-  "en": "",
+  "en": "{i:ea41} All your other \"Ranka, First Commercial Song\" and \"Ranka, Frontier Heavy Machinery\" get +500 power and \"{i:ea40} Encore [Put a character from your hand into the waiting room]\".",
   "box": "ability",
   "card": "MF/S13-033"
  },
  {
   "id": "a:806",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「ハイパーセンシティブ」があるなら、 あなたは自分の山札を見て《探偵》のキャラを1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Hyper Sensitive\" is in the climax area, search your deck for up to 1 <<Detective>> character, show it to your opponent, put it into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "MK/S11-082"
  },
  {
   "id": "a:807",
   "jp": "{i:ea40} この能力は1ターンにつき2回まで発動する。 他のあなたの《バジュラ》のキャラが手札から舞台に置かれた時、 そのターン中、このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} This ability activates up to 2 times per turn. When another of your <<Vajra>> characters is placed on the stage from your hand, this card gets +1000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-034"
  },
  {
   "id": "a:808",
   "jp": "{i:ea40} [②] このカードが舞台から控え室に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を見て「バジュラ（大）」を1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card is put into the waiting room from the stage, you may pay the cost. If you do, search your deck for up to 1 \"Vajra (Large)\", show it to your opponent, put it into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "MF/S13-034"
  },
  {
   "id": "a:809",
   "jp": "{i:ea41} 経験 あなたのレベル置場のカードのレベルの合計が3以上なら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} Experience: If the total level of the cards in your level zone is 3 or higher, this card gets +1000 power.",
   "box": "ability",
   "card": "MF/S13-062"
  },
  {
   "id": "a:810",
   "jp": "{i:ea40} チェンジ [① このカードを控え室に置く] あなたのアンコールステップの始めに、 このカードが{i:ea46}しているなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「開拓重機 ランカ」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [(1) Put this card into the waiting room] At the beginning of your encore step, if this card is {i:ea46}, you may pay the cost. If you do, choose 1 \"Ranka, Frontier Heavy Machinery\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "MF/S13-035"
  },
  {
   "id": "a:811",
   "jp": "{i:ea40} この能力は1ターンにつき1回まで発動する。 他のあなたの「“歌は祈命”シェリル」が『チェンジ』で舞台に置かれた時、 あなたは自分の山札の上から1枚を、ストック置場に置いてよい。",
-  "en": "",
+  "en": "{i:ea40} This ability activates up to once per turn. When another of your \"\"Song Is a Living Prayer\" Sheryl\" is placed on the stage by \"Change\", you may put the top card of your deck into your stock.",
   "box": "ability",
   "card": "MF/S13-003"
  },
  {
   "id": "a:812",
   "jp": "{i:ea42} [このカードを{i:ea46}する] あなたは自分のカード名に「シェリル」を含むキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} this card] Choose 1 of your characters with \"Sheryl\" in the card name, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-003"
  },
  {
   "id": "a:813",
   "jp": "{i:ea41} 相手の前列のキャラが2枚以下なら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If your opponent has 2 or fewer characters in the center stage, this card gets +1000 power.",
   "box": "ability",
   "card": "MF/S13-004R"
  },
  {
   "id": "a:814",
   "jp": "{i:ea40} このカードがダイレクトアタックした時、 クライマックス置場に「ユニバーサル・バニー」があるなら、 次の相手のターンの終わりまで、このカードのパワーを＋4500し、このカードは次の能力を得る。『{i:ea41} このカードは相手の効果に選ばれない。』",
-  "en": "",
+  "en": "{i:ea40} When this card direct attacks, if \"Universal Bunny\" is in the climax area, this card gets +4500 power and the following ability until the end of your opponent's next turn. \"{i:ea41} This card cannot be chosen by your opponent's effects.\"",
   "box": "ability",
   "card": "MF/S13-005S"
  },
  {
   "id": "a:815",
   "jp": "{i:ea41} 経験 あなたのレベル置場のカードのレベルの合計が4以上なら、 このカードは次の能力を得る。『{i:ea41} 応援 このカードの前のあなたのキャラすべてに、パワーを＋500。』",
-  "en": "",
+  "en": "{i:ea41} Experience: If the total level of the cards in your level zone is 4 or higher, this card gets the following ability. \"{i:ea41} Assist: All your characters in front of this card get +500 power.\"",
   "box": "ability",
   "card": "MF/S13-006S"
  },
  {
   "id": "a:816",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時か『チェンジ』で舞台に置かれた時、 あなたは2枚まで引き、自分の手札を1枚選び、控え室に置く。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand or by \"Change\", draw up to 2 cards, choose 1 card in your hand, and put it into your waiting room.",
   "box": "ability",
   "card": "MF/S13-007"
  },
  {
   "id": "a:817",
   "jp": "{i:ea40} [手札の「ノーザンクロス」を1枚公開し、ストック置場に置く] バトル中のこのカードが{i:ea47}した時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を見て《音楽》か《パイロット》のキャラを1枚まで選んで相手に見せ、手札に加える。その後、その山札をシャッフルし、このカードを{i:ea46}する。",
-  "en": "",
+  "en": "{i:ea40} [Reveal a \"Northern Cross\" from your hand, and put it into your stock] When this card becomes {i:ea47} in battle, you may pay the cost. If you do, search your deck for up to 1 <<Music>> or <<Pilot>> character, show it to your opponent, and put it into your hand. Then, shuffle your deck, and {i:ea46} this card.",
   "box": "ability",
   "card": "MF/S13-007"
  },
  {
   "id": "a:818",
   "jp": "{i:ea40} [①] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは他の自分の《音楽》のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card is placed on the stage from your hand, you may pay the cost. If you do, choose 1 of your other <<Music>> characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-008"
  },
  {
   "id": "a:819",
   "jp": "{i:ea40} 絆／「銀河の妖精 シェリル・ノーム」 [①] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「銀河の妖精 シェリル・ノーム」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Sheryl Nome, the Galactic Fairy\" [(1)] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Sheryl Nome, the Galactic Fairy\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "MF/S13-008"
  },
  {
   "id": "a:820",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 そのターン中、このカードのレベルを＋1し、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, this card gets +1 level and +1000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-009"
  },
  {
   "id": "a:821",
   "jp": "{i:ea41} 経験 あなたのレベル置場のカードのレベルの合計が2以上なら、 このカードは次の能力を得る。『{i:ea42}［あなたのキャラを1枚{i:ea46}する］ そのターン中、このカードのパワーを＋1000。』",
-  "en": "",
+  "en": "{i:ea41} Experience: If the total level of the cards in your level zone is 2 or higher, this card gets the following ability. \"{i:ea42} [{i:ea46} 1 of your characters] This card gets +1000 power until end of turn.\"",
   "box": "ability",
   "card": "MF/S13-010"
  },
  {
   "id": "a:822",
   "jp": "{i:ea42} [あなたのキャラを2枚{i:ea46}する] あなたは相手の前列のレベル0以下のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} 2 of your characters] Choose 1 of your opponent's level 0 or lower characters in the center stage, and return it to their hand.",
   "box": "ability",
   "card": "MF/S13-014"
  },
  {
   "id": "a:823",
   "jp": "{i:ea40} [このカードを控え室に置く] 他のあなたのカード名に「シェリル」か「ランカ」を含むキャラがフロントアタックされた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分のバトル中のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} [Put this card into the waiting room] When another of your characters with \"Sheryl\" or \"Ranka\" in the card name is front attacked, you may pay the cost. If you do, choose 1 of your characters in battle, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-015"
  },
  {
   "id": "a:824",
   "jp": "{i:ea41} 相手の前列のキャラが2枚以下なら、 このカードのパワーを＋1500。",
-  "en": "",
+  "en": "{i:ea41} If your opponent has 2 or fewer characters in the center stage, this card gets +1500 power.",
   "box": "ability",
   "card": "MF/S13-017"
  },
  {
   "id": "a:825",
   "jp": "あなたは自分のキャラを1枚選び、そのターン中、パワーを＋3000。ターンの終わりに、そのキャラをストック置場に置く。",
-  "en": "",
+  "en": "Choose 1 of your characters, and that character gets +3000 power until end of turn. At the end of the turn, put that character into your stock.",
   "box": "ability",
   "card": "MF/S13-021"
  },
  {
   "id": "a:826",
   "jp": "{i:ea41} 相手のターン中、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} During your opponent's turn, this card gets +1000 power.",
   "box": "ability",
   "card": "FS/S03-078R"
  },
  {
   "id": "a:827",
   "jp": "あなたは相手のレベル1以下のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "Choose 1 of your opponent's level 1 or lower characters, and return it to their hand.",
   "box": "ability",
   "card": "MF/S13-022"
  },
  {
   "id": "a:828",
   "jp": "{i:ea40} 他のあなたのカード名に「ランカ」を含むキャラがアタックした時、 そのキャラのパワーがバトル相手より2000以上高いなら、 そのキャラのバトル中、相手は『助太刀』を手札からプレイできない。",
-  "en": "",
+  "en": "{i:ea40} When another of your characters with \"Ranka\" in the card name attacks, if that character's power is higher than its battle opponent's by 2000 or more, your opponent cannot play \"Backup\" from hand during that character's battle.",
   "box": "ability",
   "card": "MF/S13-033"
  },
  {
   "id": "a:829",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは自分の山札の上から1枚を公開する。そのカードが《音楽》のキャラでないなら、そのターン中、このカードは次の能力を得る。『{i:ea41} このカードはアタックできない。』（公開したカードは元に戻す）",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, reveal the top card of your deck. If that card is not a <<Music>> character, this card gets the following ability until end of turn. \"{i:ea41} This card cannot attack.\" (Return the revealed card to its original place)",
   "box": "ability",
   "card": "MF/S13-028R"
  },
  {
   "id": "a:830",
   "jp": "{i:ea40} 経験 あなたがこのカードの『助太刀』を使った時、 あなたのレベル置場のカードのレベルの合計が3以上なら、 あなたは自分のバトル中のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} Experience: When you use this card's \"Backup\", if the total level of the cards in your level zone is 3 or higher, choose 1 of your characters in battle, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-030"
  },
  {
   "id": "a:831",
   "jp": "{i:ea40} [①] あなたのクライマックス置場に「放課後オーバーフロウ」が置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたのキャラすべてに、そのターン中、パワーを＋2000。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When \"After School Overflow\" is placed in your climax area, you may pay the cost. If you do, all your characters get +2000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-031"
  },
  {
   "id": "a:832",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「スターライトブレイカー」があるなら、 そのターン中、このカードのパワーを＋Ｘし、バトル中のキャラすべてに、次の能力を与える。『{i:ea40} このカードとバトル中のキャラが{i:ea47}した時、あなたは自分の控え室のキャラを1枚選び、手札に戻してよい。』Ｘはあなたの控え室のクライマックスの枚数×1000に等しい。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Starlight Breaker\" is in the climax area, this card gets +X power until end of turn, and all characters in battle get the following ability until end of turn. \"{i:ea40} When this card's battle opponent becomes {i:ea47}, you may choose 1 character in your waiting room, and return it to your hand.\" X is equal to the number of climaxes in your waiting room x1000.",
   "box": "ability",
   "card": "N1/WE06-20"
  },
  {
   "id": "a:833",
   "jp": "{i:ea41} 他のあなたの《マスター》のキャラ1枚につき、このカードのパワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} For each of your other <<Master>> characters, this card gets +500 power.",
   "box": "ability",
   "card": "FS/S03-002R"
  },
  {
   "id": "a:834",
   "jp": "{i:ea41} 他のあなたの「衛宮 士郎」がいるなら、 このカードは『{i:ea40} アンコール ［手札のキャラを1枚控え室に置く］』を得る。",
-  "en": "",
+  "en": "{i:ea41} If you have another \"Shirou Emiya\", this card gets \"{i:ea40} Encore [Put a character from your hand into the waiting room]\".",
   "box": "ability",
   "card": "FS/S03-002R"
  },
  {
   "id": "a:835",
   "jp": "{i:ea42} [②] あなたは自分のクロック置場の「臨戦態勢ライダー」を1枚選び、舞台の好きな枠に置く。あなたは自分の手札を1枚選び、クロック置場に置く。",
-  "en": "",
+  "en": "{i:ea42} [(2)] Choose 1 \"Rider, Ready for Battle\" in your clock, and put it in any slot on the stage. Choose 1 card in your hand, and put it into your clock.",
   "box": "ability",
   "card": "FS/S03-028R"
  },
  {
   "id": "a:836",
   "jp": "{i:ea42} [あなたの《マスター》のキャラを2枚{i:ea46}する] あなたは相手の控え室のカードを1枚選び、山札の上に置く。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} 2 of your <<Master>> characters] Choose 1 card in your opponent's waiting room, and put it on the top of the deck.",
   "box": "ability",
   "card": "FS/S03-055R"
  },
  {
   "id": "a:837",
   "jp": "{i:ea42} [②] あなたは自分の山札を見てクライマックスを1枚まで選び、控え室に置く。その山札をシャッフルする。1枚控え室に置いたなら、あなたは相手の前列のレベル2以下のキャラを1枚選び、ストック置場に置く。",
-  "en": "",
+  "en": "{i:ea42} [(2)] Search your deck for up to 1 climax, put it into your waiting room, and shuffle your deck. If you put 1 card into your waiting room, choose 1 of your opponent's level 2 or lower characters in the center stage, and put it into their stock.",
   "box": "ability",
   "card": "FS/S03-004S"
  },
  {
   "id": "a:838",
   "jp": "{i:ea40} [②] このカードがアタックした時、 クライマックス置場に「無限の剣製」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは相手のレベル2以下のキャラを1枚選び、ストック置場に置く。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card attacks, if \"Unlimited Blade Works\" is in the climax area, you may pay the cost. If you do, choose 1 of your opponent's level 2 or lower characters, and put it into their stock.",
   "box": "ability",
   "card": "FS/S03-005S"
  },
  {
   "id": "a:839",
   "jp": "{i:ea40} [②] あなたのクライマックス置場に「騎英の手綱」が置かれた時、 あなたはコストを払ってよい。 そうしたら、そのターン中、このカードは次の能力を得る。『{i:ea41} このカードがアタックする時、あなたはかわりに相手の後列のキャラを1枚選び、このカードはそのキャラを防御キャラとしてフロントアタックしてよい。』",
-  "en": "",
+  "en": "{i:ea40} [(2)] When \"Bellerophon: Bridle of Chivalry\" is placed in your climax area, you may pay the cost. If you do, this card gets the following ability until end of turn. \"{i:ea41} When this card attacks, you may instead choose 1 of your opponent's characters in the back stage, and this card front attacks with that character as the defending character.\"",
   "box": "ability",
   "card": "FS/S03-029S"
  },
  {
   "id": "a:840",
   "jp": "{i:ea40} このカードとバトルしているレベル1以上のキャラが{i:ea47}した時、 あなたは自分の山札の上から1枚を、ストック置場に置いてよい。",
-  "en": "",
+  "en": "{i:ea40} When this card's level 1 or higher battle opponent becomes {i:ea47}, you may put the top card of your deck into your stock.",
   "box": "ability",
   "card": "FS/S03-029S"
  },
  {
   "id": "a:841",
   "jp": "{i:ea40} あなたのクライマックス置場に「桜、幸せ？」が置かれた時、 あなたは自分のキャラを1枚選び、そのターン中、パワーを＋3000。",
-  "en": "",
+  "en": "{i:ea40} When \"Sakura, Are You Happy?\" is placed in your climax area, choose 1 of your characters, and that character gets +3000 power until end of turn.",
   "box": "ability",
   "card": "FS/S03-031S"
  },
  {
   "id": "a:842",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは自分のカード名に「桜」を含むキャラを1枚選び、控え室に置く。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, choose 1 of your characters with \"Sakura\" in the card name, and put it into your waiting room.",
   "box": "ability",
   "card": "FS/S03-051S"
  },
  {
   "id": "a:843",
   "jp": "{i:ea42} [④ このカードを{i:ea46}する] あなたは自分の控え室のレベル2以下の《武器》のキャラを1枚選び、舞台の好きな枠に置く。",
-  "en": "",
+  "en": "{i:ea42} [(4) {i:ea46} this card] Choose 1 level 2 or lower <<Weapon>> character in your waiting room, and put it in any slot on the stage.",
   "box": "ability",
   "card": "FS/S03-051S"
  },
  {
   "id": "a:844",
   "jp": "{i:ea42} [①] あなたは自分のカード名に「アーチャー」を含むキャラを1枚選び、そのターン中、次の能力を与える。『{i:ea40} このカードが{i:ea47}した時、このカードとバトルしているキャラのレベルがこのカードのレベル以下なら、あなたはそのキャラを{i:ea47}してよい。』",
-  "en": "",
+  "en": "{i:ea42} [(1)] Choose 1 of your characters with \"Archer\" in the card name, and that character gets the following ability until end of turn. \"{i:ea40} When this card becomes {i:ea47}, if the level of this card's battle opponent is equal to or lower than this card's level, you may {i:ea47} that character.\"",
   "box": "ability",
   "card": "FS/S03-053S"
  },
  {
   "id": "a:845",
   "jp": "{i:ea40} このカードが{i:ea47}した時、 このカードとバトルしているキャラのレベルがこのカードのレベル以下なら、 あなたはそのキャラを{i:ea47}してよい。",
-  "en": "",
+  "en": "{i:ea40} When this card becomes {i:ea47}, if the level of this card's battle opponent is equal to or lower than this card's level, you may {i:ea47} that character.",
   "box": "ability"
  },
  {
   "id": "a:846",
   "jp": "{i:ea41} 応援 このカードの前のあなたのキャラすべてに、『{i:ea40} アンコール ［手札のキャラを1枚控え室に置く］』を与える。",
-  "en": "",
+  "en": "{i:ea41} Assist: All your characters in front of this card get \"{i:ea40} Encore [Put a character from your hand into the waiting room]\".",
   "box": "ability",
   "card": "FS/S03-080S"
  },
  {
   "id": "a:847",
   "jp": "{i:ea40} あなたのクライマックス置場に「冬の聖女ユスティーツァ」が置かれた時、 あなたは自分のキャラを1枚選び、そのターン中、パワーを＋1500。",
-  "en": "",
+  "en": "{i:ea40} When \"Justeaze, Holy Maiden of Winter\" is placed in your climax area, choose 1 of your characters, and that character gets +1500 power until end of turn.",
   "box": "ability",
   "card": "FS/S03-080S"
  },
  {
   "id": "a:848",
   "jp": "{i:ea41} 他のあなたの《先生》のキャラがいるなら、 このカードのパワーを＋2000。",
-  "en": "",
+  "en": "{i:ea41} If you have another <<Teacher>> character, this card gets +2000 power.",
   "box": "ability",
   "card": "FS/S03-081S"
  },
  {
   "id": "a:849",
   "jp": "{i:ea40} [②] このカードがアタックした時、 クライマックス置場に「キャスターの望み」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは2枚まで引く。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card attacks, if \"Caster's Wish\" is in the climax area, you may pay the cost. If you do, draw up to 2 cards.",
   "box": "ability",
   "card": "FS/S03-081S"
  },
  {
   "id": "a:850",
   "jp": "{i:ea40} 絆／「騎士王セイバー」 [①] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「騎士王セイバー」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Saber, King of Knights\" [(1)] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Saber, King of Knights\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "FS/S03-001"
  },
  {
   "id": "a:851",
   "jp": "{i:ea42} [①] あなたは自分の《武器》のキャラを1枚選び、そのターン中、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea42} [(1)] Choose 1 of your <<Weapon>> characters, and that character gets +500 power until end of turn.",
   "box": "ability",
   "card": "FS/S03-001"
  },
  {
   "id": "a:852",
   "jp": "{i:ea41} 他のあなたの《武器》のキャラが2枚以上なら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If you have 2 or more other <<Weapon>> characters, this card gets +1000 power.",
   "box": "ability",
   "card": "FS/S03-003"
  },
  {
   "id": "a:853",
   "jp": "{i:ea41} あなたの山札が5枚以下なら、 あなたの手札のこのカードのレベルを－1。",
-  "en": "",
+  "en": "{i:ea41} If there are 5 or fewer cards in your deck, this card in your hand gets -1 level.",
   "box": "ability",
   "card": "FS/S03-006"
  },
  {
   "id": "a:854",
   "jp": "{i:ea40} [①] このカードがアタックした時、 クライマックス置場に「黄金の別離」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは相手のレベル2以下のキャラを1枚選び、ストック置場に置く。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card attacks, if \"Golden Farewell\" is in the climax area, you may pay the cost. If you do, choose 1 of your opponent's level 2 or lower characters, and put it into their stock.",
   "box": "ability",
   "card": "FS/S03-006"
  },
  {
   "id": "a:855",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは自分の山札の上から1枚を公開する。そのカードがカード名に「凛」を含むキャラなら、あなたは1枚引き、自分の手札を1枚選び、控え室に置く。（そうでないなら元に戻す）",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, reveal the top card of your deck. If that card is a character with \"Rin\" in the card name, draw 1 card, choose 1 card in your hand, and put it into your waiting room. (If not, put it back)",
   "box": "ability",
   "card": "FS/S03-007"
  },
  {
   "id": "a:856",
   "jp": "{i:ea42} [あなたのカード名に「士郎」を含むキャラを1枚{i:ea46}する] そのターン中、このカードのパワーを＋2000。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} 1 of your characters with \"Shirou\" in the card name] This card gets +2000 power until end of turn.",
   "box": "ability",
   "card": "FS/S03-008"
  },
  {
   "id": "a:857",
   "jp": "{i:ea42} [あなたの《武器》のキャラを1枚{i:ea46}する] そのターン中、このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} 1 of your <<Weapon>> characters] This card gets +1000 power until end of turn.",
   "box": "ability",
   "card": "FS/S03-010"
  },
  {
   "id": "a:858",
   "jp": "{i:ea41} このカードのバトル中、このカードとバトルしているキャラがレベル2以上なら、 このカードのパワーを＋2000。",
-  "en": "",
+  "en": "{i:ea41} During this card's battle, if this card's battle opponent is level 2 or higher, this card gets +2000 power.",
   "box": "ability",
   "card": "FS/S03-011"
  },
  {
   "id": "a:859",
   "jp": "{i:ea41} 他のあなたのカード名に「桜」を含むキャラすべてに、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} All your other characters with \"Sakura\" in the card name get +500 power.",
   "box": "ability",
   "card": "FS/S03-013"
  },
  {
   "id": "a:860",
   "jp": "{i:ea42} [このカードを{i:ea46}する] あなたは自分のカード名に「士郎」を含むキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} this card] Choose 1 of your characters with \"Shirou\" in the card name, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "FS/S03-013"
  },
  {
   "id": "a:861",
   "jp": "{i:ea41} このカードのバトル中、このカードとバトルしているキャラが《魔法》なら、 このカードのパワーを＋2000。",
-  "en": "",
+  "en": "{i:ea41} During this card's battle, if this card's battle opponent is <<Magic>>, this card gets +2000 power.",
   "box": "ability",
   "card": "FS/S03-015"
  },
  {
   "id": "a:862",
   "jp": "{i:ea41} 応援 このカードの前のあなたのレベル2以上のキャラすべてに、ソウルを＋1。",
-  "en": "",
+  "en": "{i:ea41} Assist: All your level 2 or higher characters in front of this card get +1 soul.",
   "box": "ability",
   "card": "FS/S03-016"
  },
  {
   "id": "a:863",
   "jp": "{i:ea42} 集中 [②] あなたは自分の山札の上から4枚をめくり、控え室に置く。それらのカードのクライマックス1枚につき、あなたは相手の前列のレベル1以下のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea42} Brainstorm: [(2)] Flip over the top 4 cards of your deck, and put them into your waiting room. For each climax revealed among those cards, choose 1 of your opponent's level 1 or lower characters in the center stage, and return it to their hand.",
   "box": "ability",
   "card": "FS/S03-016"
  },
  {
   "id": "a:864",
   "jp": "{i:ea40} [⑤] このカードがアタックした時、 クライマックス置場に「約束された勝利の剣」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは相手の前列のレベル2以下のキャラすべてを、ストック置場に置く。",
-  "en": "",
+  "en": "{i:ea40} [(5)] When this card attacks, if \"Excalibur: Sword of Promised Victory\" is in the climax area, you may pay the cost. If you do, put all your opponent's level 2 or lower characters in the center stage into their stock.",
   "box": "ability",
   "card": "FS/S03-018"
  },
  {
   "id": "a:865",
   "jp": "あなたは自分の山札を見て《武器》のキャラを2枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "Search your deck for up to 2 <<Weapon>> characters, show them to your opponent, put them into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "FS/S03-019"
  },
  {
   "id": "a:866",
   "jp": "あなたは自分の手札の自分のレベル＋1以下のレベルのカード名に「セイバー」を含むキャラを1枚まで選び、舞台の好きな枠に置く。",
-  "en": "",
+  "en": "Choose up to 1 character with \"Saber\" in the card name in your hand with a level equal to or lower than your level +1, and put it in any slot on the stage.",
   "box": "ability",
   "card": "FS/S03-020"
  },
  {
   "id": "a:867",
   "jp": "{i:ea43} あなたは自分のキャラを1枚選び、そのターン中、パワーを＋5000し、ソウルを＋1。",
-  "en": "",
+  "en": "{i:ea43} Choose 1 of your characters, and that character gets +5000 power and +1 soul until end of turn.",
   "box": "ability",
   "card": "FS/S03-021"
  },
  {
   "id": "a:868",
   "jp": "あなたは自分のキャラを1枚選び、山札の上に置く。そうしたら、あなたは相手の前列のレベル2以下のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "Choose 1 of your characters, and put it on the top of the deck. If you do, choose 1 of your opponent's level 2 or lower characters in the center stage, and return it to their hand.",
   "box": "ability",
   "card": "FS/S03-022"
  },
  {
   "id": "a:869",
   "jp": "{i:ea41} 他のあなたの《動物》のキャラすべてに、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} All your other <<Animal>> characters get +500 power.",
   "box": "ability",
   "card": "FS/S03-026"
  },
  {
   "id": "a:870",
   "jp": "{i:ea42} 集中 [①] あなたは自分の山札の上から3枚をめくり、控え室に置く。それらのカードに「ゴルゴンの末女ライダー」があるなら、あなたは自分の控え室の「ゴルゴンの末女ライダー」を1枚選び、舞台の好きな枠に置く。",
-  "en": "",
+  "en": "{i:ea42} Brainstorm: [(1)] Flip over the top 3 cards of your deck, and put them into your waiting room. If \"Rider, Youngest of the Gorgons\" is among those cards, choose 1 \"Rider, Youngest of the Gorgons\" in your waiting room, and put it in any slot on the stage.",
   "box": "ability",
   "card": "FS/S03-026"
  },
  {
   "id": "a:871",
   "jp": "{i:ea42} [このカードを{i:ea46}する] あなたは自分のカード名に「士郎」を含むキャラを1枚選び、そのターン中、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} this card] Choose 1 of your characters with \"Shirou\" in the card name, and that character gets +500 power until end of turn.",
   "box": "ability",
   "card": "FS/S03-032"
  },
  {
   "id": "a:872",
   "jp": "{i:ea42} [あなたのカード名に「凛」を含むキャラを1枚{i:ea46}する] そのターン中、このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} 1 of your characters with \"Rin\" in the card name] This card gets +1000 power until end of turn.",
   "box": "ability",
   "card": "FS/S03-034"
  },
  {
   "id": "a:873",
   "jp": "{i:ea42} [このカードを{i:ea46}する] あなたは自分のカード名に「凛」を含むキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} this card] Choose 1 of your characters with \"Rin\" in the card name, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "FS/S03-034"
  },
  {
   "id": "a:874",
   "jp": "{i:ea41} 他のあなたのレベル2以上のキャラがいるなら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If you have another level 2 or higher character, this card gets +1000 power.",
   "box": "ability",
   "card": "FS/S03-035"
  },
  {
   "id": "a:875",
   "jp": "{i:ea40} [②] あなたのクライマックス置場に「Heaven's Feel」が置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分のクロック置場のレベル2以下のキャラを1枚選び、舞台の好きな枠に置く。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When \"Heaven's Feel\" is placed in your climax area, you may pay the cost. If you do, choose 1 level 2 or lower character in your clock, and put it in any slot on the stage.",
   "box": "ability",
   "card": "FS/S03-037"
  },
  {
   "id": "a:876",
   "jp": "{i:ea42} [①] あなたは相手のキャラを1枚選び、そのターン中、パワーを－500。",
-  "en": "",
+  "en": "{i:ea42} [(1)] Choose 1 of your opponent's characters, and that character gets -500 power until end of turn.",
   "box": "ability",
   "card": "FS/S03-037"
  },
  {
   "id": "a:877",
   "jp": "{i:ea42} [①] あなたは相手の前列のキャラを1枚選び、そのターン中、パワーを－1000。",
-  "en": "",
+  "en": "{i:ea42} [(1)] Choose 1 of your opponent's characters in the center stage, and that character gets -1000 power until end of turn.",
   "box": "ability",
   "card": "KW/W11-112"
  },
  {
   "id": "a:878",
   "jp": "{i:ea41} アラーム このカードがクロックの1番上にあるなら、 あなたのレベル2以上のキャラすべてに、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} Alarm: If this card is the top card of your clock, all your level 2 or higher characters get +1000 power.",
   "box": "ability",
   "card": "FS/S03-041"
  },
  {
   "id": "a:879",
   "jp": "あなたは自分のクロック置場のレベル3以下のキャラを1枚選び、舞台の好きな枠に置く。次の相手のターンの終わりに、そのキャラをクロック置場に置く。",
-  "en": "",
+  "en": "Choose 1 level 3 or lower character in your clock, and put it in any slot on the stage. At the end of your opponent's next turn, put that character into your clock.",
   "box": "ability",
   "card": "FS/S03-044"
  },
  {
   "id": "a:880",
   "jp": "あなたは相手の山札を上から3枚まで見てカードを1枚まで選び、山札の下に置く。残りのカードを山札の上に好きな順番で置く。",
-  "en": "",
+  "en": "Look at up to 3 cards from the top of your opponent's deck, choose up to 1 card among them, and put it on the bottom of the deck. Put the rest of the cards on the top of the deck in any order.",
   "box": "ability",
   "card": "FS/S03-045"
  },
  {
   "id": "a:881",
   "jp": "集中 あなたは自分の山札の上から1枚を、ストック置場に置く。あなたは自分の山札の上から3枚をめくり、控え室に置く。それらのカードにクライマックスがあるなら、このカードをストック置場に置く。",
-  "en": "",
+  "en": "Brainstorm: Put the top card of your deck into your stock. Flip over the top 3 cards of your deck, and put them into your waiting room. If there is a climax among those cards, put this card into your stock.",
   "box": "ability",
   "card": "FS/S03-046"
  },
  {
   "id": "a:882",
   "jp": "{i:ea43} あなたは自分のキャラを1枚選び、そのターン中、パワーを＋4000。",
-  "en": "",
+  "en": "{i:ea43} Choose 1 of your characters, and that character gets +4000 power until end of turn.",
   "box": "ability",
   "card": "FS/S03-047"
  },
  {
   "id": "a:883",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは自分のカード名に「セイバー」を含むキャラを1枚選び、クロック置場に置く。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, choose 1 of your characters with \"Saber\" in the card name, and put it into your clock.",
   "box": "ability",
   "card": "FS/S03-052"
  },
  {
   "id": "a:884",
   "jp": "{i:ea41} 相手のターン中、 他のあなたの《探偵》のキャラ1枚につき、このカードのパワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} During your opponent's turn, for each of your other <<Detective>> characters, this card gets +500 power.",
   "box": "ability",
   "card": "MK/S11-082"
  },
  {
   "id": "a:885",
   "jp": "{i:ea40} あなたがレベルアップした時、 このカードを控え室に置く。",
-  "en": "",
+  "en": "{i:ea40} When you level up, put this card into your waiting room.",
   "box": "ability",
   "card": "FS/S03-054"
  },
  {
   "id": "a:886",
   "jp": "{i:ea40} [④] あなたのクライマックス置場に「Unlimited Blade Works」が置かれた時、 前列にこのカードがいるなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室のレベル2以下の《武器》のキャラを2枚まで選び、前列の別々の枠に置く。アンコールステップの始めに、それらのキャラが舞台にいるなら、それらのキャラを山札に戻す。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} [(4)] When \"Unlimited Blade Works\" is placed in your climax area, if this card is in the center stage, you may pay the cost. If you do, choose up to 2 level 2 or lower <<Weapon>> characters in your waiting room, and put them in separate slots in the center stage. At the beginning of the encore step, if those characters are on the stage, return them to your deck. Shuffle that deck.",
   "box": "ability",
   "card": "FS/S03-056"
  },
  {
   "id": "a:887",
   "jp": "{i:ea40} [①] このカードが舞台から控え室に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「黒き聖杯 桜」を1枚選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card is put into the waiting room from the stage, you may pay the cost. If you do, choose 1 \"Sakura, the Black Holy Grail\" in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "FS/S03-057"
  },
  {
   "id": "a:888",
   "jp": "{i:ea42} [② このカードを{i:ea46}する] あなたは自分の控え室の《武器》のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea42} [(2) {i:ea46} this card] Choose 1 <<Weapon>> character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "FS/S03-058"
  },
  {
   "id": "a:889",
   "jp": "{i:ea40} [①] このカードとバトルしているレベル1以上のキャラが{i:ea47}した時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の《武器》のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card's level 1 or higher battle opponent becomes {i:ea47}, you may pay the cost. If you do, choose 1 <<Weapon>> character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "FS/S03-059"
  },
  {
   "id": "a:890",
   "jp": "{i:ea40} [①] このカードがアタックした時、 クライマックス置場に「いたずらな微笑み」があるなら、あなたはコストを払ってよい。 そうしたら、相手に1ダメージを与える。（ダメージキャンセルは発生する）",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card attacks, if \"Mischievous Smile\" is in the climax area, you may pay the cost. If you do, deal 1 damage to your opponent. (Damage cancel can occur)",
   "box": "ability",
   "card": "FS/S03-060"
  },
  {
   "id": "a:891",
   "jp": "{i:ea42} [①] そのターン中、このカードのパワーを＋1000し、このカードは次の能力を得る。『{i:ea40} このカードとバトルしているキャラが{i:ea47}した時、あなたはそのキャラを山札の上に置いてよい。』",
-  "en": "",
+  "en": "{i:ea42} [(1)] This card gets +1000 power and the following ability until end of turn. \"{i:ea40} When this card's battle opponent becomes {i:ea47}, you may put that character on the top of the deck.\"",
   "box": "ability",
   "card": "FS/S03-060"
  },
  {
   "id": "a:892",
   "jp": "{i:ea40} このカードとバトルしているキャラが{i:ea47}した時、 あなたはそのキャラを山札の上に置いてよい。",
-  "en": "",
+  "en": "{i:ea40} When this card's battle opponent becomes {i:ea47}, you may put that character on the top of the deck.",
   "box": "ability"
  },
  {
   "id": "a:893",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「別れの言葉」があるなら、 あなたは相手に1ダメージを与えてよい。（ダメージキャンセルは発生する）",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Words of Parting\" is in the climax area, you may deal 1 damage to your opponent. (Damage cancel can occur)",
   "box": "ability",
   "card": "FS/S03-061"
  },
  {
   "id": "a:894",
   "jp": "{i:ea42} [手札の《武器》のキャラを1枚控え室に置く] そのターン中、このカードのパワーを＋2000。",
-  "en": "",
+  "en": "{i:ea42} [Put a <<Weapon>> character from your hand into the waiting room] This card gets +2000 power until end of turn.",
   "box": "ability",
   "card": "FS/S03-061"
  },
  {
   "id": "a:895",
   "jp": "{i:ea40} [②] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の《マスター》のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card is placed on the stage from your hand, you may pay the cost. If you do, choose 1 <<Master>> character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "FS/S03-062"
  },
  {
   "id": "a:896",
   "jp": "{i:ea40} 絆／「錬鉄の英霊アーチャー」 [①] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「錬鉄の英霊アーチャー」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Archer, Heroic Spirit of Wrought Iron\" [(1)] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Archer, Heroic Spirit of Wrought Iron\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "FS/S03-063"
  },
  {
   "id": "a:897",
   "jp": "{i:ea40} このカードが{i:ea47}した時、 このカードとバトルしているキャラのレベルが1以下なら、 あなたはそのキャラを{i:ea47}してよい。",
-  "en": "",
+  "en": "{i:ea40} When this card becomes {i:ea47}, if the level of this card's battle opponent is 1 or lower, you may {i:ea47} that character.",
   "box": "ability",
   "card": "FS/S03-066"
  },
  {
   "id": "a:898",
   "jp": "{i:ea43} あなたは自分の控え室のキャラを1枚選び、手札に戻す。あなたは自分のキャラを1枚選び、そのターン中、パワーを＋2000。",
-  "en": "",
+  "en": "{i:ea43} Choose 1 character in your waiting room, and return it to your hand. Choose 1 of your characters, and that character gets +2000 power until end of turn.",
   "box": "ability",
   "card": "FS/S03-069"
  },
  {
   "id": "a:899",
   "jp": "あなたは自分の控え室の「凛＆アーチャー」を1枚選び、舞台の好きな枠に置く。あなたは自分の手札を1枚選び、控え室に置く。",
-  "en": "",
+  "en": "Choose 1 \"Rin & Archer\" in your waiting room, and put it in any slot on the stage. Choose 1 card in your hand, and put it into your waiting room.",
   "box": "ability",
   "card": "FS/S03-070"
  },
  {
   "id": "a:900",
   "jp": "相手に6ダメージを与える。（ダメージキャンセルは発生する）",
-  "en": "",
+  "en": "Deal 6 damage to your opponent. (Damage cancel can occur)",
   "box": "ability",
   "card": "FS/S03-071"
  },
  {
   "id": "a:901",
   "jp": "あなたは自分のキャラを1枚選び、控え室に置く。そうしたら、あなたは相手の前列のレベル2以下のキャラを1枚選び、控え室に置く。",
-  "en": "",
+  "en": "Choose 1 of your characters, and put it into your waiting room. If you do, choose 1 of your opponent's level 2 or lower characters in the center stage, and put it into their waiting room.",
   "box": "ability",
   "card": "FS/S03-072"
  },
  {
   "id": "a:902",
   "jp": "{i:ea41} 他のあなたの《武器》のキャラすべてに、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} All your other <<Weapon>> characters get +500 power.",
   "box": "ability",
   "card": "FS/S03-076"
  },
  {
   "id": "a:903",
   "jp": "{i:ea42} [⑤ このカードを{i:ea46}する] あなたは自分の手札のレベル2以下のキャラを1枚まで選び、舞台の好きな枠に置く。",
-  "en": "",
+  "en": "{i:ea42} [(5) {i:ea46} this card] Choose up to 1 level 2 or lower character in your hand, and put it in any slot on the stage.",
   "box": "ability",
   "card": "FS/S03-076"
  },
  {
   "id": "a:904",
   "jp": "{i:ea40} [①] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を見てカード名に「バーサーカー」を含むキャラを1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card is placed on the stage from your hand, you may pay the cost. If you do, search your deck for up to 1 character with \"Berserker\" in the card name, show it to your opponent, put it into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "FS/S03-077"
  },
  {
   "id": "a:905",
   "jp": "{i:ea40} 他のあなたの《サーヴァント》のキャラが舞台から控え室に置かれた時、 あなたは1枚引いてよい。そうしたら、あなたは自分の手札を1枚選び、控え室に置く。",
-  "en": "",
+  "en": "{i:ea40} When another of your <<Servant>> characters is put into the waiting room from the stage, you may draw 1 card. If you do, choose 1 card in your hand, and put it into your waiting room.",
   "box": "ability",
   "card": "FS/S03-077"
  },
  {
   "id": "a:906",
   "jp": "{i:ea42} [② このカードを{i:ea46}する] あなたは相手のキャラを1枚選ぶ。そのキャラは次の相手のスタンドフェイズに{i:ea45}しない。",
-  "en": "",
+  "en": "{i:ea42} [(2) {i:ea46} this card] Choose 1 of your opponent's characters. That character does not {i:ea45} during your opponent's next stand phase.",
   "box": "ability",
   "card": "FS/S03-082"
  },
  {
   "id": "a:907",
   "jp": "{i:ea41} 相手のターン中、 他のあなたの《先生》のキャラすべてに、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} During your opponent's turn, all your other <<Teacher>> characters get +1000 power.",
   "box": "ability",
   "card": "FS/S03-083"
  },
  {
   "id": "a:908",
   "jp": "{i:ea40} [②] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を見てカード名に「小次郎」を含むキャラを1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card is placed on the stage from your hand, you may pay the cost. If you do, search your deck for up to 1 character with \"Kojiro\" in the card name, show it to your opponent, put it into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "FS/S03-083"
  },
  {
   "id": "a:909",
   "jp": "{i:ea40} このカードが舞台に置かれた時、 あなたはこのカードか自分の「佐々木 小次郎」を1枚選び、控え室に置く。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage, choose this card or 1 of your \"Kojiro Sasaki\", and put it into your waiting room.",
   "box": "ability",
   "card": "FS/S03-084"
  },
  {
   "id": "a:910",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「冬の森」があるなら、 あなたは2枚まで引き、自分の手札を1枚選び、控え室に置く。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Winter Forest\" is in the climax area, draw up to 2 cards, choose 1 card in your hand, and put it into your waiting room.",
   "box": "ability",
   "card": "FS/S03-086"
  },
  {
   "id": "a:911",
   "jp": "{i:ea41} アラーム このカードがクロックの1番上にあるなら、 あなたのレベル2以上のキャラすべてに、『{i:ea40} アンコール ［手札のキャラを1枚控え室に置く］』を与える。",
-  "en": "",
+  "en": "{i:ea41} Alarm: If this card is the top card of your clock, all your level 2 or higher characters get \"{i:ea40} Encore [Put a character from your hand into the waiting room]\".",
   "box": "ability",
   "card": "FS/S03-088"
  },
  {
   "id": "a:912",
   "jp": "{i:ea42} 集中 [①] あなたは自分の山札の上から2枚をめくり、控え室に置く。それらのカードのクライマックス1枚につき、あなたは1枚引く。",
-  "en": "",
+  "en": "{i:ea42} Brainstorm: [(1)] Flip over the top 2 cards of your deck, and put them into your waiting room. For each climax revealed among those cards, draw 1 card.",
   "box": "ability",
   "card": "FS/S03-089"
  },
  {
   "id": "a:913",
   "jp": "{i:ea40} 絆／「葛木 宗一郎」 [①] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「葛木 宗一郎」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Souichirou Kuzuki\" [(1)] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Souichirou Kuzuki\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "FS/S03-090"
  },
  {
   "id": "a:914",
   "jp": "{i:ea42} [⑤ このカードを{i:ea46}する] あなたは相手の前列のレベル2以下のキャラを1枚選び、山札の下に置く。あなたは自分の山札を見てそのキャラと同じカード名のキャラを1枚まで選び、舞台の好きな枠に置く。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea42} [(5) {i:ea46} this card] Choose 1 of your opponent's level 2 or lower characters in the center stage, and put it on the bottom of the deck. Search your deck for up to 1 character with the same card name as that character, put it in any slot on the stage, and shuffle your deck.",
   "box": "ability",
   "card": "FS/S03-090"
  },
  {
   "id": "a:915",
   "jp": "{i:ea40} [①] あなたが山札をリフレッシュした時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の手札の「宗一郎＆キャスター」を1枚まで選び、後列の好きな枠に置く。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When you refresh your deck, you may pay the cost. If you do, choose up to 1 \"Souichirou & Caster\" in your hand, and put it in any slot in the back stage.",
   "box": "ability",
   "card": "FS/S03-092"
  },
  {
   "id": "a:916",
   "jp": "{i:ea43} あなたは1枚引き、自分の手札を1枚選び、控え室に置く。あなたは自分のキャラを1枚選び、そのターン中、次の能力を与える。『{i:ea40} このカードが舞台から控え室に置かれた時、あなたはこのカードをこのカードがいた枠に{i:ea46}して置いてよい。』",
-  "en": "",
+  "en": "{i:ea43} Draw 1 card, choose 1 card in your hand, and put it into your waiting room. Choose 1 of your characters, and that character gets the following ability until end of turn. \"{i:ea40} When this card is put into the waiting room from the stage, you may put it {i:ea46} in the slot this card was in.\"",
   "box": "ability",
   "card": "FS/S03-095"
  },
  {
   "id": "a:917",
   "jp": "あなたは3枚まで引き、自分の手札を2枚選び、控え室に置く。",
-  "en": "",
+  "en": "Draw up to 3 cards, choose 2 cards in your hand, and put them into your waiting room.",
   "box": "ability",
   "card": "FS/S03-097"
  },
  {
   "id": "a:918",
   "jp": "あなたは自分のキャラを1枚選び、そのターン中、パワーを＋4000。",
-  "en": "",
+  "en": "Choose 1 of your characters, and that character gets +4000 power until end of turn.",
   "box": "ability",
   "card": "IM/S07-022"
  },
  {
   "id": "a:919",
   "jp": "あなたは自分のキャラを1枚選び、そのターン中、パワーを＋2500。このカードを思い出にする。",
-  "en": "",
+  "en": "Choose 1 of your characters, and that character gets +2500 power until end of turn. Put this card into your memory.",
   "box": "ability",
   "card": "IM/S07-046"
  },
  {
   "id": "a:920",
   "jp": "あなたは相手の後列のレベル0以下のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "Choose 1 of your opponent's level 0 or lower characters in the back stage, and return it to their hand.",
   "box": "ability",
   "card": "NS/W04-021"
  },
  {
   "id": "a:921",
   "jp": "あなたは自分のクロック置場の自分のレベル以下のレベルのキャラを1枚選び、舞台の好きな枠に置く。",
-  "en": "",
+  "en": "Choose 1 character in your clock with a level equal to or lower than your level, and put it in any slot on the stage.",
   "box": "ability",
   "card": "NS/W04-044"
  },
  {
   "id": "a:922",
   "jp": "{i:ea40} [①] あなたのクライマックス置場に「虹いろ{i:ea68}クマクマ」が置かれた時、 前列にこのカードがいるなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を見て《愛》のキャラを1枚まで選び、舞台の好きな枠に置く。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When \"Rainbow-Colored{i:ea68}Kuma Kuma\" is placed in your climax area, if this card is in the center stage, you may pay the cost. If you do, search your deck for up to 1 <<Love>> character, put it in any slot on the stage, and shuffle your deck.",
   "box": "ability",
   "card": "MF/S13-027"
  },
  {
   "id": "a:923",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは自分の山札の上から1枚を公開する。そのカードがカード名に「凛」を含むキャラなら、あなたは1枚引き、自分の手札を1枚選び、控え室に置く。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, reveal the top card of your deck. If that card is a character with \"Rin\" in the card name, draw 1 card, choose 1 card in your hand, and put it into your waiting room.",
   "box": "ability"
  },
  {
   "id": "a:924",
   "jp": "{i:ea40} バトルしているこのカードが{i:ea47}した時、 あなたは自分のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When this card becomes {i:ea47} in battle, choose 1 of your characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "FS/S03-103"
  },
  {
   "id": "a:925",
   "jp": "{i:ea42} [①] あなたは相手の前列のレベル0以下のキャラを1枚選び、控え室に置く。",
-  "en": "",
+  "en": "{i:ea42} [(1)] Choose 1 of your opponent's level 0 or lower characters in the center stage, and put it into their waiting room.",
   "box": "ability",
   "card": "MF/S13-058"
  },
  {
   "id": "a:926",
   "jp": "{i:ea43} このカードは、あなたの《本》のキャラが1枚以下なら、 手札からプレイできない。",
-  "en": "",
+  "en": "{i:ea43} If you have 1 or fewer <<Book>> characters, this card cannot be played from hand.",
   "box": "ability",
   "card": "ID/W10-097"
  },
  {
   "id": "a:927",
   "jp": "{i:ea41} 経験 相手のターン中、あなたのレベル置場のカードのレベルの合計が1以上なら、 他のあなたのキャラすべてに、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} Experience: During your opponent's turn, if the total level of the cards in your level zone is 1 or higher, all your other characters get +500 power.",
   "box": "ability",
   "card": "MK/S11-081"
  },
  {
   "id": "a:928",
   "jp": "あなたは自分のクロックの上から2枚を、控え室に置く。このカードを思い出にする。",
-  "en": "",
+  "en": "Put the top 2 cards of your clock into your waiting room. Put this card into your memory.",
   "box": "ability",
   "card": "ID/W10-097"
  },
  {
   "id": "a:929",
   "jp": "{i:ea40} [①] このカードがアタックした時、 クライマックス置場に「黒猫のしおり」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは1枚引く。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card attacks, if \"Black Cat Bookmark\" is in the climax area, you may pay the cost. If you do, draw 1 card.",
   "box": "ability",
   "card": "MK/S11-080"
  },
  {
   "id": "a:930",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「私のこと、あなたに教えておく」があるなら、 あなたは他の自分のキャラを2枚まで選び、思い出にする。次のあなたのドローフェイズの始めに、あなたは自分の思い出置場のそれらのキャラを、舞台の別々の枠に置き、そのターン中、それらのキャラのパワーを＋1500。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"I Will Tell You About Myself\" is in the climax area, choose up to 2 of your other characters, and put them into your memory. At the beginning of your next draw phase, put those characters from your memory in separate slots on the stage, and those characters get +1500 power until end of turn.",
   "box": "ability",
   "card": "SY/W08-087"
  },
  {
   "id": "a:931",
   "jp": "{i:ea41} 記憶 あなたのターン中、あなたの思い出置場にカードがあるなら、 このカードのパワーを＋1500。",
-  "en": "",
+  "en": "{i:ea41} Memory: During your turn, if there is a card in your memory, this card gets +1500 power.",
   "box": "ability",
   "card": "AB/W11-101"
  },
  {
   "id": "a:932",
   "jp": "{i:ea40} [①] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の《SOS団》のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card is placed on the stage from your hand, you may pay the cost. If you do, choose 1 <<SOS Brigade>> character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "SY/WE09-15"
  },
  {
   "id": "a:933",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「私はここにいる」があるなら、 あなたは自分の控え室のキャラを1枚選び、手札に戻してよい。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"I Am Here\" is in the climax area, you may choose 1 character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "SY/WE09-15"
  },
  {
   "id": "a:934",
   "jp": "{i:ea40} このカードが{i:ea47}した時、 このカードのバトル相手のレベルが0以下なら、 あなたはそのキャラをストック置場に置いてよい。そうしたら、あなたは相手のストックの下から1枚を、控え室に置く。",
-  "en": "",
+  "en": "{i:ea40} When this card becomes {i:ea47}, if the level of this card's battle opponent is 0 or lower, you may put that character into your opponent's stock. If you do, put the bottom card of your opponent's stock into their waiting room.",
   "box": "ability",
   "card": "SY/WE09-01"
  },
  {
   "id": "a:935",
   "jp": "{i:ea41} あなたの前列の中央の枠に他の《SOS団》のキャラがいるなら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If you have another <<SOS Brigade>> character in the middle slot of the center stage, this card gets +1000 power.",
   "box": "ability",
   "card": "SY/WE09-02"
  },
  {
   "id": "a:936",
   "jp": "{i:ea40} 他のあなたのキャラのバトル相手が{i:ea47}した時、 そのターン中、このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When the battle opponent of another of your characters becomes {i:ea47}, this card gets +1000 power until end of turn.",
   "box": "ability",
   "card": "SY/WE09-04"
  },
  {
   "id": "a:937",
   "jp": "{i:ea41} あなたのストックが2枚以下なら、 このカードのパワーを＋1500。",
-  "en": "",
+  "en": "{i:ea41} If there are 2 or fewer cards in your stock, this card gets +1500 power.",
   "box": "ability",
   "card": "SY/WE09-05"
  },
  {
   "id": "a:938",
   "jp": "{i:ea42} [②] あなたは自分の《時間》のキャラを1枚選び、そのターン中、パワーを＋4000。",
-  "en": "",
+  "en": "{i:ea42} [(2)] Choose 1 of your <<Time>> characters, and that character gets +4000 power until end of turn.",
   "box": "ability",
   "card": "SY/WE09-05"
  },
  {
   "id": "a:939",
   "jp": "{i:ea41} 他のあなたの《SOS団》のキャラすべてに、『{i:ea40} アンコール ［手札のキャラを1枚控え室に置く］』を与える。",
-  "en": "",
+  "en": "{i:ea41} All your other <<SOS Brigade>> characters get \"{i:ea40} Encore [Put a character from your hand into the waiting room]\".",
   "box": "ability",
   "card": "SY/WE09-06"
  },
  {
   "id": "a:940",
   "jp": "{i:ea40} [このカードを{i:ea46}する] 他のあなたのキャラが舞台からクロック置場に置かれた時、 このカードが{i:ea45}しているなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の山札の上から1枚を、ストック置場に置く。",
-  "en": "",
+  "en": "{i:ea40} [{i:ea46} this card] When another of your characters is put into your clock from the stage, if this card is {i:ea45}, you may pay the cost. If you do, put the top card of your deck into your stock.",
   "box": "ability",
   "card": "SY/WE09-06"
  },
  {
   "id": "a:941",
   "jp": "{i:ea40} バトル中のこのカードが{i:ea47}した時、 あなたのクライマックス置場に「導く役目」があるなら、 あなたはこのカードを手札に戻し、自分の《時間》のキャラを1枚選び、そのターン中、パワーを＋3000。",
-  "en": "",
+  "en": "{i:ea40} When this card becomes {i:ea47} in battle, if \"Duty to Guide\" is in your climax area, return this card to your hand, choose 1 of your <<Time>> characters, and that character gets +3000 power until end of turn.",
   "box": "ability",
   "card": "SY/WE09-07"
  },
  {
   "id": "a:942",
   "jp": "{i:ea41} 他のあなたの、《時間》か《オデコ》のキャラすべてに、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} All your other <<Time>> or <<Forehead>> characters get +500 power.",
   "box": "ability",
   "card": "SY/WE09-08"
  },
  {
   "id": "a:943",
   "jp": "{i:ea40} あなたのキャラのトリガーチェックでクライマックスがでた時、 そのカードのトリガーアイコンが{i:ea4e}なら、 あなたは自分のキャラを1枚選び、そのターン中、パワーを＋2000。",
-  "en": "",
+  "en": "{i:ea40} When a climax is revealed during your character's trigger check, if that card's trigger icon is {i:ea4e}, choose 1 of your characters, and that character gets +2000 power until end of turn.",
   "box": "ability",
   "card": "SY/WE09-08"
  },
  {
   "id": "a:944",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは自分の、《時間》か《SOS団》のキャラを1枚選び、そのターン中、パワーを＋1500。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, choose 1 of your <<Time>> or <<SOS Brigade>> characters, and that character gets +1500 power until end of turn.",
   "box": "ability",
   "card": "SY/WE09-10"
  },
  {
   "id": "a:945",
   "jp": "{i:ea41} 他のあなたの、《時間》か《SOS団》のキャラが3枚以上なら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If you have 3 or more other <<Time>> or <<SOS Brigade>> characters, this card gets +1000 power.",
   "box": "ability",
   "card": "SY/WE09-11"
  },
  {
   "id": "a:946",
   "jp": "{i:ea42} [このカードを{i:ea46}する] あなたは自分の《SOS団》のキャラを1枚選び、そのターン中、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} this card] Choose 1 of your <<SOS Brigade>> characters, and that character gets +500 power until end of turn.",
   "box": "ability",
   "card": "SY/WE09-13"
  },
  {
   "id": "a:947",
   "jp": "{i:ea42} [あなたの《SOS団》のキャラを1枚{i:ea46}する] そのターン中、このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} 1 of your <<SOS Brigade>> characters] This card gets +1000 power until end of turn.",
   "box": "ability",
   "card": "SY/WE09-16"
  },
  {
   "id": "a:948",
   "jp": "{i:ea40} [② このカードをクロック置場に置く] あなたのクライマックス置場に「夏の終わり」が置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「お花見 ハルヒ」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} [(2) Put this card into your clock] When \"End of Summer\" is placed in your climax area, you may pay the cost. If you do, choose 1 \"Haruhi, Cherry Blossom Viewing\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "SY/WE09-17"
  },
  {
   "id": "a:949",
   "jp": "{i:ea41} このカードと同じカード名のカードは、デッキに8枚まで入れることができる。",
-  "en": "",
+  "en": "{i:ea41} You may put up to 8 cards with the same card name as this card in your deck.",
   "box": "ability",
   "card": "SY/WE09-19a"
  },
  {
   "id": "a:950",
   "jp": "{i:ea43} このカードを思い出にする。",
-  "en": "",
+  "en": "{i:ea43} Put this card into your memory.",
   "box": "ability",
   "card": "SY/WE09-19a"
  },
  {
   "id": "a:951",
   "jp": "あなたは自分の《SOS団》のキャラを1枚選び、そのターン中、パワーを＋Ｘ。Ｘはあなたの思い出置場の「エンドレスエイト」の枚数×1000に等しい。",
-  "en": "",
+  "en": "Choose 1 of your <<SOS Brigade>> characters, and that character gets +X power until end of turn. X is equal to the number of \"Endless Eight\" in your memory x1000.",
   "box": "ability",
   "card": "SY/WE09-19a"
  },
  {
   "id": "a:952",
   "jp": "{i:ea41} 相手のターン中、 他のあなたの《宇宙人》のキャラすべてに、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} During your opponent's turn, all your other <<Alien>> characters get +500 power.",
   "box": "ability",
   "card": "SY/WE09-22"
  },
  {
   "id": "a:953",
   "jp": "{i:ea40} あなたがこのカードの『助太刀』を使った時、 あなたの《宇宙人》のキャラが2枚以上なら、 あなたは自分のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When you use this card's \"Backup\", if you have 2 or more <<Alien>> characters, choose 1 of your characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "SY/WE09-23"
  },
  {
   "id": "a:954",
   "jp": "{i:ea41} あなたの《宇宙人》のキャラが4枚以上なら、 あなたの手札のこのカードのレベルを－1。",
-  "en": "",
+  "en": "{i:ea41} If you have 4 or more <<Alien>> characters, this card in your hand gets -1 level.",
   "box": "ability",
   "card": "SY/WE09-24"
  },
  {
   "id": "a:955",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「残り二週間の夜」があるなら、 あなたは自分のクロックの上から1枚までを、控え室に置き、そのターン中、このカードのパワーを＋3000。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Night with Two Weeks Left\" is in the climax area, put up to 1 card from the top of your clock into your waiting room, and this card gets +3000 power until end of turn.",
   "box": "ability",
   "card": "SY/WE09-24"
  },
  {
   "id": "a:956",
   "jp": "{i:ea42} 集中 [①] あなたは自分の山札の上から4枚をめくり、控え室に置く。それらのカードのクライマックス1枚につき、あなたは自分の《宇宙人》のキャラを1枚選び、そのターン中、パワーを＋2000。",
-  "en": "",
+  "en": "{i:ea42} Brainstorm: [(1)] Flip over the top 4 cards of your deck, and put them into your waiting room. For each climax revealed among those cards, choose 1 of your <<Alien>> characters, and that character gets +2000 power until end of turn.",
   "box": "ability",
   "card": "SY/WE09-26"
  },
  {
   "id": "a:957",
   "jp": "{i:ea40} [②] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の《探偵》のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card is placed on the stage from your hand, you may pay the cost. If you do, choose 1 <<Detective>> character in your waiting room, and return it to your hand.",
   "box": "ability"
  },
  {
   "id": "a:958",
   "jp": "{i:ea40} 絆／「けなげでひたむき シャロ」 [①] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「けなげでひたむき シャロ」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Sharo, Brave and Earnest\" [(1)] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Sharo, Brave and Earnest\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "MK/S11-058"
  },
  {
   "id": "a:959",
   "jp": "{i:ea40} [あなたの{i:ea45}しているキャラを1枚{i:ea46}する] このカードが手札から舞台に置かれた時、 相手の「合同捜査 小衣＆シャロ」がいるなら、あなたはコストを払ってよい。 そうしたら、あなたは相手と勝負が付くまでじゃんけんし、勝ったプレイヤーは1枚引く。",
-  "en": "",
+  "en": "{i:ea40} [{i:ea46} 1 of your {i:ea45} characters] When this card is placed on the stage from your hand, if your opponent has \"Kokoro & Sharo, Joint Investigation\", you may pay the cost. If you do, play rock-paper-scissors with your opponent until there is a winner, and the winning player draws 1 card.",
   "box": "ability"
  },
  {
   "id": "a:960",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは自分の山札の上から1枚を公開する。そのカードが《探偵》のキャラでないならクロック置場に置く。（そうでないなら元に戻す）",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, reveal the top card of your deck. If that card is not a <<Detective>> character, put it into your clock. (Otherwise, put it back)",
   "box": "ability",
   "card": "MK/S11-065"
  },
  {
   "id": "a:961",
   "jp": "{i:ea40} [①] このカードがアタックした時、 クライマックス置場に「ダイレクトハック」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card attacks, if \"Direct Hack\" is in the climax area, you may pay the cost. If you do, choose 1 character in your waiting room, and return it to your hand.",
   "box": "ability"
  },
  {
   "id": "a:962",
   "jp": "{i:ea40} [①] このカードがアタックした時、 クライマックス置場に「サイコキネシス」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室のキャラを1枚まで選び、手札に戻し、あなたの《探偵》のキャラすべてに、そのターン中、パワーを＋2000。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card attacks, if \"Psychokinesis\" is in the climax area, you may pay the cost. If you do, choose up to 1 character in your waiting room, return it to your hand, and all your <<Detective>> characters get +2000 power until end of turn.",
   "box": "ability"
  },
  {
   "id": "a:963",
   "jp": "{i:ea42} [このカードを{i:ea46}する] あなたは自分の《探偵》のキャラを1枚選び、そのターン中、レベルを＋1。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} this card] Choose 1 of your <<Detective>> characters, and that character gets +1 level until end of turn.",
   "box": "ability",
   "card": "MK/S11-093"
  },
  {
   "id": "a:964",
   "jp": "あなたは自分の山札を見て《探偵》のキャラを2枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "Search your deck for up to 2 <<Detective>> characters, show them to your opponent, put them into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "MK/S11-097"
  },
  {
   "id": "a:965",
   "jp": "{i:ea41} あなたのキャラすべてが《探偵》なら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If all your characters are <<Detective>>, this card gets +1000 power.",
   "box": "ability",
   "card": "MK/S11-101"
  },
  {
   "id": "a:966",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「こっそりとトイズ」があるなら、 あなたは相手のキャラを1枚選び、手札に戻してよい。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Toys on the Sly\" is in the climax area, you may choose 1 of your opponent's characters, and return it to their hand.",
   "box": "ability",
   "card": "MK/S11-007"
  },
  {
   "id": "a:967",
   "jp": "{i:ea41} 経験 あなたのレベル置場のカードのレベルの合計が6以上なら、 このカードのパワーを＋1500。",
-  "en": "",
+  "en": "{i:ea41} Experience: If the total level of the cards in your level zone is 6 or higher, this card gets +1500 power.",
   "box": "ability",
   "card": "MK/S11-032"
  },
  {
   "id": "a:968",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「シャーロックの膝枕」があるなら、 あなたは相手の控え室のカードを1枚まで選び、山札の上に置き、そのターン中、このカードのパワーを＋3000。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Sherlock's Lap Pillow\" is in the climax area, choose up to 1 card in your opponent's waiting room, put it on the top of the deck, and this card gets +3000 power until end of turn.",
   "box": "ability",
   "card": "MK/S11-052"
  },
  {
   "id": "a:969",
   "jp": "{i:ea40} あなたのクライマックス置場に「コーデリアの告白」が置かれた時、 あなたは自分の《探偵》のキャラを1枚選び、そのターン中、パワーを＋2000。",
-  "en": "",
+  "en": "{i:ea40} When \"Cordelia's Confession\" is placed in your climax area, choose 1 of your <<Detective>> characters, and that character gets +2000 power until end of turn.",
   "box": "ability",
   "card": "MK/S11-076"
  },
  {
   "id": "a:970",
   "jp": "{i:ea40} [②] このカードがアタックした時、 クライマックス置場に「ふたりっきりのデート」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは他の自分のキャラを2枚まで選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card attacks, if \"A Date for Just the Two of Us\" is in the climax area, you may pay the cost. If you do, choose up to 2 of your other characters, and return them to your hand.",
   "box": "ability",
   "card": "MK/S11-005"
  },
  {
   "id": "a:971",
   "jp": "{i:ea41} 経験 あなたのレベル置場のカードのレベルの合計が2以上なら、 このカードのパワーを＋500し、このカードは次の能力を得る。『 このカードのバトル相手が{i:ea47}した時、あなたはそのキャラをストック置場に置いてよい。』",
-  "en": "",
+  "en": "{i:ea41} Experience: If the total level of the cards in your level zone is 2 or higher, this card gets +500 power and the following ability. \"When this card's battle opponent becomes {i:ea47}, you may put that character into your opponent's stock.\"",
   "box": "ability",
   "card": "MK/S11-009"
  },
  {
   "id": "a:972",
   "jp": "{i:ea40} このカードのバトル相手が{i:ea47}した時、 あなたはそのキャラをストック置場に置いてよい。",
-  "en": "",
+  "en": "{i:ea40} When this card's battle opponent becomes {i:ea47}, you may put that character into your opponent's stock.",
   "box": "ability"
  },
  {
   "id": "a:973",
   "jp": "{i:ea40} チェンジ [① このカードを控え室に置く] あなたのドローフェイズの始めに、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「ハロウィンナイト エリー」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [(1) Put this card into the waiting room] At the beginning of your draw phase, you may pay the cost. If you do, choose 1 \"Elly, Halloween Night\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "MK/S11-026"
  },
  {
   "id": "a:974",
   "jp": "{i:ea42} [このカードを{i:ea46}する] あなたは自分の山札の上から1枚を、ストック置場に置く。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} this card] Put the top card of your deck into your stock.",
   "box": "ability",
   "card": "MK/S11-026"
  },
  {
   "id": "a:975",
   "jp": "{i:ea40} あなたがこのカードの『助太刀』を使った時、 あなたは自分の山札の上から1枚を公開する。そのカードが《警察》のキャラなら手札に加え、あなたは自分の手札を1枚選び、控え室に置く。（そうでないなら元に戻す）",
-  "en": "",
+  "en": "{i:ea40} When you use this card's \"Backup\", reveal the top card of your deck. If that card is a <<Police>> character, put it into your hand, choose 1 card in your hand, and put it into your waiting room. (If not, put it back)",
   "box": "ability",
   "card": "MK/S11-035"
  },
  {
   "id": "a:976",
   "jp": "{i:ea40} このカードのバトル相手が{i:ea47}した時、 あなたは自分の山札の上から1枚を、このカードの下にマーカーとして置いてよい。",
-  "en": "",
+  "en": "{i:ea40} When this card's battle opponent becomes {i:ea47}, you may put the top card of your deck under this card as a marker.",
   "box": "ability",
   "card": "MK/S11-037"
  },
  {
   "id": "a:977",
   "jp": "{i:ea41} 応援 このカードの前のあなたの《探偵》のキャラすべてに、パワーを＋Ｘ。Ｘはそのキャラのレベル×500に等しい。",
-  "en": "",
+  "en": "{i:ea41} Assist: All your <<Detective>> characters in front of this card get +X power. X is equal to that character's level x500.",
   "box": "ability",
   "card": "MK/S11-051"
  },
  {
   "id": "a:978",
   "jp": "{i:ea40} チェンジ [① このカードを控え室に置く] あなたのドローフェイズの始めに、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「ドジっ子探偵 シャロ」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [(1) Put this card into the waiting room] At the beginning of your draw phase, you may pay the cost. If you do, choose 1 \"Sharo, Klutzy Detective\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "MK/S11-051"
  },
  {
   "id": "a:979",
   "jp": "{i:ea40} [①] このカードとバトル中のキャラが{i:ea47}した時、 あなたはコストを払ってよい。 そうしたら、あなたは相手の控え室のカードを1枚選び、山札の上に置く。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card's battle opponent becomes {i:ea47}, you may pay the cost. If you do, choose 1 card in your opponent's waiting room, and put it on the top of the deck.",
   "box": "ability"
  },
  {
   "id": "a:980",
   "jp": "{i:ea40} 経験 相手の{i:ea45}しているキャラが{i:ea46}した時、 あなたのレベル置場のカードのレベルの合計が3以上なら、 そのターン中、このカードのパワーを＋1500。",
-  "en": "",
+  "en": "{i:ea40} Experience: When one of your opponent's {i:ea45} characters becomes {i:ea46}, if the total level of the cards in your level zone is 3 or higher, this card gets +1500 power until end of turn.",
   "box": "ability"
  },
  {
   "id": "a:981",
   "jp": "{i:ea42} [② このカードを{i:ea46}する] あなたは自分の控え室の《警察》のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea42} [(2) {i:ea46} this card] Choose 1 <<Police>> character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "MK/S11-060"
  },
  {
   "id": "a:982",
   "jp": "{i:ea40} チェンジ [このカードを控え室に置く] あなたのドローフェイズの始めに、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「怪盗 アルセーヌ」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [Put this card into the waiting room] At the beginning of your draw phase, you may pay the cost. If you do, choose 1 \"Arsene, Phantom Thief\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "MK/S11-078"
  },
  {
   "id": "a:983",
   "jp": "{i:ea42} [④ あなたのキャラを2枚{i:ea46}する] あなたは自分の山札を見て《探偵》のキャラを2枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea42} [(4) {i:ea46} 2 of your characters] Search your deck for up to 2 <<Detective>> characters, show them to your opponent, put them into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "MK/S11-087"
  },
  {
   "id": "a:984",
   "jp": "{i:ea41} 応援 このカードの前のあなたのキャラすべてに、ソウルを＋1。",
-  "en": "",
+  "en": "{i:ea41} Assist: All your characters in front of this card get +1 soul.",
   "box": "ability",
   "card": "MK/S11-001"
  },
  {
   "id": "a:985",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは自分の山札の上から1枚を公開する。そのカードが《探偵》のキャラなら手札に加え、あなたは自分の手札を1枚選び、控え室に置く。（そうでないなら元に戻す）",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, reveal the top card of your deck. If that card is a <<Detective>> character, put it into your hand, choose 1 card in your hand, and put it into your waiting room. (If not, put it back)",
   "box": "ability",
   "card": "MK/S11-001"
  },
  {
   "id": "a:986",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 そのターン中、このカードのパワーを＋4000し、ソウルを＋1。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, this card gets +4000 power and +1 soul until end of turn.",
   "box": "ability",
   "card": "MK/S11-002"
  },
  {
   "id": "a:987",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたの手札が相手の手札より少ないなら、 あなたは自分の山札の上から1枚を、ストック置場に置いてよい。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, if the number of cards in your hand is less than your opponent's, you may put the top card of your deck into your stock.",
   "box": "ability",
   "card": "MK/S11-002"
  },
  {
   "id": "a:988",
   "jp": "{i:ea42} [② このカードを{i:ea46}する] あなたは自分の《探偵》のキャラを2枚まで選び、そのターン中、ソウルを＋1。",
-  "en": "",
+  "en": "{i:ea42} [(2) {i:ea46} this card] Choose up to 2 of your <<Detective>> characters, and those characters get +1 soul until end of turn.",
   "box": "ability",
   "card": "MK/S11-003"
  },
  {
   "id": "a:989",
   "jp": "{i:ea40} [①] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分のキャラを1枚選び、そのターン中、ソウルを＋1。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card is placed on the stage from your hand, you may pay the cost. If you do, choose 1 of your characters, and that character gets +1 soul until end of turn.",
   "box": "ability",
   "card": "MK/S11-004"
  },
  {
   "id": "a:990",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「オペラとの出会い」があるなら、 次の相手のターンの終わりまで、相手はイベントを手札からプレイできない。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Meeting Opera\" is in the climax area, your opponent cannot play events from hand until the end of your opponent's next turn.",
   "box": "ability",
   "card": "MK/S11-006"
  },
  {
   "id": "a:991",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「オペラとの出会い」があるなら、 そのターン中、このカードのパワーを＋1500。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Meeting Opera\" is in the climax area, this card gets +1500 power until end of turn.",
   "box": "ability",
   "card": "MK/S11-006"
  },
  {
   "id": "a:992",
   "jp": "{i:ea42} [① あなたのキャラを2枚{i:ea46}する] そのターン中、このカードのパワーを＋1500し、ソウルを＋1。",
-  "en": "",
+  "en": "{i:ea42} [(1) {i:ea46} 2 of your characters] This card gets +1500 power and +1 soul until end of turn.",
   "box": "ability",
   "card": "MK/S11-008"
  },
  {
   "id": "a:993",
   "jp": "{i:ea40} あなたがこのカードの『助太刀』を使った時、 あなたは自分の山札の上から3枚を、控え室に置く。",
-  "en": "",
+  "en": "{i:ea40} When you use this card's \"Backup\", put the top 3 cards of your deck into your waiting room.",
   "box": "ability",
   "card": "MK/S11-010"
  },
  {
   "id": "a:994",
   "jp": "{i:ea40} チェンジ [このカードを控え室に置く] あなたのドローフェイズの始めに、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「ネコミミ ネロ」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [Put this card into the waiting room] At the beginning of your draw phase, you may pay the cost. If you do, choose 1 \"Nero, Cat Ears\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "MK/S11-011"
  },
  {
   "id": "a:995",
   "jp": "{i:ea42} [あなたの《探偵》のキャラを1枚{i:ea46}する] そのターン中、このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} 1 of your <<Detective>> characters] This card gets +1000 power until end of turn.",
   "box": "ability",
   "card": "MK/S11-012"
  },
  {
   "id": "a:996",
   "jp": "{i:ea41} あなたのターン中、 他のあなたの《探偵》のキャラ1枚につき、このカードのパワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} During your turn, for each of your other <<Detective>> characters, this card gets +500 power.",
   "box": "ability",
   "card": "MK/S11-013"
  },
  {
   "id": "a:997",
   "jp": "{i:ea40} 絆／「ネコミミ ネロ」 [①] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「ネコミミ ネロ」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Nero, Cat Ears\" [(1)] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Nero, Cat Ears\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "MK/S11-013"
  },
  {
   "id": "a:998",
   "jp": "{i:ea43} あなたは自分の《探偵》のキャラを1枚選び、そのターン中、パワーを＋2500し、ソウルを＋1。",
-  "en": "",
+  "en": "{i:ea43} Choose 1 of your <<Detective>> characters, and that character gets +2500 power and +1 soul until end of turn.",
   "box": "ability",
   "card": "MK/S11-020"
  },
  {
   "id": "a:999",
   "jp": "あなたは相手の控え室のカードを6枚まで選び、山札に戻す。相手はその山札をシャッフルする。",
-  "en": "",
+  "en": "Choose up to 6 cards in your opponent's waiting room, and return them to their deck. Your opponent shuffles that deck.",
   "box": "ability",
   "card": "MK/S11-021"
  },
  {
   "id": "a:1000",
   "jp": "あなたは自分のキャラを1枚選び、そのターン中、パワーを＋5000。",
-  "en": "",
+  "en": "Choose 1 of your characters, and that character gets +5000 power until end of turn.",
   "box": "ability",
   "card": "MK/S11-022"
  },
  {
   "id": "a:1001",
   "jp": "相手のクロックが0枚なら、 そのターン中、相手は『 アンコール』を使えない。（ルールによる『 アンコール ［③］』も使えない）",
-  "en": "",
+  "en": "If there are 0 cards in your opponent's clock, your opponent cannot use \"Encore\" until end of turn. (\"Encore [(3)]\" from the rules cannot be used either)",
   "box": "ability",
   "card": "MK/S11-022"
  },
  {
   "id": "a:1002",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは自分の《探偵》のキャラを1枚選び、そのターン中、パワーを＋1500。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, choose 1 of your <<Detective>> characters, and that character gets +1500 power until end of turn.",
   "box": "ability",
   "card": "MK/S11-027"
  },
  {
   "id": "a:1003",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「トライアセンド」があるなら、 あなたは相手の前列のキャラを1枚選び、そのターン中、パワーを－2000。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Tri-Ascend\" is in the climax area, choose 1 of your opponent's characters in the center stage, and that character gets -2000 power until end of turn.",
   "box": "ability",
   "card": "MK/S11-027"
  },
  {
   "id": "a:1004",
   "jp": "{i:ea40} [①] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは相手の山札を上から1枚見て、山札の上か下に置く。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card is placed on the stage from your hand, you may pay the cost. If you do, look at the top card of your opponent's deck, and put it on the top or the bottom of the deck.",
   "box": "ability",
   "card": "MK/S11-028"
  },
  {
   "id": "a:1005",
   "jp": "{i:ea40} 絆／「恥ずかしがり屋 エリー」 [あなたの山札の上から1枚をクロック置場に置く] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「恥ずかしがり屋 エリー」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Elly, Easily Embarrassed\" [Put the top card of your deck into your clock] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Elly, Easily Embarrassed\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "MK/S11-028"
  },
  {
   "id": "a:1006",
   "jp": "{i:ea40} この能力は1ターンにつき2回まで発動する。 他のあなたの《探偵》のキャラが、手札から舞台に置かれた時、 そのターン中、このカードのパワーを＋1500。",
-  "en": "",
+  "en": "{i:ea40} This ability activates up to 2 times per turn. When another of your <<Detective>> characters is placed on the stage from your hand, this card gets +1500 power until end of turn.",
   "box": "ability",
   "card": "MK/S11-029"
  },
  {
   "id": "a:1007",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「ヌイグルミとエルキュール」があるなら、 あなたは自分の控え室の《探偵》のキャラを1枚まで選び、ストック置場に置き、そのターン中、このカードのパワーを＋3000。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Hercule and the Stuffed Animal\" is in the climax area, choose up to 1 <<Detective>> character in your waiting room, put it into your stock, and this card gets +3000 power until end of turn.",
   "box": "ability",
   "card": "MK/S11-031"
  },
  {
   "id": "a:1008",
   "jp": "{i:ea41} 他のあなたの《警察》のキャラすべてに、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} All your other <<Police>> characters get +500 power.",
   "box": "ability",
   "card": "MK/S11-033"
  },
  {
   "id": "a:1009",
   "jp": "{i:ea40} [②] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分のクロック置場のキャラを1枚選び、手札に戻し、自分の山札の上から1枚を、クロック置場に置く。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card is placed on the stage from your hand, you may pay the cost. If you do, choose 1 character in your clock, return it to your hand, and put the top card of your deck into your clock.",
   "box": "ability",
   "card": "MK/S11-033"
  },
  {
   "id": "a:1010",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「メリーゴーランド」があるなら、 あなたは相手の山札を上から1枚見て、山札の上か下に置く。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Merry-Go-Round\" is in the climax area, look at the top card of your opponent's deck, and put it on the top or the bottom of the deck.",
   "box": "ability",
   "card": "MK/S11-034"
  },
  {
   "id": "a:1011",
   "jp": "{i:ea41} 経験 あなたのレベル置場のカードのレベルの合計が3以上なら、 他のあなたのキャラすべてに、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} Experience: If the total level of the cards in your level zone is 3 or higher, all your other characters get +500 power.",
   "box": "ability",
   "card": "MK/S11-036"
  },
  {
   "id": "a:1012",
   "jp": "{i:ea42} [②] あなたは自分のキャラを1枚選び、そのターン中、パワーを＋4000。",
-  "en": "",
+  "en": "{i:ea42} [(2)] Choose 1 of your characters, and that character gets +4000 power until end of turn.",
   "box": "ability",
   "card": "MK/S11-039"
  },
  {
   "id": "a:1013",
   "jp": "{i:ea41} あなたのストックが3枚以下なら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If there are 3 or fewer cards in your stock, this card gets +1000 power.",
   "box": "ability",
   "card": "MK/S11-040"
  },
  {
   "id": "a:1014",
   "jp": "あなたは自分の山札を見て《警察》のキャラを1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。あなたは自分のキャラを1枚選び、そのターン中、パワーを＋2000。このカードをクロック置場に置く。",
-  "en": "",
+  "en": "Search your deck for up to 1 <<Police>> character, show it to your opponent, put it into your hand, and shuffle your deck. Choose 1 of your characters, and that character gets +2000 power until end of turn. Put this card into your clock.",
   "box": "ability",
   "card": "MK/S11-045"
  },
  {
   "id": "a:1015",
   "jp": "あなたは相手の山札を上から1枚見て、山札の上か下に置く。このカードをストック置場に置く。",
-  "en": "",
+  "en": "Look at the top card of your opponent's deck, and put it on the top or the bottom of the deck. Put this card into your stock.",
   "box": "ability",
   "card": "MK/S11-046"
  },
  {
   "id": "a:1016",
   "jp": "{i:ea43} あなたは自分のキャラを1枚選び、そのターン中、パワーを＋Ｘ。Ｘはあなたの《探偵》のキャラの枚数×500に等しい。",
-  "en": "",
+  "en": "{i:ea43} Choose 1 of your characters, and that character gets +X power until end of turn. X is equal to the number of your <<Detective>> characters x500.",
   "box": "ability",
   "card": "MK/S11-047"
  },
  {
   "id": "a:1017",
   "jp": "{i:ea41} 他のあなたの「神津 玲」がいるなら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If you have another \"Rei Kamitsu\", this card gets +1000 power.",
   "box": "ability",
   "card": "MK/S11-053"
  },
  {
   "id": "a:1018",
   "jp": "{i:ea41} 他のあなたの《探偵》のキャラ1枚につき、このカードのパワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} For each of your other <<Detective>> characters, this card gets +500 power.",
   "box": "ability",
   "card": "MK/S11-055"
  },
  {
   "id": "a:1019",
   "jp": "{i:ea40} [①] このカードのバトル相手が{i:ea47}した時、 あなたはコストを払ってよい。 そうしたら、あなたは相手の控え室のカードを1枚選び、山札の上に置く。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card's battle opponent becomes {i:ea47}, you may pay the cost. If you do, choose 1 card in your opponent's waiting room, and put it on the top of the deck.",
   "box": "ability",
   "card": "MK/S11-056"
  },
  {
   "id": "a:1020",
   "jp": "{i:ea40} 経験 相手の{i:ea45}しているキャラが{i:ea46}した時、 あなたのレベル置場のカードのレベルの合計が3以上なら、 そのターン中、このカードのパワーを＋1500",
-  "en": "",
+  "en": "{i:ea40} Experience: When one of your opponent's {i:ea45} characters becomes {i:ea46}, if the total level of the cards in your level zone is 3 or higher, this card gets +1500 power until end of turn.",
   "box": "ability",
   "card": "MK/S11-057"
  },
  {
   "id": "a:1022",
   "jp": "{i:ea40} [手札のクライマックスを1枚控え室に置く] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の《探偵》のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea40} [Put a climax from your hand into the waiting room] When this card is placed on the stage from your hand, you may pay the cost. If you do, choose 1 <<Detective>> character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "MK/S11-059"
  },
  {
   "id": "a:1023",
   "jp": "{i:ea41} 他のあなたの《警察》のキャラすべてに、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} All your other <<Police>> characters get +1000 power.",
   "box": "ability",
   "card": "MK/S11-061"
  },
  {
   "id": "a:1024",
   "jp": "{i:ea40} [①] このカードがアタックした時、 クライマックス置場に「サイコキネシス」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室のキャラを1枚選び、手札に戻し、あなたの《探偵》のキャラすべてに、そのターン中、パワーを＋2000。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card attacks, if \"Psychokinesis\" is in the climax area, you may pay the cost. If you do, choose 1 character in your waiting room, return it to your hand, and all your <<Detective>> characters get +2000 power until end of turn.",
   "box": "ability",
   "card": "MK/S11-T07"
  },
  {
   "id": "a:1025",
   "jp": "{i:ea41} 他のあなたの《警察》のキャラが2枚以上なら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If you have 2 or more other <<Police>> characters, this card gets +1000 power.",
   "box": "ability",
   "card": "MK/S11-063"
  },
  {
   "id": "a:1028",
   "jp": "あなたは自分の{i:ea45}しているカード名に「シャロ」を含むキャラを1枚選び{i:ea46}する。そうしたら、あなたは相手の控え室のカードを1枚選び、思い出にし、このカードを思い出にする。",
-  "en": "",
+  "en": "Choose 1 of your {i:ea45} characters with \"Sharo\" in the card name, and {i:ea46} it. If you do, choose 1 card in your opponent's waiting room, put it into their memory, and put this card into your memory.",
   "box": "ability",
   "card": "MK/S11-070"
  },
  {
   "id": "a:1029",
   "jp": "あなたは自分のキャラを1枚選び、そのターン中、パワーを＋3000。",
-  "en": "",
+  "en": "Choose 1 of your characters, and that character gets +3000 power until end of turn.",
   "box": "ability",
   "card": "MK/S11-071"
  },
  {
   "id": "a:1030",
   "jp": "あなたは自分のキャラを1枚選び、そのターン中、次の能力を与える。『{i:ea40} このカードが{i:ea47}した時、このカードとバトル中のキャラのレベルがこのカードのレベル以下なら、あなたはそのキャラを{i:ea47}してよい。』",
-  "en": "",
+  "en": "Choose 1 of your characters, and that character gets the following ability until end of turn. \"{i:ea40} When this card becomes {i:ea47}, if the level of this card's battle opponent is equal to or lower than this card's level, you may {i:ea47} that character.\"",
   "box": "ability",
   "card": "MK/S11-071"
  },
  {
   "id": "a:1031",
   "jp": "あなたは自分の{i:ea45}しているキャラを2枚選び{i:ea46}する。2枚{i:ea46}したなら、あなたは自分の控え室の《探偵》のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "Choose 2 of your {i:ea45} characters, and {i:ea46} them. If you {i:ea46} 2 characters, choose 1 <<Detective>> character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "MK/S11-072"
  },
  {
   "id": "a:1032",
   "jp": "{i:ea40} このカードが{i:ea47}した時、 このカードとバトル中のキャラのレベルがこのカードのレベル以下なら、 あなたはそのキャラを{i:ea47}してよい。",
-  "en": "",
+  "en": "{i:ea40} When this card becomes {i:ea47}, if the level of this card's battle opponent is equal to or lower than this card's level, you may {i:ea47} that character.",
   "box": "ability"
  },
  {
   "id": "a:1033",
   "jp": "{i:ea41} 相手のターン中、 他のあなたのキャラすべてに、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} During your opponent's turn, all your other characters get +1000 power.",
   "box": "ability",
   "card": "MK/S11-077"
  },
  {
   "id": "a:1034",
   "jp": "{i:ea40} チェンジ [① このカードを控え室に置く] あなたのドローフェイズの始めに、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「頼れるお姉さん コーデリア」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [(1) Put this card into the waiting room] At the beginning of your draw phase, you may pay the cost. If you do, choose 1 \"Cordelia, Reliable Big Sister\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "MK/S11-077"
  },
  {
   "id": "a:1035",
   "jp": "{i:ea41} 他のあなたの《探偵》のキャラすべてに、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} All your other <<Detective>> characters get +500 power.",
   "box": "ability",
   "card": "MK/S11-079"
  },
  {
   "id": "a:1036",
   "jp": "{i:ea40} [①] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分のレベル置場のカードと控え室のカードを1枚ずつ選び、入れ替える。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card is placed on the stage from your hand, you may pay the cost. If you do, choose 1 card in your level zone and 1 card in your waiting room, and swap them.",
   "box": "ability",
   "card": "MK/S11-079"
  },
  {
   "id": "a:1037",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 そのターン中、このカードのパワーを＋Ｘ。Ｘはあなたの《探偵》のキャラの枚数×500に等しい。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, this card gets +X power until end of turn. X is equal to the number of your <<Detective>> characters x500.",
   "box": "ability",
   "card": "MK/S11-080"
  },
  {
   "id": "a:1038",
   "jp": "{i:ea40} [①] このカードがアタックした時、 クライマックス置場に「アイモ」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を見てレベル1以上の、《音楽》か《バジュラ》のキャラを1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card attacks, if \"Aimo\" is in the climax area, you may pay the cost. If you do, search your deck for up to 1 level 1 or higher <<Music>> or <<Vajra>> character, show it to your opponent, put it into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "MF/S13-044"
  },
  {
   "id": "a:1039",
   "jp": "{i:ea40} [①] このカードがアタックした時、 クライマックス置場に「オベリスク」があるなら、あなたはコストを払ってよい。 そうしたら、あなたのキャラすべてに、そのターン中、パワーを＋1000し、ソウルを＋1。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card attacks, if \"Obelisk\" is in the climax area, you may pay the cost. If you do, all your characters get +1000 power and +1 soul until end of turn.",
   "box": "ability",
   "card": "MF/S13-011"
  },
  {
   "id": "a:1040",
   "jp": "{i:ea41} 他のあなたの《音楽》のキャラが3枚以上なら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If you have 3 or more other <<Music>> characters, this card gets +1000 power.",
   "box": "ability",
   "card": "MF/S13-104"
  },
  {
   "id": "a:1041",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 他のあなたの、《音楽》か《パイロット》のキャラが3枚以上なら、 そのターン中、このカードのソウルを＋1。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, if you have 3 or more other <<Music>> or <<Pilot>> characters, this card gets +1 soul until end of turn.",
   "box": "ability",
   "card": "MF/S13-102"
  },
  {
   "id": "a:1042",
   "jp": "{i:ea41} 応援 このカードの前のあなたの《音楽》のキャラすべてに、レベルを＋1し、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} Assist: All your <<Music>> characters in front of this card get +1 level and +500 power.",
   "box": "ability",
   "card": "MF/S13-101"
  },
  {
   "id": "a:1043",
   "jp": "あなたは相手のキャラを1枚選び、そのターン中、パワーを－2000。",
-  "en": "",
+  "en": "Choose 1 of your opponent's characters, and that character gets -2000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-046"
  },
  {
   "id": "a:1044",
   "jp": "{i:ea41} あなたの手札が4枚以下なら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If there are 4 or fewer cards in your hand, this card gets +1000 power.",
   "box": "ability",
   "card": "MF/S13-041"
  },
  {
   "id": "a:1045",
   "jp": "{i:ea40} このカードが手札からクライマックス置場に置かれた時、 あなたは1枚引き、自分のキャラすべてに、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed from your hand to the climax area, draw 1 card, and all your characters get +1000 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-025"
  },
  {
   "id": "a:1046",
   "jp": "{i:ea40} あなたのキャラがダイレクトアタックした時、 あなたは自分のキャラを1枚選び、そのターン中、パワーを＋500。",
-  "en": "",
+  "en": "{i:ea40} When your character direct attacks, choose 1 of your characters, and that character gets +500 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-013"
  },
  {
   "id": "a:1047",
   "jp": "{i:ea40} チェンジ [① このカードを控え室に置く] あなたのアンコールステップの始めに、 このカードが{i:ea46}しているなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「“歌は祈命”シェリル」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [(1) Put this card into the waiting room] At the beginning of your encore step, if this card is {i:ea46}, you may pay the cost. If you do, choose 1 \"\"Song Is a Living Prayer\" Sheryl\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "MF/S13-002"
  },
  {
   "id": "a:1048",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「ユニバーサル・バニー」があるなら、 あなたは相手の前列のコスト1以下のキャラを1枚選び、手札に戻してよい。",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Universal Bunny\" is in the climax area, you may choose 1 of your opponent's cost 1 or lower characters in the center stage, and return it to their hand.",
   "box": "ability",
   "card": "MF/S13-001"
  },
  {
   "id": "a:1049",
   "jp": "{i:ea41} 経験 あなたのレベル置場のカードのレベルの合計が3以上なら、 このカードのソウルを＋1。",
-  "en": "",
+  "en": "{i:ea41} Experience: If the total level of the cards in your level zone is 3 or higher, this card gets +1 soul.",
   "box": "ability",
   "card": "MF/S13-002"
  },
  {
   "id": "a:1050",
   "jp": "{i:ea40} アンコール [③] （このカードが舞台から控え室に置かれた時、 あなたはコストを払ってよい。 そうしたら、このカードがいた枠に{i:ea46}して置く）",
-  "en": "",
+  "en": "{i:ea40} Encore [(3)] (When this card is put into the waiting room from the stage, you may pay the cost. If you do, put it {i:ea46} in the slot this card was in)",
   "box": "ability"
  },
  {
   "id": "a:1053",
   "jp": "{i:ea41} このカードの下にマーカーがあるなら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If there is a marker under this card, this card gets +1000 power.",
   "box": "ability",
   "card": "N1/WE06-28"
  },
  {
   "id": "a:1054",
   "jp": "{i:ea40} このカードが控え室から舞台に置かれた時、 あなたは自分の山札の上から1枚を、このカードの下にマーカーとして置く。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from the waiting room, put the top card of your deck under this card as a marker.",
   "box": "ability",
   "card": "N1/WE06-28"
  },
  {
   "id": "a:1055",
   "jp": "{i:ea40} [②] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の《魔法》のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card is placed on the stage from your hand, you may pay the cost. If you do, choose 1 <<Magic>> character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "NA/W12-108"
  },
  {
   "id": "a:1056",
   "jp": "{i:ea42} [① このカードを{i:ea46}する] あなたは自分のキャラを1枚選び、そのターン中、ソウルを＋1。",
-  "en": "",
+  "en": "{i:ea42} [(1) {i:ea46} this card] Choose 1 of your characters, and that character gets +1 soul until end of turn.",
   "box": "ability",
   "card": "NA/W12-109"
  },
  {
   "id": "a:1057",
   "jp": "{i:ea41} このカードの正面のキャラが特徴を持たないなら、 このカードは次の能力を得る。『{i:ea41} このカードはフロントアタックできない。』（サイドアタックはできる）",
-  "en": "",
+  "en": "{i:ea41} If the character facing this card has no traits, this card gets the following ability. \"{i:ea41} This card cannot front attack.\" (It can side attack)",
   "box": "ability",
   "card": "SY/W08-104"
  },
  {
   "id": "a:1058",
   "jp": "{i:ea40} このカードがフロントアタックされた時、 このカードの正面のキャラが特徴を持たないなら、 あなたはこのカードを手札に戻してよい。",
-  "en": "",
+  "en": "{i:ea40} When this card is front attacked, if the character facing this card has no traits, you may return this card to your hand.",
   "box": "ability",
   "card": "SY/W08-104"
  },
  {
   "id": "a:1059",
   "jp": "{i:ea41} このカードはフロントアタックできない。（サイドアタックはできる）",
-  "en": "",
+  "en": "{i:ea41} This card cannot front attack. (It can side attack)",
   "box": "ability"
  },
  {
   "id": "a:1060",
   "jp": "{i:ea42} [② あなたの《カエル》のキャラを2枚{i:ea46}する] あなたは相手の前列のレベル1以下のキャラを1枚選び、控え室に置く。",
-  "en": "",
+  "en": "{i:ea42} [(2) {i:ea46} 2 of your <<Frog>> characters] Choose 1 of your opponent's level 1 or lower characters in the center stage, and put it into their waiting room.",
   "box": "ability",
   "card": "RG/W10-106"
  },
  {
   "id": "a:1061",
   "jp": "{i:ea40} 他のあなたのバトル中の《音楽》のキャラが{i:ea47}した時、 あなたは自分のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When another of your <<Music>> characters in battle becomes {i:ea47}, choose 1 of your characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "IM/S14-107"
  },
  {
   "id": "a:1062",
   "jp": "{i:ea41} 他のあなたのカード名に「当麻」を含むキャラがいるなら、 このカードのパワーを＋1500。",
-  "en": "",
+  "en": "{i:ea41} If you have another character with \"Toma\" in the card name, this card gets +1500 power.",
   "box": "ability",
   "card": "ID/W10-108"
  },
  {
   "id": "a:1063",
   "jp": "{i:ea42} [あなたの《死》のキャラを1枚{i:ea46}する] そのターン中、このカードのパワーを＋1500。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} 1 of your <<Death>> characters] This card gets +1500 power until end of turn.",
   "box": "ability",
   "card": "AB/W11-106"
  },
  {
   "id": "a:1064",
   "jp": "{i:ea42} [あなたのキャラを2枚{i:ea46}する] あなたは自分のキャラを1枚選び、そのターン中、レベルを＋1。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} 2 of your characters] Choose 1 of your characters, and that character gets +1 level until end of turn.",
   "box": "ability",
   "card": "AB/W11-115"
  },
  {
   "id": "a:1065",
   "jp": "{i:ea40} [②] このカードが舞台から控え室に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を見てカード名に「セイバー」を含むキャラを1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card is put into the waiting room from the stage, you may pay the cost. If you do, search your deck for up to 1 character with \"Saber\" in the card name, show it to your opponent, put it into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "FS/S03-107"
  },
  {
   "id": "a:1066",
   "jp": "{i:ea40} あなたがレベルアップした時、 あなたのキャラすべてに、そのターン中、レベルを＋1。",
-  "en": "",
+  "en": "{i:ea40} When you level up, all your characters get +1 level until end of turn.",
   "box": "ability",
   "card": "FH/SE03-046"
  },
  {
   "id": "a:1067",
   "jp": "{i:ea40} [②] あなたがレベルアップした時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の《メイド》のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When you level up, you may pay the cost. If you do, choose 1 <<Maid>> character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "FH/SE03-047"
  },
  {
   "id": "a:1068",
   "jp": "{i:ea42} [② このカードを{i:ea46}する] あなたは自分の控え室の《音楽》のキャラを1枚選び、手札に戻す。",
-  "en": "",
+  "en": "{i:ea42} [(2) {i:ea46} this card] Choose 1 <<Music>> character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "IM/S14-108"
  },
  {
   "id": "a:1069",
   "jp": "{i:ea41} 他の《音楽》のあなたのキャラが2枚以上いるなら、 このカードのパワーを＋1000。",
-  "en": "",
+  "en": "{i:ea41} If you have 2 or more other <<Music>> characters, this card gets +1000 power.",
   "box": "ability",
   "card": "IM/S07-105"
  },
  {
   "id": "a:1070",
   "jp": "{i:ea41} 他のあなたの{i:ea46}しているキャラ1枚につき、このカードのパワーを＋500。",
-  "en": "",
+  "en": "{i:ea41} For each of your other {i:ea46} characters, this card gets +500 power.",
   "box": "ability",
   "card": "MK/S11-112"
  },
  {
   "id": "a:1071",
   "jp": "{i:ea42} [このカードを{i:ea46}する] あなたは自分のキャラを1枚選び、そのターン中、《元気》を与える。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} this card] Choose 1 of your characters, and that character gets <<Energetic>> until end of turn.",
   "box": "ability",
   "card": "SI/WPR-002"
  },
  {
   "id": "a:1072",
   "jp": "{i:ea42} [あなたのキャラを2枚{i:ea46}する] そのターン中、このカードのパワーを＋2000。",
-  "en": "",
+  "en": "{i:ea42} [{i:ea46} 2 of your characters] This card gets +2000 power until end of turn.",
   "box": "ability",
   "card": "IM/S14-106"
  },
  {
   "id": "a:1073",
   "jp": "{i:ea42} [① 他のあなたの《王族》のキャラを1枚{i:ea46}する] あなたは自分の《王族》のキャラを1枚選び、そのターン中、ソウルを＋1。",
-  "en": "",
+  "en": "{i:ea42} [(1) {i:ea46} 1 of your other <<Royalty>> characters] Choose 1 of your <<Royalty>> characters, and that character gets +1 soul until end of turn.",
   "box": "ability",
   "card": "BN/WSP-003"
  },
  {
   "id": "a:1074",
   "jp": "{i:ea41} 他のあなたの《譜術》のキャラすべてに、『{i:ea40} アンコール ［手札のキャラを1枚控え室に置く］』を与える。",
-  "en": "",
+  "en": "{i:ea41} All your other <<Fonic Artes>> characters get \"{i:ea40} Encore [Put a character from your hand into the waiting room]\".",
   "box": "ability",
   "card": "BN/WSP-004"
  },
  {
   "id": "a:1075",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「テイルズ オブ ジ アビス」があるなら、 そのターン中、このカードのパワーを＋3000し、相手は『{i:ea40} アンコール』を使えない。（ルールによる『{i:ea40} アンコール ［③］』も使えない）",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Tales of the Abyss\" is in the climax area, this card gets +3000 power until end of turn, and your opponent cannot use \"{i:ea40} Encore\" until end of turn. (\"{i:ea40} Encore [(3)]\" from the rules cannot be used either)",
   "box": "ability",
   "card": "BN/WSP-006"
  },
  {
   "id": "a:1076",
   "jp": "{i:ea40} [②] このカードがアタックした時、 クライマックス置場に「六神将」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは相手のレベル2以下のキャラを１枚選び、ストック置場に置く。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card attacks, if \"The Six God-Generals\" is in the climax area, you may pay the cost. If you do, choose 1 of your opponent's level 2 or lower characters, and put it into their stock.",
   "box": "ability",
   "card": "BN/WSP-007"
  },
  {
   "id": "a:1077",
   "jp": "{i:ea40} あなたのクライマックス置場に「テイルズ オブ ジ アビス」が置かれた時、 前列にこのカードがいるなら、 あなたは相手の控え室のカードを2枚まで選び、山札に戻す。その後、その山札をシャッフルし、そのターン中、このカードのパワーを＋3000。",
-  "en": "",
+  "en": "{i:ea40} When \"Tales of the Abyss\" is placed in your climax area, if this card is in the center stage, choose up to 2 cards in your opponent's waiting room, and return them to their deck. Then, shuffle that deck, and this card gets +3000 power until end of turn.",
   "box": "ability",
   "card": "BN/WSP-008"
  },
  {
   "id": "a:1078",
   "jp": "{i:ea43} あなたは自分の《譜術》のキャラを1枚選び、そのターン中、パワーを＋2500し、ソウルを＋1。",
-  "en": "",
+  "en": "{i:ea43} Choose 1 of your <<Fonic Artes>> characters, and that character gets +2500 power and +1 soul until end of turn.",
   "box": "ability",
   "card": "BN/WSP-009"
  },
  {
   "id": "a:1079",
   "jp": "あなたは自分の山札を見て《フォミクリー》のキャラを1枚まで選んで相手に見せ、手札に加える。その山札をシャッフルする。",
-  "en": "",
+  "en": "Search your deck for up to 1 <<Fomicry>> character, show it to your opponent, put it into your hand, and shuffle your deck.",
   "box": "ability",
   "card": "BN/WSP-010"
  },
  {
   "id": "a:1080",
   "jp": "{i:ea40} このカードが手札からクライマックス置場に置かれた時、 あなたのキャラすべてに、ソウルをランダムに＋1～＋3。",
-  "en": "",
+  "en": "{i:ea40} When this card is placed from your hand to the climax area, all your characters get +1 to +3 soul at random.",
   "box": "ability",
   "card": "BN/WSP-011"
  },
  {
   "id": "a:1081",
   "jp": "{i:ea40} 絆／「雨宮 リンドウ」 [あなたの山札の上から1枚をクロック置場に置く] （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「雨宮 リンドウ」を1枚選び、手札に戻す）",
-  "en": "",
+  "en": "{i:ea40} Bond/\"Lindow Amamiya\" [Put the top card of your deck into your clock] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Lindow Amamiya\" in your waiting room, and return it to your hand)",
   "box": "ability",
   "card": "BN/WSP-017"
  },
  {
   "id": "a:1082",
   "jp": "{i:ea40} あなたがこのカードの『助太刀』を使った時、 あなたは自分の《神機》のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When you use this card's \"Backup\", choose 1 of your <<God Arc>> characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "BN/WSP-018"
  },
  {
   "id": "a:1083",
   "jp": "{i:ea40} [②] あなたのクライマックス置場に「ゴッドイーター」が置かれた時、 あなたはコストを払ってよい。 そうしたら、そのターン中、このカードは次の能力を得る。『{i:ea41} このカードがアタックする時、あなたはかわりに相手の後列のキャラを1枚選び、このカードはそのキャラを防御キャラとしてフロントアタックしてよい。』",
-  "en": "",
+  "en": "{i:ea40} [(2)] When \"God Eater\" is placed in your climax area, you may pay the cost. If you do, this card gets the following ability until end of turn. \"{i:ea41} When this card attacks, you may instead choose 1 of your opponent's characters in the back stage, and this card front attacks with that character as the defending character.\"",
   "box": "ability",
   "card": "BN/WSP-019"
  },
  {
   "id": "a:1084",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 他のあなたの《神機》のキャラが2枚以上なら、 あなたは自分の山札の上から1枚を、ストック置場に置いてよい",
-  "en": "",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, if you have 2 or more other <<God Arc>> characters, you may put the top card of your deck into your stock.",
   "box": "ability",
   "card": "BN/WSP-021"
  },
  {
   "id": "a:1085",
   "jp": "{i:ea42} [手札をランダムに1枚控え室に置く] あなたは相手のキャラをランダムに1枚選び、そのターン中、パワーを－2000。",
-  "en": "",
+  "en": "{i:ea42} [Discard a card from your hand at random to the waiting room] Choose 1 of your opponent's characters at random, and that character gets -2000 power until end of turn.",
   "box": "ability",
   "card": "BN/WSP-022"
  },
  {
   "id": "a:1086",
   "jp": "{i:ea43} このカードは、あなたの《神機》のキャラがいないなら、 手札からプレイできない。",
-  "en": "",
+  "en": "{i:ea43} If you have no <<God Arc>> characters, this card cannot be played from hand.",
   "box": "ability",
   "card": "BN/WSP-024"
  },
  {
   "id": "a:1087",
   "jp": "{i:ea40} チェンジ [③ 手札を1枚控え室に置き、このカードを控え室に置く] あなたのクライマックスフェイズの始めに、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「ワンダーモモ」を1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [(3) Discard a card from your hand to the waiting room, and put this card into the waiting room] At the beginning of your climax phase, you may pay the cost. If you do, choose 1 \"Wonder Momo\" in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "BN/WSP-031"
  },
  {
   "id": "a:1088",
   "jp": "{i:ea40} バトル中のこのカードが{i:ea47}した時、 あなたは自分の《宇宙人》のキャラを1枚選び、そのターン中、パワーを＋1000。",
-  "en": "",
+  "en": "{i:ea40} When this card becomes {i:ea47} in battle, choose 1 of your <<Alien>> characters, and that character gets +1000 power until end of turn.",
   "box": "ability",
   "card": "BN/WSP-035"
  },
  {
   "id": "a:1089",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「ミスタードリラー」があるなら、 あなたは相手に1ダメージを与えてよい。（ダメージキャンセルは発生する）",
-  "en": "",
+  "en": "{i:ea40} When this card attacks, if \"Mr. Driller\" is in the climax area, you may deal 1 damage to your opponent. (Damage cancel can occur)",
   "box": "ability",
   "card": "BN/WSP-036"
  },
  {
   "id": "a:1090",
   "jp": "相手に1ダメージを与える。あなたは自分のキャラをランダムに1枚選び、そのターン中、パワーを＋4000。（ダメージキャンセルは発生する）",
-  "en": "",
+  "en": "Deal 1 damage to your opponent. Choose 1 of your characters at random, and that character gets +4000 power until end of turn. (Damage cancel can occur)",
   "box": "ability",
   "card": "BN/WSP-038"
  },
  {
   "id": "a:1091",
   "jp": "{i:ea40} チェンジ [② 手札を1枚控え室に置き、このカードを思い出にする] あなたのクライマックスフェイズの始めに、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室のカード名に「ギル」を含むキャラを1枚選び、このカードがいた枠に置く。",
-  "en": "",
+  "en": "{i:ea40} Change [(2) Discard a card from your hand to the waiting room, and put this card into your memory] At the beginning of your climax phase, you may pay the cost. If you do, choose 1 character with \"Gil\" in the card name in your waiting room, and put it in the slot this card was in.",
   "box": "ability",
   "card": "BN/WSP-046"
  },
  {
   "id": "a:1092",
   "jp": "{i:ea40} [①] このカードがアタックした時、 クライマックス置場に「エクスカリバー」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは1枚引き、そのターン中、このカードのパワーを＋3000。",
-  "en": "",
+  "en": "{i:ea40} [(1)] When this card attacks, if \"Excalibur\" is in the climax area, you may pay the cost. If you do, draw 1 card, and this card gets +3000 power until end of turn.",
   "box": "ability",
   "card": "BN/WSP-049"
  },
  {
   "id": "a:1094",
   "jp": "{i:ea40} 相手のアタックフェイズの始めに、 そのターン中、このカードのパワーをランダムに＋500～＋3000。",
-  "en": "",
+  "en": "{i:ea40} At the beginning of your opponent's attack phase, this card gets +500 to +3000 power at random until end of turn.",
   "box": "ability",
   "card": "BN/WSP-050"
  },
  {
   "id": "a:1095",
   "jp": "{i:ea40} [②] このカードとバトル中のキャラが{i:ea47}した時、 あなたはコストを払ってよい。 そうしたら、あなたは1枚引く。",
-  "en": "",
+  "en": "{i:ea40} [(2)] When this card's battle opponent becomes {i:ea47}, you may pay the cost. If you do, draw 1 card.",
   "box": "ability",
   "card": "BN/WSP-050"
  },
  {
   "id": "a:1096",
   "jp": "あなたは自分の{i:ea45}している《魔法》のキャラを1枚選び{i:ea46}する。そうしたら、あなたは相手の前列のレベル3以下のキャラを1枚選び、山札の下に置く。",
-  "en": "",
+  "en": "Choose 1 of your {i:ea45} <<Magic>> characters, and {i:ea46} it. If you do, choose 1 of your opponent's level 3 or lower characters in the center stage, and put it on the bottom of the deck.",
   "box": "ability",
   "card": "BN/WSP-052"
  }

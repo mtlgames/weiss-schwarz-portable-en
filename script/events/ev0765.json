@@ -2,363 +2,363 @@
  {
   "id": "ev0765-20",
   "jp": "（さてと‥‥やっと授業が終わった。\\n　ん～、ようやく訪れた解放感！）",
-  "en": "",
+  "en": "(Now then... Classes are finally over. Mmm, freedom at last!)",
   "box": "message"
  },
  {
   "id": "ev0765-24",
   "jp": "あ、{given}さん。奇遇っすね。",
-  "en": "",
+  "en": "Oh, {given}-san. Fancy meetin' you here.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-26",
   "jp": "{eg}こそ。",
-  "en": "",
+  "en": "You too, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0765-27",
   "jp": "そうだ！　今から大丈夫っすか？",
-  "en": "",
+  "en": "Oh, I know! Are ya free right now?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-28",
   "jp": "え？　まあ、特に用事はないけど。",
-  "en": "",
+  "en": "Huh? Well, I don't have anything in particular to do.",
   "box": "message"
  },
  {
   "id": "ev0765-29",
   "jp": "なら、私たちの買い物に付き合ってほしいんだ。\\nこれからクラスの友達と一緒に買い物なんで。",
-  "en": "",
+  "en": "Then I'd like ya to come shoppin' with us. I'm goin' shoppin' with a friend from class now.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-30",
   "jp": "いいよ、どうせヒマだし。荷物ぐらい持つって。",
-  "en": "",
+  "en": "Sure, I've got nothing else to do. I can carry your bags, at least.",
   "box": "message"
  },
  {
   "id": "ev0765-31",
   "jp": "ありがとうっす！",
-  "en": "",
+  "en": "Thank ya kindly!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-33",
   "jp": "（‥‥というわけで、やってきた購買部。）",
-  "en": "",
+  "en": "(...And that's how we came to be at the School Store.)",
   "box": "message"
  },
  {
   "id": "ev0765-34",
   "jp": "（今日は割引デーらしく、\\n　いつもよりも混んでいるみたいだ。）",
-  "en": "",
+  "en": "(Apparently it's a discount day, so it looks more crowded than usual.)",
   "box": "message"
  },
  {
   "id": "ev0765-35",
   "jp": "（そして現地で合流したのは、{eg}の\\n　クラスメート、宇治家佐都美さんだ。）",
-  "en": "",
+  "en": "(The person who joined us there is Satomi Ujiie-san, {eg}'s classmate.)",
   "box": "message"
  },
  {
   "id": "ev0765-36",
   "jp": "（ふたりは仲良く買い物を楽しんでいる。\\n　人をさりげなくかき分けながら‥‥。）",
-  "en": "",
+  "en": "(The two of them are having a great time shopping together, all while casually weaving through the crowd...)",
   "box": "message"
  },
  {
   "id": "ev0765-37",
   "jp": "さとっち、この紙が今日は安いみたいっす！",
-  "en": "",
+  "en": "Satocchi, looks like this paper's cheap today!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-40",
   "jp": "ああ、それはこないだ買ったばかりなんだよお。\\nああ、今日買えば半額だったのに‥‥。",
-  "en": "",
+  "en": "Oh, but I just bought some the other day. Oh, if I'd bought it today, it would've been half price...",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0765-41",
   "jp": "では、こっちのインクはどうっすか。\\nまとめ買いすればお買い得かと！",
-  "en": "",
+  "en": "Then how 'bout this ink? I do believe it's a bargain if we buy in bulk!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-42",
   "jp": "あ、それはいいね！\\nそれはキープだね、セリなん！",
-  "en": "",
+  "en": "Oh, that's a good one! That's a keeper, Serinan!",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0765-43",
   "jp": "じゃあ、今度はこっちの‥‥。",
-  "en": "",
+  "en": "Okay, then next is this...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-44",
   "jp": "（あの人ごみの中、よく買い物ができるな。\\n　僕ならこの光景だけで諦めてるよ‥‥。）",
-  "en": "",
+  "en": "(I'm amazed they can shop in that crowd. One look at that and I would've given up...)",
   "box": "message"
  },
  {
   "id": "ev0765-45",
   "jp": "いやー、{given}さんのおかげで\\n予定よりもいっぱい買うことができたっす。",
-  "en": "",
+  "en": "Whew, thanks to you, {given}-san, we got to buy even more than we planned.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-46",
   "jp": "はい！　本当に{family}先輩には感謝します。\\n本当に感謝です。",
-  "en": "",
+  "en": "Yes! I'm really grateful to you, {family}-senpai. Really, really grateful.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0765-47",
   "jp": "いやいや、ただ買った物の番をしてただけだって。\\nなにもしてないのも同然だったよ。",
-  "en": "",
+  "en": "No, no, I was just watching over the stuff you bought. I might as well have done nothing at all.",
   "box": "message"
  },
  {
   "id": "ev0765-48",
   "jp": "それが重要なんすよ。補給基地を叩かれたら\\n前線は崩壊するんすから！",
-  "en": "",
+  "en": "That's what's important. If the supply base gets hit, the front line collapses!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-49",
   "jp": "でも、それでケーキと紅茶までごちそうになって、\\nなんだか逆に悪いよ。",
-  "en": "",
+  "en": "But then you even treated me to cake and tea. Now I kind of feel bad about it.",
   "box": "message"
  },
  {
   "id": "ev0765-50",
   "jp": "これは心ばかりのお礼っすから♪\\n人からのお礼は素直に受けるもんすよ。",
-  "en": "",
+  "en": "It's just a li'l token of our thanks♪ When people thank ya, ya gotta take it graciously.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-51",
   "jp": "まあ、そういうことなら、ありがたくいただくよ。",
-  "en": "",
+  "en": "Well, if you put it that way, I'll gratefully accept.",
   "box": "message"
  },
  {
   "id": "ev0765-52",
   "jp": "そうです、情けは人のためならず、ですから。",
-  "en": "",
+  "en": "That's right. After all, \"kindness is not for the other person's sake.\"",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0765-53",
   "jp": "え？　それって情けはかけちゃいけない、\\nって意味じゃないんすか、さとっち？",
-  "en": "",
+  "en": "Huh? Doesn't that mean ya shouldn't go around doin' people kindnesses, Satocchi?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-54",
   "jp": "ああ、それは誤った解釈のほうだよ。\\n本当は情けは巡り巡って自分に帰ってくるから‥‥",
-  "en": "",
+  "en": "Oh, that's the wrong way to read it. What it really means is that kindness goes around and comes back to you...",
   "box": "message"
  },
  {
   "id": "ev0765-55",
   "jp": "情けをかけるのは、実は自分のためでもある、\\nってことで、情けを勧める言葉なんだよ。",
-  "en": "",
+  "en": "So being kind is actually for your own sake, too. It's a saying that encourages kindness.",
   "box": "message"
  },
  {
   "id": "ev0765-56",
   "jp": "おお！　それは初耳なんだぜ！\\nまたひとつ勉強になったでゴワス。",
-  "en": "",
+  "en": "Ooh! That's news to me, dude! I done learned one more thing today, I tell ya what.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-57",
   "jp": "うふふ、ふふふふ。",
-  "en": "",
+  "en": "Ufufu, fufufufu.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0765-58",
   "jp": "さとっち？　急に笑いだしてどうしたんすか？",
-  "en": "",
+  "en": "Satocchi? What's gotten into ya, laughin' all of a sudden?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-59",
   "jp": "あ、いえ、つい、ごめんなさい。\\nなんだか、とっても嬉しくって、つい。",
-  "en": "",
+  "en": "Oh, no, I couldn't help it. I'm sorry. It's just that I'm so happy, I couldn't help it.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0765-60",
   "jp": "嬉しい？　なにが？",
-  "en": "",
+  "en": "Happy? 'Bout what?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-61",
   "jp": "だって、セリなんってば、とっても\\n楽しそうなんだもん。すごく、とっても。",
-  "en": "",
+  "en": "I mean, you look like you're having such a good time, Serinan. A really, really good time.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0765-62",
   "jp": "クラスにいる時よりも、ずっと。\\nテンションも高いし、ずっと。",
-  "en": "",
+  "en": "Much more than when you're in class, much more. You're so much livelier, too.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0765-63",
   "jp": "そ、それはっすねえ‥‥。",
-  "en": "",
+  "en": "W-Well, see, that's...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-64",
   "jp": "あ、あの‥‥宇治家さん‥‥？",
-  "en": "",
+  "en": "U-Um... Ujiie-san...?",
   "box": "message"
  },
  {
   "id": "ev0765-65",
   "jp": "あ、私は買ってきたものを整理しなくちゃなんで\\n一足先に寮に帰ってるね、セリなん♪",
-  "en": "",
+  "en": "Oh, I've got to sort out everything we bought, so I'll head back to the dorm ahead of you, Serinan♪",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0765-66",
   "jp": "さ、さとっち！？　ま、待つっす！\\n敵前逃亡‥‥軍法会議モノっすよ！",
-  "en": "",
+  "en": "S-Satocchi!? W-Wait! Desertin' in the face of the enemy... They'll court-martial ya for that!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-68",
   "jp": "ううん、むしろ援護射撃だと思うな。\\nうんうん。そう思ってるよね、本当は？",
-  "en": "",
+  "en": "No, if anything, I think of it as covering fire. Yep, yep. And that's what you really think too, isn't it?",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0765-69",
   "jp": "うぐ‥‥‥‥。",
-  "en": "",
+  "en": "Urk......",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-70",
   "jp": "じゃあ、{family}先輩、私はこれで。\\nセリなんと仲良くしてください♪　じゃあ、これで。",
-  "en": "",
+  "en": "Well then, {family}-senpai, I'll be off. Please be good to Serinan♪ Well then, I'll be off.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0765-71",
   "jp": "あ、えっと‥‥。",
-  "en": "",
+  "en": "Oh, um...",
   "box": "message"
  },
  {
   "id": "ev0765-72",
   "jp": "よいしょっと。\\nさすがに重いなあ‥‥よいしょっと。",
-  "en": "",
+  "en": "Heave-ho. This really is heavy... Heave-ho.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0765-74",
   "jp": "あ、あの‥‥すいませんっす。\\nさとっちが、あのような手段に及ぶとは‥‥。",
-  "en": "",
+  "en": "U-Um... Sorry 'bout this. I never thought Satocchi would resort to such measures...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-75",
   "jp": "‥‥‥‥いいって。\\n僕も、正直、嬉しいし。",
-  "en": "",
+  "en": "......It's okay. Honestly, I'm kind of happy, too.",
   "box": "message"
  },
  {
   "id": "ev0765-77",
   "jp": "‥‥{eg}とふたりきりでお茶ってのも、ね。\\n（言ってるこっちが恥ずかしくなるな‥‥。）",
-  "en": "",
+  "en": "...I mean, having tea with just you, {eg}. (I'm embarrassing myself just by saying it...)",
   "box": "message"
  },
  {
   "id": "ev0765-78",
   "jp": "そりゃ‥‥私だって同意見っすけど‥‥\\nあまりに突然の不意打ちなもんで‥‥",
-  "en": "",
+  "en": "Well... I'm of the same opinion, but... It was such a sudden sneak attack, so...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-79",
   "jp": "心の準備ってヤツが‥‥\\n間にあってないっすよ‥‥。",
-  "en": "",
+  "en": "My heart... just isn't ready... for this yet...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0765-81",
   "jp": "それは、僕もだけど‥‥ね。",
-  "en": "",
+  "en": "Well... Neither is mine...",
   "box": "message"
  },
  {
   "id": "ev0765-82",
   "jp": "（そんなこんなで、{eg}と\\n　ふたりでお茶をすることになった‥‥。）",
-  "en": "",
+  "en": "(And so, one way or another, {eg} and I ended up having tea, just the two of us...)",
   "box": "message"
  },
  {
   "id": "ev0765-83",
   "jp": "（３人で気軽にお茶だと思ってたから\\n　いきなりで緊張しちゃったよ、ほんと。）",
-  "en": "",
+  "en": "(I thought it was going to be a casual tea for three, so this came out of nowhere. It really made me nervous.)",
   "box": "message"
  },
  {
   "id": "ev0765-84",
   "jp": "（宇治家さん‥‥ああ見えて\\n　なかなかの策士なのかもしれない‥‥。）",
-  "en": "",
+  "en": "(Ujiie-san... She may not look it, but she might be quite the schemer...)",
   "box": "message"
  },
  {
   "id": "ev0765-85",
   "jp": "（でも、そのおかげで‥‥{eg}と\\n　貴重な時間を過ごせたし、感謝‥‥かな。）",
-  "en": "",
+  "en": "(But thanks to her... I got to spend some precious time with {eg}, so I guess I'm... grateful.)",
   "box": "message"
  }
 ]

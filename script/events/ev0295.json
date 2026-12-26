@@ -2,587 +2,587 @@
  {
   "id": "ev0295-26",
   "jp": "（呉尾先輩や襟沢先輩と会えるのも今日までか‥‥。 \\n　もっと話、しておけばよかった。）",
-  "en": "",
+  "en": "(So today's the last day I can see Kureo-senpai and Erizawa-senpai... I wish I'd talked with them more.)",
   "box": "message"
  },
  {
   "id": "ev0295-43",
   "jp": "在校生一同そんな先輩に負けず、\\n心機一転益々頑張ることを誓いますので‥‥あら？",
-  "en": "",
+  "en": "We, the returning students, pledge to make a fresh start and work harder than ever to live up to your example, so... Oh?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0295-46",
   "jp": "フフフ‥‥無能な卒業生の皆さん。クイーン候補、\\nキング候補を輩出せずに学園を去る気分はどうです？",
-  "en": "",
+  "en": "Heh heh heh... Incompetent graduates, how does it feel to leave without producing a Queen candidate or King candidate?",
   "box": "message",
   "speaker": "謎の声"
  },
  {
   "id": "ev0295-48",
   "jp": "（こ、この声！？　‥‥なんであいつが！？）",
-  "en": "",
+  "en": "(Th-That voice!? ...What's he doing here!?)",
   "box": "message"
  },
  {
   "id": "ev0295-49",
   "jp": "あなた方は、諸先生方の優れた教育をはじめ、\\n他では体験できないチャンスさえも無にしてきた。",
-  "en": "",
+  "en": "You were given our teachers' superb instruction, and chances found nowhere else. You let it all go to waste.",
   "box": "message",
   "speaker": "謎の声"
  },
  {
   "id": "ev0295-51",
   "jp": "その体たらくぶり‥‥\\nただただ呆れるばかりです。",
-  "en": "",
+  "en": "Such a disgraceful showing... I am simply appalled.",
   "box": "message",
   "speaker": "謎の声"
  },
  {
   "id": "ev0295-54",
   "jp": "なんなんだ、この声はよ‥‥！？",
-  "en": "",
+  "en": "What the heck is this voice...!?",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0295-56",
   "jp": "大事な式典が台無しじゃない！",
-  "en": "",
+  "en": "An important ceremony like this, and it's ruined!",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0295-58",
   "jp": "姿を現せ！",
-  "en": "",
+  "en": "Show yourself!",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0295-59",
   "jp": "おっと、これは失礼。",
-  "en": "",
+  "en": "Oh, do pardon me.",
   "box": "message",
   "speaker": "謎の声"
  },
  {
   "id": "ev0295-61",
   "jp": "（奴が、キング候補その１か‥‥。）",
-  "en": "",
+  "en": "(So that's King candidate No. 1...)",
   "box": "message"
  },
  {
   "id": "ev0295-62",
   "jp": "（仮面で顔が隠れてて‥‥誰だかわからないぞ。\\n　白黒学園の男子生徒‥‥みたいだけど。）",
-  "en": "",
+  "en": "(His face is hidden behind a mask... I can't tell who it is. He looks like a male student at Shirokuro Academy, though.)",
   "box": "message"
  },
  {
   "id": "ev0295-63",
   "jp": "なんなんですか、あなたは！？\\nこんな暴挙が許されるとでも思ってるんですか！？",
-  "en": "",
+  "en": "Just who are you!? Do you honestly believe such an outrage will be tolerated!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0295-66",
   "jp": "邪魔だ。",
-  "en": "",
+  "en": "Out of my way.",
   "box": "message",
   "speaker": "謎の声の主"
  },
  {
   "id": "ev0295-68",
   "jp": "あうっ！",
-  "en": "",
+  "en": "Aagh!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0295-70",
   "jp": "（あいつ、天珀さんになんてことを！\\n　彼女だって、一応は女の子なんだぞ！）",
-  "en": "",
+  "en": "(How dare he do that to Ameku-san! She's still a girl, you know!)",
   "box": "message"
  },
  {
   "id": "ev0295-71",
   "jp": "（天珀さんは、先生に連れられて退場か‥‥。\\n　大した怪我じゃないみたいだけど‥‥。）",
-  "en": "",
+  "en": "(A teacher's helping Ameku-san out of the hall... It doesn't look like she's badly hurt, but...)",
   "box": "message"
  },
  {
   "id": "ev0295-72",
   "jp": "誰だ、あいつは‥‥！？",
-  "en": "",
+  "en": "Who is that guy...!?",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0295-73",
   "jp": "先生、あの人をなんとかしてください！",
-  "en": "",
+  "en": "Sir, please do something about him!",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0295-75",
   "jp": "これは神聖なる卒業の儀だぞ、無駄口を慎むように！\\n‥‥オホン、続けたまえ。",
-  "en": "",
+  "en": "This is a sacred graduation ceremony. Refrain from idle chatter! ...Ahem. Please continue.",
   "box": "message",
   "speaker": "教頭"
  },
  {
   "id": "ev0295-78",
   "jp": "（ちょっ‥‥なんで、こっちが注意されたんだ！？\\n　意味わかんねえよ！）",
-  "en": "",
+  "en": "(Hey... Why are we the ones getting scolded!? This makes no sense!)",
   "box": "message"
  },
  {
   "id": "ev0295-79",
   "jp": "‥‥ですが、無能な先輩方。\\nあなた方の去った後のことはご安心ください。",
-  "en": "",
+  "en": "...However, my incompetent seniors, you may rest easy about what comes after you are gone.",
   "box": "message",
   "speaker": "謎の声の主"
  },
  {
   "id": "ev0295-81",
   "jp": "キング候補のひとりである自分が、\\n必ずやその地位に辿り着いてご覧に入れます。",
-  "en": "",
+  "en": "As one of the King candidates, I will show you all that I can and will attain that position.",
   "box": "message",
   "speaker": "謎の声の主"
  },
  {
   "id": "ev0295-87",
   "jp": "在校生代表‥‥",
-  "en": "",
+  "en": "Representing the remaining students...",
   "box": "message",
   "speaker": "謎の声の主"
  },
  {
   "id": "ev0295-89",
   "jp": "（‥‥！　仮面を‥‥脱ぐぞ‥‥！\\n　正体は誰なんだ！？）",
-  "en": "",
+  "en": "(...! He's taking off... his mask...! Who is he!?)",
   "box": "message"
  },
  {
   "id": "ev0295-91",
   "jp": "岸麻雄。",
-  "en": "",
+  "en": "Asao Kishi.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0295-93",
   "jp": "（{kishi}！？　あいつが‥‥。）",
-  "en": "",
+  "en": "({kishi}!? So it was him...)",
   "box": "message"
  },
  {
   "id": "ev0295-134",
   "jp": "なるほど。魂が消された器の中にヘルト・ゼーレンを\\n閉じ込めて、有効利用するってことか。",
-  "en": "",
+  "en": "I see. So you lock Held Seelen up inside a vessel whose soul's been erased, and put him to good use.",
   "box": "message"
  },
  {
   "id": "ev0295-135",
   "jp": "‥‥あら、ちょーっと反応薄くなーい？\\n自分の魂が消えちゃうのよ？　怖いでしょう？",
-  "en": "",
+  "en": "...My, isn't that reaction a little flaaat? Your own soul is going to disappear, you know. Isn't that scary?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-137",
   "jp": "そりゃあ、怖いさ。\\nでも、逃げ場所はあの時に捨てたんだ。",
-  "en": "",
+  "en": "Sure, it's scary. But I threw away my chance to run back then.",
   "box": "message"
  },
  {
   "id": "ev0295-138",
   "jp": "江賀さんを助けたいと思ったあの瞬間に！",
-  "en": "",
+  "en": "The very moment I decided I wanted to save Ega-san!",
   "box": "message"
  },
  {
   "id": "ev0295-139",
   "jp": "へえ、結構骨っぽいとこ、あるのねェ。\\n先生、そーゆー子、好きかも{i:ea4f}",
-  "en": "",
+  "en": "Ohh, so you do have some backbone, don't youuu? I might just take a liking to a boy like that{i:ea4f}",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-141",
   "jp": "特に、そーゆー子が絶望しちゃってるとこなんて、\\nジュンジュン来ちゃうってカンジ{i:ea4f}",
-  "en": "",
+  "en": "And when a boy like that sinks into despair... Ooh, it just gives me the shiiivers{i:ea4f}",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-143",
   "jp": "僕は絶望なんてしない！",
-  "en": "",
+  "en": "I'll never despair!",
   "box": "message"
  },
  {
   "id": "ev0295-145",
   "jp": "たとえ憑依されても、\\nクイーンが制御しきれれば魂は消滅しない！",
-  "en": "",
+  "en": "Even if he's possessed, his soul won't disappear, as long as the Queen can keep it fully under control!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0295-147",
   "jp": "へえ～、さっすがスパイさんねェ。\\nよーく調べてあるじゃない。",
-  "en": "",
+  "en": "Myyy, that's a spy for you. You've really done your homework, haven't you?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-149",
   "jp": "でも、あなた、\\n意外と自分のコトについては知らないのよねェ。",
-  "en": "",
+  "en": "But you know, there's a surprising amount you don't know about yourself, isn't there?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-151",
   "jp": "自分のコト？",
-  "en": "",
+  "en": "About myself?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0295-153",
   "jp": "尋問に屈した方のスパイさんから仕入れた情報、\\nいろいろ知ってるのよ、私。",
-  "en": "",
+  "en": "I know all sorts of things, you see, from the information we got out of the other spy, the one who broke under questioning.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-155",
   "jp": "あなた、ここにキングとクイーンのシステムについて\\n調査しに来たって事になってるけど、実は違うのよ？",
-  "en": "",
+  "en": "You're supposed to have come here to investigate the King and Queen system, but that's not actually truuue.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-159",
   "jp": "実のところ、その件に関してはロシア側でも\\nとっくの昔につかんでるって話なのよねェ。",
-  "en": "",
+  "en": "As a matter of fact, I'm told the Russian side found out all about that ages and ages ago.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-161",
   "jp": "元々、ヘルト・ゼーレンは第二次大戦中、\\nドイツが獲得してたモノなのよ。",
-  "en": "",
+  "en": "You see, Held Seelen was originally something Germany got hold of during World War II.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-163",
   "jp": "（だからドイツ語なのか‥‥。）",
-  "en": "",
+  "en": "(So that's why the name's in German...)",
   "box": "message"
  },
  {
   "id": "ev0295-164",
   "jp": "（ということは、ヴァイスシュヴァルツも‥‥。）",
-  "en": "",
+  "en": "(Which means Weiss Schwarz is too...)",
   "box": "message"
  },
  {
   "id": "ev0295-165",
   "jp": "だけれど、どーにもこーにも使い切れなくてね。\\nで、同盟国であった日本が譲り受けたってわけ。",
-  "en": "",
+  "en": "But try as they might, they just couldn't put it to use. So Japan, their ally, took it off their hands.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-167",
   "jp": "大戦末期、当時ソ連のスパイが転生システムとか、\\n諸々の資料を降伏したドイツから奪取成功‥‥。",
-  "en": "",
+  "en": "At the end of the war, a Soviet spy managed to steal files on the rebirth system and so on from a defeated Germany...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-169",
   "jp": "日本のどこかにヘルト・ゼーレンがあることを知り、\\n急遽日本へ侵攻しようとしたんだけど、はい、終戦。",
-  "en": "",
+  "en": "They learned that Held Seelen was somewhere in Japan, and rushed to invade. But whoops, the war was over.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-171",
   "jp": "まあ、それでも諦め切れず、終戦後もダラダラと\\n戦い続けちゃったワケなんだけどねェ‥‥。",
-  "en": "",
+  "en": "Well, even then they couldn't give up on it, so they went dragging the fighting on and on after the war had ended...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-173",
   "jp": "歴史の話はこれくらいにして‥‥。ねえ、江賀さん、\\nあなたの足につけてたモノ、なにか知ってる？",
-  "en": "",
+  "en": "But that's enough of a history lesson... Say, Ega-san, do you know what that thing on your leg was?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-177",
   "jp": "って、答えられるわきゃないから言っちゃうけど、\\n通信装置っていうのは隠れ蓑。本当は起爆装置よ。",
-  "en": "",
+  "en": "Well, of course you can't answer, so I'll tell you. The transmitter was only a cover. It was really a detonator.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-179",
   "jp": "（起爆って‥‥。）",
-  "en": "",
+  "en": "(A detonator...?)",
   "box": "message"
  },
  {
   "id": "ev0295-180",
   "jp": "ある特定の周波数をキャッチすると爆発する仕組み。\\n‥‥で、問題はその爆弾のありかなんだけど‥‥。",
-  "en": "",
+  "en": "It's made to go off when it picks up a certain frequency. ...Now, the question is where the bomb is...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-182",
   "jp": "実は、あなたのお腹の中なんだって。",
-  "en": "",
+  "en": "And as it turns out, it's inside your stomach.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-186",
   "jp": "（そんな‥‥！？）",
-  "en": "",
+  "en": "(No way...!?)",
   "box": "message"
  },
  {
   "id": "ev0295-187",
   "jp": "身体検査を避けた時期に留学生として来たのも\\nそれが理由なんだけどォ‥‥知ってたかしらァ？",
-  "en": "",
+  "en": "That's also why you came as an exchange student at a time that avoided the physical exams... Did you knooow?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-190",
   "jp": "それと‥‥体育祭や文化祭で優秀な成績を\\n収めた生徒についても調べさせられてたわよねェ。",
-  "en": "",
+  "en": "And then... they had you look into the students who did well at the Sports Festival and the Culture Festival, didn't theeey?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-192",
   "jp": "なんでだか考えたことあるゥ？",
-  "en": "",
+  "en": "Have you ever thought about whyyy?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-194",
   "jp": "あなたの本当の使命はァ、\\n白黒学園のキング候補と接触することなの。",
-  "en": "",
+  "en": "Your real missionnn was to make contact with Shirokuro Academy's King candidate.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-196",
   "jp": "そして、接触したところを電波が飛んできてボーン！\\n見事、ヘルト・ゼーレンの転生を阻止完了ってワケ。",
-  "en": "",
+  "en": "And once you made contact, in comes the signal, and BOOM! Held Seelen's rebirth is stopped, just like that.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-198",
   "jp": "‥‥私が‥‥捨て駒‥‥。",
-  "en": "",
+  "en": "...I was... just a disposable pawn...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0295-200",
   "jp": "でも、残念だったわね。この学園にある特殊な磁場は\\nその周波数を含む一定範囲を跳ね返してしまうの。",
-  "en": "",
+  "en": "But what a shame. This academy's special magnetic field repels a certain range of signals, and that frequency is in it.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-202",
   "jp": "磁場が研究棟から出てるっていう情報は\\n既にロシア側へ報告済みなんでしょう？",
-  "en": "",
+  "en": "You've already reported to the Russian side that the magnetic field comes from the Research Building, haven't you?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-204",
   "jp": "だから、それを破壊しに、自白しちゃった君が\\nやって来たってワケなんだけどねェ。",
-  "en": "",
+  "en": "And that's why our friend who confessed came along to destroy it, you see.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-206",
   "jp": "つ、つまり、江賀さんは‥‥！？",
-  "en": "",
+  "en": "Y-You mean Ega-san is...!?",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0295-207",
   "jp": "自爆テロ要員かよっ！？",
-  "en": "",
+  "en": "A suicide bomber!?",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0295-209",
   "jp": "とっととロシアに帰りなさいよ！　殺人鬼！",
-  "en": "",
+  "en": "Hurry up and go back to Russia! You murderer!",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0295-211",
   "jp": "そんな‥‥\\nそれじゃ、セリなんが‥‥セリなんが‥‥！",
-  "en": "",
+  "en": "No... Then Serinan's... Serinan's...!",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0295-213",
   "jp": "いい加減にしろよ！　学園の磁場ン中なら\\n爆発しないって、聞こえてなかったのかよ！？",
-  "en": "",
+  "en": "Cut it out already! She won't blow up inside the academy's magnetic field! Didn't you hear that part!?",
   "box": "message"
  },
  {
   "id": "ev0295-215",
   "jp": "ショックゥ？　そりゃあ、ショックよねェ。\\n命の恩人を殺しちゃうかもしれなかったなんてェ。",
-  "en": "",
+  "en": "Are you shooocked? Well, of course you're shocked. You might have killed the boy who saved your liiife.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-217",
   "jp": "使命？　ハッ、もう、そんなモノ、どーでもいいわ。\\nこれからは私の意志で戦う！",
-  "en": "",
+  "en": "My mission? Hah, I couldn't care less about that anymore. From now on, I fight by my own will!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0295-219",
   "jp": "日本もロシアも、世界を破滅させるまでの\\nチカラを持つことを許さない！",
-  "en": "",
+  "en": "I won't allow Japan or Russia to hold a power that could destroy the world!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0295-221",
   "jp": "平和を脅かす者、すべてと戦う！",
-  "en": "",
+  "en": "I'll fight anyone and everyone who threatens peace!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0295-223",
   "jp": "なら、一緒に戦おう！\\n次のカップ戦、僕のパートナーになってくれるね？",
-  "en": "",
+  "en": "Then let's fight together! You'll be my partner in the next Cup Tournament, won't you?",
   "box": "message"
  },
  {
   "id": "ev0295-224",
   "jp": "当然！",
-  "en": "",
+  "en": "Of course!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0295-226",
   "jp": "クイーン候補のひとりとして、悪の野望を打ち砕く！",
-  "en": "",
+  "en": "As one of the Queen candidates, I'll smash the ambitions of evil!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0295-228",
   "jp": "ええーと‥‥世界を破滅させかねないチカラと、\\n自爆テロ要員じゃ、どっちが正義なんだ？",
-  "en": "",
+  "en": "Umm... Between a power that could destroy the world and a suicide bomber, which one's on the side of justice?",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0295-229",
   "jp": "それはわからないけど‥‥私は‥‥\\n私はセリなん‥‥江賀さんたちに味方する！",
-  "en": "",
+  "en": "I don't know, but... I... I'm siding with Serinan... with Ega-san and the others!",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0295-231",
   "jp": "なら、私も！",
-  "en": "",
+  "en": "Then so am I!",
   "box": "message",
   "speaker": "女子生徒Ｃ"
  },
  {
   "id": "ev0295-233",
   "jp": "俺もだ！",
-  "en": "",
+  "en": "Me too!",
   "box": "message",
   "speaker": "男子生徒Ｃ"
  },
  {
   "id": "ev0295-234",
   "jp": "これだからケツの青いガキはイヤなのよねェ‥‥。\\nチカラのない正義は無力なのよ？",
-  "en": "",
+  "en": "This is why I can't stand kids who are still wet behind the eeears... Justice without power is helpless, you know?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-236",
   "jp": "正義のないチカラは、ただの暴力ぜよ！",
-  "en": "",
+  "en": "And power without justice ain't nothin' but violence, pardner!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0295-238",
   "jp": "なら、キング決定戦で\\nどちらが正しいか、決めましょう。",
-  "en": "",
+  "en": "Then let's settle which of us is right in the battle that will decide the King.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-241",
   "jp": "フッ‥‥。\\n行きましょう、岸君。",
-  "en": "",
+  "en": "Hmph... Let's go, Kishi-kun.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0295-245",
   "jp": "（この一件があってから、\\n　{eg}への誹謗中傷は落ち着いてきた。）",
-  "en": "",
+  "en": "(After what happened that day, the slander against {eg} began to die down.)",
   "box": "message"
  },
  {
   "id": "ev0295-246",
   "jp": "（でも、僕たちが正義であることを証明する道のりは\\n　とても険しい。）",
-  "en": "",
+  "en": "(But the road to proving that we're on the side of justice is a very steep one.)",
   "box": "message"
  },
  {
   "id": "ev0295-247",
   "jp": "（キング決定戦でまず{kishi}に勝ち、続いて英雄の魂を\\n　制御しきらなければならないのだから‥‥。）",
-  "en": "",
+  "en": "(First we have to beat {kishi} in the battle that will decide the King, and then keep the soul of a hero under control...)",
   "box": "message"
  },
  {
   "id": "ev0295-248",
   "jp": "（それでも‥‥なんとしてでも、やり遂げないと！）",
-  "en": "",
+  "en": "(Even so... We have to see it through, no matter what it takes!)",
   "box": "message"
  }
 ]

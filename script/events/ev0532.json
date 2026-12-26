@@ -2,494 +2,494 @@
  {
   "id": "ev0532-19",
   "jp": "（そう言えば購買部からメルマガきてたっけ。\\n　ちょっと様子を見に行ってみようかな。）",
-  "en": "",
+  "en": "(Come to think of it, I got a newsletter from the School Store. Maybe I'll go and see what it's like.)",
   "box": "message"
  },
  {
   "id": "ev0532-22",
   "jp": "（やっぱ実際にこの目で見てみないと不安だな。\\n　購買部に行ってみよう。）",
-  "en": "",
+  "en": "(I won't feel sure until I've seen it with my own eyes. Let's go to the School Store.)",
   "box": "message"
  },
  {
   "id": "ev0532-23",
   "jp": "（あの購買部前できょろきょろしてるのって、\\n　涼花だよな？）",
-  "en": "",
+  "en": "(That girl looking all around in front of the School Store... That's Suzuka, right?)",
   "box": "message"
  },
  {
   "id": "ev0532-26",
   "jp": "ああ、{given}くん。\\n{given}くんもお買いもの？",
-  "en": "",
+  "en": "Oh, {given}-kun. Are you here to shop too, {given}-kun?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-28",
   "jp": "うん、まだ勝手が良く分かってないから、\\nとりあえずウィンドウショッピングかな。",
-  "en": "",
+  "en": "Yeah, I don't really know how things work here yet, so I guess I'm just window-shopping for now.",
   "box": "message"
  },
  {
   "id": "ev0532-29",
   "jp": "そっか～、じゃあ私が案内してあげるね♪",
-  "en": "",
+  "en": "I seee. Then I'll show you around♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-30",
   "jp": "え、いいの？　助かるよ。",
-  "en": "",
+  "en": "Huh, are you sure? That'd be a big help.",
   "box": "message"
  },
  {
   "id": "ev0532-31",
   "jp": "いいっていいって、幼なじみの仲じゃない！\\n水臭いこと言わないの。",
-  "en": "",
+  "en": "It's fine, it's fine, we're childhood friends! Don't be so formal with me.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-33",
   "jp": "それでは早速、涼花観光お買いものツアーに、\\nレッツゴー！",
-  "en": "",
+  "en": "Then without further ado, let's gooo on Suzuka's Sightseeing and Shopping Tour!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-34",
   "jp": "あはは。\\n（テンション高っ！）",
-  "en": "",
+  "en": "Ahaha. (Talk about high energy!)",
   "box": "message"
  },
  {
   "id": "ev0532-35",
   "jp": "皆様～、初めに見えますのが、\\n「カードパック」売り場でございま～す。",
-  "en": "",
+  "en": "Ladies and gentlemen, the first thing you'll see is the \"card pack\" counterrr.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-36",
   "jp": "初めに選んだデッキと同じサイドのカードが入った\\nカードパックが並んでま～す。",
-  "en": "",
+  "en": "Lined up here are card packs with cards from the same side as the deck you chose at the staaart.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-37",
   "jp": "色別のパックもあるから、初めのデッキに合わせた\\n色のパックを買えば即戦力がゲットできる、かもね。",
-  "en": "",
+  "en": "There are packs by color, too, so if you buy the color that matches your first deck, you'll get cards you can use right away. Maybe.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-38",
   "jp": "おー、何が出るか分からないのって、\\nなんだかワクワクするなあ♪",
-  "en": "",
+  "en": "Ooh, not knowing what you'll get is kind of exciting♪",
   "box": "message"
  },
  {
   "id": "ev0532-39",
   "jp": "どうしよう、いきなり超強力レアカードが\\n手に入ったら！　デッキ改造しなきゃかな。",
-  "en": "",
+  "en": "What'll I do if I get a super powerful rare card right off the bat!? I'd have to rebuild my deck.",
   "box": "message"
  },
  {
   "id": "ev0532-40",
   "jp": "うふふ、それは買ってのお楽しみってことで。",
-  "en": "",
+  "en": "Hehehe, you'll have to buy one and find out.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-42",
   "jp": "次に～、その奥に見えますのが、\\n「アイテム」売り場でございま～す。",
-  "en": "",
+  "en": "Neeext, what you see farther in is the \"item\" counterrr.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-43",
   "jp": "体力や学力を手早くアップさせたいときには、\\n「消費アイテム」が便利で～す。",
-  "en": "",
+  "en": "When you want to raise your Stamina or Academics in a hurry, \"consumable items\" are just the thiiing.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-44",
   "jp": "{given}くんの大好きな焼きそばパンもあるよ！\\n「消費アイテム」は使いきりだから注意してね。",
-  "en": "",
+  "en": "They've got the yakisoba bread you love, {given}-kun! \"Consumable items\" can only be used once, so be careful.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-45",
   "jp": "なるほど、食べたら無くなるわけね。　納得。",
-  "en": "",
+  "en": "I see, once you eat it, it's gone. Makes sense.",
   "box": "message"
  },
  {
   "id": "ev0532-47",
   "jp": "食べ物以外の消費アイテムもあるけど、\\n使ったらなくなるのは同じだよ。",
-  "en": "",
+  "en": "There are consumable items that aren't food, too, but they're also gone once you use them.",
   "box": "message",
   "speaker": "涼花 "
  },
  {
   "id": "ev0532-48",
   "jp": "さらに奥には、カードファイトに彩りを添える\\nファイト用アイテムが販売されておりま～す。",
-  "en": "",
+  "en": "And even farther in, to add a little color to your Card Fights, we have fight items on saaale.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-49",
   "jp": "対戦中のカードの裏面にも、\\nキャラクター愛を込められる「カードスリーブ」、",
-  "en": "",
+  "en": "There are \"card sleeves,\" which let you show your love for a character even on the backs of your cards during a match,",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-50",
   "jp": "対戦画面のイメージを大きく変える「プレイマット」\\nデッキの整理に便利な「デッキホルダー」もあるよ。",
-  "en": "",
+  "en": "\"play mats,\" which really change the look of the match screen, and \"deck holders,\" which are handy for sorting your decks.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-51",
   "jp": "うわー、いろんなアイテムがあるねー！\\nあれもこれも買いたいのはやまやまなんだけど‥‥。",
-  "en": "",
+  "en": "Wow, there are so many kinds of items! I'd love to buy this one and that one and all the rest, but...",
   "box": "message"
  },
  {
   "id": "ev0532-52",
   "jp": "（庶民のおサイフ的には、無理な相談だよなあ。）",
-  "en": "",
+  "en": "(For a commoner's wallet, that's asking the impossible.)",
   "box": "message"
  },
  {
   "id": "ev0532-53",
   "jp": "ふっふっふ。",
-  "en": "",
+  "en": "Heh, heh, heh.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-55",
   "jp": "何！　どうしたの涼花？\\nいきなり笑い出したりして。",
-  "en": "",
+  "en": "What!? What is it, Suzuka? Why are you laughing all of a sudden?",
   "box": "message"
  },
  {
   "id": "ev0532-56",
   "jp": "物欲と経済原則の狭間で苦しんでるそこの君！\\nそんなアナタにピッタリのコーナーがあるんだな～。",
-  "en": "",
+  "en": "You there, caught between your material desires and the laws of economics! We've got the perfect corner for youuu.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-57",
   "jp": "え、借金とかはしない主義だよ、僕‥‥。",
-  "en": "",
+  "en": "Uh, borrowing money's against my principles, you know...",
   "box": "message"
  },
  {
   "id": "ev0532-58",
   "jp": "心配しないで！　もっと健康的かつ\\n有志の愛に支えられた互助組織みたいなものだから。",
-  "en": "",
+  "en": "Don't worry! It's much healthier than that. It's like a mutual aid society, held up by the love of its volunteers.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-59",
   "jp": "（ん～。\\n　何だかあやしい団体活動、じゃないよね‥‥。）",
-  "en": "",
+  "en": "(Hmmm. This isn't some kind of shady group, is it...?)",
   "box": "message"
  },
  {
   "id": "ev0532-60",
   "jp": "皆様～、本日最後の目的地、\\n「掲示板」に到着致しました～。",
-  "en": "",
+  "en": "Ladies and gentlemen, we have arrived at our last stop of the day, the \"bulletin board\"!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-61",
   "jp": "「掲示板」？",
-  "en": "",
+  "en": "The \"bulletin board\"?",
   "box": "message"
  },
  {
   "id": "ev0532-62",
   "jp": "ここでは{given}くんと同じように、\\n経済的な悩みを抱えた学園の誰かさんが、",
-  "en": "",
+  "en": "It's a place where somebody at the academy with money troubles just like yours, {given}-kun,",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-63",
   "jp": "お互いの欲しいカードと余ったカードなんかを\\n交換し合える場なんだよ。",
-  "en": "",
+  "en": "can trade with you, so you both swap your extra cards for the cards you want.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-64",
   "jp": "ノリ的には雑誌やネットでよくある、\\n「あげます＆ください」掲示板みたいな感じかな。",
-  "en": "",
+  "en": "It's kind of like those \"Give away & Wanted\" boards you often see in magazines and online.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-65",
   "jp": "お金は一切かからないけど、交換するためには\\n自分が「出品」するカードが１～８枚必要ね。",
-  "en": "",
+  "en": "It doesn't cost any money at all, but to make a trade, you need 1 to 8 cards of your own to \"put up.\"",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-66",
   "jp": "注意としては、掲示板で出品したカードは、\\n一旦所持カードから抜かれることになるの。",
-  "en": "",
+  "en": "One thing to watch out for: the cards you put up on the board are taken out of your collection for the time being.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-67",
   "jp": "もしデッキ内のカードを出品する場合は、枚数不足で\\nファイトに使えなくなるから気を付けてね！",
-  "en": "",
+  "en": "If you put up cards from a deck, it'll be short on cards and you can't use it in a fight, so be careful!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-68",
   "jp": "あと、出品してすぐはリアクションが付かないから、\\n交換希望の返事である「入札」を待つ時間も必要ね。",
-  "en": "",
+  "en": "Also, you won't get a reaction right away. You need time to wait for \"bids,\" the replies from people who want to trade.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-69",
   "jp": "なるほど。\\n「出品するカード」と「時間」が必要、と。",
-  "en": "",
+  "en": "I see. So I need \"cards to put up\" and \"time.\"",
   "box": "message"
  },
  {
   "id": "ev0532-70",
   "jp": "パックを買っていくうちに、使わなさそうな\\nカードが増えてきたら挑戦してみようかな。",
-  "en": "",
+  "en": "Maybe I'll give it a try once I've bought some packs and I've got more cards I probably won't use.",
   "box": "message"
  },
  {
   "id": "ev0532-71",
   "jp": "そうだ！　出品する時に、\\nこちらの希望する条件は提示できるの？",
-  "en": "",
+  "en": "Oh, right! When I put cards up, can I say what I want in return?",
   "box": "message"
  },
  {
   "id": "ev0532-72",
   "jp": "う～ん、あまりピンポイントな条件だと、\\nそのカードを誰も持っていないと入札が付かないから",
-  "en": "",
+  "en": "Hmmm, if your conditions are too specific and nobody has that card, you won't get any bids,",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-73",
   "jp": "希望条件に設定できるのは２つだけなの。",
-  "en": "",
+  "en": "so there are only two conditions you can set.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-74",
   "jp": "条件の１つは、カードの『作品タイトル』で、\\nもう１つは『交換方針』ね。",
-  "en": "",
+  "en": "One of them is the 'Series Title' of the cards, and the other is the 'Trade Policy.'",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-75",
   "jp": "『交換方針』には、\\n「枚数重視」か「内容重視」を選べるわ。",
-  "en": "",
+  "en": "For the 'Trade Policy,' you can choose either 'Quantity First' or 'Quality First.'",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-76",
   "jp": "なるほど。　『作品タイトル』と『交換方針』ね。\\nたしかに結構アバウトな指定だね。",
-  "en": "",
+  "en": "I see. The 'Series Title' and the 'Trade Policy,' huh? Yeah, those are pretty broad criteria.",
   "box": "message"
  },
  {
   "id": "ev0532-77",
   "jp": "じゃあ、出品するカードを選んで条件を設定したら、\\n後はいい入札が付くまで待ってればいい訳か。",
-  "en": "",
+  "en": "So I pick the cards to put up, set the conditions, and then I just have to wait until a good bid comes in.",
   "box": "message"
  },
  {
   "id": "ev0532-78",
   "jp": "そうね。\\n１つの出品には４つまで入札が確認できるの。",
-  "en": "",
+  "en": "That's right. You can see up to four bids each time you put cards up.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-80",
   "jp": "複数の入札があった場合、その中から\\n気に入ったものを選んだら「交換成立」ね！",
-  "en": "",
+  "en": "If you get more than one bid, pick the one you like best, and it's a \"done deal\"!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-81",
   "jp": "あ～、期待に夢がふくらむなあ。",
-  "en": "",
+  "en": "Ahhh, the hopes and dreams just keep growing.",
   "box": "message"
  },
  {
   "id": "ev0532-82",
   "jp": "でもまずは、\\n交換するためのカードを手に入れなきゃね。",
-  "en": "",
+  "en": "But first, you've got to get some cards to trade.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-83",
   "jp": "はーい、その通りです。",
-  "en": "",
+  "en": "Yes, ma'am, right you are.",
   "box": "message"
  },
  {
   "id": "ev0532-84",
   "jp": "アイテムとかカードの購入。それから掲示板。\\nこれで購買部の説明は終わりだよ！",
-  "en": "",
+  "en": "Buying items and cards, and then the bulletin board. And that's the end of my tour of the School Store!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-85",
   "jp": "たくさん喋っちゃったから、お腹がすいちゃったよ！\\n{given}くん、食堂に行かない？",
-  "en": "",
+  "en": "I talked so much, I got hungry! Want to go to the cafeteria, {given}-kun?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-88",
   "jp": "（購買部でお買物するには先立つものが必要。\\n　掲示板でカード交換するにはそもそもカードが必要。）",
-  "en": "",
+  "en": "(To shop at the School Store, you need money. And to trade cards on the bulletin board, you need cards in the first place.)",
   "box": "message"
  },
  {
   "id": "ev0532-89",
   "jp": "やっぱりアルバイトでもして、\\n地道に稼ぐしかないか。",
-  "en": "",
+  "en": "I guess there's nothing for it but to get a part-time job and earn my money the honest way.",
   "box": "message"
  },
  {
   "id": "ev0532-90",
   "jp": "もしアルバイトするなら、学園内のいろんな施設で\\n募集していることがあるよ。",
-  "en": "",
+  "en": "If you want a part-time job, there are all kinds of places at the academy that are hiring sometimes.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-91",
   "jp": "へぇ～、セレブ学生でもアルバイトするんだね！",
-  "en": "",
+  "en": "Wooow, so even rich students work part-time!",
   "box": "message"
  },
  {
   "id": "ev0532-92",
   "jp": "もちろんアルバイトと言っても、\\nあくまで実践経験を積むための社会勉強の一環。",
-  "en": "",
+  "en": "Of course, even if we call it a part-time job, it's just one part of learning about society by getting hands-on experience.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-93",
   "jp": "リーダーとして各界を率いるためには、\\n現場の実情を熟知している必要があるからね。",
-  "en": "",
+  "en": "To lead your field as a leader, you need to know all about how things really are on the ground.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-94",
   "jp": "とはいえ、学生の本分は勉強にスポーツに\\n甘いものにヴァイスシュヴァルツ！",
-  "en": "",
+  "en": "That said, a student's real duties are studying, sports, sweets, and Weiss Schwarz!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-95",
   "jp": "お金を稼ぐことは確かに大事だけど‥‥、\\nバイトばっかりやるのは、ちょっと寂しいかな。",
-  "en": "",
+  "en": "Earning money's important, sure... but if you did nothing but work, that'd be a little sad, I guess.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-97",
   "jp": "いやあ、すっかり世話になっちゃったね。",
-  "en": "",
+  "en": "Man, you really went out of your way for me.",
   "box": "message"
  },
  {
   "id": "ev0532-98",
   "jp": "いいっていいって、昔から{given}くんの\\n世話を焼くのには慣れてるから。",
-  "en": "",
+  "en": "It's fine, it's fine. I've been used to looking after you since way back, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-99",
   "jp": "えー、昔は涼花だって小さかったんだから\\n世話なんて焼いてないでしょ。",
-  "en": "",
+  "en": "Whaaat? You were little back then too, Suzuka. You weren't looking after me at all.",
   "box": "message"
  },
  {
   "id": "ev0532-100",
   "jp": "えー、そうだっけ？\\nあはは、忘れちゃった。",
-  "en": "",
+  "en": "Whaaat, wasn't I? Ahaha, I forgot.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-101",
   "jp": "あはは。　ま、いっか！\\n今日はどうもありがとう。",
-  "en": "",
+  "en": "Ahaha. Oh, well! Thanks for everything today.",
   "box": "message"
  },
  {
   "id": "ev0532-103",
   "jp": "じゃあ、またね。",
-  "en": "",
+  "en": "Well, see you.",
   "box": "message"
  },
  {
   "id": "ev0532-104",
   "jp": "またね～。",
-  "en": "",
+  "en": "See youuu.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0532-106",
   "jp": "（購買部に掲示板のことはもうバッチリ知ってるよ。\\n　大丈夫、問題なし！）",
-  "en": "",
+  "en": "(I already know everything there is to know about the School Store and the bulletin board. I'm good, no problem!)",
   "box": "message"
  },
  {
   "id": "ev0532-185",
   "jp": "購買部に行ってみる",
-  "en": "",
+  "en": "Go to the School Store",
   "box": "choice"
  },
  {
   "id": "ev0532-186",
   "jp": "購買部に行かない　(購買部、掲示板の説明を省略)",
-  "en": "",
+  "en": "Don't go to the School Store (skip the store and bulletin board tour)",
   "box": "choice"
  }
 ]

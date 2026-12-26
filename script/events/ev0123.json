@@ -2,441 +2,441 @@
  {
   "id": "ev0123-21",
   "jp": "（よし、今日は少し学園内を散策してみるかな。\\n　なにか新しい発見があるかもしれないし！）",
-  "en": "",
+  "en": "(Okay, maybe I'll take a little stroll around the academy today. I might discover something new!)",
   "box": "message"
  },
  {
   "id": "ev0123-24",
   "jp": "（そうと決まれば、\\n　あまり暑くならないうちに外に出よっと。）",
-  "en": "",
+  "en": "(Now that that's settled, I'll head out before it gets too hot.)",
   "box": "message"
  },
  {
   "id": "ev0123-25",
   "jp": "やあ、史緒ちゃん。\\n今日は教室でヴァイスシュヴァルツなの？",
-  "en": "",
+  "en": "Hey, Shio-chan. Playing Weiss Schwarz in the classroom today?",
   "box": "message"
  },
  {
   "id": "ev0123-27",
   "jp": "うん！　夏こそヴァイスの季節だからね！",
-  "en": "",
+  "en": "Yep! After all, summer is THE season for Weiss!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-29",
   "jp": "夏こそって‥‥。",
-  "en": "",
+  "en": "It is...?",
   "box": "message"
  },
  {
   "id": "ev0123-30",
   "jp": "てゆーか、ここ暑くない？　冷房入れてないよね？\\n窓も閉め切ってるし‥‥。",
-  "en": "",
+  "en": "Actually, isn't it hot in here? The AC isn't on, is it? And the windows are all shut, too...",
   "box": "message"
  },
  {
   "id": "ev0123-31",
   "jp": "ちっちっちっ、\\nわかってないなあ、{given}君は。",
-  "en": "",
+  "en": "Tsk, tsk, tsk! You just don't get it, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-33",
   "jp": "この、うだるような暑さこそ、\\n精神力を鍛えるのに、もってこいなんだよ！",
-  "en": "",
+  "en": "This sweltering heat is exactly what you need to train your mental strength!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-35",
   "jp": "‥‥僕は、べつに鍛えなくてもいーや。\\nじゃっ！",
-  "en": "",
+  "en": "...I think I'll pass on the training. See ya!",
   "box": "message"
  },
  {
   "id": "ev0123-36",
   "jp": "ああっ、ちょっと！\\n一緒にカードゲームしよっ！？",
-  "en": "",
+  "en": "Aaah, hey, wait! You and me! Let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-38",
   "jp": "やだよ、こんな蒸し風呂マーク２の中でやるなんて！",
-  "en": "",
+  "en": "No way, not inside this Steam Bath Mark II!",
   "box": "message"
  },
  {
   "id": "ev0123-39",
   "jp": "精神力をドーンとアップしない限り、\\n私たちは他の人との差を縮められないんだよ！？",
-  "en": "",
+  "en": "Unless we give our mental strength a great big boost, we'll never close the gap with everybody else, you know!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-41",
   "jp": "うっ‥‥。\\n（やっべ、今、一瞬心が揺らいじまったよ‥‥。）",
-  "en": "",
+  "en": "Urk... (Oh, crap, my resolve just wavered for a second there...)",
   "box": "message"
  },
  {
   "id": "ev0123-42",
   "jp": "夏を制する者がヴァイスを制するって言葉、\\nどこかで聞いたことない！？",
-  "en": "",
+  "en": "Haven't you ever heard the saying, \"He who conquers summer conquers Weiss\"!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-44",
   "jp": "！？\\n（あれっ‥‥なんか聞いたことがある気が‥‥。）",
-  "en": "",
+  "en": "!? (Huh... I do feel like I've heard that somewhere...)",
   "box": "message"
  },
  {
   "id": "ev0123-45",
   "jp": "この蒸し風呂状態の中、敵は暑さじゃなくて、\\n自分自身なんだよ！　そこから逃げる気なの！？",
-  "en": "",
+  "en": "In this steam bath, your enemy isn't the heat, it's yourself! Are you gonna run away from that!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-47",
   "jp": "（自分自身から逃げるだって！？\\n　それは男として、どーなんだ、自分‥‥？）",
-  "en": "",
+  "en": "(Run away from myself!? As a man, could I really live with that...?)",
   "box": "message"
  },
  {
   "id": "ev0123-48",
   "jp": "それでも逃げるなら、もう知らないよ。\\n弱虫と毛虫はきらいだもん！",
-  "en": "",
+  "en": "If you're still gonna run after all that, then I'm done with you! I hate wimps and worms!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-50",
   "jp": "おうっ、やってやるぜ、こんちきしょう！\\n誰が自分から逃げるもんかってんだ！！",
-  "en": "",
+  "en": "Fine, I'll do it, damn it! Like hell I'm running away from myself!!",
   "box": "message"
  },
  {
   "id": "ev0123-51",
   "jp": "うん！　それでこそ、男の子だよ！\\nじゃあ、さっそくカードゲームしよっ！",
-  "en": "",
+  "en": "Yeah! Now that's more like it! Let's get right to it! Let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-54",
   "jp": "（こうして、灼熱地獄と化した密閉空間で、\\n　暑くて熱い対戦が始まった。）",
-  "en": "",
+  "en": "(And so, in a sealed room turned scorching hell, our hot match began, in both senses of the word.)",
   "box": "message"
  },
  {
   "id": "ev0123-55",
   "jp": "（心の支えは、\\n　勝者が敗者からおごられる、１杯のかき氷！）",
-  "en": "",
+  "en": "(The one thing keeping us going: a bowl of shaved ice, the loser's treat!)",
   "box": "message"
  },
  {
   "id": "ev0123-56",
   "jp": "（開始から早くも３時間が経過か‥‥。）",
-  "en": "",
+  "en": "(3 hours have already gone by since we started...)",
   "box": "message"
  },
  {
   "id": "ev0123-57",
   "jp": "（今のところ、僕の全勝だけど、あの史緒ちゃんが\\n　ここでギブアップするとはとても思えない‥‥。）",
-  "en": "",
+  "en": "(I've won every match so far, but I really can't see Shio-chan giving up at this point...)",
   "box": "message"
  },
  {
   "id": "ev0123-58",
   "jp": "（逆に僕の方が朦朧＜もうろう＞としてきた‥‥。\\n　でも、ここまで勝っておいてギブアップは‥‥。）",
-  "en": "",
+  "en": "(If anything, I'm the one getting woozy... But to give up after winning this much...)",
   "box": "message"
  },
  {
   "id": "ev0123-59",
   "jp": "すごい汗だよ、{given}君。\\nここらでギブした方がいいんじゃない？",
-  "en": "",
+  "en": "You're sweating buckets, {given}-kun! Shouldn't you give up about now?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-61",
   "jp": "そういう史緒ちゃんこそ、目が泳いでるよ？\\n降参した方がいいって、絶対。",
-  "en": "",
+  "en": "Look who's talking, Shio-chan. Your eyes are all over the place. You should definitely surrender.",
   "box": "message"
  },
  {
   "id": "ev0123-62",
   "jp": "わ、私はまだあと３時間は軽いよ！",
-  "en": "",
+  "en": "I-I can go another 3 hours, easy!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-64",
   "jp": "ぼ、僕なんか、５時間はいけるね！",
-  "en": "",
+  "en": "W-Well, I can go for 5!",
   "box": "message"
  },
  {
   "id": "ev0123-65",
   "jp": "私は、１０年は戦えるもん！",
-  "en": "",
+  "en": "I can keep fighting for 10 years!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-67",
   "jp": "‥‥いや、さすがに１０年はムリじゃね？",
-  "en": "",
+  "en": "...No, isn't 10 years kind of impossible?",
   "box": "message"
  },
  {
   "id": "ev0123-68",
   "jp": "ぐ‥‥。た、戦えるもん！",
-  "en": "",
+  "en": "Urgh... I-I can too keep fighting!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-70",
   "jp": "んじゃあ、今日はとことんやろっか？",
-  "en": "",
+  "en": "Then shall we see this through to the bitter end today?",
   "box": "message"
  },
  {
   "id": "ev0123-71",
   "jp": "望むところだよ！",
-  "en": "",
+  "en": "Bring it on!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-73",
   "jp": "（こうして更に数時間が経過していった‥‥。）",
-  "en": "",
+  "en": "(And so, several more hours went by...)",
   "box": "message"
  },
  {
   "id": "ev0123-75",
   "jp": "うっ‥‥なに、この蒸し暑さは‥‥？",
-  "en": "",
+  "en": "Ugh... What is this awful, muggy heat...?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0123-77",
   "jp": "！？　‥‥だ、誰です、そこにいるのは！？",
-  "en": "",
+  "en": "!? ...Wh-Who is that over there!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0123-79",
   "jp": "う‥‥うう‥‥。",
-  "en": "",
+  "en": "Uuu... urgh...",
   "box": "message"
  },
  {
   "id": "ev0123-80",
   "jp": "へろへろぉ～。",
-  "en": "",
+  "en": "Wobbly wooobbly...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-82",
   "jp": "な、なにやってるんですか、あなたたちは！？",
-  "en": "",
+  "en": "Wh-What on earth are you two doing!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0123-84",
   "jp": "ひ‥‥控え室に連れへかにゃいでぇ～～‥‥。",
-  "en": "",
+  "en": "D-Don' put me in da waiting room, pleeeashe...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-86",
   "jp": "‥‥思い出置場に捨てないでぇ～‥‥。",
-  "en": "",
+  "en": "...Don't throw me into memoryyy...",
   "box": "message"
  },
  {
   "id": "ev0123-89",
   "jp": "（こうして、僕たちは校内を見回りに来た\\n　天珀さんによって一命を取り留めた‥‥。）",
-  "en": "",
+  "en": "(And so our lives were saved by Ameku-san, who happened to be patrolling the school...)",
   "box": "message"
  },
  {
   "id": "ev0123-90",
   "jp": "（よい子のみんなは絶対に真似しないように！）",
-  "en": "",
+  "en": "(All you good boys and girls, never, ever try this at home!)",
   "box": "message"
  },
  {
   "id": "ev0123-91",
   "jp": "（史緒ちゃんの方もすごい汗だ‥‥。\\n　このままじゃ、ふたりとも倒れてしまう‥‥。）",
-  "en": "",
+  "en": "(Shio-chan's sweating like crazy, too... At this rate, we'll both collapse...)",
   "box": "message"
  },
  {
   "id": "ev0123-92",
   "jp": "（でも、負けるのは絶対にイヤだし‥‥。\\n　あっ、そうだ！）",
-  "en": "",
+  "en": "(But I absolutely refuse to lose... Oh, I know!)",
   "box": "message"
  },
  {
   "id": "ev0123-93",
   "jp": "‥‥あのさ、史緒ちゃん。\\nこの試合、引き分けってことにしない？",
-  "en": "",
+  "en": "...Hey, Shio-chan. What do you say we call this match a draw?",
   "box": "message"
  },
  {
   "id": "ev0123-96",
   "jp": "ふたりともよく頑張ったよ、うん！\\nだから、この辺で‥‥",
-  "en": "",
+  "en": "We both did a great job, yep! So let's leave it at...",
   "box": "message"
  },
  {
   "id": "ev0123-97",
   "jp": "だめだよ！　中途半端は１番よくないよ！\\n苦しかったなら、ギブアップすればいいのに！",
-  "en": "",
+  "en": "No way! Doing things halfway is the worst! If you're having such a hard time, just give up!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-99",
   "jp": "誰が苦しいって？\\n僕はぜんっぜん苦しくなんかないね！",
-  "en": "",
+  "en": "Who says it's hard on me? I'm not having a hard time at aaall!",
   "box": "message"
  },
  {
   "id": "ev0123-100",
   "jp": "わ、私だってぜんぜん余裕だよっ！！",
-  "en": "",
+  "en": "M-Me neither! I've got tons of energy left!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-102",
   "jp": "よーし‥‥じゃあ、とことんやろっか？",
-  "en": "",
+  "en": "All right... Then shall we see this through to the bitter end?",
   "box": "message"
  },
  {
   "id": "ev0123-104",
   "jp": "（こうして、僕たちは校内を見回りに来た \\n　天珀さんによって一命を取り留めた‥‥。）",
-  "en": "",
+  "en": "(And so our lives were saved by Ameku-san, who happened to be patrolling the school...)",
   "box": "message"
  },
  {
   "id": "ev0123-105",
   "jp": "（負けるのは悔しいけど、仕方がないよな‥‥。）",
-  "en": "",
+  "en": "(I hate to lose, but I guess there's no helping it...)",
   "box": "message"
  },
  {
   "id": "ev0123-106",
   "jp": "‥‥わかった。ギブアップだよ。降参、参りました。",
-  "en": "",
+  "en": "...Okay. I give up. I surrender. You beat me.",
   "box": "message"
  },
  {
   "id": "ev0123-107",
   "jp": "へっ‥‥？",
-  "en": "",
+  "en": "Huh...?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-109",
   "jp": "今日の戦いは史緒ちゃんの勝ちだよ。",
-  "en": "",
+  "en": "You win today's battle, Shio-chan.",
   "box": "message"
  },
  {
   "id": "ev0123-110",
   "jp": "わあーい！　やったあ！　初勝利だあっ！",
-  "en": "",
+  "en": "Yaaay! I did it! My very first win!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-112",
   "jp": "（初めてだったんだ‥‥。）",
-  "en": "",
+  "en": "(That was her first...?)",
   "box": "message"
  },
  {
   "id": "ev0123-113",
   "jp": "（こうして、\\n　僕は史緒ちゃんにかき氷をおごることになった。）",
-  "en": "",
+  "en": "(And so I ended up treating Shio-chan to shaved ice.)",
   "box": "message"
  },
  {
   "id": "ev0123-114",
   "jp": "（まあ、ふたりの命を救ったと考えれば\\n　安いもんだけどさ‥‥。）",
-  "en": "",
+  "en": "(Well, if you think of it as having saved two lives, it's a bargain...)",
   "box": "message"
  },
  {
   "id": "ev0123-115",
   "jp": "しっかり食べなよ、水分抜けてんだからさ。\\n‥‥足りなかったら、おかわりしてもいいし。",
-  "en": "",
+  "en": "Eat up, you've sweated out a lot of water. ...And if that's not enough, you can have seconds.",
   "box": "message"
  },
  {
   "id": "ev0123-116",
   "jp": "じゃあ、氷あずきフロートスペシャルひとつ追加で！",
-  "en": "",
+  "en": "Then one more, please! A Red Bean Shaved Ice Float Special!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-119",
   "jp": "はーい！\\n氷あずきフロートスペシャル一丁！",
-  "en": "",
+  "en": "Coming right up! One Red Bean Shaved Ice Float Special!",
   "box": "message",
   "speaker": "店員"
  },
  {
   "id": "ev0123-120",
   "jp": "せめて、氷いちご程度にしてくれないかな‥‥。\\n庶民の懐は、とーっても苦しいんだぞ？",
-  "en": "",
+  "en": "Couldn't you at least settle for a strawberry one...? Us common folk have veeery thin wallets, you know.",
   "box": "message"
  },
  {
   "id": "ev0123-121",
   "jp": "うん、わかった！　じゃあ、３杯目はそれにするね！",
-  "en": "",
+  "en": "Okay, got it! That'll be my third one, then!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0123-225",
   "jp": "史緒ちゃんこそ",
-  "en": "",
+  "en": "Look who's talking, Shio-chan",
   "box": "choice"
  },
  {
   "id": "ev0123-226",
   "jp": "引き分けにしない？",
-  "en": "",
+  "en": "Call it a draw?",
   "box": "choice"
  },
  {
   "id": "ev0123-227",
   "jp": "‥‥ギブアップするよ",
-  "en": "",
+  "en": "...I give up",
   "box": "choice"
  }
 ]

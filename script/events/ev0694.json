@@ -2,79 +2,79 @@
  {
   "id": "ev0694-23",
   "jp": "あれ？　アリアどうしたの。\\n僕になにか用かな。",
-  "en": "",
+  "en": "Huh? What's up, Aria? Do you need me for something?",
   "box": "message"
  },
  {
   "id": "ev0694-25",
   "jp": "その通りなのだ！　今日は、\\n{given}の前世を占ってやろうと思ってな。",
-  "en": "",
+  "en": "Precisely! Today I thought that I would divine your past life, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0694-26",
   "jp": "ぜ、前世！？　いいよ別に‥‥。\\n（見られて嬉しいものじゃあないし‥‥。）",
-  "en": "",
+  "en": "M-My past life!? No, that's really okay... (It's not exactly something I'd be happy to have looked at...)",
   "box": "message"
  },
  {
   "id": "ev0694-27",
   "jp": "そうはいかないのだ！\\n前世を占うことによって‥‥",
-  "en": "",
+  "en": "That will not do! By divining your past life...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0694-28",
   "jp": "わたしと{given}に、前世からの\\n縁があると証明したいのだ！",
-  "en": "",
+  "en": "I wish to prove that you and I share a bond from a past life, {given}!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0694-29",
   "jp": "（前世からの縁って‥‥オカルトすぎる。\\n　ま、ますます見られたくねー！）",
-  "en": "",
+  "en": "(A bond from a past life...? That's way too occult. N-Now I want her to look even less!)",
   "box": "message"
  },
  {
   "id": "ev0694-30",
   "jp": "では、始めるぞ‥‥。",
-  "en": "",
+  "en": "Then I shall begin...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0694-32",
   "jp": "（そして、こちらの意思は\\n　完全無視なわけね‥‥。）",
-  "en": "",
+  "en": "(And I see my own wishes are being completely ignored...)",
   "box": "message"
  },
  {
   "id": "ev0694-33",
   "jp": "むっ！　段々と見えてきたぞ！\\nふむ、{given}の前世は‥‥",
-  "en": "",
+  "en": "Mm! It is gradually coming into view! Hmm, {given}'s past life was...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0694-34",
   "jp": "あっ！　いやあ残念だなあ～。\\n次の授業の準備しないと。じゃ！",
-  "en": "",
+  "en": "Oh! Aw, man, what a shame~ I've got to get ready for my next class. See ya!",
   "box": "message"
  },
  {
   "id": "ev0694-35",
   "jp": "待つのだ！　立ち止まって、\\nもっと見せるのだーっ！",
-  "en": "",
+  "en": "Wait! Stop where you are and let me see mooore!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0694-36",
   "jp": "（ごめんアリア‥‥正直それは\\n　ちょっと知りたくないからさ‥‥。）",
-  "en": "",
+  "en": "(Sorry, Aria... Honestly, that's something I'd rather not know...)",
   "box": "message"
  }
 ]

@@ -2,199 +2,199 @@
  {
   "id": "ev0368-24",
   "jp": "‥‥史緒ちゃん、こんな所でヴァイスかい？",
-  "en": "",
+  "en": "...Shio-chan, you're playing Weiss in a place like this?",
   "box": "message"
  },
  {
   "id": "ev0368-25",
   "jp": "うん！\\nいい作戦が急に頭にピピンとひらめいちゃってね！",
-  "en": "",
+  "en": "Yep! A great strategy just went ping in my head, all of a sudden!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0368-27",
   "jp": "それで、即トライってわけか‥‥。\\n（こういうアクティブさは見習わなきゃな。）",
-  "en": "",
+  "en": "So you're trying it out on the spot... (I could learn a thing or two from how active she is.)",
   "box": "message"
  },
  {
   "id": "ev0368-28",
   "jp": "ねえ、{given}君、カードゲームしよ！",
-  "en": "",
+  "en": "Hey, {given}-kun, let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0368-29",
   "jp": "うん、わかった。やろっか。",
-  "en": "",
+  "en": "Okay, got it. Let's play.",
   "box": "message"
  },
  {
   "id": "ev0368-30",
   "jp": "わーい、やったあ！　ありがとう、{given}君！",
-  "en": "",
+  "en": "Yaaay, all right! Thank you, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0368-32",
   "jp": "ここ寒いじゃん。場所変えようよ。",
-  "en": "",
+  "en": "It's cold here. Let's go somewhere else.",
   "box": "message"
  },
  {
   "id": "ev0368-33",
   "jp": "ダメだよ！　１歩でも歩いたら、\\nせっかくの作戦、忘れちゃうもん！",
-  "en": "",
+  "en": "No way! If I take even one step, I'll forget my brand-new strategy!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0368-35",
   "jp": "そんな頼りないの！？\\n（ニワトリ以下かよ‥‥。）",
-  "en": "",
+  "en": "Your memory's that shaky!? (That's worse than a chicken's...)",
   "box": "message"
  },
  {
   "id": "ev0368-36",
   "jp": "‥‥まあ、そーゆー事情ならしょうがないなあ。\\nわかったよ、ここでやろう。",
-  "en": "",
+  "en": "...Well, if that's how it is, I guess it can't be helped. All right, let's play here.",
   "box": "message"
  },
  {
   "id": "ev0368-37",
   "jp": "やだよ、こんな場所で。寒いし、足痛いし。",
-  "en": "",
+  "en": "No way, not in a place like this. It's cold, and my legs hurt.",
   "box": "message"
  },
  {
   "id": "ev0368-38",
   "jp": "そんなこと言わないで、しよーよ、ねっ？\\n哀れ人を助けると思って。",
-  "en": "",
+  "en": "Don't say that, let's play, okay? Think of it as helping a poor, wretched soul.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0368-40",
   "jp": "哀れ人って‥‥。",
-  "en": "",
+  "en": "A poor, wretched soul...",
   "box": "message"
  },
  {
   "id": "ev0368-41",
   "jp": "もう、しょうがないなあ‥‥。\\nわかったよ、やるよ。‥‥でも、１回だけだよ？",
-  "en": "",
+  "en": "Oh, all right already... Fine, I'll play. ...But just one game, okay?",
   "box": "message"
  },
  {
   "id": "ev0368-42",
   "jp": "（‥‥あれ、誰か来る？）",
-  "en": "",
+  "en": "(...Huh, is somebody coming?)",
   "box": "message"
  },
  {
   "id": "ev0368-44",
   "jp": "あら、こんな所でヴァイスシュヴァルツですか？",
-  "en": "",
+  "en": "Oh my, Weiss Schwarz in a place like this?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0368-46",
   "jp": "ははは、ええ、まあ‥‥。",
-  "en": "",
+  "en": "Hahaha, yes, well...",
   "box": "message"
  },
  {
   "id": "ev0368-47",
   "jp": "あまり冷えないように気をつけてくださいね。",
-  "en": "",
+  "en": "Please be careful not to catch a chill.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0368-49",
   "jp": "うわっぷ！\\n（口と目に砂が‥‥。）",
-  "en": "",
+  "en": "Bwah! (There's sand in my mouth and my eyes...)",
   "box": "message"
  },
  {
   "id": "ev0368-50",
   "jp": "ふたりとも、大丈夫ですか？",
-  "en": "",
+  "en": "Are you two all right?",
   "box": "message"
  },
  {
   "id": "ev0368-51",
   "jp": "ええ、大丈夫ですわ。",
-  "en": "",
+  "en": "Yes, I am quite all right.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0368-52",
   "jp": "私の方も大丈‥‥あれ？",
-  "en": "",
+  "en": "I'm all righ... Huh?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0368-53",
   "jp": "どうかしたの、史緒ちゃん？",
-  "en": "",
+  "en": "What's wrong, Shio-chan?",
   "box": "message"
  },
  {
   "id": "ev0368-54",
   "jp": "並べてあったカードが１枚も‥‥。",
-  "en": "",
+  "en": "The cards I had laid out... there's not a single one left...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0368-55",
   "jp": "あっ、あそこですわ！",
-  "en": "",
+  "en": "Ah, over there!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0368-56",
   "jp": "うわああ～～ん！！\\nあんな高いとこを飛んでるよ～～！！",
-  "en": "",
+  "en": "Waaaaaah!! They're flying way up hiiigh!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0368-58",
   "jp": "（空から落ちてくるカードを拾い集めてるうちに、\\n　史緒ちゃんのひらめきは消えてしまったそうだ。）",
-  "en": "",
+  "en": "(By the time we'd gathered up all the cards falling out of the sky, Shio-chan's flash of inspiration had vanished, or so she says.)",
   "box": "message"
  },
  {
   "id": "ev0368-59",
   "jp": "（ご愁傷様‥‥。）",
-  "en": "",
+  "en": "(My condolences...)",
   "box": "message"
  },
  {
   "id": "ev0368-144",
   "jp": "うん、やろっか",
-  "en": "",
+  "en": "Okay, let's play",
   "box": "choice"
  },
  {
   "id": "ev0368-145",
   "jp": "場所を変えようよ",
-  "en": "",
+  "en": "Let's go somewhere else",
   "box": "choice"
  },
  {
   "id": "ev0368-146",
   "jp": "やだよ‥‥",
-  "en": "",
+  "en": "No way...",
   "box": "choice"
  }
 ]

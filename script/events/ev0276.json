@@ -305,96 +305,96 @@
  {
   "id": "ev0276-94",
   "jp": "まあ、戦国武将は永遠のヒーロー。\\n一騎打ちのロマンは現代も脈打ってるんすね～。",
-  "en": "",
+  "en": "Well, Sengoku warlords are eternal heroes. The romance of the duel still gets hearts poundin' even today, huh?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-96",
   "jp": "一騎打ちのロマン？",
-  "en": "",
+  "en": "The romance of the duel?",
   "box": "message"
  },
  {
   "id": "ev0276-97",
   "jp": "日本人なのに自国の歴史も知らないんすかあ？\\nやれやれ。",
-  "en": "",
+  "en": "You're Japanese and ya don't even know your own country's history? Good grief.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-99",
   "jp": "戦国時代は、\\n武将同士の一騎打ちで領地を奪いあったんすよ♪",
-  "en": "",
+  "en": "In the Sengoku period, the warlords fought each other one-on-one for territory, ya know♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-101",
   "jp": "{eg}‥‥。\\n対戦格ゲーの設定を真に受けちゃダメだよ‥‥。",
-  "en": "",
+  "en": "{eg}... You shouldn't take the backstory of a fighting game as fact...",
   "box": "message"
  },
  {
   "id": "ev0276-102",
   "jp": "はあーっ、今日はマジ楽しかったっすよ！",
-  "en": "",
+  "en": "Whew, today was seriously fun!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-104",
   "jp": "ははっ、それはよかった。\\n僕も案内した甲斐があったよ。",
-  "en": "",
+  "en": "Haha, I'm glad to hear it. That makes showing you around worth it.",
   "box": "message"
  },
  {
   "id": "ev0276-105",
   "jp": "さっそくブログを更新しなくちゃ！\\n‥‥ってことで、{given}さん、まったねー！",
-  "en": "",
+  "en": "I've gotta go update my blog right away! ...So with that, {given}-san, see ya laterrr!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-107",
   "jp": "（コスプレにゲームにブログか‥‥。\\n　{eg}って、バイタリティあるよなあ。）",
-  "en": "",
+  "en": "(Cosplay, games, and a blog... {eg} sure is full of energy.)",
   "box": "message"
  },
  {
   "id": "ev0276-108",
   "jp": "（それはそうと、{eg}のブログ、どんなんだろ？\\n　今度、アドレスを教えてもらおっかな‥‥。）",
-  "en": "",
+  "en": "(Come to think of it, I wonder what {eg}'s blog is like. Maybe I'll ask her for the address sometime...)",
   "box": "message"
  },
  {
   "id": "ev0276-209",
   "jp": "迷子になってるんじゃ",
-  "en": "",
+  "en": "Maybe she got lost",
   "box": "choice"
  },
  {
   "id": "ev0276-210",
   "jp": "ナンパされてるんじゃ",
-  "en": "",
+  "en": "Maybe some guy's hitting on her",
   "box": "choice"
  },
  {
   "id": "ev0276-211",
   "jp": "紙が切れてたんじゃ",
-  "en": "",
+  "en": "Maybe there's no toilet paper",
   "box": "choice"
  },
  {
   "id": "ev0276-228",
   "jp": "よくできてるね",
-  "en": "",
+  "en": "It's really well made",
   "box": "choice"
  },
  {
   "id": "ev0276-230",
   "jp": "刀はニセモノだよね？",
-  "en": "",
+  "en": "The sword's a fake, right?",
   "box": "choice"
  }
 ]

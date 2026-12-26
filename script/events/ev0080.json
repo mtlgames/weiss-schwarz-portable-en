@@ -2,242 +2,242 @@
  {
   "id": "ev0080-19",
   "jp": "（学練も近いし、今日はカツサンドにしてみた。\\n　さて、どこで食べよっかなっと‥‥。）",
-  "en": "",
+  "en": "(The Practice Meet's coming up, so I went with a cutlet sandwich today. Now, where should I eat it...?)",
   "box": "message"
  },
  {
   "id": "ev0080-22",
   "jp": "（おっ‥‥あそこにいるのは呉尾先輩じゃん。）",
-  "en": "",
+  "en": "(Oh... That's Kureo-senpai over there.)",
   "box": "message"
  },
  {
   "id": "ev0080-23",
   "jp": "先輩、一緒にお昼しませんか？",
-  "en": "",
+  "en": "Senpai, want to have lunch together?",
   "box": "message"
  },
  {
   "id": "ev0080-25",
   "jp": "あ‥‥こっちに来てはいけません！",
-  "en": "",
+  "en": "Ah... You mustn't come over here!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0080-27",
   "jp": "‥‥はい？\\n（なんで赤い顔してるんだ？）",
-  "en": "",
+  "en": "...What? (Why's her face all red?)",
   "box": "message"
  },
  {
   "id": "ev0080-28",
   "jp": "あの‥‥なにかあるんですか？",
-  "en": "",
+  "en": "Um... Is there something over there?",
   "box": "message"
  },
  {
   "id": "ev0080-29",
   "jp": "な、なにもありませんわ！\\nで、で、ですから来ないでくださる‥‥！？",
-  "en": "",
+  "en": "N-No, there is nothing at all! S-S-So would you please stay away...!?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0080-30",
   "jp": "（絶対、なにかあるに違いない‥‥。\\n　よし、進軍あるのみ！！）",
-  "en": "",
+  "en": "(There's definitely something there... All right, full speed ahead!!)",
   "box": "message"
  },
  {
   "id": "ev0080-31",
   "jp": "ああっ、見てはダメですよ！",
-  "en": "",
+  "en": "Oh, no, you mustn't look!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0080-33",
   "jp": "ダメって‥‥ほんと、なんにもないんですけど？\\n強いて言えば、つながってるアゲハが‥‥。",
-  "en": "",
+  "en": "Mustn't...? But there's really nothing here. Well, except for those two swallowtails stuck together...",
   "box": "message"
  },
  {
   "id": "ev0080-34",
   "jp": "だから、来ないでって言ったのに‥‥。\\n‥‥{family}君のエッチ！",
-  "en": "",
+  "en": "That is why I told you not to come... ...{family}-kun, you naughty boy!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0080-37",
   "jp": "事情はよくわかりませんけど、わかりました。\\nじゃあ、僕は戻りますね‥‥。",
-  "en": "",
+  "en": "I don't really know what's going on, but okay. I'll head back, then...",
   "box": "message"
  },
  {
   "id": "ev0080-38",
   "jp": "はい、そうしてください‥‥。",
-  "en": "",
+  "en": "Yes, please do...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0080-40",
   "jp": "ごちそうさまっと‥‥。",
-  "en": "",
+  "en": "Phew, that was good...",
   "box": "message"
  },
  {
   "id": "ev0080-41",
   "jp": "（それにしても、さっきのは何だったんだろ？\\n　‥‥まさか、嫌われたとか？）",
-  "en": "",
+  "en": "(Still, what was that all about earlier? ...Don't tell me she hates me now?)",
   "box": "message"
  },
  {
   "id": "ev0080-42",
   "jp": "（なにかしたか、僕？\\n　身に覚えはないけど、嫌われる要因なら‥‥）",
-  "en": "",
+  "en": "(Did I do something? Nothing comes to mind, but if it's reasons to hate me...)",
   "box": "message"
  },
  {
   "id": "ev0080-43",
   "jp": "あ、あの‥‥{family}君‥‥。",
-  "en": "",
+  "en": "U-Um... {family}-kun...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0080-45",
   "jp": "呉尾先輩‥‥どうしたんですか？",
-  "en": "",
+  "en": "Kureo-senpai... What's wrong?",
   "box": "message"
  },
  {
   "id": "ev0080-46",
   "jp": "さっきは私の言う通りにしてくれて、\\nありがとうございました。",
-  "en": "",
+  "en": "Thank you for doing as I asked earlier.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0080-48",
   "jp": "いえ、べつにお礼を言われる程のことは‥‥。\\nそれより、なにがあったんですか、中庭に？",
-  "en": "",
+  "en": "No, it's nothing you need to thank me for... But what was there, anyway? In the courtyard, I mean.",
   "box": "message"
  },
  {
   "id": "ev0080-49",
   "jp": "えっ？　えっと‥‥あの‥‥\\nアゲハチョウが‥‥ごにょごにょ‥‥",
-  "en": "",
+  "en": "Oh? Um... Well... The swallowtail butterflies were... mumble, mumble...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0080-50",
   "jp": "はい？　アゲハがどうかしたんですか？",
-  "en": "",
+  "en": "Sorry? What about the swallowtails?",
   "box": "message"
  },
  {
   "id": "ev0080-51",
   "jp": "‥‥その‥‥ええっと‥‥\\nオスとメスとで‥‥もごもご‥‥",
-  "en": "",
+  "en": "...They were... um... a male and a female, and... murmur, murmur...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0080-52",
   "jp": "オスとメスのアゲハがいたんですね。\\nあの‥‥それが、どうかしたんですか？",
-  "en": "",
+  "en": "So there was a male and a female swallowtail. Um... What about them?",
   "box": "message"
  },
  {
   "id": "ev0080-53",
   "jp": "これ以上は言えません！　{family}君のエッチ！",
-  "en": "",
+  "en": "I cannot say any more than that! {family}-kun, you naughty boy!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0080-54",
   "jp": "（呉尾先輩の様子、明らかに変だ‥‥。\\n　まさか、直射日光にやられて‥‥！？）",
-  "en": "",
+  "en": "(Kureo-senpai's clearly acting strange... Don't tell me it's sunstroke...!?)",
   "box": "message"
  },
  {
   "id": "ev0080-55",
   "jp": "大丈夫ですか、先輩！？\\n具合が悪いなら保健室に行きましょう！",
-  "en": "",
+  "en": "Are you all right, senpai!? If you're not feeling well, let's go to the infirmary!",
   "box": "message"
  },
  {
   "id": "ev0080-56",
   "jp": "ああっ、来てはダメです！",
-  "en": "",
+  "en": "Oh, no, you mustn't come here!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0080-57",
   "jp": "はい？\\n‥‥いったい、なにがどうしたんですか？",
-  "en": "",
+  "en": "What? ...What on earth is going on?",
   "box": "message"
  },
  {
   "id": "ev0080-58",
   "jp": "はっ！？　そっちを見てはいけません！",
-  "en": "",
+  "en": "Hah!? You mustn't look over there!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0080-59",
   "jp": "いけませんって‥‥なんにもないじゃないですか。\\n強いて言えば、つながってるアゲハが‥‥。",
-  "en": "",
+  "en": "Mustn't...? But there's nothing there. Well, except for those two swallowtails stuck together...",
   "box": "message"
  },
  {
   "id": "ev0080-60",
   "jp": "‥‥‥‥{family}君のエッチ。",
-  "en": "",
+  "en": "......{family}-kun, you naughty boy.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0080-61",
   "jp": "（このやり取りをチラ見していた奴が流した噂が\\n　学園中を駆け巡るのに、時間は掛からなかった。）",
-  "en": "",
+  "en": "(Someone had been sneaking glances at all this, and it didn't take long for the rumor they started to race through the whole academy.)",
   "box": "message"
  },
  {
   "id": "ev0080-62",
   "jp": "（しかも、\\n　無いこと無いこと尾ヒレが付きまくって‥‥。）",
-  "en": "",
+  "en": "(And to make things worse, it just kept growing, with not one word of truth in it...)",
   "box": "message"
  },
  {
   "id": "ev0080-63",
   "jp": "（断じて言うけど、\\n　僕は先輩にエッチなことはしてないぞ！）",
-  "en": "",
+  "en": "(Let me state for the record that I did nothing naughty to senpai whatsoever!)",
   "box": "message"
  },
  {
   "id": "ev0080-156",
   "jp": "なにかあるに違いない",
-  "en": "",
+  "en": "There's definitely something there",
   "box": "choice"
  },
  {
   "id": "ev0080-157",
   "jp": "立ち去ろう",
-  "en": "",
+  "en": "Leave",
   "box": "choice"
  },
  {
   "id": "ev0080-158",
   "jp": "呉尾先輩が心配",
-  "en": "",
+  "en": "I'm worried about Kureo-senpai",
   "box": "choice"
  }
 ]

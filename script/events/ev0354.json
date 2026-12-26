@@ -2,542 +2,542 @@
  {
   "id": "ev0354-23",
   "jp": "（さて、ホームルームも終わったし、\\n　そろそろ帰るかなっと‥‥。）",
-  "en": "",
+  "en": "(Well, homeroom's over, so I guess it's about time to head back...)",
   "box": "message"
  },
  {
   "id": "ev0354-27",
   "jp": "あっ、{family}君。",
-  "en": "",
+  "en": "Oh, {family}-kun.",
   "box": "message",
   "speaker": "翠子の声"
  },
  {
   "id": "ev0354-29",
   "jp": "（やっべ、思わず立ち止まっちまったよ。\\n　‥‥でも、ここで振り向いたら負けな気がする。）",
-  "en": "",
+  "en": "(Crap, I stopped without thinking. ...But I feel like if I turn around now, I lose.)",
   "box": "message"
  },
  {
   "id": "ev0354-30",
   "jp": "（しかし、{given}は回り込まれた。）",
-  "en": "",
+  "en": "(But {given}'s escape was cut off!)",
   "box": "message"
  },
  {
   "id": "ev0354-32",
   "jp": "ちょうどよかったわ。\\nこの荷物、体育倉庫まで運んで欲しいんだけど。",
-  "en": "",
+  "en": "Perfect timing. I'd like you to carry these things to the gym storage room.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-34",
   "jp": "（語尾に、？マークが付かないことから察すると、\\n　どうやらこれは命令形のようだ‥‥。）",
-  "en": "",
+  "en": "(Judging by the lack of a question mark at the end, that would seem to be an order...)",
   "box": "message"
  },
  {
   "id": "ev0354-35",
   "jp": "どうしても僕じゃなきゃダメ？\\n（敢えて{given}は抗ってみた。）",
-  "en": "",
+  "en": "Does it absolutely have to be me? ({given} dared to resist.)",
   "box": "message"
  },
  {
   "id": "ev0354-36",
   "jp": "教室に男子はあなたしか残ってなかったでしょう？\\n私は体育教官室に運ぶ荷物があるから駄目だし。",
-  "en": "",
+  "en": "You were the only boy left in the classroom, weren't you? And I can't, because I have things to take to the PE teachers' office.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-37",
   "jp": "‥‥わかったよ。‥‥で、どれを運ぶの？\\n（{given}の抵抗は終わった。）",
-  "en": "",
+  "en": "...Okay, okay. ...So, which ones do I carry? ({given}'s resistance ended.)",
   "box": "message"
  },
  {
   "id": "ev0354-39",
   "jp": "任務完了っと‥‥。",
-  "en": "",
+  "en": "Mission accomplished...",
   "box": "message"
  },
  {
   "id": "ev0354-40",
   "jp": "（あれ？　天珀さんがいない。\\n　‥‥もしかして、ひとりで帰っちゃったのかな？）",
-  "en": "",
+  "en": "(Huh? Ameku-san isn't here. ...Don't tell me she went back on her own?)",
   "box": "message"
  },
  {
   "id": "ev0354-41",
   "jp": "（待ってるって言ってたのに、冷たいよな。）",
-  "en": "",
+  "en": "(That's cold. She said she'd wait for me.)",
   "box": "message"
  },
  {
   "id": "ev0354-42",
   "jp": "（‥‥って、ボヤいててもしょうがない。\\n　僕も寮に帰るかな。）",
-  "en": "",
+  "en": "(...Well, no use grumbling. Guess I'll head back to the dorm, too.)",
   "box": "message"
  },
  {
   "id": "ev0354-43",
   "jp": "いけないのは、あなたたちでしょう！",
-  "en": "",
+  "en": "You are the ones in the wrong!",
   "box": "message",
   "speaker": "翠子の声"
  },
  {
   "id": "ev0354-44",
   "jp": "（あの語尾に、？マークが付かない断言口調‥‥。\\n　間違いない、天珀さんだ。）",
-  "en": "",
+  "en": "(That assertive tone, without a question mark at the end... No doubt about it, that's Ameku-san.)",
   "box": "message"
  },
  {
   "id": "ev0354-45",
   "jp": "（たしか、体育館の裏の方から聞こえたけど‥‥。）",
-  "en": "",
+  "en": "(I think it came from behind the gym...)",
   "box": "message"
  },
  {
   "id": "ev0354-46",
   "jp": "（‥‥とりあえず、行ってみるか。）",
-  "en": "",
+  "en": "(...Anyway, let's go and see.)",
   "box": "message"
  },
  {
   "id": "ev0354-47",
   "jp": "（いた！\\n　って、なんだ？　女子４人に囲まれてるけど？）",
-  "en": "",
+  "en": "(There she is! Wait, what's this? Four girls have her surrounded?)",
   "box": "message"
  },
  {
   "id": "ev0354-49",
   "jp": "２年のクセに態度でかいんだよ、あんた。",
-  "en": "",
+  "en": "You've got a real attitude for a second-year, you know that?",
   "box": "message",
   "speaker": "３年生女子生徒Ａ"
  },
  {
   "id": "ev0354-51",
   "jp": "アタシらの制服、なんか文句あんの？",
-  "en": "",
+  "en": "You got some kinda problem with our uniforms?",
   "box": "message",
   "speaker": "３年生女子生徒Ｂ"
  },
  {
   "id": "ev0354-52",
   "jp": "先輩方の物は明らかに校則違反です！\\n直ちに改めてください！",
-  "en": "",
+  "en": "What you are wearing is a clear violation of school rules! Please correct it immediately!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-54",
   "jp": "はあっ？　なにその命令口調？\\nそれが上級生に対する口の利き方なわけぇ？",
-  "en": "",
+  "en": "Excuse me? What's with the bossy tone? Is that any way to talk to your seniors, huuuh?",
   "box": "message",
   "speaker": "３年生女子生徒Ｃ"
  },
  {
   "id": "ev0354-56",
   "jp": "前っから、あんたのこと、\\n気に入らなかったんだよね～。",
-  "en": "",
+  "en": "Y'know, I've never liked you, not from the staaart.",
   "box": "message",
   "speaker": "３年生女子生徒Ｄ"
  },
  {
   "id": "ev0354-57",
   "jp": "気に入らなくても結構です。\\n規律の乱れを正すのが私の役割ですから！",
-  "en": "",
+  "en": "You are welcome to dislike me. My role is to correct breaches of discipline!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-58",
   "jp": "ねえ、誰かソーイングセット持ってない？",
-  "en": "",
+  "en": "Hey, anybody got a sewing kit?",
   "box": "message",
   "speaker": "３年生女子生徒Ａ"
  },
  {
   "id": "ev0354-59",
   "jp": "あっ、アタシ持ってるよ。ほら、ハサミ。",
-  "en": "",
+  "en": "Oh, I've got one. Here, scissors.",
   "box": "message",
   "speaker": "３年生女子生徒Ｂ"
  },
  {
   "id": "ev0354-60",
   "jp": "天珀さんさあ‥‥\\nそこまで伸ばすのに、どれくらい掛かったぁ？",
-  "en": "",
+  "en": "Say, Ameku-san... How long did it take you to grow it out like thaaat?",
   "box": "message",
   "speaker": "３年生女子生徒Ａ"
  },
  {
   "id": "ev0354-61",
   "jp": "なにをする気ですか！？",
-  "en": "",
+  "en": "What do you intend to do!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-62",
   "jp": "決まってるでしょ？\\n夏っぽく、丸刈りにしてあげるのよ。",
-  "en": "",
+  "en": "Isn't it obvious? We're gonna give you a nice summery buzz cut.",
   "box": "message",
   "speaker": "３年生女子生徒Ａ"
  },
  {
   "id": "ev0354-64",
   "jp": "（天珀さんの大ピンチだけど‥‥どうしよう‥‥？\\n　助けに行って、どうにか出来る自信ないし‥‥。）",
-  "en": "",
+  "en": "(Ameku-san's in big trouble... What do I do...? I'm not confident I could do anything even if I went in to help...)",
   "box": "message"
  },
  {
   "id": "ev0354-65",
   "jp": "（そうだ！　ニセの情報を流そう！\\n　そうすれば、きっと‥‥。）",
-  "en": "",
+  "en": "(I know! I'll spread some false information! If I do that, then surely...)",
   "box": "message"
  },
  {
   "id": "ev0354-66",
   "jp": "先生、こっちです！　ほら、あそこでイジメがっ！",
-  "en": "",
+  "en": "Sensei, this way! Look, there's bullying going on over there!",
   "box": "message"
  },
  {
   "id": "ev0354-67",
   "jp": "ええいっ、チクリん坊か‥‥。",
-  "en": "",
+  "en": "Dammit, some little snitch...",
   "box": "message",
   "speaker": "３年生女子生徒Ｃ"
  },
  {
   "id": "ev0354-68",
   "jp": "‥‥仕方ない、引き上げるよ、みんな！",
-  "en": "",
+  "en": "...Oh well. We're pulling out, everybody!",
   "box": "message",
   "speaker": "３年生女子生徒Ａ"
  },
  {
   "id": "ev0354-69",
   "jp": "こんなとこで退学なんて、まっぴらだしね。",
-  "en": "",
+  "en": "No way am I getting expelled over something like this.",
   "box": "message",
   "speaker": "３年生女子生徒Ｂ"
  },
  {
   "id": "ev0354-70",
   "jp": "覚えてなさいよ～っ！",
-  "en": "",
+  "en": "You'll pay for thiiis!",
   "box": "message",
   "speaker": "３年生女子生徒Ｄ"
  },
  {
   "id": "ev0354-71",
   "jp": "ふう～‥‥。",
-  "en": "",
+  "en": "Phew...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-73",
   "jp": "天珀さん、大丈夫！？",
-  "en": "",
+  "en": "Ameku-san, are you okay!?",
   "box": "message"
  },
  {
   "id": "ev0354-74",
   "jp": "え、ええ‥‥まあ‥‥。",
-  "en": "",
+  "en": "Y-Yes... More or less...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-75",
   "jp": "大事がなくてよかったよ‥‥。",
-  "en": "",
+  "en": "I'm glad it didn't turn into anything serious...",
   "box": "message"
  },
  {
   "id": "ev0354-76",
   "jp": "あ、あれくらい、いざとなれば、\\n私ひとりでも切り抜けられたわよ！",
-  "en": "",
+  "en": "I-If it had come down to it, I could have gotten through something like that all by myself!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-77",
   "jp": "へっ？　そうなの？\\n（とても、そのようには見えなかったけど‥‥。）",
-  "en": "",
+  "en": "Huh? Really? (It sure didn't look that way to me...)",
   "box": "message"
  },
  {
   "id": "ev0354-78",
   "jp": "でもまあ、その手間が省けたわけだし、\\n一応、感謝はしておくわ。",
-  "en": "",
+  "en": "But well, you did save me the trouble, so I suppose I'll offer you my thanks.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-82",
   "jp": "あ、あのさ‥‥。",
-  "en": "",
+  "en": "U-Um, listen...",
   "box": "message"
  },
  {
   "id": "ev0354-83",
   "jp": "‥‥なによ？",
-  "en": "",
+  "en": "...What is it?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-84",
   "jp": "君にとって、余計なお世話かもしれないけど、\\n女子寮の手前まで送るよ。",
-  "en": "",
+  "en": "This might be none of my business, but let me walk you as far as the girls' dorm.",
   "box": "message"
  },
  {
   "id": "ev0354-86",
   "jp": "これでも、一応、ナイトを目指してるわけだしさ。",
-  "en": "",
+  "en": "I mean, I am sort of aiming to be a Knight and all.",
   "box": "message"
  },
  {
   "id": "ev0354-87",
   "jp": "‥‥そ、そういうことなら仕方ないわね。\\n送らせてあげるわ。",
-  "en": "",
+  "en": "...W-Well, if that's the reason, it can't be helped. I'll allow you to walk me back.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-88",
   "jp": "それじゃ、帰りますか。",
-  "en": "",
+  "en": "All right, shall we head back?",
   "box": "message"
  },
  {
   "id": "ev0354-89",
   "jp": "（幸い、天珀さんにイチャモンを付けてきた\\n　先輩たちが待ち伏せしていることはなかった。）",
-  "en": "",
+  "en": "(Luckily, the senpai who'd picked a fight with Ameku-san weren't lying in wait for us.)",
   "box": "message"
  },
  {
   "id": "ev0354-90",
   "jp": "（‥‥にしても、敵が多いよな、天珀さんって。\\n　仕方ないっちゃあ、仕方ないんだけどさ‥‥。）",
-  "en": "",
+  "en": "(...Still, Ameku-san sure has a lot of enemies. I guess that's bound to happen, but...)",
   "box": "message"
  },
  {
   "id": "ev0354-94",
   "jp": "（もう、こうなったら、神様に祈るしかない‥‥。\\n　どうか、天珀さんをお救いください‥‥。）",
-  "en": "",
+  "en": "(At this point, all I can do is pray to God... Please, save Ameku-san...)",
   "box": "message"
  },
  {
   "id": "ev0354-96",
   "jp": "なにをしておられるのですか、諸先輩方？",
-  "en": "",
+  "en": "What are you doing there, my esteemed senpai?",
   "box": "message",
   "speaker": "美波の声"
  },
  {
   "id": "ev0354-98",
   "jp": "し、柴さん‥‥。",
-  "en": "",
+  "en": "Sh-Shiba-san...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-99",
   "jp": "（やった、神様、ありがとう！）",
-  "en": "",
+  "en": "(Yes! Thank you, God!)",
   "box": "message"
  },
  {
   "id": "ev0354-101",
   "jp": "それ以上の狼藉を働くと仰せられるのなら、\\nこの私がお相手致します。",
-  "en": "",
+  "en": "If you mean to commit any further outrage, then I myself shall be your opponent.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0354-103",
   "jp": "あ‥‥いえ、柴さんを相手にだなんて、そんな‥‥。\\nね、ねえ、皆さん？",
-  "en": "",
+  "en": "Ah... Oh no, take you on, Shiba-san? We'd never... R-Right, everyone?",
   "box": "message",
   "speaker": "３年生女子生徒Ａ"
  },
  {
   "id": "ev0354-104",
   "jp": "そ、そうですとも‥‥。それに、私たちが\\nいじめなどするわけがないじゃないですかぁ‥‥。",
-  "en": "",
+  "en": "Th-That's right... Besides, there's no way we'd ever bully anybody, now is theeere...?",
   "box": "message",
   "speaker": "３年生女子生徒Ｂ"
  },
  {
   "id": "ev0354-105",
   "jp": "‥‥でしたら、\\n今日のところはお引き取りを願います‥‥。",
-  "en": "",
+  "en": "...In that case, I must ask you to withdraw for today...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0354-106",
   "jp": "そ、そうね‥‥。\\nじゃあ、皆さん、帰りますわよ。",
-  "en": "",
+  "en": "Y-Yes, of course... Well then, everyone, let us be going.",
   "box": "message",
   "speaker": "３年生女子生徒Ａ"
  },
  {
   "id": "ev0354-107",
   "jp": "御機嫌よう‥‥。",
-  "en": "",
+  "en": "Good day to you...",
   "box": "message",
   "speaker": "３年生女子生徒Ｄ"
  },
  {
   "id": "ev0354-108",
   "jp": "ケガはないか、天珀さん？",
-  "en": "",
+  "en": "Are you hurt, Ameku-san?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0354-109",
   "jp": "余計なお世話だったかもしれないが、\\nああいうのは看過できない性格なものでな‥‥。",
-  "en": "",
+  "en": "Perhaps I meddled where I was not needed, but it is not in my nature to overlook such things...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0354-110",
   "jp": "ええ、わかってるわ、長い付き合いだもの。",
-  "en": "",
+  "en": "Yes, I know. We've known each other a long time, after all.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-111",
   "jp": "お世話ついでにもうひとつ。\\n‥‥今日はまっすぐ寮に帰ってくれないか。",
-  "en": "",
+  "en": "Then allow me to meddle once more. ...Will you go straight back to the dorm today?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0354-112",
   "jp": "そうね。あの人たち、どこで待ち伏せしているか、\\nわからないものね‥‥。",
-  "en": "",
+  "en": "You're right. There's no telling where those people might be lying in wait...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-113",
   "jp": "じゃあ‥‥。",
-  "en": "",
+  "en": "Well then...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-114",
   "jp": "（ほんとによかった‥‥。）",
-  "en": "",
+  "en": "(I'm so glad that worked out...)",
   "box": "message"
  },
  {
   "id": "ev0354-115",
   "jp": "えっ？　あっ、柴さん‥‥。僕になにか‥‥？",
-  "en": "",
+  "en": "Huh? Oh, Shiba-san... Did you want something from me...?",
   "box": "message"
  },
  {
   "id": "ev0354-116",
   "jp": "‥‥いくじなし。",
-  "en": "",
+  "en": "...Coward.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0354-118",
   "jp": "（‥‥寒い。夏なのに‥‥。）",
-  "en": "",
+  "en": "(...It's cold. Even though it's summer...)",
   "box": "message"
  },
  {
   "id": "ev0354-119",
   "jp": "（こうして、この日のトラブルは、\\n　柴さんの活躍により、大事に至らずに済んだ。）",
-  "en": "",
+  "en": "(And so, thanks to Shiba-san's heroics, today's trouble ended without turning into anything serious.)",
   "box": "message"
  },
  {
   "id": "ev0354-120",
   "jp": "（‥‥でも、僕の精神は、\\n　柴さんのひと言でズタボロになったけど‥‥。）",
-  "en": "",
+  "en": "(...My spirit, on the other hand, was left in tatters by that one word from Shiba-san...)",
   "box": "message"
  },
  {
   "id": "ev0354-121",
   "jp": "（‥‥いくじなし。\\n　‥‥‥‥か。‥‥‥‥はぁ。）",
-  "en": "",
+  "en": "(...A coward, huh... ......Sigh.)",
   "box": "message"
  },
  {
   "id": "ev0354-123",
   "jp": "（いや、自信のありなしなんて関係ない！\\n　とにかく、突貫あるのみ！）",
-  "en": "",
+  "en": "(No, it doesn't matter if I'm confident or not! Just charge in, that's all there is to it!)",
   "box": "message"
  },
  {
   "id": "ev0354-124",
   "jp": "コラコラ！　そこ、なにやってんですかーっ！？",
-  "en": "",
+  "en": "Hey, hey! You there, what do you think you're doooing!?",
   "box": "message"
  },
  {
   "id": "ev0354-125",
   "jp": "やばっ、誰かに見つかった！",
-  "en": "",
+  "en": "Crap, somebody's spotted us!",
   "box": "message",
   "speaker": "３年生女子生徒Ｃ"
  },
  {
   "id": "ev0354-126",
   "jp": "でもまあ、暴力による解決をせずに済んだわけだし、\\n一応、感謝はしておくわ。‥‥あ、ありがと。",
-  "en": "",
+  "en": "But well, it was settled without resorting to violence, so I suppose I'll offer you my thanks. ...Th-Thank you.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-128",
   "jp": "どーいたしまして。",
-  "en": "",
+  "en": "You're very welcome.",
   "box": "message"
  },
  {
   "id": "ev0354-129",
   "jp": "‥‥そ、そういうことなら仕方ないわね。 \\n送らせてあげるわ。",
-  "en": "",
+  "en": "...W-Well, if that's the reason, it can't be helped. I'll allow you to walk me back.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0354-235",
   "jp": "ニセの情報を流そう！",
-  "en": "",
+  "en": "Spread false information!",
   "box": "choice"
  },
  {
   "id": "ev0354-236",
   "jp": "神に祈ろう‥‥",
-  "en": "",
+  "en": "Pray to God...",
   "box": "choice"
  },
  {
   "id": "ev0354-237",
   "jp": "助けに行かなくちゃ！",
-  "en": "",
+  "en": "I've got to go help her!",
   "box": "choice"
  }
 ]

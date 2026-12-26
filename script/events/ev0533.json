@@ -70,7 +70,7 @@
  {
   "id": "ev0533-31",
   "jp": "「はい」と「ＹＥＳ」って、\\n選択の余地なしっすか‥‥。　はい、っと。",
-  "en": "'Yes' and 'YES'? So I don't get a choice at all... Yes, there.",
+  "en": "\"Yes\" and \"YES\"? So I don't get a choice at all... Yes, there.",
   "box": "message"
  },
  {
@@ -134,28 +134,28 @@
  {
   "id": "ev0533-44",
   "jp": "今回お送りする内容は、\\n題して「購買部通信　新人歓迎特大号」",
-  "en": "Today's message is titled: 'School Store News: Newcomer Welcome Extra-Large Issue'",
+  "en": "Today's message is titled: \"School Store News: Newcomer Welcome Extra-Large Issue\"",
   "box": "message",
   "speaker": "購買部メルマガ"
  },
  {
   "id": "ev0533-45",
   "jp": "購買部では、皆さんの学力や体力アップの必需品\\n日常生活のお役に立つ「消費アイテム」や、",
-  "en": "At the School Store, we carry 'consumable items,' everyday must-haves for raising your Academics and Stamina,",
+  "en": "At the School Store, we carry \"consumable items,\" everyday must-haves for raising your Academics and Stamina,",
   "box": "message",
   "speaker": "購買部メルマガ"
  },
  {
   "id": "ev0533-46",
   "jp": "白黒学園ならでは！\\nヴァイスシュヴァルツの「カードパック」、",
-  "en": "and, only at Shirokuro Academy, 'card packs' for Weiss Schwarz,",
+  "en": "and, only at Shirokuro Academy, \"card packs\" for Weiss Schwarz,",
   "box": "message",
   "speaker": "購買部メルマガ"
  },
  {
   "id": "ev0533-47",
   "jp": "カードスリーブやプレイマットなどの、\\n「カードファイト用アイテム」などなど、",
-  "en": "as well as 'Card Fight items' like card sleeves and play mats, and much more.",
+  "en": "as well as \"Card Fight items\" like card sleeves and play mats, and much more.",
   "box": "message",
   "speaker": "購買部メルマガ"
  },

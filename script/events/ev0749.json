@@ -2,136 +2,136 @@
  {
   "id": "ev0749-19",
   "jp": "やあ、{eg}。",
-  "en": "",
+  "en": "Hey, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0749-23",
   "jp": "あっ、{given}さん。\\nもうお昼は食べ終わったんすか？",
-  "en": "",
+  "en": "Oh, {given}-san. Are ya done with lunch already?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0749-25",
   "jp": "まあね。{eg}は？",
-  "en": "",
+  "en": "Yeah. How about you, {eg}?",
   "box": "message"
  },
  {
   "id": "ev0749-26",
   "jp": "こっちも、ただ今、消化中だよん。\\n今日のチキンの甘辛焼き、美味しかったにゃあ♪",
-  "en": "",
+  "en": "I'm digestin' mine as we speak. Today's sweet and spicy grilled chicken was yummy, meow♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0749-27",
   "jp": "お昼はひとりで？　それとも誰かと？",
-  "en": "",
+  "en": "Did you eat alone? Or with somebody?",
   "box": "message"
  },
  {
   "id": "ev0749-28",
   "jp": "今日はクラスの仲良しさんたちと一緒したっすけど、\\n日によってマチマチって感じっすね。",
-  "en": "",
+  "en": "Today I ate with my pals from class, but it kinda varies from day to day.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0749-29",
   "jp": "あ、そう言えば、{eg}って、\\nアリアと同じクラスなんだよね？",
-  "en": "",
+  "en": "Oh, that reminds me. You're in the same class as Aria, aren't you, {eg}?",
   "box": "message"
  },
  {
   "id": "ev0749-30",
   "jp": "アリアとは一緒に食べたりするの？",
-  "en": "",
+  "en": "Do you ever eat with Aria?",
   "box": "message"
  },
  {
   "id": "ev0749-31",
   "jp": "私は何度も誘っちゃいるんすけど、\\nアリアちゃんは、いっつもつれない感じで‥‥。",
-  "en": "",
+  "en": "I've invited her tons of times, but Aria-chan always gives me the cold shoulder...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0749-32",
   "jp": "私はいろいろと話し掛けちゃいるんすけどね‥‥。",
-  "en": "",
+  "en": "I do try talkin' to her about all kinds of stuff, but...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0749-33",
   "jp": "それに、私のこと、名前で呼んでくれないし‥‥。",
-  "en": "",
+  "en": "And she won't call me by my name, either...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0749-34",
   "jp": "そうなんだ‥‥。ごめんね、{eg}。",
-  "en": "",
+  "en": "I see... I'm sorry, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0749-35",
   "jp": "なんで{given}さんが謝るんすか？",
-  "en": "",
+  "en": "Why are you apologizin', {given}-san?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0749-36",
   "jp": "それは‥‥その‥‥。",
-  "en": "",
+  "en": "Well... You see...",
   "box": "message"
  },
  {
   "id": "ev0749-37",
   "jp": "ふたりのカンケイ、いったい、なんなんすか？",
-  "en": "",
+  "en": "Just what is it with you two? What's your relationship?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0749-38",
   "jp": "えっ‥‥だから‥‥。",
-  "en": "",
+  "en": "Huh...? Like I said...",
   "box": "message"
  },
  {
   "id": "ev0749-39",
   "jp": "だから？",
-  "en": "",
+  "en": "Like ya said?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0749-40",
   "jp": "うう‥‥あっ、急用を思い出した！\\nじゃあね、{eg}！",
-  "en": "",
+  "en": "Urgh... Oh, I just remembered something urgent! See you, {eg}!",
   "box": "message"
  },
  {
   "id": "ev0749-41",
   "jp": "（はあ‥‥ちゃんと釈明すりゃいいんだろうけど、\\n　アリアを怒らせたら本気でヤバイ‥‥。）",
-  "en": "",
+  "en": "(Haah... I know I should just explain it to her properly, but making Aria mad would be seriously bad...)",
   "box": "message"
  },
  {
   "id": "ev0749-42",
   "jp": "（僕の本能が、そう訴えてくるんだよな‥‥。\\n　うまく説明できないけど‥‥。）",
-  "en": "",
+  "en": "(That's what my instincts are screaming at me, anyway... I can't really explain why...)",
   "box": "message"
  },
  {
   "id": "ev0749-43",
   "jp": "（はあ‥‥つくづくチキンだな、自分‥‥。）",
-  "en": "",
+  "en": "(Haah... I really am a chicken through and through...)",
   "box": "message"
  }
 ]

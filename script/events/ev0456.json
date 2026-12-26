@@ -2,79 +2,79 @@
  {
   "id": "ev0456-20",
   "jp": "襟沢先輩、お疲れさまです。\\n段々と体育祭ムードで盛り上がってきてますね。",
-  "en": "",
+  "en": "Hello, Erizawa-senpai. Everybody's getting more and more into the Sports Festival mood, aren't they?",
   "box": "message"
  },
  {
   "id": "ev0456-24",
   "jp": "体育祭ねえ。",
-  "en": "",
+  "en": "The Sports Festival, huh.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0456-26",
   "jp": "何か気のない返事ですね。",
-  "en": "",
+  "en": "You don't sound very excited.",
   "box": "message"
  },
  {
   "id": "ev0456-27",
   "jp": "いや、だって出ねーから。",
-  "en": "",
+  "en": "Well, yeah, 'cause I ain't gonna be in it.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0456-28",
   "jp": "え！？　出ないんですか？",
-  "en": "",
+  "en": "What!? You're not taking part?",
   "box": "message"
  },
  {
   "id": "ev0456-29",
   "jp": "出るわけねーだろ。\\nかったるいじゃねーか。",
-  "en": "",
+  "en": "'Course I'm not. It's a pain in the neck.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0456-31",
   "jp": "何だよ？\\nあたしが出ないのが不満なのかよ？",
-  "en": "",
+  "en": "What? Ya got a problem with me not bein' in it?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0456-32",
   "jp": "先輩は３年生だし、最後の体育祭じゃないですか。\\n思い出になると思ったんですけど。",
-  "en": "",
+  "en": "You're a third-year, so it's your last Sports Festival. I thought it would make a nice memory.",
   "box": "message"
  },
  {
   "id": "ev0456-33",
   "jp": "思い出って！　お前、小学生かよ！\\nこんな学校の思い出なんて必要ねえよ。",
-  "en": "",
+  "en": "A memory!? What are ya, a grade schooler!? I don't need any memories of a school like this.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0456-34",
   "jp": "‥‥そうですか。",
-  "en": "",
+  "en": "...I see.",
   "box": "message"
  },
  {
   "id": "ev0456-35",
   "jp": "あたし、これからやることがあるんだけど。\\n一人にしてもらえっかな。",
-  "en": "",
+  "en": "I got somethin' I need to do now. Mind leavin' me alone?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0456-36",
   "jp": "ああ、すみません。\\nそれでは、失礼します。",
-  "en": "",
+  "en": "Oh, sorry. I'll be going, then.",
   "box": "message"
  }
 ]

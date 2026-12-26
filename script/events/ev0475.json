@@ -2,115 +2,115 @@
  {
   "id": "ev0475-20",
   "jp": "‥‥うーーん！",
-  "en": "",
+  "en": "...Nnnnngh!",
   "box": "message"
  },
  {
   "id": "ev0475-23",
   "jp": "（なんかすごい快眠だったな）",
-  "en": "",
+  "en": "(Man, I slept like a log.)",
   "box": "message"
  },
  {
   "id": "ev0475-24",
   "jp": "（まだ、６時前だけど‥‥。\\n　学校行って、ランニングでもしてみようかな。)",
-  "en": "",
+  "en": "(It's not even 6 yet, but... Maybe I'll go to school and get some running in.)",
   "box": "message"
  },
  {
   "id": "ev0475-25",
   "jp": "（うちの学校の敷地はやっぱ広いな。\\n　１周でもかなり疲れるや‥‥。）",
-  "en": "",
+  "en": "(Our school grounds really are huge. Even a single lap wears you out...)",
   "box": "message"
  },
  {
   "id": "ev0475-26",
   "jp": "（ちょっと何処かで休憩しよう。）",
-  "en": "",
+  "en": "(I'll take a little break somewhere.)",
   "box": "message"
  },
  {
   "id": "ev0475-27",
   "jp": "はあ‥‥はあ‥‥はあ‥‥。\\n（疲れたけど、朝の運動って気持ちいいもんだな。）",
-  "en": "",
+  "en": "Haah... haah... haah... (I'm beat, but exercising in the morning sure feels good.)",
   "box": "message"
  },
  {
   "id": "ev0475-29",
   "jp": "おはよう。{family}君。",
-  "en": "",
+  "en": "Good morning, {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0475-31",
   "jp": "はあ‥‥はあ‥‥柴さん、おはよう。\\nごめん‥‥ちょっと待って。息整えさせて。",
-  "en": "",
+  "en": "Haah... haah... Morning, Shiba-san. Sorry... hang on a sec. Let me catch my breath.",
   "box": "message"
  },
  {
   "id": "ev0475-32",
   "jp": "どうしたんだ？そんなに息を切らして。\\n心なしか顔も上気して赤いようだが。",
-  "en": "",
+  "en": "What is the matter? You are so out of breath. And your face looks somewhat flushed, unless I imagine it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0475-33",
   "jp": "ふう‥‥。\\n（やっと息が落ち着いたよ。）",
-  "en": "",
+  "en": "Whew... (I've finally got my breath back.)",
   "box": "message"
  },
  {
   "id": "ev0475-36",
   "jp": "君はもしや誰もいない時間を見計らって、\\n女子のロッカーを漁ってたのではないか！？",
-  "en": "",
+  "en": "Could it be that you waited until no one was around to go rummaging through the girls' lockers!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0475-38",
   "jp": "そ、その荒い息遣い。赤く火照ったその顔！\\n興奮した男子そのものではないか！",
-  "en": "",
+  "en": "Th-That ragged breathing. That bright red face! You are the very picture of a boy up to no good!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0475-39",
   "jp": "ちょっ、ちょっ、柴さん！\\n何言ってるんだよ。そんなことしてないよ！",
-  "en": "",
+  "en": "Wh-Whoa, Shiba-san! What are you talking about? I didn't do anything like that!",
   "box": "message"
  },
  {
   "id": "ev0475-40",
   "jp": "珍しく早起きしたからランニングしてたんだよ！",
-  "en": "",
+  "en": "I got up early for once, so I was out running!",
   "box": "message"
  },
  {
   "id": "ev0475-41",
   "jp": "うっ、そ‥‥そうか。ならいいんだ。\\nすまない。",
-  "en": "",
+  "en": "Urk, I-I see. Then all is well. Forgive me.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0475-42",
   "jp": "わ、わかってくれればいいんだよ。",
-  "en": "",
+  "en": "A-As long as you understand.",
   "box": "message"
  },
  {
   "id": "ev0475-43",
   "jp": "だが、そんな真似をしている所を見たら、\\nタダじゃ済まさないからな！",
-  "en": "",
+  "en": "But if I ever catch you doing such a thing, you shall answer for it!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0475-45",
   "jp": "だ、だから、しないですってば！\\n（物凄い睨まれてるーーーっ！）",
-  "en": "",
+  "en": "L-Like I said, I won't! (She's glaring daggers at meee!)",
   "box": "message"
  }
 ]

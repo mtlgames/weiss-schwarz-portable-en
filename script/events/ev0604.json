@@ -2,113 +2,113 @@
  {
   "id": "ev0604-20",
   "jp": "ねぇ、{given}くん。\\nプール、行こ♪",
-  "en": "",
+  "en": "Hey, {given}-kun. Let's go to the pool♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0604-24",
   "jp": "プール？\\nプールと言えばカードプールのこと？",
-  "en": "",
+  "en": "The pool? When you say pool, do you mean a card pool?",
   "box": "message"
  },
  {
   "id": "ev0604-26",
   "jp": "そうそう、５０ｍプールがヴァイスのカードで\\nなみなみと満たされてて、ってなんでですかー！",
-  "en": "",
+  "en": "Right, right, a 50-meter pool, filled to the brim with Weiss cards... Wait, but whyyy!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0604-27",
   "jp": "あはは。　冗談冗談。　史緒ちゃんが\\nカードゲーム以外で誘ってくれるのが珍しくてつい。",
-  "en": "",
+  "en": "Ahaha. Kidding, kidding. It's so rare for you to invite me to anything but a card game, Shio-chan, I couldn't help it.",
   "box": "message"
  },
  {
   "id": "ev0604-28",
   "jp": "ぶー。　私だって泳ぎたいときくらいあるんだよ。\\nま、確かにカードプールも気にはなるんだけど。",
-  "en": "",
+  "en": "Boooo. Even I feel like swimming sometimes, you know. Well, I am curious about that card pool, though.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0604-29",
   "jp": "でしょ。　お気に入りのキャラクターなんて\\nデッキに入る枚数以上持ってても欲しくなるしね。",
-  "en": "",
+  "en": "Right? With your favorite characters, you still want more even when you've got more copies than fit in a deck.",
   "box": "message"
  },
  {
   "id": "ev0604-30",
   "jp": "そうそう！\\n「嫁」カードは何枚あってもいいよね♪",
-  "en": "",
+  "en": "Right, right! You can never have too many \"waifu\" cards♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0604-31",
   "jp": "無限回収した「嫁」カードでなみなみと満たされた\\n５０ｍプールに飛び込みたい、ってなんでですかー！",
-  "en": "",
+  "en": "I want to dive into a 50-meter pool, filled to the brim with \"waifu\" cards I've collected without limit... Wait, but whyyy!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0604-32",
   "jp": "（‥‥史緒ちゃん。）",
-  "en": "",
+  "en": "(...Shio-chan.)",
   "box": "message"
  },
  {
   "id": "ev0604-33",
   "jp": "さて、準備運動はしっかりした？\\nスイミングキャップは？　心臓に水掛けた？",
-  "en": "",
+  "en": "Now then, did you do your warm-up exercises right? Got your swimming cap? Did you splash some water over your heart?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0604-34",
   "jp": "ではでは、お待ちかねの‥‥、\\nカードゲーム、しよ？",
-  "en": "",
+  "en": "Okay then, here's what you've been waiting for... Wanna play a card game?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0604-35",
   "jp": "（あのー、「泳ぎたいときくらいある」とか\\n　おっしゃってませんでしたっけ‥‥？）",
-  "en": "",
+  "en": "(Ummm, didn't you just say something like \"even I feel like swimming sometimes\"...?)",
   "box": "message"
  },
  {
   "id": "ev0604-36",
   "jp": "（と、プールで楽しい時間を過ごした史緒ちゃんが、\\n　本当の悲劇を知ったのは帰宅した後だった‥‥。）",
-  "en": "",
+  "en": "(And so Shio-chan had a fun time at the pool, but it was only after she got home that she learned of the real tragedy...)",
   "box": "message"
  },
  {
   "id": "ev0604-37",
   "jp": "ぎゃー！",
-  "en": "",
+  "en": "Gyaaah!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0604-39",
   "jp": "カードが‥‥、カードが‥‥、\\nプールの湿気でくりんくりんに反ってるぅ～！？",
-  "en": "",
+  "en": "My cards... My cards... They're all curly-whirly from the humidity at the poool!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0604-40",
   "jp": "お気に入りの「嫁」カードがあー！",
-  "en": "",
+  "en": "My favorite \"waifu\" caaards!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0604-41",
   "jp": "とっておきのキラカードがあー！",
-  "en": "",
+  "en": "My super special shiny caaards!",
   "box": "message",
   "speaker": "史緒"
  }

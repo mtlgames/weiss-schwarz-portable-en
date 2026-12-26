@@ -2,79 +2,79 @@
  {
   "id": "ev0440-20",
   "jp": "{family}君か。どうした？",
-  "en": "",
+  "en": "Ah, {family}-kun. What is it?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0440-24",
   "jp": "もうすぐ文化祭だね！",
-  "en": "",
+  "en": "It's almost time for the Culture Festival!",
   "box": "message"
  },
  {
   "id": "ev0440-26",
   "jp": "あ、ああ。",
-  "en": "",
+  "en": "Y-Yes.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0440-27",
   "jp": "この学校の文化祭、凄そうだね。\\n実行委員の意気込みも、前の学校とは全然違うよ。",
-  "en": "",
+  "en": "This school's Culture Festival sounds amazing. Even the committee is way more fired up than at my old school.",
   "box": "message"
  },
  {
   "id": "ev0440-28",
   "jp": "かなり大規模なものになるのは間違いないな。",
-  "en": "",
+  "en": "It is certain to be on quite a grand scale.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0440-29",
   "jp": "やっぱりそうだよね！\\n楽しみだなあ。",
-  "en": "",
+  "en": "I knew it! Man, I can't wait.",
   "box": "message"
  },
  {
   "id": "ev0440-30",
   "jp": "ただ‥‥私は‥‥。",
-  "en": "",
+  "en": "However... I...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0440-31",
   "jp": "ん？\\nどうかしたの？　柴さん。",
-  "en": "",
+  "en": "Hm? Is something wrong, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0440-32",
   "jp": "いや、何でもないんだ。\\n{family}君は‥‥楽しめるといいな‥‥。",
-  "en": "",
+  "en": "No, it is nothing. I hope that you, {family}-kun... are able to enjoy it...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0440-33",
   "jp": "う、うん。",
-  "en": "",
+  "en": "Y-Yeah.",
   "box": "message"
  },
  {
   "id": "ev0440-34",
   "jp": "では、私はこれで失礼するよ。",
-  "en": "",
+  "en": "Well then, I shall take my leave.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0440-36",
   "jp": "（柴さん、どうしたんだろう？\\n　文化祭に嫌な思い出でもあるのかな‥‥。）",
-  "en": "",
+  "en": "(What's up with Shiba-san? Does she have some bad memory of the Culture Festival...?)",
   "box": "message"
  }
 ]

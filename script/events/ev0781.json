@@ -2,71 +2,71 @@
  {
   "id": "ev0781-23",
   "jp": "‥‥‥‥‥‥はあ。",
-  "en": "",
+  "en": ".........Haah.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0781-26",
   "jp": "（あれ？　あの窓際にいるのは{eg}か。）",
-  "en": "",
+  "en": "(Huh? Is that {eg} over there by the window?)",
   "box": "message"
  },
  {
   "id": "ev0781-27",
   "jp": "（どうしたんだろ、空をあんな顔して見上げて。\\n　心配だな、ちょっと声かけてみるか‥‥。）",
-  "en": "",
+  "en": "(What's wrong? She's looking up at the sky with such an expression... I'm worried. Maybe I'll go talk to her...)",
   "box": "message"
  },
  {
   "id": "ev0781-28",
   "jp": "こんにちは、{eg}。\\n（なるべく自然に、自然に‥‥。）",
-  "en": "",
+  "en": "Hello, {eg}. (Act as natural as possible, natural...)",
   "box": "message"
  },
  {
   "id": "ev0781-29",
   "jp": "あ‥‥{given}さん。",
-  "en": "",
+  "en": "Oh... {given}-san.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0781-31",
   "jp": "こんなところで会うなんて、奇遇だね。",
-  "en": "",
+  "en": "What a coincidence, running into you here.",
   "box": "message"
  },
  {
   "id": "ev0781-32",
   "jp": "（うっ‥‥気まずい‥‥。）",
-  "en": "",
+  "en": "(Urgh... This is awkward...)",
   "box": "message"
  },
  {
   "id": "ev0781-33",
   "jp": "‥‥‥‥ねえ。",
-  "en": "",
+  "en": "......Hey.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0781-34",
   "jp": "‥‥なんだい？",
-  "en": "",
+  "en": "...What is it?",
   "box": "message"
  },
  {
   "id": "ev0781-35",
   "jp": "‥‥‥‥空って、広いっすね‥‥。",
-  "en": "",
+  "en": "......The sky sure is big, isn't it...?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0781-36",
   "jp": "どこまでもどこまでも広がってて‥‥。",
-  "en": "",
+  "en": "It just goes on and on, forever and ever...",
   "box": "message",
   "speaker": "瀬利奈"
  },
@@ -80,71 +80,71 @@
  {
   "id": "ev0781-39",
   "jp": "あっ‥‥いや、なんと申しますか‥‥。",
-  "en": "",
+  "en": "Ah... No, I mean, how shall I put it...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0781-40",
   "jp": "‥‥す、好きな特撮番組がデスね、この３月で\\n打ち切りくらっちゃいまして‥‥にゃはは。",
-  "en": "",
+  "en": "...A s-superhero show I love, ya see, it's gettin' canceled this March... Nyahaha.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0781-41",
   "jp": "それで、たそがれモードに突入しちゃってた\\nワケでして‥‥面目ない。",
-  "en": "",
+  "en": "And so I'd slipped into melancholy mode, that's all... I'm ashamed of myself.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0781-42",
   "jp": "な、なんだ、そうだったのか。\\n（心配して損した？　もしかして。）",
-  "en": "",
+  "en": "O-Oh, so that's all it was. (Did I maybe worry for nothing?)",
   "box": "message"
  },
  {
   "id": "ev0781-43",
   "jp": "でも、４月になったら新しい番組が\\n始まるかもしれないだろ？",
-  "en": "",
+  "en": "But when April comes, there might be a new show starting, right?",
   "box": "message"
  },
  {
   "id": "ev0781-44",
   "jp": "それに来年度から２年生なんだし、\\n新しい出会いとか、いいことあるって！",
-  "en": "",
+  "en": "And you'll be a second-year from next term, so there'll be new people to meet and all kinds of good things!",
   "box": "message"
  },
  {
   "id": "ev0781-45",
   "jp": "そうっすね‥‥。\\n{given}さんの言う通りっすね。",
-  "en": "",
+  "en": "Yeah... You're right, {given}-san.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0781-46",
   "jp": "そうそう、その意気その意気。",
-  "en": "",
+  "en": "That's it, that's the spirit.",
   "box": "message"
  },
  {
   "id": "ev0781-49",
   "jp": "（あの{eg}ですらアンニュイにさせるとは、\\n　恐るべし春！　恐るべし番組改編期！）",
-  "en": "",
+  "en": "(To think it could make even {eg} blue... Spring is fearsome! TV reshuffle season is fearsome!)",
   "box": "message"
  },
  {
   "id": "ev0781-50",
   "jp": "（まあ２年生って一番楽しい時期だと思うから、\\n　{eg}にはそれを楽しんでほしいよな。）",
-  "en": "",
+  "en": "(Well, I think second year is the most fun time of all, so I hope {eg} enjoys it.)",
   "box": "message"
  },
  {
   "id": "ev0781-51",
   "jp": "（３年生になると、いよいよ受験だしね。\\n　ああ、なんか僕がヘコんできたよ‥‥はあ。）",
-  "en": "",
+  "en": "(Once you're a third-year, it's finally time for entrance exams. Oh, now I'm the one getting depressed... Haah.)",
   "box": "message"
  }
 ]

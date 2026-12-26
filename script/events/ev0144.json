@@ -2,660 +2,660 @@
  {
   "id": "ev0144-44",
   "jp": "学園祭や数々の行事で大変お世話になり、\\n厳しくも心温まる温情を忘れることはありません。",
-  "en": "",
+  "en": "You did so much for us at the culture festival and at so many other events. We shall never forget your strict but heartwarming kindness.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0144-46",
   "jp": "在校生一同、心機一転益々頑張ることを誓いますので\\n何卒ご安心頂ければと思います。",
-  "en": "",
+  "en": "All of us who remain vow to make a fresh start and work harder than ever, so please set your minds at ease.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0144-48",
   "jp": "‥‥さて、堅苦しい挨拶はこのくらいにして、\\n本日はこのあとの予定をガラリと変更し‥‥",
-  "en": "",
+  "en": "...Now then, that's enough of the stiff speeches. We're completely changing the rest of today's program...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0144-50",
   "jp": "卒業生をヴァイスシュヴァルツで送り出したいと\\n思います！",
-  "en": "",
+  "en": "And sending off our graduates with Weiss Schwarz!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0144-52",
   "jp": "（ははっ、あいつ‥‥\\n　とんでもないサプライズを企んでやがったな！）",
-  "en": "",
+  "en": "(Haha, that guy... So he was plotting an outrageous surprise like this!)",
   "box": "message"
  },
  {
   "id": "ev0144-53",
   "jp": "ここからの司会は私、岸麻雄が務めさせて頂きます！",
-  "en": "",
+  "en": "From here on, I, Asao Kishi, will be your host!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0144-55",
   "jp": "（こうして、{kishi}が音頭を取ったサプライズ企画は\\n　前例のない卒業式となり、大いに盛り上がる。）",
-  "en": "",
+  "en": "(And so, with {kishi} leading the way, his surprise event made for a graduation ceremony without precedent, and the crowd went wild.)",
   "box": "message"
  },
  {
   "id": "ev0144-57",
   "jp": "よーし、ゆくぞ、菜々よ！\\nダイレクトアタックだ！",
-  "en": "",
+  "en": "Very well, here I come, Nana! A Direct Attack!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0144-60",
   "jp": "うふふ、通りませんよ、アリアちゃん。\\nダメージキャンセルですわ。",
-  "en": "",
+  "en": "Ufufu, that won't go through, Aria-chan. Damage Cancel.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0144-62",
   "jp": "おおっ、なんと！？",
-  "en": "",
+  "en": "Ooh, what is this!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0144-64",
   "jp": "（無礼講とばかりに、１年も３年もなく、\\n　生徒たちは楽しく対戦を展開していた。）",
-  "en": "",
+  "en": "(With all formality set aside, first-years and third-years alike were having fun playing one another.)",
   "box": "message"
  },
  {
   "id": "ev0144-66",
   "jp": "{given}君、誰とも戦ってないんだったら、\\n私とヴァイスシュヴァルツしよ！",
-  "en": "",
+  "en": "{given}-kun, if you're not fighting anybody, let's play Weiss Schwarz!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0144-68",
   "jp": "ああ、いいよ！",
-  "en": "",
+  "en": "Yeah, sure!",
   "box": "message"
  },
  {
   "id": "ev0144-69",
   "jp": "あひゃあ～っ、また負けちゃったよ。\\n強いねえ、{given}君。",
-  "en": "",
+  "en": "Ahyaaah, I lost again! You're so good, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0144-71",
   "jp": "史緒ちゃんだって、なかなかのモンだよ。\\n現に今の対戦も紙一重の差だったしさ。",
-  "en": "",
+  "en": "You're pretty tough yourself, Shio-chan. I only won by a paper-thin margin that time, too.",
   "box": "message"
  },
  {
   "id": "ev0144-72",
   "jp": "それがなかなか破れないんだよねえ。",
-  "en": "",
+  "en": "But that paper just won't tear!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0144-74",
   "jp": "それはそうと‥‥なんか、人、減ってない？",
-  "en": "",
+  "en": "That aside... aren't there fewer people here than before?",
   "box": "message"
  },
  {
   "id": "ev0144-75",
   "jp": "そういえば‥‥。\\n対戦に熱中してて気付かなかったけど‥‥。",
-  "en": "",
+  "en": "Now that you mention it... I was so into our match, I didn't notice...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0144-78",
   "jp": "うう‥‥。",
-  "en": "",
+  "en": "Uuu...",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0144-82",
   "jp": "うううっ‥‥。",
-  "en": "",
+  "en": "Uuugh...",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0144-83",
   "jp": "お、おい‥‥どうしたんだよ、みんな‥‥。",
-  "en": "",
+  "en": "H-Hey... What's the matter, everyone...?",
   "box": "message"
  },
  {
   "id": "ev0144-84",
   "jp": "どういうことなの、いったい‥‥？",
-  "en": "",
+  "en": "What in the world is going on...?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0144-86",
   "jp": "僕にもわからないよ‥‥。",
-  "en": "",
+  "en": "I don't know, either...",
   "box": "message"
  },
  {
   "id": "ev0144-88",
   "jp": "うっ‥‥。",
-  "en": "",
+  "en": "Ugh...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0144-91",
   "jp": "どうした、天珀さ‥‥ううっ‥‥意識が‥‥。",
-  "en": "",
+  "en": "What is wrong, Ameku-sa... Ugh... I am... losing consciousness...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0144-93",
   "jp": "はうぅっ‥‥。",
-  "en": "",
+  "en": "Hauuu...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0144-95",
   "jp": "やだ‥‥。怖いよ、{given}君‥‥。",
-  "en": "",
+  "en": "No... I'm scared, {given}-kun...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0144-97",
   "jp": "みんな、倒れて‥‥。\\n（もう、なにがなんだか‥‥。）",
-  "en": "",
+  "en": "Everyone's collapsing... (What on earth is happening...?)",
   "box": "message"
  },
  {
   "id": "ev0144-98",
   "jp": "（あと残ってるのって、僕と史緒ちゃんと‥‥\\n　ゲームをしてない先生たちと{kishi}だけ‥‥。）",
-  "en": "",
+  "en": "(The only ones left are me, Shio-chan... and {kishi} and the teachers, who weren't playing...)",
   "box": "message"
  },
  {
   "id": "ev0144-99",
   "jp": "と、とにかく救急車だ！　救急車を呼ばなくちゃ！",
-  "en": "",
+  "en": "A-Anyway, an ambulance! We've got to call an ambulance!",
   "box": "message"
  },
  {
   "id": "ev0144-101",
   "jp": "その必要はないわ。",
-  "en": "",
+  "en": "That won't be necessary.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0144-104",
   "jp": "西田先生‥‥？",
-  "en": "",
+  "en": "Nishida-sensei...?",
   "box": "message"
  },
  {
   "id": "ev0144-106",
   "jp": "{family}君を除いて、最後まで残ったのは、\\n河遠さん、やはり、あなただったわねェ。",
-  "en": "",
+  "en": "Not counting {family}-kun, the last one standing was you after aaall, Kawato-san.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-108",
   "jp": "‥‥どういうことですか、それって！？",
-  "en": "",
+  "en": "...What do you mean by that!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0144-110",
   "jp": "そんなことより、早くみんなを！！",
-  "en": "",
+  "en": "Never mind that, hurry up and help everyone!!",
   "box": "message"
  },
  {
   "id": "ev0144-111",
   "jp": "落ち着きなさい、{family}君。\\nキング候補のあなたが取り乱すものではないわ。",
-  "en": "",
+  "en": "Calm down, {family}-kun. A King candidate like you shouldn't lose his head.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-113",
   "jp": "キング候補‥‥？\\nなんですか、それは‥‥？",
-  "en": "",
+  "en": "King candidate...? What's that supposed to be...?",
   "box": "message"
  },
  {
   "id": "ev0144-124",
   "jp": "{given}君、英雄なんだって！\\nすごいんだねえ。",
-  "en": "",
+  "en": "They say you're a hero, {given}-kun! That's so amazing!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0144-126",
   "jp": "そんなお気楽なモノじゃない気がする‥‥。\\n‥‥でなきゃ、みんなが、こんなになるハズがない。",
-  "en": "",
+  "en": "I get the feeling it's nothing that carefree... ...If it were, everyone wouldn't have ended up like this.",
   "box": "message"
  },
  {
   "id": "ev0144-127",
   "jp": "ん～‥‥なかなか鋭いわねェ。",
-  "en": "",
+  "en": "Mmm... You're pretty sharp, aren't youuu?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-129",
   "jp": "確かにあなたはキング候補のひとりなんだけど、\\n今のままじゃ、はっきり言って力量不足なのよ。",
-  "en": "",
+  "en": "You certainly are one of the King candidates, but to be blunt, you don't have enough power as you are now.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-131",
   "jp": "だから、ちょっとばかり、みんなのチカラを\\nあなたに分け与えてもらったってわけ。",
-  "en": "",
+  "en": "So I had everyone share just a little of their power with you.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-133",
   "jp": "まさか、みんなが倒れたのって‥‥！？",
-  "en": "",
+  "en": "Wait, you mean everyone collapsed because...!?",
   "box": "message"
  },
  {
   "id": "ev0144-134",
   "jp": "責任を感じる必要はないわ。\\nちゃんとキング候補らしいチカラになったわけだし。",
-  "en": "",
+  "en": "There's no need to feel responsible. You now have the kind of power that befits a King candidate, after all.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-136",
   "jp": "なんで、そんなことがわかる！？",
-  "en": "",
+  "en": "How can you know that!?",
   "box": "message"
  },
  {
   "id": "ev0144-137",
   "jp": "あなたに渡した腕時計から送信されるデータが\\nそう告げてるんですもの、間違いないわねェ。",
-  "en": "",
+  "en": "Because the data coming from the wristwatch I gave you says so. There's no mistaaake.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-139",
   "jp": "この時計にそんな機能が‥‥。",
-  "en": "",
+  "en": "This watch can do that...?",
   "box": "message"
  },
  {
   "id": "ev0144-140",
   "jp": "（そうか、以前のあの仰々しい機械、\\n　僕のチカラを計測するマシンだったんだ‥‥。）",
-  "en": "",
+  "en": "(I get it. That over-the-top machine from before was for measuring my power...)",
   "box": "message"
  },
  {
   "id": "ev0144-141",
   "jp": "じゃあ、なんで私は倒れなかったの！？",
-  "en": "",
+  "en": "Then why didn't I collapse!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0144-143",
   "jp": "河遠さんがＢ１種だからよ。",
-  "en": "",
+  "en": "That's because you're Type B1, Kawato-san.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-145",
   "jp": "Ｂ１種？",
-  "en": "",
+  "en": "Type B1?",
   "box": "message"
  },
  {
   "id": "ev0144-146",
   "jp": "通常、異能のチカラは母親のミトコンドリアから\\n継承されるんだけど‥‥",
-  "en": "",
+  "en": "Normally, the power of a Gift is inherited through the mother's mitochondria, but...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-148",
   "jp": "ごくたまーに、\\n突然変異的に、そうじゃない子もいるのよねェ。",
-  "en": "",
+  "en": "Every oooonce in a while, there's a child who's an exception, by some sort of mutation.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-150",
   "jp": "ただ、多くの場合、５歳までにチカラが消えるから、\\n高等部まで残ってるってのは、かな～りレア{i:ea4f}",
-  "en": "",
+  "en": "In most cases, though, the power disappears by the age of five, so having it last into the high school division is veeery rare{i:ea4f}",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-152",
   "jp": "現に、Ｂ１種の制服を着ているのは、\\n高等部では河遠さんだけだしねェ。",
-  "en": "",
+  "en": "You're the only one in the whole high school division wearing the Type B1 uniform, aren't youuu, Kawato-san?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-154",
   "jp": "（それで、ひとりだけ制服が‥‥。）",
-  "en": "",
+  "en": "(So that's why she's the only one with a different uniform...)",
   "box": "message"
  },
  {
   "id": "ev0144-155",
   "jp": "ちなみにＢ１とは、ベシュレンクング・アインス‥‥\\n１代限りのチカラっていう意味があるのよ。",
-  "en": "",
+  "en": "Incidentally, B1 stands for 'Beschraenkung Eins'... It means a power limited to a single generation.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-157",
   "jp": "と言っても、Ｂ１種のチカラは吸収されにくいって\\nだけの話であって、吸われてない訳ではないわ。",
-  "en": "",
+  "en": "That said, a Type B1's power is only harder to absorb. It doesn't mean none of it was taken.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-159",
   "jp": "河遠さんの異能のチカラ、\\n『∞享楽』が強力すぎる‥‥。それだけの話よ。",
-  "en": "",
+  "en": "Kawato-san's Gift, '∞ Revelry', is simply too powerful... That's all there is to it.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-161",
   "jp": "『∞享楽』？",
-  "en": "",
+  "en": "'∞ Revelry'?",
   "box": "message"
  },
  {
   "id": "ev0144-162",
   "jp": "娯楽に熱中することで、\\n無限に近い活動エネルギーを発生させられる‥‥。",
-  "en": "",
+  "en": "By throwing herself into having fun, she can generate a nearly infinite supply of energy...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-164",
   "jp": "まあ、現実的には、それ程実用性はないんだけど、\\n今回の件に少なからず協力した功績は評価すべきね。",
-  "en": "",
+  "en": "Well, realistically speaking, it isn't all that practical, but she deserves credit for having helped us no small amount this time.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-166",
   "jp": "ここまで言えば、{family}君のチカラがなにか、\\nだいたい察しはつくでしょう？",
-  "en": "",
+  "en": "Now that I've told you this much, {family}-kun, you can more or less guess what your power is, can't you?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-168",
   "jp": "ヴァイスを通して他の人のチカラを吸収、\\nキング候補として覚醒する‥‥ってところですか。",
-  "en": "",
+  "en": "I absorb other people's power through Weiss and awaken as a King candidate... Something like that?",
   "box": "message"
  },
  {
   "id": "ev0144-169",
   "jp": "ご明察。‥‥と言ってもォ、\\nこないだまでは確信が持てなかったんだけどねェ。",
-  "en": "",
+  "en": "Clever boy. ...That saiiid, until just the other day, I wasn't sure of it myself, hon.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-171",
   "jp": "だからって、こんなこと‥‥。",
-  "en": "",
+  "en": "That still doesn't make this...",
   "box": "message"
  },
  {
   "id": "ev0144-172",
   "jp": "私だって手塩に掛けて育ててきた生徒を、こんな目に\\n遭わせたくなかったけど、しょうがないでしょ？",
-  "en": "",
+  "en": "I didn't want to put the students I've raised with such loving care through this either, but it can't be helped, can it?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-174",
   "jp": "異能者の享楽、攻撃性、葛藤といったエネルギーは、\\nあなたのチカラを飛躍的に増加させるんだもの。",
-  "en": "",
+  "en": "Energy from the Gifted, like their revelry, aggression and inner conflict, makes your power grow by leaps and bounds, you see.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-176",
   "jp": "あなたが初等部から来てくれてたら、きっと自然に\\nもう１人のキング候補と同程度に育ってたのにねェ。",
-  "en": "",
+  "en": "If only you'd been here since the elementary school division! You'd be as strong as the other King candidate by now, hon.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-178",
   "jp": "まったく、残念だよ、{p2}。",
-  "en": "",
+  "en": "A real shame, {p2}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0144-180",
   "jp": "{kishi}‥‥まさか、お前が‥‥？",
-  "en": "",
+  "en": "{kishi}... Don't tell me you're...?",
   "box": "message"
  },
  {
   "id": "ev0144-181",
   "jp": "ああ、俺が、もうひとりのキング候補だ。",
-  "en": "",
+  "en": "Yes. I am the other King candidate.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0144-183",
   "jp": "ふふふっ、同世代にふたりも現れてくれるなんて、\\nほ～んと、教師冥利に尽きるわぁ{i:ea4f}",
-  "en": "",
+  "en": "Hehehe, to think two of you would turn up in the same generation... It reeeally is a teacher's dream come truuue{i:ea4f}",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-219",
   "jp": "今、事情を聞かされたお前が戸惑うのもムリはない。\\nいいだろう、少しの猶予を与えてやる。",
-  "en": "",
+  "en": "You have only just heard the truth. It is no wonder you are confused. Very well, I will grant you a little time.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0144-221",
   "jp": "３月のカップ戦‥‥そこが俺たちの決戦の場だ。\\nお前を制御するに値するクイーン候補と共に来い！",
-  "en": "",
+  "en": "The Cup Tournament in March... That is where we settle this. Come with a Queen candidate worthy of controlling you!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0144-223",
   "jp": "クイーン候補と共にって‥‥みんな意識を‥‥。",
-  "en": "",
+  "en": "With a Queen candidate...? But everyone's unconscious...",
   "box": "message"
  },
  {
   "id": "ev0144-224",
   "jp": "{given}君、私と組も！",
-  "en": "",
+  "en": "{given}-kun, team up with me!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0144-226",
   "jp": "史緒‥‥ちゃん？",
-  "en": "",
+  "en": "Shio... -chan?",
   "box": "message"
  },
  {
   "id": "ev0144-227",
   "jp": "気持ちはありがたいけど、危ないよ！\\n君をそんな目に遭わせるなんて僕には‥‥。",
-  "en": "",
+  "en": "I'm grateful, but it's dangerous! I can't let you go through something like that...",
   "box": "message"
  },
  {
   "id": "ev0144-228",
   "jp": "私の他に、もう誰もいないよ？",
-  "en": "",
+  "en": "There's nobody left except me, you know?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0144-230",
   "jp": "いや、でも、しかし、ｂｕｔ‥‥。",
-  "en": "",
+  "en": "No, but, still, however, mais...",
   "box": "message"
  },
  {
   "id": "ev0144-231",
   "jp": "今まで私のワガママいっぱい聞いてくれたでしょ？\\nだから、今度は{given}君のを聞く番なの！",
-  "en": "",
+  "en": "You've put up with sooo many of my selfish requests, right? So now it's my turn to listen to yours, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0144-233",
   "jp": "（自覚はあったんだ‥‥。）",
-  "en": "",
+  "en": "(So she knew she was being selfish...)",
   "box": "message"
  },
  {
   "id": "ev0144-234",
   "jp": "それに、みんなをこんなにしちゃった原因の\\n２％くらいは私に責任があるし‥‥。",
-  "en": "",
+  "en": "Besides, about 2% of the blame for everybody ending up like this is mine...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0144-236",
   "jp": "（９８％は僕なのかな、やっぱり！？）",
-  "en": "",
+  "en": "(So the other 98% is mine, after all!?)",
   "box": "message"
  },
  {
   "id": "ev0144-237",
   "jp": "試合を放棄して、全世界が軍門に降る姿を\\nただ傍観するって道も、まだあなたには残ってるわ。",
-  "en": "",
+  "en": "You still have the option of forfeiting the match, and simply looking on as the whole world surrenders to us.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-239",
   "jp": "どうするかはカップ戦までに決めなさい。\\nいいわね、{family}君？",
-  "en": "",
+  "en": "Decide what you'll do by the Cup Tournament. Is that clear, {family}-kun?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-245",
   "jp": "（‥‥いや、違う。）",
-  "en": "",
+  "en": "(...No, that's not right.)",
   "box": "message"
  },
  {
   "id": "ev0144-246",
   "jp": "（僕が意識を奪われないように耐えて、\\n　クイーンが制御することができれば‥‥！）",
-  "en": "",
+  "en": "(If I can hold out and keep it from taking over my mind, and my Queen can control it...!)",
   "box": "message"
  },
  {
   "id": "ev0144-247",
   "jp": "行きましょう、岸君。",
-  "en": "",
+  "en": "Let's go, Kishi-kun.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-251",
   "jp": "‥‥待てよ！",
-  "en": "",
+  "en": "...Hold it!",
   "box": "message"
  },
  {
   "id": "ev0144-254",
   "jp": "いいぜ、やってやるよ！",
-  "en": "",
+  "en": "Fine, I'll do it!",
   "box": "message"
  },
  {
   "id": "ev0144-255",
   "jp": "３月のカップ戦、この子とのペアで、\\nテメエらの野望、絶対に粉砕してやるかんな！",
-  "en": "",
+  "en": "At the Cup Tournament in March, I'm teaming up with her, and we're gonna smash your ambitions to pieces, you bastards!",
   "box": "message"
  },
  {
   "id": "ev0144-256",
   "jp": "{given}君‥‥！",
-  "en": "",
+  "en": "{given}-kun...!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0144-258",
   "jp": "んっふふ。それじゃあ、楽しみにしているわ。",
-  "en": "",
+  "en": "Mm-hehe. Well then, I'll be looking forward to it.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0144-260",
   "jp": "（その後ただちに、意識不明となった生徒たちは\\n　全員、研究棟内の医療施設へ運ばれていった。）",
-  "en": "",
+  "en": "(Right after that, all the unconscious students were carried off to the medical facility in the Research Building.)",
   "box": "message"
  },
  {
   "id": "ev0144-261",
   "jp": "（そんな関係で、明日からカップ戦までは、\\n　学級閉鎖というか、高等部閉鎖となる。）",
-  "en": "",
+  "en": "(Because of that, from tomorrow until the Cup Tournament, classes are suspended for the entire high school division.)",
   "box": "message"
  },
  {
   "id": "ev0144-262",
   "jp": "（異例の卒業式は、\\n　まさに異例の結末となった‥‥。）",
-  "en": "",
+  "en": "(And so the unprecedented graduation ceremony came to a truly unprecedented end...)",
   "box": "message"
  },
  {
   "id": "ev0144-263",
   "jp": "（みんなが目を覚ました時、\\n　世界が現状を維持してられるかどうか‥‥）",
-  "en": "",
+  "en": "(When everyone wakes up, will the world still be the way it is now...?)",
   "box": "message"
  },
  {
   "id": "ev0144-264",
   "jp": "（それはすべて、僕と史緒ちゃんに掛かっている。\\n　絶対に負けられない！）",
-  "en": "",
+  "en": "(It all depends on Shio-chan and me. We absolutely can't lose!)",
   "box": "message"
  }
 ]

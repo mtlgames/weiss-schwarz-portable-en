@@ -2,442 +2,442 @@
  {
   "id": "ev0675-21",
   "jp": "（今夜は、なにか面白い番組やってたかな‥‥。）",
-  "en": "",
+  "en": "(I wonder if there's anything good on TV tonight...)",
   "box": "message"
  },
  {
   "id": "ev0675-25",
   "jp": "{given}、今日は暇か？",
-  "en": "",
+  "en": "{given}, are you free today?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-27",
   "jp": "え？　どうしたのアリア、ヤブから棒に‥‥。\\nまあ、特に用事もなくて、暇だけどさ。",
-  "en": "",
+  "en": "Huh? What's this all of a sudden, Aria...? Well, I've got no particular plans, so yeah, I'm free.",
   "box": "message"
  },
  {
   "id": "ev0675-28",
   "jp": "では、今夜は暇か？",
-  "en": "",
+  "en": "Then are you free tonight?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-29",
   "jp": "うん‥‥まあ。\\n（なにかしようとしてるな、多分。）",
-  "en": "",
+  "en": "Yeah... I guess. (She's up to something. Probably.)",
   "box": "message"
  },
  {
   "id": "ev0675-30",
   "jp": "そうかそうか、では今夜１２時に\\n野球場に集合するのだ、以上なのだ。",
-  "en": "",
+  "en": "I see, I see. Then be at the baseball field at 12 o'clock tonight. That is all.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-31",
   "jp": "（ああ、行っちゃったよ‥‥。\\n　こっちの返答も聞かずにさ‥‥。）",
-  "en": "",
+  "en": "(Aaand there she goes... Without even waiting for my answer...)",
   "box": "message"
  },
  {
   "id": "ev0675-32",
   "jp": "（でも、まあ‥‥心配なのもあるし、\\n　始めから行くつもりだったけどね。）",
-  "en": "",
+  "en": "(But, well... I'd be worried about her anyway, so I was planning to go from the start.)",
   "box": "message"
  },
  {
   "id": "ev0675-33",
   "jp": "（アリア指定の１２時まで、あと５分。\\n　この時間って警備員さんがいなくなるんだな。）",
-  "en": "",
+  "en": "(Five minutes left until 12, the time Aria picked. So this is when the security guards clear out, huh?)",
   "box": "message"
  },
  {
   "id": "ev0675-34",
   "jp": "（さて、野球場に向かいますか。）",
-  "en": "",
+  "en": "(Well then, off to the baseball field.)",
   "box": "message"
  },
  {
   "id": "ev0675-35",
   "jp": "おお、やはり来てくれたか。\\nさすがは、わたしの運命の人。",
-  "en": "",
+  "en": "Ooh, so you came after all. As expected of my destined one.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-37",
   "jp": "こんばんは、アリア。\\nで、今日はなにをするつもりなの？",
-  "en": "",
+  "en": "Good evening, Aria. So, what are you planning to do today?",
   "box": "message"
  },
  {
   "id": "ev0675-38",
   "jp": "うむ。今日はそなたにＵＦＯを見せたくてな。\\nＵＦＯとの交信をするのだ。",
-  "en": "",
+  "en": "Mm. Today I wanted to show you a UFO. We are going to make contact with one.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-39",
   "jp": "ＵＦＯと‥‥交信？\\n（ストライクど真ん中なアリア的行動だ。）",
-  "en": "",
+  "en": "Make contact... with a UFO? (Talk about a pitch right down the middle of Aria's strike zone.)",
   "box": "message"
  },
  {
   "id": "ev0675-40",
   "jp": "うむ。この電波発信器からＵＦＯの好む電波を\\n天に向かって放ち、ＵＦＯを呼び寄せるのだ。",
-  "en": "",
+  "en": "Mm. With this radio wave transmitter, I shall send the waves that UFOs favor up into the heavens and call one to us.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-41",
   "jp": "一定周期で点滅する、ＵＦＯの目に付きやすい\\n明りも同時に灯す優れものであるぞ。",
-  "en": "",
+  "en": "It is a superb device that also shines a light, flashing at set intervals, that easily catches a UFO's eye.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-42",
   "jp": "へ、へえ‥‥・。\\n（好むとか明りとか‥‥虫みたいだな。）",
-  "en": "",
+  "en": "O-Oh yeah...? (What they favor, lights that catch their eye... They sound like bugs.)",
   "box": "message"
  },
  {
   "id": "ev0675-43",
   "jp": "それでは、スイッチを入れるぞ。\\nでは、ＵＦＯの登場を待ちわびようではないか。",
-  "en": "",
+  "en": "Now then, I shall turn on the switch. Let us eagerly await the UFO's arrival.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-44",
   "jp": "（そんな感じで、３０分が経過した。\\n　‥‥ＵＦＯは、まだ現れない。）",
-  "en": "",
+  "en": "(And just like that, 30 minutes passed. ...The UFO still hasn't shown up.)",
   "box": "message"
  },
  {
   "id": "ev0675-45",
   "jp": "ＵＦＯの奴‥‥照れておるのか。\\nなかなか姿を現わさんのう‥‥。",
-  "en": "",
+  "en": "That UFO... Is it being bashful? It is certainly taking its time to show itself...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-46",
   "jp": "まあ、向こうにも都合があるんだよ。\\nのんびり待とうよ。",
-  "en": "",
+  "en": "Well, I'm sure it's got a schedule of its own. Let's just take it easy and wait.",
   "box": "message"
  },
  {
   "id": "ev0675-47",
   "jp": "うむ、その意気なのだ。",
-  "en": "",
+  "en": "Mm, that is the spirit.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-49",
   "jp": "（こうやって、アリアとふたりきりで、\\n　星空をながめるのも悪くはないし‥‥さ。）",
-  "en": "",
+  "en": "(Besides, gazing up at the stars like this, just me and Aria... isn't half bad.)",
   "box": "message"
  },
  {
   "id": "ev0675-50",
   "jp": "（開始してから、１時間が経過した。\\n　‥‥当然ＵＦＯは、現れない。）",
-  "en": "",
+  "en": "(One hour since we started. ...Naturally, the UFO hasn't shown up.)",
   "box": "message"
  },
  {
   "id": "ev0675-51",
   "jp": "ふむう‥‥気候、気温、時間‥‥過去の出現データを\\n照合して、これ以上ない好条件をそろえたのだがな。",
-  "en": "",
+  "en": "Hmmm... Climate, temperature, time... I checked them against past sighting data and prepared the best possible conditions.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-53",
   "jp": "まあ、そう簡単に現れないからこそ、\\nＵＦＯは有り難いってもんじゃないかな。",
-  "en": "",
+  "en": "Well, maybe it's because they don't show up that easily that UFOs are so special.",
   "box": "message"
  },
  {
   "id": "ev0675-54",
   "jp": "確かにそうなのだが‥‥。",
-  "en": "",
+  "en": "That is certainly true, but...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-55",
   "jp": "ところで、アリアは寒くない？　平気？",
-  "en": "",
+  "en": "By the way, aren't you cold, Aria? You okay?",
   "box": "message"
  },
  {
   "id": "ev0675-56",
   "jp": "すこしだけ、手が冷たいのだ。\\nだが、ＵＦＯを見るまではガマンするのだ。",
-  "en": "",
+  "en": "My hands are just a little cold. But I shall endure it until I see a UFO.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-57",
   "jp": "なら‥‥。",
-  "en": "",
+  "en": "In that case...",
   "box": "message"
  },
  {
   "id": "ev0675-58",
   "jp": "あ‥‥{given}‥‥。",
-  "en": "",
+  "en": "Ah... {given}...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-59",
   "jp": "お互いに手を握ってれば、暖かいだろ？\\n実は僕も手が冷たくてね…‥。",
-  "en": "",
+  "en": "If we hold hands, we'll keep each other warm, right? Actually, my hands are cold, too...",
   "box": "message"
  },
  {
   "id": "ev0675-60",
   "jp": "‥‥うむ。そういうことなら\\nふたりで共に暖まるのだ‥‥。",
-  "en": "",
+  "en": "...Mm. If that is how it is, then let us get warm together...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-61",
   "jp": "（開始してから、１時間半が経過。\\n　‥‥ふたりの手は暖まったがＵＦＯは‥‥。）",
-  "en": "",
+  "en": "(One and a half hours since we started. ...Our hands got warm, but as for the UFO...)",
   "box": "message"
  },
  {
   "id": "ev0675-62",
   "jp": "ＵＦＯは来ぬな‥‥。",
-  "en": "",
+  "en": "The UFO is not coming...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-64",
   "jp": "あ、流れ星。",
-  "en": "",
+  "en": "Oh, a shooting star.",
   "box": "message"
  },
  {
   "id": "ev0675-65",
   "jp": "ぬ‥‥今だ！\\nＵＦＯ来るのだ、ＵＦＯ来るのだ、ＵＦＯ来るのだ！",
-  "en": "",
+  "en": "Nn... Now! Come, UFO! Come, UFO! Come, UFO!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-66",
   "jp": "それで、来るとは‥‥。\\n（さすがはアリア‥‥言いきった。）",
-  "en": "",
+  "en": "So that's supposed to make it come... (That's Aria for you... She actually got it all out in time.)",
   "box": "message"
  },
  {
   "id": "ev0675-68",
   "jp": "もしや、宇宙人の襲来か！？",
-  "en": "",
+  "en": "Could it be an alien invasion!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-71",
   "jp": "何奴だ！　そこで、なにをしている！",
-  "en": "",
+  "en": "Who goes there!? What are you doing!?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0675-73",
   "jp": "うわああああっ？！",
-  "en": "",
+  "en": "Uwaaaaah!?",
   "box": "message"
  },
  {
   "id": "ev0675-74",
   "jp": "‥‥って、柴さん！？",
-  "en": "",
+  "en": "...Wait, Shiba-san!?",
   "box": "message"
  },
  {
   "id": "ev0675-75",
   "jp": "チョンマゲ女ではないか、脅かしおる。",
-  "en": "",
+  "en": "Why, it is only the topknot woman. You gave us a fright.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-77",
   "jp": "き、君たちだったのか‥‥！",
-  "en": "",
+  "en": "S-So it was you two...!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0675-79",
   "jp": "不気味な音と、光の明滅が気になり来てみれば‥‥\\n驚かせてくれるなよ。‥‥私はてっきりまだ‥‥",
-  "en": "",
+  "en": "An eerie sound and a flickering light drew me here, and I find... Do not startle me so. ...I was certain there was still...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0675-81",
   "jp": "てっきり？　まだ？",
-  "en": "",
+  "en": "Certain? Still?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-82",
   "jp": "あ、いや‥‥なんでもない。\\nそれよりも、どうしてこんな時間にこんな場所に。",
-  "en": "",
+  "en": "Ah, no... It is nothing. More to the point, why are you in such a place at such an hour?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0675-83",
   "jp": "うむ、それはだな、Ｕ‥‥",
-  "en": "",
+  "en": "Mm, as to that, a U--",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-84",
   "jp": "て、天体観測！　ふたりで星空を見てたんだよ！\\n（これ以上、話をややこしくしない方がいい！）",
-  "en": "",
+  "en": "S-Stargazing! The two of us were looking at the stars! (Better not make this any more complicated than it already is!)",
   "box": "message"
  },
  {
   "id": "ev0675-85",
   "jp": "そ、そうか。それだけならば‥‥いい。\\nなら、遅くならないうちに帰るんだぞ？",
-  "en": "",
+  "en": "I-I see. If that is all... then very well. In that case, go home before it grows too late, understood?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0675-86",
   "jp": "あ、ああ。それは‥‥もちろん。",
-  "en": "",
+  "en": "Y-Yeah. Of course... we will.",
   "box": "message"
  },
  {
   "id": "ev0675-87",
   "jp": "それと‥‥ふ、不埒な真似などは、学園内で\\n断じて許さぬからな！　で、では、以上だ！",
-  "en": "",
+  "en": "Also... I-Indecent behavior will absolutely not be tolerated on academy grounds! Th-Then that is all!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0675-88",
   "jp": "いっちゃった‥‥\\n（ていうか、柴さんはなんでこの時間に？）",
-  "en": "",
+  "en": "There she goes... (Wait, what was Shiba-san doing here at this hour?)",
   "box": "message"
  },
  {
   "id": "ev0675-89",
   "jp": "宇宙人ではなくて、残念だったのだ。\\n戦闘力は宇宙人並みだったのだがな。",
-  "en": "",
+  "en": "What a pity that it was not an alien. Though her combat power was on par with one.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-91",
   "jp": "はははは。",
-  "en": "",
+  "en": "Hahahaha.",
   "box": "message"
  },
  {
   "id": "ev0675-92",
   "jp": "（開始してから、ついに２時間が経過した。\\n　‥‥ＵＦＯは影も形もない‥‥。）",
-  "en": "",
+  "en": "(Two whole hours since we started. ...Still not a trace of a UFO...)",
   "box": "message"
  },
  {
   "id": "ev0675-93",
   "jp": "うむう‥‥この辺りでのＵＦＯ出現の\\nピーク時間が過ぎてしまったのだ。",
-  "en": "",
+  "en": "Mmmgh... The peak hours for UFO sightings in this area have passed.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-94",
   "jp": "残念ながら、今日は失敗なのだ。\\n済まぬのだ‥‥ＵＦＯを見せられなくて。",
-  "en": "",
+  "en": "Unfortunately, today is a failure. I am sorry... that I could not show you a UFO.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-96",
   "jp": "いや、いいよ。\\nそれに、楽しかったしさ。",
-  "en": "",
+  "en": "Nah, it's fine. Besides, I had fun.",
   "box": "message"
  },
  {
   "id": "ev0675-97",
   "jp": "何故‥‥？",
-  "en": "",
+  "en": "Why...?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-98",
   "jp": "アリアとふたりきりで、星空を見るなんて、\\nそうそう体験できることじゃないしね。",
-  "en": "",
+  "en": "It's not every day I get to look at the stars with you, Aria, just the two of us.",
   "box": "message"
  },
  {
   "id": "ev0675-99",
   "jp": "そ、そうか‥‥\\nおぬしが良いというのであれば‥‥な。",
-  "en": "",
+  "en": "I-I see... Well, if you say that it is all right... then...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-100",
   "jp": "でも、次はきっとＵＦＯを見せてあげるのだ！\\n期待しているがよいぞ！",
-  "en": "",
+  "en": "But next time, I shall show you a UFO for certain! You may look forward to it!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0675-101",
   "jp": "ああ、その時はまた声をかけてよ。",
-  "en": "",
+  "en": "Sure, let me know when you do.",
   "box": "message"
  },
  {
   "id": "ev0675-102",
   "jp": "（‥‥こんな感じで、ＵＦＯ見学会改め\\n　アリアとの天体観測会の幕は下りた。）",
-  "en": "",
+  "en": "(...And that's how the curtain fell on our UFO watching party, or rather, my stargazing party with Aria.)",
   "box": "message"
  },
  {
   "id": "ev0675-103",
   "jp": "（あ‥‥よく考えたら、僕はアリアと\\n　１時間近く手をつないだままだった‥‥。）",
-  "en": "",
+  "en": "(Oh... Come to think of it, Aria and I were holding hands for almost an hour...)",
   "box": "message"
  },
  {
   "id": "ev0675-104",
   "jp": "（しかも、柴さんにそれを見られてた‥‥はず。）",
-  "en": "",
+  "en": "(And Shiba-san... must've seen it.)",
   "box": "message"
  },
  {
   "id": "ev0675-105",
   "jp": "（思い返すと‥‥な、なんか、恥ずかしいぞ！）",
-  "en": "",
+  "en": "(Now that I look back on it... I-It's kind of embarrassing!)",
   "box": "message"
  }
 ]

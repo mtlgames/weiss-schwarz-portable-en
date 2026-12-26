@@ -2,178 +2,178 @@
  {
   "id": "ev0390-22",
   "jp": "（あったあった、僕のスケッチブック。）",
-  "en": "",
+  "en": "(There it is, there it is. My sketchbook.)",
   "box": "message"
  },
  {
   "id": "ev0390-25",
   "jp": "（{kishi}に昼メシ誘われて急いでたから、\\n　つい忘れてっちゃったよ。）",
-  "en": "",
+  "en": "({kishi} invited me to lunch and I was in a hurry, so I went and left it behind.)",
   "box": "message"
  },
  {
   "id": "ev0390-27",
   "jp": "少しよいか、{given}よ？",
-  "en": "",
+  "en": "May I have a moment, {given}?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0390-29",
   "jp": "どうしたの、改まって。",
-  "en": "",
+  "en": "What's up? Why so formal?",
   "box": "message"
  },
  {
   "id": "ev0390-30",
   "jp": "不幸になる小物を{given}が所持しておると、\\n先程、天啓があって飛んできたのだ。",
-  "en": "",
+  "en": "Just now, a revelation from heaven told me that you carry a trinket that brings misfortune, {given}, so I came flying.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0390-31",
   "jp": "ふ、不幸に！？",
-  "en": "",
+  "en": "M-Misfortune!?",
   "box": "message"
  },
  {
   "id": "ev0390-32",
   "jp": "わたしがその物ごと不幸の根源を滅してやろう。\\nさあ、差し出すがよい。",
-  "en": "",
+  "en": "I shall destroy the root of the misfortune, trinket and all. Now, hand it over.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0390-34",
   "jp": "差し出せって言われたって、\\nどれがソレなんだか、わからないんだけど‥‥。",
-  "en": "",
+  "en": "You say hand it over, but I don't know which thing it is...",
   "box": "message"
  },
  {
   "id": "ev0390-35",
   "jp": "そなたが不要と直感した物だ。",
-  "en": "",
+  "en": "It is the thing that your intuition tells you is unneeded.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0390-36",
   "jp": "わ、わかった。今、渡すから、ちょっと待ってて。\\n（この携帯ストラップ‥‥気になってたんだよな。）",
-  "en": "",
+  "en": "A-All right. I'll give it to you now, so just a second. (This cell phone strap... It's been bugging me.)",
   "box": "message"
  },
  {
   "id": "ev0390-37",
   "jp": "はい。‥‥これでＯＫかな？",
-  "en": "",
+  "en": "Here. ...Is this okay?",
   "box": "message"
  },
  {
   "id": "ev0390-38",
   "jp": "うむ！　これで危機は回避した。\\nよかったのう、{given}よ。",
-  "en": "",
+  "en": "Mm! With this, the crisis has been averted. Is that not good, {given}?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0390-40",
   "jp": "う、うん‥‥。\\n（今ひとつ実感が湧かないけど‥‥ま、いっか。）",
-  "en": "",
+  "en": "Y-Yeah... (It doesn't feel all that real to me, but... oh, well.)",
   "box": "message"
  },
  {
   "id": "ev0390-41",
   "jp": "（アリアにストラップを渡したおかげなのか、\\n　この日は何事もなく過ぎ去っていった。）",
-  "en": "",
+  "en": "(Maybe it was thanks to giving Aria the strap, but the rest of the day went by without incident.)",
   "box": "message"
  },
  {
   "id": "ev0390-45",
   "jp": "大丈夫大丈夫。不幸になんか、ならないって。",
-  "en": "",
+  "en": "It's fine, it's fine. No misfortune's going to come my way.",
   "box": "message"
  },
  {
   "id": "ev0390-46",
   "jp": "そなた！　わたしの言うことが聞けぬと抜かすのか？",
-  "en": "",
+  "en": "You! Are you saying that you will not listen to me?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0390-48",
   "jp": "小物が呼び込む不幸なんて、たかが知れてるし、\\n恐るるに足りないって。",
-  "en": "",
+  "en": "Any misfortune a trinket can bring can't be that big a deal. It's nothing to be afraid of.",
   "box": "message"
  },
  {
   "id": "ev0390-49",
   "jp": "もうよい！　痛い目に遭うのも良い薬だろう。\\nさらばだ、{given}よ。",
-  "en": "",
+  "en": "Enough! A painful lesson will be good medicine for you. Farewell, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0390-52",
   "jp": "（目的も達成したし、さっさと教室に戻るかな。）",
-  "en": "",
+  "en": "(I got what I came for, so I guess I'll head right back to the classroom.)",
   "box": "message"
  },
  {
   "id": "ev0390-54",
   "jp": "あっ、{family}君。ごきげんよう。",
-  "en": "",
+  "en": "Ah, {family}-kun. Good day to you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0390-56",
   "jp": "こんにちは、呉尾先輩。\\nもしかして、忘れ物を取りに？　なーんて。",
-  "en": "",
+  "en": "Hello, Kureo-senpai. Did you come to get something you left behind? Just kidding.",
   "box": "message"
  },
  {
   "id": "ev0390-57",
   "jp": "ええっ！？　実はそうなんです。\\nすごい観察力ですね{family}君。驚きました。",
-  "en": "",
+  "en": "Oh my!? As a matter of fact, I did. What amazing powers of observation, {family}-kun. I am surprised.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0390-58",
   "jp": "え‥‥？　ええ、まあ‥‥。\\n（マジですか‥‥？）",
-  "en": "",
+  "en": "Huh...? Uh, yeah, well... (Seriously...?)",
   "box": "message"
  },
  {
   "id": "ev0390-59",
   "jp": "（呉尾先輩の忘れ物探しを手伝ったまではよかったが\\n　予鈴が故障して鳴らず、次の授業に遅刻した。）",
-  "en": "",
+  "en": "(Helping Kureo-senpai find what she'd left was fine, but the warning bell broke and never rang, so I was late for class.)",
   "box": "message"
  },
  {
   "id": "ev0390-60",
   "jp": "（更に次の時間の体育では、走ってる最中に短パンの\\n　ゴムが切れて、思いっ切りすっ転び、鼻血‥‥。）",
-  "en": "",
+  "en": "(Then in P.E., the elastic in my shorts snapped while I was running, I fell flat on my face, and got a nosebleed...)",
   "box": "message"
  },
  {
   "id": "ev0390-61",
   "jp": "（そして帰りの掃除では、天珀さんにやり直しを\\n　命じられた上、なぜか反省文を書くことに‥‥。）",
-  "en": "",
+  "en": "(Ameku-san made me redo my cleaning after school. Then, for some reason, I had to write an essay on what I'd done wrong...)",
   "box": "message"
  },
  {
   "id": "ev0390-62",
   "jp": "（はあ‥‥こんなことなら、\\n　素直に渡しておけばよかったなあ‥‥。）",
-  "en": "",
+  "en": "(Sigh... If I'd known this would happen, I would've just handed it over...)",
   "box": "message"
  },
  {
   "id": "ev0390-149",
   "jp": "携帯のストラップを渡す",
-  "en": "",
+  "en": "Hand over the cell phone strap",
   "box": "choice"
  }
 ]

@@ -2,105 +2,105 @@
  {
   "id": "ev0521-19",
   "jp": "呉尾先輩、お疲れさまです。\\n何を読まれているんですか？",
-  "en": "",
+  "en": "Hello, Kureo-senpai. What are you reading?",
   "box": "message"
  },
  {
   "id": "ev0521-23",
   "jp": "こんにちは、{family}君。\\nアフリカに広がるサバンナの写真集を見ていました。",
-  "en": "",
+  "en": "Hello, {family}-kun. I was looking at a book of photographs of the African savanna.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0521-25",
   "jp": "すごく壮大ですね。",
-  "en": "",
+  "en": "Wow, it's so vast.",
   "box": "message"
  },
  {
   "id": "ev0521-26",
   "jp": "はい、とっても。\\nガゼルやスイギュウたちと触れ合ってみたいんです。",
-  "en": "",
+  "en": "Yes, very. I would love to spend time among the gazelles and the buffalo.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0521-27",
   "jp": "いつか一人で旅してみたいです‥‥。",
-  "en": "",
+  "en": "I hope to travel there on my own one day...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0521-28",
   "jp": "卒業したら行ってみたらどうですか？",
-  "en": "",
+  "en": "Why don't you go after you graduate?",
   "box": "message"
  },
  {
   "id": "ev0521-29",
   "jp": "ええ、でも‥‥。",
-  "en": "",
+  "en": "Yes, but...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0521-31",
   "jp": "私が飛行機なんて乗ったら、\\nどんなことが起こるかわかりませんから。",
-  "en": "",
+  "en": "If I were to get on an airplane, there is no telling what might happen.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0521-32",
   "jp": "だから私は写真をながめるだけで充分ですから。",
-  "en": "",
+  "en": "So for me, it is quite enough just to look at the photographs.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0521-33",
   "jp": "でも、いつか行けるとよいですね。\\nよければ、僕がナイトとしてご随伴します！",
-  "en": "",
+  "en": "Still, I hope you can go someday. If you like, I'll accompany you as your Knight!",
   "box": "message"
  },
  {
   "id": "ev0521-34",
   "jp": "うふ。\\n一緒に行けたら、とっても楽しそう。",
-  "en": "",
+  "en": "Ufu. It would be such fun if we could go together.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0521-36",
   "jp": "それでは、私はこの子たちの食事があるので\\nお先に失礼しますね。",
-  "en": "",
+  "en": "Well then, it is time for these two to eat, so I shall be going now.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0521-38",
   "jp": "（飛行機で起こることって、\\n　最悪の事態しか思い浮かばないんだけど‥‥。）",
-  "en": "",
+  "en": "(Something that might happen on an airplane... I can only think of the worst possible thing...)",
   "box": "message"
  },
  {
   "id": "ev0521-39",
   "jp": "アイタッ！\\n（何かが頭に刺さった‥‥！？）",
-  "en": "",
+  "en": "Ow! (Something just stuck in my head...!?)",
   "box": "message"
  },
  {
   "id": "ev0521-40",
   "jp": "（か、紙飛行機‥‥！？\\n　ど、どんだけ先っぽトガってんだよ！？）",
-  "en": "",
+  "en": "(A p-paper airplane...!? J-Just how sharp did they make the tip of this thing!?)",
   "box": "message"
  },
  {
   "id": "ev0521-41",
   "jp": "（赤点の答案用紙か‥‥。\\n　持ち主の所まで返しに行ってやる！）",
-  "en": "",
+  "en": "(It's a test paper with a failing grade... I'm going to find whoever owns it and give it right back!)",
   "box": "message"
  }
 ]

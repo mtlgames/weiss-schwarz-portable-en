@@ -2,131 +2,131 @@
  {
   "id": "ev0621-22",
   "jp": "あけましておめでとう、史緒ちゃん。",
-  "en": "",
+  "en": "Happy New Year, Shio-chan.",
   "box": "message"
  },
  {
   "id": "ev0621-26",
   "jp": "聞いて聞いて！　{family}くん。",
-  "en": "",
+  "en": "Listen, listen, {family}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0621-28",
   "jp": "初詣の時におみくじを引いたら、なんとなんと\\n「勝負運」がよいと出たんだよ！",
-  "en": "",
+  "en": "I drew a fortune at my first shrine visit of the year, and guess what! It said I've got good \"luck in contests\"!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0621-30",
   "jp": "一年の計は元旦にあり！\\nあけましてカードゲームしよ！",
-  "en": "",
+  "en": "Well begun is half the year done! Happy New Year, let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0621-32",
   "jp": "（おみくじのご利益を信じてないわけじゃないけど）",
-  "en": "",
+  "en": "(It's not that I don't believe in the power of fortune slips, but)",
   "box": "message"
  },
  {
   "id": "ev0621-33",
   "jp": "（それで万が一負けちゃったら、\\n　新年早々心に深い傷を負いかねないからな‥‥）",
-  "en": "",
+  "en": "(if she somehow manages to lose even with that, it could scar her deeply, right at the start of the new year...)",
   "box": "message"
  },
  {
   "id": "ev0621-34",
   "jp": "ねえ、史緒ちゃん。\\n僕これから職員室に行かないといけないんだ。",
-  "en": "",
+  "en": "Listen, Shio-chan. I've got to go to the faculty room now.",
   "box": "message"
  },
  {
   "id": "ev0621-35",
   "jp": "ごめん！\\nこの埋め合わせはきっとするから！　ね、ね。",
-  "en": "",
+  "en": "Sorry! I promise I'll make it up to you! Okay? Okay?",
   "box": "message"
  },
  {
   "id": "ev0621-36",
   "jp": "そっかぁ。　分かった。\\nじゃあ、また今度ね。",
-  "en": "",
+  "en": "Ohhh. Got it. Next time, then!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0621-38",
   "jp": "さすが私の運命の人‥‥。",
-  "en": "",
+  "en": "That is my destined one for you...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0621-40",
   "jp": "あ、アリア！\\n（今どこから現れたんだ！？）",
-  "en": "",
+  "en": "A-Aria! (Where did she pop out from just now!?)",
   "box": "message"
  },
  {
   "id": "ev0621-42",
   "jp": "良い判断であった。\\nあのまま勝負していたら‥‥、",
-  "en": "",
+  "en": "You judged well. Had you gone on to face her...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0621-43",
   "jp": "あのまま勝負していたら？",
-  "en": "",
+  "en": "If I'd gone on to face her?",
   "box": "message"
  },
  {
   "id": "ev0621-44",
   "jp": "あの者の勝ちであっただろうな。",
-  "en": "",
+  "en": "The victory would have been hers, I should think.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0621-45",
   "jp": "え、いいじゃん。　史緒ちゃんがせっかく勝てる\\n貴重なチャンスだったってことじゃないか。",
-  "en": "",
+  "en": "Huh? What's wrong with that? You mean it was a precious chance for Shio-chan to finally win one.",
   "box": "message"
  },
  {
   "id": "ev0621-46",
   "jp": "ただ、勝つには勝つのだが‥‥、",
-  "en": "",
+  "en": "Only, win she would, and yet...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0621-47",
   "jp": "あの者の一生分の勝負運をここで使い果たし、\\nこの後死ぬまで負け続けの人生を送ることになる。",
-  "en": "",
+  "en": "She would have used up a lifetime's luck in contests here and now, and gone on losing until the day she died.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0621-48",
   "jp": "それでも良かったと？",
-  "en": "",
+  "en": "Would you still say nothing is wrong with that?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0621-49",
   "jp": "いやいやいやいや、そりゃまずいって！\\n助かったよ。　教えてくれてありがとう、アリア。",
-  "en": "",
+  "en": "No, no, no, no, that'd be terrible! You saved us. Thanks for telling me, Aria.",
   "box": "message"
  },
  {
   "id": "ev0621-50",
   "jp": "（しかし、史緒ちゃんの勝負運って‥‥。\\n　希少過ぎるにも程があるだろ！）",
-  "en": "",
+  "en": "(Still, Shio-chan's luck in contests... There's scarce, and then there's this!)",
   "box": "message"
  }
 ]

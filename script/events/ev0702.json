@@ -2,177 +2,177 @@
  {
   "id": "ev0702-21",
   "jp": "天珀さんって、\\nどんな人が苦手なタイプなの？",
-  "en": "",
+  "en": "Ameku-san, what type of person do you have trouble with?",
   "box": "message"
  },
  {
   "id": "ev0702-25",
   "jp": "どうしたの、急に？\\nそんな事を聞いてきて。",
-  "en": "",
+  "en": "What's this, all of a sudden? Why would you ask me such a thing?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0702-27",
   "jp": "あ、いや‥‥なんか急に聞きたくなってさ。\\n興味があるというかなんというか‥‥。",
-  "en": "",
+  "en": "Oh, well... I just suddenly felt like asking. I guess you could say I'm curious, or something...",
   "box": "message"
  },
  {
   "id": "ev0702-28",
   "jp": "でも、嫌だったら無理に答えなくても‥‥",
-  "en": "",
+  "en": "But if you don't want to, you don't have to force yourself to ans--",
   "box": "message"
  },
  {
   "id": "ev0702-29",
   "jp": "いいわ、答えてあげる。",
-  "en": "",
+  "en": "All right, I'll answer you.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0702-30",
   "jp": "本当に？　でもどうして‥‥？",
-  "en": "",
+  "en": "Really? But why...?",
   "box": "message"
  },
  {
   "id": "ev0702-31",
   "jp": "こっちも、その‥‥急に答えたくなっただけよ。\\nたっ、ただそれだけの話だから。",
-  "en": "",
+  "en": "I just, um... suddenly felt like answering, too. Th-That is all there is to it.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0702-32",
   "jp": "ありがとう、天珀さん。\\n（以前だったら叱られてたな‥‥絶対。）",
-  "en": "",
+  "en": "Thank you, Ameku-san. (She'd have scolded me before... No question.)",
   "box": "message"
  },
  {
   "id": "ev0702-33",
   "jp": "では、答えるわね。",
-  "en": "",
+  "en": "Now then, here is my answer.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0702-34",
   "jp": "‥‥‥‥無遠慮、無計画、無根拠な人は\\nハッキリ言って苦手よ。",
-  "en": "",
+  "en": "......Frankly, I have trouble with people who have no manners, no plan, and no evidence for what they say.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0702-35",
   "jp": "一緒にいるとペースを乱される\\n‥‥とでも言うのかしら。",
-  "en": "",
+  "en": "When I'm with them, it throws off my rhythm... I suppose you could say.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0702-36",
   "jp": "なるほど、ありがとう。\\nでもさ‥‥はは。",
-  "en": "",
+  "en": "I see. Thanks. But you know... haha.",
   "box": "message"
  },
  {
   "id": "ev0702-37",
   "jp": "それって、僕のことじゃない？",
-  "en": "",
+  "en": "Isn't that me?",
   "box": "message"
  },
  {
   "id": "ev0702-38",
   "jp": "！？\\nあ‥‥そう言われてみれば‥‥。",
-  "en": "",
+  "en": "!? Ah... Now that you mention it...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0702-39",
   "jp": "ま、まあ仕方ないかな。転校してから\\n色々と天珀さんには迷惑かけてたし‥‥。",
-  "en": "",
+  "en": "W-Well, I guess I can't complain. I've caused you all kinds of trouble since I transferred, Ameku-san...",
   "box": "message"
  },
  {
   "id": "ev0702-40",
   "jp": "は、早合点しないでちょうだい！",
-  "en": "",
+  "en": "D-Don't jump to conclusions!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0702-41",
   "jp": "あ‥‥え‥‥？",
-  "en": "",
+  "en": "Ah... Huh...?",
   "box": "message"
  },
  {
   "id": "ev0702-42",
   "jp": "た、確かにあなたは、先程発言した内容に\\n抵触する部分が多いのは事実かと‥‥",
-  "en": "",
+  "en": "I-It is a fact that much about you falls under what I just described, but...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0702-44",
   "jp": "で、でも‥‥{family}君は、その中でも\\n‥‥マ、マシな部類なんだから‥‥。",
-  "en": "",
+  "en": "B-But... among such people, {family}-kun, you... y-you're one of the better ones...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0702-45",
   "jp": "そ、それに‥‥。",
-  "en": "",
+  "en": "A-And besides...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0702-46",
   "jp": "苦手というものは‥‥\\nこ、克服していくもの‥‥。",
-  "en": "",
+  "en": "The things one has trouble with... are m-meant to be overcome...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0702-47",
   "jp": "なので、要請するわ！\\n要克服手助け！",
-  "en": "",
+  "en": "Therefore, I have a request! Assist me in overcoming it!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0702-48",
   "jp": "ええっ？！　それってどういう‥‥。",
-  "en": "",
+  "en": "Huh!? What's that supposed to...?",
   "box": "message"
  },
  {
   "id": "ev0702-49",
   "jp": "つまり、いつも通りに変わらず\\n接してくれていればいいって事よ‥‥。",
-  "en": "",
+  "en": "What I mean is, all you have to do is go on treating me the same way as always...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0702-51",
   "jp": "ははは、それならお安い御用だよ。\\nこれからもよろしくね、天珀さん。",
-  "en": "",
+  "en": "Ahaha, if that's all, it's no trouble at all. I look forward to more of the same, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0702-53",
   "jp": "（‥‥とまあ、こんな会話を天珀さんとした\\n　昼休みだった。）",
-  "en": "",
+  "en": "(...So, yeah, that's the kind of talk I had with Ameku-san over lunch break.)",
   "box": "message"
  },
  {
   "id": "ev0702-54",
   "jp": "（でも、天珀さんに嫌われてなくてよかったな。\\n　ははは‥‥。）",
-  "en": "",
+  "en": "(I'm glad Ameku-san doesn't hate me, though. Ahaha...)",
   "box": "message"
  }
 ]

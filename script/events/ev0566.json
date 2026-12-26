@@ -2,164 +2,164 @@
  {
   "id": "ev0566-20",
   "jp": "あのー、襟沢先輩。\\n今日の放課後って時間ありますか？",
-  "en": "",
+  "en": "Um, Erizawa-senpai. Do you have some time after school today?",
   "box": "message"
  },
  {
   "id": "ev0566-24",
   "jp": "うーん、特に用事はねえけど。\\nどうした？",
-  "en": "",
+  "en": "Hmm, I got nothin' in particular to do. What's up?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0566-26",
   "jp": "折り入って頼みたいことがあるんですが‥‥。",
-  "en": "",
+  "en": "There's a special favor I'd like to ask you...",
   "box": "message"
  },
  {
   "id": "ev0566-27",
   "jp": "うわ、なんか面倒くさそうだな‥‥。\\nまあいいよ、一応聞いておいてやる。何だ？",
-  "en": "",
+  "en": "Ugh, sounds like a pain... Well, fine, I'll at least hear ya out. What is it?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0566-28",
   "jp": "ボイトレ、してもらえませんか！？",
-  "en": "",
+  "en": "Would you give me vocal training!?",
   "box": "message"
  },
  {
   "id": "ev0566-29",
   "jp": "ボ、ボイトレ！？\\nまさか‥ボイトレって‥‥。",
-  "en": "",
+  "en": "V-Vocal trainin'!? Hold on, by vocal trainin', ya mean...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0566-30",
   "jp": "‥‥ボイストレーニングのことか！？",
-  "en": "",
+  "en": "...Ya mean trainin' your voice!?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0566-32",
   "jp": "プッ！　ハッハッハッ！\\nやべえ、超ウケる。お前の口からボイトレって。",
-  "en": "",
+  "en": "Pff! Hahahaha! Oh man, that's a riot. Vocal trainin', comin' from you of all people.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0566-34",
   "jp": "笑わないでくださいよー！\\n僕は真剣なんですから。",
-  "en": "",
+  "en": "Please don't laugh! I'm serious about this.",
   "box": "message"
  },
  {
   "id": "ev0566-35",
   "jp": "あー、笑えるわ。\\n何でだよ？　突然すぎんだろ？",
-  "en": "",
+  "en": "Ahh, that's hilarious. But why? Ain't this kinda sudden?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0566-36",
   "jp": "この前、音楽の実技試験で歌ったら\\n音楽の鳥羽先生にボロボロにけなされて‥‥。",
-  "en": "",
+  "en": "I sang on our practical exam in music the other day, and Toba-sensei, the music teacher, tore me to shreds...",
   "box": "message"
  },
  {
   "id": "ev0566-37",
   "jp": "ああ‥‥、鳥羽のババアか。",
-  "en": "",
+  "en": "Ahh... That old hag Toba, huh.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0566-38",
   "jp": "『蚊が歌う方が、まだ聴きごたえがありますわ』って\\nクラス皆の前で馬鹿にされたんです。",
-  "en": "",
+  "en": "She mocked me in front of the whole class. 'Why, even a mosquito could give a more stirring performance.'",
   "box": "message"
  },
  {
   "id": "ev0566-39",
   "jp": "よく言うぜ。テメエはナイフ付き手袋で\\n黒板引っ掻いたような声を出しやがる癖にな。",
-  "en": "",
+  "en": "She's one to talk. Her own voice sounds like somebody scratchin' a blackboard with a glove full of knives.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0566-40",
   "jp": "来週にまた実技試験があるんですけど、\\n鳥羽先生を見返してやりたいんです。",
-  "en": "",
+  "en": "There's another practical exam next week, and I want to show Toba-sensei what I can do.",
   "box": "message"
  },
  {
   "id": "ev0566-41",
   "jp": "はあ。わかった。\\nすんげえメンドくせーけど、付き合ってやるよ。",
-  "en": "",
+  "en": "Haah. Okay. It's a huge pain in the neck, but I'll help ya out.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0566-42",
   "jp": "放課後、音楽堂でな。",
-  "en": "",
+  "en": "Meet me in the Concert Hall after school.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0566-44",
   "jp": "あーーーーーーーーーーーーーーーーーーー！",
-  "en": "",
+  "en": "Aaaaaaaaaaaaaaaaaaaah!",
   "box": "message"
  },
  {
   "id": "ev0566-45",
   "jp": "おい、{p1}！　腹式呼吸だよ！\\nここを意識すんだよ！　ここだよ！",
-  "en": "",
+  "en": "Hey, {p1}! Breathe from your belly! Keep your mind on this spot! Right here!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0566-46",
   "jp": "ぐはっ！\\n（‥‥先輩、そこはみぞおちです‥‥。）",
-  "en": "",
+  "en": "Guhah! (...Senpai, that's my solar plexus...)",
   "box": "message"
  },
  {
   "id": "ev0566-47",
   "jp": "あ！　え！　い！　う！　え！　お！　あ！　お！",
-  "en": "",
+  "en": "Ah! Eh! Ee! Oo! Eh! Oh! Ah! Oh!",
   "box": "message"
  },
  {
   "id": "ev0566-48",
   "jp": "お前、腹筋あんのかよ！\\nちょっと腹に力を入れてみ？",
-  "en": "",
+  "en": "You got any abs at all!? Try puttin' some strength into your belly.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0566-49",
   "jp": "てりゃ！",
-  "en": "",
+  "en": "Hi-yah!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0566-50",
   "jp": "ぐぼわぉ‥‥！",
-  "en": "",
+  "en": "Gubwooh...!",
   "box": "message"
  },
  {
   "id": "ev0566-51",
   "jp": "（襟沢先輩のスパルタ特訓の甲斐あって、\\n　僕は音楽のテストでＡを取ることができた‥‥。）",
-  "en": "",
+  "en": "(Thanks to Erizawa-senpai's spartan training, I managed to get an A on my music test...)",
   "box": "message"
  }
 ]

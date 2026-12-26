@@ -2,48 +2,48 @@
  {
   "id": "ev0592-19",
   "jp": "ねぇねぇ、{given}くん。\\n{given}くんはさぁ‥‥",
-  "en": "",
+  "en": "Hey, hey, {given}-kun. {given}-kun, do you ever...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0592-22",
   "jp": "「ヴァイスシュヴァルツ」を、\\n「ヴァイスシュバルツ」って間違うことない？",
-  "en": "",
+  "en": "Do you ever get \"Weiss Schwarz\" wrong and write \"Weiss Schwartz\"?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0592-25",
   "jp": "あぁ、あるかも。",
-  "en": "",
+  "en": "Oh, yeah, maybe I do.",
   "box": "message"
  },
  {
   "id": "ev0592-26",
   "jp": "でしょでしょ！　そうだよね～。\\nあるよね～。",
-  "en": "",
+  "en": "Right, right!? I knew it. Everybody does thaaat.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0592-28",
   "jp": "「ヴァイシュシュヴァルツ」だったっけ？\\n「バイシュシュバルツ」だったっけ？",
-  "en": "",
+  "en": "Was it \"Vice Schwartz\"? Or was it \"Vice Shorts\"?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0592-29",
   "jp": "思い切って「バイススバルツ」だったっけ？\\nとか、ありがちだよね～♪　あははは。",
-  "en": "",
+  "en": "Or how about going all the way, and it's \"Vice Sports\"? That sort of thing happens all the time♪ Ahahaha.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0592-31",
   "jp": "（‥‥それはない。\\n　だんだん別物になっちゃってるし。）",
-  "en": "",
+  "en": "(...No, it doesn't. And it's slowly turning into something else entirely.)",
   "box": "message"
  }
 ]

@@ -2,393 +2,393 @@
  {
   "id": "ev0137-20",
   "jp": "（今日は学園主催の水泳大会だ。）",
-  "en": "",
+  "en": "(Today is the swim meet hosted by the academy.)",
   "box": "message"
  },
  {
   "id": "ev0137-23",
   "jp": "（まあ、公式の行事ではあるけど、\\n　夏休み中ってこともあり、自由参加なんだよな。）",
-  "en": "",
+  "en": "(Well, it's an official event, but since it's summer vacation, taking part is optional.)",
   "box": "message"
  },
  {
   "id": "ev0137-24",
   "jp": "（だとしても、あの超真面目な天珀さんが欠席とは\\n　珍しいこともあったもんだ‥‥。）",
-  "en": "",
+  "en": "(Even so, it's rare for someone as super-serious as Ameku-san to be absent...)",
   "box": "message"
  },
  {
   "id": "ev0137-25",
   "jp": "（‥‥って、\\n　そういえば、修学旅行にも来てなかったっけ。）",
-  "en": "",
+  "en": "(...Come to think of it, she didn't come on the school trip, either.)",
   "box": "message"
  },
  {
   "id": "ev0137-27",
   "jp": "なにをボケっとしちゃってるの、{given}君？",
-  "en": "",
+  "en": "What are you spacing out for, {given}-kun?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0137-30",
   "jp": "ああ、史緒ちゃん。君も出るんだね。",
-  "en": "",
+  "en": "Oh, Shio-chan. So you're taking part, too.",
   "box": "message"
  },
  {
   "id": "ev0137-32",
   "jp": "特に用事もないし、課題地獄の息抜きもしたいし！",
-  "en": "",
+  "en": "I didn't have any plans, and I wanted a break from homework hell!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-34",
   "jp": "ははっ、なら、僕とおんなじだね。",
-  "en": "",
+  "en": "Haha, then you're the same as me.",
   "box": "message"
  },
  {
   "id": "ev0137-35",
   "jp": "ヴァイスシュヴァルツもいいけど、\\nみんなと泳ぐのも楽しいよね！",
-  "en": "",
+  "en": "Weiss Schwarz is great, but swimming with everybody's fun, too!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-37",
   "jp": "うん、まあね。",
-  "en": "",
+  "en": "Yeah, it is.",
   "box": "message"
  },
  {
   "id": "ev0137-39",
   "jp": "おお、{given}さんも出るんすね！",
-  "en": "",
+  "en": "Whoa, {given}-san, you're in this too!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0137-41",
   "jp": "やあ、{eg}。もしかして、君も息抜き組かい？",
-  "en": "",
+  "en": "Hey, {eg}. Are you here to take a break, too?",
   "box": "message"
  },
  {
   "id": "ev0137-42",
   "jp": "にゃははは、まあ、私の場合、\\n暑さしのぎっていう面が強いんすけどね～♪",
-  "en": "",
+  "en": "Nyahahaha! Well, in my case, it's more about beatin' the heat, ya know~♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0137-44",
   "jp": "ああ、なるほどね。\\nでも、順番にならないと泳げないと思うよ、今日は。",
-  "en": "",
+  "en": "Oh, I get it. But I don't think you'll get to swim today until it's your turn.",
   "box": "message"
  },
  {
   "id": "ev0137-45",
   "jp": "そうなんすよね～。\\nだもんだから、８種目にエントリーしたんすよ。",
-  "en": "",
+  "en": "Yeah, that's the thiiing. So I went and signed up for 8 events.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0137-47",
   "jp": "えっ、そんなに！？",
-  "en": "",
+  "en": "What, that many!?",
   "box": "message"
  },
  {
   "id": "ev0137-48",
   "jp": "おかげで忙しいのなんのって‥‥にゃははは。",
-  "en": "",
+  "en": "And boy, has it been keepin' me busy... Nyahahaha.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0137-51",
   "jp": "江賀さん、次、１００ｍバタフライだよ！\\n早く準備して！",
-  "en": "",
+  "en": "Ega-san, you're up next in the 100 m butterfly! Hurry up and get ready!",
   "box": "message",
   "speaker": "瀬利奈のクラスメイト"
  },
  {
   "id": "ev0137-52",
   "jp": "了解っす。今すぐ向かうであります！",
-  "en": "",
+  "en": "Gotcha! Movin' out on the double, sir!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0137-54",
   "jp": "てなわけで、行ってくるぞなもし！",
-  "en": "",
+  "en": "And so, off I mosey, y'all!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0137-56",
   "jp": "が、頑張ってね‥‥。",
-  "en": "",
+  "en": "G-Good luck...",
   "box": "message"
  },
  {
   "id": "ev0137-57",
   "jp": "ラジャっす！",
-  "en": "",
+  "en": "Roger!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0137-61",
   "jp": "どうしたの、史緒ちゃん？\\nさっきからずっと魂が抜けたような顔して‥‥。",
-  "en": "",
+  "en": "What's wrong, Shio-chan? You've been looking like your soul left your body for a while now...",
   "box": "message"
  },
  {
   "id": "ev0137-62",
   "jp": "‥‥１学年下にして、\\nあのボリューム感はいったい‥‥。",
-  "en": "",
+  "en": "...She's a whole year below me. How is she that much bigger...?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-65",
   "jp": "圧倒的なボディサイズの違いを見せつけられちゃ、\\n魂が抜けて当然だよ‥‥。",
-  "en": "",
+  "en": "After seeing a height difference that overwhelming, of course my soul left my body...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-67",
   "jp": "史緒ちゃんだって、まだまだこれからだよ。",
-  "en": "",
+  "en": "You're still growing too, Shio-chan. Just you wait.",
   "box": "message"
  },
  {
   "id": "ev0137-68",
   "jp": "‥‥本心からそう思ってる？",
-  "en": "",
+  "en": "...Do you really mean that?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-70",
   "jp": "ええっと‥‥。",
-  "en": "",
+  "en": "Um...",
   "box": "message"
  },
  {
   "id": "ev0137-71",
   "jp": "‥‥慰めなんか、いらないもん。",
-  "en": "",
+  "en": "...I don't need your pity.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-73",
   "jp": "ごめん‥‥。\\n（気まずい‥‥。）",
-  "en": "",
+  "en": "Sorry... (This is awkward...)",
   "box": "message"
  },
  {
   "id": "ev0137-74",
   "jp": "む、胸なんて飾りだよ、うん！",
-  "en": "",
+  "en": "H-Height's just for show, yep!",
   "box": "message"
  },
  {
   "id": "ev0137-75",
   "jp": "ほえ？",
-  "en": "",
+  "en": "Hweh?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-77",
   "jp": "世の中には貧乳好きだっているんだよ。\\nもっと、自信を持つんだ、史緒ちゃん！",
-  "en": "",
+  "en": "There are people out there who like shorties, you know. You've got to have more confidence, Shio-chan!",
   "box": "message"
  },
  {
   "id": "ev0137-78",
   "jp": "わ、私、そんなに貧乳じゃないよ！\\n決して大きくはないけど、貧しくはないもん！",
-  "en": "",
+  "en": "I-I'm not that much of a shorty! I'm definitely not tall, but I'm not short, either!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-80",
   "jp": "ご、ごめん‥‥。\\n（超気まずい‥‥。）",
-  "en": "",
+  "en": "S-Sorry... (This is super awkward...)",
   "box": "message"
  },
  {
   "id": "ev0137-81",
   "jp": "確かに圧巻だったよね。心臓に悪いくらい‥‥。",
-  "en": "",
+  "en": "She really was something else, wasn't she? Almost bad for the heart...",
   "box": "message"
  },
  {
   "id": "ev0137-82",
   "jp": "大迫力の３Ｄで差を見せつけられた感じだよ。\\n私、次、生まれてくる時はロシアにしよっかな。",
-  "en": "",
+  "en": "It's like I got shown the difference in thrilling 3D. Next time I'm born, maybe I'll make it Russia!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-86",
   "jp": "おーい、{p2}！　次、出番だぜ！",
-  "en": "",
+  "en": "Heeey, {p2}! You're up next!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0137-88",
   "jp": "ああ、わかった！",
-  "en": "",
+  "en": "Yeah, got it!",
   "box": "message"
  },
  {
   "id": "ev0137-89",
   "jp": "じゃあ、行ってくるね、史緒ちゃん。",
-  "en": "",
+  "en": "Okay, I'm off, Shio-chan.",
   "box": "message"
  },
  {
   "id": "ev0137-90",
   "jp": "うん！　応援してるからね！",
-  "en": "",
+  "en": "Okay! I'll be cheering for you!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-92",
   "jp": "おう！",
-  "en": "",
+  "en": "You bet!",
   "box": "message"
  },
  {
   "id": "ev0137-93",
   "jp": "（おっし！　１着だ！\\n　水泳なら、運動エリートたちにも負けないぜ！）",
-  "en": "",
+  "en": "(All right! 1st place! When it comes to swimming, I won't lose even to the athletic elite!)",
   "box": "message"
  },
  {
   "id": "ev0137-94",
   "jp": "あははっ、{given}君って、スゴイんだね！",
-  "en": "",
+  "en": "Ahaha! You're amazing, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-96",
   "jp": "あっ、史緒ちゃん。見ててくれた？",
-  "en": "",
+  "en": "Oh, Shio-chan. Were you watching?",
   "box": "message"
  },
  {
   "id": "ev0137-97",
   "jp": "もちろんだよ！　応援してたもん！\\nカッコよかったよ！",
-  "en": "",
+  "en": "Of course! I was cheering for you! You looked so cool!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-99",
   "jp": "ははは‥‥あ、ありがとう。\\n（そんなにハッキリ言われると照れるよな‥‥。）",
-  "en": "",
+  "en": "Hahaha... Th-Thanks. (It's kind of embarrassing when she comes right out and says it like that...)",
   "box": "message"
  },
  {
   "id": "ev0137-100",
   "jp": "（くっそ～っ、３着かあ‥‥。\\n　水泳なら、少し自信があったんだけどなあ‥‥。）",
-  "en": "",
+  "en": "(Damn iiit, 3rd place, huh...? And I was a little confident in my swimming, too...)",
   "box": "message"
  },
  {
   "id": "ev0137-101",
   "jp": "惜しかったね、{given}君！",
-  "en": "",
+  "en": "So close, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-103",
   "jp": "ああ、史緒ちゃん。見ててくれたんだ。",
-  "en": "",
+  "en": "Oh, Shio-chan. You were watching?",
   "box": "message"
  },
  {
   "id": "ev0137-104",
   "jp": "もちろんだよ。応援してたもん。水球部次期部長と、\\n水泳部の１年を相手にあれだけやれれば立派だよ。",
-  "en": "",
+  "en": "Of course! I was cheering for you! You did great, going up against the next Water Polo Club captain and a first-year from the Swim Club!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-106",
   "jp": "げっ、どうりで‥‥。\\n（くう‥‥対戦相手に恵まれなかった‥‥。）",
-  "en": "",
+  "en": "Yikes, no wonder... (Argh... I really got a rotten draw...)",
   "box": "message"
  },
  {
   "id": "ev0137-107",
   "jp": "（まさか６着とはなあ‥‥。水泳には少しだけ\\n　自信あったんだけど、井の中の蛙だった‥‥。）",
-  "en": "",
+  "en": "(I can't believe I came in 6th... I was a little confident in my swimming, but I was just a big fish in a small pond...)",
   "box": "message"
  },
  {
   "id": "ev0137-108",
   "jp": "ドンマイ、{given}君！",
-  "en": "",
+  "en": "Don't let it get to you, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-110",
   "jp": "もちろんだよ。応援してたもん。\\n‥‥結果は残念だったけどね。",
-  "en": "",
+  "en": "Of course! I was cheering for you! ...Too bad about the result, though.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0137-112",
   "jp": "ありがとう。君の応援があったから、\\nそこそこの順位が取れたのかもね‥‥。",
-  "en": "",
+  "en": "Thanks. Maybe your cheering is the reason I even placed as well as I did...",
   "box": "message"
  },
  {
   "id": "ev0137-113",
   "jp": "（という感じに、水泳大会の１日は過ぎていった。）",
-  "en": "",
+  "en": "(And that's how the day of the swim meet went by.)",
   "box": "message"
  },
  {
   "id": "ev0137-114",
   "jp": "（‥‥ちなみに、史緒ちゃんは５０ｍ平泳ぎに出場。\\n　その順位は‥‥って、言わぬが花ってヤツか。）",
-  "en": "",
+  "en": "(...By the way, Shio-chan swam in the 50 m breaststroke. As for how she placed... I guess some things are better left unsaid.)",
   "box": "message"
  },
  {
   "id": "ev0137-221",
   "jp": "君だって、これから‥‥",
-  "en": "",
+  "en": "You're still growing, too...",
   "box": "choice"
  },
  {
   "id": "ev0137-222",
   "jp": "胸なんて飾りだよ！",
-  "en": "",
+  "en": "Height's just for show!",
   "box": "choice"
  },
  {
   "id": "ev0137-223",
   "jp": "確かに圧巻だったね‥‥",
-  "en": "",
+  "en": "She really was something else...",
   "box": "choice"
  }
 ]

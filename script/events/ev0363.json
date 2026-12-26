@@ -2,19 +2,19 @@
  {
   "id": "ev0363-19",
   "jp": "（ほんと、ここは寒さと無縁だよなあ。\\n　休み時間はそんなに利用客いないし、穴場だよ。）",
-  "en": "",
+  "en": "(Seriously, the cold can't touch this place. And hardly anybody comes here during breaks. It's a real hidden gem.)",
   "box": "message"
  },
  {
   "id": "ev0363-22",
   "jp": "（まだ昼休みはだいぶ残ってるし、\\n　ちょっと寝っ転がっちゃえ。）",
-  "en": "",
+  "en": "(There's still plenty of lunch break left, so I'll just lie down for a bit.)",
   "box": "message"
  },
  {
   "id": "ev0363-23",
   "jp": "（ふう～‥‥気持ちいい。\\n　なんか、まぶたがトロけそうだよ‥‥。）",
-  "en": "",
+  "en": "(Aah... This feels great. It's like my eyelids are about to melt...)",
   "box": "message"
  },
  {
@@ -27,58 +27,58 @@
  {
   "id": "ev0363-25",
   "jp": "（‥‥はっ！？　ほんとに寝ちまったよ！\\n　今、何時だよ！？　時計、時計‥‥！）",
-  "en": "",
+  "en": "(...Hah!? I actually fell asleep! What time is it!? A clock, a clock...!)",
   "box": "message"
  },
  {
   "id": "ev0363-26",
   "jp": "（‥‥なんだ、まだ昼休み中か‥‥。\\n　よかった‥‥。）",
-  "en": "",
+  "en": "(...Oh, it's still lunch break... Thank goodness...)",
   "box": "message"
  },
  {
   "id": "ev0363-28",
   "jp": "前からずっと好きでした！",
-  "en": "",
+  "en": "I've liked you for a long, long time!",
   "box": "message",
   "speaker": "男子生徒の声"
  },
  {
   "id": "ev0363-29",
   "jp": "（うおっ！？　な、なんだあ！？）",
-  "en": "",
+  "en": "(Whoa!? Wh-What the heck!?)",
   "box": "message"
  },
  {
   "id": "ev0363-31",
   "jp": "え‥‥えと‥‥。",
-  "en": "",
+  "en": "Uh... Umm...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0363-32",
   "jp": "（‥‥え？　天珀‥‥さん？）",
-  "en": "",
+  "en": "(...Huh? Ameku...-san?)",
   "box": "message"
  },
  {
   "id": "ev0363-34",
   "jp": "是非とも、自分とお付き合いしてください！",
-  "en": "",
+  "en": "Please, by all means, go out with me!",
   "box": "message",
   "speaker": "男子生徒"
  },
  {
   "id": "ev0363-36",
   "jp": "（‥‥あ、一瞬思考が停止してた‥‥。）",
-  "en": "",
+  "en": "(...Oh, my brain stopped working for a second there...)",
   "box": "message"
  },
  {
   "id": "ev0363-40",
   "jp": "（にしても、\\n　もっ、物好きな奴もいたもんだな‥‥。）",
-  "en": "",
+  "en": "(Still, i-it takes all kinds, I guess...)",
   "box": "message"
  },
  {
@@ -91,109 +91,109 @@
  {
   "id": "ev0363-42",
   "jp": "（‥‥って、\\n　なに『振られろ』の念を送ってんだよ、自分。）",
-  "en": "",
+  "en": "(...Hey, why am I sending out 'get rejected' vibes?)",
   "box": "message"
  },
  {
   "id": "ev0363-43",
   "jp": "（‥‥それはともかく‥‥。）",
-  "en": "",
+  "en": "(...Anyway, never mind that...)",
   "box": "message"
  },
  {
   "id": "ev0363-44",
   "jp": "（天珀さん、どうするのかな‥‥。\\n　ま、まさか告白を受け入れるとか‥‥！？）",
-  "en": "",
+  "en": "(I wonder what Ameku-san will do... D-Don't tell me she's going to say yes...!?)",
   "box": "message"
  },
  {
   "id": "ev0363-45",
   "jp": "‥‥あの‥‥ひとつ、あなたに聞いてもいいかしら？",
-  "en": "",
+  "en": "...Um... may I ask you one thing?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0363-46",
   "jp": "はい！　なんでしょうか？",
-  "en": "",
+  "en": "Yes! What is it?",
   "box": "message",
   "speaker": "男子生徒"
  },
  {
   "id": "ev0363-47",
   "jp": "私のどこが気に入ったのか、\\n聞かせてもらいたいんだけど‥‥。",
-  "en": "",
+  "en": "I would like you to tell me what it is about me that you like...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0363-48",
   "jp": "はい！　気の強いところです！",
-  "en": "",
+  "en": "Yes! How strong-willed you are!",
   "box": "message",
   "speaker": "男子生徒"
  },
  {
   "id": "ev0363-49",
   "jp": "‥‥は？",
-  "en": "",
+  "en": "...Excuse me?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0363-51",
   "jp": "自分を思いっ切り叱ってほしいんです！\\nなじってほしいんです！",
-  "en": "",
+  "en": "I want you to scold me with everything you've got! I want you to tell me off!",
   "box": "message",
   "speaker": "男子生徒"
  },
  {
   "id": "ev0363-52",
   "jp": "‥‥え、えーと？",
-  "en": "",
+  "en": "...U-Umm?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0363-54",
   "jp": "お断りします！\\nそんな動機で受けるわけないでしょう！",
-  "en": "",
+  "en": "I refuse! As if I would ever say yes to a motive like that!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0363-56",
   "jp": "ああ、もっと‥‥もっと言ってください！",
-  "en": "",
+  "en": "Ah, more... Please, tell me off some more!",
   "box": "message",
   "speaker": "男子生徒"
  },
  {
   "id": "ev0363-58",
   "jp": "もっと自分をいじめてください！\\n精神をいたぶってください！",
-  "en": "",
+  "en": "Please be even meaner to me! Crush my spirit!",
   "box": "message",
   "speaker": "男子生徒"
  },
  {
   "id": "ev0363-59",
   "jp": "ちょ‥‥ちょっと‥‥ええっ！？",
-  "en": "",
+  "en": "H-Hey... Wait... Whaaat!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0363-60",
   "jp": "きゃーっ！！　ごめんなさーい！！",
-  "en": "",
+  "en": "Eeeek!! I'm sorryyy!!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0363-62",
   "jp": "（‥‥見なかったことにしよう。‥‥要忘却。）",
-  "en": "",
+  "en": "(...Let's pretend I never saw that. ...Forget it at once.)",
   "box": "message"
  }
 ]

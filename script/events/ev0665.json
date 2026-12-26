@@ -2,311 +2,311 @@
  {
   "id": "ev0665-20",
   "jp": "（穏やかだなあ‥‥。）",
-  "en": "",
+  "en": "(Ahh, so peaceful...)",
   "box": "message"
  },
  {
   "id": "ev0665-24",
   "jp": "{given}よ！　一大事なのだ！",
-  "en": "",
+  "en": "{given}! It is an emergency!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-26",
   "jp": "（その平穏は、はかなくも破られた。）",
-  "en": "",
+  "en": "(And that fleeting peace was shattered.)",
   "box": "message"
  },
  {
   "id": "ev0665-27",
   "jp": "どうしたんだ、アリア。\\nいつもと違ってそんなに慌てて。",
-  "en": "",
+  "en": "What's the matter, Aria? It's not like you to be so flustered.",
   "box": "message"
  },
  {
   "id": "ev0665-28",
   "jp": "これが落ち着いていられようか！\\nＵＭＡだＵＭＡ！　ＵＭＡなのだ！",
-  "en": "",
+  "en": "How could I be calm at a time like this!? A UMA, a UMA! It is a UMA!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-29",
   "jp": "え～と、ますます言ってることが分からないや。\\nなにがどうなのか、最初から説明してみて。",
-  "en": "",
+  "en": "Um, 'yoo-mah'? Now I'm even more confused. Can you explain what's going on from the beginning?",
   "box": "message"
  },
  {
   "id": "ev0665-30",
   "jp": "‥‥ふむ、それもそうだな。\\nでは、事の次第を説明しよう。",
-  "en": "",
+  "en": "...Hmm, that is a fair point. Then I shall explain how it came about.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-32",
   "jp": "先程、天啓があったのだ。\\nこの学園にＵＭＡがいる、とな。",
-  "en": "",
+  "en": "Just now, I had a revelation from heaven. It said that a UMA, a cryptid, is in this academy.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-33",
   "jp": "えっ？\\nそれって、もしかしたら危ないんじゃ！？",
-  "en": "",
+  "en": "Huh? Wait, couldn't that be dangerous!?",
   "box": "message"
  },
  {
   "id": "ev0665-34",
   "jp": "それは分からぬ。天啓ではただ、ＵＭＡとだけ。\\n個体の情報までは、知らせてくれなんだ。",
-  "en": "",
+  "en": "That I do not know. The revelation from heaven said only 'UMA'. It told me nothing of the creature itself.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-35",
   "jp": "と、言うわけで、これからそのＵＭＡを\\n一緒に探そうではないか、{given}よ！",
-  "en": "",
+  "en": "And so, let us go and search for this UMA together, {given}!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-36",
   "jp": "（もし危ない奴だったら、放ってはおけないし、\\n　アリアのことも心配だ‥‥よし。）",
-  "en": "",
+  "en": "(If it's something dangerous, I can't just leave it be, and I'm worried about Aria, too... All right.)",
   "box": "message"
  },
  {
   "id": "ev0665-37",
   "jp": "わかったよ、アリア。\\n一緒にＵＭＡを探そう。",
-  "en": "",
+  "en": "Okay, Aria. Let's look for the UMA together.",
   "box": "message"
  },
  {
   "id": "ev0665-38",
   "jp": "そうこなくてはなのだ！",
-  "en": "",
+  "en": "That is what I wanted to hear!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-40",
   "jp": "でもさ、アリア？\\nそのＵＭＡ、どうやって見つけるんだい？",
-  "en": "",
+  "en": "But, Aria? How are we going to find this UMA?",
   "box": "message"
  },
  {
   "id": "ev0665-41",
   "jp": "うーむ、それは‥‥。",
-  "en": "",
+  "en": "Hmmm, as to that...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-42",
   "jp": "む！　新たな天啓が告げられたぞ。\\nＵＭＡは１年５組にいる‥‥とな？",
-  "en": "",
+  "en": "Mm! Another revelation from heaven! What is this...? The UMA is in Class 1-5?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-43",
   "jp": "えっ、本当！？\\n（これまた、ずいぶんと具体的なのが来たな‥‥。）",
-  "en": "",
+  "en": "What, really!? (That one was awfully specific, too...)",
   "box": "message"
  },
  {
   "id": "ev0665-44",
   "jp": "では、早速向かうのだ。",
-  "en": "",
+  "en": "Then let us head there at once.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-45",
   "jp": "（１年５組に着いたはいいけど‥‥\\n　なんの変哲もない学園風景、だよな。）",
-  "en": "",
+  "en": "(So we made it to Class 1-5, but... it's just an ordinary school scene.)",
   "box": "message"
  },
  {
   "id": "ev0665-46",
   "jp": "（ＵＭＡなんてイレギュラー中のイレギュラーは\\n　影も形もない‥‥。）",
-  "en": "",
+  "en": "(There's no sign at all of a UMA, or anything else that far out of the ordinary...)",
   "box": "message"
  },
  {
   "id": "ev0665-48",
   "jp": "あれ‥‥１組の夜月さんじゃない？\\nひそひそ‥‥。",
-  "en": "",
+  "en": "Hey... Isn't that Yozuki-san from Class 1? Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0665-50",
   "jp": "うちのクラスになんの用だろうな。\\nひそひそ‥‥。",
-  "en": "",
+  "en": "What does she want with our class, I wonder? Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0665-51",
   "jp": "（しかも非常に気まずい‥‥。）",
-  "en": "",
+  "en": "(And on top of that, this is extremely awkward...)",
   "box": "message"
  },
  {
   "id": "ev0665-52",
   "jp": "あの、アリア‥‥。\\n本当にこのクラスにＵＭＡが‥‥",
-  "en": "",
+  "en": "Um, Aria... Is there really a UMA in this class...?",
   "box": "message"
  },
  {
   "id": "ev0665-53",
   "jp": "静かに‥‥\\n新たな天啓がくるようだ‥‥。",
-  "en": "",
+  "en": "Quiet... It seems another revelation from heaven is coming...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-54",
   "jp": "ごくっ‥‥。",
-  "en": "",
+  "en": "Gulp...",
   "box": "message"
  },
  {
   "id": "ev0665-55",
   "jp": "‥‥！！\\nこの水晶玉の示す先に、ＵＭＡはおる！",
-  "en": "",
+  "en": "...!! The UMA is where this crystal ball points!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-56",
   "jp": "（水晶玉から光が伸びていく‥‥。\\n　その先に、１人の男子生徒が座っていた。）",
-  "en": "",
+  "en": "(A light is stretching out from the crystal ball... At the end of it sat a male student.)",
   "box": "message"
  },
  {
   "id": "ev0665-57",
   "jp": "え？　アリア‥‥どう見ても普通の生徒なんだけど。",
-  "en": "",
+  "en": "Huh? Aria... He looks like a normal student any way you look at him.",
   "box": "message"
  },
  {
   "id": "ev0665-58",
   "jp": "だが、擬態しているという可能性もある。\\n確かめてみなければ。",
-  "en": "",
+  "en": "But there is a possibility that it is mimicking one. We must make certain.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-59",
   "jp": "そなた‥‥ＵＭＡか？",
-  "en": "",
+  "en": "You there... Are you UMA?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-61",
   "jp": "（単刀直入すぎる！）",
-  "en": "",
+  "en": "(That's way too direct!)",
   "box": "message"
  },
  {
   "id": "ev0665-63",
   "jp": "え？　ええ、まあ、そうですけど‥‥。",
-  "en": "",
+  "en": "Huh? Uh, yeah, I am, but...",
   "box": "message",
   "speaker": "示された男子生徒"
  },
  {
   "id": "ev0665-64",
   "jp": "（ええええっ！　あっさり認めた！？）",
-  "en": "",
+  "en": "(Whaaaat!? He just admitted it!?)",
   "box": "message"
  },
  {
   "id": "ev0665-65",
   "jp": "なんと、まことか！\\nして、どのようなＵＭＡであるのか！？",
-  "en": "",
+  "en": "What, truly!? Then, what kind of UMA are you!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-66",
   "jp": "どのようなって‥‥\\n言われても‥‥困るんだけど。",
-  "en": "",
+  "en": "What kind...? I don't really... know how to answer that...",
   "box": "message",
   "speaker": "示された男子生徒"
  },
  {
   "id": "ev0665-67",
   "jp": "しらばっくれるでない！",
-  "en": "",
+  "en": "Do not play dumb with me!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-68",
   "jp": "ちょ、ちょっと待ちなよアリア。いきなりなんだし。\\n僕が確かめてみるからさ。",
-  "en": "",
+  "en": "H-Hold on a second, Aria. This is all pretty sudden for him. Let me check.",
   "box": "message"
  },
  {
   "id": "ev0665-70",
   "jp": "‥‥えーと、君は確かに‥‥ＵＭＡなんだよね？",
-  "en": "",
+  "en": "...Umm, so you really are... UMA, right?",
   "box": "message"
  },
  {
   "id": "ev0665-71",
   "jp": "あ、はい。そうです、勇馬です。\\n田中勇馬。",
-  "en": "",
+  "en": "Oh, yes. That's right, I'm Yuma. Yuma Tanaka.",
   "box": "message",
   "speaker": "示された男子生徒"
  },
  {
   "id": "ev0665-73",
   "jp": "うぐっ‥‥‥‥。",
-  "en": "",
+  "en": "Urk......",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0665-74",
   "jp": "（そういうオチかぁーっ！！！！）",
-  "en": "",
+  "en": "(So that's the punch liiine!?!?)",
   "box": "message"
  },
  {
   "id": "ev0665-75",
   "jp": "（僕とアリアが１年５組でしでかしたこの出来事、\\n　あっという間に学園中に広まってしまった‥‥。）",
-  "en": "",
+  "en": "(The story of what Aria and I had done in Class 1-5 spread through the whole academy in no time...)",
   "box": "message"
  },
  {
   "id": "ev0665-76",
   "jp": "（もちろん壮大な尾ひれが付け加えられて‥‥。）",
-  "en": "",
+  "en": "(With some truly epic embellishments added on, of course...)",
   "box": "message"
  },
  {
   "id": "ev0665-77",
   "jp": "（とある噂のひとつでは、僕とアリアが前世の記憶を\\n　引き継いだ仲間を探す戦士だとか‥‥。）",
-  "en": "",
+  "en": "(One rumor had it that Aria and I were warriors searching for comrades who still had memories of their past lives...)",
   "box": "message"
  },
  {
   "id": "ev0665-78",
   "jp": "（別の噂では、僕とアリアが魔王復活に必要な\\n　イケニエを集めている魔族の使徒だとか‥‥。）",
-  "en": "",
+  "en": "(In another, Aria and I were apostles of demonkind, gathering the sacrifices needed to revive the Demon King...)",
   "box": "message"
  },
  {
   "id": "ev0665-79",
   "jp": "（それから１週間、僕の周囲から\\n　ひそひそとした話声が絶える事はなかった‥‥。）",
-  "en": "",
+  "en": "(For a week after that, the whispering around me never once stopped...)",
   "box": "message"
  }
 ]

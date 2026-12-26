@@ -2,97 +2,97 @@
  {
   "id": "ev0599-19",
   "jp": "今日も一日お疲れ様。　‥‥僕。",
-  "en": "",
+  "en": "Another day done, good work. ...Me.",
   "box": "message"
  },
  {
   "id": "ev0599-22",
   "jp": "カラスが鳴くから帰ろ～っと。",
-  "en": "",
+  "en": "The crows are cawing, so it's time to go hooome.",
   "box": "message"
  },
  {
   "id": "ev0599-23",
   "jp": "ただいま～。\\n（と言っても誰もいないんだけど。）",
-  "en": "",
+  "en": "I'm hooome. (Not that anybody's there.)",
   "box": "message"
  },
  {
   "id": "ev0599-25",
   "jp": "おかえり～！",
-  "en": "",
+  "en": "Welcome hooome!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0599-27",
   "jp": "えっ！？",
-  "en": "",
+  "en": "Huh!?",
   "box": "message"
  },
  {
   "id": "ev0599-28",
   "jp": "ご飯にする？　お風呂にする？\\nそれとも、カードゲーム、する？",
-  "en": "",
+  "en": "Do you want dinner? A bath? Or maybe... a card game?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0599-29",
   "jp": "史緒ちゃん！\\nなぜここに！？",
-  "en": "",
+  "en": "Shio-chan! What are you doing here!?",
   "box": "message"
  },
  {
   "id": "ev0599-30",
   "jp": "だって鍵開いてたもん♪",
-  "en": "",
+  "en": "Well, the door was unlocked♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0599-31",
   "jp": "鍵が開いてたからって、\\n勝手に入っていい訳ないじゃないか！",
-  "en": "",
+  "en": "Just because it's unlocked doesn't mean you can walk right in!",
   "box": "message"
  },
  {
   "id": "ev0599-32",
   "jp": "それは鍵をかけ忘れた自分を棚に上げた、\\nいわゆる「逆切れ」ってヤツだね。",
-  "en": "",
+  "en": "You forget to lock your own door, and then you snap at me? That's what they call \"shifting the blame\".",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0599-34",
   "jp": "で、どーなの？どーなの？\\nご飯？　お風呂？　それとも‥‥。",
-  "en": "",
+  "en": "So, which is it, which is it? Dinner? A bath? Or maybe...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0599-36",
   "jp": "ご飯は学食だし、寮の浴場は男女別！\\nそもそも一緒には無理でしょ！",
-  "en": "",
+  "en": "Dinner's at the cafeteria, and the dorm baths are separate for boys and girls! Neither one would even work!",
   "box": "message"
  },
  {
   "id": "ev0599-37",
   "jp": "ってことはつまり‥‥。",
-  "en": "",
+  "en": "And that meeeans...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0599-38",
   "jp": "あ！\\n（ハメられた‥‥。）",
-  "en": "",
+  "en": "Ah! (She got me...)",
   "box": "message"
  },
  {
   "id": "ev0599-39",
   "jp": "むふふ、じゃあ～、やっぱり～、\\nカードゲーム、しよ！",
-  "en": "",
+  "en": "Mm-hehe, then I guess it's gotta beee... Let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  }

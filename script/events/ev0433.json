@@ -2,224 +2,224 @@
  {
   "id": "ev0433-19",
   "jp": "（‥‥さて、次の授業の前に間食でもするかな‥‥。\\n　高校生男子の胃袋はおやつ時にはエンプティだ。）",
-  "en": "",
+  "en": "(...Now then, maybe I'll have a snack before next period... Come snack time, a high school boy's stomach is on empty.)",
   "box": "message"
  },
  {
   "id": "ev0433-22",
   "jp": "（右見て‥‥左見て‥‥。\\n　‥‥よし、天珀さんも先生もいないな。）",
-  "en": "",
+  "en": "(Look right... Look left... ...Okay, no Ameku-san and no teachers.)",
   "box": "message"
  },
  {
   "id": "ev0433-23",
   "jp": "（こんなこともあろうかと、\\n　食べずに残しておいたんだよな、メロンパン。）",
-  "en": "",
+  "en": "(I thought this might happen, so I saved something instead of eating it. My melon bread.)",
   "box": "message"
  },
  {
   "id": "ev0433-24",
   "jp": "（では、さっそく‥‥。）",
-  "en": "",
+  "en": "(Now, without further ado...)",
   "box": "message"
  },
  {
   "id": "ev0433-26",
   "jp": "あっ、{given}くん、ちょっと待った！",
-  "en": "",
+  "en": "Ah, {given}-kun, wait a second!",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0433-28",
   "jp": "どうしたんだ、涼花？",
-  "en": "",
+  "en": "What's wrong, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0433-30",
   "jp": "おやつするなら、分けっこしない？",
-  "en": "",
+  "en": "If you're having a snack, want to go halves?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0433-32",
   "jp": "涼花のは、変わった色のメロンパンだね。",
-  "en": "",
+  "en": "Your melon bread's an unusual color, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0433-33",
   "jp": "これ、最近の私のお気に入り、\\n『きなこもちメロンパン』！",
-  "en": "",
+  "en": "It's my latest favorite, 'Kinako Mochi Melon Bread'!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0433-34",
   "jp": "へえー、そんなんがあるんだ。",
-  "en": "",
+  "en": "Wow, I didn't know they made that.",
   "box": "message"
  },
  {
   "id": "ev0433-35",
   "jp": "半分あーげる♪　はい。",
-  "en": "",
+  "en": "I'll give you haaalf♪ Here.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0433-37",
   "jp": "ありがとう。\\nじゃあ、ノーマル・メロンパンも半分ね。",
-  "en": "",
+  "en": "Thanks. Then here's half of my regular melon bread.",
   "box": "message"
  },
  {
   "id": "ev0433-38",
   "jp": "やったあ！\\nやっぱり、いろんな味が楽しめた方がいいよね？",
-  "en": "",
+  "en": "Yay! It's better when you get to enjoy lots of flavors, right?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0433-40",
   "jp": "うん。飲茶みたいな楽しみ方だよね。",
-  "en": "",
+  "en": "Yeah. It's kind of like enjoying dim sum.",
   "box": "message"
  },
  {
   "id": "ev0433-41",
   "jp": "えへへ、やっぱり君もそう思ったんだ。\\nおんなじおんなじ。",
-  "en": "",
+  "en": "Ehehe, so you thought so, too. We're the same, you and me.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0433-44",
   "jp": "（子どもの頃はよく、\\n　こんな風に半分こし合ったなあ‥‥。）",
-  "en": "",
+  "en": "(When we were kids, we used to split things in half like this all the time...)",
   "box": "message"
  },
  {
   "id": "ev0433-45",
   "jp": "そんなにニッコニコな顔してるところを見ると、\\nもしかして、君も気に入った？",
-  "en": "",
+  "en": "With a great big smile like that on your face, does that mean you like it, too?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0433-47",
   "jp": "ああ、うん、美味しいね、きなこのも。",
-  "en": "",
+  "en": "Oh, yeah, it's good. The kinako one, too.",
   "box": "message"
  },
  {
   "id": "ev0433-48",
   "jp": "だよね！",
-  "en": "",
+  "en": "I know, right!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0433-50",
   "jp": "それとさ、\\n子どもの頃を思い出すなあ、って。",
-  "en": "",
+  "en": "And also, it takes me back to when we were kids.",
   "box": "message"
  },
  {
   "id": "ev0433-51",
   "jp": "うん！　よく半分こして食べたよねえ！",
-  "en": "",
+  "en": "Yeah! We used to split things in half all the time, didn't we!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0433-52",
   "jp": "でも、大抵は均等にできなくてさ、\\n大きい方の取り合いになったっけ。",
-  "en": "",
+  "en": "But we could hardly ever split them evenly, so we'd end up fighting over the bigger half.",
   "box": "message"
  },
  {
   "id": "ev0433-53",
   "jp": "まあ、ほとんど私が譲ってあげてたけどね。",
-  "en": "",
+  "en": "Well, I almost always let you have it, though.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0433-55",
   "jp": "‥‥そうだっけ？\\n（いつも小さい方だった気がするんだけど‥‥。）",
-  "en": "",
+  "en": "...Did you? (I feel like I always got the smaller half...)",
   "box": "message"
  },
  {
   "id": "ev0433-56",
   "jp": "そーだって。\\n記憶が美化されて、改竄しちゃったんじゃない？",
-  "en": "",
+  "en": "I diiid. Maybe your memories got prettied up and rewritten along the way?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0433-58",
   "jp": "うーん‥‥そう言われると、そんな気も‥‥。",
-  "en": "",
+  "en": "Hmm... Now that you say that, maybe you're right...",
   "box": "message"
  },
  {
   "id": "ev0433-59",
   "jp": "うーん‥‥悪くはないけど、\\n自分の好みの物をガッツリ食べたい時もあるよ。",
-  "en": "",
+  "en": "Hmm... It's not bad, but sometimes I just want to chow down on the thing I like.",
   "box": "message"
  },
  {
   "id": "ev0433-60",
   "jp": "もしかして、きなこもちメロンパン、\\n気に入らなかった？",
-  "en": "",
+  "en": "Does that mean you didn't like the Kinako Mochi Melon Bread?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0433-62",
   "jp": "あ、いや、そんなことはないよ！\\nこれはこれで美味しいと思うし‥‥。",
-  "en": "",
+  "en": "Ah, no, that's not it! I think it's good in its own way...",
   "box": "message"
  },
  {
   "id": "ev0433-63",
   "jp": "なら、いいけど‥‥。",
-  "en": "",
+  "en": "Well, okay then...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0433-65",
   "jp": "（気まずい‥‥。）",
-  "en": "",
+  "en": "(This is awkward...)",
   "box": "message"
  },
  {
   "id": "ev0433-66",
   "jp": "（‥‥という感じに、今日の５時限目休みは\\n　涼花とおやつを食べて過ごした。）",
-  "en": "",
+  "en": "(...And that's how I spent today's break after fifth period, having a snack with Suzuka.)",
   "box": "message"
  },
  {
   "id": "ev0433-158",
   "jp": "飲茶みたいだよね",
-  "en": "",
+  "en": "It's like dim sum",
   "box": "choice"
  },
  {
   "id": "ev0433-159",
   "jp": "昔を思い出すなあ",
-  "en": "",
+  "en": "Takes me back to the old days",
   "box": "choice"
  },
  {
   "id": "ev0433-160",
   "jp": "悪くはないけど‥‥",
-  "en": "",
+  "en": "It's not bad, but...",
   "box": "choice"
  }
 ]

@@ -2,47 +2,47 @@
  {
   "id": "ev0580-19",
   "jp": "こんにちはです、襟沢先輩。",
-  "en": "",
+  "en": "Hello there, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0580-23",
   "jp": "お前か。\\n何か用か？",
-  "en": "",
+  "en": "Oh, you. Ya need somethin'?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0580-25",
   "jp": "この学校で一番思い入れある場所ってありますか？",
-  "en": "",
+  "en": "Is there any place in this school that means the most to you?",
   "box": "message"
  },
  {
   "id": "ev0580-26",
   "jp": "うーん、やっぱ音楽堂かな。",
-  "en": "",
+  "en": "Hmm, guess it'd be the Concert Hall.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0580-27",
   "jp": "この学校には何の思い入れもないけどよ、\\n‥‥音楽堂は居心地よかったな。",
-  "en": "",
+  "en": "This school don't mean a thing to me, but... ...the Concert Hall was a nice place to be.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0580-28",
   "jp": "音響設備も充実してたしな。\\nこの学校に入った唯一の収穫かもしれねーな。",
-  "en": "",
+  "en": "It had great sound equipment, too. Might be the only good thing I got outta comin' to this school.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0580-29",
   "jp": "（休み時間は、襟沢先輩とダベッて過ごした。）",
-  "en": "",
+  "en": "(I spent the break chatting with Erizawa-senpai.)",
   "box": "message"
  }
 ]

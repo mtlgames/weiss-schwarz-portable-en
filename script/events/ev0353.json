@@ -2,301 +2,301 @@
  {
   "id": "ev0353-23",
   "jp": "史緒ちゃん、いつまで寝てるの？\\nもうすぐ次の授業始まっちゃうよ？",
-  "en": "",
+  "en": "Shio-chan, how long are you going to sleep? The next class is about to start.",
   "box": "message"
  },
  {
   "id": "ev0353-25",
   "jp": "史緒ちゃん、ほら、起きて。",
-  "en": "",
+  "en": "Come on, Shio-chan, wake up.",
   "box": "message"
  },
  {
   "id": "ev0353-27",
   "jp": "（ダメだ。ぜんぜん起きない。\\n　‥‥どうしたもんかな‥‥？）",
-  "en": "",
+  "en": "(It's no good. She's not waking up at all. ...What should I do...?)",
   "box": "message"
  },
  {
   "id": "ev0353-28",
   "jp": "（とにかく起こさなきゃな。どのみち、こんな所で\\n　寝続けてたら、誰かに叩き起こされるわけだし。）",
-  "en": "",
+  "en": "(Anyway, I've got to wake her up. If she keeps sleeping in a place like this, somebody's going to shake her awake sooner or later.)",
   "box": "message"
  },
  {
   "id": "ev0353-29",
   "jp": "史緒ちゃん、起きろーっ！！",
-  "en": "",
+  "en": "Shio-chan, wake uuup!!",
   "box": "message"
  },
  {
   "id": "ev0353-30",
   "jp": "むにゃむにゃ‥‥。",
-  "en": "",
+  "en": "Mnya, mnya...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0353-31",
   "jp": "（効果がない‥‥。\\n　よーし、こうなったら‥‥。）",
-  "en": "",
+  "en": "(No effect... All right, in that case...)",
   "box": "message"
  },
  {
   "id": "ev0353-32",
   "jp": "ほら、史緒ちゃんのターンだよ！",
-  "en": "",
+  "en": "Hey, it's your turn, Shio-chan!",
   "box": "message"
  },
  {
   "id": "ev0353-33",
   "jp": "ほわ‥‥？　デッキ、デッキ‥‥。",
-  "en": "",
+  "en": "Hwah...? Deck, deck...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0353-35",
   "jp": "‥‥あれ？",
-  "en": "",
+  "en": "...Huh?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0353-36",
   "jp": "おはよう、史緒ちゃん。\\nもうすぐ次の授業だから、早く向かった方がいいよ。",
-  "en": "",
+  "en": "Good morning, Shio-chan. The next class is about to start, so you'd better get going.",
   "box": "message"
  },
  {
   "id": "ev0353-37",
   "jp": "（こんなに幸せそうに寝てるのを起こすなんて、\\n　なんか、かわいそうだよな‥‥。）",
-  "en": "",
+  "en": "(She looks so happy sleeping there. I'd kind of feel bad waking her up...)",
   "box": "message"
  },
  {
   "id": "ev0353-38",
   "jp": "（放置しようかな‥‥。）",
-  "en": "",
+  "en": "(Maybe I'll leave her be...)",
   "box": "message"
  },
  {
   "id": "ev0353-39",
   "jp": "うぐぐ‥‥。",
-  "en": "",
+  "en": "Urrrgh...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0353-40",
   "jp": "（な、なんだ‥‥？　急に苦しみだしたけど‥‥？）",
-  "en": "",
+  "en": "(Wh-What...? She suddenly started groaning like she's in pain...)",
   "box": "message"
  },
  {
   "id": "ev0353-41",
   "jp": "ま、待って‥‥そのカードはぁ～～‥‥\\n持ってかないでよぉ～～‥‥ううっ‥‥ぐすっ‥‥。",
-  "en": "",
+  "en": "W-Wait... Don't take... that caaard awaaay... Uuu... sniffle...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0353-43",
   "jp": "あの子、３組の河遠さんだろ？\\nどうしたんだ？　ひそひそ‥‥。",
-  "en": "",
+  "en": "Isn't that Kawato-san from Class 3? What's wrong with her? Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0353-45",
   "jp": "{family}の奴にカードをぶん取られたんじゃね？\\nひそひそ‥‥。",
-  "en": "",
+  "en": "Didn't {family} snatch her cards away from her? Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0353-47",
   "jp": "容赦ねーな、見かけによらず。ひそひそ‥‥。",
-  "en": "",
+  "en": "Totally merciless. You'd never guess it from looking at him. Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ｃ"
  },
  {
   "id": "ev0353-48",
   "jp": "（これ以上、寝言がひとり歩きしたら、\\n　極悪人にされちまう‥‥。やはり起こさないと。）",
-  "en": "",
+  "en": "(If her sleep talk takes on a life of its own any more than this, they'll turn me into a supervillain... I'd better wake her up after all.)",
   "box": "message"
  },
  {
   "id": "ev0353-49",
   "jp": "（やはり効果がないか‥‥。\\n　よーし、こうなったら‥‥。）",
-  "en": "",
+  "en": "(Still no effect, huh...? All right, in that case...)",
   "box": "message"
  },
  {
   "id": "ev0353-50",
   "jp": "ああっ、史緒ちゃんの、とてつもない攻撃が通った！",
-  "en": "",
+  "en": "Aaah, Shio-chan's unbelievable attack went through!",
   "box": "message"
  },
  {
   "id": "ev0353-51",
   "jp": "わーい！　やったあ！！",
-  "en": "",
+  "en": "Yaaay! I did it!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0353-53",
   "jp": "‥‥って、あれれ？",
-  "en": "",
+  "en": "...Wait, huuuh?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0353-54",
   "jp": "やっと起きたか‥‥。\\nもうすぐ次の授業だから、早く向かった方がいいよ。",
-  "en": "",
+  "en": "You're finally awake... The next class is about to start, so you'd better get going.",
   "box": "message"
  },
  {
   "id": "ev0353-55",
   "jp": "（なんか面白いし、もう少しこのままにしておこう。\\n　人間観察の始まり始まり‥‥。）",
-  "en": "",
+  "en": "(This is kind of fun, so I'll leave her like this a little longer. Let the people-watching begin...)",
   "box": "message"
  },
  {
   "id": "ev0353-57",
   "jp": "（なに？　今の色っぽい声‥‥。）",
-  "en": "",
+  "en": "(Huh? She sounded awfully flustered just now...)",
   "box": "message"
  },
  {
   "id": "ev0353-58",
   "jp": "‥‥や、やだ‥‥。\\nそんなの出さないでったら‥‥。",
-  "en": "",
+  "en": "...N-Nooo... I told you not to play that...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0353-59",
   "jp": "（えーと‥‥。どんな夢見てんだろ‥‥？）",
-  "en": "",
+  "en": "(Um... What kind of dream is she having...?)",
   "box": "message"
  },
  {
   "id": "ev0353-60",
   "jp": "‥‥い、いきなり、クライマックスなんて‥‥。\\nああっ、やめてよ‥‥。",
-  "en": "",
+  "en": "...A c-climax, right out of nowhere...? Aaah, no fair...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0353-61",
   "jp": "（なんだ、ヴァイスシュヴァルツの夢か‥‥。）",
-  "en": "",
+  "en": "(Oh, she's just dreaming about Weiss Schwarz...)",
   "box": "message"
  },
  {
   "id": "ev0353-62",
   "jp": "{family}の奴にミョーなコトされてんじゃね？\\nひそひそ‥‥。",
-  "en": "",
+  "en": "You think {family}'s doing something weird to her? Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0353-63",
   "jp": "こ、こんな所でか？　すげー奴だな。ひそひそ‥‥。",
-  "en": "",
+  "en": "I-In a place like this? That guy's unreal. Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ｃ"
  },
  {
   "id": "ev0353-64",
   "jp": "（なっ！？　これ以上、寝言がひとり歩きしたら、\\n　鬼ヤバなんスけど！　とにかく起こさないと！）",
-  "en": "",
+  "en": "(What!? If her sleep talk takes on a life of its own any more than this, I'm in insanely bad trouble! I've got to wake her up!)",
   "box": "message"
  },
  {
   "id": "ev0353-65",
   "jp": "史緒ちゃん、起きてくれーっ！！　頼むからっ！！",
-  "en": "",
+  "en": "Shio-chan, please wake uuup!! I'm begging you!!",
   "box": "message"
  },
  {
   "id": "ev0353-66",
   "jp": "（うう‥‥まったく効果がない‥‥。\\n　‥‥よーし、こうなったら‥‥。）",
-  "en": "",
+  "en": "(Ugh... No effect whatsoever... ...All right, in that case...)",
   "box": "message"
  },
  {
   "id": "ev0353-67",
   "jp": "ああっ、僕のレベルが３に！",
-  "en": "",
+  "en": "Aaah, I'm up to level 3!",
   "box": "message"
  },
  {
   "id": "ev0353-68",
   "jp": "ふう～‥‥。やっと起きてくれた‥‥。\\nもうすぐ次の授業だから、早く向かった方がいいよ。",
-  "en": "",
+  "en": "Phewww... You're finally awake... The next class is about to start, so you'd better get going.",
   "box": "message"
  },
  {
   "id": "ev0353-69",
   "jp": "ああっ、もうこんな時間！？\\nなんで、もっと早く起こしてくれなかったの！？",
-  "en": "",
+  "en": "Aaah, it's this late already!? Why didn't you wake me up sooner!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0353-71",
   "jp": "ムチャ言わないでよ。",
-  "en": "",
+  "en": "Don't ask for the impossible.",
   "box": "message"
  },
  {
   "id": "ev0353-72",
   "jp": "次の時間、体育なのに～～っ！　うわああ～～ん！",
-  "en": "",
+  "en": "But I've got PE next periooood! Waaaaaah!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0353-74",
   "jp": "{family}君が３組の河遠さん、\\n泣かせたわよ‥‥。ひそひそ‥‥。",
-  "en": "",
+  "en": "{family}-kun just made Kawato-san from Class 3 cry... Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0353-76",
   "jp": "彼をマークしてれば、面白いネタに\\nぶつかる気がするわ‥‥。ひそひそ‥‥。",
-  "en": "",
+  "en": "If we keep an eye on him, I get the feeling we'll run into some juicy stories... Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0353-77",
   "jp": "（‥‥このクラスにはパパラッチがいるみたいだな。\\n　気を付けねば‥‥。）",
-  "en": "",
+  "en": "(...It looks like this class has its own paparazzi. I'd better be careful...)",
   "box": "message"
  },
  {
   "id": "ev0353-164",
   "jp": "とにかく起こさなきゃ",
-  "en": "",
+  "en": "I've got to wake her up",
   "box": "choice"
  },
  {
   "id": "ev0353-165",
   "jp": "放置しようかな‥‥",
-  "en": "",
+  "en": "Maybe I'll leave her be...",
   "box": "choice"
  },
  {
   "id": "ev0353-166",
   "jp": "少し観察してみよう",
-  "en": "",
+  "en": "Watch her a little longer",
   "box": "choice"
  }
 ]

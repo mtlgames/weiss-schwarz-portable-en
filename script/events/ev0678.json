@@ -2,162 +2,162 @@
  {
   "id": "ev0678-20",
   "jp": "（あれ‥‥あれはアリア？\\n　グラウンドの真ん中でなにしてんだろ。）",
-  "en": "",
+  "en": "(Huh...? Is that Aria? What's she doing in the middle of the sports field?)",
   "box": "message"
  },
  {
   "id": "ev0678-23",
   "jp": "おーい、アリアーっ！\\nそこでなにしてるのーっ？",
-  "en": "",
+  "en": "Heeey, Ariaaa! What are you doing over theeere?",
   "box": "message"
  },
  {
   "id": "ev0678-25",
   "jp": "おお、{given}ではないか。\\nこんにちはなのだ。",
-  "en": "",
+  "en": "Ooh, if it is not {given}. Hello to you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0678-27",
   "jp": "ああ、こんにちは。\\nアリアはここで、なにしてたの？",
-  "en": "",
+  "en": "Yeah, hello. What were you doing out here, Aria?",
   "box": "message"
  },
  {
   "id": "ev0678-28",
   "jp": "天気もよいのでな、宇宙からのエナジーを\\n身に受けていたところだったのだ。",
-  "en": "",
+  "en": "The weather is fine, so I was bathing in the energy from outer space.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0678-29",
   "jp": "そうなんだ‥‥。\\n（確かに電波が強いようだ‥‥今日は。）",
-  "en": "",
+  "en": "I see... (She's definitely picking up some strong signals... today.)",
   "box": "message"
  },
  {
   "id": "ev0678-30",
   "jp": "グラウンドといえばさ、\\nこないだの体育祭は盛り上がったよね。",
-  "en": "",
+  "en": "Speaking of the sports field, the Sports Festival the other day was a blast, wasn't it?",
   "box": "message"
  },
  {
   "id": "ev0678-31",
   "jp": "そう、なのか？\\nサボったから全くわからないのだが。",
-  "en": "",
+  "en": "Was... it? I skipped it, so I have no idea.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0678-32",
   "jp": "えっ‥‥。\\n（まあ、アリアなら充分にありうる行動だな。）",
-  "en": "",
+  "en": "Huh...? (Well, that's exactly the kind of thing Aria would do.)",
   "box": "message"
  },
  {
   "id": "ev0678-33",
   "jp": "それよりも、{given}はどうであった？\\nその表情から、よい感触であったようだが。",
-  "en": "",
+  "en": "More importantly, how was it for you, {given}? From the look on your face, it seems to have gone well.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0678-34",
   "jp": "うん、まあね。僕なりに頑張ったしね。",
-  "en": "",
+  "en": "Yeah, I guess so. I did my best, in my own way.",
   "box": "message"
  },
  {
   "id": "ev0678-35",
   "jp": "それに、みんなで一丸となって盛り上がるのって\\nやっぱり楽しいし。",
-  "en": "",
+  "en": "Besides, it's just fun when everyone comes together and gets all fired up.",
   "box": "message"
  },
  {
   "id": "ev0678-36",
   "jp": "そうであったか。そなたが楽しいのであれば\\nわたしもその話を楽しく感じるぞ。",
-  "en": "",
+  "en": "Is that so? If you are having fun, then I, too, find it fun to hear about.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0678-37",
   "jp": "でも、話だけじゃやっぱり伝わらないよ。\\n実際にあの場に居合わせないと。",
-  "en": "",
+  "en": "But you can't really get it just from hearing about it. You have to actually be there.",
   "box": "message"
  },
  {
   "id": "ev0678-40",
   "jp": "サボったのは失敗だったやもしれぬな‥‥。",
-  "en": "",
+  "en": "Perhaps it was a mistake to skip it...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0678-41",
   "jp": "{given}の雄姿も見られなかったし、\\n一緒に喜びも分かち合えなかったとは‥‥うーむ。",
-  "en": "",
+  "en": "To think that I missed {given}'s gallant figure, and could not even share in the joy... Hmmm.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0678-42",
   "jp": "あの超常グッズとあの超常グッズを組み合わせれば、\\n時間の巻き戻しも‥‥いや、リスクが大きすぎるか。",
-  "en": "",
+  "en": "If I were to combine that Paranormal Gadget with that other one, I could even rewind time... No, the risk is too great.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0678-43",
   "jp": "ならば、土地に記憶された過去の記録を\\n再生する手段ならばあるいは‥‥。",
-  "en": "",
+  "en": "In that case, perhaps some means of playing back the records of the past stored in the land itself...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0678-44",
   "jp": "（あ、なんかアブナイこと\\n　考え始めちゃったぞ‥‥。）",
-  "en": "",
+  "en": "(Uh-oh, she's started thinking about something dangerous...)",
   "box": "message"
  },
  {
   "id": "ev0678-45",
   "jp": "あのさ、アリア。放送部とかが体育祭の記録映像を\\n撮ってるかもしれないよ？",
-  "en": "",
+  "en": "You know, Aria, the Broadcasting Club or somebody might've filmed the Sports Festival.",
   "box": "message"
  },
  {
   "id": "ev0678-46",
   "jp": "それに、写真だって売り出されると思うし‥‥。",
-  "en": "",
+  "en": "And I bet they'll be selling photos, too...",
   "box": "message"
  },
  {
   "id": "ev0678-47",
   "jp": "ふーむ‥‥もろもろのリスクを考慮すると、\\nグレードは落ちるがその手段に頼るのが得策か‥‥。",
-  "en": "",
+  "en": "Hmmm... Considering the various risks, it may be wisest to rely on those means, though they are of a lower grade...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0678-49",
   "jp": "（ほっ‥‥、思い止まってくれたみたいだ。\\n　よかった、よかった。）",
-  "en": "",
+  "en": "(Phew... Looks like she gave up on it. Thank goodness.)",
   "box": "message"
  },
  {
   "id": "ev0678-50",
   "jp": "そなたの体育祭での活躍を見るために、\\n世界の時間構造を崩壊させては本末転倒だからな。",
-  "en": "",
+  "en": "It would defeat the purpose if I collapsed the temporal structure of the world just to see you shine at the Sports Festival.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0678-51",
   "jp": "（ちょ、ちょ、ちょっとアリアーっ！？\\n　一体さっき、なにしようとしてたのーっ！！！？）",
-  "en": "",
+  "en": "(Wai-- Wai-- Wait a second, Ariaaa!? What exactly were you about to do back theeere!!!?)",
   "box": "message"
  }
 ]

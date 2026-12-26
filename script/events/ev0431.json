@@ -2,167 +2,167 @@
  {
   "id": "ev0431-18",
   "jp": "（どうも決め手に欠けるんだよなあ‥‥。\\n　もっとスカッと勝つ方法はないもんかな‥‥。）",
-  "en": "",
+  "en": "(I just don't have anything to finish the match with... Isn't there some way to win with a real bang...?)",
   "box": "message"
  },
  {
   "id": "ev0431-21",
   "jp": "（う～～～ん‥‥。）",
-  "en": "",
+  "en": "(Hmmmmm...)",
   "box": "message"
  },
  {
   "id": "ev0431-22",
   "jp": "（って、そんな簡単に答えが出てくるわけないか。\\n　熟練者じゃないんだしさ。）",
-  "en": "",
+  "en": "(Yeah, like the answer would come to me that easily. It's not like I'm an expert.)",
   "box": "message"
  },
  {
   "id": "ev0431-23",
   "jp": "ま、こういう時は素直に聞くしかないよな‥‥。",
-  "en": "",
+  "en": "Well, at times like this, all you can do is swallow your pride and ask...",
   "box": "message"
  },
  {
   "id": "ev0431-25",
   "jp": "で、なにが知りたいのかな？",
-  "en": "",
+  "en": "So, what would you like to know?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0431-27",
   "jp": "おわあっ！？",
-  "en": "",
+  "en": "Uwaaah!?",
   "box": "message"
  },
  {
   "id": "ev0431-29",
   "jp": "あはは、すごいリアクションだったね、今の！",
-  "en": "",
+  "en": "Ahaha, that was some reaction just now!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0431-31",
   "jp": "な、なんだ、涼花か‥‥。\\n脅かさないでくれよ。",
-  "en": "",
+  "en": "O-Oh, it's just you, Suzuka... Don't scare me like that.",
   "box": "message"
  },
  {
   "id": "ev0431-32",
   "jp": "ごめんごめん、\\nべつに脅かすつもりはなかったんだけどね。",
-  "en": "",
+  "en": "Sorry, sorry. I wasn't really trying to scare you.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0431-34",
   "jp": "君があまりにも難しそうな顔してたから、\\n勉強でわからないとこでもあったのかなって。",
-  "en": "",
+  "en": "You had such a serious look on your face, I thought maybe you were stuck on something in your studies.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0431-35",
   "jp": "あーいや、勉強じゃなくて\\nヴァイスシュヴァルツについてなんだけどさ。",
-  "en": "",
+  "en": "Ah, no, it's not my studies. It's about Weiss Schwarz.",
   "box": "message"
  },
  {
   "id": "ev0431-36",
   "jp": "もっとスカッと勝つ方法ないかなって‥‥。",
-  "en": "",
+  "en": "I was wondering if there's some way to win with more of a bang...",
   "box": "message"
  },
  {
   "id": "ev0431-37",
   "jp": "スカッとねえ‥‥そう一朝一夕にはいかないけど、\\n勝つためのコツみたいなのならあるかな。",
-  "en": "",
+  "en": "With a bang, huh...? That won't happen overnight, but there are a few tricks to winning, I guess.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0431-39",
   "jp": "コツ？　そんなのがあるんだ。\\nねえ、それ、教えてくれないかな？",
-  "en": "",
+  "en": "Tricks? There's stuff like that? Hey, could you teach me?",
   "box": "message"
  },
  {
   "id": "ev0431-40",
   "jp": "じゃあ、今日は『ダメージキャンセル』についての\\nアドバイスだよ。",
-  "en": "",
+  "en": "Then today's advice is all about 'Damage Cancel'!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0431-42",
   "jp": "ああ、アレって気持ちいいよね！　ここぞって場面で\\nクライマックスが出た時の爽快感！",
-  "en": "",
+  "en": "Oh, that feels so good, doesn't it! That rush when a climax turns up right when you need it most!",
   "box": "message"
  },
  {
   "id": "ev0431-43",
   "jp": "ダメージキャンセルは運の要素が強いけど、\\n確率を味方に付けることで展開を有利にできるの。",
-  "en": "",
+  "en": "A Damage Cancel depends a lot on luck, but you can turn the game your way by getting the odds on your side.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0431-44",
   "jp": "確率を味方にって、どうすれば‥‥？",
-  "en": "",
+  "en": "Getting the odds on my side? How do I do that...?",
   "box": "message"
  },
  {
   "id": "ev0431-45",
   "jp": "可能な限り、相手のクライマックスの行方を\\n覚えておくこと！　これ、基本ね！",
-  "en": "",
+  "en": "Keep track of where your opponent's climaxes went, as much as you possibly can! That's the basics!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0431-47",
   "jp": "コストとして支払われて控え室に行ったかどうかを\\n覚えておくだけでも、かなり戦略が変わるよ。",
-  "en": "",
+  "en": "Even just remembering whether they were paid as cost and went to the waiting room changes your strategy a lot.",
   "box": "message"
  },
  {
   "id": "ev0431-48",
   "jp": "なるほど。ヴァイスシュヴァルツを運だけで戦う人と\\nそうでない人との差はそこなのかもね。",
-  "en": "",
+  "en": "I see. Maybe that's the difference between people who play Weiss Schwarz on luck alone and people who don't.",
   "box": "message"
  },
  {
   "id": "ev0431-49",
   "jp": "ああ、そろそろ教室に戻らなくちゃ。",
-  "en": "",
+  "en": "Oh, I should be getting back to my classroom.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0431-51",
   "jp": "‥‥ってことで今日の講義はここまで。\\nじゃあね、{given}くん！",
-  "en": "",
+  "en": "...So that's it for today's lecture. See you, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0431-53",
   "jp": "うん。ありがとう、涼花！",
-  "en": "",
+  "en": "Yeah. Thanks, Suzuka!",
   "box": "message"
  },
  {
   "id": "ev0431-54",
   "jp": "（クライマックスの行方か‥‥。\\n　よし、今度から意識して戦ってみよう。）",
-  "en": "",
+  "en": "(Where the climaxes went, huh...? All right, I'll try to keep that in mind when I fight from now on.)",
   "box": "message"
  },
  {
   "id": "ev0431-55",
   "jp": "（ほんと、今日はいいこと聞いたな。）",
-  "en": "",
+  "en": "(Man, I learned something really good today.)",
   "box": "message"
  }
 ]

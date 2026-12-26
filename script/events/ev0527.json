@@ -2,124 +2,124 @@
  {
   "id": "ev0527-20",
   "jp": "お、おはようございます。{family}君。",
-  "en": "",
+  "en": "G-Good morning, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0527-24",
   "jp": "あっ、呉尾先輩、おはようございます。",
-  "en": "",
+  "en": "Oh, good morning, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0527-26",
   "jp": "あの‥‥よろしければ、\\nお昼休みに昼食をご一緒しませんか？",
-  "en": "",
+  "en": "Um... If you like, would you have lunch with me during lunch break?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0527-28",
   "jp": "お弁当を作ってきたんです‥‥。",
-  "en": "",
+  "en": "I made us a boxed lunch...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0527-29",
   "jp": "い、いいんですか！？\\nありがとうございます！",
-  "en": "",
+  "en": "A-Are you sure!? Thank you so much!",
   "box": "message"
  },
  {
   "id": "ev0527-30",
   "jp": "よかった！\\nでは、お昼休みに中庭でお会いしましょう。",
-  "en": "",
+  "en": "I am so glad! Then let us meet in the courtyard at lunch break.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0527-32",
   "jp": "（よーし、待ちに待った昼休みだ！\\n　早速、中庭に行ってみよう！）",
-  "en": "",
+  "en": "(All right, it's the lunch break I've been waiting for! I'm off to the courtyard!)",
   "box": "message"
  },
  {
   "id": "ev0527-33",
   "jp": "呉尾先輩！　お待たせしてすみません！",
-  "en": "",
+  "en": "Kureo-senpai! I'm sorry to keep you waiting!",
   "box": "message"
  },
  {
   "id": "ev0527-34",
   "jp": "いえいえ。私も今しがた来たところですから。\\nお気になさらずに。",
-  "en": "",
+  "en": "Not at all. I have only just arrived myself. Please, think nothing of it.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0527-36",
   "jp": "あれ？\\nプトレマイオスとアレクサンドロスは？",
-  "en": "",
+  "en": "Huh? Where are Ptolemaios and Alexandros?",
   "box": "message"
  },
  {
   "id": "ev0527-37",
   "jp": "そ、それが‥‥二人とも‥‥。",
-  "en": "",
+  "en": "W-Well... the two of them...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0527-38",
   "jp": "お熱い二人の邪魔をするのは本望ではない、と\\nどこかに行ってしまいました。",
-  "en": "",
+  "en": "They said they had no wish to get in the way of two people so very much in love, and off they went somewhere.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0527-39",
   "jp": "（プトレマイオス‥‥アレクサンドロス‥‥。\\n　粋な計らいしてくれるじゃないか！）",
-  "en": "",
+  "en": "(Ptolemaios... Alexandros... You two sure know how to do a guy a favor!)",
   "box": "message"
  },
  {
   "id": "ev0527-40",
   "jp": "そ、それでは、ランチにしましょうか。\\nお口に合うかわかりませんが‥‥。",
-  "en": "",
+  "en": "W-Well then, shall we have our lunch? I do not know if it will be to your taste...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0527-41",
   "jp": "それでは、頂きますね。\\n（‥‥もぐもぐ！）",
-  "en": "",
+  "en": "Then I'll dig in. (...Munch, munch!)",
   "box": "message"
  },
  {
   "id": "ev0527-42",
   "jp": "先輩、めちゃめちゃ美味しいです！",
-  "en": "",
+  "en": "Senpai, this is super delicious!",
   "box": "message"
  },
  {
   "id": "ev0527-43",
   "jp": "よかった！\\nどんどん食べてくださいね！",
-  "en": "",
+  "en": "I am so glad! Please, have as much as you like!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0527-44",
   "jp": "（憧れの先輩の手作り弁当だなんて‥‥。\\n　僕は何て幸せ者なんだろう！）",
-  "en": "",
+  "en": "(A lunch made by the senpai I've been longing for... I've got to be the luckiest guy alive!)",
   "box": "message"
  },
  {
   "id": "ev0527-45",
   "jp": "（トイレで腹痛に苦しみながらも、\\n　僕は感激に打ち震えたのだった‥‥。）",
-  "en": "",
+  "en": "(Even while I was suffering from a stomachache in the restroom, I was trembling with emotion...)",
   "box": "message"
  }
 ]

@@ -2,97 +2,97 @@
  {
   "id": "ev0717-19",
   "jp": "（昼休みの残り、どう過ごそうかな。）",
-  "en": "",
+  "en": "(How should I spend the rest of lunch break?)",
   "box": "message"
  },
  {
   "id": "ev0717-23",
   "jp": "{given}、こんにちはなのだ。",
-  "en": "",
+  "en": "Hello to you, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0717-25",
   "jp": "あ、アリア、こんにちは。\\nどこいくの、食後の散歩とか？",
-  "en": "",
+  "en": "Oh, hello, Aria. Where are you off to? An after-lunch walk?",
   "box": "message"
  },
  {
   "id": "ev0717-26",
   "jp": "違うのだ、\\nいまから午後の学術発表会に出席するのだ。",
-  "en": "",
+  "en": "No. I am about to attend this afternoon's academic conference.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0717-28",
   "jp": "学術‥‥発表会？\\n白黒学園で行われるの、それ。",
-  "en": "",
+  "en": "An academic... conference? Is that being held here at Shirokuro Academy?",
   "box": "message"
  },
  {
   "id": "ev0717-29",
   "jp": "そうなのだ、今日はわたしも\\n論文を３つばかり発表するのだ。",
-  "en": "",
+  "en": "It is. Today I, too, shall be presenting some 3 papers.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0717-30",
   "jp": "３つも！？\\nってか、そもそも発表する側なの、アリア！？",
-  "en": "",
+  "en": "Three!? Wait, you're one of the people presenting, Aria!?",
   "box": "message"
  },
  {
   "id": "ev0717-31",
   "jp": "当たり前なのだ。それがどうかしたのか？",
-  "en": "",
+  "en": "Of course I am. Is something the matter with that?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0717-32",
   "jp": "あ、いや別に。\\n（さすがは天才少女、当然のことなんだ。）",
-  "en": "",
+  "en": "Oh, no, not really. (That's the girl genius for you. To her, it's only natural.)",
   "box": "message"
  },
  {
   "id": "ev0717-33",
   "jp": "おっと、もうそろそろ行かなくてはいけないのだ。\\n名残惜しいが、今日はこれで行くのだ。",
-  "en": "",
+  "en": "Whoops, it is about time for me to go. It pains me to part, but I shall leave you here for today.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0717-34",
   "jp": "ああ、じゃあ頑張ってね、アリア。",
-  "en": "",
+  "en": "Okay, well, good luck, Aria.",
   "box": "message"
  },
  {
   "id": "ev0717-35",
   "jp": "うむ。期待には必ず応えるのだ。",
-  "en": "",
+  "en": "Mm. I shall not fail to live up to your expectations.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0717-37",
   "jp": "（やっぱりすごいなアリアは。\\n　とても僕の１学年下だとは思えない。）",
-  "en": "",
+  "en": "(Aria really is amazing. It's hard to believe she's a year below me in school.)",
   "box": "message"
  },
  {
   "id": "ev0717-38",
   "jp": "（天才には遠く及ばないけど、\\n　僕も午後からの授業負けずに頑張るぞ！）",
-  "en": "",
+  "en": "(I'm nowhere near a genius, but I'm not going to be outdone. I'll do my best in my afternoon classes, too!)",
   "box": "message"
  },
  {
   "id": "ev0717-39",
   "jp": "（‥‥寝ないように。）",
-  "en": "",
+  "en": "(...My best to stay awake, that is.)",
   "box": "message"
  }
 ]

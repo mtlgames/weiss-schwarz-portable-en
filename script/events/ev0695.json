@@ -2,273 +2,273 @@
  {
   "id": "ev0695-18",
   "jp": "そう、そこに返却すればいいの、\\n{family}君が気にしてるその機具は。",
-  "en": "",
+  "en": "Yes, you can return it right there. That piece of equipment you were wondering about, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0695-22",
   "jp": "そっか、ありがとう。今までどこに持っていけば\\nいいのかイマイチ分からなかったんだよね。",
-  "en": "",
+  "en": "I see, thanks. I was never really sure where I was supposed to take it.",
   "box": "message"
  },
  {
   "id": "ev0695-24",
   "jp": "まあ‥‥研究棟は色々な実験に対応している分、\\n機能が細分化されてしまっているから。",
-  "en": "",
+  "en": "Well... The Research Building handles all sorts of experiments, so its functions have ended up rather subdivided.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0695-25",
   "jp": "あ、つまり‥‥今度からその片付けを\\n{family}君に頼める、というわけね。",
-  "en": "",
+  "en": "Oh, in other words... from now on, I can ask you to do that tidying up, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0695-27",
   "jp": "（しまった、ヤブヘビだったか‥‥！？）",
-  "en": "",
+  "en": "(Oh no, did I just dig my own grave...!?)",
   "box": "message"
  },
  {
   "id": "ev0695-29",
   "jp": "ん‥‥よいしょっと。",
-  "en": "",
+  "en": "Mm... Heave-ho.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0695-30",
   "jp": "あれ？　涼花じゃないか、どうしたの？",
-  "en": "",
+  "en": "Huh? If it isn't Suzuka. What's up?",
   "box": "message"
  },
  {
   "id": "ev0695-32",
   "jp": "ああ、{given}くんに翠子ちゃん‥‥\\nふたりとも、こんにちは。",
-  "en": "",
+  "en": "Oh, {given}-kun and Suiko-chan... Hello, you two.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0695-34",
   "jp": "こんにちは、雪乃さん。\\nなにを運んでいるのかしら？",
-  "en": "",
+  "en": "Hello, Yukino-san. What is that you're carrying?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0695-35",
   "jp": "ああ、これね。化学の先生に頼まれて\\n資料を実験室へ返しに行くところなんだよ。",
-  "en": "",
+  "en": "Oh, this? The chemistry teacher asked me to take these materials back to the lab.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0695-36",
   "jp": "（あ、さっき天珀さんに教えてもらった場所に\\n　持ってくヤツだな。なら‥‥。）",
-  "en": "",
+  "en": "(Ah, those go to the place Ameku-san just told me about. In that case...)",
   "box": "message"
  },
  {
   "id": "ev0695-37",
   "jp": "ああ、それは‥‥。",
-  "en": "",
+  "en": "Oh, those go...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0695-38",
   "jp": "じゃあ涼花、僕が半分持つから。あとその場所なら、\\nついさっき知ったばかりだし、案内するよ。",
-  "en": "",
+  "en": "Then I'll carry half, Suzuka. And I only just learned where that place is, so I'll show you the way.",
   "box": "message"
  },
  {
   "id": "ev0695-39",
   "jp": "ありがとう、{given}くん。\\nいやあ、助かりますなあ。",
-  "en": "",
+  "en": "Thank you, {given}-kun. My, my, what a big help you are.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0695-43",
   "jp": "ん？　どうかした天珀さん？",
-  "en": "",
+  "en": "Hm? Is something wrong, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0695-44",
   "jp": "いえ、なんでも。\\nそれより早く行きましょう。",
-  "en": "",
+  "en": "No, it's nothing. More importantly, let's hurry along.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0695-46",
   "jp": "ふたりとも、どうもありがとう。\\n実は私も返す場所知らなかったんだよねえ。",
-  "en": "",
+  "en": "Thank you so much, both of you. To tell the truth, I didn't know where to return them, either.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0695-48",
   "jp": "いや、こっちこそ役に立てて嬉しいよ。\\nま、天珀さんに教えてもらったからこそなんだけど。",
-  "en": "",
+  "en": "No, I'm happy I could be useful. Though that's only because Ameku-san told me where it was.",
   "box": "message"
  },
  {
   "id": "ev0695-49",
   "jp": "そっかそっか、さすがは翠子ちゃん。\\n頼りになるよねえ～。",
-  "en": "",
+  "en": "I see, I see. That's Suiko-chan for you. You can always count on her!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0695-50",
   "jp": "ほ、ほめたって、なにも出ませんからね！",
-  "en": "",
+  "en": "F-Flattery will get you nothing, you know!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0695-52",
   "jp": "ははは、そんなつもりはないよ。\\nただ僕も涼花も感謝したいだけだって。",
-  "en": "",
+  "en": "Hahaha, that's not what this is. Suzuka and I just want to say thank you.",
   "box": "message"
  },
  {
   "id": "ev0695-53",
   "jp": "うんうん、そうだよ。",
-  "en": "",
+  "en": "Yep, yep, that's right.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0695-55",
   "jp": "さすがは幼馴染と言ったところね。\\nさっきから、息がピッタリよ、ふたりとも。",
-  "en": "",
+  "en": "I suppose that's childhood friends for you. You two have been perfectly in sync this whole time.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0695-56",
   "jp": "そ、そうかなあ‥‥えへへ。",
-  "en": "",
+  "en": "Y-You think so...? Ehehe.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0695-58",
   "jp": "まあ、下地がある分‥‥ね。",
-  "en": "",
+  "en": "Well, we do have the groundwork for it... I guess.",
   "box": "message"
  },
  {
   "id": "ev0695-59",
   "jp": "それにしても‥‥雪乃さんからずっと聞かされてた\\n男の子が{family}君だと知った時は驚いたわ。",
-  "en": "",
+  "en": "Even so... I was surprised to learn that the boy Yukino-san was forever telling me about was you, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0695-60",
   "jp": "そんな偶然も、世の中あるものなんだって。",
-  "en": "",
+  "en": "To think that such coincidences really do happen in this world.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0695-61",
   "jp": "私も再会した時は、びっくりしたよ。",
-  "en": "",
+  "en": "I was surprised too, when we met again.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0695-62",
   "jp": "僕だって。",
-  "en": "",
+  "en": "Same here.",
   "box": "message"
  },
  {
   "id": "ev0695-63",
   "jp": "‥‥話に聞いていたのとは、\\n多少違っていたけどね。",
-  "en": "",
+  "en": "...Though you were somewhat different from what I'd been told.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0695-64",
   "jp": "そうかなあ、私はそれほど\\n変わってたとは感じなかったんだけど。",
-  "en": "",
+  "en": "Really? I didn't feel like he'd changed all that much.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0695-65",
   "jp": "それは、思い出が美化されているか、\\nあなたの話がオーバーだったかのどちらかよ。",
-  "en": "",
+  "en": "Either your memories have been prettified, or your stories were exaggerated. It is one or the other.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0695-66",
   "jp": "うっ‥‥。\\n（何気に、ヒドいこと言わなかった、天珀さん。）",
-  "en": "",
+  "en": "Urk... (Did you just casually say something horrible, Ameku-san?)",
   "box": "message"
  },
  {
   "id": "ev0695-67",
   "jp": "でもまあ、さっきみたいな行動がいつもできていれば\\n雪乃さんの話に近い人物像だとも思うけどね。",
-  "en": "",
+  "en": "Well, if you could always act the way you did just now, I think you'd be close to the person in Yukino-san's stories.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0695-68",
   "jp": "さっき？　それっていつ？",
-  "en": "",
+  "en": "Just now? When was that?",
   "box": "message"
  },
  {
   "id": "ev0695-69",
   "jp": "はあ‥‥。\\nそれは自分で考えなさい。",
-  "en": "",
+  "en": "Haah... Work that out for yourself.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0695-71",
   "jp": "まあまあ、とにかくふたりには大感謝だよ。\\nだから、これから一緒にお茶でも、どう？",
-  "en": "",
+  "en": "Now, now. Anyway, I'm super grateful to you both. So how about we all go have some tea?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0695-73",
   "jp": "うん、いいね、行こうよ涼花。\\n天珀さんは？",
-  "en": "",
+  "en": "Yeah, sounds good, let's go, Suzuka. How about you, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0695-74",
   "jp": "そうね、せっかくだし、ご一緒するわ。",
-  "en": "",
+  "en": "Let me see... Since you've asked, I'll join you.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0695-78",
   "jp": "（というわけで、僕と涼花と天珀さんの３人は\\n　一緒に食堂で、楽しくお茶をした。）",
-  "en": "",
+  "en": "(And so Suzuka, Ameku-san and I had a fun time over tea together at the cafeteria.)",
   "box": "message"
  },
  {
   "id": "ev0695-79",
   "jp": "（でも‥‥天珀さんの言ってた\\n　さっきの行動って‥‥なんだろう？）",
-  "en": "",
+  "en": "(But... I wonder what Ameku-san meant by how I acted just then...?)",
   "box": "message"
  }
 ]

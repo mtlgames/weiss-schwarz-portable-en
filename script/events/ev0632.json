@@ -2,91 +2,91 @@
  {
   "id": "ev0632-19",
   "jp": "史緒ちゃん、おはよう！",
-  "en": "",
+  "en": "Good morning, Shio-chan!",
   "box": "message"
  },
  {
   "id": "ev0632-23",
   "jp": "あっ、おはよう、{given}くん♪",
-  "en": "",
+  "en": "Oh, good morning, {given}-kun♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0632-25",
   "jp": "今日、授業終わったら、\\n一緒にヴァイスシュヴァルツしないかい？",
-  "en": "",
+  "en": "After class today, do you want to play Weiss Schwarz together?",
   "box": "message"
  },
  {
   "id": "ev0632-26",
   "jp": "ごめ～ん！　{given}くん。\\n今日、女子の皆とヴァイスの約束しちゃってるの！",
-  "en": "",
+  "en": "I'm sorryyy, {given}-kun! I already promised to play Weiss with all the girls today!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0632-28",
   "jp": "そうだったんだ。\\nオッケーだよ。また今度ね。",
-  "en": "",
+  "en": "Oh, I see. That's okay. Some other time.",
   "box": "message"
  },
  {
   "id": "ev0632-29",
   "jp": "本当は{given}くんも呼びたいんだけど‥‥、\\n女子だけの秘密のヴァイスシュヴァルツ大会だから！",
-  "en": "",
+  "en": "I'd really like to invite you, too, {given}-kun, but... it's a secret Weiss Schwarz tournament, just for girls!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0632-30",
   "jp": "へ～、そんなのがあったんだ。",
-  "en": "",
+  "en": "Huh, I didn't know there was such a thing.",
   "box": "message"
  },
  {
   "id": "ev0632-31",
   "jp": "私が企画したんだよ。負けたら勝った相手に\\n秘密を一個、打ち明けないといけないの！",
-  "en": "",
+  "en": "It was my idea! If you lose, you have to confess one secret to whoever beat you!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0632-32",
   "jp": "なかなかスリリングでしょ！",
-  "en": "",
+  "en": "It's pretty thrilling, isn't it!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0632-33",
   "jp": "それは凄いなあ。\\n僕は遠慮しておいて正解だな。",
-  "en": "",
+  "en": "Wow, that's really something. Good thing I'm sitting this one out.",
   "box": "message"
  },
  {
   "id": "ev0632-34",
   "jp": "じゃあ、頑張ってね！",
-  "en": "",
+  "en": "Well, good luck!",
   "box": "message"
  },
  {
   "id": "ev0632-35",
   "jp": "うんうん♪　ありがとうね～！",
-  "en": "",
+  "en": "Mm-hmm♪ Thank yooou!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0632-37",
   "jp": "（次の日、史緒ちゃんは僕にこう言った。）",
-  "en": "",
+  "en": "(The next day, Shio-chan said this to me.)",
   "box": "message"
  },
  {
   "id": "ev0632-38",
   "jp": "（『打ち明ける秘密がなくなっちゃえば、\\n　もうコワイものなんてないよね！』と‥‥。）",
-  "en": "",
+  "en": "('Once you've run out of secrets to confess, there's nothing left to be afraid of!'...)",
   "box": "message"
  }
 ]

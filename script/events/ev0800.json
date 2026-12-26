@@ -2,19 +2,19 @@
  {
   "id": "ev0800-18",
   "jp": "（今日の作業は教室の掃除だ。\\n　気合いを入れてがんばるぞ！）",
-  "en": "",
+  "en": "(Today's job is cleaning a classroom. I'm going to get fired up and do my best!)",
   "box": "message"
  },
  {
   "id": "ev0800-21",
   "jp": "（今日の作業はこれで終了。\\n　‥‥あ、窓の鍵かけ忘れた！）",
-  "en": "",
+  "en": "(That's it for today's job. ...Ah, I forgot to lock the windows!)",
   "box": "message"
  },
  {
   "id": "ev0800-23",
   "jp": "￥３０００が入金された",
-  "en": "",
+  "en": "You received 3000 yen",
   "box": "message"
  }
 ]

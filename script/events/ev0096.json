@@ -2,105 +2,105 @@
  {
   "id": "ev0096-19",
   "jp": "はむっ‥‥。もぐもぐ‥‥。",
-  "en": "",
+  "en": "Chomp... Munch, munch...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0096-23",
   "jp": "やあ、史緒ちゃん。ここ空いてるかな？",
-  "en": "",
+  "en": "Hey, Shio-chan. Is this seat free?",
   "box": "message"
  },
  {
   "id": "ev0096-25",
   "jp": "うん、空いてるよ！　一緒にお昼食べよ！",
-  "en": "",
+  "en": "Yep, it's free! Let's eat lunch together!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0096-27",
   "jp": "うん。それじゃ、よいしょっと‥‥。",
-  "en": "",
+  "en": "Okay. Here we go, then...",
   "box": "message"
  },
  {
   "id": "ev0096-28",
   "jp": "ねえねえ、{given}君。",
-  "en": "",
+  "en": "Hey, hey, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0096-30",
   "jp": "ん？　なんだい？",
-  "en": "",
+  "en": "Hm? What is it?",
   "box": "message"
  },
  {
   "id": "ev0096-31",
   "jp": "食べ終わったら、カードゲームしよ！",
-  "en": "",
+  "en": "When we're done eating, let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0096-33",
   "jp": "そうだなあ‥‥。\\n食べ終わるまでに考えとくよ。",
-  "en": "",
+  "en": "Let me see... I'll think about it while we eat.",
   "box": "message"
  },
  {
   "id": "ev0096-34",
   "jp": "なに、その中途半端な答えは！？\\nそんなことじゃ、立派なナイトにはなれないよ！",
-  "en": "",
+  "en": "What kind of wishy-washy answer is that!? You'll never make a fine Knight that way!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0096-36",
   "jp": "えっ、そうなの！？",
-  "en": "",
+  "en": "Huh, really!?",
   "box": "message"
  },
  {
   "id": "ev0096-37",
   "jp": "{given}君のお母さんも、きっと泣いてるよ！\\n草葉の陰で！",
-  "en": "",
+  "en": "I bet your mother's crying too, {given}-kun! Up in heaven!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0096-39",
   "jp": "こらこら、人のお袋を勝手に殺すな。",
-  "en": "",
+  "en": "Hey, hey, don't go killing off my mom.",
   "box": "message"
  },
  {
   "id": "ev0096-40",
   "jp": "日本語の使い方、間違えちゃった、てへっ。",
-  "en": "",
+  "en": "Oopsie, wrong expression! Teehee!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0096-42",
   "jp": "‥‥わかったよ。やるよ、ヴァイスシュヴァルツ。\\nだから、座ってごはん食べよう。‥‥ね？",
-  "en": "",
+  "en": "...Okay, okay. I'll play Weiss Schwarz. So sit down and let's eat. ...All right?",
   "box": "message"
  },
  {
   "id": "ev0096-43",
   "jp": "うん♪",
-  "en": "",
+  "en": "Okay♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0096-45",
   "jp": "今日はちょっと、\\nこのあと行きたい所があるんだけど‥‥。",
-  "en": "",
+  "en": "Well, today there's somewhere I want to go after this...",
   "box": "message"
  },
  {
@@ -114,134 +114,134 @@
  {
   "id": "ev0096-48",
   "jp": "史緒ちゃん‥‥？\\n（もしかして、怒っちゃったかな‥‥？）",
-  "en": "",
+  "en": "Shio-chan...? (Did I make her mad, maybe...?)",
   "box": "message"
  },
  {
   "id": "ev0096-49",
   "jp": "ううっ‥‥えぐっ‥‥ぐすっ‥‥。",
-  "en": "",
+  "en": "Uuu... hic... sniffle...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0096-51",
   "jp": "えーと‥‥。\\n（まさか、泣くなんてことはない‥‥よな？）",
-  "en": "",
+  "en": "Um... (She isn't going to cry or anything... is she?)",
   "box": "message"
  },
  {
   "id": "ev0096-52",
   "jp": "びえ～～～～っ！！！",
-  "en": "",
+  "en": "WAAAAAAH!!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0096-54",
   "jp": "のわあっ！？\\nし、史緒ちゃん、落ち着いて‥‥。ねっ？",
-  "en": "",
+  "en": "Whoa!? Sh-Shio-chan, calm down... Okay?",
   "box": "message"
  },
  {
   "id": "ev0096-56",
   "jp": "転校生の奴、史緒ちゃん、泣かせたぜ、おい。\\nこそこそ‥‥。",
-  "en": "",
+  "en": "Hey, look, the transfer student made Shio-chan cry. Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0096-58",
   "jp": "弱い者いじめたぁ、男の風上にも置けねーな。\\nこそこそ‥‥。",
-  "en": "",
+  "en": "Picking on the weak? What a disgrace to all men. Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0096-59",
   "jp": "（やべ、みんな、誤解し始めてるよ‥‥。）",
-  "en": "",
+  "en": "(Crap, everyone's starting to get the wrong idea...)",
   "box": "message"
  },
  {
   "id": "ev0096-60",
   "jp": "‥‥ああ、もう、わかったよ。\\nやるから、ヴァイスシュヴァルツ。",
-  "en": "",
+  "en": "...Oh, okay, you win. I'll play Weiss Schwarz.",
   "box": "message"
  },
  {
   "id": "ev0096-61",
   "jp": "‥‥ほんと？",
-  "en": "",
+  "en": "...Really?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0096-63",
   "jp": "‥‥だから、泣くのはやめて、\\n座ってごはん食べよう。‥‥ねっ？",
-  "en": "",
+  "en": "...So stop crying, sit down and let's eat. ...Okay?",
   "box": "message"
  },
  {
   "id": "ev0096-66",
   "jp": "うん、いいよ。\\n僕も早くここのシステムに慣れたいしね。",
-  "en": "",
+  "en": "Sure, that's fine. I want to get used to the system here quickly, too.",
   "box": "message"
  },
  {
   "id": "ev0096-67",
   "jp": "わーいわーい、やったあ！\\nヴァイスシュヴァルツができるよ！",
-  "en": "",
+  "en": "Yay, yay, hooray! I get to play Weiss Schwarz!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0096-69",
   "jp": "わ、わかったから、座ってごはん食べよう。‥‥ね？\\n（うう‥‥みんなの注目浴びちゃってるよ‥‥。）",
-  "en": "",
+  "en": "O-Okay, okay, so sit down and let's eat. ...All right? (Ugh... now everybody's staring at us...)",
   "box": "message"
  },
  {
   "id": "ev0096-70",
   "jp": "うん！！",
-  "en": "",
+  "en": "Okay!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0096-72",
   "jp": "（てなわけで、お昼を食べ終わった僕たちは、\\n　食堂でヴァイスシュヴァルツをする事になった。）",
-  "en": "",
+  "en": "(And so, after we finished lunch, we ended up playing Weiss Schwarz in the cafeteria.)",
   "box": "message"
  },
  {
   "id": "ev0096-73",
   "jp": "（結果は僕の２戦２勝‥‥。\\n　初心者だから手を緩めてくれたのかな‥‥？）",
-  "en": "",
+  "en": "(The result: 2 matches, 2 wins for me... Did she go easy on me because I'm a beginner...?)",
   "box": "message"
  },
  {
   "id": "ev0096-74",
   "jp": "（でも、負けるたびに泣いてたし‥‥。\\n　う～ん‥‥。）",
-  "en": "",
+  "en": "(But then, she cried every time she lost... Hmmm...)",
   "box": "message"
  },
  {
   "id": "ev0096-160",
   "jp": "考えとくよ",
-  "en": "",
+  "en": "I'll think about it",
   "box": "choice"
  },
  {
   "id": "ev0096-161",
   "jp": "今日はちょっと‥‥",
-  "en": "",
+  "en": "Today's not so good...",
   "box": "choice"
  },
  {
   "id": "ev0096-162",
   "jp": "うん、いいよ",
-  "en": "",
+  "en": "Sure, that's fine",
   "box": "choice"
  }
 ]

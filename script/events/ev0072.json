@@ -2,209 +2,209 @@
  {
   "id": "ev0072-19",
   "jp": "（はあ‥‥１時限目の西田先生にはやられたな。\\n　まさか抜き打ち小テスト仕掛けてくるとは‥‥。）",
-  "en": "",
+  "en": "(Haah... Nishida-sensei really got me in first period. I never thought she'd spring a pop quiz on us...)",
   "box": "message"
  },
  {
   "id": "ev0072-22",
   "jp": "（まあ、なんとかなったから良かったけどさ‥‥。\\n　これからもマジメにやってかないとな。）",
-  "en": "",
+  "en": "(Well, I managed somehow, so it's all good... But I'd better keep working hard from now on, too.)",
   "box": "message"
  },
  {
   "id": "ev0072-23",
   "jp": "（くっそー、超進学校のレベルって高いよな‥‥。\\n　‥‥って、嘆いててもしょうがないか。）",
-  "en": "",
+  "en": "(Damn, the level at a super-elite prep school is no joke... ...Well, no use moaning about it.)",
   "box": "message"
  },
  {
   "id": "ev0072-24",
   "jp": "（ん‥‥あれは呉尾先輩‥‥？\\n　あんな所にしゃがみ込んで、どうしたんだろ？）",
-  "en": "",
+  "en": "(Hm... Is that Kureo-senpai...? I wonder why she's crouching down over there.)",
   "box": "message"
  },
  {
   "id": "ev0072-25",
   "jp": "（ちょっと行ってみるかな。）",
-  "en": "",
+  "en": "(Maybe I'll go and see.)",
   "box": "message"
  },
  {
   "id": "ev0072-26",
   "jp": "おはようございます、呉尾先輩。\\nさっきから、なにしてるんですか？",
-  "en": "",
+  "en": "Good morning, Kureo-senpai. What have you been doing over here?",
   "box": "message"
  },
  {
   "id": "ev0072-28",
   "jp": "ああ、{family}君、おはようございます。\\n矢車草を見てたんですよ。",
-  "en": "",
+  "en": "Ah, good morning, {family}-kun. I was looking at the cornflowers.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0072-30",
   "jp": "へえ、この花、そういう名前だったんですね。",
-  "en": "",
+  "en": "Huh, so that's what these flowers are called.",
   "box": "message"
  },
  {
   "id": "ev0072-31",
   "jp": "この花が好きなもので、つい見入ってしまって‥‥。",
-  "en": "",
+  "en": "I am so fond of them that I could not help but gaze at them...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0072-32",
   "jp": "あの‥‥{family}君は、\\nどんな花がお好きなんですか？",
-  "en": "",
+  "en": "Um... {family}-kun, what kind of flowers do you like?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0072-33",
   "jp": "花‥‥？　えーと‥‥カリフラワーですかね‥‥。\\nははは‥‥。",
-  "en": "",
+  "en": "Flowers...? Uh... Cauliflowers, I guess... Hahaha...",
   "box": "message"
  },
  {
   "id": "ev0072-37",
   "jp": "まあ、最低最悪のギャグセンスだなんて、\\n言ってはいけませんよ、アレクサンドロス。",
-  "en": "",
+  "en": "Oh my, you mustn't say he has the worst sense of humor in the world, Alexandros.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0072-39",
   "jp": "（そりゃあ、ちょっとは狙ったけど‥‥\\n　そこまで言われるとはなあ‥‥。）",
-  "en": "",
+  "en": "(I mean, sure, I was going for a bit of a laugh... but did he have to go that far...?)",
   "box": "message"
  },
  {
   "id": "ev0072-40",
   "jp": "えーと‥‥あまり意識したことはないんですけど、\\nひまわり、ですかね‥‥。",
-  "en": "",
+  "en": "Um... I've never really given it much thought, but sunflowers, I guess...",
   "box": "message"
  },
  {
   "id": "ev0072-41",
   "jp": "ひまわりですか。\\nうふふ、情熱的でいい花ですよね。",
-  "en": "",
+  "en": "Sunflowers? Ufufu, they are lovely, passionate flowers, aren't they?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0072-43",
   "jp": "で、ですよねっ！\\n（なんか好感触だし、今後はこの設定でいこう。）",
-  "en": "",
+  "en": "Th-They sure are! (That seemed to go over well. I'll stick with that answer from now on.)",
   "box": "message"
  },
  {
   "id": "ev0072-44",
   "jp": "あまり意識したことはないもんで、特にこれってのは\\nないんですけど、キレイな花ならなんでも好きです。",
-  "en": "",
+  "en": "I've never really given it much thought, so I don't have a favorite, but I like any flower as long as it's pretty.",
   "box": "message"
  },
  {
   "id": "ev0072-45",
   "jp": "{family}君の誠実さがにじみ出た答えですね。\\n正直に教えてもらい、嬉しいです。",
-  "en": "",
+  "en": "That answer shows just how sincere you are, {family}-kun. I am happy that you told me honestly.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0072-47",
   "jp": "ははは‥‥どちらかと言うと、\\n花より虫の方が好きだったりするんですけどね。",
-  "en": "",
+  "en": "Hahaha... If anything, I actually like bugs better than flowers.",
   "box": "message"
  },
  {
   "id": "ev0072-49",
   "jp": "うふふ、プトレマイオスが、\\nそれなら自分と同じだと言ってますわ。",
-  "en": "",
+  "en": "Ufufu, Ptolemaios says that makes two of you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0072-50",
   "jp": "は、はあ‥‥。\\n（意味が少し違うんじゃないかな‥‥？）",
-  "en": "",
+  "en": "O-Okay... (I don't think we mean it in quite the same way...)",
   "box": "message"
  },
  {
   "id": "ev0072-51",
   "jp": "えーと‥‥それで、\\n先輩は、この花のどんなとこが好きなんですか？",
-  "en": "",
+  "en": "Um... So, what do you like about these flowers, senpai?",
   "box": "message"
  },
  {
   "id": "ev0072-52",
   "jp": "決して派手ではありませんが、白い可憐な花たちが、\\nみんな寄り添って咲いている感じが楽しくて‥‥。",
-  "en": "",
+  "en": "They are by no means showy, but it is delightful how all these dainty white blossoms bloom nestled together...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0072-53",
   "jp": "花言葉通り、『幸福感』に包んでくれる‥‥\\nそんな気がするところです。",
-  "en": "",
+  "en": "And I feel as if they wrap me in 'happiness', just as they promise in the language of flowers... That is what I like.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0072-54",
   "jp": "なるほど‥‥。\\n確かに、見てると微笑ましくなりますよね‥‥。",
-  "en": "",
+  "en": "I see... You're right, just looking at them makes you smile...",
   "box": "message"
  },
  {
   "id": "ev0072-55",
   "jp": "あっ、そんなに顔を近づけたら‥‥！",
-  "en": "",
+  "en": "Oh, if you put your face that close...!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0072-57",
   "jp": "へっ？\\n（花の影からなにかがモゾモゾと‥‥ハチ！？）",
-  "en": "",
+  "en": "Huh? (Something's squirming around behind the flower... A bee!?)",
   "box": "message"
  },
  {
   "id": "ev0072-58",
   "jp": "（ハチが花から鼻に‥‥？）",
-  "en": "",
+  "en": "(There it goes... from the flower to my nose!?)",
   "box": "message"
  },
  {
   "id": "ev0072-59",
   "jp": "いっつぅ～～～っ！！！！",
-  "en": "",
+  "en": "YEOOOWCH!!!!",
   "box": "message"
  },
  {
   "id": "ev0072-62",
   "jp": "幸運が上がった",
-  "en": "",
+  "en": "Luck rose",
   "box": "message"
  },
  {
   "id": "ev0072-159",
   "jp": "カリフラワー",
-  "en": "",
+  "en": "Cauliflowers",
   "box": "choice"
  },
  {
   "id": "ev0072-160",
   "jp": "ひまわりかな‥‥",
-  "en": "",
+  "en": "Sunflowers, I guess...",
   "box": "choice"
  },
  {
   "id": "ev0072-161",
   "jp": "キレイな花ならなんでも",
-  "en": "",
+  "en": "Any flower, if it's pretty",
   "box": "choice"
  }
 ]

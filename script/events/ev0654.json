@@ -2,355 +2,355 @@
  {
   "id": "ev0654-22",
   "jp": "（今日はたしか、プール開放日だったか。\\n　いつでも泳げる温水プールはありがたいよな。）",
-  "en": "",
+  "en": "(I'm pretty sure the pool's open to everyone today. It's great having a heated pool you can swim in any time.)",
   "box": "message"
  },
  {
   "id": "ev0654-25",
   "jp": "（さすがはセレブな学園、といったところか。）",
-  "en": "",
+  "en": "(I guess that's an academy for the rich and famous for you.)",
   "box": "message"
  },
  {
   "id": "ev0654-26",
   "jp": "（よし、涼花を誘って泳ぎに行こうかな？）",
-  "en": "",
+  "en": "(All right, maybe I'll invite Suzuka to go for a swim?)",
   "box": "message"
  },
  {
   "id": "ev0654-28",
   "jp": "あ、{given}くん。\\n探してたんだよ。",
-  "en": "",
+  "en": "Ah, {given}-kun. I was looking for you.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-30",
   "jp": "探してたって‥‥僕になにか用？",
-  "en": "",
+  "en": "Looking for me...? Did you need something?",
   "box": "message"
  },
  {
   "id": "ev0654-31",
   "jp": "うん。今日なんだけど、プールの開放日でしょ？\\nだから‥‥",
-  "en": "",
+  "en": "Yeah. The pool's open to everyone today, right? So...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-33",
   "jp": "ちょうどよかった。僕も涼花を誘って\\n泳ぎに行こうと探してたんだよ。",
-  "en": "",
+  "en": "Perfect timing. I was looking for you too, Suzuka, to invite you to go for a swim.",
   "box": "message"
  },
  {
   "id": "ev0654-34",
   "jp": "ええっ！？　そうだったんだ。",
-  "en": "",
+  "en": "Whaaat!? You were?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-36",
   "jp": "そうだよ‥‥って、すごい奇遇だよね。\\nお互いに誘おうとして探してたなんて。",
-  "en": "",
+  "en": "I was... Wait, that's an amazing coincidence. We were both looking for each other to ask the same thing.",
   "box": "message"
  },
  {
   "id": "ev0654-37",
   "jp": "えへへ♪　そうだね。\\n考えることが同じってなんだか不思議だね。",
-  "en": "",
+  "en": "Ehehe♪ Yeah. It's kind of funny that we were thinking the same thing.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-39",
   "jp": "あ‥‥う、うん。\\n（あ、よく考えたら結構照れくさいぞ、これは。）",
-  "en": "",
+  "en": "Ah... Y-Yeah. (Ah, now that I think about it, this is actually pretty embarrassing.)",
   "box": "message"
  },
  {
   "id": "ev0654-41",
   "jp": "じゃ、じゃあ、さっそく、いこっか？\\nあはははは。",
-  "en": "",
+  "en": "W-Well then, should we get going? Ahahahaha.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-43",
   "jp": "そ、そうだね。\\n（いま、絶対顔赤くなってたよな、僕‥‥。）",
-  "en": "",
+  "en": "Y-Yeah, let's. (My face definitely went red just now...)",
   "box": "message"
  },
  {
   "id": "ev0654-44",
   "jp": "（‥‥今日は全然人がいないな‥‥貸切状態だ。）",
-  "en": "",
+  "en": "(...There's nobody here at all today... We've got the place to ourselves.)",
   "box": "message"
  },
  {
   "id": "ev0654-45",
   "jp": "（やっぱり気分的に、プールってのは\\n　なかなか足が向きにくいのかな？）",
-  "en": "",
+  "en": "(Maybe people just don't feel much like going to a pool after all?)",
   "box": "message"
  },
  {
   "id": "ev0654-47",
   "jp": "{given}くん、お、お待たせ。",
-  "en": "",
+  "en": "{given}-kun, s-sorry to keep you waiting.",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0654-48",
   "jp": "今日は、全然人がいないんだね。",
-  "en": "",
+  "en": "There's nobody here at all today, is there?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-49",
   "jp": "うん、僕と涼花以外には、\\n監視の先生しかいないみたいだ。",
-  "en": "",
+  "en": "Yeah, looks like it's just you, me, and the teacher on lifeguard duty.",
   "box": "message"
  },
  {
   "id": "ev0654-50",
   "jp": "な、なーんか、こんな日に\\nプールへ来ようとしちゃうなんて‥‥",
-  "en": "",
+  "en": "Y-You know, for us to go and decide to come to the pool on a day like this...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-51",
   "jp": "やっぱり、私と{given}くんって‥‥\\nに、似てるの‥‥かな？",
-  "en": "",
+  "en": "Maybe you and I really are... a-alike, {given}-kun...?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-52",
   "jp": "それってもしかして‥‥\\n相性がいい、ってこと、だったりして‥‥。",
-  "en": "",
+  "en": "And maybe that means... we're, you know... a good match...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-54",
   "jp": "あ‥‥‥‥。\\n（涼花、さっきのすごく気にしてるぞ‥‥！？）",
-  "en": "",
+  "en": "Ah...... (Suzuka's still really hung up on what happened earlier...!?)",
   "box": "message"
  },
  {
   "id": "ev0654-55",
   "jp": "（そ、そんなこと言われると‥‥\\n　僕だって‥‥意識しちゃうって‥‥。）",
-  "en": "",
+  "en": "(I-If you say things like that... I'm gonna... get all self-conscious, too...)",
   "box": "message"
  },
  {
   "id": "ev0654-57",
   "jp": "あ‥‥そろそろ、泳ごっか？\\nせっかくの貸切状態なんだし‥‥さ。",
-  "en": "",
+  "en": "Ah... Should we start swimming? I mean, we've got the whole place to ourselves...",
   "box": "message"
  },
  {
   "id": "ev0654-58",
   "jp": "う、うん。そうだね、そのために来たんだしね。\\nあはははは。",
-  "en": "",
+  "en": "Y-Yeah. You're right, that's what we came here for. Ahahahaha.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-59",
   "jp": "（なんとなくふたりとも恥ずかしくなってしまって、\\n　泳ぎにあまり身が入らなかった‥‥。）",
-  "en": "",
+  "en": "(We both ended up kind of embarrassed, and we couldn't really get into the swimming...)",
   "box": "message"
  },
  {
   "id": "ev0654-60",
   "jp": "（ゆっくり泳ぐのも悪くはないけど‥‥さ。）",
-  "en": "",
+  "en": "(I mean, taking it slow isn't bad either... but still.)",
   "box": "message"
  },
  {
   "id": "ev0654-61",
   "jp": "ははは‥‥、いっぱい泳いだね‥‥。",
-  "en": "",
+  "en": "Hahaha... We sure swam a lot...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-62",
   "jp": "（いや‥‥１往復しかしてないはずだぞ。）",
-  "en": "",
+  "en": "(No... I'm pretty sure we only did one lap there and back.)",
   "box": "message"
  },
  {
   "id": "ev0654-63",
   "jp": "‥‥にしても、涼花。\\nさっきからずっと顔が赤いけど‥‥大丈夫？",
-  "en": "",
+  "en": "...Still, Suzuka, your face has been red this whole time... Are you okay?",
   "box": "message"
  },
  {
   "id": "ev0654-64",
   "jp": "えっ！？　そ、そんなことないよ！\\nそれを言うなら、{given}くんだって！",
-  "en": "",
+  "en": "Huh!? N-No, it hasn't! If you're going to say that, then so has yours, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-65",
   "jp": "す、涼花ほどじゃあないって！",
-  "en": "",
+  "en": "N-Not as red as yours, Suzuka!",
   "box": "message"
  },
  {
   "id": "ev0654-66",
   "jp": "{given}くんの方が赤いって！\\nまるでトマトみたいだし！",
-  "en": "",
+  "en": "Yours is redder, {given}-kun! You look just like a tomato!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-68",
   "jp": "涼花の方こそ、ほっぺたが\\nさくらんぼみたいじゃあないか！",
-  "en": "",
+  "en": "You're one to talk, Suzuka! Your cheeks look like a pair of cherries!",
   "box": "message"
  },
  {
   "id": "ev0654-69",
   "jp": "なら、君はめんたいこも\\n青ざめて逃げ出すくらい赤いよ！",
-  "en": "",
+  "en": "Well, you're so red that even spicy cod roe would turn pale and run away!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-71",
   "jp": "そっちは黄色いスイカが青くなるくらい\\n真っ赤だって！",
-  "en": "",
+  "en": "And you're so bright red, a yellow watermelon would go green!",
   "box": "message"
  },
  {
   "id": "ev0654-72",
   "jp": "{given}くんなんてまるで、\\nお湯からあげたばかりのゆでだこだよ、ゆでだこ！",
-  "en": "",
+  "en": "You're just like a boiled octopus fresh out of the pot, {given}-kun! A boiled octopus!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-73",
   "jp": "ちょうど濡れてるし、そっくりだよ！",
-  "en": "",
+  "en": "You're even dripping wet, so you look exactly like one!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-74",
   "jp": "涼花だって同じだろ！",
-  "en": "",
+  "en": "So do you, Suzuka!",
   "box": "message"
  },
  {
   "id": "ev0654-76",
   "jp": "ぷ‥‥ふふ。",
-  "en": "",
+  "en": "Pfft... Hehe.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-78",
   "jp": "はは‥‥。",
-  "en": "",
+  "en": "Haha...",
   "box": "message"
  },
  {
   "id": "ev0654-81",
   "jp": "はははははは。",
-  "en": "",
+  "en": "Hahahahaha.",
   "box": "message"
  },
  {
   "id": "ev0654-82",
   "jp": "な、なにムキになっちゃってたんだろ。\\nあははは、可笑しい。",
-  "en": "",
+  "en": "Wh-What were we getting so worked up about? Ahahaha, this is so funny.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-83",
   "jp": "まったくだよ、ははははは。",
-  "en": "",
+  "en": "No kidding, hahahahaha.",
   "box": "message"
  },
  {
   "id": "ev0654-84",
   "jp": "結局、ふたりとも恥ずかしくて顔が赤い、で\\nよかったじゃないか。",
-  "en": "",
+  "en": "We could've just said we were both red because we were embarrassed, and left it at that.",
   "box": "message"
  },
  {
   "id": "ev0654-85",
   "jp": "そ、そうだよね。\\nそう‥‥‥‥え、えっと‥‥。",
-  "en": "",
+  "en": "Y-Yeah, you're right. Right...... U-Umm...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-86",
   "jp": "（そうだった‥‥根本的な問題は\\n　なにも解決してなかったんだ‥‥。）",
-  "en": "",
+  "en": "(Oh, right... We hadn't solved the real problem at all...)",
   "box": "message"
  },
  {
   "id": "ev0654-87",
   "jp": "‥‥‥‥う‥‥。\\n嬉しい‥‥よ、私は。",
-  "en": "",
+  "en": "......I... I'm happy... you know.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-90",
   "jp": "{given}くんと‥‥一緒にプールで泳げて、\\nそれに‥‥。",
-  "en": "",
+  "en": "That I got to swim in the pool... with you, {given}-kun, and also...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-91",
   "jp": "同じこと考えてたり、同じ行動してたり‥‥\\nふたりで、おんなじほうを向いてるみたいで‥‥。",
-  "en": "",
+  "en": "That we think the same things and do the same things... It's like the two of us are facing the same way...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-93",
   "jp": "だから、ふたり一緒なら‥‥\\nゆでだこでも‥‥いい、かな‥‥なんて。",
-  "en": "",
+  "en": "So, if we're together... I don't mind... being a boiled octopus... or something like that...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0654-95",
   "jp": "そう、だね。",
-  "en": "",
+  "en": "Yeah... You're right.",
   "box": "message"
  },
  {
   "id": "ev0654-96",
   "jp": "なら‥‥僕もゆでだこでいいよ。\\n照れて顔が赤いのは事実なんだし。",
-  "en": "",
+  "en": "Then... I'm fine with being a boiled octopus, too. It's true that my face is red because I'm embarrassed.",
   "box": "message"
  },
  {
   "id": "ev0654-98",
   "jp": "（そのあとは、ふたりで広々とした貸切状態の\\n　プールを、話しながらゆったりと泳いだ。）",
-  "en": "",
+  "en": "(After that, with the big, wide pool all to ourselves, we took our time swimming and talking.)",
   "box": "message"
  },
  {
   "id": "ev0654-99",
   "jp": "（ふたりとも顔はゆでだこのように\\n　真っ赤なままで‥‥。）",
-  "en": "",
+  "en": "(Both of our faces still as bright red as boiled octopuses...)",
   "box": "message"
  }
 ]

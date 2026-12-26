@@ -2,128 +2,128 @@
  {
   "id": "ev0306-19",
   "jp": "襟沢先輩、図書館なんですから、\\nなにも立ち読みすることはないでしょう？",
-  "en": "",
+  "en": "Erizawa-senpai, this is a library. You don't have to read standing up, do you?",
   "box": "message"
  },
  {
   "id": "ev0306-23",
   "jp": "ああ、そうだな‥‥。\\nクセが抜けなくて、ついやっちまうんだよな。",
-  "en": "",
+  "en": "Yeah, true... It's a habit I can't shake. I do it without even thinkin'.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0306-25",
   "jp": "まあ、わかりますけど‥‥。\\n（庶民っぽいところがあるんだな、先輩って。）",
-  "en": "",
+  "en": "Well, I know what you mean... (So even senpai's a bit of a commoner at heart, huh?)",
   "box": "message"
  },
  {
   "id": "ev0306-26",
   "jp": "イギリスの本ですか？",
-  "en": "",
+  "en": "Is that a book about England?",
   "box": "message"
  },
  {
   "id": "ev0306-27",
   "jp": "まあな。\\n‥‥ガキの頃からの憧れの国なんだ。",
-  "en": "",
+  "en": "Yeah. ...I've dreamed about that country ever since I was a kid.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0306-29",
   "jp": "卒業したら、\\nイギリスに音楽留学ってのも悪くねーよな。",
-  "en": "",
+  "en": "Goin' to England to study music after I graduate wouldn't be so bad, y'know?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0306-30",
   "jp": "あの‥‥英語の方は大丈夫なんですか？",
-  "en": "",
+  "en": "Um... Will you be all right with the English?",
   "box": "message"
  },
  {
   "id": "ev0306-31",
   "jp": "あ゛？\\n今、なんつった？　もっぺん言ってみ。",
-  "en": "",
+  "en": "Hahhh? What'd ya just say? Say that again.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0306-33",
   "jp": "い、いえ、そのっ‥‥すいません‥‥。\\nちょっとだけ心配だったもので‥‥。",
-  "en": "",
+  "en": "N-No, um... I'm sorry... I was just a tiny bit worried...",
   "box": "message"
  },
  {
   "id": "ev0306-34",
   "jp": "‥‥安心しな。\\n耳コピには自信があるからさ。",
-  "en": "",
+  "en": "...Relax. I'm real good at pickin' things up by ear.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0306-36",
   "jp": "音楽留学ですか、カッコイイですね！\\n応援しますよ！",
-  "en": "",
+  "en": "Studying music abroad? That's so cool! I'll be cheering for you!",
   "box": "message"
  },
  {
   "id": "ev0306-37",
   "jp": "そっか‥‥。サンキューな。",
-  "en": "",
+  "en": "Yeah...? Thanks.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0306-39",
   "jp": "ホントかどうか知りませんけど、\\n料理がとてつもなくマズいそうですよ。",
-  "en": "",
+  "en": "I don't know if it's true, but they say the food there is unbelievably awful.",
   "box": "message"
  },
  {
   "id": "ev0306-40",
   "jp": "自慢じゃねーが、\\nマズい料理の免疫なら誰にも負けねーぜ。",
-  "en": "",
+  "en": "Not to brag, but when it comes to bein' immune to awful food, nobody's got me beat.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0306-42",
   "jp": "‥‥はあ。\\n（確かに自慢じゃないな‥‥。）",
-  "en": "",
+  "en": "...Uh-huh. (That's definitely nothing to brag about...)",
   "box": "message"
  },
  {
   "id": "ev0306-43",
   "jp": "（というような話をした放課後だった。）",
-  "en": "",
+  "en": "(And that's the kind of thing we talked about after school that day.)",
   "box": "message"
  },
  {
   "id": "ev0306-44",
   "jp": "（‥‥にしても、イギリスか‥‥。\\n　先輩、夢に向かって一直線って感じだな。）",
-  "en": "",
+  "en": "(...Still, England, huh...? It's like senpai's heading straight for her dream.)",
   "box": "message"
  },
  {
   "id": "ev0306-130",
   "jp": "英語は大丈夫ですか？",
-  "en": "",
+  "en": "Is your English all right?",
   "box": "choice"
  },
  {
   "id": "ev0306-131",
   "jp": "応援しますよ！",
-  "en": "",
+  "en": "I'll be cheering for you!",
   "box": "choice"
  },
  {
   "id": "ev0306-132",
   "jp": "料理がマズいそうですよ",
-  "en": "",
+  "en": "They say the food is awful",
   "box": "choice"
  }
 ]

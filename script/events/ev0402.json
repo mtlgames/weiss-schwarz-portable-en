@@ -2,64 +2,64 @@
  {
   "id": "ev0402-18",
   "jp": "（‥‥もうすぐカップ戦か。\\n　気を引き締めなきゃな。）",
-  "en": "",
+  "en": "(...The Cup Tournament is almost here. I've got to brace myself.)",
   "box": "message"
  },
  {
   "id": "ev0402-21",
   "jp": "あ、涼花。\\nなにしてたの？",
-  "en": "",
+  "en": "Oh, Suzuka. What were you doing?",
   "box": "message"
  },
  {
   "id": "ev0402-23",
   "jp": "あ、{given}くん。花を見てたんだ。\\nもう春の花が咲き始めてるからね。",
-  "en": "",
+  "en": "Oh, {given}-kun. I was looking at the flowers. The spring ones are already starting to bloom.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0402-25",
   "jp": "そっか‥‥\\nじゃあ、僕も一緒に‥‥いいかな？",
-  "en": "",
+  "en": "I see... Then... mind if I join you?",
   "box": "message"
  },
  {
   "id": "ev0402-28",
   "jp": "どう？　どの花も綺麗だよね。",
-  "en": "",
+  "en": "Well? They're all so pretty, aren't they?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0402-30",
   "jp": "うん、そうだね。\\n（穏やかだなあ‥‥。）",
-  "en": "",
+  "en": "Yeah, they are. (It's so peaceful...)",
   "box": "message"
  },
  {
   "id": "ev0402-31",
   "jp": "すー、すー。",
-  "en": "",
+  "en": "Zzz... Zzz...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0402-32",
   "jp": "すーすーすー。",
-  "en": "",
+  "en": "Zzz... Zzz... Zzz...",
   "box": "message"
  },
  {
   "id": "ev0402-33",
   "jp": "（‥‥と、涼花と一緒に\\n　のんびり花を見て過ごした午後だった。）",
-  "en": "",
+  "en": "(...And that was how Suzuka and I spent the afternoon, lazily looking at flowers together.)",
   "box": "message"
  },
  {
   "id": "ev0402-34",
   "jp": "（カップ戦‥‥\\n　全力を尽くすぞ！）",
-  "en": "",
+  "en": "(The Cup Tournament... I'm going to give it everything I've got!)",
   "box": "message"
  }
 ]

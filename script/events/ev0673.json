@@ -2,298 +2,298 @@
  {
   "id": "ev0673-23",
   "jp": "（今日はプールの開放日か。\\n　この時期にプールってのも悪くないよな。）",
-  "en": "",
+  "en": "(The pool's open today, huh? A swim at this time of year doesn't sound bad at all.)",
   "box": "message"
  },
  {
   "id": "ev0673-27",
   "jp": "おお、{given}、ここにいたか。",
-  "en": "",
+  "en": "Ooh, {given}, so this is where you were.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-29",
   "jp": "アリアか、こんにちは。",
-  "en": "",
+  "en": "Oh, Aria. Hello.",
   "box": "message"
  },
  {
   "id": "ev0673-30",
   "jp": "今日はわたしと一緒にプールなど\\nどうかと思ってな。",
-  "en": "",
+  "en": "I was wondering if you might care to go to the pool with me today.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-32",
   "jp": "ああ、いいよ。\\nそれってもしかして天啓の導き‥‥なの？",
-  "en": "",
+  "en": "Yeah, sure. Is that, by any chance... the guidance of a revelation from heaven?",
   "box": "message"
  },
  {
   "id": "ev0673-33",
   "jp": "いいや、今日はわたしが\\n誘いたいと思ったからきたのだ。",
-  "en": "",
+  "en": "No. Today I came because I myself wanted to invite you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-34",
   "jp": "そっか、じゃあはやく泳ごうよ。\\n（アリアの意思か‥‥ならなおさら大歓迎だよ。）",
-  "en": "",
+  "en": "Oh, okay. Then let's hurry up and swim. (So it was Aria's own idea... That makes me even happier!)",
   "box": "message"
  },
  {
   "id": "ev0673-35",
   "jp": "うむ♪",
-  "en": "",
+  "en": "Mm!♪",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-37",
   "jp": "（さて、今日はポツポツと人がいる感じか。\\n　これならゆったり泳げそうだ。）",
-  "en": "",
+  "en": "(Well, looks like there's a few people here and there today. We should be able to take it easy.)",
   "box": "message"
  },
  {
   "id": "ev0673-40",
   "jp": "ああ、じゃあさっそく\\n準備運動済ませてプール入ろうか。",
-  "en": "",
+  "en": "All right, let's get our warm-ups done and hop in the pool.",
   "box": "message"
  },
  {
   "id": "ev0673-41",
   "jp": "きゃはは♪\\n一緒に泳ぐのだ。",
-  "en": "",
+  "en": "Kyahaha!♪ We shall swim together.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-43",
   "jp": "（こうして僕とアリアはふたりで泳ぎ始めた。\\n　それはいつしかスピードが増していって‥‥。）",
-  "en": "",
+  "en": "(And so Aria and I started swimming together. Before we knew it, we were going faster and faster...)",
   "box": "message"
  },
  {
   "id": "ev0673-44",
   "jp": "それでは{given}よ。\\n休憩前にひと勝負といくのだ！",
-  "en": "",
+  "en": "Now then, {given}. Let us have a race before we take our break!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-45",
   "jp": "ああ、受けて立つよ。\\nよーし、負けないぞ！",
-  "en": "",
+  "en": "Sure, you're on. All right, I'm not gonna lose!",
   "box": "message"
  },
  {
   "id": "ev0673-46",
   "jp": "では、ゆくぞ！",
-  "en": "",
+  "en": "Then here we go!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-47",
   "jp": "よーい‥‥ドン！",
-  "en": "",
+  "en": "Ready... go!",
   "box": "message"
  },
  {
   "id": "ev0673-48",
   "jp": "ふう‥‥いやアリアには負けたよ。",
-  "en": "",
+  "en": "Phew... Man, you got me, Aria.",
   "box": "message"
  },
  {
   "id": "ev0673-49",
   "jp": "だが、わずかの差であったぞ。\\n{given}もすごかったのだ。",
-  "en": "",
+  "en": "But it was by the slightest of margins. You were amazing too, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-50",
   "jp": "ははは、ありがとうアリア。",
-  "en": "",
+  "en": "Hahaha, thanks, Aria.",
   "box": "message"
  },
  {
   "id": "ev0673-51",
   "jp": "{given}がもっと速く泳ぎたいというなら、\\nわたしの超常グッズ『カッパくん』を貸してやろう。",
-  "en": "",
+  "en": "If you wish to swim faster, {given}, I shall lend you my Paranormal Gadget, 'Kappa-kun'.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-52",
   "jp": "『カッパくん』はな、着用者の体調・筋肉などの\\nデータを読み取り、最適のトレーニング法を‥‥",
-  "en": "",
+  "en": "'Kappa-kun' reads data on the wearer's physical condition, muscles, and so on, and the optimal training method is then...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-53",
   "jp": "いや、それはいいよ。",
-  "en": "",
+  "en": "Nah, I'll pass on that.",
   "box": "message"
  },
  {
   "id": "ev0673-54",
   "jp": "そうか、それは残念なのだ‥‥。",
-  "en": "",
+  "en": "I see. That is a pity...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-55",
   "jp": "せっかくコーチしてもらうんだったら‥‥\\n直接アリアから教わりたいと思って、さ。",
-  "en": "",
+  "en": "If I'm going to get coached anyway... I'd rather learn directly from you, Aria.",
   "box": "message"
  },
  {
   "id": "ev0673-56",
   "jp": "なんと‥‥？",
-  "en": "",
+  "en": "What...?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-57",
   "jp": "その方が、きっと楽しいし、\\n覚えだっていいと思うんだ。",
-  "en": "",
+  "en": "I'm sure it'd be more fun that way, and I think I'd pick it up faster, too.",
   "box": "message"
  },
  {
   "id": "ev0673-59",
   "jp": "ダメ‥‥かな？",
-  "en": "",
+  "en": "Is that... a no?",
   "box": "message"
  },
  {
   "id": "ev0673-60",
   "jp": "‥‥よい‥‥のだ。",
-  "en": "",
+  "en": "...It is... fine.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-61",
   "jp": "{given}がそう言うのであれば、\\n断る理由は‥‥な、ないのだ‥‥。",
-  "en": "",
+  "en": "If that is what you say, {given}, I have no reason to... r-refuse...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-62",
   "jp": "たとえ、効率が悪いと分かっていてもな‥‥。",
-  "en": "",
+  "en": "Even if I know that it is inefficient...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-63",
   "jp": "ありがとう、アリア。\\nじゃあさっそく‥‥",
-  "en": "",
+  "en": "Thanks, Aria. Okay, let's get right to...",
   "box": "message"
  },
  {
   "id": "ev0673-67",
   "jp": "え？\\n（この声は‥‥。）",
-  "en": "",
+  "en": "Huh? (That voice...)",
   "box": "message"
  },
  {
   "id": "ev0673-68",
   "jp": "襟沢先輩、先輩も泳ぎにきたんですか？",
-  "en": "",
+  "en": "Erizawa-senpai, did you come to swim, too?",
   "box": "message"
  },
  {
   "id": "ev0673-70",
   "jp": "まーな。\\nそういうお前は、そっちのと一緒か。",
-  "en": "",
+  "en": "Yeah, pretty much. And you're here with that one, huh?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0673-72",
   "jp": "見てたぜ、さっきの勝負。\\nふたりともスゲー泳ぎだったよ。",
-  "en": "",
+  "en": "I saw that race just now. You two were swimmin' like crazy.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0673-73",
   "jp": "でもま、あたしの方が速いけどな。",
-  "en": "",
+  "en": "I'm still faster, though.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0673-75",
   "jp": "そんなこと、やってみなくては分からないのだ！",
-  "en": "",
+  "en": "We cannot know such a thing until we try it!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-76",
   "jp": "おっ、それならあたしとひと勝負いくか？",
-  "en": "",
+  "en": "Oh? Then you wanna race me?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0673-77",
   "jp": "受けて立つのだ！\\nわたしと{given}の名誉のために！",
-  "en": "",
+  "en": "I accept your challenge! For the honor of myself and {given}!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0673-78",
   "jp": "（あー、ふたりとも火がついちゃったよ‥‥。）",
-  "en": "",
+  "en": "(Uh-oh, now they're both all fired up...)",
   "box": "message"
  },
  {
   "id": "ev0673-79",
   "jp": "（アリアと襟沢先輩‥‥\\n　ふたりの勝負はなんと同着で終わった。）",
-  "en": "",
+  "en": "(Aria and Erizawa-senpai... Their race, believe it or not, ended in a dead heat.)",
   "box": "message"
  },
  {
   "id": "ev0673-80",
   "jp": "（そして、激闘を繰り広げたふたりには、\\n　互いを認め合う空気が生まれていた。）",
-  "en": "",
+  "en": "(And after that fierce battle, there was a feeling of mutual respect between the two of them.)",
   "box": "message"
  },
  {
   "id": "ev0673-81",
   "jp": "（ベタなスポ根漫画のように。）",
-  "en": "",
+  "en": "(Like something out of a cliched sports manga.)",
   "box": "message"
  },
  {
   "id": "ev0673-82",
   "jp": "（でも、そんなアリアの様子に、\\n　僕は嬉しくなってしまった‥‥。）",
-  "en": "",
+  "en": "(But seeing Aria like that made me happy...)",
   "box": "message"
  },
  {
   "id": "ev0673-83",
   "jp": "（さっきの、泳ぎを教えてほしいと\\n　言った時のこともそうだけど‥‥）",
-  "en": "",
+  "en": "(It was the same when I asked her to teach me to swim just now...)",
   "box": "message"
  },
  {
   "id": "ev0673-84",
   "jp": "（出会った頃のアリアなら‥‥\\n　きっとこうはいかなかっただろうなあ、と‥‥。）",
-  "en": "",
+  "en": "(The Aria I first met... would never have acted like this, I'm sure...)",
   "box": "message"
  }
 ]

@@ -2,284 +2,284 @@
  {
   "id": "ev0701-22",
   "jp": "やっとひとり見つけた‥‥。",
-  "en": "",
+  "en": "I've finally found one...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-26",
   "jp": "え？　どういうこと、いきなり？",
-  "en": "",
+  "en": "Huh? What do you mean, all of a sudden?",
   "box": "message"
  },
  {
   "id": "ev0701-28",
   "jp": "仕方ない‥‥\\n今回はふたりで臨みましょう‥‥。",
-  "en": "",
+  "en": "It can't be helped... We'll have to tackle this one with just the two of us...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-29",
   "jp": "ん？\\n（なーんか、雲行きが怪しい気配‥‥。）",
-  "en": "",
+  "en": "Hm? (Why do I get the feeling there are storm clouds on the horizon...?)",
   "box": "message"
  },
  {
   "id": "ev0701-30",
   "jp": "{family}君、突然ですが、\\n今から私とプール掃除をしてもらいます！",
-  "en": "",
+  "en": "{family}-kun, this is sudden, but you are going to clean the pool with me, starting now!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-32",
   "jp": "ええ～っ！！？\\n（突然、真夏に雪が降ってきたような衝撃が！？）",
-  "en": "",
+  "en": "Whaaat!!? (That's a shock, like snow suddenly falling in the middle of summer!)",
   "box": "message"
  },
  {
   "id": "ev0701-33",
   "jp": "（天珀さんの突然の共同プール掃除宣言‥‥\\n　その実態はこうだった。）",
-  "en": "",
+  "en": "(Ameku-san's sudden joint pool cleaning declaration... Here's the story behind it.)",
   "box": "message"
  },
  {
   "id": "ev0701-34",
   "jp": "（今日、我がクラスがプール掃除を担当する事を\\n　西田先生がすっかり失念していて‥‥）",
-  "en": "",
+  "en": "(It was our class's turn to clean the pool today, and Nishida-sensei had completely forgotten about it...)",
   "box": "message"
  },
  {
   "id": "ev0701-35",
   "jp": "（ついさっき天珀さんに押しつけられ‥‥\\n　もとい知らされたそうだ。）",
-  "en": "",
+  "en": "(And just a little while ago, she dumped it on Ameku-san... I mean, informed her of it.)",
   "box": "message"
  },
  {
   "id": "ev0701-36",
   "jp": "（それから、クラスのみんなに声をかけようとしたが\\n　用事やらなんやらで全然集まらずに‥‥）",
-  "en": "",
+  "en": "(So Ameku-san tried to round up everybody in class, but what with errands and whatnot, hardly anybody was around...)",
   "box": "message"
  },
  {
   "id": "ev0701-37",
   "jp": "（結局見つけられたのは僕だけ‥‥\\n　ということらしい。）",
-  "en": "",
+  "en": "(In the end, I was the only one she could find... or so I'm told.)",
   "box": "message"
  },
  {
   "id": "ev0701-38",
   "jp": "（僕も正直イヤだけど、さすがに天珀さん１人で\\n　あの広いプールを掃除させるわけにもいかず‥‥）",
-  "en": "",
+  "en": "(To be honest, I don't want to do it either, but I couldn't very well let Ameku-san clean that huge pool all alone...)",
   "box": "message"
  },
  {
   "id": "ev0701-39",
   "jp": "（水着に着替えてプールに要集合！\\n　という運びとなった‥‥）",
-  "en": "",
+  "en": "(And so it was settled: 'Change into swimsuits and assemble at the pool!')",
   "box": "message"
  },
  {
   "id": "ev0701-40",
   "jp": "では、今回の掃除の概要を説明するわ。",
-  "en": "",
+  "en": "Now, I will explain the outline of today's cleaning.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-41",
   "jp": "まずは、プール周囲に配置された排水溝の清掃。\\nこれはゴミを取り除くだけでいいわ。",
-  "en": "",
+  "en": "First, we clean the drains around the pool. For these, it's enough just to remove the trash.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-42",
   "jp": "次に、プールに入って底に物が落ちていないかの\\nチェック。こちらが今回のメイン作業ね。",
-  "en": "",
+  "en": "Next, we get into the pool and check whether anything has fallen to the bottom. This is our main task today.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-43",
   "jp": "あとで本格的に水を抜いて清掃する時に\\n落とし物があると困るので、って話らしいわ。",
-  "en": "",
+  "en": "Apparently, lost items would cause trouble later, when the pool is drained for a full cleaning.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-44",
   "jp": "以上。なにか質問は？",
-  "en": "",
+  "en": "That is all. Any questions?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-45",
   "jp": "排水溝の清掃はともかくとして、\\nプールの底のチェックは大変そうだね。",
-  "en": "",
+  "en": "The drains are one thing, but checking the bottom of the pool sounds like hard work.",
   "box": "message"
  },
  {
   "id": "ev0701-46",
   "jp": "仕方ないじゃない、ふたりしかいないんだから。\\nこれでも、実現可能なプランに留めたつもりよ。",
-  "en": "",
+  "en": "It can't be helped, there are only two of us. Even so, I believe I've kept the plan within what is feasible.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-47",
   "jp": "（キツいけど、頑張ればなんとかなりそうな\\n　量でもあるとこが、逆に辛い気もする。）",
-  "en": "",
+  "en": "(It's tough, but it's also just about doable if we work hard. Somehow that makes it feel even worse.)",
   "box": "message"
  },
  {
   "id": "ev0701-48",
   "jp": "わかったよ、天珀さん。\\nじゃあ一緒に頑張ろう！",
-  "en": "",
+  "en": "All right, Ameku-san. Then let's do our best together!",
   "box": "message"
  },
  {
   "id": "ev0701-49",
   "jp": "もちろんそのつもりよ。\\n日が落ちる前になんとかしましょう。",
-  "en": "",
+  "en": "That is exactly what I intend to do. Let's get it done before the sun goes down.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-51",
   "jp": "（こうしてふたりだけの\\n　プール清掃大作戦の幕は切って落とされた。）",
-  "en": "",
+  "en": "(And so the curtain rose on Operation Clean the Pool, starring just the two of us.)",
   "box": "message"
  },
  {
   "id": "ev0701-52",
   "jp": "（排水溝の掃除は難なく終わったが、だだっ広い\\n　プールの底をふたりだけで調べるのは大変で‥‥）",
-  "en": "",
+  "en": "(The drains were no trouble, but searching the bottom of this enormous pool with only two people was hard going...)",
   "box": "message"
  },
  {
   "id": "ev0701-53",
   "jp": "（この時ばかりは、この学園が\\n　セレブ校なのを恨んでみたり。）",
-  "en": "",
+  "en": "(Just this once, I even cursed this academy for being a school for the rich and famous.)",
   "box": "message"
  },
  {
   "id": "ev0701-54",
   "jp": "{family}君、\\nそちらのレーンはどうだった？",
-  "en": "",
+  "en": "{family}-kun, how was the lane on your side?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-56",
   "jp": "うん、たまに鍵とか透明な小物とかあったよ。\\n結構落ちてるものだなあ‥‥。",
-  "en": "",
+  "en": "Well, every so often there was a key or some little transparent thing. People sure do drop a lot of stuff...",
   "box": "message"
  },
  {
   "id": "ev0701-57",
   "jp": "私の方も、鍵があったわ。 \\nやはり、拾ったものは紛失物扱いが多そうね。",
-  "en": "",
+  "en": "I found a key on my side, too. It seems most of what we pick up will be handled as lost property after all.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-58",
   "jp": "では、作業を続けましょう。",
-  "en": "",
+  "en": "Now, let's continue with our work.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-59",
   "jp": "ああ！\\n（こうなりゃ、すぐに終わらせてみせるぞ！）",
-  "en": "",
+  "en": "Yeah! (If that's how it is, I'll show you how fast I can finish this!)",
   "box": "message"
  },
  {
   "id": "ev0701-60",
   "jp": "（そんなこんなで、なんとか一通り、\\n　プールの底を調べる作業が完了した‥‥。）",
-  "en": "",
+  "en": "(And so, somehow or other, we managed to finish searching the whole bottom of the pool...)",
   "box": "message"
  },
  {
   "id": "ev0701-61",
   "jp": "はあはあ‥‥、ようやくこれで‥‥\\n全部‥‥チェックできたね‥‥。",
-  "en": "",
+  "en": "Huff, huff... Finally... we've checked... all of it...",
   "box": "message"
  },
  {
   "id": "ev0701-62",
   "jp": "ええ‥‥なんとか、予定通り‥‥\\n日の入りまでには‥‥終わりました‥‥。",
-  "en": "",
+  "en": "Yes... Somehow, just as planned... we finished... before sunset...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-64",
   "jp": "おかげで助かったわ、{family}君。\\nあ、その‥‥。",
-  "en": "",
+  "en": "You were a great help, {family}-kun. Ah, um...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-65",
   "jp": "あ、ありが‥‥とう‥‥。",
-  "en": "",
+  "en": "Th-Thank... you...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-68",
   "jp": "‥‥でもまあ、これはある意味プールを\\n天珀さんとふたりで貸切な状態だよね、これって。",
-  "en": "",
+  "en": "...But hey, in a way, this means you and I have the pool all to ourselves, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0701-69",
   "jp": "そう言われてみれば‥‥そうね。",
-  "en": "",
+  "en": "Now that you mention it... I suppose we do.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-70",
   "jp": "でさ、せっかくだから‥‥ひと泳ぎしてかない？\\nちょっと疲れてるけど。",
-  "en": "",
+  "en": "So, since we're here... want to go for a swim before we leave? I'm a little tired, though.",
   "box": "message"
  },
  {
   "id": "ev0701-71",
   "jp": "そうね、せっかくだから、\\nちゃんと泳いでいきましょうか。",
-  "en": "",
+  "en": "You're right. Since we're here, let's have a proper swim before we go.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-72",
   "jp": "ああ、そうしよう。\\n（てっきり断られると思っちゃったよ。）",
-  "en": "",
+  "en": "Yeah, let's do that. (I was sure she'd turn me down.)",
   "box": "message"
  },
  {
   "id": "ev0701-73",
   "jp": "なら、はやく泳ぎましょう。",
-  "en": "",
+  "en": "Then let's hurry up and swim.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0701-74",
   "jp": "（こうして大変なプール掃除が転じて、\\n　天珀さんと一緒に泳ぐことになった。）",
-  "en": "",
+  "en": "(And that's how a grueling pool cleaning turned into a swim with Ameku-san.)",
   "box": "message"
  },
  {
   "id": "ev0701-75",
   "jp": "（災い転じて福となす、とは\\n　こういうことを言うんだろうな‥‥。）",
-  "en": "",
+  "en": "(I guess this is what they mean by a blessing in disguise...)",
   "box": "message"
  }
 ]

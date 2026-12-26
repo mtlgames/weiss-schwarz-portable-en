@@ -2,136 +2,136 @@
  {
   "id": "ev0397-22",
   "jp": "今日はなにをしてくれるのかしら。ひそひそ‥‥。",
-  "en": "",
+  "en": "I wonder what he'll do for us today. Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0397-26",
   "jp": "これ程、噂話のネタを提供してくれる男子、\\nそうはいないもの、絶好の標的よね。ひそひそ‥‥。",
-  "en": "",
+  "en": "There aren't many boys who give us this much material for gossip. He's the perfect target. Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0397-28",
   "jp": "（うう～‥‥あのパパラッチふたり組のせいで、\\n　最近、妙な噂ばかり流されるんだよな‥‥。）",
-  "en": "",
+  "en": "(Ugh... Thanks to that pair of paparazzi, there've been nothing but weird rumors about me lately...)",
   "box": "message"
  },
  {
   "id": "ev0397-29",
   "jp": "（とにかく、しばらくはじっとしてよう。\\n　そうすればきっと、僕を追い回さなくなるはず。）",
-  "en": "",
+  "en": "(Anyway, I'll lie low for a while. If I do that, I'm sure they'll stop chasing me around.)",
   "box": "message"
  },
  {
   "id": "ev0397-30",
   "jp": "アリア‥‥？\\n（来られたらダメじゃん‥‥。）",
-  "en": "",
+  "en": "Aria...? (She can't come over here now...)",
   "box": "message"
  },
  {
   "id": "ev0397-32",
   "jp": "天啓により、{given}を占いに来た。",
-  "en": "",
+  "en": "By a revelation from heaven, I have come to tell your fortune, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0397-34",
   "jp": "えーと‥‥なにを占ってくれるの？",
-  "en": "",
+  "en": "Umm... What about it are you going to tell me?",
   "box": "message"
  },
  {
   "id": "ev0397-37",
   "jp": "‥‥どうだった？",
-  "en": "",
+  "en": "...How was it?",
   "box": "message"
  },
  {
   "id": "ev0397-40",
   "jp": "（なんだよ、その可哀想なモノを見るような目は？）",
-  "en": "",
+  "en": "(What's with that look, like you're seeing something pitiful?)",
   "box": "message"
  },
  {
   "id": "ev0397-41",
   "jp": "このままでは寂しい結末を迎えそうだ。",
-  "en": "",
+  "en": "At this rate, it seems that you will meet a lonely end.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0397-42",
   "jp": "それって、どういう‥‥？",
-  "en": "",
+  "en": "What do you mean by...?",
   "box": "message"
  },
  {
   "id": "ev0397-43",
   "jp": "もう手遅れなのだ。\\n時間を巻き戻さぬ限り、そなたは‥‥。",
-  "en": "",
+  "en": "It is already too late. Unless time is turned back, you are...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0397-44",
   "jp": "あっ、ちょっ‥‥！？\\n（行っちゃったよ‥‥。）",
-  "en": "",
+  "en": "Ah, wait...!? (She's gone...)",
   "box": "message"
  },
  {
   "id": "ev0397-45",
   "jp": "はあ‥‥。\\n（いったいなんなんだよ、寂しい結末って‥‥？）",
-  "en": "",
+  "en": "Sigh... (What on earth is this 'lonely end' supposed to mean...?)",
   "box": "message"
  },
  {
   "id": "ev0397-48",
   "jp": "事情はよくわからんが、とにかく元気を出せよ。",
-  "en": "",
+  "en": "I don't really get what's going on, but anyway, cheer up, man.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0397-50",
   "jp": "あ、ありがとう、{kishi}‥‥。",
-  "en": "",
+  "en": "Th-Thanks, {kishi}...",
   "box": "message"
  },
  {
   "id": "ev0397-51",
   "jp": "大丈夫だ、{p2}には俺がついてる。",
-  "en": "",
+  "en": "It's gonna be fine. You've got me by your side, {p2}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0397-53",
   "jp": "え‥‥あ‥‥うん‥‥。",
-  "en": "",
+  "en": "Huh...? Oh... Yeah...",
   "box": "message"
  },
  {
   "id": "ev0397-54",
   "jp": "今の、ちゃんと録音できた？　ひそひそ‥‥。",
-  "en": "",
+  "en": "Did you get a good recording of that just now? Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0397-55",
   "jp": "モチよ！　ひそひそ‥‥。",
-  "en": "",
+  "en": "You bet! Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0397-57",
   "jp": "（‥‥寒い。）",
-  "en": "",
+  "en": "(...I just got chills.)",
   "box": "message"
  }
 ]

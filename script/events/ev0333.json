@@ -2,234 +2,234 @@
  {
   "id": "ev0333-19",
   "jp": "（さて‥‥空いてる席は、っと‥‥。）",
-  "en": "",
+  "en": "(Now then... Where's a free seat...?)",
   "box": "message"
  },
  {
   "id": "ev0333-23",
   "jp": "あっ、{given}さん！　ここ空いてるっすよー！",
-  "en": "",
+  "en": "Oh, {given}-san! There's a free seat over heeere!",
   "box": "message",
   "speaker": "瀬利奈の声"
  },
  {
   "id": "ev0333-25",
   "jp": "ああ、{eg}、ありがとう！　今、行くから！\\n（超ラッキー♪）",
-  "en": "",
+  "en": "Oh, thank you, {eg}! I'll be right there! (Talk about lucky♪)",
   "box": "message"
  },
  {
   "id": "ev0333-26",
   "jp": "席があってよかったよ。教えてくれてありがとう。",
-  "en": "",
+  "en": "I'm glad there was a seat. Thanks for letting me know.",
   "box": "message"
  },
  {
   "id": "ev0333-28",
   "jp": "いえいえ、お役に立てて、なによりでござるよ。",
-  "en": "",
+  "en": "Nay, nay, I am only glad to have been of service, good sir.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-29",
   "jp": "あ、{eg}もロールキャベツ定食にしたんだね。",
-  "en": "",
+  "en": "Oh, you got the cabbage roll set meal too, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0333-30",
   "jp": "つい、懐かしくて‥‥。",
-  "en": "",
+  "en": "It took me back, so I just couldn't resist...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-31",
   "jp": "懐かしい？　ロシアでよく食べたとか？",
-  "en": "",
+  "en": "Took you back? Did you eat them a lot in Russia?",
   "box": "message"
  },
  {
   "id": "ev0333-32",
   "jp": "ロシアには『ガルブツィー』っていう、\\nこれによく似た料理があるんすよ。",
-  "en": "",
+  "en": "In Russia there's a dish called 'golubtsy' that's a lot like this.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-33",
   "jp": "はむっ‥‥もぐもぐ‥‥ん～～っ、美味しい♪",
-  "en": "",
+  "en": "Chomp... Munch, munch... Mmmm, yummy♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-34",
   "jp": "あー‥‥ごはんが入ってないんすねえ‥‥。\\nやっぱ、ガルブツィーとは似て否なるモノかも‥‥。",
-  "en": "",
+  "en": "Ohh... There's no rice in it, huh... Guess it looks like golubtsy, but it's a different thing after all...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-35",
   "jp": "自分でも作ったりするの？",
-  "en": "",
+  "en": "Do you ever make them yourself?",
   "box": "message"
  },
  {
   "id": "ev0333-36",
   "jp": "にゃはは‥‥料理は、どちらかっちゅうと\\n苦手な部類でありましてなあ‥‥。",
-  "en": "",
+  "en": "Nyahaha... Cookin' is, how shall I say, not numbered among my strong suits, good sir...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-39",
   "jp": "じゃあ、ロールキャベツとガルブツィーじゃ、\\nどっちが美味しいと思う？",
-  "en": "",
+  "en": "Then between cabbage rolls and golubtsy, which do you think tastes better?",
   "box": "message"
  },
  {
   "id": "ev0333-40",
   "jp": "むっつかしい質問っすねえ～‥‥。\\n純粋に味だけなら、こっちっすけど‥‥",
-  "en": "",
+  "en": "That's a toughieee... If we're goin' purely by taste, then these, but...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-42",
   "jp": "思い入れやら、なんやらを加味すると、\\nガルブツィーの方が勝るよーな気も‥‥う～ん‥‥。",
-  "en": "",
+  "en": "Add in the memories and all that, and I kinda feel like golubtsy might come out on top... Hmmm...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-43",
   "jp": "甲乙つけがたいなんて、\\nよっぽど美味しいんだろうね。",
-  "en": "",
+  "en": "If it's that hard to pick a winner, they must be really good.",
   "box": "message"
  },
  {
   "id": "ev0333-44",
   "jp": "そりゃあもう！　もし、料理が得意だったら、\\n{given}さんに作ってあげたいっすよ♪",
-  "en": "",
+  "en": "Oh, they sure are! If I was any good at cookin', I'd love to make some for ya, {given}-san♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-45",
   "jp": "‥‥ってことは、料理は苦手なの？",
-  "en": "",
+  "en": "...So that means you're not good at cooking?",
   "box": "message"
  },
  {
   "id": "ev0333-46",
   "jp": "にゃははは‥‥まあ‥‥。",
-  "en": "",
+  "en": "Nyahahaha... Well...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-47",
   "jp": "ガルブツィーかあ‥‥。\\nどんなんだろ？　食べてみたいなあ。",
-  "en": "",
+  "en": "Golubtsy, huh... I wonder what they're like. I'd love to try some.",
   "box": "message"
  },
  {
   "id": "ev0333-48",
   "jp": "‥‥もしかして、私に作れって言ってるかや？",
-  "en": "",
+  "en": "...Perchance, art thou askin' me to make some?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-50",
   "jp": "あれ‥‥わかっちゃった？",
-  "en": "",
+  "en": "Oh... Was it that obvious?",
   "box": "message"
  },
  {
   "id": "ev0333-51",
   "jp": "はあ‥‥。\\n自分に料理の才能があったらいいんすけどねえ‥‥。",
-  "en": "",
+  "en": "Haah... If only I had a talent for cookin'...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-52",
   "jp": "‥‥ないんだ。",
-  "en": "",
+  "en": "...So you don't.",
   "box": "message"
  },
  {
   "id": "ev0333-53",
   "jp": "ええまあ、ぶっちゃけて言えば‥‥。",
-  "en": "",
+  "en": "Well, yeah, to be totally blunt about it...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-54",
   "jp": "あー、でもでも、\\nお弁当くらいなら挑戦したいと思ってるっすよ。",
-  "en": "",
+  "en": "Ohh, but, but, I do wanna take a shot at somethin' like a boxed lunch, at least.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-56",
   "jp": "弁当かあ‥‥。うん、いいんじゃない。\\nなにごともチャレンジあるのみだよ。",
-  "en": "",
+  "en": "A boxed lunch, huh... Yeah, why not? With anything, all you can do is give it a try.",
   "box": "message"
  },
  {
   "id": "ev0333-57",
   "jp": "やっぱ、そーっすよねえ！\\n私、是非とも作ってみたいのがあるでごわすよ♪",
-  "en": "",
+  "en": "I knew you'd say that! There's one thing I'm just itchin' to make, I tell ya what♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-58",
   "jp": "へえー。‥‥どんなの？",
-  "en": "",
+  "en": "Ohh. ...What is it?",
   "box": "message"
  },
  {
   "id": "ev0333-59",
   "jp": "それは、まだ秘密だっちゃ♪\\n楽しみにしてておくんなせい。",
-  "en": "",
+  "en": "That be a secret for now, matey♪ Ye just look forward to it.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0333-60",
   "jp": "ははは‥‥。\\n（あれれ‥‥もしかして、実験台にされる？）",
-  "en": "",
+  "en": "Hahaha... (Uh-oh... Am I about to become a guinea pig?)",
   "box": "message"
  },
  {
   "id": "ev0333-61",
   "jp": "（‥‥という話をしながら、\\n　この日は{eg}と楽しくお昼した。）",
-  "en": "",
+  "en": "(...And so, chatting about things like that, I had a fun lunch with {eg} that day.)",
   "box": "message"
  },
  {
   "id": "ev0333-155",
   "jp": "自分でも作るの？",
-  "en": "",
+  "en": "Do you make them yourself?",
   "box": "choice"
  },
  {
   "id": "ev0333-156",
   "jp": "どっちが美味しい？",
-  "en": "",
+  "en": "Which tastes better?",
   "box": "choice"
  },
  {
   "id": "ev0333-157",
   "jp": "食べてみたいな",
-  "en": "",
+  "en": "I'd love to try some",
   "box": "choice"
  }
 ]

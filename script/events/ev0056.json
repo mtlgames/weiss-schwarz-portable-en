@@ -39,7 +39,7 @@
  {
   "id": "ev0056-34",
   "jp": "（とりあえず、胸に手を当ててよく考えてみよう。\\n　‥‥先輩を傷つけてしまったことは‥‥。）",
-  "en": "(First, let me put my hand on my heart and think hard. ...Have I ever done anything to hurt her...?)",
+  "en": "(First, I'd better search my conscience. ...Have I done anything to hurt her...?)",
   "box": "message"
  },
  {
@@ -155,7 +155,7 @@
  {
   "id": "ev0056-62",
   "jp": "そりゃあ、出会いはカツサンドを取られたり、\\n焼きそばパンを落としたり、散々でしたけど‥‥。",
-  "en": "Well, sure, the day we met was a disaster, with my cutlet sandwich getting stolen and my yakisoba bread falling in the canal...",
+  "en": "Well, sure, the day we met was a disaster. My cutlet sandwich got stolen, and I dropped my yakisoba bread...",
   "box": "message"
  },
  {
@@ -363,7 +363,7 @@
  {
   "id": "ev0056-199",
   "jp": "胸に手を当てて考えよう",
-  "en": "Put my hand on my heart and think",
+  "en": "Search my conscience",
   "box": "choice"
  },
  {

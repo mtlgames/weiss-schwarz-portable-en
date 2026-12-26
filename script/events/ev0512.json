@@ -2,122 +2,122 @@
  {
   "id": "ev0512-19",
   "jp": "（‥‥暑くなってきたなあ。\\n　こんな時は購買部でアレを調達するしかないな！）",
-  "en": "",
+  "en": "(...It's getting hot out. At times like this, there's only one thing to do: go get one of those from the school store!)",
   "box": "message"
  },
  {
   "id": "ev0512-22",
   "jp": "あっ、おふはえさまえす、ふえおえんぱい。\\n（あっ、お疲れさまです、呉尾先輩。）",
-  "en": "",
+  "en": "Oh, herro, Fureo-fempai. (Oh, hello, Kureo-senpai.)",
   "box": "message"
  },
  {
   "id": "ev0512-24",
   "jp": "ごきげんよう、{family}君。\\n何を召し上がっているのですか？",
-  "en": "",
+  "en": "Good day to you, {family}-kun. What is that you are eating?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0512-26",
   "jp": "氷バーです。ガキガキ君のソーダ味です。",
-  "en": "",
+  "en": "It's an ice pop. A soda-flavored Gakigaki-kun.",
   "box": "message"
  },
  {
   "id": "ev0512-27",
   "jp": "ガキガキ君ですか？",
-  "en": "",
+  "en": "A Gakigaki-kun?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0512-28",
   "jp": "あっ？先輩、ご存じなかったですか？",
-  "en": "",
+  "en": "Oh, you've never heard of them, senpai?",
   "box": "message"
  },
  {
   "id": "ev0512-29",
   "jp": "はい、すみません。",
-  "en": "",
+  "en": "No, I am sorry.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0512-31",
   "jp": "いやいや、謝らないでください！\\nとっても冷たくて美味しいんですよ！",
-  "en": "",
+  "en": "No, no, please don't apologize! They're really cold and delicious!",
   "box": "message"
  },
  {
   "id": "ev0512-32",
   "jp": "そうなんですか！　私も買ってみようかしら！",
-  "en": "",
+  "en": "Are they? Perhaps I shall buy one, too!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0512-33",
   "jp": "購買部で売っていますから、是非ご賞味ください！\\nなんちゃって。堅苦しく言ってみました！",
-  "en": "",
+  "en": "They are available at the school store, so by all means, do partake! Just kidding. I thought I'd try sounding all proper!",
   "box": "message"
  },
  {
   "id": "ev0512-34",
   "jp": "早速、買いに行ってみますね？\\nえーと、お値段は５０００円くらいでしょうか？",
-  "en": "",
+  "en": "I shall go and buy one right away. Let me see, would they cost about 5000 yen?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0512-35",
   "jp": "５０００円って！　５０円ですよ！",
-  "en": "",
+  "en": "5000 yen!? They're 50 yen!",
   "box": "message"
  },
  {
   "id": "ev0512-36",
   "jp": "あら‥‥お恥ずかしい。",
-  "en": "",
+  "en": "Oh... How embarrassing.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0512-37",
   "jp": "暑くて学生が群がっていますから、\\n買うなら早めに行った方がよいかもしれませんよ！",
-  "en": "",
+  "en": "It's so hot that everyone's swarming the place, so if you want one, you'd better hurry!",
   "box": "message"
  },
  {
   "id": "ev0512-38",
   "jp": "わかりました！　行ってきますね！",
-  "en": "",
+  "en": "All right! I am on my way!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0512-39",
   "jp": "（５０００円の氷バーって逆に気になるな‥‥。\\n　あっ！）",
-  "en": "",
+  "en": "(Now I'm kind of curious what a 5000 yen ice pop would be like... Ah!)",
   "box": "message"
  },
  {
   "id": "ev0512-40",
   "jp": "（暑さに溶けて‥‥地面に落ちてる‥‥。）",
-  "en": "",
+  "en": "(It melted in the heat... and fell on the ground...)",
   "box": "message"
  },
  {
   "id": "ev0512-41",
   "jp": "（５０円だって、庶民にはキツイのに。\\n　‥‥あっ、アタリがあるかも！？）",
-  "en": "",
+  "en": "(Even 50 yen hurts for a commoner like me. ...Oh, maybe I got a winning stick!?)",
   "box": "message"
  },
  {
   "id": "ev0512-42",
   "jp": "（‥‥‥‥んなわけないか。）",
-  "en": "",
+  "en": "(......Yeah, of course not.)",
   "box": "message"
  }
 ]

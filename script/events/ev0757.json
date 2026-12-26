@@ -2,201 +2,201 @@
  {
   "id": "ev0757-22",
   "jp": "（今日はプールの開放日。\\n　泳いで体を動かすのも、悪くはないな。）",
-  "en": "",
+  "en": "(The pool's open to everyone today. Getting some exercise with a swim doesn't sound bad.)",
   "box": "message"
  },
  {
   "id": "ev0757-26",
   "jp": "{given}さん、ここにいたっすか！\\n探しましたよ！",
-  "en": "",
+  "en": "So this is where ya were, {given}-san! I was lookin' for you!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0757-28",
   "jp": "あれ{eg}、僕になにか用？",
-  "en": "",
+  "en": "Oh, {eg}. Did you need me for something?",
   "box": "message"
  },
  {
   "id": "ev0757-29",
   "jp": "今日は一緒にプールで泳ぐでござるよ！",
-  "en": "",
+  "en": "Today, good sir, thou shalt swim with me in the pool!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0757-30",
   "jp": "え？　ちょうど僕も泳ごうかなって思ってたんだ。\\nまさに渡りに船、だね。",
-  "en": "",
+  "en": "Really? I was just thinking about going for a swim. Looks like my ship just came in.",
   "box": "message"
  },
  {
   "id": "ev0757-31",
   "jp": "おお！　そうでござったか。ならば話は早い！\\n善は急げ、いざ水泳っすよ、ニンニン♪",
-  "en": "",
+  "en": "Ooh! Is that so, good sir? Then that makes it easy! No time like the present! To the water, nin-nin♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0757-32",
   "jp": "（今日は、まずまずの混みようだ。\\n　ちょっと{eg}遅れ気味、かな？）",
-  "en": "",
+  "en": "(The pool's fairly crowded today. {eg}'s running a little late, isn't she?)",
   "box": "message"
  },
  {
   "id": "ev0757-34",
   "jp": "おまたせしましたっす～♪",
-  "en": "",
+  "en": "Sorry to keep ya waitiiing♪",
   "box": "message",
   "speaker": "瀬利奈の声"
  },
  {
   "id": "ev0757-36",
   "jp": "どうしたの？　ちょっと遅かったみたいだけど。",
-  "en": "",
+  "en": "What happened? It took you a little while.",
   "box": "message"
  },
  {
   "id": "ev0757-37",
   "jp": "いやあ、実は鎧を着けて行こうとしたら\\n先生に止められちゃって、にゃはは♪",
-  "en": "",
+  "en": "Well, I tried to come in wearin' armor, but a teacher stopped me, nyahaha♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0757-38",
   "jp": "え、よ、鎧？　なんでまたそんなものを？",
-  "en": "",
+  "en": "Huh? A-Armor? Why would you wear something like that?",
   "box": "message"
  },
  {
   "id": "ev0757-39",
   "jp": "今日泳ぎにきたのは、他でもない\\n古式泳法を練習するためっすから。",
-  "en": "",
+  "en": "'Cause I came here today for one thing only: to practice classical Japanese swimmin'.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0757-40",
   "jp": "古式泳法？　それって、昔の武士とかが\\n戦闘用に覚える水泳術ってヤツのこと？",
-  "en": "",
+  "en": "Classical Japanese swimming? You mean those swimming techniques the samurai of old learned for battle?",
   "box": "message"
  },
  {
   "id": "ev0757-41",
   "jp": "その通りっす♪　立ち泳ぎとか着衣泳法とか、\\n戦闘以外にも役立つ要素がいっぱいなんすよ♪",
-  "en": "",
+  "en": "That's the one♪ Treadin' water, swimmin' with your clothes on... It's full of stuff that's useful outside of battle, too♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0757-42",
   "jp": "本当は、鎧が駄目ならせめて制服で、\\nとお願いしたんすけど‥‥",
-  "en": "",
+  "en": "Actually, I asked if I could at least wear my uniform, if armor was no good, but...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0757-43",
   "jp": "結局却下されちまいやした‥‥。\\nせっかくだから、本格的にやりたかったっす。",
-  "en": "",
+  "en": "In the end, they shot me down, guv'nor... I wanted to do it all authentic-like, since I had the chance.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0757-44",
   "jp": "まあ、学園のプールだから、ルールは守らないとね。",
-  "en": "",
+  "en": "Well, it's the academy's pool, so we have to follow the rules.",
   "box": "message"
  },
  {
   "id": "ev0757-45",
   "jp": "（しかし、古式泳法とは\\n　いかにも{eg}らしいチョイスだ。）",
-  "en": "",
+  "en": "(Still, classical Japanese swimming... That's exactly the kind of thing {eg} would pick.)",
   "box": "message"
  },
  {
   "id": "ev0757-46",
   "jp": "まあ、気持ちを切り替えてレッツ古式泳法っす♪\\n{given}さんも、やりましょうよ。",
-  "en": "",
+  "en": "Well, time to change gears and let's classical swim♪ You do it too, {given}-san.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0757-47",
   "jp": "うん。ちょっと興味もあるしね。\\n付き合うよ。",
-  "en": "",
+  "en": "Sure. I'm a little interested myself. I'll join you.",
   "box": "message"
  },
  {
   "id": "ev0757-48",
   "jp": "ありがとうっす♪\\nじゃあいきますよ～。",
-  "en": "",
+  "en": "Thank ya kindly♪ Okay, here we gooo.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0757-50",
   "jp": "（立ち泳ぎや、頭を水面より下げない横泳ぎ等を\\n　{eg}と練習していく。）",
-  "en": "",
+  "en": "({eg} and I practice treading water, a sidestroke where your head never dips below the surface, and so on.)",
   "box": "message"
  },
  {
   "id": "ev0757-51",
   "jp": "（最初はコツをつかむまで難しかったけれど、\\n　段々と泳げるようになり、面白くなっていく。）",
-  "en": "",
+  "en": "(It was hard until I got the knack of it, but little by little I learned to swim that way, and it started to get fun.)",
   "box": "message"
  },
  {
   "id": "ev0757-52",
   "jp": "（そして、区切りのいいところで休憩となった。）",
-  "en": "",
+  "en": "(Then, when we got to a good stopping point, we took a break.)",
   "box": "message"
  },
  {
   "id": "ev0757-53",
   "jp": "いやいや、古来より受け継がれてきた泳法を\\n学ぶのは楽しいでござるなあ、ニンニン。",
-  "en": "",
+  "en": "Verily, 'tis a joy to learn swimmin' techniques handed down since ancient times, nin-nin.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0757-54",
   "jp": "そうだね、普通の水泳の授業とは\\nまた違った面白味があるよね。",
-  "en": "",
+  "en": "Yeah, it's fun in a different way from regular swimming class.",
   "box": "message"
  },
  {
   "id": "ev0757-55",
   "jp": "そうっすね♪　まるで忍者になった気分だべ。",
-  "en": "",
+  "en": "Sure is♪ I feel like I've gone and turned into a ninja, I reckon.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0757-57",
   "jp": "忍者か‥‥僕はまだまだだけど、\\n{eg}ならすぐになれそうだよ、ははは。",
-  "en": "",
+  "en": "A ninja, huh... I've still got a long way to go, but I bet you could become one in no time, {eg}. Hahaha.",
   "box": "message"
  },
  {
   "id": "ev0757-58",
   "jp": "嬉しいこと言ってくれんじゃねぇか、\\nてやんでぃ！　おっし、もういっちょ行くぜ！",
-  "en": "",
+  "en": "Well, ain't you a charmer, blimey! Right, then, let's have another go at it!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0757-60",
   "jp": "（この日は、時間いっぱい{eg}と、\\n　古式泳法を練習した。）",
-  "en": "",
+  "en": "(That day, {eg} and I practiced classical Japanese swimming until our time was up.)",
   "box": "message"
  },
  {
   "id": "ev0757-61",
   "jp": "（ちなみに翌日、全身が筋肉痛になったことは、\\n　{eg}には秘密にしておいた‥‥。）",
-  "en": "",
+  "en": "(By the way, the next day my whole body was sore, but I kept that a secret from {eg}...)",
   "box": "message"
  }
 ]

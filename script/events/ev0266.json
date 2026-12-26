@@ -208,7 +208,7 @@
  {
   "id": "ev0266-70",
   "jp": "おお、知っておったか！\\nさすが、わたしの運命の人だ。耳聡いのう。",
-  "en": "Ohh, so you knew of it! That is my destined one for you. You have sharp ears.",
+  "en": "Ohh, so you knew of it! I expected no less of my destined one. You certainly keep your ear to the ground!",
   "box": "message",
   "speaker": "アリア"
  },
@@ -247,7 +247,7 @@
  {
   "id": "ev0266-79",
   "jp": "あそこは実に興味深い。古井戸の結界は強力だったし\\n立ち入り禁止の場所からは強い霊気も感じた。",
-  "en": "It is a most fascinating place. The barrier on the old well was powerful, and I sensed strong spirits in the off-limits area.",
+  "en": "It is a most fascinating place. The barrier on the old well was powerful, and I sensed strong spiritual energy in the restricted area.",
   "box": "message",
   "speaker": "アリア"
  },
@@ -299,7 +299,7 @@
  {
   "id": "ev0266-91",
   "jp": "‥‥さて、ここからが本題なのだが、この神社で\\n初詣と初日の出を見るツアーを計画したい。",
-  "en": "...Now, here is the main topic. I wish to plan a tour to this shrine, for our first visit and the first sunrise of the year.",
+  "en": "...Now, to the point. I propose we go there for our first shrine visit of the year and watch the first sunrise together.",
   "box": "message",
   "speaker": "アリア"
  },
@@ -352,13 +352,13 @@
  {
   "id": "ev0266-104",
   "jp": "初日の出って、寒いよ‥‥。\\n明日、陽が出てから初詣行くってことじゃダメ？",
-  "en": "It's freezing at the first sunrise... Can't we just make our shrine visit tomorrow, once the sun's up?",
+  "en": "It's freezing that early... Can't we go on our first shrine visit of the year tomorrow, once the sun's up?",
   "box": "message"
  },
  {
   "id": "ev0266-105",
   "jp": "やだ！　絶対に初詣に行きたいのだ！",
-  "en": "Don't wanna! I want to go on our first shrine visit, no matter what!",
+  "en": "Nooo! I want to go on my first shrine visit of the year, no matter what!",
   "box": "message",
   "speaker": "アリア"
  },
@@ -378,7 +378,7 @@
  {
   "id": "ev0266-113",
   "jp": "初日の出って、朝早いじゃん。眠いよ‥‥。\\n明日、陽が出てから初詣行くってことじゃダメ？",
-  "en": "The first sunrise means getting up early. I'm sleepy... Can't we just make our shrine visit tomorrow, once the sun's up?",
+  "en": "Sunrise is so early. I'm sleepy... Can't we go on our first shrine visit of the year tomorrow, once the sun's up?",
   "box": "message"
  },
  {

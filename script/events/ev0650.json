@@ -2,97 +2,97 @@
  {
   "id": "ev0650-19",
   "jp": "ねえ、アリア。\\n君はいつもひとりだけど、仲のいい友達はいるの？",
-  "en": "",
+  "en": "Hey, Aria. You're always by yourself, but do you have any close friends?",
   "box": "message"
  },
  {
   "id": "ev0650-23",
   "jp": "今さら、なにを言っておるのだ？\\nわたしの運命の人、{given}がおるではないか。",
-  "en": "",
+  "en": "What are you saying, at this point? Do I not have you, {given}, my destined one?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0650-25",
   "jp": "えーと‥‥僕以外では？",
-  "en": "",
+  "en": "Umm... Besides me?",
   "box": "message"
  },
  {
   "id": "ev0650-26",
   "jp": "ひとりだけおるぞ。",
-  "en": "",
+  "en": "I have just one.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0650-28",
   "jp": "へえー。‥‥で、それは誰？",
-  "en": "",
+  "en": "Oh, yeah? ...So, who is it?",
   "box": "message"
  },
  {
   "id": "ev0650-29",
   "jp": "それは、まだ秘密なのだ。\\nが、特別に３年の女子生徒とだけは教えるのだ。",
-  "en": "",
+  "en": "That is still a secret. But as a special favor, I will tell you this much: she is a third-year girl.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0650-30",
   "jp": "秘密かあ‥‥\\nでも、その人とは仲いいんだ？",
-  "en": "",
+  "en": "A secret, huh...? But you're close with her?",
   "box": "message"
  },
  {
   "id": "ev0650-31",
   "jp": "うむ。大抵の人間とは気が合わぬが、\\nその者と一緒におると、楽しい気分になるのだ。",
-  "en": "",
+  "en": "Mm. I do not get along with most humans, but when I am with her, it puts me in a cheerful mood.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0650-32",
   "jp": "そうなんだ‥‥。\\n（そんな相手がいると知れてホッとしたよ‥‥。）",
-  "en": "",
+  "en": "I see... (It's a relief to know she has someone like that...)",
   "box": "message"
  },
  {
   "id": "ev0650-33",
   "jp": "その者はわたしの掛け替えのない友だ。\\n彼女を泣かせたら、そなたでもタダでは済まさぬぞ？",
-  "en": "",
+  "en": "She is a friend whom no one could replace. If you make her cry, not even you will get off lightly.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0650-34",
   "jp": "う、うん‥‥肝に銘じておくよ。\\n（誰だかは分からないけどね。）",
-  "en": "",
+  "en": "O-Okay... I'll keep that in mind. (Not that I know who she is.)",
   "box": "message"
  },
  {
   "id": "ev0650-35",
   "jp": "（でもなんとなく‥‥アリアの方が\\n　迷惑掛けそうに思えるのは、気のせい？）",
-  "en": "",
+  "en": "(But somehow... I get the feeling Aria's the one more likely to cause trouble. Is it just me?)",
   "box": "message"
  },
  {
   "id": "ev0650-36",
   "jp": "（その女の人って、すごい大人物かも。\\n　アリアと友好な関係を保ち続けられるなんて。）",
-  "en": "",
+  "en": "(That girl might be one seriously great person, if she can stay on friendly terms with Aria.)",
   "box": "message"
  },
  {
   "id": "ev0650-37",
   "jp": "{given}、\\n今、なにか良からぬことを思考しなかったか？",
-  "en": "",
+  "en": "{given}, did you just think something improper?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0650-39",
   "jp": "い、いや、なにも‥‥！",
-  "en": "",
+  "en": "N-No, nothing at all...!",
   "box": "message"
  }
 ]

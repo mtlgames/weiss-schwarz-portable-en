@@ -2,216 +2,216 @@
  {
   "id": "ev0019-29",
   "jp": "食堂まで案内してやるから、ついてこいよ。",
-  "en": "",
+  "en": "I'll take you to the cafeteria. Follow me.",
   "box": "message",
   "speaker": "男子生徒"
  },
  {
   "id": "ev0019-31",
   "jp": "うん、助かるよ。",
-  "en": "",
+  "en": "Thanks, that's a big help.",
   "box": "message"
  },
  {
   "id": "ev0019-39",
   "jp": "俺は今日は焼きそばパンにするけど、\\n{family}はどうする？",
-  "en": "",
+  "en": "I'm having yakisoba bread today. How about you, {family}?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0019-41",
   "jp": "そうだなあ、僕はカツサンドにしようかな。",
-  "en": "",
+  "en": "Let me see, maybe I'll go for a cutlet sandwich.",
   "box": "message"
  },
  {
   "id": "ev0019-42",
   "jp": "なるほど、カツサンドは狙い目だな。",
-  "en": "",
+  "en": "I see. Good call, now's the time to go for a cutlet sandwich.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0019-44",
   "jp": "狙い目って？",
-  "en": "",
+  "en": "Now's the time?",
   "box": "message"
  },
  {
   "id": "ev0019-45",
   "jp": "ここでは定期的に学内練習試合、通称『学練』と\\n呼ばれるヴァイスシュヴァルツの大会が行われる。",
-  "en": "",
+  "en": "We have regular Weiss Schwarz tournaments here called the Academy Practice Meet, or 'Practice Meet' for short.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0019-47",
   "jp": "その直前になるとゲンを担いだ生徒によって\\nものすごい競争になるんだが‥‥。",
-  "en": "",
+  "en": "Right before one, the students all want a cutlet sandwich to bring them luck, and the competition gets insane...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0019-49",
   "jp": "学練にはまだあるし、今日ならそんな熾烈な争いは\\n起こらないだろう。",
-  "en": "",
+  "en": "But the Practice Meet's still a ways off, so there shouldn't be a fierce battle like that today.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0019-52",
   "jp": "あ、じゃあ、俺はこっちの列に並ぶから。",
-  "en": "",
+  "en": "Oh, I'm getting in this line over here, then.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0019-54",
   "jp": "うん。じゃあ、また教室でね。",
-  "en": "",
+  "en": "Okay. See you back in the classroom.",
   "box": "message"
  },
  {
   "id": "ev0019-55",
   "jp": "さて、カツサンドは、と‥‥。\\nああ、この列だな。",
-  "en": "",
+  "en": "Now then, cutlet sandwiches... Ah, it's this line.",
   "box": "message"
  },
  {
   "id": "ev0019-56",
   "jp": "カツサンド、２つください。",
-  "en": "",
+  "en": "Two cutlet sandwiches, please.",
   "box": "message"
  },
  {
   "id": "ev0019-58",
   "jp": "あいよ、２つね。\\n運がよかったねえ、これで完売だったよ。",
-  "en": "",
+  "en": "Two it is, dear. You're in luck, that's the last of them.",
   "box": "message",
   "speaker": "売店のおばさん"
  },
  {
   "id": "ev0019-60",
   "jp": "そんな～っ！",
-  "en": "",
+  "en": "Oh, nooo!",
   "box": "message",
   "speaker": "女子生徒の声"
  },
  {
   "id": "ev0019-62",
   "jp": "（なんだ？）",
-  "en": "",
+  "en": "(What was that?)",
   "box": "message"
  },
  {
   "id": "ev0019-64",
   "jp": "今ので、ほんとに売り切れちゃったの！？",
-  "en": "",
+  "en": "They're really all sold out now!?",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0019-66",
   "jp": "うん‥‥。ごめんね、史緒ちゃん。",
-  "en": "",
+  "en": "Yes... I'm sorry, Shio-chan.",
   "box": "message",
   "speaker": "売店のおばさん"
  },
  {
   "id": "ev0019-67",
   "jp": "はうう‥‥楽しみにしてたのになあ‥‥。",
-  "en": "",
+  "en": "Awww... And I was looking forward to it so much...",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0019-69",
   "jp": "あのさ、よかったら１つ分けてあげようか？",
-  "en": "",
+  "en": "Hey, would you like one of mine?",
   "box": "message"
  },
  {
   "id": "ev0019-71",
   "jp": "ほら、２つ買ったからさ‥‥。",
-  "en": "",
+  "en": "See? I bought two, so...",
   "box": "message"
  },
  {
   "id": "ev0019-72",
   "jp": "うわあ！　ありがとう！",
-  "en": "",
+  "en": "Wow! Thank you!",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0019-74",
   "jp": "どういたしまして。",
-  "en": "",
+  "en": "You're welcome.",
   "box": "message"
  },
  {
   "id": "ev0019-75",
   "jp": "（どうしようかな‥‥？\\n　ずいぶん落ち込んじゃってるみたいだし‥‥。）",
-  "en": "",
+  "en": "(What should I do...? She looks pretty crushed...)",
   "box": "message"
  },
  {
   "id": "ev0019-76",
   "jp": "はあー‥‥。\\nしょうがない、また明日トライしよっと‥‥。",
-  "en": "",
+  "en": "Haaah... Oh, well. I'll just try again tomorrow...",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0019-78",
   "jp": "（ああ、なんか良心が痛む‥‥。\\n　ええい、ちきしょう、僕も男だ‥‥！）",
-  "en": "",
+  "en": "(Ugh, my conscience is killing me... Oh, darn it all, be a man...!)",
   "box": "message"
  },
  {
   "id": "ev0019-79",
   "jp": "あ、あのさ‥‥よかったら１つ分けてあげようか？",
-  "en": "",
+  "en": "H-Hey... would you like one of mine?",
   "box": "message"
  },
  {
   "id": "ev0019-81",
   "jp": "ほんと！？　ほんとにいいの！？",
-  "en": "",
+  "en": "Really!? Can I really have it!?",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0019-85",
   "jp": "（絶対にあげないぞ！　せっかく確保した\\n　午後のためのエネルギー源、渡すもんか！）",
-  "en": "",
+  "en": "(No way am I giving her one! I worked hard to secure this energy for the afternoon, and I'm not handing it over!)",
   "box": "message"
  },
  {
   "id": "ev0019-86",
   "jp": "ぐすん‥‥。",
-  "en": "",
+  "en": "Sniffle...",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0019-88",
   "jp": "（ええっ、泣くー！？　カツサンドで泣くのかっ！？\\n　うう‥‥飛び道具とは卑怯な‥‥。）",
-  "en": "",
+  "en": "(Whaaat, she's crying!? She's crying over a cutlet sandwich!? Urgh... Using a secret weapon is playing dirty...)",
   "box": "message"
  },
  {
   "id": "ev0019-89",
   "jp": "じー‥‥。",
-  "en": "",
+  "en": "Staaare...",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0019-91",
   "jp": "（ああっ、こっちを見てるよ。\\n　売られてゆく仔牛のような目で見ているよ。）",
-  "en": "",
+  "en": "(Oh no, she's looking this way. She's looking at me with the eyes of a calf on its way to market.)",
   "box": "message"
  },
  {
@@ -224,599 +224,599 @@
  {
   "id": "ev0019-93",
   "jp": "（‥‥あーっ、もう、わかったよ！\\n　僕の負けだよ！！）",
-  "en": "",
+  "en": "(...Argh, okay, okay! You win!!)",
   "box": "message"
  },
  {
   "id": "ev0019-94",
   "jp": "ほら、１つ分けてあげるから‥‥。",
-  "en": "",
+  "en": "Here, you can have one of mine...",
   "box": "message"
  },
  {
   "id": "ev0019-96",
   "jp": "あ、うん。ほら、２つ買ったからね。",
-  "en": "",
+  "en": "Oh, yeah. See, I bought two.",
   "box": "message"
  },
  {
   "id": "ev0019-98",
   "jp": "ところで‥‥あなた誰？　見覚えがないんだけど、\\n１年生？　それとも３年生、ですか？",
-  "en": "",
+  "en": "By the way... who are you? I don't recognize you. Are you a first-year? Or, um, a third-year, sir?",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0019-100",
   "jp": "今日、高等部の２年２組に転校してきた、\\n{family}{given}。よろしくね。",
-  "en": "",
+  "en": "I'm {given} {family}. I transferred into Class 2-2 of the high school division today. Nice to meet you.",
   "box": "message"
  },
  {
   "id": "ev0019-101",
   "jp": "そうなんだ！　へえ、転校生かあ。\\nどうりで見覚えがないはずだよ。",
-  "en": "",
+  "en": "Oh, really!? Wow, a transfer student! No wonder I didn't recognize you!",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0019-104",
   "jp": "あっ、私は２年３組の河遠史緒。",
-  "en": "",
+  "en": "Oh, I'm Shio Kawato, from Class 2-3!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-106",
   "jp": "へえ、隣のクラスかあ。\\nじゃあ、雪乃さんと同じクラスなんだね。",
-  "en": "",
+  "en": "Oh, right next door. Then you're in the same class as Yukino-san.",
   "box": "message"
  },
  {
   "id": "ev0019-107",
   "jp": "あれっ、涼花ちゃんを知ってるの？",
-  "en": "",
+  "en": "Huh? You know Suzuka-chan?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-109",
   "jp": "うん。僕と彼女はちょっとした知り合いでね。\\nでもまさか、ここで会うとは思わなかったけど。",
-  "en": "",
+  "en": "Yeah. She and I sort of know each other. I never expected to run into her here, though.",
   "box": "message"
  },
  {
   "id": "ev0019-110",
   "jp": "へえー、世間ってのは狭いもんだねぇ。",
-  "en": "",
+  "en": "Wooow, it sure is a small world!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-112",
   "jp": "元々僕はこの町の生まれだからね、\\nなんとなく、どこかで会えそうな気はしてたけど。",
-  "en": "",
+  "en": "I was born in this town, you see. I did have a vague feeling I might run into her somewhere.",
   "box": "message"
  },
  {
   "id": "ev0019-113",
   "jp": "だけど１０年ぶりだったから、\\n最初は誰かわからなかったよ、ははは‥‥。",
-  "en": "",
+  "en": "But it had been 10 years, so at first I didn't know who she was. Hahaha...",
   "box": "message"
  },
  {
   "id": "ev0019-114",
   "jp": "おおっ、それってつまり、\\nいわゆるひとつの幼馴染みってヤツ？",
-  "en": "",
+  "en": "Ooh! So does that make you two what they call, as it were, childhood friends?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-116",
   "jp": "んー、まあ、そうなるのかな。",
-  "en": "",
+  "en": "Hmm, well, I guess it does.",
   "box": "message"
  },
  {
   "id": "ev0019-117",
   "jp": "‥‥あ、それはそうと、ヴァイスシュヴァルツの\\n実力がものをいう世界って聞いたけど、本当なの？",
-  "en": "",
+  "en": "...Oh, that reminds me. I heard that your skill at Weiss Schwarz is what counts here. Is that true?",
   "box": "message"
  },
  {
   "id": "ev0019-118",
   "jp": "うん、ほんとだよ。\\nあなたはヴァイスシュヴァルツ、どれくらい強いの？",
-  "en": "",
+  "en": "Yep, it's true! How good are you at Weiss Schwarz?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-120",
   "jp": "あ‥‥その、僕は初心者以前の存在で‥‥\\n実はまだやったことないんだ。",
-  "en": "",
+  "en": "Ah... well, I don't even qualify as a beginner... To be honest, I've never played it.",
   "box": "message"
  },
  {
   "id": "ev0019-121",
   "jp": "ええっ、そうなの！？\\nそっかあ‥‥転校初日だもの、そうだよね！！",
-  "en": "",
+  "en": "Whaaat, really!? I see... It's your first day here, so of course you haven't!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-123",
   "jp": "なんか、ムチャクチャ喜んでない？\\n‥‥はっ！　もしや、カモる気じゃ‥‥！？",
-  "en": "",
+  "en": "Aren't you a little too happy about that? ...Hey! You're not planning to fleece me, are you...!?",
   "box": "message"
  },
  {
   "id": "ev0019-124",
   "jp": "ちょっとー、失礼なこと言わないでよー！\\nそんなつもりは毛頭ないってば！",
-  "en": "",
+  "en": "Heeey, don't be rude! I'm not planning anything of the sort!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-126",
   "jp": "はは‥‥ごめんごめん。\\nあまりにも満面の笑みだったから、つい‥‥ね？",
-  "en": "",
+  "en": "Haha... sorry, sorry. It's just, with a grin that big, I couldn't help it... you know?",
   "box": "message"
  },
  {
   "id": "ev0019-127",
   "jp": "だって、同級生の初心者登場だよ？\\nこれほど教え甲斐があるシチュ、めったにないよ？",
-  "en": "",
+  "en": "But a beginner in my very own year just showed up! How often do I get a chance this exciting to teach someone!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-129",
   "jp": "そういうもん？",
-  "en": "",
+  "en": "Is that how it works?",
   "box": "message"
  },
  {
   "id": "ev0019-130",
   "jp": "当然でしょ！",
-  "en": "",
+  "en": "Of course it is!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-132",
   "jp": "それにカツサンドおごってくれたお礼もあるし、\\nあとで、たっぷりみっちり仕込んであげるね！",
-  "en": "",
+  "en": "Plus, I owe you for treating me to a cutlet sandwich, so I'm gonna teach you everything I know later!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-134",
   "jp": "そいつは助かるよ、河遠さん。\\n（おごったつもりは無かったんだけどな‥‥。）",
-  "en": "",
+  "en": "That'd be a big help, Kawato-san. (I don't remember saying it was a treat, though...)",
   "box": "message"
  },
  {
   "id": "ev0019-135",
   "jp": "ちっちっちっ、同学年だから『史緒』でいいよ。",
-  "en": "",
+  "en": "Tsk, tsk, tsk! We're in the same year, so just 'Shio' is fine!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-137",
   "jp": "えっ？　あー、いや、いくらタメだからって、\\nいきなり下の名前の呼び捨てはどうかと‥‥。",
-  "en": "",
+  "en": "Huh? Uh, no, same year or not, going straight to your first name with no honorific seems a bit...",
   "box": "message"
  },
  {
   "id": "ev0019-138",
   "jp": "じゃあ、『史緒ちゃん』では？",
-  "en": "",
+  "en": "Then how about 'Shio-chan'?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-140",
   "jp": "えーと‥‥。",
-  "en": "",
+  "en": "Um...",
   "box": "message"
  },
  {
   "id": "ev0019-141",
   "jp": "大丈夫だよ、涼花ちゃんもみんなもそう呼んでるし！\\nあだ名だと思って{given}君も‥‥ねっ？",
-  "en": "",
+  "en": "It's okay, Suzuka-chan and everybody else call me that! Just think of it as a nickname, {given}-kun... okay?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-143",
   "jp": "あ‥‥うん。\\n（『{given}君』って‥‥。）",
-  "en": "",
+  "en": "Oh... sure. ('{given}-kun', huh...?)",
   "box": "message"
  },
  {
   "id": "ev0019-144",
   "jp": "（まあ、親しみやすい子だから、いっか‥‥。）",
-  "en": "",
+  "en": "(Well, she's easy to get along with, so why not...?)",
   "box": "message"
  },
  {
   "id": "ev0019-145",
   "jp": "ちょっと、史緒ちゃん。\\n通行の邪魔になるから、そこちょっと開けてくれる？",
-  "en": "",
+  "en": "Excuse me, Shio-chan. You're blocking the way. Could you make some room there?",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0019-146",
   "jp": "ああ、ごめんね。\\n‥‥{given}君、天気もいいし中庭行こ。",
-  "en": "",
+  "en": "Oh, sorry! ...{given}-kun, it's nice out, so let's go to the courtyard!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-148",
   "jp": "そうだね。",
-  "en": "",
+  "en": "Good idea.",
   "box": "message"
  },
  {
   "id": "ev0019-149",
   "jp": "よーし、そうと決まれば、さくさくっとレッツゴー！",
-  "en": "",
+  "en": "Okay, then it's settled! Quick, quick, let's gooo!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-151",
   "jp": "はは‥‥。\\n（テンション高っ！）",
-  "en": "",
+  "en": "Haha... (Talk about high energy!)",
   "box": "message"
  },
  {
   "id": "ev0019-152",
   "jp": "この中庭はね、春はポカポカ、夏は木陰でひんやり、\\n私のお気に入りスポットのひとつなんだよ。",
-  "en": "",
+  "en": "This courtyard's nice and toasty in spring and cool in the shade in summer. It's one of my favorite spots!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-154",
   "jp": "そうなんだ。‥‥まだ知らないことばかりだからさ、\\nいろいろ教えてもらえるとありがたいんだけど。",
-  "en": "",
+  "en": "Oh, really? ...There's still so much I don't know, so I'd be grateful if you could fill me in.",
   "box": "message"
  },
  {
   "id": "ev0019-155",
   "jp": "じゃあ、カツサンド食べる前に、軽～く\\n質問タイムを設けちゃうよ。なにか質問とかある？",
-  "en": "",
+  "en": "Then before we eat our cutlet sandwiches, let's have a teeny little question time! Got any questions?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-157",
   "jp": "なんでもいいの？",
-  "en": "",
+  "en": "Can I ask anything?",
   "box": "message"
  },
  {
   "id": "ev0019-158",
   "jp": "うん、いいよ！\\n史緒おねーさんに、どーんと聞いちゃって！",
-  "en": "",
+  "en": "Yep, sure! Big sis Shio is here, so ask away!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-160",
   "jp": "（‥‥でも、いきなりの質問が\\n　制服の違いってのは、ちょっとアレだよな‥‥。）",
-  "en": "",
+  "en": "(...But opening with why her uniform is different would be a little, you know...)",
   "box": "message"
  },
  {
   "id": "ev0019-161",
   "jp": "‥‥ああ、それじゃあ、聞くけど‥‥\\n『クイーン』って、なんなんだい？",
-  "en": "",
+  "en": "...Okay, then let me ask you this... What exactly is a 'Queen'?",
   "box": "message"
  },
  {
   "id": "ev0019-162",
   "jp": "雪乃さんには、将来の指導者って教えてもらったけど\\nどうも今ひとつピンとこなくてさ‥‥。",
-  "en": "",
+  "en": "Yukino-san told me it's a future leader, but it still doesn't quite click for me...",
   "box": "message"
  },
  {
   "id": "ev0019-163",
   "jp": "うーん、説明するのは難しいんだけど、\\n私の理解している範囲で説明してあげるね。",
-  "en": "",
+  "en": "Hmm, it's hard to explain, but I'll tell you as much as I understand!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-166",
   "jp": "『クイーン』の説明の前に、ヴァイスシュヴァルツと\\nこの学園の関係を説明させてもらうけど‥‥",
-  "en": "",
+  "en": "Before I get to the 'Queen', let me explain how Weiss Schwarz and this academy are connected...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-168",
   "jp": "この学園ってね、実は国家機関に近い存在なんだよ。\\nチガイホウケンみたいなものもあるみたいだし。",
-  "en": "",
+  "en": "This academy's actually close to being a government institution! It's even got some kinda extra-terra-torial rights.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-170",
   "jp": "こ、国家機関に治外法権！？\\n‥‥って、声デカかったかな？",
-  "en": "",
+  "en": "A government institution with extraterritorial rights!? ...Oops, was that too loud?",
   "box": "message"
  },
  {
   "id": "ev0019-171",
   "jp": "大丈夫だよ、ここじゃ初等部の子だって知ってるし。\\nあ‥‥でも、外では内緒にね。",
-  "en": "",
+  "en": "It's okay, even the elementary school division kids know about it! Oh... but keep it a secret outside the academy, okay?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-173",
   "jp": "うん、わかった。\\n‥‥あっ、だからセキュリティが厳しいのかな？",
-  "en": "",
+  "en": "Okay, got it. ...Oh, is that why the security is so strict?",
   "box": "message"
  },
  {
   "id": "ev0019-174",
   "jp": "どうなんだろ？\\nその辺のことは、さすがにわからないや。",
-  "en": "",
+  "en": "I wonder? Even I don't know about that stuff!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-176",
   "jp": "それでね、この学園にいる子は多かれ少なかれ、\\nなにか特別な才能とかをもってるんだけど‥‥",
-  "en": "",
+  "en": "So anyway, all the kids at this academy have some kind of special talent, more or less...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-178",
   "jp": "それを鍛えるってのが、ここの教育方針で、\\nそのための教材がヴァイスシュヴァルツってわけ。",
-  "en": "",
+  "en": "And the idea here is to train those talents. The teaching material for that is Weiss Schwarz!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-180",
   "jp": "へえ、ヴァイスシュヴァルツに\\nそんな役割があったとは思いもしなかったよ。",
-  "en": "",
+  "en": "Huh. I never would've guessed that Weiss Schwarz had a role like that.",
   "box": "message"
  },
  {
   "id": "ev0019-181",
   "jp": "（にしても、特別な才能ねえ‥‥。\\n　そんなの僕にあるのかな？）",
-  "en": "",
+  "en": "(Still, a special talent, huh...? Do I even have one of those?)",
   "box": "message"
  },
  {
   "id": "ev0019-182",
   "jp": "で、卒業生はあらゆるジャンルのリーダーになって\\n世の中を良い方向に導くのが使命なんだって。",
-  "en": "",
+  "en": "And they say it's the graduates' mission to become leaders in every field and guide the world in a good direction!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-184",
   "jp": "学園では、そういう人のことを『ナイト』とか、\\n『ビショップ』って呼んでるんだけど‥‥",
-  "en": "",
+  "en": "Here at the academy, people like that are called 'Knights' or 'Bishops'...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-186",
   "jp": "さらに、その人たちの上に立って指示してるのが、\\n『クイーン』って呼ばれる女性らしいんだよね。",
-  "en": "",
+  "en": "And the one who stands above all of them and gives the orders is a woman called the 'Queen'. Or so I hear!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-188",
   "jp": "上に立ってねえ‥‥。\\nう～ん、やっぱり、ピンとこないや。",
-  "en": "",
+  "en": "Stands above them, huh...? Hmm, nope, it still doesn't click.",
   "box": "message"
  },
  {
   "id": "ev0019-189",
   "jp": "ははは‥‥私自身もピンときてなかったりして。",
-  "en": "",
+  "en": "Ahaha... To tell you the truth, it doesn't really click for me, either!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-191",
   "jp": "でも、史緒ちゃんはそれを目指してるんじゃないの？",
-  "en": "",
+  "en": "But isn't that what you're aiming for, Shio-chan?",
   "box": "message"
  },
  {
   "id": "ev0019-192",
   "jp": "ええっ、私！？",
-  "en": "",
+  "en": "Whaaat, me!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-194",
   "jp": "クイーンになれば、なんでも願いが叶うって話だし、\\nもちろん憧れはあるけどね‥‥。",
-  "en": "",
+  "en": "They say that if you become the Queen, any wish you have will come true. So sure, I kinda dream about it...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-196",
   "jp": "私にはちょーっとムリ、かな‥‥。\\n学園一の女の子には程遠い存在でして‥‥たはは。",
-  "en": "",
+  "en": "But it's juuust a bit out of reach for me, I guess... I'm miles away from being the academy's number one girl... Tahaha.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-198",
   "jp": "でもね、ヴァイスシュヴァルツは大好きだよ！\\nそれだけは負けないつもり！　ここの誰にも！",
-  "en": "",
+  "en": "But you know what? I love Weiss Schwarz! And when it comes to loving it, nobody here beats me! Nobody!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-200",
   "jp": "力説したらおなかが空いちゃった‥‥。\\n質問タイムは以上で終了、でいい？",
-  "en": "",
+  "en": "All that speechifying made me hungry... Can we call that the end of question time?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-203",
   "jp": "はあ～、食べた食べた。\\nごちそうさまでしたあ！",
-  "en": "",
+  "en": "Phewww, I'm stuffed! Thanks for the food!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-205",
   "jp": "ごちそうさま。\\n（僕はちょっと食べ足りないけど‥‥。）",
-  "en": "",
+  "en": "Thanks for the food. (Though I could've eaten a little more...)",
   "box": "message"
  },
  {
   "id": "ev0019-206",
   "jp": "さて、おなかも膨れたし‥‥\\nお日様ぽっかぽかだし‥‥！",
-  "en": "",
+  "en": "Okay! My tummy's full... and the sun's all nice and toasty...!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-208",
   "jp": "カードゲーム、しよ！",
-  "en": "",
+  "en": "Let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-210",
   "jp": "えっ‥‥いいけど、\\nまずは遊び方から教えてもらわないと‥‥。",
-  "en": "",
+  "en": "Huh...? Sure, but you'll have to start by teaching me how to play...",
   "box": "message"
  },
  {
   "id": "ev0019-211",
   "jp": "ふふっ、わかってるって！\\n初めてだから、やさしく教えてあげるね！",
-  "en": "",
+  "en": "Heehee, I know, I know! It's your first time, so I'll go easy on you!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-213",
   "jp": "あ、うん‥‥よろしくお願いします。",
-  "en": "",
+  "en": "Oh, okay... I'm in your hands, then.",
   "box": "message"
  },
  {
   "id": "ev0019-214",
   "jp": "えっ‥‥うん、いいけど。お手柔らかにね。",
-  "en": "",
+  "en": "Huh...? Yeah, sure. Take it easy on me, though.",
   "box": "message"
  },
  {
   "id": "ev0019-216",
   "jp": "‥‥って、予鈴！？",
-  "en": "",
+  "en": "...Wait, is that the warning bell!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-218",
   "jp": "せっかく対戦できるとこまで漕ぎつけたのに‥‥。",
-  "en": "",
+  "en": "And we'd finally made it to the point where we could play...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-220",
   "jp": "ほら、悲しんでないで、早く戻ろ？\\nカードゲームはまた今度ってことでさ。",
-  "en": "",
+  "en": "Come on, no moping, let's get back. We'll play the card game some other time.",
   "box": "message"
  },
  {
   "id": "ev0019-221",
   "jp": "そうだね。\\n次は必ずファイトしようね！　約束だよ！",
-  "en": "",
+  "en": "You're right! Next time we're having that fight, no matter what! It's a promise!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-223",
   "jp": "ああ、わかってるよ！",
-  "en": "",
+  "en": "Yeah, I know!",
   "box": "message"
  },
  {
   "id": "ev0019-224",
   "jp": "それから、とにかくわからないことがあったら、\\n私に聞くんだよ！",
-  "en": "",
+  "en": "And remember, if there's anything at all you don't understand, you ask me!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-226",
   "jp": "それもわかってるから、早く行けって！",
-  "en": "",
+  "en": "I know that, too, so hurry up and go!",
   "box": "message"
  },
  {
   "id": "ev0019-227",
   "jp": "うん！　じゃあね、{given}君！",
-  "en": "",
+  "en": "Okay! See ya, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0019-229",
   "jp": "（３組の河遠さんか‥‥。\\n　すごく世話焼きで楽しい子だったな‥‥。）",
-  "en": "",
+  "en": "(Kawato-san from Class 3, huh...? She sure likes looking after people, and she's a lot of fun...)",
   "box": "message"
  },
  {
   "id": "ev0019-230",
   "jp": "（‥‥って、ノンビリしてる場合じゃなかった！\\n　僕も教室に急がなくっちゃ！！）",
-  "en": "",
+  "en": "(...Wait, this is no time to be standing around! I have to hurry back to class, too!!)",
   "box": "message"
  },
  {
   "id": "ev0019-232",
   "jp": "河遠　史緒　をカードファイトの\\nパートナーに選択できるようになった。",
-  "en": "",
+  "en": "You can now choose Shio Kawato as your Card Fight partner.",
   "box": "message"
  },
  {
   "id": "ev0019-327",
   "jp": "１つ分けてあげよう",
-  "en": "",
+  "en": "Give her one",
   "box": "choice"
  },
  {
   "id": "ev0019-328",
   "jp": "どうしようかな‥‥",
-  "en": "",
+  "en": "What should I do...?",
   "box": "choice"
  },
  {
   "id": "ev0019-329",
   "jp": "絶対にあげないぞ！",
-  "en": "",
+  "en": "No way am I giving her one!",
   "box": "choice"
  },
  {
   "id": "ev0019-442",
   "jp": "チュートリアルを飛ばす",
-  "en": "",
+  "en": "Skip the tutorial",
   "box": "choice"
  }
 ]

@@ -2,130 +2,130 @@
  {
   "id": "ev0411-19",
   "jp": "（白黒学園の２時限目休みは２０分。これは、\\n　１、３、５時限目のそれに比べて１０分程長い。）",
-  "en": "",
+  "en": "(At Shirokuro Academy, the break after second period is 20 minutes. That's about 10 longer than after first, third or fifth.)",
   "box": "message"
  },
  {
   "id": "ev0411-22",
   "jp": "（ちょっとくつろぎたかったんだけど、\\n　やたら騒がしいなあ‥‥。）",
-  "en": "",
+  "en": "(I was hoping to relax a little, but it's awfully noisy...)",
   "box": "message"
  },
  {
   "id": "ev0411-24",
   "jp": "今日はまた、ずいぶん賑やかだねえ。",
-  "en": "",
+  "en": "It sure is lively in here today.",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0411-26",
   "jp": "ああ、涼花。一息いれたかったんだけど、これだよ。\\n休み時間、確実に静かなところってないのかな？",
-  "en": "",
+  "en": "Oh, Suzuka. I wanted to take a breather, and I get this. Isn't there any place that's always quiet during breaks?",
   "box": "message"
  },
  {
   "id": "ev0411-28",
   "jp": "じゃあさ、とっておきの穴場に行こっか。",
-  "en": "",
+  "en": "Then let's go to my special secret spot.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0411-30",
   "jp": "穴場？",
-  "en": "",
+  "en": "Secret spot?",
   "box": "message"
  },
  {
   "id": "ev0411-31",
   "jp": "ここって、食堂‥‥脇のベンチ、だよね？",
-  "en": "",
+  "en": "This is the cafeteria... I mean, the bench beside it, right?",
   "box": "message"
  },
  {
   "id": "ev0411-32",
   "jp": "そうだよ。元々食堂はみんなの利用する時間を\\n外せば、かなーりな高確率で空いてるんだけど‥‥。",
-  "en": "",
+  "en": "Yep. If you avoid the times when everybody uses it, there's a preeetty high chance the cafeteria's empty to begin with...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0411-34",
   "jp": "さらに、その脇のベンチとくれば\\nほぼ確実にゆったりできるってわけ♪",
-  "en": "",
+  "en": "And if it's the bench beside it, you're just about guaranteed to be able to relax♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0411-35",
   "jp": "へえ‥‥たしかに穴場だね。普通は中に\\n入っちゃうか、正面口のテラスに移動しちゃうし。",
-  "en": "",
+  "en": "Wow... It really is a secret spot. Normally, you'd go inside, or head for the terrace out front.",
   "box": "message"
  },
  {
   "id": "ev0411-36",
   "jp": "でしょ？",
-  "en": "",
+  "en": "Right?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0411-38",
   "jp": "まあ‥‥美味しい匂いの誘惑が難点だけど、\\n静かに過ごしたい時には利用するのもいいかもよ。",
-  "en": "",
+  "en": "Well... the temptation of all those yummy smells is a drawback, but it might be nice for when you want some quiet.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0411-39",
   "jp": "涼花もよく利用してるの？",
-  "en": "",
+  "en": "Do you come here a lot, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0411-40",
   "jp": "たまにね。\\nでも誘惑には、そう簡単に負けないよ？",
-  "en": "",
+  "en": "Now and then. But I don't give in to temptation that easily, okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0411-42",
   "jp": "（負けたことあるんだ‥‥。）",
-  "en": "",
+  "en": "(So she has given in before...)",
   "box": "message"
  },
  {
   "id": "ev0411-43",
   "jp": "ところで‥‥うちの学食、どう？\\n私的にはかなり美味しいと思うんだけど？",
-  "en": "",
+  "en": "By the way... what do you think of our cafeteria food? Personally, I think it's really yummy.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0411-45",
   "jp": "同感だよ。それにメニューも豊富だしね。",
-  "en": "",
+  "en": "Same here. And there's so much on the menu, too.",
   "box": "message"
  },
  {
   "id": "ev0411-46",
   "jp": "たま～にマニアックなのも出たりするしね♪",
-  "en": "",
+  "en": "And every once in a while, they serve something really out there, too♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0411-48",
   "jp": "（それにしても、いい穴場を教えてもらったなあ。\\n　話も盛り上がったし、有意義な休み時間だった。）",
-  "en": "",
+  "en": "(Still, that's a great spot she showed me. We had a fun talk, too, so it was a break well spent.)",
   "box": "message"
  },
  {
   "id": "ev0411-49",
   "jp": "（‥‥でもあの場所、\\n　食堂の中から丸見えな気が‥‥。）",
-  "en": "",
+  "en": "(...But I get the feeling you can see that spot perfectly from inside the cafeteria...)",
   "box": "message"
  }
 ]

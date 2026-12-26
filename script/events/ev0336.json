@@ -2,40 +2,40 @@
  {
   "id": "ev0336-27",
   "jp": "‥‥って、あれっ？\\n‥‥えーと‥‥お呼びでない？",
-  "en": "",
+  "en": "...Wait, huh? ...Ummm... Was I not invited?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0336-32",
   "jp": "‥‥お呼びでない？",
-  "en": "",
+  "en": "...Not invited?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0336-37",
   "jp": "これまった、失礼いたしましたっと！",
-  "en": "",
+  "en": "Whoopsie, do pardon the intruuusion!",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0336-40",
   "jp": "（その陰には夜月博士の尊い犠牲があったけど、\\n　アリアならきっと救い出せると信じている。）",
-  "en": "",
+  "en": "(Dr. Yozuki made a noble sacrifice to make this possible, but I believe that Aria is sure to rescue her.)",
   "box": "message"
  },
  {
   "id": "ev0336-43",
   "jp": "ん？　なんだい、アリア。",
-  "en": "",
+  "en": "Hm? What is it, Aria?",
   "box": "message"
  },
  {
   "id": "ev0336-44",
   "jp": "人間も、捨てたモノではないな‥‥。",
-  "en": "",
+  "en": "Humans are not such a lost cause after all...",
   "box": "message",
   "speaker": "アリア"
  }

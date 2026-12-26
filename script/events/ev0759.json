@@ -2,278 +2,278 @@
  {
   "id": "ev0759-19",
   "jp": "（さてと‥‥今日は早めに帰ろうかな。）",
-  "en": "",
+  "en": "(Now then... Maybe I'll head home early today.)",
   "box": "message"
  },
  {
   "id": "ev0759-23",
   "jp": "あのー‥‥、\\nあの、{family}先輩‥‥。",
-  "en": "",
+  "en": "Ummm... Um, {family}-senpai...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0759-24",
   "jp": "え？　は、はい。\\n（誰だろう？　後ろから声をかける女子は。）",
-  "en": "",
+  "en": "Huh? Y-Yes? (Who's this girl calling me from behind?)",
   "box": "message"
  },
  {
   "id": "ev0759-26",
   "jp": "ああ、やっぱりそうでしたか。\\nああ、よかったあ。",
-  "en": "",
+  "en": "Oh, so it is you. Oh, thank goodness.",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0759-27",
   "jp": "君は‥‥。",
-  "en": "",
+  "en": "And you are...?",
   "box": "message"
  },
  {
   "id": "ev0759-29",
   "jp": "あ、私は１年１組の宇治家佐都美です。\\nセリなん‥‥あ、江賀さんのクラスメートです。",
-  "en": "",
+  "en": "Oh, I'm Satomi Ujiie from Class 1-1. I'm a classmate of Serinan... Oh, I mean, Ega-san.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-30",
   "jp": "そっか、{eg}の同級生か。\\n（あと、アリアの同級生でもあるな。）",
-  "en": "",
+  "en": "I see, you're in {eg}'s class. (And that makes her Aria's classmate, too.)",
   "box": "message"
  },
  {
   "id": "ev0759-31",
   "jp": "江賀さんとは仲良しで‥‥って用事があるんでした。\\nいけない、いけない。",
-  "en": "",
+  "en": "Ega-san and I are good friends, and... Oh, I came here for a reason. Oh dear, oh dear.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-32",
   "jp": "用事ってなんだい？　僕に手伝えること？",
-  "en": "",
+  "en": "What is it? Is it something I can help you with?",
   "box": "message"
  },
  {
   "id": "ev0759-33",
   "jp": "あ、実はですね、江賀さんが今日期限の提出物を\\n出すの忘れてて、それで探してたんです。",
-  "en": "",
+  "en": "Oh, well, you see, Ega-san forgot to hand in an assignment that's due today, so I've been looking for her.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-34",
   "jp": "だから見かけたらそう伝えてほしいなあって‥‥\\n声をかけたんです、先輩に。",
-  "en": "",
+  "en": "So I was hoping you could tell her if you see her... That's why I called out to you, senpai.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-35",
   "jp": "なるほど。でもどうして僕に？",
-  "en": "",
+  "en": "I see. But why me?",
   "box": "message"
  },
  {
   "id": "ev0759-36",
   "jp": "それは、よく江賀さんが{family}先輩の名前を\\n出すんで、会う確率が高いんじゃないかと‥‥。",
-  "en": "",
+  "en": "Well, Ega-san brings up your name a lot, {family}-senpai, so I figured there was a good chance you'd run into her...",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-37",
   "jp": "そっか、そうなんだ。分かったよ。\\n（{eg}が僕の名前を‥‥少し嬉しいかも。）",
-  "en": "",
+  "en": "Oh, is that right? Got it. ({eg} talks about me...? That kind of makes me happy.)",
   "box": "message"
  },
  {
   "id": "ev0759-38",
   "jp": "助かります。やっぱりセリなんの言う通りの人で\\n安心できました！　って、あ、江賀さんの‥‥。",
-  "en": "",
+  "en": "That's a big help. You're just the person Serinan said you are. What a relief! Oh, wait, I mean Ega-san...",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-39",
   "jp": "ははは、いいって。\\n仲がいいなら愛称で呼ぶくらいするだろうし。",
-  "en": "",
+  "en": "Hahaha, it's fine. If you're good friends, of course you'd use her nickname.",
   "box": "message"
  },
  {
   "id": "ev0759-40",
   "jp": "ところで、{eg}ってクラスではどうなの？\\nもしかして浮いてたりしてない？",
-  "en": "",
+  "en": "By the way, what's {eg} like in class? She doesn't stick out like a sore thumb, does she?",
   "box": "message"
  },
  {
   "id": "ev0759-41",
   "jp": "そんなことはないですよ。明るくて元気で\\nみんなに人気がありますよ。",
-  "en": "",
+  "en": "Oh, not at all. She's cheerful and full of energy, and everybody likes her.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-42",
   "jp": "そっか、それを聞けて安心したよ。",
-  "en": "",
+  "en": "I see. That's a relief to hear.",
   "box": "message"
  },
  {
   "id": "ev0759-43",
   "jp": "あ、夜月さんとは‥‥\\nあ、えーと‥‥ちょっと仲悪いかもです。",
-  "en": "",
+  "en": "Oh, but with Yozuki-san... Oh, umm... They may not get along so well.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-44",
   "jp": "（アリアとの仲は‥‥まあ仕方ないか。）",
-  "en": "",
+  "en": "(With Aria... Well, I guess that can't be helped.)",
   "box": "message"
  },
  {
   "id": "ev0759-45",
   "jp": "まあ、おおむね大丈夫って感じか。趣味のことで\\n暴走でもしてないかと心配だったから、さ。",
-  "en": "",
+  "en": "Well, sounds like she's mostly doing okay. I was just worried she might be running wild with her hobbies.",
   "box": "message"
  },
  {
   "id": "ev0759-46",
   "jp": "趣味‥‥ですか？　ああ、なるほどなるほど。",
-  "en": "",
+  "en": "Her hobbies...? Oh, I see, I see.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-47",
   "jp": "先輩はセリなんが趣味全開していいって、\\n認めた相手なんですね。はいはい。",
-  "en": "",
+  "en": "So you're someone Serinan trusts enough to go all out with her hobbies around, senpai. Yes, yes.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-50",
   "jp": "あれー？　これはどういう組み合わせ？",
-  "en": "",
+  "en": "Huuuh? Now what kinda combo is this?",
   "box": "message",
   "speaker": "瀬利奈の声"
  },
  {
   "id": "ev0759-51",
   "jp": "あっ、セリなん！\\n探したんだよ、セリなん。",
-  "en": "",
+  "en": "Oh, Serinan! I was looking for you, Serinan.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-52",
   "jp": "{eg}、ちょうどいい所に。",
-  "en": "",
+  "en": "{eg}, perfect timing.",
   "box": "message"
  },
  {
   "id": "ev0759-54",
   "jp": "ほへ？　どういうこってすか？\\nさとっち、{given}さん。",
-  "en": "",
+  "en": "Hweh? What's all this about? Satocchi, {given}-san.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0759-56",
   "jp": "今日提出の課題、出すの忘れてるでしょ！\\n出さないと、あとで放課後残されちゃうよ？",
-  "en": "",
+  "en": "You forgot to hand in the assignment that's due today! If you don't, they'll keep you after school later, you know?",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-57",
   "jp": "のわっと！　それはイカンでござる。\\nもうやってあったのに、忘れてたでござるよ！",
-  "en": "",
+  "en": "Yikes! That will not do, good sir! I had it all done, and yet I forgot it!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0759-58",
   "jp": "なら安心安心だよ。じゃあ、取りにいって\\nすぐに出しちゃおうよ。",
-  "en": "",
+  "en": "Then that's a relief, a big relief. Come on, let's go get it and hand it in right away.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-59",
   "jp": "それは可及的速やかに！\\n‥‥で、何故{given}さんが一緒に？",
-  "en": "",
+  "en": "With all due haste! ...So, how come {given}-san's with ya?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0759-60",
   "jp": "宇治家さんに頼まれたんだ。{eg}見かけたら\\nこのことを伝えてほしい、ってね。",
-  "en": "",
+  "en": "Ujiie-san asked me for a favor. She wanted me to let you know about this if I saw you, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0759-61",
   "jp": "おお、さとっち！　アリガトでやんすよ！\\nこの友情にはいつか必ず報いるっすよ！",
-  "en": "",
+  "en": "Ooh, Satocchi! Much obliged to ya, pardner! I'll repay this friendship someday, ya can count on it!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0759-62",
   "jp": "それはいいから、早く提出しに行こうよ？\\nそれで、早く寮に帰ろ？　今日だよ、アレ。",
-  "en": "",
+  "en": "Never mind that, let's hurry up and hand it in, okay? And then let's get back to the dorm early. It's today, you know. That.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-63",
   "jp": "そ、そうであった！\\n今日は絶対に見逃せない日だったっす！",
-  "en": "",
+  "en": "Th-That it is! Today's the day we absolutely can't miss!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0759-64",
   "jp": "では、{given}さん。私たちは\\nこの辺で、ドロンさせてもらうっす！　では！",
-  "en": "",
+  "en": "Well then, {given}-san, we shall now vanish in a puff of smoke! Farewell!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0759-66",
   "jp": "あ、セリなん待ってー！　‥‥では先輩、\\n今日はありがとうございました、私も失礼します。",
-  "en": "",
+  "en": "Oh, Serinan, waaait! ...Well then, senpai, thank you for today. I'll be going too.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-67",
   "jp": "ああ、セリなん待ってー！　待ってってー！",
-  "en": "",
+  "en": "Oh, Serinan, waaait! I said waaait!",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0759-68",
   "jp": "（ふたりは風のように去って行った‥‥。）",
-  "en": "",
+  "en": "(The two of them left like the wind...)",
   "box": "message"
  },
  {
   "id": "ev0759-69",
   "jp": "（でも、見逃せない日ってなんなんだろう。\\n　うん‥‥多分、アニメか特撮だな、きっと。）",
-  "en": "",
+  "en": "(But what is it that they can't miss today? Yeah... Probably an anime or a superhero show, I bet.)",
   "box": "message"
  },
  {
   "id": "ev0759-70",
   "jp": "（宇治家さんも言ってたよな、その番組のこと。\\n　あ、なるほど‥‥だから仲良し、なのかな？）",
-  "en": "",
+  "en": "(Ujiie-san was talking about it too, wasn't she? Oh, I see... So maybe that's why they're good friends?)",
   "box": "message"
  }
 ]

@@ -10,221 +10,221 @@
  {
   "id": "ev0558-23",
   "jp": "（うわあ‥‥\\n　なんかムチャクチャ不機嫌そうなんだけど‥‥。）",
-  "en": "",
+  "en": "(Uwaah... She looks like she's in a really, really bad mood...)",
   "box": "message"
  },
  {
   "id": "ev0558-25",
   "jp": "（でも、挨拶だけはしなきゃな‥‥。）",
-  "en": "",
+  "en": "(But I should at least say hello...)",
   "box": "message"
  },
  {
   "id": "ev0558-26",
   "jp": "え、襟沢先輩、こんにちはっス‥‥。\\n（やべ、『っス』のとこが裏返っちまった‥‥。）",
-  "en": "",
+  "en": "H-Hello, Erizawa-senpai, ma'am... (Crap, my voice cracked on the 'ma'am'...)",
   "box": "message"
  },
  {
   "id": "ev0558-27",
   "jp": "あん？　なんだ、{p1}か。\\nあたしに、なんか用か？",
-  "en": "",
+  "en": "Hah? Oh, it's you, {p1}. Ya want somethin' from me?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0558-29",
   "jp": "いえ、べつに用って程のモノは‥‥。",
-  "en": "",
+  "en": "No, it's nothing important, really...",
   "box": "message"
  },
  {
   "id": "ev0558-30",
   "jp": "用がねーのに話し掛けたぁ？",
-  "en": "",
+  "en": "Ya came and talked to me for nothin'?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0558-31",
   "jp": "す、すいません‥‥！　失礼します！\\n（‥‥挨拶しても素敵な仲間は増えないもんだな。）",
-  "en": "",
+  "en": "S-Sorry...! Excuse me! (...So saying hello doesn't win you wonderful new friends after all.)",
   "box": "message"
  },
  {
   "id": "ev0558-32",
   "jp": "待ちな、{p1}。",
-  "en": "",
+  "en": "Hold it, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0558-34",
   "jp": "お前にはそうは見えねーだろうが、\\nあたしは今、めっさ苛立ってる。",
-  "en": "",
+  "en": "Prob'ly doesn't look like it to you, but I'm seriously irritated right now.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0558-35",
   "jp": "は、はあ‥‥。\\n（見たまんまなんですけど‥‥。）",
-  "en": "",
+  "en": "Uh-huh... (It looks exactly like it, though...)",
   "box": "message"
  },
  {
   "id": "ev0558-36",
   "jp": "でだ、それを鎮めるには笑いしかねー。\\n{p1}、なんか芸やんな。",
-  "en": "",
+  "en": "So, the only thing that'll calm me down is a good laugh. {p1}, do somethin' funny.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0558-37",
   "jp": "（む、無茶振りキターーーー！！）",
-  "en": "",
+  "en": "(Th-There it iiis! The impossible demand!!)",
   "box": "message"
  },
  {
   "id": "ev0558-38",
   "jp": "‥‥やれるよな？",
-  "en": "",
+  "en": "...Ya can do it, right?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0558-39",
   "jp": "は、はい‥‥頑張ります‥‥。\\n（どうしよ‥‥？　でも、とにかく、やらなきゃ。）",
-  "en": "",
+  "en": "Y-Yes... I'll do my best... (What do I do...? But whatever it is, I have to do something.)",
   "box": "message"
  },
  {
   "id": "ev0558-40",
   "jp": "背骨が飛び出した！　ボーン！！\\n（‥‥はあ‥‥やっちまった‥‥。）",
-  "en": "",
+  "en": "My spine popped out for a trip! BONE voyage!! (...Haah... Now I've done it...)",
   "box": "message"
  },
  {
   "id": "ev0558-42",
   "jp": "え、えーと‥‥これは骨とボーンをですね‥‥\\n（うわっ、なに解説してんだ、自分！？）",
-  "en": "",
+  "en": "U-Um... You see, that was a play on 'bone' and 'bon'... (Ugh, why am I explaining it!?)",
   "box": "message"
  },
  {
   "id": "ev0558-43",
   "jp": "ぷくく‥‥あはははははは！！\\nなんだよ、そのギャグ！！　あははははは！！",
-  "en": "",
+  "en": "Pfft... Ahahahahahaha!! What the heck was that joke!! Ahahahahaha!!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0558-45",
   "jp": "‥‥‥‥。\\n（ど、どこが面白かったんだ、今の！？）",
-  "en": "",
+  "en": ".... (Wh-What part of that was funny!?)",
   "box": "message"
  },
  {
   "id": "ev0558-46",
   "jp": "（無謀かもしれないけど、\\n　ここはなんとか笑わせてみよう‥‥。）",
-  "en": "",
+  "en": "(It might be reckless, but I'm going to try and make her laugh somehow...)",
   "box": "message"
  },
  {
   "id": "ev0558-47",
   "jp": "え、襟沢先輩‥‥。",
-  "en": "",
+  "en": "E-Erizawa-senpai...",
   "box": "message"
  },
  {
   "id": "ev0558-48",
   "jp": "ヴァイスが、やばいっス！",
-  "en": "",
+  "en": "Weiss, Weiss, baby!",
   "box": "message"
  },
  {
   "id": "ev0558-49",
   "jp": "え、えーと‥‥。\\n（やっぱり玉砕かあ‥‥。だよなあ‥‥。）",
-  "en": "",
+  "en": "U-Um... (Crashed and burned after all... Yeah, figures...)",
   "box": "message"
  },
  {
   "id": "ev0558-50",
   "jp": "‥‥‥‥。\\n（う、ウケた！？　‥‥マジっスか？）",
-  "en": "",
+  "en": ".... (Sh-She liked it!? ...Seriously?)",
   "box": "message"
  },
  {
   "id": "ev0558-51",
   "jp": "（‥‥ここは見なかったことにしよう。\\n　そうだよ、僕は先輩を見てないんだよ！）",
-  "en": "",
+  "en": "(...Let's pretend I didn't see anything. That's right, I never saw senpai at all!)",
   "box": "message"
  },
  {
   "id": "ev0558-52",
   "jp": "こそーり‥‥こそーり‥‥",
-  "en": "",
+  "en": "Sneak... sneak...",
   "box": "message"
  },
  {
   "id": "ev0558-53",
   "jp": "待ちな、{p1}。\\nこのあたしに挨拶なしたぁ、いい度胸だ。",
-  "en": "",
+  "en": "Hold it, {p1}. Not even a hello for me? You've got some nerve.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0558-54",
   "jp": "す、すいません‥‥！　こんにちは！\\nハロー！　グッドアフタヌーン！　ごきげんよう！",
-  "en": "",
+  "en": "S-Sorry...! Hi there! Hello! Good afternoon! How do you do!",
   "box": "message"
  },
  {
   "id": "ev0558-55",
   "jp": "ぷくく‥‥あはははははは！！\\nなんだよ、その挨拶！！　あははははは！！",
-  "en": "",
+  "en": "Pfft... Ahahahahahaha!! What the heck was that greeting!! Ahahahahaha!!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0558-56",
   "jp": "‥‥‥‥。\\n（な、なにが起こったんだ、今！？）",
-  "en": "",
+  "en": ".... (Wh-What just happened!?)",
   "box": "message"
  },
  {
   "id": "ev0558-57",
   "jp": "（今日の発見‥‥\\n　襟沢先輩の笑いの沸点はやたら低い。‥‥以上。）",
-  "en": "",
+  "en": "(Today's discovery... It takes ridiculously little to crack Erizawa-senpai up. ...That is all.)",
   "box": "message"
  },
  {
   "id": "ev0558-58",
   "jp": "あははは、ひいー‥‥ひいー‥‥。\\nお前、ギャグの天才かもな‥‥あはははは‥‥！！",
-  "en": "",
+  "en": "Ahahaha, heee... heee... You might be a comedy genius... Ahahahaha...!!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0558-59",
   "jp": "はあ‥‥。\\n（なんだろ、この温度差。）",
-  "en": "",
+  "en": "Uh-huh... (Why do I feel like we're on different planets?)",
   "box": "message"
  },
  {
   "id": "ev0558-146",
   "jp": "挨拶しなきゃ‥‥",
-  "en": "",
+  "en": "I have to say hello...",
   "box": "choice"
  },
  {
   "id": "ev0558-147",
   "jp": "笑わせなきゃ‥‥",
-  "en": "",
+  "en": "I have to make her laugh...",
   "box": "choice"
  },
  {
   "id": "ev0558-148",
   "jp": "見なかったことに",
-  "en": "",
+  "en": "Pretend I didn't see her",
   "box": "choice"
  }
 ]

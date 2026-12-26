@@ -2,105 +2,105 @@
  {
   "id": "ev0712-19",
   "jp": "探したのだ、{given}。",
-  "en": "",
+  "en": "I have been looking for you, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0712-23",
   "jp": "あれ？　アリア、僕になにか用？",
-  "en": "",
+  "en": "Huh? Aria, do you need me for something?",
   "box": "message"
  },
  {
   "id": "ev0712-25",
   "jp": "ありなのだ、大いにありなのだ！\\nとにかくこれを見るがよい。",
-  "en": "",
+  "en": "I do, I most certainly do! At any rate, take a look at this.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0712-27",
   "jp": "ん‥‥これって‥‥お札？",
-  "en": "",
+  "en": "Hm... Is this... a paper charm?",
   "box": "message"
  },
  {
   "id": "ev0712-28",
   "jp": "そう、これは霊験あらたかな\\n火の神のお札なのだ。",
-  "en": "",
+  "en": "Yes, this is a wondrously potent paper charm of the god of fire.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0712-29",
   "jp": "入手するのにとても苦労した\\n幻の逸品なのであるぞ。",
-  "en": "",
+  "en": "It is a legendary treasure that I went to great pains to obtain.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0712-30",
   "jp": "へえ、そうなんだ。\\n（よく分からないけど、凄いんだろうな。）",
-  "en": "",
+  "en": "Huh, is that right? (I don't really get it, but it must be something amazing.)",
   "box": "message"
  },
  {
   "id": "ev0712-31",
   "jp": "なんと！　このお札を囲炉裏のある部屋の\\n入口に貼ると、火の神の強力な加護が得られるのだ。",
-  "en": "",
+  "en": "Behold! Place this paper charm at the entrance to a room with a sunken hearth to gain the mighty protection of the god of fire.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0712-32",
   "jp": "{given}よ、さっそくふたりで\\nそのご利益にあやかろうではないか！",
-  "en": "",
+  "en": "{given}, let the two of us partake of its divine favor at once!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0712-33",
   "jp": "ははは、それはありがたいな。",
-  "en": "",
+  "en": "Hahaha, I'd appreciate that.",
   "box": "message"
  },
  {
   "id": "ev0712-34",
   "jp": "そうであろう、そうであろう。",
-  "en": "",
+  "en": "I thought you would, I thought you would.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0712-36",
   "jp": "‥‥‥‥ん？",
-  "en": "",
+  "en": "......Hm?",
   "box": "message"
  },
  {
   "id": "ev0712-37",
   "jp": "ところでアリア、素朴な疑問なんだけど。",
-  "en": "",
+  "en": "By the way, Aria, I've got a simple question.",
   "box": "message"
  },
  {
   "id": "ev0712-38",
   "jp": "なんだ、言うてみよ。",
-  "en": "",
+  "en": "What is it? Speak.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0712-39",
   "jp": "囲炉裏のある部屋って‥‥どこにあるの？",
-  "en": "",
+  "en": "This room with a sunken hearth... Where is there one?",
   "box": "message"
  },
  {
   "id": "ev0712-42",
   "jp": "（結局このお札は、効力を確かめることなく\\n　アリアのコレクションに収まったという。）",
-  "en": "",
+  "en": "(In the end, the paper charm wound up in Aria's collection without anyone ever testing its powers.)",
   "box": "message"
  }
 ]

@@ -2,527 +2,527 @@
  {
   "id": "ev0058-21",
   "jp": "よいっしょ‥‥よいっしょ‥‥。",
-  "en": "",
+  "en": "Heave-ho... Heave-ho...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-25",
   "jp": "呉尾先輩、跳び箱運ぶの手伝いましょうか？",
-  "en": "",
+  "en": "Kureo-senpai, want me to help you carry that vaulting box?",
   "box": "message"
  },
  {
   "id": "ev0058-27",
   "jp": "あ‥‥{family}君。\\nあなたの方の掃除はもう終わったのですか？",
-  "en": "",
+  "en": "Ah... {family}-kun. Have you already finished your own cleaning?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-29",
   "jp": "はい。ささっと終わらせました。\\n（天珀さんチェックの前に逃げてきたのは秘密だ。）",
-  "en": "",
+  "en": "Yeah, I got it done in a flash. (I'm keeping it a secret that I ran off before Ameku-san's inspection.)",
   "box": "message"
  },
  {
   "id": "ev0058-30",
   "jp": "じゃあ、お願いできるかしら。",
-  "en": "",
+  "en": "Then, might I ask you to help?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-32",
   "jp": "お安いご用っスよ。",
-  "en": "",
+  "en": "Sure, no problem at all.",
   "box": "message"
  },
  {
   "id": "ev0058-33",
   "jp": "ありがとうございます、{family}君。\\nやはり、ふたりの方が捗りますね。",
-  "en": "",
+  "en": "Thank you, {family}-kun. It really does go faster with two people.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-35",
   "jp": "でもまた、なんで、体育倉庫をひとりで？",
-  "en": "",
+  "en": "But why are you doing the gym storage room all by yourself?",
   "box": "message"
  },
  {
   "id": "ev0058-36",
   "jp": "実は‥‥不幸になるからという理由で、\\n班員にボイコットされてしまったんですよ。",
-  "en": "",
+  "en": "The truth is... the others in my group boycotted me. They said being near me would bring them misfortune.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-38",
   "jp": "先輩！　舐められたら負けですよ！\\nガツンと言ってやったらどうです！？",
-  "en": "",
+  "en": "Senpai! If you let them walk all over you, you lose! Why don't you really let them have it!?",
   "box": "message"
  },
  {
   "id": "ev0058-39",
   "jp": "えっ、ガツン‥‥ですか？\\nええっと‥‥どんな感じで言えばよろしいでしょう？",
-  "en": "",
+  "en": "Oh, let them... have it? Um... What exactly would I say to them?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-41",
   "jp": "う～ん、そうですね‥‥。",
-  "en": "",
+  "en": "Hmmm, let's see...",
   "box": "message"
  },
  {
   "id": "ev0058-42",
   "jp": "テメエら、いい気になってんじゃねーぞ、オラッ！\\n‥‥ってな具合にやれば効果があるかな、と。",
-  "en": "",
+  "en": "\"Quit gettin' full of yourselves, you punks! Ya hear me, HUH!?\" ...Something like that might do the trick.",
   "box": "message"
  },
  {
   "id": "ev0058-43",
   "jp": "わ、わかりました！　やってみますね‥‥。",
-  "en": "",
+  "en": "I-I understand! I shall give it a try...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-45",
   "jp": "テメエら、いい気になってんじゃねーぞ、こらっ！\\n‥‥ど、どうでしょう？",
-  "en": "",
+  "en": "\"Quit gettin' full of yourselves, you punks! Ya hear me, hmm!?\" ...H-How was that?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-47",
   "jp": "い、いいんじゃないっスか‥‥たぶん。\\n（こ、こういうのもアリかな‥‥。）",
-  "en": "",
+  "en": "N-Not bad... I think. (I-I guess that style has its appeal, too...)",
   "box": "message"
  },
  {
   "id": "ev0058-48",
   "jp": "なんか、頭に来ました！　これから先輩のクラスに\\n乗り込んで、ガツンと言ってやりますよ！",
-  "en": "",
+  "en": "Now I'm mad! I'm going to march right into your class and really let them have it!",
   "box": "message"
  },
  {
   "id": "ev0058-49",
   "jp": "あ、いいんですよ、{family}君！",
-  "en": "",
+  "en": "Oh, please, you don't have to do that, {family}-kun!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-51",
   "jp": "私の体質がいけないんです！\\nだから、みんなは悪くありません！",
-  "en": "",
+  "en": "It is my constitution that is to blame! So none of them have done anything wrong!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-53",
   "jp": "でもですね‥‥。",
-  "en": "",
+  "en": "Yeah, but still...",
   "box": "message"
  },
  {
   "id": "ev0058-54",
   "jp": "あなたのお気持ちで充分です。\\nありがとうございます。",
-  "en": "",
+  "en": "The thought alone is more than enough. Thank you very much.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-56",
   "jp": "はあ。\\n（どんだけ人が好いんだよ、呉尾先輩って。）",
-  "en": "",
+  "en": "Haah. (Just how nice can one person be, Kureo-senpai?)",
   "box": "message"
  },
  {
   "id": "ev0058-57",
   "jp": "う～～ん‥‥それは仕方ないですね‥‥。",
-  "en": "",
+  "en": "Hmmmm... I guess that can't be helped...",
   "box": "message"
  },
  {
   "id": "ev0058-58",
   "jp": "はい‥‥。",
-  "en": "",
+  "en": "No...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-60",
   "jp": "あっ、いけない！",
-  "en": "",
+  "en": "Oh, I almost forgot!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-62",
   "jp": "どうしたんですか？",
-  "en": "",
+  "en": "What's wrong?",
   "box": "message"
  },
  {
   "id": "ev0058-63",
   "jp": "壊れたホイッスルを外へ出すように\\n先生に頼まれてたんです。",
-  "en": "",
+  "en": "Our teacher asked me to put the broken whistles outside.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-65",
   "jp": "それって、どの辺にあるんです？",
-  "en": "",
+  "en": "Whereabouts are they?",
   "box": "message"
  },
  {
   "id": "ev0058-66",
   "jp": "既にまとめてあると伺ってはいるんですけど‥‥。",
-  "en": "",
+  "en": "I was told they had already been gathered in one place, but...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-68",
   "jp": "なら、一緒に探しましょう。\\nその方が倍のスピードで見つかりますよ。",
-  "en": "",
+  "en": "Then let's look for them together. We'll find them twice as fast that way.",
   "box": "message"
  },
  {
   "id": "ev0058-69",
   "jp": "うふふ、ありがとうございます。\\n‥‥では、中へ入りましょうか。",
-  "en": "",
+  "en": "Ufufu, thank you very much. ...Well then, shall we go inside?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-73",
   "jp": "んっ？\\n‥‥ったく、誰だ、開けっ放しにした奴は？",
-  "en": "",
+  "en": "Hm? ...Good grief, who went and left this wide open?",
   "box": "message",
   "speaker": "体育教師"
  },
  {
   "id": "ev0058-75",
   "jp": "閉じ込められてしまいましたわね、私たち‥‥。",
-  "en": "",
+  "en": "It seems we have been locked in, you and I...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-77",
   "jp": "‥‥ってことは、放課後の部活が始まるまで、\\nこのままってことですか！？",
-  "en": "",
+  "en": "...Wait, so we're stuck like this until clubs start after school!?",
   "box": "message"
  },
  {
   "id": "ev0058-78",
   "jp": "‥‥いえ、たぶん明日まで開かないかと。",
-  "en": "",
+  "en": "...No, I doubt it will be opened before tomorrow.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-81",
   "jp": "ほら、トーナメントが近いですからね、\\nどの部活も今日はお休みかと‥‥。",
-  "en": "",
+  "en": "You see, the tournament is coming up, so I believe all of the clubs have the day off today...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-83",
   "jp": "となると、明日、どこかのクラスが\\n体育の授業になるまで！？",
-  "en": "",
+  "en": "So that means we're here until some class has P.E. tomorrow!?",
   "box": "message"
  },
  {
   "id": "ev0058-84",
   "jp": "雨が降ってくれればいいんですが‥‥。",
-  "en": "",
+  "en": "If only it would rain, then they would use the gym...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-86",
   "jp": "つまり、最悪、明日の放課後の掃除の時間まで\\n開かないってことっスか！？",
-  "en": "",
+  "en": "So worst case, that door won't open until cleaning time after school tomorrow!?",
   "box": "message"
  },
  {
   "id": "ev0058-87",
   "jp": "‥‥ですね。",
-  "en": "",
+  "en": "...I am afraid so.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-89",
   "jp": "（冗談じゃない！\\n　さっきからずっとトイレに行きたいのに！！）",
-  "en": "",
+  "en": "(This is no joke! I've been dying to go to the bathroom this whole time!!)",
   "box": "message"
  },
  {
   "id": "ev0058-90",
   "jp": "誰かーーっ！！\\n誰かいませんかーーーっ！？",
-  "en": "",
+  "en": "Somebodyyy!! Is anybody out thereee!?",
   "box": "message"
  },
  {
   "id": "ev0058-91",
   "jp": "‥‥せめてスキマがあれば、アレクサンドロスか\\nプトレマイオスが助けを呼びに行けるのに‥‥。",
-  "en": "",
+  "en": "...If there were at least a gap, Alexandros or Ptolemaios could go and call for help...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-93",
   "jp": "（アレクサンドロスはともかく、\\n　プトレマイオスには荷が重いかと‥‥。）",
-  "en": "",
+  "en": "(Alexandros, maybe, but I think that's a bit much to ask of Ptolemaios...)",
   "box": "message"
  },
  {
   "id": "ev0058-94",
   "jp": "（ぐお～～っ‥‥。\\n　もうダメ、もう限界‥‥漏れちゃう‥‥。）",
-  "en": "",
+  "en": "(Nggghhh... I can't take it, I'm at my limit... It's gonna come out...)",
   "box": "message"
  },
  {
   "id": "ev0058-95",
   "jp": "ああ、私、ちょうどお茶を持ってたんです。\\n一緒に飲みませんか？",
-  "en": "",
+  "en": "Oh, I just happen to have some tea with me. Won't you have some, too?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-97",
   "jp": "あ‥‥せっかくのご厚意なんですけど‥‥。",
-  "en": "",
+  "en": "Ah... It's really kind of you to offer, but...",
   "box": "message"
  },
  {
   "id": "ev0058-98",
   "jp": "このメーカーのお茶、私、好きなんですよ。",
-  "en": "",
+  "en": "I am very fond of this brand of tea, you know.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-100",
   "jp": "いただきます。\\n（もう、いいや。どうにでもなれっての。）",
-  "en": "",
+  "en": "I'd love some. (Oh, who cares anymore. Whatever happens, happens.)",
   "box": "message"
  },
  {
   "id": "ev0058-101",
   "jp": "い、いただきます‥‥。\\n（もう、どうにでもなれ！！）",
-  "en": "",
+  "en": "I-I'd love some... (Whatever happens, happens!!)",
   "box": "message"
  },
  {
   "id": "ev0058-102",
   "jp": "はい、どうぞ。暗いから気をつけてくださいね。",
-  "en": "",
+  "en": "Here you are. It is dark, so please be careful.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-104",
   "jp": "ういっス‥‥。\\n（マジでヤバイんだけど‥‥。）",
-  "en": "",
+  "en": "Aye-aye... (I'm in serious trouble here...)",
   "box": "message"
  },
  {
   "id": "ev0058-105",
   "jp": "（あれ‥‥？　この音‥‥。）",
-  "en": "",
+  "en": "(Huh...? That sound...)",
   "box": "message"
  },
  {
   "id": "ev0058-106",
   "jp": "おおーい！！　早く開けてくれ～～っ！！",
-  "en": "",
+  "en": "Heeey!! Hurry up and open the doooor!!",
   "box": "message"
  },
  {
   "id": "ev0058-108",
   "jp": "覚悟しろ、曲者め！！",
-  "en": "",
+  "en": "Prepare yourself, villain!!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0058-110",
   "jp": "‥‥って、{family}君ではないか！？\\nそれに、呉尾先輩‥‥！？",
-  "en": "",
+  "en": "...Wait, is that not {family}-kun!? And Kureo-senpai, as well...!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0058-112",
   "jp": "危ないところを助けて頂き、ありがとうございます。",
-  "en": "",
+  "en": "Thank you so much for saving us from danger.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-114",
   "jp": "危ないところ？",
-  "en": "",
+  "en": "Danger?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0058-116",
   "jp": "はっ！　まさか、{family}君、\\n呉尾先輩に如何わしい真似を！？",
-  "en": "",
+  "en": "Hah! {family}-kun, do not tell me you tried something improper with Kureo-senpai!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0058-118",
   "jp": "だあーっ、勝手に誤解しないでよ、柴さん！！\\n僕らはただ、倉庫に閉じ込められてただけだよ！！",
-  "en": "",
+  "en": "Gaaah, don't go jumping to conclusions, Shiba-san!! We just got locked in the storage room, that's all!!",
   "box": "message"
  },
  {
   "id": "ev0058-119",
   "jp": "そ、そうなのか‥‥。",
-  "en": "",
+  "en": "I-Is that so...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0058-121",
   "jp": "とにかく、ありがとう、柴さん。\\n一時はどーなることかと思ったよぉ‥‥。",
-  "en": "",
+  "en": "Anyway, thank you, Shiba-san. For a while there, I didn't know what was going to become of us...",
   "box": "message"
  },
  {
   "id": "ev0058-122",
   "jp": "いや、だからって、そんなに涙目にならんでも‥‥。",
-  "en": "",
+  "en": "Well, even so, there is no need to get so teary-eyed over it...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0058-124",
   "jp": "それにしても、どうして体育館へ？",
-  "en": "",
+  "en": "But tell me, what brings you to the gym?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-126",
   "jp": "誰も使用していない体育館を存分に使おうと\\n思ったのです。そうしたら怪しい物音が聞こえて。",
-  "en": "",
+  "en": "Nobody was using it, so I thought I would make full use of the gym myself. Then I heard a suspicious noise.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0058-128",
   "jp": "まあ、無事でなによりです。\\n妙な行為もされなかったようですし‥‥。",
-  "en": "",
+  "en": "Well, I am glad you are safe, above all else. It seems nothing untoward was done to you, either...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0058-130",
   "jp": "妙な行為って‥‥。",
-  "en": "",
+  "en": "Nothing untoward...?",
   "box": "message"
  },
  {
   "id": "ev0058-131",
   "jp": "ああ、そうだ。天珀さんが怒っていたぞ。\\n詳しいことは知らないが、あとで謝っておけよ？",
-  "en": "",
+  "en": "Ah, that reminds me. Ameku-san was angry with you. I do not know the details, but apologize to her later, all right?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0058-133",
   "jp": "（やっぱり引っ掛かったか‥‥。）",
-  "en": "",
+  "en": "(So she did catch me after all...)",
   "box": "message"
  },
  {
   "id": "ev0058-134",
   "jp": "それはそうと‥‥\\nそろそろ失礼させてもらっていいですか、先輩？",
-  "en": "",
+  "en": "Anyway... would it be all right if I got going now, senpai?",
   "box": "message"
  },
  {
   "id": "ev0058-135",
   "jp": "はい。\\nホイッスルはひとりで探しますので‥‥。",
-  "en": "",
+  "en": "Yes. I can look for the whistles by myself...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-137",
   "jp": "す、すみませーん！！",
-  "en": "",
+  "en": "I-I'm sorryyy!!",
   "box": "message"
  },
  {
   "id": "ev0058-138",
   "jp": "もしかして、お手洗いでしょうか？",
-  "en": "",
+  "en": "Could it be that he needs the restroom?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0058-140",
   "jp": "でも、体育館脇のは確か‥‥。",
-  "en": "",
+  "en": "But if I recall, the one beside the gym is...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0058-142",
   "jp": "し、修理工事中～～っ！？",
-  "en": "",
+  "en": "C-Closed for repaaairs!?",
   "box": "message"
  },
  {
   "id": "ev0058-143",
   "jp": "（この時、人生で初めて心の壁が崩れる音を聞いた。\\n　‥‥秋風が身にしみる、そんな夕暮れ。）",
-  "en": "",
+  "en": "(That was when, for the first time in my life, I heard the walls of my heart crumble. ...An evening of bitter autumn wind.)",
   "box": "message"
  },
  {
   "id": "ev0058-230",
   "jp": "ガツンと言ったらどうです",
-  "en": "",
+  "en": "Let them have it, senpai",
   "box": "choice"
  },
  {
   "id": "ev0058-231",
   "jp": "ガツンと言ってやりますよ",
-  "en": "",
+  "en": "I'll let them have it for you",
   "box": "choice"
  },
  {
   "id": "ev0058-232",
   "jp": "それは仕方ないですね‥‥",
-  "en": "",
+  "en": "I guess that can't be helped...",
   "box": "choice"
  },
  {
   "id": "ev0058-272",
   "jp": "ごめんなさい‥‥",
-  "en": "",
+  "en": "I'm sorry, but...",
   "box": "choice"
  },
  {
   "id": "ev0058-273",
   "jp": "いただきます‥‥",
-  "en": "",
+  "en": "I'd love some...",
   "box": "choice"
  }
 ]

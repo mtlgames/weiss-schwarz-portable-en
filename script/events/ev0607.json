@@ -2,19 +2,19 @@
  {
   "id": "ev0607-20",
   "jp": "はあ、はあ、はあ、はあ。",
-  "en": "",
+  "en": "Haah, haah, haah, haah.",
   "box": "message"
  },
  {
   "id": "ev0607-23",
   "jp": "（その時の僕は追い詰められていた。　それはまるで\\n　狡猾なハンターに狙われた一匹の小鹿のように）",
-  "en": "",
+  "en": "(By then, I was cornered. Like a lone fawn in the sights of a cunning hunter.)",
   "box": "message"
  },
  {
   "id": "ev0607-24",
   "jp": "（話は朝にさかのぼる‥‥。）",
-  "en": "",
+  "en": "(The story goes back to this morning...)",
   "box": "message"
  },
  {
@@ -27,7 +27,7 @@
  {
   "id": "ev0607-27",
   "jp": "うーん、今日もいい天気だなぁ。\\nなんだかいいことありそ♪",
-  "en": "",
+  "en": "Mmm, nice weather again today. I feel like something good's going to happen♪",
   "box": "message"
  },
  {
@@ -40,27 +40,27 @@
  {
   "id": "ev0607-30",
   "jp": "あ、{given}くん！　おはよ～。",
-  "en": "",
+  "en": "Ah, {given}-kun! Good morniiing.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0607-33",
   "jp": "早起きは３コストの得！\\nカードゲーム、しよ？",
-  "en": "",
+  "en": "The early bird gets 3 cost! Wanna play a card game?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0607-35",
   "jp": "あはは、さすがに遅刻はできないよ。\\nまた後でね。",
-  "en": "",
+  "en": "Ahaha, even I can't be late for class. Some other time, okay?",
   "box": "message"
  },
  {
   "id": "ev0607-36",
   "jp": "え～。",
-  "en": "",
+  "en": "Awwww.",
   "box": "message",
   "speaker": "史緒"
  },
@@ -74,26 +74,26 @@
  {
   "id": "ev0607-38",
   "jp": "一時間目終了っと。",
-  "en": "",
+  "en": "And that's first period done.",
   "box": "message"
  },
  {
   "id": "ev0607-39",
   "jp": "待ってました～！\\nカードゲーム、しよ？",
-  "en": "",
+  "en": "I've been waaaiting! Wanna play a card game?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0607-40",
   "jp": "次の時間体育だから、移動して着替えなきゃ\\nいけないんだ。　また今度ね。",
-  "en": "",
+  "en": "I've got PE next, so I have to go and get changed. Maybe next time.",
   "box": "message"
  },
  {
   "id": "ev0607-41",
   "jp": "え～！",
-  "en": "",
+  "en": "Awwww!",
   "box": "message",
   "speaker": "史緒"
  },
@@ -107,19 +107,19 @@
  {
   "id": "ev0607-43",
   "jp": "バスケの試合は疲れるなー。",
-  "en": "",
+  "en": "Basketball games sure wear you out.",
   "box": "message"
  },
  {
   "id": "ev0607-44",
   "jp": "ごめん次美術。　着替えて教室移動しなきゃ！\\nまた今度。",
-  "en": "",
+  "en": "Sorry, I've got art next. I have to get changed and switch classrooms! Next time.",
   "box": "message"
  },
  {
   "id": "ev0607-45",
   "jp": "また～！？",
-  "en": "",
+  "en": "Agaaain!?",
   "box": "message",
   "speaker": "史緒"
  },
@@ -133,13 +133,13 @@
  {
   "id": "ev0607-48",
   "jp": "ごめん。　課題が終わんなくて。",
-  "en": "",
+  "en": "Sorry. I can't get this assignment finished.",
   "box": "message"
  },
  {
   "id": "ev0607-49",
   "jp": "ぶーぶー。",
-  "en": "",
+  "en": "Boo, booo.",
   "box": "message",
   "speaker": "史緒"
  },
@@ -153,7 +153,7 @@
  {
   "id": "ev0607-51",
   "jp": "史緒ちゃんもお昼食べなきゃ！",
-  "en": "",
+  "en": "You need to eat lunch, too, Shio-chan!",
   "box": "message"
  },
  {
@@ -166,13 +166,13 @@
  {
   "id": "ev0607-54",
   "jp": "さすがにプールには‥‥。",
-  "en": "",
+  "en": "Surely not at the pool...",
   "box": "message"
  },
  {
   "id": "ev0607-55",
   "jp": "うわ！",
-  "en": "",
+  "en": "Whoa!",
   "box": "message"
  },
  {
@@ -185,14 +185,14 @@
  {
   "id": "ev0607-57",
   "jp": "カードゲーム、‥‥。",
-  "en": "",
+  "en": "Card game...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0607-58",
   "jp": "ひっ！",
-  "en": "",
+  "en": "Eek!",
   "box": "message"
  },
  {
@@ -205,20 +205,20 @@
  {
   "id": "ev0607-60",
   "jp": "どこまで‥‥。",
-  "en": "",
+  "en": "How far...",
   "box": "message"
  },
  {
   "id": "ev0607-61",
   "jp": "カードゲーム！",
-  "en": "",
+  "en": "Card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0607-62",
   "jp": "くっ！",
-  "en": "",
+  "en": "Ngh!",
   "box": "message"
  },
  {
@@ -231,7 +231,7 @@
  {
   "id": "ev0607-64",
   "jp": "どこまで追って来るんだ？",
-  "en": "",
+  "en": "How far is she going to chase me?",
   "box": "message"
  },
  {
@@ -244,7 +244,7 @@
  {
   "id": "ev0607-66",
   "jp": "（ビクッ）！",
-  "en": "",
+  "en": "(Flinch)!",
   "box": "message"
  },
  {
@@ -257,7 +257,7 @@
  {
   "id": "ev0607-68",
   "jp": "はあ、はあ、はあ。",
-  "en": "",
+  "en": "Haah, haah, haah.",
   "box": "message"
  },
  {
@@ -277,26 +277,26 @@
  {
   "id": "ev0607-71",
   "jp": "分かった、分ーかーりーまーしーた！\\nカードゲーム、しよう！",
-  "en": "",
+  "en": "Okay, okaaay, you wiiin! Let's play a card game!",
   "box": "message"
  },
  {
   "id": "ev0607-72",
   "jp": "やった～♪\\nカードゲームカードゲーム～♪",
-  "en": "",
+  "en": "Yaaay♪ Card game, card gaaame♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0607-73",
   "jp": "って、暗くてカード見えないよぉ！",
-  "en": "",
+  "en": "Wait, it's so dark, I can't see the caaards!",
   "box": "message"
  },
  {
   "id": "ev0607-74",
   "jp": "がびーん！",
-  "en": "",
+  "en": "Gaaah!",
   "box": "message",
   "speaker": "史緒"
  }

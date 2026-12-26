@@ -2,104 +2,104 @@
  {
   "id": "ev0680-20",
   "jp": "（文化祭も終わって、２学期もひと段落だよな。）",
-  "en": "",
+  "en": "(Now that the Culture Festival's over, things have finally settled down this term.)",
   "box": "message"
  },
  {
   "id": "ev0680-23",
   "jp": "（しかし、\\n　クラス展示の詩は恥ずかしかったなあ‥‥。）",
-  "en": "",
+  "en": "(Man, though, that poem for the class exhibit was so embarrassing...)",
   "box": "message"
  },
  {
   "id": "ev0680-25",
   "jp": "あ、天才少女ちゃんだ。\\n幼いけど通い妻系なの？　かわいーなー。",
-  "en": "",
+  "en": "Oh, it's the little girl genius. Is she playing house already, coming by to look after him? Sooo cute!",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0680-27",
   "jp": "{family}を使い魔にしたっていう噂、\\nあれは本当だったのか！？",
-  "en": "",
+  "en": "So that rumor about her turning {family} into her familiar was true!?",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0680-28",
   "jp": "（うう‥‥みんな好き勝手言ってるよ‥‥。）",
-  "en": "",
+  "en": "(Ugh... They're all saying whatever they please...)",
   "box": "message"
  },
  {
   "id": "ev0680-29",
   "jp": "や、やあ、アリア。\\nいったいどうした‥‥‥‥",
-  "en": "",
+  "en": "H-Hey, Aria. What brings you......",
   "box": "message"
  },
  {
   "id": "ev0680-30",
   "jp": "え‥‥ええっと‥‥。\\n（占い‥‥？）",
-  "en": "",
+  "en": "Huh...? Ummm... (Fortune-telling...?)",
   "box": "message"
  },
  {
   "id": "ev0680-32",
   "jp": "うむ、やはり精度に問題はないようだ。",
-  "en": "",
+  "en": "Mm, as I thought, there seems to be no problem with the accuracy.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0680-34",
   "jp": "まったく‥‥\\n何が問題だというのだ‥‥。",
-  "en": "",
+  "en": "Honestly... What could the problem be, then...?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0680-35",
   "jp": "え～と‥‥アリア？",
-  "en": "",
+  "en": "Um... Aria?",
   "box": "message"
  },
  {
   "id": "ev0680-36",
   "jp": "ああ、邪魔をしたな。\\nでは、また会おうぞ。",
-  "en": "",
+  "en": "Ah, pardon the intrusion. Until we meet again.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0680-37",
   "jp": "（結局、なんだったんだ‥‥アリア？）",
-  "en": "",
+  "en": "(So what was that all about... Aria?)",
   "box": "message"
  },
  {
   "id": "ev0680-38",
   "jp": "（なに占われたのか、\\n　気になって仕方ないぞ‥‥。）",
-  "en": "",
+  "en": "(I can't stop wondering what she was divining about me...)",
   "box": "message"
  },
  {
   "id": "ev0680-39",
   "jp": "ああやって、定期的に愛を確認し合ってるのね！\\n素敵だわ～、ロマンスだわ～。",
-  "en": "",
+  "en": "So that's their little ritual for declaring their love! How sweeet! How romaaantic!",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0680-40",
   "jp": "{family}の定期メンテに来たんだな。\\nそうに違いない！",
-  "en": "",
+  "en": "She came to do {family}'s regular maintenance. That's gotta be it!",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0680-41",
   "jp": "（う‥‥みんなの中で、\\n　僕は一体どういう設定になってんの！？）",
-  "en": "",
+  "en": "(Ugh... Just what kind of character am I in everybody's heads!?)",
   "box": "message"
  }
 ]

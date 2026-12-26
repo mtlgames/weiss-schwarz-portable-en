@@ -2,161 +2,161 @@
  {
   "id": "ev0422-18",
   "jp": "はあ‥‥。\\nなんだって、僕ばっかり‥‥ブツブツ。",
-  "en": "",
+  "en": "Haah... Why is it always me...? Grumble, grumble...",
   "box": "message"
  },
  {
   "id": "ev0422-21",
   "jp": "まったく、ヤんなっちゃうよなあ。\\n他の男子だって同罪なハズなのにさ‥‥ブツブツ。",
-  "en": "",
+  "en": "Man, I'm so sick of this. The other guys were just as guilty as I was... Grumble, grumble...",
   "box": "message"
  },
  {
   "id": "ev0422-23",
   "jp": "なに独り言言ってるの？",
-  "en": "",
+  "en": "What are you muttering to yourself about?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0422-26",
   "jp": "ああ、涼花か。‥‥べつになんでもないよ。",
-  "en": "",
+  "en": "Oh, it's you, Suzuka. ...It's nothing, really.",
   "box": "message"
  },
  {
   "id": "ev0422-28",
   "jp": "なーんだ、委員長の翠子ちゃんに\\nまた怒られたのか。",
-  "en": "",
+  "en": "Oh, I get it. Your class rep, Suiko-chan, got mad at you again.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0422-30",
   "jp": "なんでわかったんだ！？",
-  "en": "",
+  "en": "How did you know!?",
   "box": "message"
  },
  {
   "id": "ev0422-31",
   "jp": "えへへ、当てずっぽだったり。",
-  "en": "",
+  "en": "Ehehe, it might've been just a guess.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0422-33",
   "jp": "ちぇっ、自爆かよ。\\nてゆーか、『また』ってゆーなよ！",
-  "en": "",
+  "en": "Tch, I gave myself away. And hey, don't say 'again'!",
   "box": "message"
  },
  {
   "id": "ev0422-34",
   "jp": "で、原因はなに？",
-  "en": "",
+  "en": "So, what was it about?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0422-36",
   "jp": "いやさ、３時限目が自習だったんだよ。\\nで、{kishi}たちとくっちゃべってたら僕にだけ雷。",
-  "en": "",
+  "en": "Well, third period was a study hall, see. I was chatting away with {kishi} and the guys, and I'm the only one who got yelled at.",
   "box": "message"
  },
  {
   "id": "ev0422-37",
   "jp": "なるほどねえ。\\nつまり、{given}くんが話の中心にいたわけか。",
-  "en": "",
+  "en": "I see, I see. In other words, you were at the center of the conversation, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0422-38",
   "jp": "えっ？　あ、そういえば‥‥。",
-  "en": "",
+  "en": "Huh? Oh, now that you mention it...",
   "box": "message"
  },
  {
   "id": "ev0422-39",
   "jp": "話の中心にいた君を意気消沈させることで、\\n他の子全員の戦意を挫いた‥‥ってとこかな。",
-  "en": "",
+  "en": "By taking the wind out of your sails, since you were at the center, she broke everybody else's will to fight... I'd say.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0422-41",
   "jp": "まさにそれ！\\n僕が攻撃されてる間にみんな席に戻ってったし！！",
-  "en": "",
+  "en": "That's it exactly! While I was under attack, everybody else went back to their seats!!",
   "box": "message"
  },
  {
   "id": "ev0422-42",
   "jp": "‥‥でも、よくわかったね。",
-  "en": "",
+  "en": "...I'm impressed you figured that out, though.",
   "box": "message"
  },
  {
   "id": "ev0422-43",
   "jp": "翠子ちゃんは白黒学園屈指の戦術家だもん。\\nミニマムの力で最大限の効果を狙うクセがあるの。",
-  "en": "",
+  "en": "Suiko-chan's one of the best tacticians at Shirokuro Academy. She has a habit of going for maximum effect with minimum force.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0422-45",
   "jp": "ヤなクセだな‥‥。",
-  "en": "",
+  "en": "That's a nasty habit...",
   "box": "message"
  },
  {
   "id": "ev0422-46",
   "jp": "あっ、だからクラスの中で、\\n孤高の存在になっちゃってるのか。納得納得。",
-  "en": "",
+  "en": "Oh, so that's why she's ended up so aloof and alone in our class. Okay, that makes sense.",
   "box": "message"
  },
  {
   "id": "ev0422-47",
   "jp": "みんなをまとめるのが委員長の仕事だからね。\\nまあ、そんなに翠子ちゃんを怒らないでよ。",
-  "en": "",
+  "en": "It's the class rep's job to keep everybody together, you know. So don't be too mad at Suiko-chan.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0422-48",
   "jp": "そりゃあ、委員長が大変なのは\\n僕にもわかってるけどさ‥‥。",
-  "en": "",
+  "en": "Well, sure, even I know being class rep is tough, but...",
   "box": "message"
  },
  {
   "id": "ev0422-49",
   "jp": "だったら許してあげなきゃ。\\n‥‥ああ見えて、ホントはかわいいんだよ？",
-  "en": "",
+  "en": "Then you've got to forgive her. ...She may not look it, but she's actually really cute, you know?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0422-50",
   "jp": "まあ‥‥涼花がそうまで言うなら‥‥ね？",
-  "en": "",
+  "en": "Well... if you're going that far, Suzuka... okay?",
   "box": "message"
  },
  {
   "id": "ev0422-51",
   "jp": "ありがと♪",
-  "en": "",
+  "en": "Thanks♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0422-53",
   "jp": "（涼花と話したおかげで、\\n　僕の中の火山は沈静化したみたいだ。）",
-  "en": "",
+  "en": "(Thanks to my talk with Suzuka, the volcano inside me seems to have quieted down.)",
   "box": "message"
  },
  {
   "id": "ev0422-54",
   "jp": "（‥‥『ホントはかわいい』か。\\n　ははっ、目の前で言ったらお説教モンだな。）",
-  "en": "",
+  "en": "(...'Actually really cute', huh? Haha, if I said that to her face, I'd be in for a lecture.)",
   "box": "message"
  }
 ]

@@ -2,86 +2,86 @@
  {
   "id": "ev0564-19",
   "jp": "あっ！　いたいた。\\n襟沢先輩、お疲れ様です。",
-  "en": "",
+  "en": "Ah! There you are. Hello, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0564-23",
   "jp": "よお、{p1}じゃねえか。\\nどうしたんだ？",
-  "en": "",
+  "en": "Yo, if it ain't {p1}. What's up?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0564-25",
   "jp": "いきなりこんなこと聞くのもアレなんですけど、\\n先輩の好きなタイプってどんなですか？",
-  "en": "",
+  "en": "I know this is kind of out of the blue, but... what's your type, senpai?",
   "box": "message"
  },
  {
   "id": "ev0564-26",
   "jp": "好きなタイプ？",
-  "en": "",
+  "en": "My type?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0564-27",
   "jp": "うーん、そうだなあ。",
-  "en": "",
+  "en": "Hmm, lemme think.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0564-28",
   "jp": "えっ！？　教えてくれるんですか！？",
-  "en": "",
+  "en": "Huh!? You're actually going to tell me!?",
   "box": "message"
  },
  {
   "id": "ev0564-29",
   "jp": "何だよ、それ？　お前から聞いたんじゃねえか。",
-  "en": "",
+  "en": "What's that supposed to mean? You're the one who asked.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0564-30",
   "jp": "それはそうなんですけど‥‥。",
-  "en": "",
+  "en": "Well, that's true, but...",
   "box": "message"
  },
  {
   "id": "ev0564-31",
   "jp": "青臭くてもいいんだ。\\n荒削りでガムシャラでも‥‥。",
-  "en": "",
+  "en": "A little green? Fine by me. Rough around the edges, givin' it everything...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0564-32",
   "jp": "アタシの魂に直接、突き刺さってくる‥‥。",
-  "en": "",
+  "en": "Just gotta hit me right in the soul...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0564-33",
   "jp": "そんなタイプの音楽が好きだな。",
-  "en": "",
+  "en": "That's the type of music I like.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0564-34",
   "jp": "‥‥‥‥ありがとうございました。",
-  "en": "",
+  "en": "....Thank you very much.",
   "box": "message"
  },
  {
   "id": "ev0564-35",
   "jp": "（好きなタイプってそういうことじゃないんだけど。\\n　勇気を出して聞いたのになあ‥‥。）",
-  "en": "",
+  "en": "(That's not what I meant by 'type'. And after I worked up the courage to ask, too...)",
   "box": "message"
  }
 ]

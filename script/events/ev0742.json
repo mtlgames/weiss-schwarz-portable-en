@@ -2,104 +2,104 @@
  {
   "id": "ev0742-19",
   "jp": "あっ、いたいた‥‥。\\n天珀さん、ちょっといい？",
-  "en": "",
+  "en": "Oh, there you are... Ameku-san, do you have a minute?",
   "box": "message"
  },
  {
   "id": "ev0742-23",
   "jp": "どうしたの、{family}君？\\nなにか、わからないことでもあったのかしら？",
-  "en": "",
+  "en": "What is it, {family}-kun? Is there something you don't know?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0742-25",
   "jp": "わからないことって言えば、そうなんだけどさ‥‥\\n君のキライなタイプって、どんなのか聞きたくて。",
-  "en": "",
+  "en": "I guess you could call it something I don't know... I wanted to ask what type of guy you can't stand.",
   "box": "message"
  },
  {
   "id": "ev0742-26",
   "jp": "はあっ？　なんでそんなことを‥‥！？\\n答える義務はありません！",
-  "en": "",
+  "en": "Excuse me? Why would you ask such a thing...!? I am under no obligation to answer!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0742-28",
   "jp": "ああ、ごめん、唐突だったね。\\n実は新聞部の奴にアンケートを頼まれちゃって‥‥。",
-  "en": "",
+  "en": "Oh, sorry, that was out of the blue. The thing is, a guy from the Newspaper Club asked me to help with a survey...",
   "box": "message"
  },
  {
   "id": "ev0742-29",
   "jp": "なるほど、それで{family}君が協力を‥‥。\\n‥‥直接、聞きに来ればいいのに‥‥。",
-  "en": "",
+  "en": "I see, so that's why you're helping, {family}-kun... ...They could simply come and ask me themselves...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0742-30",
   "jp": "‥‥まあ、事情は理解しました。\\n仕方ありませんね、今回は協力してあげます。",
-  "en": "",
+  "en": "...Well, I understand the situation. I suppose I have no choice. I'll cooperate this time.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0742-32",
   "jp": "ありがとう。\\nそれじゃ、改めて、キライなタイプを教えて。",
-  "en": "",
+  "en": "Thank you. So, let me ask again: what type can't you stand?",
   "box": "message"
  },
  {
   "id": "ev0742-33",
   "jp": "そうねえ‥‥不真面目で利己的、\\n卑怯、且つ粘着質な人‥‥ってところかしら。",
-  "en": "",
+  "en": "Let me see... Someone frivolous, selfish, underhanded, and on top of that, clingy... I suppose.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0742-34",
   "jp": "それから、\\n掃除の手を抜く人も別ベクトルで許せないわね。",
-  "en": "",
+  "en": "Also, along a different vector, I can't forgive people who cut corners when they clean.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0742-35",
   "jp": "あ、あの‥‥\\nその追加した分って、僕のこと言ってない？",
-  "en": "",
+  "en": "U-Um... That part you just added, you wouldn't be talking about me, would you?",
   "box": "message"
  },
  {
   "id": "ev0742-36",
   "jp": "今日の掃除はギリギリ及第点をあげたけど、\\n今後あのレベルは、やり直しを命じますからね！",
-  "en": "",
+  "en": "I gave your cleaning today a bare passing grade, but from now on, anything on that level, and I will order you to do it over!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0742-38",
   "jp": "そ、そんな殺生なあ～～。\\n（どんだけのクオリティを求めてんだよ！？）",
-  "en": "",
+  "en": "H-Have a hearrrt! (Just how much quality does she want!?)",
   "box": "message"
  },
  {
   "id": "ev0742-39",
   "jp": "（‥‥とまあこんな感じで、天珀さんに\\n　新聞部のアンケートへ協力してもらった。）",
-  "en": "",
+  "en": "(...And so, that's more or less how I got Ameku-san to cooperate with the Newspaper Club's survey.)",
   "box": "message"
  },
  {
   "id": "ev0742-40",
   "jp": "（にしても新聞部の連中‥‥\\n　この情報から、どんな記事を書くんだろうな？）",
-  "en": "",
+  "en": "(Still, those Newspaper Club guys... What kind of article are they going to write with this information?)",
   "box": "message"
  },
  {
   "id": "ev0742-41",
   "jp": "（天珀さんの逆鱗に触れるような代物じゃない事を\\n　祈るぞ‥‥。巻き添えはゴメンだからな！）",
-  "en": "",
+  "en": "(I pray it's not something that'll bring down Ameku-san's wrath... I don't want to get caught in the crossfire!)",
   "box": "message"
  }
 ]

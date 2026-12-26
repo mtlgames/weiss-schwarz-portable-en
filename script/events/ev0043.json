@@ -81,7 +81,7 @@
  {
   "id": "ev0043-40",
   "jp": "あ、明けまして、\\nお、おめでとうごじゃ‥‥ございます。",
-  "en": "H-Happy... H-Happy Noo... New Year to you.",
+  "en": "H-Happy... N-New Yew... Year to you.",
   "box": "message",
   "speaker": "菜々"
  },
@@ -378,7 +378,7 @@
  {
   "id": "ev0043-109",
   "jp": "‥‥しょうがないですよ、こればっかりは。\\n初日の出は諦めて初詣にシフトしましょう。",
-  "en": "...There's nothing we can do about this one. Let's give up on the first sunrise and switch to the first shrine visit.",
+  "en": "...There's nothing we can do about it. Let's skip the sunrise and make our first shrine visit of the year instead.",
   "box": "message"
  },
  {
@@ -404,7 +404,7 @@
  {
   "id": "ev0043-115",
   "jp": "あ、でも、よかったじゃないですか。\\n初詣日和になって‥‥。",
-  "en": "Ah, but isn't that great? It's turned into perfect weather for the first shrine visit...",
+  "en": "Hey, look on the bright side. It's perfect weather for our first shrine visit of the year...",
   "box": "message"
  },
  {
@@ -435,7 +435,7 @@
  {
   "id": "ev0043-121",
   "jp": "ふう‥‥無事、初詣が終わってなによりでしたね。",
-  "en": "Phew... I'm just glad we got through our first shrine visit in one piece.",
+  "en": "Phew... I'm just glad we got through our first shrine visit of the year in one piece.",
   "box": "message"
  },
  {
@@ -489,7 +489,7 @@
  {
   "id": "ev0043-133",
   "jp": "はい。気をつけて帰ってくださいね。\\n帰るまでが初詣ですから。",
-  "en": "Okay. Take care on your way back. The first shrine visit isn't over until you get home.",
+  "en": "Okay. Take care on your way back. Your first shrine visit of the year isn't over until you get home.",
   "box": "message"
  },
  {
@@ -522,7 +522,7 @@
  {
   "id": "ev0043-142",
   "jp": "（こんな感じで、\\n　呉尾先輩との初詣で今年がスタートした。）",
-  "en": "(And that's how my year began, with Kureo-senpai and our first shrine visit.)",
+  "en": "(And that's how I kicked off the new year, making my first shrine visit of the year with Kureo-senpai.)",
   "box": "message"
  },
  {

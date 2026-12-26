@@ -2,74 +2,74 @@
  {
   "id": "ev0587-19",
   "jp": "ああ！　駄目だ！",
-  "en": "",
+  "en": "Ahh! It's no good!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0587-23",
   "jp": "襟沢先輩、お疲れさまです。\\nどうしたんですか？　そんな恐い顔して。",
-  "en": "",
+  "en": "Hello, Erizawa-senpai. What's wrong? You've got such a scary look on your face.",
   "box": "message"
  },
  {
   "id": "ev0587-25",
   "jp": "おお、{p1}か。",
-  "en": "",
+  "en": "Oh, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0587-27",
   "jp": "曲を作ってみたんだけどよ、\\nピンと来るタイトルが思い浮かばねえんだわ。",
-  "en": "",
+  "en": "I wrote a song, but I can't come up with a title that clicks.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0587-28",
   "jp": "僕でよかったら相談に乗りますけど？",
-  "en": "",
+  "en": "If I'll do, I could help you think of one.",
   "box": "message"
  },
  {
   "id": "ev0587-29",
   "jp": "本当か！？　ありがてえ。",
-  "en": "",
+  "en": "Really!? You're a lifesaver.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0587-30",
   "jp": "ああ‥‥でも。",
-  "en": "",
+  "en": "Ah... but, y'know.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0587-31",
   "jp": "遠慮なんていいですよ、先輩！\\n後輩として力になりたいですから。",
-  "en": "",
+  "en": "You don't have to hold back, senpai! I'm your junior, and I want to help you.",
   "box": "message"
  },
  {
   "id": "ev0587-32",
   "jp": "やっぱりいいわ。\\nお前、センスなさそうだし。",
-  "en": "",
+  "en": "On second thought, never mind. You don't look like ya got any taste.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0587-33",
   "jp": "こういうのは自分で考えるわ。\\nすまなかったな。じゃあな。",
-  "en": "",
+  "en": "I'll think this one up on my own. Sorry about that. See ya.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0587-35",
   "jp": "（聞いてみなきゃわからないじゃないですか！\\n　‥‥結構センスあると思うんだけどな。）",
-  "en": "",
+  "en": "(You won't know until you ask, will you!? ...I think I've got pretty good taste, though.)",
   "box": "message"
  }
 ]

@@ -2,91 +2,91 @@
  {
   "id": "ev0754-20",
   "jp": "{eg}、おはよう。",
-  "en": "",
+  "en": "Good morning, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0754-24",
   "jp": "あ、{given}さん。\\nこいつぁ朝から縁起がいいねぇ～。",
-  "en": "",
+  "en": "Oh, {given}-san. Well now, if this ain't a good omen first thing in the mornin', guv'nor.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0754-27",
   "jp": "ところで、いま{given}さんの中で、\\n一番アツい特撮ってなに？",
-  "en": "",
+  "en": "By the way, what's the hottest superhero show for you right now, {given}-san?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0754-28",
   "jp": "え？　特撮って、あの特撮？\\n子どもの頃はよく見てたけど、最近は‥‥。",
-  "en": "",
+  "en": "Huh? Superhero shows, like on TV? I watched them a lot when I was a kid, but lately...",
   "box": "message"
  },
  {
   "id": "ev0754-29",
   "jp": "ええ～っ！？　そんなもったいない！",
-  "en": "",
+  "en": "Whaaat!? What a waste!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0754-31",
   "jp": "もったいない？　なんで？",
-  "en": "",
+  "en": "A waste? Why?",
   "box": "message"
  },
  {
   "id": "ev0754-32",
   "jp": "だって、世界には特撮を見たくても見れない人が\\n大勢いるのに、本場の人が未チェックなんて‥‥",
-  "en": "",
+  "en": "Tons of people in the world wanna watch 'em but can't, and here ya are in their homeland, not even checkin' 'em out...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0754-33",
   "jp": "謝れ！　全世界の特撮ファンに謝れーっ！",
-  "en": "",
+  "en": "Apologize! Apologize to superhero fans all over the wooorld!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0754-34",
   "jp": "あ、謝るの！？\\nでもそれって、どこに謝るのさ。",
-  "en": "",
+  "en": "I-I have to apologize!? But where do I even do that?",
   "box": "message"
  },
  {
   "id": "ev0754-35",
   "jp": "そりゃ～、特撮的に言ったら‥‥\\n青空に向かって、じゃなかろうかのう。",
-  "en": "",
+  "en": "Weeell, by the rules of superhero shows... I do believe it'd be to the clear blue sky, sonny.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0754-36",
   "jp": "（それ、その人たちに\\n　妙なフラグ立っちゃうんじゃ‥‥？）",
-  "en": "",
+  "en": "(Won't that trigger some kind of weird plot flag for those people...?)",
   "box": "message"
  },
  {
   "id": "ev0754-37",
   "jp": "（そのあと、{eg}の迫力に気圧されて\\n　青空に向かって謝ってみた。）",
-  "en": "",
+  "en": "(After that, overwhelmed by {eg}'s intensity, I tried apologizing to the clear blue sky.)",
   "box": "message"
  },
  {
   "id": "ev0754-38",
   "jp": "（そして、{eg}オススメの特撮の話を\\n　いくつか聞くことになった‥‥。）",
-  "en": "",
+  "en": "(And then I ended up hearing all about several superhero shows {eg} recommends...)",
   "box": "message"
  },
  {
   "id": "ev0754-39",
   "jp": "（まあ、せっかく教えてもらったんだし、機会が\\n　あれば最近のをチェックしてみるのもいいかな。）",
-  "en": "",
+  "en": "(Well, she did go to the trouble of telling me. Maybe I'll check out a recent one if I get the chance.)",
   "box": "message"
  }
 ]

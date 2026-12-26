@@ -2,190 +2,190 @@
  {
   "id": "ev0290-24",
   "jp": "（‥‥でも、{eg}の姿、見当たらないんだけど、\\n　なにしてんだろう？）",
-  "en": "",
+  "en": "(...But I don't see {eg} anywhere. I wonder what she's doing.)",
   "box": "message"
  },
  {
   "id": "ev0290-25",
   "jp": "（‥‥ちょっと探してくるか‥‥。）",
-  "en": "",
+  "en": "(...Maybe I'll go look for her...)",
   "box": "message"
  },
  {
   "id": "ev0290-26",
   "jp": "（‥‥いないか。）",
-  "en": "",
+  "en": "(...She's not here.)",
   "box": "message"
  },
  {
   "id": "ev0290-27",
   "jp": "（ここにもいないか。\\n　‥‥いったい、どこにいるんだろ？）",
-  "en": "",
+  "en": "(She's not here either. ...Where in the world is she?)",
   "box": "message"
  },
  {
   "id": "ev0290-30",
   "jp": "（ああ、ここか。）",
-  "en": "",
+  "en": "(Oh, here she is.)",
   "box": "message"
  },
  {
   "id": "ev0290-32",
   "jp": "（跪いて祈りを捧げてるなんて、\\n　意外な一面を見ちゃったな‥‥。）",
-  "en": "",
+  "en": "(Kneeling down in prayer... I've just seen a side of her I didn't expect...)",
   "box": "message"
  },
  {
   "id": "ev0290-33",
   "jp": "（でも、そろそろパーティーに誘ってあげた方が\\n　いいかもな‥‥。）",
-  "en": "",
+  "en": "(But maybe I'd better invite her to the party soon...)",
   "box": "message"
  },
  {
   "id": "ev0290-34",
   "jp": "‥‥{eg}、お祈りはそのくらいにしてさ、\\nそろそろパーティーに行かない？",
-  "en": "",
+  "en": "...{eg}, how about you leave the praying at that and come to the party?",
   "box": "message"
  },
  {
   "id": "ev0290-35",
   "jp": "のわあっ！？\\n‥‥って、{given}さんっすか‥‥。",
-  "en": "",
+  "en": "Nwaaah!? ...Oh, it's you, {given}-san...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-37",
   "jp": "（また、このパターンか‥‥。\\n　よっぽど物事に集中するタイプなんだな。）",
-  "en": "",
+  "en": "(This pattern again...? She must be the type who really focuses on things.)",
   "box": "message"
  },
  {
   "id": "ev0290-39",
   "jp": "驚かせちゃって、ごめんね。",
-  "en": "",
+  "en": "Sorry for startling you.",
   "box": "message"
  },
  {
   "id": "ev0290-42",
   "jp": "‥‥{eg}？\\n（なんか、いつもと雰囲気が違うな‥‥。）",
-  "en": "",
+  "en": "...{eg}? (She seems kind of different from usual...)",
   "box": "message"
  },
  {
   "id": "ev0290-43",
   "jp": "‥‥ねえ。\\n{given}さんは神様って、いると思う？",
-  "en": "",
+  "en": "...Hey. {given}-san, do you think God exists?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-45",
   "jp": "か、神様‥‥？\\n（いきなりヘビーな質問が飛んできたぞ‥‥。）",
-  "en": "",
+  "en": "G-God...? (That's a pretty heavy question to throw at me out of nowhere...)",
   "box": "message"
  },
  {
   "id": "ev0290-46",
   "jp": "うん。いるかもね。",
-  "en": "",
+  "en": "Yeah. He might.",
   "box": "message"
  },
  {
   "id": "ev0290-47",
   "jp": "うわっ、軽っ！",
-  "en": "",
+  "en": "Whoa, that was casual!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-49",
   "jp": "だって、いないより、いた方がいいじゃん。\\nクリスマスの日に騒げるのも、そのおかげだしさ。",
-  "en": "",
+  "en": "Well, it's better if he does than if he doesn't, right? He's the reason we get to party on Christmas, too.",
   "box": "message"
  },
  {
   "id": "ev0290-50",
   "jp": "‥‥そりゃまあ、そうっすね。",
-  "en": "",
+  "en": "...Well, yeah, guess that's true.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-52",
   "jp": "見たことないし、いないんじゃないかな‥‥。\\nここで言うのもアレだけどさ。",
-  "en": "",
+  "en": "I've never seen him, so probably not... Not that this is the best place to say so.",
   "box": "message"
  },
  {
   "id": "ev0290-53",
   "jp": "‥‥やっぱ、そうっすよね。\\n私も今日までそう思ってきたし‥‥。",
-  "en": "",
+  "en": "...Yeah, figures. That's what I've always thought too, up till today...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-55",
   "jp": "‥‥誰も見たことのないものを、\\nなんで人は信じるんだろう‥‥？",
-  "en": "",
+  "en": "...Why do people believe in something nobody's ever seen...?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-57",
   "jp": "誰かに頼っていたいんじゃないかな‥‥。\\n人間は弱い生き物だからね。",
-  "en": "",
+  "en": "Maybe they want somebody to lean on... Humans are weak creatures, after all.",
   "box": "message"
  },
  {
   "id": "ev0290-58",
   "jp": "‥‥なるほど。",
-  "en": "",
+  "en": "...I see.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-60",
   "jp": "いると思えばいるし、いないと思えばいない。\\n‥‥それでいいんじゃない？",
-  "en": "",
+  "en": "If you think he exists, he does, and if you think he doesn't, he doesn't. ...Isn't that good enough?",
   "box": "message"
  },
  {
   "id": "ev0290-61",
   "jp": "‥‥ずいぶん曖昧な答えっすね。",
-  "en": "",
+  "en": "...That's a pretty vague answer.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-63",
   "jp": "曖昧ゆーな。ファジーって言ってくれ。",
-  "en": "",
+  "en": "Don't call it vague. Call it fuzzy.",
   "box": "message"
  },
  {
   "id": "ev0290-64",
   "jp": "くすっ、モノは言い様っすね。",
-  "en": "",
+  "en": "Heehee, guess it's all in how ya put it.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-66",
   "jp": "そりゃ、いてほしいとは思うけどさ。\\nでも、何もしないんなら、いなくて構わないし。",
-  "en": "",
+  "en": "I mean, I'd like him to exist. But if he's not going to do anything, I don't mind if he doesn't.",
   "box": "message"
  },
  {
   "id": "ev0290-67",
   "jp": "ぶっちゃけ、どっちでもいいんだよね。\\n‥‥って、ここでする話じゃないか。",
-  "en": "",
+  "en": "To be honest, I'm fine with it either way. ...I guess this isn't the place to talk about that, though.",
   "box": "message"
  },
  {
   "id": "ev0290-68",
   "jp": "なーんか、今の話聞いたら、\\n少し気が楽になったかも。",
-  "en": "",
+  "en": "Ya know, hearin' that just now kinda took a load off my mind.",
   "box": "message",
   "speaker": "瀬利奈"
  },
@@ -199,243 +199,243 @@
  {
   "id": "ev0290-71",
   "jp": "‥‥さっきまで、\\nもろもろの懺悔してたんすよね、私‥‥。",
-  "en": "",
+  "en": "...Up till a minute ago, I was confessing all sorts of things...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-73",
   "jp": "懺悔‥‥？",
-  "en": "",
+  "en": "Confessing...?",
   "box": "message"
  },
  {
   "id": "ev0290-74",
   "jp": "‥‥神様なんて信じちゃいないんだけど、\\nまあ、こういう日ぐらいは信じてみてもいっかなと。",
-  "en": "",
+  "en": "...I don't believe in God or anything, but I figured maybe it's okay to try believing on a day like this.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-77",
   "jp": "（{eg}、普段明るいから気付かないけど、\\n　いろいろ苦労してきてるのかもな‥‥。）",
-  "en": "",
+  "en": "({eg}'s always so cheerful that I never noticed, but maybe she's been through a lot...)",
   "box": "message"
  },
  {
   "id": "ev0290-78",
   "jp": "実はぁ、夏のコミ祭で買った同人誌の中に１冊だけ\\nマズいのが混じっちゃってたんですよー。にゃはは。",
-  "en": "",
+  "en": "Truth iiis, one doujinshi I had no business buyin' got mixed in with my Summer ComiFest haul. Nyahaha.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-81",
   "jp": "冬のコミ祭じゃあ、気を付けねば～♪",
-  "en": "",
+  "en": "Gotta be more careful at Winter ComiFeeest♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-83",
   "jp": "‥‥って、どうしたんすか、{given}さん？",
-  "en": "",
+  "en": "...Hey, what's wrong, {given}-san?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-85",
   "jp": "‥‥失ったなにかを返してくれ。",
-  "en": "",
+  "en": "...I want back whatever it is I just lost.",
   "box": "message"
  },
  {
   "id": "ev0290-86",
   "jp": "それじゃあ、クリスマスプレゼントあげるねー♪",
-  "en": "",
+  "en": "In that case, I'll give ya a Christmas present♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-88",
   "jp": "えっ、僕に？　ありがとう！\\n（‥‥って、箱でかっ！）",
-  "en": "",
+  "en": "Huh, for me? Thank you! (...Whoa, that's a huge box!)",
   "box": "message"
  },
  {
   "id": "ev0290-89",
   "jp": "ああ、じゃあ、僕も返さなくちゃね。",
-  "en": "",
+  "en": "Oh, then I've got to give you something in return.",
   "box": "message"
  },
  {
   "id": "ev0290-90",
   "jp": "こ、これは『究極破壊神クラッシュマンＦ』！",
-  "en": "",
+  "en": "Th-This is... 'Ultimate God of Destruction Crushman F'!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-92",
   "jp": "わずか４話で打ち切られ、大分ローカルでのみ\\n１クールきっかり放送されたという幻の作品！",
-  "en": "",
+  "en": "The legendary show that got canceled after just 4 episodes! Only in Oita did it run for exactly one cour!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-94",
   "jp": "こんな良き品を頂けるとは、\\n江賀アレクセーブナ瀬利奈、幸甚の極みっす！",
-  "en": "",
+  "en": "To receive so fine a treasure... I, Serina Alekseevna Ega, am honored beyond words!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-96",
   "jp": "ははは、気に入ってもらえてよかったよ。\\n（オークションで粘った甲斐があったな。）",
-  "en": "",
+  "en": "Hahaha, I'm glad you like it. (Hanging in there at that auction was worth it.)",
   "box": "message"
  },
  {
   "id": "ev0290-97",
   "jp": "ほほーう、\\nこれは東洋の盤ゲーム、『囲碁』のようですな？",
-  "en": "",
+  "en": "Ohoho, this would appear to be 'Go,' the board game of the Orient, would it not?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-99",
   "jp": "うん。なかなか奥深いゲームなんだよ。\\n‥‥僕は弱いけど。",
-  "en": "",
+  "en": "Yeah. It's a really deep game. ...I'm no good at it, though.",
   "box": "message"
  },
  {
   "id": "ev0290-100",
   "jp": "ネット囲碁なら何回かやったことがあるっすよ。\\n実に興味深い物をありがとでやんす。",
-  "en": "",
+  "en": "I've played Go online a few times. Much obliged to ya for this mighty interestin' item, pardner.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-102",
   "jp": "どういたしまして。\\n（まあ、それなりに喜ばれたかな‥‥。）",
-  "en": "",
+  "en": "You're welcome. (Well, I guess she's reasonably happy with it...)",
   "box": "message"
  },
  {
   "id": "ev0290-103",
   "jp": "おお、これはあったかそうっすね♪\\n色もラベンダー色だし、グッドチョイスっすよ！",
-  "en": "",
+  "en": "Ooh, this looks nice and warm♪ And it's lavender, too. Good choice!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-105",
   "jp": "ははは、喜んでもらえてよかったよ。\\n（迷った甲斐があったな。）",
-  "en": "",
+  "en": "Hahaha, I'm glad you like it. (All that agonizing over it was worth it.)",
   "box": "message"
  },
  {
   "id": "ev0290-106",
   "jp": "さて、じゃあパーティー会場へ行きましょっかね♪",
-  "en": "",
+  "en": "Well then, shall we head on over to the party♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-108",
   "jp": "ああ、ちょっと待って。\\n{eg}からのプレゼント、部屋に置いてくるよ。",
-  "en": "",
+  "en": "Oh, hold on a second. I'll go leave your present in my room, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0290-109",
   "jp": "ちっちっちっ、それ持って行かなきゃダメっすよ～。\\n私とのペアルックなんすから♪",
-  "en": "",
+  "en": "Tsk, tsk, tsk. Ya gotta bring it with youuu. It's a matchin' outfit with mine, ya know♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0290-111",
   "jp": "ペ、ペアルック！？\\n（それはちょっと恥ずいかも‥‥。）",
-  "en": "",
+  "en": "M-Matching outfits!? (That might be kind of embarrassing...)",
   "box": "message"
  },
  {
   "id": "ev0290-112",
   "jp": "（このあと、{eg}と一緒に\\n　クリスマスパーティーを楽しんだ。）",
-  "en": "",
+  "en": "(After that, {eg} and I enjoyed the Christmas party together.)",
   "box": "message"
  },
  {
   "id": "ev0290-113",
   "jp": "（サービス心旺盛な彼女は、サンタクロースの\\n　コスプレでみんなを楽しませてくれた。）",
-  "en": "",
+  "en": "(Ever the entertainer, she dressed up in a Santa Claus costume and kept everybody amused.)",
   "box": "message"
  },
  {
   "id": "ev0290-114",
   "jp": "（‥‥でも、僕にトナカイのコスプレさせるのは\\n　勘弁してほしい。‥‥確かにペアだけどさ。）",
-  "en": "",
+  "en": "(...I wish she'd spared me the reindeer costume, though. ...I mean, we did make a matching pair, but still.)",
   "box": "message"
  },
  {
   "id": "ev0290-116",
   "jp": "ヒーローのフィギュアの購入費用\\n￥１０８００を出費した",
-  "en": "",
+  "en": "You spent 10800 yen to buy a hero figure",
   "box": "message"
  },
  {
   "id": "ev0290-117",
   "jp": "瀬利奈の{given}への興味が最高になった",
-  "en": "",
+  "en": "Serina's interest in {given} reached its peak",
   "box": "message"
  },
  {
   "id": "ev0290-118",
   "jp": "マグネット囲碁セットの購入費用\\n￥５０００を出費した",
-  "en": "",
+  "en": "You spent 5000 yen to buy a magnetic Go set",
   "box": "message"
  },
  {
   "id": "ev0290-120",
   "jp": "毛糸のカーディガンの購入費用\\n￥４０００を出費した",
-  "en": "",
+  "en": "You spent 4000 yen to buy a woolen cardigan",
   "box": "message"
  },
  {
   "id": "ev0290-220",
   "jp": "いるかもね",
-  "en": "",
+  "en": "He might",
   "box": "choice"
  },
  {
   "id": "ev0290-221",
   "jp": "いないんじゃない",
-  "en": "",
+  "en": "Probably not",
   "box": "choice"
  },
  {
   "id": "ev0290-222",
   "jp": "いると思えばいる",
-  "en": "",
+  "en": "He does if you think he does",
   "box": "choice"
  },
  {
   "id": "ev0290-251",
   "jp": "ヒーローのフィギュア　（￥１０８００）",
-  "en": "",
+  "en": "Hero figure (10800 yen)",
   "box": "choice"
  },
  {
   "id": "ev0290-252",
   "jp": "マグネット囲碁セット　（￥５０００）",
-  "en": "",
+  "en": "Magnetic Go set (5000 yen)",
   "box": "choice"
  },
  {
   "id": "ev0290-253",
   "jp": "毛糸のカーディガン　（￥４０００）",
-  "en": "",
+  "en": "Woolen cardigan (4000 yen)",
   "box": "choice"
  }
 ]

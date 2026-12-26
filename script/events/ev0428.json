@@ -2,141 +2,141 @@
  {
   "id": "ev0428-19",
   "jp": "（クイーンとナイトのペアってことなんだろうか、\\n　学園のカップル指数って、それなりにあるよな。）",
-  "en": "",
+  "en": "(Maybe it's because Queens and Knights pair up, but there sure are a lot of couples at this academy.)",
   "box": "message"
  },
  {
   "id": "ev0428-22",
   "jp": "（超進学校って、男女交際は大学進学までお預けって\\n　イメージだったけど、ここは少し違うみたいだ。）",
-  "en": "",
+  "en": "(I always figured elite prep schools made you put off dating until college, but it looks like this place is a little different.)",
   "box": "message"
  },
  {
   "id": "ev0428-25",
   "jp": "あれ、{given}くんなにしてるの？",
-  "en": "",
+  "en": "Huh? What are you doing, {given}-kun?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0428-27",
   "jp": "いやさ、カップルに中てられちゃってね、\\nははは。",
-  "en": "",
+  "en": "Oh, you know, just feeling a little overwhelmed by all the couples. Hahaha.",
   "box": "message"
  },
  {
   "id": "ev0428-28",
   "jp": "あはは、そんなこと気にするなんて、\\n{given}くんも色気づくお年頃なんだね。",
-  "en": "",
+  "en": "Ahaha, if that kind of thing bothers you, then you've reached that age too, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0428-30",
   "jp": "そりゃ、僕だって健全な男子だからね。\\nパートナーを確定したいって思うよ。",
-  "en": "",
+  "en": "Well, I'm a healthy guy, you know. I'd like to settle on a partner, too.",
   "box": "message"
  },
  {
   "id": "ev0428-31",
   "jp": "でも、現実問題、フリーなわけだし。\\n‥‥なにかナイトとして魅力が足りないのかも。",
-  "en": "",
+  "en": "But the reality is, I'm single. ...Maybe I'm missing some kind of charm as a Knight.",
   "box": "message"
  },
  {
   "id": "ev0428-32",
   "jp": "そうだねえ‥‥。\\n私見でよければ語るけど‥‥聞きたい？",
-  "en": "",
+  "en": "Let's see... I could give you my personal opinion... Do you want to hear it?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0428-34",
   "jp": "うん、聞きたい！　参考になるかもしれないし！",
-  "en": "",
+  "en": "Yeah, I do! It might be helpful!",
   "box": "message"
  },
  {
   "id": "ev0428-35",
   "jp": "それがたとえ、どんなことであったとしても？",
-  "en": "",
+  "en": "No matter what it turns out to be?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0428-36",
   "jp": "えっ？　う、うん‥‥。",
-  "en": "",
+  "en": "Huh? Y-Yeah...",
   "box": "message"
  },
  {
   "id": "ev0428-37",
   "jp": "立ち直れなくなっても、\\n絶対に私のせいにしないって約束できる？",
-  "en": "",
+  "en": "Even if you never recover from it, do you promise you absolutely won't blame me?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0428-39",
   "jp": "ちょっと待て！\\nそんなひどいこと思ってるの！？",
-  "en": "",
+  "en": "Hold on a second! Is what you think of me that bad!?",
   "box": "message"
  },
  {
   "id": "ev0428-40",
   "jp": "そんなことはないよ。\\n‥‥君は‥‥まあ、可もなく不可もなくって感じ？",
-  "en": "",
+  "en": "No, it's not that. ...You're... well, not bad, but not great either, I guess?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0428-42",
   "jp": "‥‥それって、つまらない退屈な男ってこと？\\nそりゃ、自分でも薄々感じてたけどさ‥‥。",
-  "en": "",
+  "en": "...So I'm a dull, boring guy, is that it? I mean, I kinda had a feeling myself, but still...",
   "box": "message"
  },
  {
   "id": "ev0428-43",
   "jp": "なーんて、ウソウソ、気にしないで！",
-  "en": "",
+  "en": "Just kidding! I'm joking, don't worry about it!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0428-45",
   "jp": "‥‥‥‥ほんと？",
-  "en": "",
+  "en": ".........Really?",
   "box": "message"
  },
  {
   "id": "ev0428-46",
   "jp": "うん！　もし本当につまらない男の子だったら、\\n今みたくイジろうって気も起きないでしょ？",
-  "en": "",
+  "en": "Yep! If you really were a boring guy, I wouldn't even feel like teasing you like this, right?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0428-48",
   "jp": "‥‥それって、ナイトとしてどうなんだ？",
-  "en": "",
+  "en": "...And what does that say about me as a Knight?",
   "box": "message"
  },
  {
   "id": "ev0428-49",
   "jp": "（‥‥という話をして昼休みは終わっていった。）",
-  "en": "",
+  "en": "(...And with that conversation, lunch break came to an end.)",
   "box": "message"
  },
  {
   "id": "ev0428-50",
   "jp": "（そういえば、涼花にも決まったパートナーは\\n　いないような気がするんだけど‥‥。）",
-  "en": "",
+  "en": "(Come to think of it, I don't think Suzuka has a set partner, either...)",
   "box": "message"
  },
  {
   "id": "ev0428-51",
   "jp": "（誰か、密かに心に決めた人とかいるのかな？）",
-  "en": "",
+  "en": "(I wonder if there's someone she's secretly set her heart on?)",
   "box": "message"
  }
 ]

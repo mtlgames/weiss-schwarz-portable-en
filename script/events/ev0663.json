@@ -2,176 +2,176 @@
  {
   "id": "ev0663-20",
   "jp": "あ、アリア。今から帰り？",
-  "en": "",
+  "en": "Oh, Aria. Are you heading home now?",
   "box": "message"
  },
  {
   "id": "ev0663-24",
   "jp": "そうなのだ。\\nそういう{given}もそうなのか？",
-  "en": "",
+  "en": "I am. And you, {given}? Are you as well?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0663-26",
   "jp": "うん、用事もないしね。",
-  "en": "",
+  "en": "Yeah, I don't have anything else to do.",
   "box": "message"
  },
  {
   "id": "ev0663-27",
   "jp": "なら一緒に帰るのだ。\\n‥‥だめか？",
-  "en": "",
+  "en": "Then let us go home together. ...May I?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0663-29",
   "jp": "もちろんいいさ。",
-  "en": "",
+  "en": "Of course you can.",
   "box": "message"
  },
  {
   "id": "ev0663-30",
   "jp": "‥‥という顛末で、ムー大陸は沈んでしまったのだ。",
-  "en": "",
+  "en": "...And that is how it came about that the continent of Mu sank beneath the waves.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0663-31",
   "jp": "なるほどね。\\n（下校時の話題も、いかにもアリアって感じだな。）",
-  "en": "",
+  "en": "I see. (Even what she talks about on the way home is so very Aria.)",
   "box": "message"
  },
  {
   "id": "ev0663-32",
   "jp": "ちなみに、イースター島のモアイ像などは\\nムー文明の名残であると言われているぞ。",
-  "en": "",
+  "en": "Incidentally, it is said that things such as the moai statues of Easter Island are remnants of the Mu civilization.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0663-33",
   "jp": "へえ、あの独特な顔の像に、\\nそんなロマンが秘められてたのか。",
-  "en": "",
+  "en": "Wow, who knew there was such a fascinating mystery behind those distinctive stone faces?",
   "box": "message"
  },
  {
   "id": "ev0663-34",
   "jp": "そうなのだ、形跡があるということは、\\nやはり実在した以外の結論はでないのだ。",
-  "en": "",
+  "en": "There was. And since there are traces, one can come to no other conclusion than that it did exist.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0663-35",
   "jp": "海の底に沈んだムー大陸をいつか発見し‥‥",
-  "en": "",
+  "en": "Someday I will discover the continent of Mu, which sank to the bottom of the sea...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0663-36",
   "jp": "かの大陸が有していた、文化、知識、歴史、民族‥‥\\nそれらをいつの日か、復活させてみせようぞ！",
-  "en": "",
+  "en": "The culture, knowledge, history and peoples which that continent possessed... Someday, I will revive them all!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0663-37",
   "jp": "（ムー大陸復活とは、またスケールが大きいな。）",
-  "en": "",
+  "en": "(Reviving the continent of Mu, huh? She sure thinks big.)",
   "box": "message"
  },
  {
   "id": "ev0663-38",
   "jp": "（さっき聞いた話だと今の太平洋の真ん中に\\n　ドーンと構えてたって大陸らしいし。）",
-  "en": "",
+  "en": "(From what she just told me, it was a huge continent sitting right in the middle of what's now the Pacific Ocean.)",
   "box": "message"
  },
  {
   "id": "ev0663-39",
   "jp": "それと‥‥ムー大陸復活の理由は\\nもうひとつ‥‥あるのだ。",
-  "en": "",
+  "en": "And also... there is one more... reason to revive the continent of Mu.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0663-40",
   "jp": "え？　それってなんなの？",
-  "en": "",
+  "en": "Huh? What is it?",
   "box": "message"
  },
  {
   "id": "ev0663-41",
   "jp": "ムー大陸を、わたしと{given}‥‥\\nふたりだけの地上の楽園としてみたいから。",
-  "en": "",
+  "en": "I want to make the continent of Mu an earthly paradise... for you and me alone, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0663-42",
   "jp": "アリア‥‥。\\n（言ってることはトンデモだけど、嬉しいぞ。）",
-  "en": "",
+  "en": "Aria... (What she's saying is preposterous, but it makes me happy.)",
   "box": "message"
  },
  {
   "id": "ev0663-43",
   "jp": "まあ、ムー大陸の超文明が手に入れば、\\n必然的に世界最強の軍事力を保有することにもなる。",
-  "en": "",
+  "en": "Well, if I obtain the super civilization of Mu, I will inevitably possess the mightiest military force in the world, too.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0663-44",
   "jp": "広大な国土の豊富な資源を礎として大兵団を組織し、\\n世界に戦いを挑み勝利すれば‥‥",
-  "en": "",
+  "en": "If I raise a great army upon the abundant resources of its vast lands, challenge the world to battle, and win...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0663-45",
   "jp": "ムー大陸のみならず、結果的には全世界をふたりの\\n足元に跪づかせることが可能となるのだがな！",
-  "en": "",
+  "en": "Then not only the continent of Mu, but in the end the entire world can be made to kneel at our feet!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0663-46",
   "jp": "きゃはははははは！",
-  "en": "",
+  "en": "Kyahahahahaha!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0663-48",
   "jp": "（う、う‥‥嬉しくなった気持ちを返せ―っ！）",
-  "en": "",
+  "en": "(G-Give... Give me back my happy feelings!!)",
   "box": "message"
  },
  {
   "id": "ev0663-49",
   "jp": "（とまあ、こんな話をしながら\\n　アリアと一緒に帰った。）",
-  "en": "",
+  "en": "(And, well, that's the kind of thing we talked about as Aria and I went home together.)",
   "box": "message"
  },
  {
   "id": "ev0663-50",
   "jp": "（でもさ、アリア‥‥ふたり一緒はいいけど、\\n　せ、世界征服はないんじゃないかなあ‥‥。）",
-  "en": "",
+  "en": "(But you know, Aria... The two of us together is fine, but I don't think w-world domination is the way to go...)",
   "box": "message"
  },
  {
   "id": "ev0663-51",
   "jp": "（せっかくのムー大陸の超文明はさ、\\n　もっと平和になる方面に利用していこうよ‥‥。）",
-  "en": "",
+  "en": "(If we've got the super civilization of Mu, let's use it for something a little more peaceful...)",
   "box": "message"
  },
  {
   "id": "ev0663-52",
   "jp": "（‥‥って、イカンイカン。かなーりアリアの側に\\n　思考が引っ張られてたぞ、今。）",
-  "en": "",
+  "en": "(...Wait, no, bad, bad. My thinking was getting pulled waaay over to Aria's side just now.)",
   "box": "message"
  }
 ]

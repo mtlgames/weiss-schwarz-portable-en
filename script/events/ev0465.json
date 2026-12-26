@@ -2,92 +2,92 @@
  {
   "id": "ev0465-20",
   "jp": "ねえ、柴さんって、\\n初等部からこの学園に通ってるの？",
-  "en": "",
+  "en": "Hey, Shiba-san, have you been going to this academy since the elementary school division?",
   "box": "message"
  },
  {
   "id": "ev0465-24",
   "jp": "ああ、そうだが‥‥？",
-  "en": "",
+  "en": "Yes, I have. Why do you ask...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0465-26",
   "jp": "それじゃ、上級生にも知り合いが多いよね？",
-  "en": "",
+  "en": "Then you must know a lot of the older students, right?",
   "box": "message"
  },
  {
   "id": "ev0465-27",
   "jp": "まあ、それなりにな‥‥。\\n取り分け親しい、という程の方はいないが‥‥。",
-  "en": "",
+  "en": "Well, a fair number... Though there is no one I would call especially close...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0465-28",
   "jp": "呉尾先輩とは、あまり話す機会はなかった？",
-  "en": "",
+  "en": "Did you ever get much chance to talk with Kureo-senpai?",
   "box": "message"
  },
  {
   "id": "ev0465-29",
   "jp": "ああ、ないな‥‥。\\n私としては、聞きたいことがあるのだが‥‥。",
-  "en": "",
+  "en": "No, I have not... Though for my part, there is something I would like to ask her...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0465-30",
   "jp": "聞きたいって、どんなこと？",
-  "en": "",
+  "en": "What would you like to ask her?",
   "box": "message"
  },
  {
   "id": "ev0465-31",
   "jp": "‥‥どうしたら、動物に懐かれるのか、とか‥‥。",
-  "en": "",
+  "en": "...How one gets animals to take to one, for instance...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0465-32",
   "jp": "え？　懐かれないの、柴さんは？",
-  "en": "",
+  "en": "Huh? Animals don't take to you, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0465-33",
   "jp": "‥‥私が目を合わせると、\\nどういうわけか硬直してしまうんだ‥‥。",
-  "en": "",
+  "en": "...When I look them in the eye, for some reason they go rigid...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0465-35",
   "jp": "はっ！？　ま、まさか、{family}君は、\\n呉尾先輩にやましい感情を‥‥！？",
-  "en": "",
+  "en": "Hah!? D-Do not tell me, {family}-kun, that you harbor improper feelings for Kureo-senpai...!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0465-36",
   "jp": "ち、違っ‥‥！！\\n（あ、足がすくんで動けない！？　こ、これか！？）",
-  "en": "",
+  "en": "N-No, that's not...!! (Ah, my legs are frozen, I can't move!? I-Is this what she meant!?)",
   "box": "message"
  },
  {
   "id": "ev0465-37",
   "jp": "女性の敵は成敗する！",
-  "en": "",
+  "en": "Enemies of women must be punished!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0465-38",
   "jp": "（だ、誰か、助けて～～っ！！）",
-  "en": "",
+  "en": "(S-Somebody, help meee!!)",
   "box": "message"
  }
 ]

@@ -2,138 +2,138 @@
  {
   "id": "ev0480-19",
   "jp": "あれ？　柴さんどうしたの？",
-  "en": "",
+  "en": "Huh? What's the matter, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0480-25",
   "jp": "どうしたの？　険しい顔して。",
-  "en": "",
+  "en": "What's wrong? You look so grim.",
   "box": "message"
  },
  {
   "id": "ev0480-26",
   "jp": "剣道部の友人が医療棟で治療を受けているんだ。\\n彼女の見舞いに行こうと思ってね。",
-  "en": "",
+  "en": "A friend from the kendo club is being treated in the medical building. I was about to go and visit her.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0480-27",
   "jp": "試合で怪我でもしたの？",
-  "en": "",
+  "en": "Did she get hurt in a match?",
   "box": "message"
  },
  {
   "id": "ev0480-28",
   "jp": "ああ。\\nある高校との練習試合で足をカカトで強く踏まれてね。",
-  "en": "",
+  "en": "Yes. In a practice match with a certain high school, her opponent stamped hard on her foot with a heel.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0480-29",
   "jp": "それって反則なんじゃ？",
-  "en": "",
+  "en": "Isn't that against the rules?",
   "box": "message"
  },
  {
   "id": "ev0480-30",
   "jp": "審判は気づいていなかったが、\\n私にははっきりと見えたよ。あれは故意だった。",
-  "en": "",
+  "en": "The referee did not notice, but I saw it clearly. It was deliberate.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0480-31",
   "jp": "抗議したの？",
-  "en": "",
+  "en": "Did you protest?",
   "box": "message"
  },
  {
   "id": "ev0480-32",
   "jp": "‥‥いや。\\n審判に詰め寄ろうとすると、彼女が私を止めたんだ。",
-  "en": "",
+  "en": "...No. I was about to confront the referee, but she stopped me.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0480-33",
   "jp": "明確な証拠があるわけではなかったし、\\n『事を荒立てるのはよしてくれ』と言われてな。",
-  "en": "",
+  "en": "There was no clear proof, and she said to me, 'Please don't make a scene.'",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0480-34",
   "jp": "そして彼女は『最後まで戦いたい』と私に言った。\\n彼女は足の痛みを隠しながら、戦って、負けた。",
-  "en": "",
+  "en": "Then she told me, 'I want to fight to the end.' Hiding the pain in her foot, she fought, and she lost.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0480-35",
   "jp": "彼女の足は骨折していると診断されたよ。",
-  "en": "",
+  "en": "They found that her foot was broken.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0480-36",
   "jp": "その相手、ひどいね。",
-  "en": "",
+  "en": "That's awful. What a horrible opponent.",
   "box": "message"
  },
  {
   "id": "ev0480-37",
   "jp": "世の中には、\\n真剣勝負の場で相手に敬意を示さない人間もいる。",
-  "en": "",
+  "en": "There are people in this world who show no respect to their opponent, even in a serious bout.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0480-38",
   "jp": "仕返ししなくちゃ！",
-  "en": "",
+  "en": "We've got to get back at them!",
   "box": "message"
  },
  {
   "id": "ev0480-39",
   "jp": "こちらも足を踏んでか？",
-  "en": "",
+  "en": "By stamping on their feet in turn?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0480-40",
   "jp": "‥‥いや、そういう訳じゃないけど。",
-  "en": "",
+  "en": "...No, that's not what I mean, but...",
   "box": "message"
  },
  {
   "id": "ev0480-41",
   "jp": "彼女は言っていたよ。\\n『もう一度、正々堂々と戦って勝利したい』とね。",
-  "en": "",
+  "en": "She told me, 'I want to fight them again, fair and square, and win.'",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0480-42",
   "jp": "うん。それがいいね。",
-  "en": "",
+  "en": "Yeah. That's the best way.",
   "box": "message"
  },
  {
   "id": "ev0480-43",
   "jp": "では、私は行こうと思う。",
-  "en": "",
+  "en": "Well then, I shall be on my way.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0480-45",
   "jp": "そうだね。\\n友達にお大事にと伝えておいて。",
-  "en": "",
+  "en": "Right. Tell your friend I hope she gets well soon.",
   "box": "message"
  }
 ]

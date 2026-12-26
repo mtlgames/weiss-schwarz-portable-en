@@ -2,65 +2,65 @@
  {
   "id": "ev0549-19",
   "jp": "ふぅ‥‥。",
-  "en": "",
+  "en": "Phew...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0549-23",
   "jp": "呉尾先輩、お疲れさまです。\\n何をなさっていたんですか？",
-  "en": "",
+  "en": "Hello, Kureo-senpai. What were you doing?",
   "box": "message"
  },
  {
   "id": "ev0549-25",
   "jp": "あら、{family}君。\\n当番でしたので、この場所の掃除をしていたんです。",
-  "en": "",
+  "en": "Oh, {family}-kun. It is my turn on duty, so I was cleaning up here.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0549-26",
   "jp": "えっ！？\\n一人でですか？",
-  "en": "",
+  "en": "Huh!? All by yourself?",
   "box": "message"
  },
  {
   "id": "ev0549-28",
   "jp": "大変じゃないですか？\\n僕、時間あるから手伝いますよ。",
-  "en": "",
+  "en": "Isn't that a lot of work? I've got time, so I'll help you.",
   "box": "message"
  },
  {
   "id": "ev0549-29",
   "jp": "そんな！　悪いですから構いません。",
-  "en": "",
+  "en": "Oh, no! I could not ask that of you. Please don't trouble yourself.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0549-32",
   "jp": "ですが、私は大丈夫です。一人で出来ますから。\\n私のことは放っておいてください。",
-  "en": "",
+  "en": "But I am quite all right. I can do it by myself. Please leave me be.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0549-34",
   "jp": "わかりました‥‥。",
-  "en": "",
+  "en": "Okay...",
   "box": "message"
  },
  {
   "id": "ev0549-35",
   "jp": "（他の掃除当番の人たちはどうしたんだろう？\\n　先輩だけにやらせるなんて酷いな‥‥。）",
-  "en": "",
+  "en": "(What happened to the others on cleaning duty? It's awful, making senpai do it all by herself...)",
   "box": "message"
  },
  {
   "id": "ev0549-36",
   "jp": "（やっぱり無理やりにでも\\n　手伝ってあげるべきだったかなあ。）",
-  "en": "",
+  "en": "(Maybe I should have insisted on helping her after all.)",
   "box": "message"
  }
 ]

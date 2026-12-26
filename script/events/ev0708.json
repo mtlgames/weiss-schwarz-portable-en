@@ -2,279 +2,279 @@
  {
   "id": "ev0708-21",
   "jp": "（今日は食堂のパン争奪戦に敗れて\\n　結局１つしか買えなかった‥‥。）",
-  "en": "",
+  "en": "(I lost today's battle for bread at the cafeteria, and in the end I could only buy one...)",
   "box": "message"
  },
  {
   "id": "ev0708-24",
   "jp": "（よし、今日は夕食を\\n　ちょっと奮発してみようかな。）",
-  "en": "",
+  "en": "(All right, maybe I'll splurge a little on dinner tonight.)",
   "box": "message"
  },
  {
   "id": "ev0708-26",
   "jp": "{family}君、どうしたの？\\n考え事かしら。",
-  "en": "",
+  "en": "{family}-kun, what is it? Are you thinking something over?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-28",
   "jp": "ああ天珀さん、ちょっと\\n今日の夕食について考えていたんだ。",
-  "en": "",
+  "en": "Oh, Ameku-san. I was just thinking about tonight's dinner.",
   "box": "message"
  },
  {
   "id": "ev0708-29",
   "jp": "夕食？　ずいぶんと気が早いわね。\\nまだ昼休みじゃない。",
-  "en": "",
+  "en": "Dinner? You're getting rather ahead of yourself. It's still lunch break.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-30",
   "jp": "実は、昼食が思ってた量食べれなかったんで\\nその分夕食を豪華にしようと思って。",
-  "en": "",
+  "en": "The thing is, I didn't get to eat as much lunch as I wanted, so I figured I'd make up for it with a fancy dinner.",
   "box": "message"
  },
  {
   "id": "ev0708-31",
   "jp": "はあ、なんなのよそれ。\\n食事は計画的に組み立てないと。",
-  "en": "",
+  "en": "Sigh, what is that supposed to mean? Meals need to be planned out systematically.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-32",
   "jp": "昼はだいたい食堂でパンを買うんだけど、\\nその確保に失敗した日はいつもこんな感じなんだ。",
-  "en": "",
+  "en": "I usually buy bread at the cafeteria for lunch, and whenever I fail to get enough, it always goes like this.",
   "box": "message"
  },
  {
   "id": "ev0708-33",
   "jp": "ふーん、なるほど。\\n私とは大違いってところね。",
-  "en": "",
+  "en": "Hmm, I see. That is quite the opposite of me.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-34",
   "jp": "（あ、そうか。天珀さんは朝昼の食事は\\n　毎回決められたメニューだったっけ‥‥。）",
-  "en": "",
+  "en": "(Oh, right. Ameku-san has a fixed menu for breakfast and lunch every time, doesn't she...?)",
   "box": "message"
  },
  {
   "id": "ev0708-35",
   "jp": "そうだ、天珀さん！",
-  "en": "",
+  "en": "I know! Ameku-san!",
   "box": "message"
  },
  {
   "id": "ev0708-36",
   "jp": "えっ！？　な、なあに？",
-  "en": "",
+  "en": "Huh!? Wh-What is it?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-37",
   "jp": "今日の夕食さ、一緒にどう？",
-  "en": "",
+  "en": "How about having dinner together tonight?",
   "box": "message"
  },
  {
   "id": "ev0708-38",
   "jp": "夕食？　確かに夕食なら\\nある程度自由はきくけれど‥‥。",
-  "en": "",
+  "en": "Dinner? It's true that I have a certain amount of freedom when it comes to dinner...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-39",
   "jp": "別に僕と同じものでなくてもいいから、\\nふたりで食べたら楽しいだろうなあ、って。",
-  "en": "",
+  "en": "You don't have to have the same thing as me or anything. I just thought it'd be fun if the two of us ate together.",
   "box": "message"
  },
  {
   "id": "ev0708-40",
   "jp": "楽しい‥‥か。",
-  "en": "",
+  "en": "Fun... hm?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-41",
   "jp": "確かに‥‥そうかもしれないわね。",
-  "en": "",
+  "en": "Perhaps... you're right about that.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-42",
   "jp": "わかったわ、\\nじゃあ今日の夕食は同席するわ。",
-  "en": "",
+  "en": "Very well. Then I'll join you for dinner tonight.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-44",
   "jp": "{family}君が食べ過ぎないように\\nちゃんと監視する目的もあるし。",
-  "en": "",
+  "en": "It will also serve the purpose of making sure you don't overeat, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-45",
   "jp": "ははは、お手柔らかに頼むよ。\\nああ、今から夕食が楽しみだなあ！",
-  "en": "",
+  "en": "Ahaha, go easy on me. Man, I can't wait for dinner!",
   "box": "message"
  },
  {
   "id": "ev0708-46",
   "jp": "あんまりはしゃがない！\\nそれと、午後の授業で、気を抜いたら駄目よ？",
-  "en": "",
+  "en": "Don't get too carried away! And you mustn't slack off in your afternoon classes, understand?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-48",
   "jp": "（そして、待ちに待った夕食。）",
-  "en": "",
+  "en": "(And then came the long-awaited dinner.)",
   "box": "message"
  },
  {
   "id": "ev0708-49",
   "jp": "（天珀さんの提案もあって、僕たちは\\n　食堂の外のテラスで食べることにした。）",
-  "en": "",
+  "en": "(At Ameku-san's suggestion, we decided to eat out on the terrace of the cafeteria.)",
   "box": "message"
  },
  {
   "id": "ev0708-50",
   "jp": "いただきます。",
-  "en": "",
+  "en": "Let's eat.",
   "box": "message"
  },
  {
   "id": "ev0708-51",
   "jp": "少し寒いけど、今日は寒さもそれほどだし、\\n外で夕食食べるのも新鮮でいいね。",
-  "en": "",
+  "en": "It's a little chilly, but it's not that cold today, and having dinner outside makes for a nice change.",
   "box": "message"
  },
  {
   "id": "ev0708-52",
   "jp": "夜空も綺麗だからね。\\n‥‥正直言うと、一度やってみたかったのよ。",
-  "en": "",
+  "en": "And the night sky is beautiful, too. ...To be honest, I've always wanted to try this once.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-53",
   "jp": "夜空見ながら外で食事するの？",
-  "en": "",
+  "en": "You mean eating outside while looking at the night sky?",
   "box": "message"
  },
  {
   "id": "ev0708-54",
   "jp": "ええ。特に誰かと一緒に、という条件でね。",
-  "en": "",
+  "en": "Yes. On the particular condition that it be with someone else.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-56",
   "jp": "でも女子を寒い中、外に誘うのって\\n気が引けるでしょ？　だから‥‥",
-  "en": "",
+  "en": "But I'd feel bad inviting a girl outside in the cold, you see? That's why...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-57",
   "jp": "ははは、それで僕なんだ。",
-  "en": "",
+  "en": "Ahaha, so that's where I come in.",
   "box": "message"
  },
  {
   "id": "ev0708-58",
   "jp": "あ、でも、{family}君を邪険に扱ってるとか\\nそういう訳じゃないから‥‥",
-  "en": "",
+  "en": "Ah, but it's not that I'm treating you carelessly or anything, {family}-kun...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-59",
   "jp": "分かってるって。それに、僕でよければ\\nいくらでも付き合うから、安心して。",
-  "en": "",
+  "en": "I know, I know. And if you're okay with me, I'll keep you company as often as you like, so don't worry.",
   "box": "message"
  },
  {
   "id": "ev0708-60",
   "jp": "そう‥‥感謝するわ。",
-  "en": "",
+  "en": "I see... I'm grateful.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-62",
   "jp": "さてと、じゃあいっぱい食べようかな。",
-  "en": "",
+  "en": "All right, time to eat my fill.",
   "box": "message"
  },
  {
   "id": "ev0708-63",
   "jp": "もぐもぐ‥‥。\\nこのチキンステーキ、ソースが美味いなあ！",
-  "en": "",
+  "en": "Munch, munch... The sauce on this chicken steak is delicious!",
   "box": "message"
  },
  {
   "id": "ev0708-64",
   "jp": "そうね、これはかなりいい味付けだわ。",
-  "en": "",
+  "en": "You're right, this is very nicely seasoned.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-65",
   "jp": "あれ？　天珀さんも頼んだんだ。\\nチキン焼き盛り合わせ。",
-  "en": "",
+  "en": "Huh? You ordered it too, Ameku-san? The grilled chicken platter.",
   "box": "message"
  },
  {
   "id": "ev0708-66",
   "jp": "え！？　ええ、まあ‥‥。",
-  "en": "",
+  "en": "Huh!? Yes, well...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-67",
   "jp": "ふたりで同じものを顔合わせて食べるのも、\\nなんかいいね。一緒に同じ味を楽しめて。",
-  "en": "",
+  "en": "It's kind of nice, sitting face-to-face and eating the same thing. We get to enjoy the same flavors together.",
   "box": "message"
  },
  {
   "id": "ev0708-68",
   "jp": "なんていうか‥‥\\n同じ場所にいるんだ、って感じがしてさ。",
-  "en": "",
+  "en": "How do I put it...? It makes me feel like we're really here in the same place, you know?",
   "box": "message"
  },
  {
   "id": "ev0708-69",
   "jp": "‥‥‥‥あ‥‥。",
-  "en": "",
+  "en": "......Ah...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-70",
   "jp": "べ、別に、{family}君が注文するのを見て\\n私も同じのにしようなんて一切考えてませんからね！",
-  "en": "",
+  "en": "I-I'll have you know I did not see you order it, {family}-kun, and decide to have the same! The thought never crossed my mind!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0708-74",
   "jp": "（ちょっと肌寒かったけれど、この日の夕食は\\n　お腹も心も大満足で終わった。）",
-  "en": "",
+  "en": "(It was a little chilly, but by the end of dinner that day, both my stomach and my heart were completely full.)",
   "box": "message"
  }
 ]

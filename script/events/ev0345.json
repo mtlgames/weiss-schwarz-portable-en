@@ -110,226 +110,226 @@
  {
   "id": "ev0345-46",
   "jp": "柴さんの隣ですってえ～っ！？",
-  "en": "",
+  "en": "You sit next to Shiba-san, you saaay!?",
   "box": "message",
   "speaker": "美波のファンＡ"
  },
  {
   "id": "ev0345-47",
   "jp": "きぃ～～～～っ！　羨まし～～～～っ！",
-  "en": "",
+  "en": "Eeeeeek! I'm so jeeeealous!",
   "box": "message",
   "speaker": "美波のファンＣ"
  },
  {
   "id": "ev0345-48",
   "jp": "絶対に許しませんわ！",
-  "en": "",
+  "en": "We shall absolutely never forgive you!",
   "box": "message",
   "speaker": "美波のファンＥ"
  },
  {
   "id": "ev0345-49",
   "jp": "そ、そんなあ‥‥。",
-  "en": "",
+  "en": "Th-That's not fair...",
   "box": "message"
  },
  {
   "id": "ev0345-50",
   "jp": "よく話はするけど‥‥そのくらいだよ。",
-  "en": "",
+  "en": "We do talk a lot... but that's about it.",
   "box": "message"
  },
  {
   "id": "ev0345-51",
   "jp": "柴さんと話ですってえ～っ！？",
-  "en": "",
+  "en": "You talk with Shiba-san, you saaay!?",
   "box": "message",
   "speaker": "美波のファンＡ"
  },
  {
   "id": "ev0345-52",
   "jp": "ごく普通だよ。\\nそりゃあ、席が隣だから、よく話はするけど‥‥。",
-  "en": "",
+  "en": "It's totally normal. I mean, sure, we talk a lot, since we sit next to each other...",
   "box": "message"
  },
  {
   "id": "ev0345-53",
   "jp": "柴さんの隣で、よく話をするですってえ～っ！？",
-  "en": "",
+  "en": "You sit next to Shiba-san and talk with her a lot, you saaay!?",
   "box": "message",
   "speaker": "美波のファンＡ"
  },
  {
   "id": "ev0345-55",
   "jp": "みんな、なにをしているんだ！？",
-  "en": "",
+  "en": "What are you all doing!?",
   "box": "message",
   "speaker": "美波の声"
  },
  {
   "id": "ev0345-59",
   "jp": "なにをしていたと聞いているんだが？",
-  "en": "",
+  "en": "I believe I asked what you were doing.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0345-60",
   "jp": "こ、これはですね‥‥。あのっ、そのっ‥‥。",
-  "en": "",
+  "en": "Th-This is, you see... Um, well, er...",
   "box": "message",
   "speaker": "美波のファンＡ"
  },
  {
   "id": "ev0345-61",
   "jp": "私たちはただ、美波様に付く悪い虫を‥‥。",
-  "en": "",
+  "en": "We were only getting rid of a pest that's been buzzing around you, Minami-sama...",
   "box": "message",
   "speaker": "美波のファンＢ"
  },
  {
   "id": "ev0345-62",
   "jp": "悪い虫かどうかは私が決める。\\nそれとも、私の目は信用するに当たらないか？",
-  "en": "",
+  "en": "I shall decide whether he is a pest or not. Or is my judgment not worthy of your trust?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0345-64",
   "jp": "い、いえ、そんな‥‥。",
-  "en": "",
+  "en": "N-No, of course it is...",
   "box": "message",
   "speaker": "美波のファンＢ"
  },
  {
   "id": "ev0345-65",
   "jp": "この場は私に免じて、収めてはもらえないだろうか。\\n頼む！",
-  "en": "",
+  "en": "For my sake, will you not let the matter rest here? I beg of you!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0345-67",
   "jp": "わ、わかりましたから、頭を上げてください！\\nい、行きましょう、皆さん‥‥。",
-  "en": "",
+  "en": "W-We understand, so please raise your head! L-Let's go, everyone...",
   "box": "message",
   "speaker": "美波のファンＡ"
  },
  {
   "id": "ev0345-68",
   "jp": "（ほっ、助かったあ～‥‥。）",
-  "en": "",
+  "en": "(Phew, I'm saaaved...)",
   "box": "message"
  },
  {
   "id": "ev0345-69",
   "jp": "私のせいで、{family}君に\\nとんだ迷惑を掛けてしまったな‥‥。すまない‥‥。",
-  "en": "",
+  "en": "You have been put to terrible trouble because of me, {family}-kun... I am sorry...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0345-71",
   "jp": "ううん、柴さんが謝ることはないよ。",
-  "en": "",
+  "en": "No, you've got nothing to apologize for, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0345-72",
   "jp": "それより、君が現れてくれて助かったよ。\\nありがとう。",
-  "en": "",
+  "en": "More importantly, you really saved me by showing up. Thanks.",
   "box": "message"
  },
  {
   "id": "ev0345-73",
   "jp": "い、いや、礼を言われる筋合いでは‥‥。\\n私はただ、き、君の濡れ衣を‥‥ごにょごにょ‥‥。",
-  "en": "",
+  "en": "N-No, you have no cause to thank me... I only wished to c-clear your name... mumble, mumble...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0345-74",
   "jp": "え？　今なんて？\\n（私は‥‥から先、小声すぎて聞こえなかったよ。）",
-  "en": "",
+  "en": "Huh? What was that? (Her voice got so quiet after 'I only' that I couldn't hear the rest.)",
   "box": "message"
  },
  {
   "id": "ev0345-75",
   "jp": "な、なんでもない！\\nで、では、私は教室へ戻るからな‥‥。",
-  "en": "",
+  "en": "N-Nothing at all! W-Well then, I am going back to the classroom...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0345-76",
   "jp": "うわっ‥‥！？",
-  "en": "",
+  "en": "Whoa...!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0345-78",
   "jp": "‥‥あ、ああ、平気だ。",
-  "en": "",
+  "en": "...Y-Yes, I am fine.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0345-79",
   "jp": "‥‥って、はっ！？　‥‥今、見たな！",
-  "en": "",
+  "en": "...Wait, hah!? ...You saw just now, did you not!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0345-80",
   "jp": "えっ？　そりゃまあ、目の前だったし‥‥。",
-  "en": "",
+  "en": "Huh? Well, yeah, it happened right in front of me...",
   "box": "message"
  },
  {
   "id": "ev0345-81",
   "jp": "やはり、見たのか‥‥。\\n‥‥私のスカートの中のパ、パン‥‥許せん！",
-  "en": "",
+  "en": "So you did see... Y-You were looking when my skirt flew up... Unforgivable!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0345-82",
   "jp": "ちょっ‥‥ま、待って、柴さん！　落ち着いて！\\n僕が見たのは、コケた柴さんであって‥‥",
-  "en": "",
+  "en": "Hey... W-Wait, Shiba-san! Calm down! All I saw was you tripping over...",
   "box": "message"
  },
  {
   "id": "ev0345-83",
   "jp": "問答無用っ！",
-  "en": "",
+  "en": "No excuses!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0345-84",
   "jp": "ギャーッ、助けてーっ！！",
-  "en": "",
+  "en": "Gyaaah, somebody help meee!!",
   "box": "message"
  },
  {
   "id": "ev0345-179",
   "jp": "席が隣ってだけ",
-  "en": "",
+  "en": "We just sit together",
   "box": "choice"
  },
  {
   "id": "ev0345-180",
   "jp": "よく話をするくらい",
-  "en": "",
+  "en": "We just talk a lot",
   "box": "choice"
  },
  {
   "id": "ev0345-181",
   "jp": "普通だよ",
-  "en": "",
+  "en": "It's totally normal",
   "box": "choice"
  }
 ]

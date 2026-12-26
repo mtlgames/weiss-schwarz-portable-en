@@ -2,182 +2,182 @@
  {
   "id": "ev0329-20",
   "jp": "（研究棟って、生徒が歩き回れる範囲が\\n　限られてるんだよな‥‥。）",
-  "en": "",
+  "en": "(There's only so much of the Research Building that students are allowed to walk around in...)",
   "box": "message"
  },
  {
   "id": "ev0329-23",
   "jp": "（昼休みを潰すには不向きな建物だよ、ほんと。）",
-  "en": "",
+  "en": "(It's really not a good building for killing time at lunch break.)",
   "box": "message"
  },
  {
   "id": "ev0329-25",
   "jp": "ねえねえ、そこをなんとか頼みますって。",
-  "en": "",
+  "en": "C'mon, c'mon, can't ya make an exception, pretty please?",
   "box": "message",
   "speaker": "瀬利奈の声"
  },
  {
   "id": "ev0329-28",
   "jp": "いや、ダメなものはダメです。",
-  "en": "",
+  "en": "No. If it's not allowed, it's not allowed.",
   "box": "message",
   "speaker": "男性の声"
  },
  {
   "id": "ev0329-29",
   "jp": "（なにを揉めてるんだ、{eg}？\\n　‥‥ちょっと行ってみるか。）",
-  "en": "",
+  "en": "(What's {eg} arguing about? ...Maybe I'll go take a look.)",
   "box": "message"
  },
  {
   "id": "ev0329-31",
   "jp": "お願い！　このとーり！",
-  "en": "",
+  "en": "Please! I'm beggin' ya!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0329-33",
   "jp": "頼まれても拝まれても困るんですよ。\\nいやあ、参ったなあ‥‥。",
-  "en": "",
+  "en": "You can beg and plead all you like, but I can't help you. Oh, dear, what am I going to do...?",
   "box": "message",
   "speaker": "警備員"
  },
  {
   "id": "ev0329-34",
   "jp": "{eg}、なにしてんの？",
-  "en": "",
+  "en": "{eg}, what are you doing?",
   "box": "message"
  },
  {
   "id": "ev0329-35",
   "jp": "おおっ、ちょうどいいところに！\\n{given}さんも一緒に頼んでくだされ。",
-  "en": "",
+  "en": "Ooh, thou hast come at the perfect time! Pray join me in my plea, {given}-san!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0329-37",
   "jp": "頼む？　えーと‥‥なにを？",
-  "en": "",
+  "en": "Your plea? Umm... For what?",
   "box": "message"
  },
  {
   "id": "ev0329-38",
   "jp": "そこのエレベーターを昇って、\\n生徒の立ち入り禁止区域を見学したいって。",
-  "en": "",
+  "en": "I wanna go up that elevator there and take a look around the area that's off-limits to students.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0329-39",
   "jp": "ムリ。",
-  "en": "",
+  "en": "Not happening.",
   "box": "message"
  },
  {
   "id": "ev0329-40",
   "jp": "バッサリ即答っすか！？",
-  "en": "",
+  "en": "Shot down in a split second!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0329-42",
   "jp": "頼んで入れるくらいなら、みんな入ってるって。",
-  "en": "",
+  "en": "If you could get in just by asking, everybody would've been in there already.",
   "box": "message"
  },
  {
   "id": "ev0329-43",
   "jp": "そりゃまあ、そうっすけど‥‥。",
-  "en": "",
+  "en": "Well, yeah, guess that's true, but...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0329-44",
   "jp": "僕に頼んだってムダだって。\\nどうしても入りたかったら先生に頼んでよ。",
-  "en": "",
+  "en": "It's no use asking me. If you really want to get in, ask a teacher.",
   "box": "message"
  },
  {
   "id": "ev0329-45",
   "jp": "あううぅ‥‥非の打ち所のない正論でやんす。",
-  "en": "",
+  "en": "Hauuugh... I can't find a single hole in that argument, pardner.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0329-47",
   "jp": "‥‥しょうがないなあ。\\n僕も頼んであげるけど、期待しないでよ。",
-  "en": "",
+  "en": "...Oh, all right. I'll ask him too, but don't get your hopes up.",
   "box": "message"
  },
  {
   "id": "ev0329-50",
   "jp": "あの、警備員さん‥‥",
-  "en": "",
+  "en": "Um, excuse me, sir...",
   "box": "message"
  },
  {
   "id": "ev0329-51",
   "jp": "ダメです。",
-  "en": "",
+  "en": "No.",
   "box": "message",
   "speaker": "警備員"
  },
  {
   "id": "ev0329-53",
   "jp": "あっさり折れた！",
-  "en": "",
+  "en": "Ya folded just like that!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0329-54",
   "jp": "それにしても、研究棟の禁断のエリアには\\nどんな秘密が隠されているんすかねえ‥‥？",
-  "en": "",
+  "en": "Still, I wonder what kinda secrets are hidden in the Research Building's forbidden area...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0329-56",
   "jp": "まあ、わからないうちが花なのかもよ。\\n実際に入ってみたらガッカリってこともあり得るし。",
-  "en": "",
+  "en": "Well, maybe it's best while it's still a mystery. If you actually got in, it could turn out to be a letdown.",
   "box": "message"
  },
  {
   "id": "ev0329-58",
   "jp": "でも、いつの日か、\\nその謎を解いてみせましょうぞ、私たちの手で！",
-  "en": "",
+  "en": "But someday, we shall unravel that mystery, with our own hands!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0329-59",
   "jp": "‥‥たち？\\n（仲間に入れられてる！？）",
-  "en": "",
+  "en": "...\"We\"? (She's counting me in on this!?)",
   "box": "message"
  },
  {
   "id": "ev0329-146",
   "jp": "ムリ",
-  "en": "",
+  "en": "Not happening",
   "box": "choice"
  },
  {
   "id": "ev0329-147",
   "jp": "先生の許可を",
-  "en": "",
+  "en": "Get a teacher's permission",
   "box": "choice"
  },
  {
   "id": "ev0329-148",
   "jp": "頼んであげるよ",
-  "en": "",
+  "en": "I'll ask him too",
   "box": "choice"
  }
 ]

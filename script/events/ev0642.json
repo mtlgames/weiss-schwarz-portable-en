@@ -2,117 +2,117 @@
  {
   "id": "ev0642-18",
   "jp": "ねえ、ちょっといいかな？",
-  "en": "",
+  "en": "Hey, do you have a second?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0642-24",
   "jp": "僕になにか用？",
-  "en": "",
+  "en": "Did you need something from me?",
   "box": "message"
  },
  {
   "id": "ev0642-26",
   "jp": "えーとね‥‥これ、食べてほしいなと思って。",
-  "en": "",
+  "en": "Umm, you see... I was hoping you'd eat this.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0642-28",
   "jp": "それって、チーズケーキ？\\n‥‥もしかして、僕に？",
-  "en": "",
+  "en": "Is that cheesecake? ...Wait, is it for me?",
   "box": "message"
  },
  {
   "id": "ev0642-29",
   "jp": "さっき家庭科の授業で作りすぎちゃったから‥‥。\\nよかったら、もらってくれないかなあ、なんて。",
-  "en": "",
+  "en": "I made too much in home ec just now... So I was thinking, maybe you could take some, if you'd like.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0642-31",
   "jp": "ありがとう！　ちょうどお腹すいてたんだ。",
-  "en": "",
+  "en": "Thank you! I was just getting hungry.",
   "box": "message"
  },
  {
   "id": "ev0642-32",
   "jp": "えへへ、それならよかった。\\n作ったかいがあったってものだよ！",
-  "en": "",
+  "en": "Ehehe, I'm glad. That makes it all worth it!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0642-34",
   "jp": "それじゃ、私はもう行くね！",
-  "en": "",
+  "en": "Well, I'll be going now!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0642-37",
   "jp": "（よっし！　今日のおやつはこれで決まりだ。）",
-  "en": "",
+  "en": "(All right! That takes care of today's snack.)",
   "box": "message"
  },
  {
   "id": "ev0642-38",
   "jp": "（とにかく、涼花に感謝だな。）",
-  "en": "",
+  "en": "(Anyway, I owe Suzuka a big thanks.)",
   "box": "message"
  },
  {
   "id": "ev0642-39",
   "jp": "ごめん、涼花‥‥。\\n気持ちはうれしいけど、腹の調子が悪くて‥‥。",
-  "en": "",
+  "en": "Sorry, Suzuka... It's really nice of you, but my stomach's not feeling too good...",
   "box": "message"
  },
  {
   "id": "ev0642-40",
   "jp": "そ、そうなんだ‥‥。\\nちょっとお節介だったね、私‥‥。",
-  "en": "",
+  "en": "O-Oh, I see... I guess I was being a little pushy...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0642-42",
   "jp": "涼花は悪くないって！\\n体調崩しちゃった僕が悪いんだし。",
-  "en": "",
+  "en": "You didn't do anything wrong, Suzuka! It's my own fault for getting sick.",
   "box": "message"
  },
  {
   "id": "ev0642-43",
   "jp": "そっか‥‥。うん、わかった。\\nなら、また元気な時に食べてもらうって事で。",
-  "en": "",
+  "en": "I see... Yeah, okay. Then I'll have you eat some another time, when you're feeling better.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0642-44",
   "jp": "あ、それじゃあ、私はもう行くね。",
-  "en": "",
+  "en": "Ah, well then, I'll be going now.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0642-47",
   "jp": "（‥‥うう、涼花のケーキ‥‥\\n　食べたかったなあ‥‥）",
-  "en": "",
+  "en": "(...Ugh, Suzuka's cake... I really wanted to eat it...)",
   "box": "message"
  },
  {
   "id": "ev0642-48",
   "jp": "（‥‥とにかく今は早く体調を戻さないと‥‥。\\n　うっ！　またお腹の調子が‥‥！？）",
-  "en": "",
+  "en": "(...Anyway, I've got to get better soon... Urk! My stomach's acting up again...!?)",
   "box": "message"
  },
  {
   "id": "ev0642-138",
   "jp": "もらう",
-  "en": "",
+  "en": "Take it",
   "box": "choice"
  }
 ]

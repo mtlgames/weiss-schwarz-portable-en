@@ -2,46 +2,46 @@
  {
   "id": "ev0319-34",
   "jp": "僕はみんなを守りたかった。\\n史緒ちゃんも、この学園の人たちも‥‥",
-  "en": "",
+  "en": "I wanted to protect everyone. You, Shio-chan, and all the people at this academy...",
   "box": "message"
  },
  {
   "id": "ev0319-49",
   "jp": "ふふっ、生け贄になるのは敗者だけじゃないわ‥‥。\\nこの戦いを見届けた立会人もまた然り‥‥。",
-  "en": "",
+  "en": "Hehe, and the loser isn't the only sacrifice... The same goes for the witnesses who saw this battle through...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0319-51",
   "jp": "先生たちが‥‥倒れて‥‥。",
-  "en": "",
+  "en": "The teachers are... collapsing...",
   "box": "message"
  },
  {
   "id": "ev0319-54",
   "jp": "西田‥‥先生‥‥。",
-  "en": "",
+  "en": "Nishida... -sensei...",
   "box": "message"
  },
  {
   "id": "ev0319-57",
   "jp": "注意して、{given}君！\\nヘルト・ゼーレンが来るよ！",
-  "en": "",
+  "en": "Watch out, {given}-kun! Held Seelen is coming!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0319-60",
   "jp": "ヘビが出るか、ジャが出るか‥‥。",
-  "en": "",
+  "en": "Is it gonna be a snake, or is it gonna be a serpent...?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0319-62",
   "jp": "（それじゃ、ヘビしか出ないよ、史緒ちゃん‥‥。）",
-  "en": "",
+  "en": "(It's a snake either way, Shio-chan...)",
   "box": "message"
  }
 ]

@@ -10,66 +10,66 @@
  {
   "id": "ev0207-27",
   "jp": "ああ、襟沢先輩。はい、なんですか？",
-  "en": "",
+  "en": "Oh, Erizawa-senpai. Yes, what is it?",
   "box": "message"
  },
  {
   "id": "ev0207-28",
   "jp": "あのさ、今日はバレンタインデーだろ‥‥？\\nだから、{p1}にやるよ。",
-  "en": "",
+  "en": "Look, today's Valentine's Day, right...? So this is for you, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0207-30",
   "jp": "えっ？　僕にチョコですか！？",
-  "en": "",
+  "en": "Huh? You're giving me chocolate!?",
   "box": "message"
  },
  {
   "id": "ev0207-31",
   "jp": "なんだよ、その意外そうなリアクションは？",
-  "en": "",
+  "en": "Hey, what're ya lookin' so surprised for?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0207-33",
   "jp": "ははは‥‥いや、だって、\\n先輩がチョコを買う姿が想像できなくて‥‥。",
-  "en": "",
+  "en": "Hahaha... Well, I mean, I just can't picture you buying chocolate, senpai...",
   "box": "message"
  },
  {
   "id": "ev0207-34",
   "jp": "そーゆーことは、思っても言わないよーにな。\\n‥‥あたしだって、恥ずかしかったんだからよ。",
-  "en": "",
+  "en": "Even if ya think that, ya don't say it out loud, got it? ...It was embarrassin' for me too, y'know.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0207-36",
   "jp": "と、とにかく、早く受け取れって。",
-  "en": "",
+  "en": "A-Anyway, hurry up and take it already.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0207-38",
   "jp": "あ、はい。ありがとうございます。嬉しいです！",
-  "en": "",
+  "en": "Ah, okay. Thank you very much. I'm so happy!",
   "box": "message"
  },
  {
   "id": "ev0207-39",
   "jp": "喜んでもらえてよかったぜ。\\n‥‥んじゃ、またな、{p1}。",
-  "en": "",
+  "en": "Glad ya like it. ...Well, see ya, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0207-41",
   "jp": "（襟沢先輩からバレンタインをもらえるとはな‥‥。\\n　市販のチョコとは言え、嬉しいよ、ほんと。）",
-  "en": "",
+  "en": "(I never thought I'd get a Valentine from Erizawa-senpai... It may be store-bought chocolate, but I'm really happy.)",
   "box": "message"
  }
 ]

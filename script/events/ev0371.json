@@ -2,178 +2,178 @@
  {
   "id": "ev0371-20",
   "jp": "（化学のあとは音楽か‥‥。\\n　移動教室２連チャンはキツいモノがあるよな。）",
-  "en": "",
+  "en": "(Chemistry, and then music... Two classes in a row in other rooms is pretty rough.)",
   "box": "message"
  },
  {
   "id": "ev0371-23",
   "jp": "（もう少し考えて、時間割を決めてくれって\\n　言いたくなるよ、ほんと。）",
-  "en": "",
+  "en": "(Makes me want to tell them to put a little more thought into the timetable, seriously.)",
   "box": "message"
  },
  {
   "id": "ev0371-24",
   "jp": "（とにかく、いったん教室に戻らないと‥‥。\\n　‥‥ん？）",
-  "en": "",
+  "en": "(Anyway, I need to get back to the classroom first... ...Hm?)",
   "box": "message"
  },
  {
   "id": "ev0371-25",
   "jp": "やあ、アリア。次の時間、化学の授業？",
-  "en": "",
+  "en": "Hey, Aria. Do you have chemistry next?",
   "box": "message"
  },
  {
   "id": "ev0371-27",
   "jp": "いや、ブラックホールと時間についての講義だ。",
-  "en": "",
+  "en": "No, a lecture on black holes and time.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0371-29",
   "jp": "講義って‥‥もしかして、アリアがするの？",
-  "en": "",
+  "en": "A lecture...? Wait, are you the one giving it, Aria?",
   "box": "message"
  },
  {
   "id": "ev0371-30",
   "jp": "そういうことだ。\\n研究棟の職員からの要請での。",
-  "en": "",
+  "en": "That is so. It was requested by the staff of the Research Building.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0371-32",
   "jp": "本当にアリアに講義なんてできるの？",
-  "en": "",
+  "en": "Can you really give a lecture, Aria?",
   "box": "message"
  },
  {
   "id": "ev0371-33",
   "jp": "なにを言うか、失礼な！",
-  "en": "",
+  "en": "What are you saying? How rude!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0371-35",
   "jp": "ああ、ごめんよ。‥‥でも、心配でさあ。",
-  "en": "",
+  "en": "Ah, sorry. ...But I can't help worrying.",
   "box": "message"
  },
  {
   "id": "ev0371-36",
   "jp": "心配は無用だ。わたしを信じよ、{given}。",
-  "en": "",
+  "en": "Your worry is needless. Have faith in me, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0371-38",
   "jp": "おっと、もうこんな時間か‥‥。\\nでは、行ってくるぞ、{given}。",
-  "en": "",
+  "en": "Oh dear, is it that time already...? Then I am off, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0371-40",
   "jp": "ああ、行ってらっしゃい。",
-  "en": "",
+  "en": "Yeah, have a good one.",
   "box": "message"
  },
  {
   "id": "ev0371-41",
   "jp": "（しっかし、高校生が講義だなんて、\\n　さすが超天才、頼まれることが違うよな‥‥。）",
-  "en": "",
+  "en": "(Still, a high schooler giving a lecture... The things people ask of a super genius really are different...)",
   "box": "message"
  },
  {
   "id": "ev0371-42",
   "jp": "職員からの要請だなんて、すごいな、アリアは。",
-  "en": "",
+  "en": "A request from the staff? You're amazing, Aria.",
   "box": "message"
  },
  {
   "id": "ev0371-43",
   "jp": "そうか？　すごいか、わたしは。\\nきゃははっ、褒められたのだ！　うれしいのだ！",
-  "en": "",
+  "en": "Am I? Am I amazing? Kyahaha, I was praised! I am so happy!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0371-45",
   "jp": "ははは、とにかく、頑張りなよ。",
-  "en": "",
+  "en": "Hahaha. Well, anyway, good luck.",
   "box": "message"
  },
  {
   "id": "ev0371-46",
   "jp": "うむ、無論だ！",
-  "en": "",
+  "en": "Mm, but of course!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0371-47",
   "jp": "ブラックホールと時間かあ‥‥。\\n面白そうな内容だね。僕も受けてみたいなあ。",
-  "en": "",
+  "en": "Black holes and time, huh...? Sounds interesting. I'd like to sit in on that, too.",
   "box": "message"
  },
  {
   "id": "ev0371-48",
   "jp": "今回は世界屈指の大学教授やら研究員らが\\n対象の講義だからのう‥‥。",
-  "en": "",
+  "en": "This time, the lecture is meant for the world's leading university professors and researchers, you see...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0371-50",
   "jp": "そっかあ‥‥。\\nそれじゃ、僕には到底理解できないね‥‥。",
-  "en": "",
+  "en": "I see... Then there's no way I'd ever understand it...",
   "box": "message"
  },
  {
   "id": "ev0371-51",
   "jp": "悲しむでない。興味があるのなら、\\nあとで{given}向けの個人講義をしてやろう{i:ea4f}",
-  "en": "",
+  "en": "Do not be sad. If it interests you, I shall give you a private lecture later, made just for you, {given}{i:ea4f}",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0371-52",
   "jp": "あ、ありがとう、アリア。\\n（顔が近いよ‥‥。）",
-  "en": "",
+  "en": "Th-Thanks, Aria. (Your face is too close...)",
   "box": "message"
  },
  {
   "id": "ev0371-53",
   "jp": "（しっかし、大学教授に講義だなんて、\\n　さすが超天才、頼まれることが違うよな‥‥。）",
-  "en": "",
+  "en": "(Still, lecturing university professors... The things people ask of a super genius really are different...)",
   "box": "message"
  },
  {
   "id": "ev0371-54",
   "jp": "（つーか、アリアって、\\n　なんで学校に通ってるんだろ‥‥？）",
-  "en": "",
+  "en": "(Come to think of it, why does Aria even go to school...?)",
   "box": "message"
  },
  {
   "id": "ev0371-145",
   "jp": "アリアにできるの？",
-  "en": "",
+  "en": "Can you really do that, Aria?",
   "box": "choice"
  },
  {
   "id": "ev0371-146",
   "jp": "すごいな、アリアは",
-  "en": "",
+  "en": "You're amazing, Aria",
   "box": "choice"
  },
  {
   "id": "ev0371-147",
   "jp": "僕も受けてみたいな",
-  "en": "",
+  "en": "I'd like to sit in, too",
   "box": "choice"
  }
 ]

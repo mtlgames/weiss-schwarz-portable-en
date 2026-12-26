@@ -2,156 +2,156 @@
  {
   "id": "ev0522-22",
   "jp": "{family}君！　助けてください！",
-  "en": "",
+  "en": "{family}-kun! Please help me!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0522-26",
   "jp": "ちょっ！　呉尾先輩、どうしたんですか？\\n大丈夫ですか？　落ち着いてください！",
-  "en": "",
+  "en": "Whoa! Kureo-senpai, what's wrong? Are you all right? Please, calm down!",
   "box": "message"
  },
  {
   "id": "ev0522-28",
   "jp": "アレクサンドロスが大変なんです！",
-  "en": "",
+  "en": "Something terrible has happened to Alexandros!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0522-29",
   "jp": "そういえば、動物たちの姿が見えませんね。",
-  "en": "",
+  "en": "Now that you mention it, I don't see your animals anywhere.",
   "box": "message"
  },
  {
   "id": "ev0522-30",
   "jp": "プトレマイオスはアレクサンドロスのそばで\\n様子を見てくれています。付いてきてくれますか！？",
-  "en": "",
+  "en": "Ptolemaios is at Alexandros's side, watching over him. Will you please come with me!?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0522-32",
   "jp": "大丈夫か！？　アレクサンドロス！？\\n（うわっ！　‥‥すごい顔色が悪いぞ。）",
-  "en": "",
+  "en": "Are you okay, Alexandros!? (Whoa! ...He looks awful.)",
   "box": "message"
  },
  {
   "id": "ev0522-34",
   "jp": "アッ‥‥。",
-  "en": "",
+  "en": "Eek...",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0522-35",
   "jp": "お腹が痛い、と言っています！\\nどうしよう？",
-  "en": "",
+  "en": "He says his stomach hurts! Oh, what should I do?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0522-36",
   "jp": "呉尾先輩！　研究棟の医療班に看てもらいましょう！\\n僕がアレクサンドロスを連れていきます。",
-  "en": "",
+  "en": "Kureo-senpai! Let's have the medical team in the Research Building take a look at him! I'll carry Alexandros.",
   "box": "message"
  },
  {
   "id": "ev0522-37",
   "jp": "お、お願いします‥‥。",
-  "en": "",
+  "en": "P-Please do...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0522-38",
   "jp": "すみません！　急患なんです！",
-  "en": "",
+  "en": "Excuse me! It's an emergency!",
   "box": "message"
  },
  {
   "id": "ev0522-39",
   "jp": "（‥‥医療班の医師は、僕が猿を連れてきたことに\\n　面食らっていたが、治療を了承してくれた。）",
-  "en": "",
+  "en": "(...The medical team's doctor was taken aback when I showed up with a monkey, but he agreed to treat him.)",
   "box": "message"
  },
  {
   "id": "ev0522-40",
   "jp": "先輩、アレクサンドロスはきっと大丈夫ですから。",
-  "en": "",
+  "en": "Senpai, I'm sure Alexandros will be all right.",
   "box": "message"
  },
  {
   "id": "ev0522-43",
   "jp": "終わりました。\\n彼は無事ですよ！",
-  "en": "",
+  "en": "All done. He's going to be fine!",
   "box": "message",
   "speaker": "医師"
  },
  {
   "id": "ev0522-45",
   "jp": "よかった！　アレクサンドロス！",
-  "en": "",
+  "en": "Thank goodness! Alexandros!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0522-46",
   "jp": "いやあ、見当たらないなあと思っていたんですよ。\\nゲンかつぎに買ったカツサンド型のＵＳＢ。",
-  "en": "",
+  "en": "Man, I was wondering where that had gone. My USB drive shaped like a cutlet sandwich. I bought it for luck.",
   "box": "message"
  },
  {
   "id": "ev0522-47",
   "jp": "本当にご迷惑をおかけしました。\\nこら、アレクサンドロス。謝りなさい。",
-  "en": "",
+  "en": "I am so very sorry for all the trouble. Alexandros, apologize this instant.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0522-48",
   "jp": "こちらこそ、\\n紛らわしいものを持っていたのがいけないんです。",
-  "en": "",
+  "en": "No, I'm sorry. It's my fault for having something so confusing.",
   "box": "message"
  },
  {
   "id": "ev0522-49",
   "jp": "しかし、アレクサンドロスよ。\\nお前は食い意地が張っているなあ。",
-  "en": "",
+  "en": "Still, Alexandros, buddy, you'll really eat anything, won't you?",
   "box": "message"
  },
  {
   "id": "ev0522-50",
   "jp": "私、パニックになってしまって‥‥。\\n{family}君がいなかったらと思うと。",
-  "en": "",
+  "en": "I was in such a panic... When I think of what might have happened if you had not been there, {family}-kun...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0522-51",
   "jp": "本当に‥‥本当にありがとうございました。",
-  "en": "",
+  "en": "Thank you... Thank you, truly.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0522-53",
   "jp": "大丈夫ですよ。\\nそれより今夜は彼を養生させてあげてくださいね。",
-  "en": "",
+  "en": "It's all right. More importantly, make sure he gets plenty of rest tonight.",
   "box": "message"
  },
  {
   "id": "ev0522-55",
   "jp": "（一時はどうなることかと思ったけど‥‥。\\n　本当によかったよ。）",
-  "en": "",
+  "en": "(I didn't know how things would turn out for a while there... I'm really glad he's okay.)",
   "box": "message"
  },
  {
   "id": "ev0522-56",
   "jp": "（このＵＳＢの中のデータは消えちゃったけど。\\n　‥‥そして、臭い。）",
-  "en": "",
+  "en": "(The data on this USB drive is gone, though. ...And it stinks.)",
   "box": "message"
  }
 ]

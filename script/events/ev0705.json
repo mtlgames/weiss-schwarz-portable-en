@@ -2,143 +2,143 @@
  {
   "id": "ev0705-22",
   "jp": "{family}君！\\n要油断禁止！",
-  "en": "",
+  "en": "{family}-kun! Carelessness is prohibited!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0705-26",
   "jp": "え‥‥？　ど、どうしたの天珀さん。\\n僕、今日なにかしたっけ？",
-  "en": "",
+  "en": "Huh...? Wh-What's the matter, Ameku-san? Did I do something today?",
   "box": "message"
  },
  {
   "id": "ev0705-28",
   "jp": "掃除だって、ちゃんと出来てたはずだよ。",
-  "en": "",
+  "en": "I'm pretty sure I did the cleaning right, too.",
   "box": "message"
  },
  {
   "id": "ev0705-29",
   "jp": "ち、違います！\\n気を引き締めてもらう為の激励よ、今のは！",
-  "en": "",
+  "en": "N-No, that's not it! I was trying to encourage you to stay focused!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0705-30",
   "jp": "げ、激励！？\\n（雷‥‥に思えたのは今までの積み重ねのせい？）",
-  "en": "",
+  "en": "E-Encouragement!? (Did it feel like I was getting chewed out... because of all the times before?)",
   "box": "message"
  },
  {
   "id": "ev0705-31",
   "jp": "そう。今の時期、色々な行事が多く、\\nそれに伴って誘惑の類もまた多いでしょ。",
-  "en": "",
+  "en": "Yes. There are many events at this time of year, and with them come just as many temptations.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0705-32",
   "jp": "特に、{family}君は学園に来て日も浅いので、\\nその雰囲気に飲まれないかと不安視しているわ。",
-  "en": "",
+  "en": "You especially, {family}-kun, have not been at the academy long, so I worry you may be swallowed up by the mood.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0705-33",
   "jp": "なので、他の生徒以上にあなたには地に足をつけた\\n生活を送るよう心掛けてほしいのよ。",
-  "en": "",
+  "en": "That is why I want you, more than the other students, to make a point of living with your feet on the ground.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0705-34",
   "jp": "そ、そっか‥‥てっきりまたなにか\\n失敗したのかと思って驚いちゃったよ。",
-  "en": "",
+  "en": "O-Oh... I was startled. I was sure I'd messed something up again.",
   "box": "message"
  },
  {
   "id": "ev0705-35",
   "jp": "だから！　怒ってなんかないって！",
-  "en": "",
+  "en": "I'm telling you! I am not angry!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0705-36",
   "jp": "ああ、ゴメンゴメン。\\n（いまのは怒ったよね、確実に。）",
-  "en": "",
+  "en": "Oh, sorry, sorry. (Okay, that time she was definitely angry.)",
   "box": "message"
  },
  {
   "id": "ev0705-38",
   "jp": "わ、私って‥‥そんなに怒ってるイメージなの？\\n{family}君の中では‥‥。",
-  "en": "",
+  "en": "D-Do I... really seem that angry all the time? In your mind, {family}-kun...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0705-39",
   "jp": "あ、いや、そうじゃないよ。どちらかというと、\\n僕がしっかりしてないのが原因だと思うし。",
-  "en": "",
+  "en": "Oh, no, that's not it. If anything, I think the reason is that I don't have my act together.",
   "box": "message"
  },
  {
   "id": "ev0705-41",
   "jp": "そ、そう‥‥なら、いいのだけれど。",
-  "en": "",
+  "en": "O-Oh... Well, if that's the case, fine.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0705-42",
   "jp": "（出会った頃に比べたら、ずいぶん怒られる回数も\\n　少なくなったと思うけど‥‥。）",
-  "en": "",
+  "en": "(I do think I get scolded a lot less than when we first met, though...)",
   "box": "message"
  },
  {
   "id": "ev0705-43",
   "jp": "でも、気を引き締めつつ\\nイベントを楽しむってのはアリだよね。",
-  "en": "",
+  "en": "But it's okay to enjoy the events as long as I stay focused, right?",
   "box": "message"
  },
  {
   "id": "ev0705-44",
   "jp": "そうね。節度さえ常に\\n胸に留めておいてくれれば、問題はないのよ。",
-  "en": "",
+  "en": "Yes. As long as you always keep moderation in mind, there is no problem.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0705-45",
   "jp": "そっか、やっぱりそうでなくちゃ。",
-  "en": "",
+  "en": "Great, that's how it should be.",
   "box": "message"
  },
  {
   "id": "ev0705-46",
   "jp": "期待しているわよ。\\nガッカリさせないでね。",
-  "en": "",
+  "en": "I have high expectations of you. Don't disappoint me.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0705-47",
   "jp": "ははは、善処するよ。",
-  "en": "",
+  "en": "Ahaha, I'll do what I can.",
   "box": "message"
  },
  {
   "id": "ev0705-48",
   "jp": "（‥‥と、こんな話を天珀さんとした。）",
-  "en": "",
+  "en": "(...And that's the talk I had with Ameku-san.)",
   "box": "message"
  },
  {
   "id": "ev0705-49",
   "jp": "（天珀さんを失望させないようにしないとな。\\n　要生活管理！　‥‥なんてね。）",
-  "en": "",
+  "en": "(I'd better not let Ameku-san down. Manage your lifestyle! ...Just kidding.)",
   "box": "message"
  }
 ]

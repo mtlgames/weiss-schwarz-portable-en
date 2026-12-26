@@ -2,79 +2,79 @@
  {
   "id": "ev0588-19",
   "jp": "（寝坊したーー！）",
-  "en": "",
+  "en": "(I overslept!!)",
   "box": "message"
  },
  {
   "id": "ev0588-23",
   "jp": "おっ、{p1}じゃねえか？\\nそんなに急いでどうしたんだ？",
-  "en": "",
+  "en": "Oh, if it ain't {p1}. What's the big hurry?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0588-25",
   "jp": "先輩こそ落ち着きすぎですよ。\\nもうすぐ授業始まっちゃうんですから！",
-  "en": "",
+  "en": "You're the one who's way too calm, senpai. Class is about to start!",
   "box": "message"
  },
  {
   "id": "ev0588-26",
   "jp": "ああ、そういうことね。\\n‥‥それにしてもお前‥‥。",
-  "en": "",
+  "en": "Ahh, so that's what this is about. ...But man, you...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0588-27",
   "jp": "クックックッ！　ダハハ！",
-  "en": "",
+  "en": "Heh heh heh! Dahaha!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0588-28",
   "jp": "えっ？　なんすか？",
-  "en": "",
+  "en": "Huh? What is it?",
   "box": "message"
  },
  {
   "id": "ev0588-29",
   "jp": "何だよその髪型！？　アバンギャルド過ぎるだろ！\\nこれぞまさしくパンクだな！",
-  "en": "",
+  "en": "What's with that hair!? That's way too avant-garde! Now that's what I call punk!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0588-30",
   "jp": "うげっ！　そんなに寝癖やばいですか？\\n（ろくに準備もせずに飛び出しちゃったからな。）",
-  "en": "",
+  "en": "Ack! Is my bedhead that bad? (Well, I did fly out the door without really getting ready.)",
   "box": "message"
  },
  {
   "id": "ev0588-31",
   "jp": "お前、今日はずっとその髪型でいろよ？\\nまた見物しに行くからさ。",
-  "en": "",
+  "en": "You're keepin' that hair all day today, got it? I'll come by for another look.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0588-32",
   "jp": "ぜってー、髪の毛、とかしたりするんじゃねえぞ？",
-  "en": "",
+  "en": "Don't ya dare comb it or anythin', ya hear?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0588-33",
   "jp": "そ、そんなあ。",
-  "en": "",
+  "en": "N-No way...",
   "box": "message"
  },
  {
   "id": "ev0588-34",
   "jp": "（終日、学校の皆から髪型を絶賛された‥‥。\\n　だったら皆、明日から真似してくれよな！）",
-  "en": "",
+  "en": "(All day long, everyone at school raved about my hair... If it's that great, then you all copy it starting tomorrow!)",
   "box": "message"
  }
 ]

@@ -2,53 +2,53 @@
  {
   "id": "ev0489-23",
   "jp": "{family}君か。",
-  "en": "",
+  "en": "Ah, {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0489-25",
   "jp": "これから稽古に行くの？",
-  "en": "",
+  "en": "Are you going to training now?",
   "box": "message"
  },
  {
   "id": "ev0489-26",
   "jp": "ああ。大会が近いので、\\n指南をしに行こうと思っていたところなんだ。",
-  "en": "",
+  "en": "Yes. There is a tournament soon, so I was about to go and coach them.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0489-27",
   "jp": "皆も気合いが入っていて、いい調子なんだ。\\n全国大会出場も狙えるだろう。",
-  "en": "",
+  "en": "They are all in high spirits, and in good form. They may well be able to reach the nationals.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0489-28",
   "jp": "柴さんの指導のおかげだね。",
-  "en": "",
+  "en": "That's thanks to your coaching, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0489-29",
   "jp": "いや。彼女たちの努力の賜物だよ。\\nそれでは、失礼するよ。",
-  "en": "",
+  "en": "No. It is the fruit of their own efforts. Now then, please excuse me.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0489-31",
   "jp": "うん。稽古、頑張って！",
-  "en": "",
+  "en": "Okay. Good luck with the training!",
   "box": "message"
  },
  {
   "id": "ev0489-33",
   "jp": "体力が少し上がった",
-  "en": "",
+  "en": "Stamina rose a little",
   "box": "message"
  }
 ]

@@ -2,331 +2,331 @@
  {
   "id": "ev0771-21",
   "jp": "{given}さん、\\n大ニュースっすよ、大ニュース！",
-  "en": "",
+  "en": "{given}-san, big news! Big news!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0771-25",
   "jp": "大ニュースってなに、{eg}？",
-  "en": "",
+  "en": "What's the big news, {eg}?",
   "box": "message"
  },
  {
   "id": "ev0771-27",
   "jp": "実はですね‥‥学園主催の早朝ＺＡＺＥＮ\\nプログラムが、今度行われるそうなんすよ！",
-  "en": "",
+  "en": "Well, ya see... they say the academy's gonna be holdin' an early-morning ZAZEN program!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0771-28",
   "jp": "（‥‥出来ればあんまり\\n　関わりたくないなあ。しかも早朝。）",
-  "en": "",
+  "en": "(...I'd rather not get involved in this if I can help it. And early in the morning, no less.)",
   "box": "message"
  },
  {
   "id": "ev0771-29",
   "jp": "これはもう、和の心を知るために\\n絶対参加必須っすよ！　必須！",
-  "en": "",
+  "en": "We absolutely must take part in this, to learn the spirit of Japan! It's a must!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0771-30",
   "jp": "へえ。じゃあ頑張ってね。",
-  "en": "",
+  "en": "Huh. Well, good luck with that.",
   "box": "message"
  },
  {
   "id": "ev0771-31",
   "jp": "ほへ？　なにを言ってるんすか？\\nもちろん{given}さんも参加っすよね？",
-  "en": "",
+  "en": "Hweh? What are ya talkin' about? You're comin' too, right, {given}-san?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0771-32",
   "jp": "あ、いや、僕は‥‥。",
-  "en": "",
+  "en": "Oh, no, I'm...",
   "box": "message"
  },
  {
   "id": "ev0771-33",
   "jp": "参加すると思って、もう申し込んでおいたっすよ。\\n私と{given}さんのふたり分。",
-  "en": "",
+  "en": "I figured you'd come, so I already signed us up. One for me and one for you, {given}-san.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0771-34",
   "jp": "ええ～っ！？\\n（し、しまった‥‥これでは逃げられない。）",
-  "en": "",
+  "en": "Whaaat!? (D-Damn it... Now there's no getting out of it.)",
   "box": "message"
  },
  {
   "id": "ev0771-35",
   "jp": "では、ふたりそろって‥‥\\nレッツ・ＺＡＺＥＮっす♪",
-  "en": "",
+  "en": "Now then, the two of us together... Let's ZAZEN♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0771-37",
   "jp": "（こんなわけで、僕は半ば強制的に早起きして\\n　会場の体育館に向かうことになった‥‥。）",
-  "en": "",
+  "en": "(And so, half by force, I ended up getting up early and heading for the gym, where it was being held...)",
   "box": "message"
  },
  {
   "id": "ev0771-38",
   "jp": "（‥‥が、そこには‥‥。）",
-  "en": "",
+  "en": "(...But when I got there...)",
   "box": "message"
  },
  {
   "id": "ev0771-39",
   "jp": "あれ？　僕たちと‥‥柴さんだけなの？\\n先生とかは？",
-  "en": "",
+  "en": "Huh? It's just us and... Shiba-san? Where's the teacher?",
   "box": "message"
  },
  {
   "id": "ev0771-41",
   "jp": "あ、いや‥‥担当の先生には、\\n先程調子が悪くて欠席するとの連絡を受けている。",
-  "en": "",
+  "en": "Oh, well... The teacher in charge sent word a short while ago that he is unwell and will be absent.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0771-43",
   "jp": "そっか、じゃあ柴さんが‥‥。",
-  "en": "",
+  "en": "I see. Then you, Shiba-san, are going to...",
   "box": "message"
  },
  {
   "id": "ev0771-44",
   "jp": "ああ、その先生の代わりだ。\\n今日はよろしくな、{family}君、江賀さん。",
-  "en": "",
+  "en": "Yes, I am here in his place. I look forward to today, {family}-kun, Ega-san.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0771-46",
   "jp": "はいっす♪\\nご指導よろしくお願いします、美波先輩！",
-  "en": "",
+  "en": "Yes, ma'am♪ We're in your hands, Minami-senpai!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0771-48",
   "jp": "よろしくね。\\n（これは、うかつに気が抜けないぞ。）",
-  "en": "",
+  "en": "Thanks for doing this. (I'd better not let my guard down.)",
   "box": "message"
  },
  {
   "id": "ev0771-49",
   "jp": "（こうして、３人だけの\\n　プログラムが開始された。）",
-  "en": "",
+  "en": "(And so the program began, with just the three of us.)",
   "box": "message"
  },
  {
   "id": "ev0771-51",
   "jp": "‥‥‥‥。\\n（うう、足がしびれてきた‥‥。）",
-  "en": "",
+  "en": "...... (Ugh, my legs are going numb...)",
   "box": "message"
  },
  {
   "id": "ev0771-53",
   "jp": "‥‥‥‥。\\n（さすが柴さん‥‥わずかな油断も見逃さない。）",
-  "en": "",
+  "en": "...... (That's Shiba-san for you... She doesn't miss even the slightest lapse.)",
   "box": "message"
  },
  {
   "id": "ev0771-54",
   "jp": "‥‥‥‥。\\n（一礼‥‥っと。）",
-  "en": "",
+  "en": "...... (One bow... there.)",
   "box": "message"
  },
  {
   "id": "ev0771-55",
   "jp": "‥‥‥‥。\\n（にしても、{eg}すごい集中力だな。）",
-  "en": "",
+  "en": "...... (Still, {eg}'s concentration is incredible.)",
   "box": "message"
  },
  {
   "id": "ev0771-56",
   "jp": "‥‥‥‥。\\n（一度も叩かれてないし‥‥。）",
-  "en": "",
+  "en": "...... (She hasn't been struck even once...)",
   "box": "message"
  },
  {
   "id": "ev0771-57",
   "jp": "む‥‥！",
-  "en": "",
+  "en": "Hm...!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0771-58",
   "jp": "‥‥‥‥。\\n（いけね‥‥僕も集中しないと。）",
-  "en": "",
+  "en": "...... (Oops... I've got to concentrate, too.)",
   "box": "message"
  },
  {
   "id": "ev0771-59",
   "jp": "‥‥‥‥。\\n（柴さんに叩かれると、かなり痛いんだよね。）",
-  "en": "",
+  "en": "...... (It really hurts when Shiba-san strikes you.)",
   "box": "message"
  },
  {
   "id": "ev0771-60",
   "jp": "‥‥‥‥。\\n（う‥‥今度こそ無心に‥‥。）",
-  "en": "",
+  "en": "...... (Ngh... This time I'll clear my mind for sure...)",
   "box": "message"
  },
  {
   "id": "ev0771-61",
   "jp": "ふう、やっと終わったかあ～。",
-  "en": "",
+  "en": "Phew, it's finally over...",
   "box": "message"
  },
  {
   "id": "ev0771-62",
   "jp": "ふたりとも、おつかれさま。\\nどうだったか、心の修練にはなったかな？",
-  "en": "",
+  "en": "Well done, both of you. What do you say? Did it serve as training for the spirit?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0771-64",
   "jp": "うん、最初は難しかったけど、途中からは\\n段々と慣れてきたって感じかな。",
-  "en": "",
+  "en": "Yeah, it was hard at first, but I guess I gradually got used to it partway through.",
   "box": "message"
  },
  {
   "id": "ev0771-65",
   "jp": "バッチリっすよ♪\\nすごい楽しかったっす♪",
-  "en": "",
+  "en": "It was perfect♪ I had a ton of fun♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0771-66",
   "jp": "楽しい‥‥か。ふふっ、確かに江賀さんは\\nかなり無の境地に近づいていたように見えたかな。",
-  "en": "",
+  "en": "Fun, you say... Heh, it did indeed look to me as though Ega-san was drawing quite close to a state of nothingness.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0771-67",
   "jp": "和の心意気、たっぷり感じとれたからね！\\n美波先輩、感謝っす。",
-  "en": "",
+  "en": "'Cause I got to soak up tons of the spirit of Japan! Thank you, Minami-senpai.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0771-68",
   "jp": "僕も、普段とは違ってシャキっとした気分だよ。\\nありがとう、柴さん。",
-  "en": "",
+  "en": "I feel more alert than usual, too. Thank you, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0771-69",
   "jp": "ああ、こちらこそ。\\n嬉しい事言ってくれるじゃないか、ふたりとも。",
-  "en": "",
+  "en": "No, it is I who should thank you. It gladdens me to hear you say so, both of you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0771-70",
   "jp": "それにしても、こんなに有意義なのに\\nなぜ参加者が君たちだけなのか‥‥。",
-  "en": "",
+  "en": "Still, when it is so very worthwhile, why were you two the only ones to take part...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0771-71",
   "jp": "（それは仕方ないと思うよ、柴さん‥‥。）",
-  "en": "",
+  "en": "(I don't think that can be helped, Shiba-san...)",
   "box": "message"
  },
  {
   "id": "ev0771-72",
   "jp": "あと、{given}さんもありがとうです。\\nわざわざ付き合ってくれて。",
-  "en": "",
+  "en": "Oh, and thank you too, {given}-san. For goin' out of your way to come with me.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0771-74",
   "jp": "いや、いいって。\\n結果的に、僕もいい経験させてもらったしね。",
-  "en": "",
+  "en": "No, it's fine. In the end, it was a good experience for me, too.",
   "box": "message"
  },
  {
   "id": "ev0771-75",
   "jp": "しかし、いいもんっすね。\\n‥‥こうして静かに自分と向き合うのも。",
-  "en": "",
+  "en": "It really is nice, though. ...Facin' yourself in peace and quiet like this, I mean.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0771-77",
   "jp": "今日は‥‥自分を見つめ直すことが\\n‥‥できたような気がしたっすよ。",
-  "en": "",
+  "en": "Today... I kinda feel like I was able... to take a fresh look at myself.",
   "box": "message",
   "speaker": "瀬利奈 "
  },
  {
   "id": "ev0771-78",
   "jp": "‥‥大切な人と一緒に‥‥。",
-  "en": "",
+  "en": "...Together with someone who matters to me...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0771-79",
   "jp": "え？　{eg}、いまなんて言ったの？",
-  "en": "",
+  "en": "Huh? {eg}, what did you say just now?",
   "box": "message"
  },
  {
   "id": "ev0771-80",
   "jp": "あ、いや‥‥な、なんでもないっすよ！\\nにゃははははは♪",
-  "en": "",
+  "en": "Oh, no... I-It's nothin'! Nyahahahaha♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0771-81",
   "jp": "そ、それよりも、お腹が空いたにゃ～なんて。",
-  "en": "",
+  "en": "N-Never mind that, I'm feelin' kinda hungry, meooow.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0771-82",
   "jp": "ああ、そうだな。\\nでは、皆で朝食に行こうか。",
-  "en": "",
+  "en": "Yes, so am I. Then let us all go and have breakfast.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0771-83",
   "jp": "賛成っす♪",
-  "en": "",
+  "en": "All in favor♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0771-84",
   "jp": "（{eg}の表情は、\\n　今日の空みたいにとても清々しかった。）",
-  "en": "",
+  "en": "({eg}'s expression was as clear and refreshing as today's sky.)",
   "box": "message"
  },
  {
   "id": "ev0771-85",
   "jp": "（でも‥‥\\n　さっきは本当に、なに言ったんだろう？）",
-  "en": "",
+  "en": "(But... I really do wonder what she said back there.)",
   "box": "message"
  }
 ]

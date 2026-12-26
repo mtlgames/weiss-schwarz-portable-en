@@ -2,104 +2,104 @@
  {
   "id": "ev0651-22",
   "jp": "おはよう、涼花。\\n今日は少しゆっくりだったんだね。",
-  "en": "",
+  "en": "Morning, Suzuka. You're running a little late today, huh?",
   "box": "message"
  },
  {
   "id": "ev0651-24",
   "jp": "う、うん。{given}くんとおんなじ時間に\\n登校って珍しいよね。",
-  "en": "",
+  "en": "Y-Yeah. It's rare for us to come to school at the same time, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0651-26",
   "jp": "特にこの季節は布団が恋しいからね‥‥。\\nせっかくだし、教室棟まで一緒に行く？",
-  "en": "",
+  "en": "It's hard to leave your bed, especially this time of year... Since we're both here, want to walk to the Classroom Building together?",
   "box": "message"
  },
  {
   "id": "ev0651-27",
   "jp": "うん、行こ行こ！",
-  "en": "",
+  "en": "Yeah, let's go, let's go!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0651-28",
   "jp": "涼花‥‥もしかして、僕を待ってた？",
-  "en": "",
+  "en": "Suzuka... Were you waiting for me, by any chance?",
   "box": "message"
  },
  {
   "id": "ev0651-29",
   "jp": "え‥‥どうして？",
-  "en": "",
+  "en": "Huh...? Why?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0651-31",
   "jp": "なんか、すごく寒そうなんだけど‥‥。\\n身体のシンまで冷えてるって感じでさ‥‥。",
-  "en": "",
+  "en": "It's just, you look really cold... Like you're chilled to the bone...",
   "box": "message"
  },
  {
   "id": "ev0651-33",
   "jp": "ああ、変なこと言っちゃってゴメンよ。\\n涼花が僕なんかを待ってるわけないよな、ははっ。",
-  "en": "",
+  "en": "Oh, sorry for saying something weird. There's no reason you'd be waiting for a guy like me, Suzuka, haha.",
   "box": "message"
  },
  {
   "id": "ev0651-34",
   "jp": "‥‥わけあるよ。",
-  "en": "",
+  "en": "...There is a reason.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0651-36",
   "jp": "‥‥{given}くんがいないと、\\n不安になっちゃうんだよね、最近‥‥。",
-  "en": "",
+  "en": "...When you're not around, {given}-kun, I get anxious lately...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0651-38",
   "jp": "涼、花‥‥？",
-  "en": "",
+  "en": "Su... zuka...?",
   "box": "message"
  },
  {
   "id": "ev0651-39",
   "jp": "‥‥わ、私ったら、なに言ってんだろうね。\\nあはっ、ははは‥‥。",
-  "en": "",
+  "en": "...Wh-What am I even saying? Aha, hahaha...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0651-41",
   "jp": "あ‥‥私、用を思い出したから悪いけど先に行くね！\\nじゃっ！！",
-  "en": "",
+  "en": "Ah... I just remembered something I have to do, so sorry, but I'm going on ahead! Bye!!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0651-44",
   "jp": "（‥‥な‥‥なんか‥‥\\n　朝から、すごい‥‥ドキドキだよ‥‥。）",
-  "en": "",
+  "en": "(...M-Man... My heart's been pounding... like crazy... since first thing in the morning...)",
   "box": "message"
  },
  {
   "id": "ev0651-45",
   "jp": "（そ、それにしても‥‥涼花の奴‥‥。）",
-  "en": "",
+  "en": "(S-Still... Suzuka, she...)",
   "box": "message"
  },
  {
   "id": "ev0651-46",
   "jp": "（いったい、どうしちゃったんだろうな‥‥\\n　は、ははは‥‥‥‥は。）",
-  "en": "",
+  "en": "(What in the world's gotten into her...? Ha, hahaha...... ha.)",
   "box": "message"
  }
 ]

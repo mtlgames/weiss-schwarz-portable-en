@@ -2,72 +2,72 @@
  {
   "id": "ev0451-19",
   "jp": "呉尾先輩、もうすぐ冬休みですね。",
-  "en": "",
+  "en": "Kureo-senpai, it's almost winter break.",
   "box": "message"
  },
  {
   "id": "ev0451-23",
   "jp": "ええ、今からとても楽しみです。",
-  "en": "",
+  "en": "Yes, I am looking forward to it very much.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0451-25",
   "jp": "冬休みは何か予定があるんですか？",
-  "en": "",
+  "en": "Do you have any plans for winter break?",
   "box": "message"
  },
  {
   "id": "ev0451-26",
   "jp": "実家に帰って、動物たちと過ごすつもりです。\\n今まで会えなかったぶん、可愛がってあげないと。",
-  "en": "",
+  "en": "I shall go home and spend it with the animals. I must give them all the love I could not give them while I was away.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0451-27",
   "jp": "先輩はたくさん動物飼っているんですよね。",
-  "en": "",
+  "en": "You keep a lot of animals, don't you, senpai?",
   "box": "message"
  },
  {
   "id": "ev0451-28",
   "jp": "はい、それはもう。\\nマヘス、元気にしているかしら。",
-  "en": "",
+  "en": "Oh yes, a great many. I wonder if Maahes is keeping well?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0451-29",
   "jp": "えっと、マヘスというのは猫かなにかですか？",
-  "en": "",
+  "en": "Uh, is Maahes a cat or something?",
   "box": "message"
  },
  {
   "id": "ev0451-30",
   "jp": "いえ、ライオンです。",
-  "en": "",
+  "en": "No, he is a lion.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0451-31",
   "jp": "ラ、ライオン！？\\n‥‥オリか何かに繋がれているんですよね？",
-  "en": "",
+  "en": "A l-lion!? ...You've got him in a cage or something, right?",
   "box": "message"
  },
  {
   "id": "ev0451-32",
   "jp": "オリだなんてとんでもない。可哀想です。\\nいつも一緒に寝ていますよ。",
-  "en": "",
+  "en": "A cage? Goodness, no. The poor thing. He and I always sleep side by side.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0451-33",
   "jp": "‥‥‥‥‥‥‥‥。\\n（き、危険すぎる。）",
-  "en": "",
+  "en": "...... (Th-That's way too dangerous.)",
   "box": "message"
  }
 ]

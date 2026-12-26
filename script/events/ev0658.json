@@ -2,155 +2,155 @@
  {
   "id": "ev0658-19",
   "jp": "（うーん、２年ぶりのニューアルバム、\\n　待たされただけあって会心の出来だな。）",
-  "en": "",
+  "en": "(Mmm, their first new album in 2 years. They made us wait, but it was worth it. This is some of their best work.)",
   "box": "message"
  },
  {
   "id": "ev0658-23",
   "jp": "{given}、なにをしておる？",
-  "en": "",
+  "en": "{given}, what are you doing?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0658-25",
   "jp": "ん？　‥‥ああ、アリアか。\\n僕の好きなアーティストの新盤を聴いてたんだよ。",
-  "en": "",
+  "en": "Hm? ...Oh, Aria. I was listening to the new album by an artist I like.",
   "box": "message"
  },
  {
   "id": "ev0658-26",
   "jp": "なるほど、音楽を聴いていたのか。",
-  "en": "",
+  "en": "I see, so you were listening to music.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0658-28",
   "jp": "うん、久しぶりに出たからさ、嬉しくって。\\nどう、アリアも聴いてみる？",
-  "en": "",
+  "en": "Yeah, it's their first in a long time, so I'm really happy. How about it, Aria? Want to listen, too?",
   "box": "message"
  },
  {
   "id": "ev0658-29",
   "jp": "結構だ。",
-  "en": "",
+  "en": "No, thank you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0658-30",
   "jp": "あ、そっか、それは残念。\\nこういう音楽には興味ないか。",
-  "en": "",
+  "en": "Oh, okay, too bad. I guess you're not interested in this kind of music.",
   "box": "message"
  },
  {
   "id": "ev0658-31",
   "jp": "ところで{given}よ。\\nそなたはその音で、満足しているのか？",
-  "en": "",
+  "en": "By the way, {given}. Are you satisfied with that sound?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0658-32",
   "jp": "どういうこと？　よく分からないけど。\\nＣＤの音源だし、それといった不満は‥‥。",
-  "en": "",
+  "en": "What do you mean? I don't really follow. It's CD quality, so I don't have any real complaints...",
   "box": "message"
  },
  {
   "id": "ev0658-33",
   "jp": "可能であれば、\\n生で聴いてみたいとは思わぬのか？",
-  "en": "",
+  "en": "If it were possible, would you not like to hear it live?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0658-34",
   "jp": "そりゃあ、聴ければ聴きたいけどさ。\\nこのアーティスト、活動が不定期でね。",
-  "en": "",
+  "en": "Well, sure, if I could, I'd love to. But this artist isn't active on any regular schedule.",
   "box": "message"
  },
  {
   "id": "ev0658-35",
   "jp": "コンサートなんていつやってくれるか、\\n全然予想もつかないんだよ。",
-  "en": "",
+  "en": "I've got absolutely no idea when there'll ever be a concert.",
   "box": "message"
  },
  {
   "id": "ev0658-36",
   "jp": "そんなのは関係ないのだ。\\n今すぐ{given}に聴かせてあげるのだ！",
-  "en": "",
+  "en": "That does not matter. I shall let you hear it right now, {given}!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0658-37",
   "jp": "え‥‥？\\n（嫌な予感がする‥‥。）",
-  "en": "",
+  "en": "Huh...? (I've got a bad feeling about this...)",
   "box": "message"
  },
  {
   "id": "ev0658-38",
   "jp": "待っておれ。\\n今ここに魔法陣を描くからな。",
-  "en": "",
+  "en": "Wait there. I shall now draw a magic circle on this spot.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0658-39",
   "jp": "あ、えーと‥‥アリア？\\n魔法陣なんか描いて、どうするのかな？",
-  "en": "",
+  "en": "Oh, umm... Aria? What are you going to do with a magic circle?",
   "box": "message"
  },
  {
   "id": "ev0658-40",
   "jp": "無論、そのアーティストとやらの生き霊を引き寄せ、\\nこの場で生で歌わせるのだ。",
-  "en": "",
+  "en": "Why, I shall draw the living spirit of this artist of yours to us, and have it sing live, right here.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0658-41",
   "jp": "{given}とわたし、ふたりのためだけにな。\\nどうだ、嬉しいであろう？",
-  "en": "",
+  "en": "For you and me alone, {given}. What say you? Does it not make you happy?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0658-43",
   "jp": "そ、そそそ、そんなことしちゃダメーっ！！！！",
-  "en": "",
+  "en": "Y-Y-Y-You can't do something like that!!!!",
   "box": "message"
  },
  {
   "id": "ev0658-44",
   "jp": "なんと！？　どうしてだ！\\n生で聴くチャンスであるというのに。",
-  "en": "",
+  "en": "What!? Why not!? Even though it is a chance to hear it live!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0658-46",
   "jp": "（疑問に思うアリアを説得するのに結構な時間を\\n　費やしたが、なんとか納得してもらった。）",
-  "en": "",
+  "en": "(Aria couldn't see the problem, and it took me quite a while to talk her around, but I got her to accept it somehow.)",
   "box": "message"
  },
  {
   "id": "ev0658-47",
   "jp": "（そんなことして、もしなにかあったら\\n　取り返しがつかないじゃないか‥‥。）",
-  "en": "",
+  "en": "(I mean, if she did that and something went wrong, there'd be no taking it back...)",
   "box": "message"
  },
  {
   "id": "ev0658-48",
   "jp": "（‥‥でも、アリアは\\n　かなり変わった価値観してるよな。）",
-  "en": "",
+  "en": "(...Still, Aria really does have a pretty unusual set of values.)",
   "box": "message"
  },
  {
   "id": "ev0658-49",
   "jp": "（天才なんだろうけどさ、そういう部分が\\n　なんか危なっかしくてほっとけないんだよね。）",
-  "en": "",
+  "en": "(I'm sure she's a genius, but that side of her seems so precarious, I just can't leave her alone.)",
   "box": "message"
  }
 ]

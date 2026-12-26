@@ -2,175 +2,175 @@
  {
   "id": "ev0608-24",
   "jp": "{given}くん。　どうしたの？",
-  "en": "",
+  "en": "{given}-kun. What's up?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0608-26",
   "jp": "よかったら‥‥、\\n放課後にカラオケに行かない？",
-  "en": "",
+  "en": "If you'd like... do you want to go to karaoke after school?",
   "box": "message"
  },
  {
   "id": "ev0608-29",
   "jp": "行く行く～！　{given}くんに\\n誘ってもらえるなんてうれしいなぁ～♪",
-  "en": "",
+  "en": "I'm going, I'm goiiing! I'm sooo happy you're inviting me, {given}-kun♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0608-31",
   "jp": "お、そんなに喜んでもらえると、\\n僕もうれしくなっちゃうよ。",
-  "en": "",
+  "en": "Oh, if you're that glad about it, it makes me happy, too.",
   "box": "message"
  },
  {
   "id": "ev0608-32",
   "jp": "じゃあ、放課後に中庭でいい？\\n私が、二人分の外出届も取っておくね。",
-  "en": "",
+  "en": "Okay, after school in the courtyard? I'll get requests to leave campus for both of us, too.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0608-33",
   "jp": "サンキュ！　史緒ちゃん。\\nじゃあ、中庭で。",
-  "en": "",
+  "en": "Thanks, Shio-chan! In the courtyard, then.",
   "box": "message"
  },
  {
   "id": "ev0608-34",
   "jp": "あ、{given}くん！\\nこっちこっち～。",
-  "en": "",
+  "en": "Ah, {given}-kun! Over here, over heeere.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0608-35",
   "jp": "お待たせしちゃったかな？\\nじゃあ、行こうか。",
-  "en": "",
+  "en": "Did I keep you waiting? All right, let's go.",
   "box": "message"
  },
  {
   "id": "ev0608-36",
   "jp": "カラオケボックス、行こ！",
-  "en": "",
+  "en": "To the karaoke box, let's go!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0608-37",
   "jp": "じゃ～ん、カラオケボックス到着～♪",
-  "en": "",
+  "en": "Ta-daaa, we're at the karaoke booox♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0608-38",
   "jp": "さてさて、最初はどっちから歌‥‥",
-  "en": "",
+  "en": "Now then, who's going to sing fir...",
   "box": "message"
  },
  {
   "id": "ev0608-39",
   "jp": "何言ってるの、{given}くん！\\nここをどこだと思ってるの？",
-  "en": "",
+  "en": "What are you talking about, {given}-kun!? Where do you think we are?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0608-40",
   "jp": "どこってカラオ‥‥",
-  "en": "",
+  "en": "Where? At a karaok...",
   "box": "message"
  },
  {
   "id": "ev0608-41",
   "jp": "防音の個室でソファー＆テーブルがあって、\\nドリンクや軽食も頼めちゃうんだよ！",
-  "en": "",
+  "en": "It's a private, soundproof room with a sofa and a table, and you can even order drinks and snacks!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0608-42",
   "jp": "絶好のカードゲーム環境、だね♪",
-  "en": "",
+  "en": "It's the ultimate card game environment♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0608-43",
   "jp": "（やっぱりそういう展開ね。）",
-  "en": "",
+  "en": "(I should have known it'd go this way.)",
   "box": "message"
  },
  {
   "id": "ev0608-44",
   "jp": "じゃあ、照明の調節も‥‥。",
-  "en": "",
+  "en": "Then the lights, too...",
   "box": "message"
  },
  {
   "id": "ev0608-45",
   "jp": "決まってるじゃない！\\nカードがよく見えるようにＭＡＸで！",
-  "en": "",
+  "en": "Isn't it obvious!? All the way to the MAX, so we can see the cards!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0608-46",
   "jp": "はいはい‥‥。",
-  "en": "",
+  "en": "Yes, yes...",
   "box": "message"
  },
  {
   "id": "ev0608-47",
   "jp": "（こうして、カラオケボックスでの\\n　カードゲームが始まった‥‥。）",
-  "en": "",
+  "en": "(And so our card game at the karaoke box began...)",
   "box": "message"
  },
  {
   "id": "ev0608-48",
   "jp": "ワンドリンクもオーダー済んだし、\\nカードゲーム、しよ♪",
-  "en": "",
+  "en": "We've ordered our one drink each, so let's play a card game♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0608-50",
   "jp": "（始めてみると熱が入ってしまうもので、\\n　いつの間にかマイク片手に熱戦が繰り広げられた。）",
-  "en": "",
+  "en": "(Once you start, you can't help getting into it, and before we knew it, we were in a heated battle, microphones in hand.)",
   "box": "message"
  },
  {
   "id": "ev0608-51",
   "jp": "（カードをプレイするたびに叫ぶ\\n　フレーバーテキスト！）",
-  "en": "",
+  "en": "(Shouting out the flavor text every time we played a card!)",
   "box": "message"
  },
  {
   "id": "ev0608-52",
   "jp": "（アタックの掛け声やダメージでの悲鳴、\\n　キャンセルでの一喜一憂も大音量で響き渡る！）",
-  "en": "",
+  "en": "(Attack calls, screams at the damage, the joy and despair of every cancel, all of it echoing at full volume!)",
   "box": "message"
  },
  {
   "id": "ev0608-54",
   "jp": "あ！！",
-  "en": "",
+  "en": "Ah!!",
   "box": "message",
   "speaker": "ふたり"
  },
  {
   "id": "ev0608-55",
   "jp": "（そこにはドリンクを持って来てくれた店員さんの\\n　冷たい視線が‥‥。）",
-  "en": "",
+  "en": "(There stood the clerk who'd brought our drinks, with an icy stare...)",
   "box": "message"
  },
  {
   "id": "ev0608-57",
   "jp": "カラオケボックスの、歌唱以外の目的での利用は\\n断られる場合もあるのでご注意ください。",
-  "en": "",
+  "en": "Please note that karaoke boxes may refuse to let you use them for purposes other than singing.",
   "box": "message"
  }
 ]

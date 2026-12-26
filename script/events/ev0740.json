@@ -2,148 +2,148 @@
  {
   "id": "ev0740-24",
   "jp": "その手に持ってるのは‥‥本？",
-  "en": "",
+  "en": "What's that in your hand... a book?",
   "box": "message"
  },
  {
   "id": "ev0740-25",
   "jp": "ええ、そうよ。",
-  "en": "",
+  "en": "Yes, it is.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0740-27",
   "jp": "それ、なんの本なの？\\n天珀さんが読んでる本って、ちょっと興味あるかも。",
-  "en": "",
+  "en": "What book is it? I'm kind of curious about the books you read, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0740-28",
   "jp": "感心しませんね。他人の秘密を探るような真似は。\\nましてや女子の。",
-  "en": "",
+  "en": "I can't say I approve of prying into other people's secrets. Let alone a girl's.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0740-30",
   "jp": "あ、いや‥‥そういう事じゃなくてさ‥‥。\\n頭いい人って、どんな本読んでるんだろうなって。",
-  "en": "",
+  "en": "Oh, no... That's not what I meant... I just wondered what kind of books smart people read.",
   "box": "message"
  },
  {
   "id": "ev0740-31",
   "jp": "そういう事なら、尚更教えたくありません。",
-  "en": "",
+  "en": "If that's the reason, I want to tell you even less.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0740-32",
   "jp": "どうしてさ！？",
-  "en": "",
+  "en": "Why not!?",
   "box": "message"
  },
  {
   "id": "ev0740-33",
   "jp": "きっと、{family}君には\\n理解できない本だからです。",
-  "en": "",
+  "en": "Because I am sure it is a book that you would not be able to understand, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0740-34",
   "jp": "ちょ、ちょっとヒドくない、その言い方って！\\nまるで僕が馬鹿みたいな言い方じゃないか！",
-  "en": "",
+  "en": "H-Hey, isn't that a mean way to put it!? You're making it sound like I'm an idiot!",
   "box": "message"
  },
  {
   "id": "ev0740-35",
   "jp": "そこまでは言っていません。自分の劣等感で、\\n他人の発言を捻じ曲げないで下さい。",
-  "en": "",
+  "en": "I did not go that far. Please don't twist other people's words because of your own inferiority complex.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0740-36",
   "jp": "じゃあ、見せてみてよ、その本。",
-  "en": "",
+  "en": "Then show it to me. That book.",
   "box": "message"
  },
  {
   "id": "ev0740-37",
   "jp": "見てみないと理解できるかどうかなんて、\\n分からないだろ！？",
-  "en": "",
+  "en": "You can't know whether I'd understand it or not until I've had a look, right!?",
   "box": "message"
  },
  {
   "id": "ev0740-38",
   "jp": "はあ‥‥。分かりました。\\n好きなだけ見てみるといいわ‥‥はい。",
-  "en": "",
+  "en": "Sigh... Very well. Look at it as much as you like... Here.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0740-40",
   "jp": "うん‥‥どれどれ‥‥？",
-  "en": "",
+  "en": "Okay... Let's see now...",
   "box": "message"
  },
  {
   "id": "ev0740-41",
   "jp": "あ‥‥う‥‥‥‥ん？\\n（英語だらけだ、そして全部の単語が難しい‥‥。）",
-  "en": "",
+  "en": "Uh... mm...... hm? (It's all in English, and every single word is hard...)",
   "box": "message"
  },
  {
   "id": "ev0740-42",
   "jp": "‥‥え、えっと‥‥これ‥‥なに？\\n（なんの本かすらも、一切分からないとは‥‥。）",
-  "en": "",
+  "en": "...U-Umm... What... is this? (I can't believe I can't even tell what the book's about...)",
   "box": "message"
  },
  {
   "id": "ev0740-43",
   "jp": "いま白黒学園の大学で教授をやっている人の、\\n物理学の修士論文だけど。",
-  "en": "",
+  "en": "A master's thesis in physics, by someone who is now a professor at Shirokuro Academy's university.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0740-44",
   "jp": "ちなみに全文英語で書かれているわ。",
-  "en": "",
+  "en": "It is written entirely in English, by the way.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0740-45",
   "jp": "あ‥‥そう、だったんだ‥‥。",
-  "en": "",
+  "en": "Oh... I... see...",
   "box": "message"
  },
  {
   "id": "ev0740-46",
   "jp": "だから言ったでしょ？\\nあなたにはまだ早い本だって。",
-  "en": "",
+  "en": "I told you, didn't I? That it's a book you aren't ready for yet.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0740-48",
   "jp": "うん‥‥その通りだったね。\\n意地になって‥‥その、ゴ、ゴメン。",
-  "en": "",
+  "en": "Yeah... You were right. I got stubborn, and... well, s-sorry.",
   "box": "message"
  },
  {
   "id": "ev0740-49",
   "jp": "（天珀さんと僕との、\\n　住んでる世界の違いを思い知らされた‥‥。）",
-  "en": "",
+  "en": "(I was made painfully aware that Ameku-san and I live in different worlds...)",
   "box": "message"
  },
  {
   "id": "ev0740-50",
   "jp": "（そんな昼休みだった‥‥。）",
-  "en": "",
+  "en": "(That's the kind of lunch break it was...)",
   "box": "message"
  }
 ]

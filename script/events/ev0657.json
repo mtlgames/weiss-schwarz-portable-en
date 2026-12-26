@@ -2,168 +2,168 @@
  {
   "id": "ev0657-20",
   "jp": "{given}、探したのだ。",
-  "en": "",
+  "en": "{given}, I was looking for you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0657-24",
   "jp": "あれ？　アリアか。\\n僕になにか用なの？",
-  "en": "",
+  "en": "Huh? Oh, Aria. Did you need me for something?",
   "box": "message"
  },
  {
   "id": "ev0657-26",
   "jp": "その通りだ。\\n‥‥まずは黙ってこれを見てみよ。",
-  "en": "",
+  "en": "That is so. ...First, take a look at this without a word.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0657-28",
   "jp": "（ん‥‥新聞部の号外か‥‥どれどれ。\\n　『夜中のグラウンドに幽霊を見た！？』）",
-  "en": "",
+  "en": "(Hm... An extra edition from the Newspaper Club... Let's see. 'Ghost Sighted on the Sports Field at Night!?')",
   "box": "message"
  },
  {
   "id": "ev0657-29",
   "jp": "（写真が載ってるけど‥‥あ、\\n　うっすらとなにか写ってるみたいだ。）",
-  "en": "",
+  "en": "(There's a photo... Ah, there does seem to be something faint in it.)",
   "box": "message"
  },
  {
   "id": "ev0657-30",
   "jp": "どうであるか？",
-  "en": "",
+  "en": "What say you?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0657-32",
   "jp": "どうであるか、って‥‥\\n新聞部のスクープだよね。",
-  "en": "",
+  "en": "What do I say...? It's a scoop by the Newspaper Club, right?",
   "box": "message"
  },
  {
   "id": "ev0657-33",
   "jp": "そうではない！　この写真のヌシを\\n実際に見たいとは思わぬかということだ！",
-  "en": "",
+  "en": "That is not it! I am asking whether you would not like to see the one in this photo for yourself!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0657-34",
   "jp": "え～と、それは‥‥",
-  "en": "",
+  "en": "Um, well, about that...",
   "box": "message"
  },
  {
   "id": "ev0657-35",
   "jp": "おお、そうかそうか！\\nやはり見たいか、さすがはわたしの運命の人。",
-  "en": "",
+  "en": "Ooh, I see, I see! So you do want to see it. That is my destined one for you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0657-37",
   "jp": "（返答する前に、勝手に解釈された！？）",
-  "en": "",
+  "en": "(She went and decided what I meant before I even answered!?)",
   "box": "message"
  },
  {
   "id": "ev0657-38",
   "jp": "‥‥というわけで、さっそく今夜\\n見に行こうではないか。",
-  "en": "",
+  "en": "...And so, let us go and see it this very night.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0657-39",
   "jp": "そして、この記事よりも\\n鮮明な写真を撮るのだ。",
-  "en": "",
+  "en": "And then, we shall take a clearer photo than the one in this article.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0657-40",
   "jp": "（そして勝手に、今夜の予定が決定された！？）",
-  "en": "",
+  "en": "(And now she's gone and decided my plans for tonight!?)",
   "box": "message"
  },
  {
   "id": "ev0657-41",
   "jp": "{given}の撮影でな！",
-  "en": "",
+  "en": "With you as the photographer, {given}!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0657-42",
   "jp": "（トドメに、勝手にカメラマン認定！？）",
-  "en": "",
+  "en": "(And to finish me off, she's gone and made me the cameraman!?)",
   "box": "message"
  },
  {
   "id": "ev0657-43",
   "jp": "（そんなアリアの熱意？　に圧されて、結局\\n　夜中のグラウンドへ撮影に行くこととなった。）",
-  "en": "",
+  "en": "(Overpowered by Aria's, uh, enthusiasm? I ended up going to the sports field at night to take photos.)",
   "box": "message"
  },
  {
   "id": "ev0657-44",
   "jp": "（水晶玉を覗き込むアリアの指示に従い、\\n　カメラのシャッターを押し続けた‥‥。）",
-  "en": "",
+  "en": "(Following Aria's instructions as she peered into her crystal ball, I kept on pressing the shutter...)",
   "box": "message"
  },
  {
   "id": "ev0657-45",
   "jp": "うむ！　このくらいにしておくのだ。\\nこれだけ撮れば、バッチリなはずなのだ。",
-  "en": "",
+  "en": "Mm! Let us leave it at that. Having taken this many, we ought to be all set.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0657-47",
   "jp": "それと、現像は任せるのだ。\\n代金はもちろんこちら持ちでな。",
-  "en": "",
+  "en": "Also, I leave the developing to you. I shall cover the cost, of course.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0657-48",
   "jp": "えっ！？\\n（珍しいな、アリアが人任せなんて。）",
-  "en": "",
+  "en": "Huh!? (That's rare, Aria leaving something to someone else.)",
   "box": "message"
  },
  {
   "id": "ev0657-49",
   "jp": "まあいいけど。\\nじゃあ、現像されたら渡すから。",
-  "en": "",
+  "en": "Well, sure. I'll give them to you once they're developed, then.",
   "box": "message"
  },
  {
   "id": "ev0657-50",
   "jp": "任せたのだ。",
-  "en": "",
+  "en": "I leave it in your hands.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0657-51",
   "jp": "（後日、現像された写真をアリアに渡しに行った。）",
-  "en": "",
+  "en": "(A few days later, I went to give Aria the developed photos.)",
   "box": "message"
  },
  {
   "id": "ev0657-52",
   "jp": "（その成果については、\\n　あえて触れないでおきたい。）",
-  "en": "",
+  "en": "(As for how they turned out, I'd rather not go into it.)",
   "box": "message"
  },
  {
   "id": "ev0657-53",
   "jp": "（だって、怖いから‥‥。\\n　うう‥‥今夜、眠れるかなあ‥‥。）",
-  "en": "",
+  "en": "(Because it's scary... Ugh... Will I be able to sleep tonight...?)",
   "box": "message"
  }
 ]

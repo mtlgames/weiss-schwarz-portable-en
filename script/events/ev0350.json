@@ -2,171 +2,171 @@
  {
   "id": "ev0350-20",
   "jp": "次の授業は化学だね。柴さんは化学、得意？",
-  "en": "",
+  "en": "Chemistry's next, huh? Are you good at chemistry, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0350-24",
   "jp": "苦手という程ではないが、あまり得意ではないな。",
-  "en": "",
+  "en": "I would not call it a weakness, but it is not among my strengths, either.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0350-25",
   "jp": "でも、バーナーを使ったイオンの実験は\\n楽しかったな‥‥。",
-  "en": "",
+  "en": "Still, I did enjoy the flame test for ions...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0350-26",
   "jp": "僕は教科書の写真でしか見たことないんだけど、\\nジェット花火みたいでキレイだよね。",
-  "en": "",
+  "en": "I've only seen it in textbook photos, but it's pretty, isn't it? Like a jet of fireworks.",
   "box": "message"
  },
  {
   "id": "ev0350-27",
   "jp": "ああ、そうだな。とても美しかったよ。",
-  "en": "",
+  "en": "Yes, it is. It was most beautiful.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0350-29",
   "jp": "僕は教科書の写真でしか見たことないんだけど、\\nビームの剣みたいでかっこいいよね。",
-  "en": "",
+  "en": "I've only seen it in textbook photos, but it's cool, isn't it? Like a beam sword.",
   "box": "message"
  },
  {
   "id": "ev0350-30",
   "jp": "そうかな‥‥？　私は幻想的と感じたんだが‥‥。\\n人の感性はまちまちということか‥‥。",
-  "en": "",
+  "en": "Is it...? To me it seemed dreamlike... I suppose each of us sees things in our own way...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0350-32",
   "jp": "僕は教科書の写真でしか見たことないんだけど、\\nなんか幻想的でいいよね。",
-  "en": "",
+  "en": "I've only seen it in textbook photos, but it's nice, isn't it? Kind of dreamlike.",
   "box": "message"
  },
  {
   "id": "ev0350-33",
   "jp": "ああ、とても素晴らしかった。\\n{family}君にも見せてあげたかったな‥‥。",
-  "en": "",
+  "en": "Yes, it was truly splendid. I wish I could have shown it to you as well, {family}-kun...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0350-36",
   "jp": "おーい、{p2}！",
-  "en": "",
+  "en": "Heeey, {p2}!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0350-38",
   "jp": "おっ、柴さんも一緒か。こいつはちょうどいい。",
-  "en": "",
+  "en": "Oh, Shiba-san's here, too? That's just perfect.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0350-39",
   "jp": "なにがちょうどいいんだ、{kishi}？",
-  "en": "",
+  "en": "What's just perfect, {kishi}?",
   "box": "message"
  },
  {
   "id": "ev0350-40",
   "jp": "いやな、\\n最近研究棟に幽霊が出るって噂があるんだが‥‥",
-  "en": "",
+  "en": "Well, there's this rumor going around that a ghost's been showing up in the Research Building lately...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0350-41",
   "jp": "巫女のチカラを持つ柴さんなら、\\nなにかわかるんじゃないかと思ってな。",
-  "en": "",
+  "en": "I figured Shiba-san might be able to tell us something, what with her shrine maiden's power.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0350-42",
   "jp": "ゆ、幽霊！？　マジかよ‥‥！？",
-  "en": "",
+  "en": "A gh-ghost!? Are you serious...!?",
   "box": "message"
  },
  {
   "id": "ev0350-43",
   "jp": "だから、その真偽を確かめるために、\\n柴さんに聞くんじゃねえか。",
-  "en": "",
+  "en": "That's why we're asking Shiba-san, man. To find out if it's true or not.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0350-44",
   "jp": "（巫女のチカラを失くしかけてる柴さんに\\n　それを聞くのは‥‥。）",
-  "en": "",
+  "en": "(Shiba-san's on the verge of losing her shrine maiden's power. Asking her that is kind of...)",
   "box": "message"
  },
  {
   "id": "ev0350-45",
   "jp": "どうせ、ガセだって。\\n調べる必要ないよ、柴さん。",
-  "en": "",
+  "en": "It's got to be a hoax. You don't need to look into it, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0350-46",
   "jp": "‥‥いや、調べてみよう。",
-  "en": "",
+  "en": "...No, let us look into it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0350-47",
   "jp": "柴さん‥‥。\\n（今、残ってるチカラを試したいってことか‥‥。）",
-  "en": "",
+  "en": "Shiba-san... (So she wants to test how much of her power is left...)",
   "box": "message"
  },
  {
   "id": "ev0350-51",
   "jp": "‥‥いや、特になにも感じないが‥‥。",
-  "en": "",
+  "en": "...No, I do not sense anything in particular...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0350-52",
   "jp": "ってことは、やっぱりガセか‥‥。",
-  "en": "",
+  "en": "So it was a hoax after all...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0350-53",
   "jp": "なんで残念そうなんだよ？",
-  "en": "",
+  "en": "Why do you look so disappointed?",
   "box": "message"
  },
  {
   "id": "ev0350-54",
   "jp": "学園に閉じ込められた俺たちには、\\nそれ相応の刺激的なイベントが必要なんだよ。",
-  "en": "",
+  "en": "We're locked up in this academy, man. We need some kind of thrilling event to make up for it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0350-55",
   "jp": "だからって、よりにもよって幽霊なんて‥‥。",
-  "en": "",
+  "en": "Even so, a ghost, of all things...",
   "box": "message"
  },
  {
   "id": "ev0350-56",
   "jp": "いいじゃねーか、なんだって。\\nなあ、柴さん？",
-  "en": "",
+  "en": "What's it matter what it is? Right, Shiba-san?",
   "box": "message",
   "speaker": "岸"
  },
@@ -181,57 +181,57 @@
  {
   "id": "ev0350-58",
   "jp": "柴さん‥‥？\\n（もしかして、思った以上に‥‥？）",
-  "en": "",
+  "en": "Shiba-san...? (Wait, is it even worse than I thought...?)",
   "box": "message"
  },
  {
   "id": "ev0350-59",
   "jp": "あ‥‥いや、なんでもない‥‥。",
-  "en": "",
+  "en": "Ah... No, it is nothing...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0350-60",
   "jp": "そう？　なら、いいけど‥‥。",
-  "en": "",
+  "en": "Yeah? Well, if you say so...",
   "box": "message"
  },
  {
   "id": "ev0350-62",
   "jp": "お前ら、いつまでこんな所にいる気だ？\\nとっとと化学室へ行け。もうすぐ授業だぞ。",
-  "en": "",
+  "en": "How long do you plan on hanging around here? Get to the chemistry room, and quick. Class is about to start.",
   "box": "message",
   "speaker": "化学教師"
  },
  {
   "id": "ev0350-65",
   "jp": "（柴さんは、\\n　『特になにも感じない』って言ってたけど‥‥）",
-  "en": "",
+  "en": "(Shiba-san said she 'did not sense anything in particular', but...)",
   "box": "message"
  },
  {
   "id": "ev0350-66",
   "jp": "（これは、幽霊がいないってことなんだろうか？\\n　それとも‥‥。）",
-  "en": "",
+  "en": "(Does that mean there's no ghost? Or does it mean...)",
   "box": "message"
  },
  {
   "id": "ev0350-151",
   "jp": "花火みたいだよね",
-  "en": "",
+  "en": "It's like fireworks",
   "box": "choice"
  },
  {
   "id": "ev0350-152",
   "jp": "ビームの剣っぽい",
-  "en": "",
+  "en": "It's like a beam sword",
   "box": "choice"
  },
  {
   "id": "ev0350-153",
   "jp": "幻想的だよね",
-  "en": "",
+  "en": "It's kind of dreamlike",
   "box": "choice"
  }
 ]

@@ -2,124 +2,124 @@
  {
   "id": "ev0484-23",
   "jp": "（あれ？　柴さん、読書中か。\\n　顔を赤らめているけど‥‥。）",
-  "en": "",
+  "en": "(Huh? Shiba-san's reading. Her face is all red, though...)",
   "box": "message"
  },
  {
   "id": "ev0484-25",
   "jp": "うわっ！　{family}君か！\\n驚かさないでくれ‥‥。",
-  "en": "",
+  "en": "Whoa! {family}-kun! Please do not startle me...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0484-26",
   "jp": "ごめん、ごめん。",
-  "en": "",
+  "en": "Sorry, sorry.",
   "box": "message"
  },
  {
   "id": "ev0484-27",
   "jp": "い、いや。気配を察知できなかった私が悪かった。\\n影が薄い男子と思っていたが、これ程までとは‥‥。",
-  "en": "",
+  "en": "N-No. The fault is mine for failing to sense you. I knew you had little presence, but to think it was this little...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0484-28",
   "jp": "（影が薄いって‥‥。）",
-  "en": "",
+  "en": "(Little presence, huh...)",
   "box": "message"
  },
  {
   "id": "ev0484-29",
   "jp": "すごく夢中になっていたようだけど、\\n何を読んでいたの？",
-  "en": "",
+  "en": "You seemed really absorbed in that. What were you reading?",
   "box": "message"
  },
  {
   "id": "ev0484-32",
   "jp": "なになに？",
-  "en": "",
+  "en": "Let's see, let's see...",
   "box": "message"
  },
  {
   "id": "ev0484-33",
   "jp": "うわ！　英語ばっかり！　これって洋書ってヤツ！？\\nすごいね、柴さん！",
-  "en": "",
+  "en": "Whoa! It's all English! Is this one of those foreign books!? That's amazing, Shiba-san!",
   "box": "message"
  },
  {
   "id": "ev0484-34",
   "jp": "あ、ああ。\\n英語の勉強の為にな！",
-  "en": "",
+  "en": "Y-Yes. It is to study English!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0484-35",
   "jp": "どんな内容の本なの？",
-  "en": "",
+  "en": "What's the book about?",
   "box": "message"
  },
  {
   "id": "ev0484-36",
   "jp": "それがもう‥‥素晴らしい内容なんだ！\\n筋骨逞しい農夫が貴族の娘と禁断の‥‥。",
-  "en": "",
+  "en": "It is simply... magnificent! A brawny farmhand and a nobleman's daughter share a forbidden...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0484-37",
   "jp": "あっ！　わかった！\\n‥‥禁断の恋に落ちるんでしょ！？",
-  "en": "",
+  "en": "Oh! I get it! ...They fall into a forbidden love, right!?",
   "box": "message"
  },
  {
   "id": "ev0484-38",
   "jp": "な！？",
-  "en": "",
+  "en": "Wha-!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0484-40",
   "jp": "そんな、禁断の恋だなんて！\\nわ、私がそんな物を読むはずないだろう！",
-  "en": "",
+  "en": "A forbidden love, of all things! A-As if I would ever read something like that!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0484-41",
   "jp": "‥‥禁断の‥‥箱‥‥を開けるんだ。",
-  "en": "",
+  "en": "...They open... a forbidden... box.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0484-42",
   "jp": "すると、その箱が宇宙船に変形し、\\n彼らが銀河を旅することになる。そんなＳＦ巨編だ！",
-  "en": "",
+  "en": "Whereupon the box transforms into a spaceship, and they journey across the galaxy. It is that sort of sci-fi epic!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0484-43",
   "jp": "今、内容作ってない？",
-  "en": "",
+  "en": "Aren't you just making that up right now?",
   "box": "message"
  },
  {
   "id": "ev0484-44",
   "jp": "何故、私がそんなことをせねばならないんだ！？\\n私は続きを読むので、これで失礼するぞ！",
-  "en": "",
+  "en": "Why in the world would I need to do such a thing!? I am going to read the rest, so please excuse me!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0484-45",
   "jp": "（‥‥柴さんとＳＦ。似合わないなあ。\\n　あれは、きっと禁断の恋物語だな‥‥！）",
-  "en": "",
+  "en": "(...Shiba-san and sci-fi. That doesn't suit her at all. I bet it really is a story of forbidden love...!)",
   "box": "message"
  }
 ]

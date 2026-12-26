@@ -2,154 +2,154 @@
  {
   "id": "ev0349-19",
   "jp": "へえー、あの曲にはそんな逸話があったんだ。\\n知らなかったなあ。",
-  "en": "",
+  "en": "Wow, so there's a story like that behind that song. I had no idea.",
   "box": "message"
  },
  {
   "id": "ev0349-23",
   "jp": "今度聴く時があったら、\\n今のことを思い浮かべて聴いてみるといい。",
-  "en": "",
+  "en": "The next time you have occasion to hear it, try listening with that story in mind.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0349-25",
   "jp": "そうだね。違った感覚で楽しめるかもね。",
-  "en": "",
+  "en": "Good idea. It might feel like a whole different song.",
   "box": "message"
  },
  {
   "id": "ev0349-26",
   "jp": "‥‥実家から？　‥‥ちょっと失礼する。",
-  "en": "",
+  "en": "...From my family? ...Excuse me for a moment.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0349-28",
   "jp": "家の人、なんだって？",
-  "en": "",
+  "en": "What did your family say?",
   "box": "message"
  },
  {
   "id": "ev0349-29",
   "jp": "週末、急きょ実家へ行くことになったんだが‥‥。",
-  "en": "",
+  "en": "It seems I must go home this weekend, on short notice...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0349-30",
   "jp": "なにか気になることでも？",
-  "en": "",
+  "en": "Is something bothering you about it?",
   "box": "message"
  },
  {
   "id": "ev0349-31",
   "jp": "いつもは具体的に用件を伝える母が、\\n今回は戻ってから伝えると‥‥。",
-  "en": "",
+  "en": "My mother always tells me plainly what her business is, but this time she says she will tell me once I am home...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0349-32",
   "jp": "今まで、このようなことは１度もなかったのに‥‥。",
-  "en": "",
+  "en": "Never once has such a thing happened before...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0349-33",
   "jp": "もしかして、素敵なサプライズを用意してたり？",
-  "en": "",
+  "en": "Maybe she's got a wonderful surprise ready for you?",
   "box": "message"
  },
  {
   "id": "ev0349-34",
   "jp": "声のトーンから察するに、それは考えにくいな‥‥。",
-  "en": "",
+  "en": "Judging by the tone of her voice, I find that hard to believe...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0349-36",
   "jp": "ああ、すまない‥‥。\\n{family}君まで暗くさせてしまって‥‥。",
-  "en": "",
+  "en": "Ah, forgive me... Now I have made you gloomy as well, {family}-kun...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0349-38",
   "jp": "ううん、気にしないで。",
-  "en": "",
+  "en": "No, don't worry about it.",
   "box": "message"
  },
  {
   "id": "ev0349-39",
   "jp": "なるようにしか、ならないんだから、\\n今いくら考えてもどうしようもないよ。",
-  "en": "",
+  "en": "What will be, will be. No amount of thinking about it now is going to change anything.",
   "box": "message"
  },
  {
   "id": "ev0349-40",
   "jp": "それより、今はもうすぐ始まる授業に集中しよ？",
-  "en": "",
+  "en": "Besides, class is about to start, so let's concentrate on that for now, okay?",
   "box": "message"
  },
  {
   "id": "ev0349-41",
   "jp": "そうだな‥‥。\\n確かに、{family}君の言う通りだな‥‥。",
-  "en": "",
+  "en": "Yes... It is certainly as you say, {family}-kun...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0349-43",
   "jp": "じゃあ、そろそろ席に着こうか。",
-  "en": "",
+  "en": "Then I guess we should get to our seats.",
   "box": "message"
  },
  {
   "id": "ev0349-45",
   "jp": "そんなに深刻にならないでよ。\\nきっと大丈夫だからさ。",
-  "en": "",
+  "en": "Don't take it so hard. I'm sure it'll be okay.",
   "box": "message"
  },
  {
   "id": "ev0349-46",
   "jp": "だといいんだが‥‥。",
-  "en": "",
+  "en": "I hope you are right...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0349-48",
   "jp": "（この日１日、\\n　柴さんは授業に身が入ってない様子だった‥‥。）",
-  "en": "",
+  "en": "(All that day, Shiba-san didn't seem to have her mind on her lessons...)",
   "box": "message"
  },
  {
   "id": "ev0349-49",
   "jp": "（実家の用件、\\n　大したことないと、いいんだけど‥‥。）",
-  "en": "",
+  "en": "(I just hope this family business isn't anything serious...)",
   "box": "message"
  },
  {
   "id": "ev0349-142",
   "jp": "サプライズだったり？",
-  "en": "",
+  "en": "Maybe it's a surprise?",
   "box": "choice"
  },
  {
   "id": "ev0349-143",
   "jp": "なるようになるさ",
-  "en": "",
+  "en": "What will be, will be",
   "box": "choice"
  },
  {
   "id": "ev0349-144",
   "jp": "きっと大丈夫だよ",
-  "en": "",
+  "en": "I'm sure it'll be okay",
   "box": "choice"
  }
 ]

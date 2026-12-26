@@ -2,52 +2,52 @@
  {
   "id": "ev0584-19",
   "jp": "襟沢先輩、ちょっといいですか？",
-  "en": "",
+  "en": "Erizawa-senpai, do you have a minute?",
   "box": "message"
  },
  {
   "id": "ev0584-23",
   "jp": "おう‥‥。{p1}か。\\n何だよ？　あたしに用でもあるのか？",
-  "en": "",
+  "en": "Yeah... {p1}, huh. What? Ya need me for somethin'?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0584-25",
   "jp": "先輩、僕にギターを教えてもらえませんかね？",
-  "en": "",
+  "en": "Senpai, do you think you could teach me to play guitar?",
   "box": "message"
  },
  {
   "id": "ev0584-26",
   "jp": "あ？　何で？",
-  "en": "",
+  "en": "Huh? Why?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0584-27",
   "jp": "楽器ぐらい演奏できないと明るい学園生活は\\n送れないなあ、と悟っちゃいまして‥‥。",
-  "en": "",
+  "en": "I've come to realize you can't have a bright school life if you can't at least play an instrument...",
   "box": "message"
  },
  {
   "id": "ev0584-28",
   "jp": "かっこいいギターを持ってらっしゃる先輩に、\\n是非ともご教授賜りたいと思った次第なんです！",
-  "en": "",
+  "en": "And so I humbly wished to beg instruction from you, senpai, who possess such a cool guitar!",
   "box": "message"
  },
  {
   "id": "ev0584-29",
   "jp": "やだよ。めんどくせーな。",
-  "en": "",
+  "en": "No way. What a pain.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0584-31",
   "jp": "（一蹴ですか‥‥。\\n　一人で頑張るか。図書館で教本を借りてこよ。）",
-  "en": "",
+  "en": "(Shot down on the spot... I'll just have to work at it alone. I'm off to the library to borrow a textbook.)",
   "box": "message"
  }
 ]

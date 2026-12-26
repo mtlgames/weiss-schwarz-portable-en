@@ -2,213 +2,213 @@
  {
   "id": "ev0690-19",
   "jp": "へえ～、{p2}も\\nあの水族館に行ったことあるのか。",
-  "en": "",
+  "en": "Oh yeah? So you've been to that aquarium too, {p2}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0690-23",
   "jp": "ああ、子どもの頃だけど。\\n（涼花と一緒に行ったんだっけ。）",
-  "en": "",
+  "en": "Yeah, back when I was a kid, though. (I went with Suzuka, didn't I?)",
   "box": "message"
  },
  {
   "id": "ev0690-25",
   "jp": "気楽に日帰り出来る範囲だと\\nあそこが一番いい場所だな。",
-  "en": "",
+  "en": "For an easy day trip, that's the best place there is.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0690-28",
   "jp": "ああ、ここにいたの、ふたりとも。",
-  "en": "",
+  "en": "Ah, here you are, you two.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0690-30",
   "jp": "どうしたの、天珀さん？",
-  "en": "",
+  "en": "What's up, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0690-31",
   "jp": "次の移動教室、中止になったので\\nその事を伝えにきたのです。",
-  "en": "",
+  "en": "We won't be changing rooms for our next class. I came to let you both know.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0690-32",
   "jp": "ああ、そうなんだ。\\nありがとう、わざわざ知らせに来てくれて。",
-  "en": "",
+  "en": "Oh, okay. Thanks for coming all this way to tell us.",
   "box": "message"
  },
  {
   "id": "ev0690-33",
   "jp": "あ、いえ‥‥委員長として当然の事をしたまでです。",
-  "en": "",
+  "en": "Oh, no... I only did what is expected of me as class rep.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0690-34",
   "jp": "それより、なにか話をしていたのを\\n中断させてしまったようですね。",
-  "en": "",
+  "en": "More to the point, it seems I've interrupted your conversation.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0690-35",
   "jp": "ああ、水族館の話を、ちょっとしてたんだ。\\nほら、ここから一番近い‥‥あの水族館の話。",
-  "en": "",
+  "en": "Oh, we were just talking about an aquarium. You know, the one closest to here... that aquarium.",
   "box": "message"
  },
  {
   "id": "ev0690-36",
   "jp": "水族館‥‥たしか‥‥、\\n電車で最寄駅から３５分の場所にありましたか。",
-  "en": "",
+  "en": "The aquarium... If I recall correctly... it's 35 minutes by train from the nearest station, isn't it?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0690-37",
   "jp": "さすがは委員長。\\n時間まで覚えてるとは。",
-  "en": "",
+  "en": "That's our class rep. You even remember how long it takes.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0690-39",
   "jp": "それと、イルカショーが有名でしたね。\\n魚は、マンボウやオウムガイがいて‥‥",
-  "en": "",
+  "en": "It's also famous for its dolphin show, isn't it? As for sea life, they have ocean sunfish and nautiluses...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0690-40",
   "jp": "シーラカンスに関する生態研究も\\n盛んだったはずです。",
-  "en": "",
+  "en": "And I believe they're also quite active in ecological research on the coelacanth.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0690-41",
   "jp": "そうそう！　見に行った時にさ、イルカのジャンプで\\n水を頭から被っちゃって、ズブ濡れになったよ。",
-  "en": "",
+  "en": "Yeah, yeah! When I went to see the show, the Dolphin Jump soaked me from head to toe!",
   "box": "message"
  },
  {
   "id": "ev0690-42",
   "jp": "‥‥‥‥。\\nそうですか。",
-  "en": "",
+  "en": "...... Is that so.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0690-43",
   "jp": "あと、そこのレストランで出てくる\\nオウムガイカレーがさ、スゲーんだって！",
-  "en": "",
+  "en": "And the nautilus curry they serve at the restaurant there, man, it's awesome!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0690-45",
   "jp": "ああ、あれね！　オウムガイの殻をイメージした\\n皿に盛られてて、食べにくいったらないよね。",
-  "en": "",
+  "en": "Oh yeah, that! It comes on a plate shaped like a nautilus shell, and it's ridiculously hard to eat.",
   "box": "message"
  },
  {
   "id": "ev0690-46",
   "jp": "オウムガイ‥‥カレー‥‥？\\n食べるのですか、オウムガイを？",
-  "en": "",
+  "en": "Nautilus... curry...? They eat them? The nautiluses?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0690-48",
   "jp": "いやいや、違うって。見た目がオウムガイっぽい\\nだけで、いたって普通のシーフードカレーだ。",
-  "en": "",
+  "en": "No, no, that's not it. It just looks like a nautilus. It's a perfectly ordinary seafood curry.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0690-49",
   "jp": "水族館レストランの目玉メニューなんだけど、\\n天珀さん、食べたことない？",
-  "en": "",
+  "en": "It's the star of the menu at the aquarium's restaurant. Haven't you ever had it, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0690-50",
   "jp": "あ、いえ‥‥あの、私は‥‥\\nその水族館に行った事はないので。",
-  "en": "",
+  "en": "Oh, no... Um, I've... never been to that aquarium.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0690-51",
   "jp": "そうなんだ、あれだけ詳しい情報知ってるんだから、\\n一度行ってみたら絶対楽しいと思うけどな。",
-  "en": "",
+  "en": "Really? You know so much about it, I bet you'd have a great time if you went there once.",
   "box": "message"
  },
  {
   "id": "ev0690-52",
   "jp": "そう‥‥ですね。念頭には置いておきます。",
-  "en": "",
+  "en": "Perhaps... I would. I will bear it in mind.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0690-53",
   "jp": "そうしなよ、それでオウムガイカレーを\\n食べてきなよ。",
-  "en": "",
+  "en": "You should. And have some of that nautilus curry while you're there.",
   "box": "message"
  },
  {
   "id": "ev0690-54",
   "jp": "あの見た目最重視の食べにくさは、\\n一度体験しといたほうが得だって！",
-  "en": "",
+  "en": "It's all looks and a total pain to eat. You've gotta experience it at least once, trust me!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0690-55",
   "jp": "さあ、もうすぐ授業ですよ。\\n準備しなければ。",
-  "en": "",
+  "en": "Now, class is about to start. We need to get ready.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0690-58",
   "jp": "オウムガイカレー‥‥か。\\nあとで、要調査ね‥‥。",
-  "en": "",
+  "en": "Nautilus curry, hmm... Note to self. Investigate later...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0690-60",
   "jp": "え？　天珀さん、今なにか言った？",
-  "en": "",
+  "en": "Huh? Did you say something just now, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0690-61",
   "jp": "あ‥‥。\\nいいえ、なんでもありません。",
-  "en": "",
+  "en": "Ah... No, it's nothing.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0690-62",
   "jp": "（水族館か‥‥。\\n　久しぶりに行きたくなっちゃったよ。）",
-  "en": "",
+  "en": "(The aquarium, huh...? Now I feel like going again. It's been ages.)",
   "box": "message"
  },
  {
   "id": "ev0690-63",
   "jp": "（もし、天珀さんと一緒に行けるとしたら、\\n　是非解説をお願いしたいところだな。）",
-  "en": "",
+  "en": "(If I ever got to go with Ameku-san, I'd definitely want her to be my guide and explain everything.)",
   "box": "message"
  }
 ]

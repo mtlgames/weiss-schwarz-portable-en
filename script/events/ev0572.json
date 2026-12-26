@@ -2,171 +2,171 @@
  {
   "id": "ev0572-20",
   "jp": "あのー、襟沢先輩。",
-  "en": "",
+  "en": "Um, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0572-24",
   "jp": "ん？　お前か、どうした？",
-  "en": "",
+  "en": "Hm? Oh, it's you. What's up?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0572-26",
   "jp": "よかったら僕にギターを教えてくれませんか？",
-  "en": "",
+  "en": "If you don't mind, would you teach me to play guitar?",
   "box": "message"
  },
  {
   "id": "ev0572-27",
   "jp": "はあ？　やだよ、めんどくせえ。",
-  "en": "",
+  "en": "Hahh? No way, what a pain.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0572-29",
   "jp": "何だよ‥‥？",
-  "en": "",
+  "en": "What...?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0572-31",
   "jp": "ったく！　わーったよ。\\n‥‥そんなイノセントな目で見つめるなっつーの。",
-  "en": "",
+  "en": "Damn it! Okay, okay. ...Just quit starin' at me with those innocent eyes.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0572-33",
   "jp": "じゃあ、放課後。音楽堂。",
-  "en": "",
+  "en": "After school, then. Concert Hall.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0572-34",
   "jp": "ありがとうございます！\\nそれでは失礼します。また後で。",
-  "en": "",
+  "en": "Thank you very much! I'll be going, then. See you later.",
   "box": "message"
  },
  {
   "id": "ev0572-35",
   "jp": "おい！\\n‥‥お前、肝心のギターは持ってんの？",
-  "en": "",
+  "en": "Hey! ...Do ya even have a guitar?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0572-36",
   "jp": "ああ、音楽室のヤツを使おうと思います。",
-  "en": "",
+  "en": "Oh, I thought I'd use one from the music room.",
   "box": "message"
  },
  {
   "id": "ev0572-37",
   "jp": "そうか、わかった。",
-  "en": "",
+  "en": "Yeah? Okay, then.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0572-38",
   "jp": "おせーよ！　いつまで待たせんだよ。",
-  "en": "",
+  "en": "You're late! How long were ya gonna keep me waitin'?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0572-39",
   "jp": "先輩、すみません！\\nうちのクラスの小姑に捕まってしまいまして‥‥。",
-  "en": "",
+  "en": "I'm sorry, senpai! I got caught by the resident nag of our class...",
   "box": "message"
  },
  {
   "id": "ev0572-40",
   "jp": "まあ、いいよ。",
-  "en": "",
+  "en": "Well, whatever.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0572-41",
   "jp": "んじゃ、やるか？",
-  "en": "",
+  "en": "So, shall we get started?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0572-42",
   "jp": "はい！\\nじゃあ、ギターを取って来ます。",
-  "en": "",
+  "en": "Yes, ma'am! I'll go get a guitar, then.",
   "box": "message"
  },
  {
   "id": "ev0572-43",
   "jp": "おい！\\n‥‥いいよ。これ使え。",
-  "en": "",
+  "en": "Hey! ...Never mind that. Use this one.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0572-44",
   "jp": "いやいやいや！　先輩のは使えないっすよ！\\n僕、触るの初めてなんですよ！？",
-  "en": "",
+  "en": "No, no, no! I can't use yours, senpai! It's my first time even touching a guitar!",
   "box": "message"
  },
  {
   "id": "ev0572-45",
   "jp": "あたしがイイって言ってんだ。",
-  "en": "",
+  "en": "I'm sayin' it's okay.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0572-46",
   "jp": "‥‥はい。\\nありがとうござます。",
-  "en": "",
+  "en": "...All right. Thank you very much.",
   "box": "message"
  },
  {
   "id": "ev0572-47",
   "jp": "ちっげーよ！　それはＣ！\\nＧって言ったろうが！",
-  "en": "",
+  "en": "Wrooong! That's a C! I said G, didn't I!?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0572-48",
   "jp": "イタッ！　すみません。\\n（先輩、グーはやめてください。）",
-  "en": "",
+  "en": "Ow! I'm sorry. (Senpai, please don't use your fists.)",
   "box": "message"
  },
  {
   "id": "ev0572-50",
   "jp": "弾けたー！",
-  "en": "",
+  "en": "I did iiit!",
   "box": "message"
  },
  {
   "id": "ev0572-51",
   "jp": "やっと‥‥ワンフレーズか。\\n{p1}よ‥‥。",
-  "en": "",
+  "en": "Finally... One whole phrase, huh. Hey, {p1}...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0572-52",
   "jp": "先輩がビッグになったら、\\n僕は一番弟子だって周りに自慢しますよ。",
-  "en": "",
+  "en": "When you make it big, senpai, I'm going to brag to everyone that I was your very first pupil.",
   "box": "message"
  },
  {
   "id": "ev0572-55",
   "jp": "そこはＣ！",
-  "en": "",
+  "en": "That one's a C!",
   "box": "message",
   "speaker": "英"
  }

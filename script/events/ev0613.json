@@ -2,225 +2,225 @@
  {
   "id": "ev0613-23",
   "jp": "{given}くん、カードゲームしよ。",
-  "en": "",
+  "en": "{given}-kun, let's play a card game.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0613-27",
   "jp": "あ、史緒ちゃ‥‥。",
-  "en": "",
+  "en": "Oh, Shio-ch...",
   "box": "message"
  },
  {
   "id": "ev0613-30",
   "jp": "史緒ちゃん、たまには私ともカードゲームしようよ♪",
-  "en": "",
+  "en": "Shio-chan, play a card game with me, too, once in a while♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0613-32",
   "jp": "うん、いいよ～♪\\nヤル気マンマンだね。　涼花ちゃん！！",
-  "en": "",
+  "en": "Yeah, suuure♪ You're raring to go, huh, Suzuka-chan!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0613-33",
   "jp": "ナイス　ハングリー！",
-  "en": "",
+  "en": "Nice and hungry!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0613-34",
   "jp": "もぉー、史緒ちゃんたら、\\nまた私のこと腹ペコキャラ扱いして～！",
-  "en": "",
+  "en": "Awww, Shio-chan, there you go again, treating me like I'm the one who's always starviiing!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0613-35",
   "jp": "あははは。",
-  "en": "",
+  "en": "Ahahaha.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0613-36",
   "jp": "あははははは。",
-  "en": "",
+  "en": "Ahahahahaha.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0613-38",
   "jp": "楽しかったね～♪",
-  "en": "",
+  "en": "That was so much fuuun♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0613-39",
   "jp": "うん♪　ついつい夢中になって、最後は\\nわんこそば状態だったね。　もうお腹いっぱい!",
-  "en": "",
+  "en": "Yeah♪ I got so into it, by the end it was like wanko soba, one bowl right after another. I'm all full now!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0613-40",
   "jp": "え～、私はまだまだ足りないくらいだな～。",
-  "en": "",
+  "en": "Whaaat? I still haven't had nearly enough.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0613-41",
   "jp": "史緒ちゃんったら、くいしんぼさん！",
-  "en": "",
+  "en": "Shio-chan, you big eater!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0613-42",
   "jp": "くいしんぼうっぷりなら、\\n涼花ちゃんにはかなわないよ～！",
-  "en": "",
+  "en": "When it comes to being a big eater, I'm nooo match for you, Suzuka-chan!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0613-44",
   "jp": "ちょっと待って！！",
-  "en": "",
+  "en": "Wait a second!!",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0613-46",
   "jp": "先生。",
-  "en": "",
+  "en": "Sensei.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0613-47",
   "jp": "雪乃さん、今度学園主催の晩さん会があるんだけど、\\nそのメニューについて‥‥‥‥、",
-  "en": "",
+  "en": "Yukino-san, the academy's hosting a dinner party soon, and about the menu...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0613-48",
   "jp": "‥‥で、‥‥なの。\\n確かに‥‥なんだけど。",
-  "en": "",
+  "en": "...so, ...you see. It's true that... but, hon...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0613-50",
   "jp": "{given}くん。",
-  "en": "",
+  "en": "{given}-kun.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0613-53",
   "jp": "（あ！　どうしたの急に手なんか握って‥‥。）",
-  "en": "",
+  "en": "(Ah! What's gotten into her, grabbing my hand all of a sudden...?)",
   "box": "message"
  },
  {
   "id": "ev0613-54",
   "jp": "行こ！",
-  "en": "",
+  "en": "Let's go!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0613-56",
   "jp": "あ、史緒ちゃん‥‥。",
-  "en": "",
+  "en": "Oh, Shio-chan...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0613-57",
   "jp": "雪乃さん、話はまだ終わってないわよ。",
-  "en": "",
+  "en": "Yukino-san, we're not done talking yet.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0613-58",
   "jp": "‥‥どうしたの？\\nいきなり涼花置いてきて。",
-  "en": "",
+  "en": "...What's the matter? Leaving Suzuka behind all of a sudden like that.",
   "box": "message"
  },
  {
   "id": "ev0613-59",
   "jp": "まあ先生から頼まれ事だったみたいだし、\\nしょうがないか。",
-  "en": "",
+  "en": "Well, it looked like the teacher had something to ask her, so I guess it can't be helped.",
   "box": "message"
  },
  {
   "id": "ev0613-60",
   "jp": "ヘンかな？",
-  "en": "",
+  "en": "Am I being weird?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0613-62",
   "jp": "涼花ちゃんといっぱいカードゲームできて\\nすっごく楽しくてうれしいけど‥‥。",
-  "en": "",
+  "en": "I got to play lots of card games with Suzuka-chan, and it was super fun and I'm happy, but...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0613-63",
   "jp": "でもね。",
-  "en": "",
+  "en": "But, you know...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0613-64",
   "jp": "{given}くんと２人でカードゲームしたくて\\nきゅーーーってなっちゃったの",
-  "en": "",
+  "en": "I wanted to play a card game with you, just the two of us, {given}-kun, and my chest went all squeeeeeze.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0613-65",
   "jp": "どうしてかな。",
-  "en": "",
+  "en": "I wonder why.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0613-66",
   "jp": "‥‥ぼくも。",
-  "en": "",
+  "en": "...Me, too.",
   "box": "message"
  },
  {
   "id": "ev0613-67",
   "jp": "‥‥わからなくはない‥‥かな。",
-  "en": "",
+  "en": "...I kind of... get what you mean... I guess.",
   "box": "message"
  },
  {
   "id": "ev0613-68",
   "jp": "ふふー。",
-  "en": "",
+  "en": "Hehehe.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0613-69",
   "jp": "よっかかっちゃダメだよ、史緒ちゃん。\\n手札見えちゃうからね。",
-  "en": "",
+  "en": "No leaning on me, Shio-chan. I'll see your hand.",
   "box": "message"
  }
 ]

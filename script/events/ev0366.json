@@ -2,261 +2,261 @@
  {
   "id": "ev0366-26",
   "jp": "（‥‥よし、勝った！）",
-  "en": "",
+  "en": "(...Yes, I won!)",
   "box": "message"
  },
  {
   "id": "ev0366-27",
   "jp": "（さて、イメトレはこれくらいにして、\\n　今日はあがるかな。）",
-  "en": "",
+  "en": "(Okay, that's enough mental training. Time to call it a day.)",
   "box": "message"
  },
  {
   "id": "ev0366-29",
   "jp": "{family}君、ちょっといいかしら。",
-  "en": "",
+  "en": "{family}-kun, do you have a moment?",
   "box": "message",
   "speaker": "翠子の声"
  },
  {
   "id": "ev0366-30",
   "jp": "ん？　なあに、天珀さん？",
-  "en": "",
+  "en": "Hm? What is it, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0366-32",
   "jp": "カップ戦に向けて‥‥どう、調子は？",
-  "en": "",
+  "en": "About the Cup Tournament... How is your form coming along?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-34",
   "jp": "イメトレだと絶好調なんだけど、\\n今まで{kishi}の奴と勝負したことないからなあ‥‥。",
-  "en": "",
+  "en": "I'm on fire in my mental training, but I've never actually played against {kishi} before...",
   "box": "message"
  },
  {
   "id": "ev0366-35",
   "jp": "‥‥私でよければ付き合うけど。",
-  "en": "",
+  "en": "...If you don't mind it being me, I'll keep you company.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-36",
   "jp": "へ？　なにを？",
-  "en": "",
+  "en": "Huh? For what?",
   "box": "message"
  },
  {
   "id": "ev0366-37",
   "jp": "ヴァイスよ、ヴァイス！\\nイメトレじゃ、感覚掴めないでしょ！",
-  "en": "",
+  "en": "For Weiss, Weiss! You can't get a feel for the game with mental training!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-38",
   "jp": "ああ、そうだね。‥‥じゃあ、お願いしようかな。",
-  "en": "",
+  "en": "Oh, right. ...Then maybe I'll take you up on that.",
   "box": "message"
  },
  {
   "id": "ev0366-39",
   "jp": "私なら岸君と何回も勝負したことがあるし、\\n彼の戦術パターンを概ね再現してあげられるわ。",
-  "en": "",
+  "en": "I've played against Kishi-kun many times, so I can reproduce most of his tactical patterns for you.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-40",
   "jp": "彼の視点で{family}君を見ることで、\\n なにか新たな発見があるかもしれないしね。",
-  "en": "",
+  "en": "And looking at you from his point of view, {family}-kun, I may discover something new.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-41",
   "jp": "さすがだね、天珀さん。\\n最高の軍師がパートナーで、僕も心強いよ。",
-  "en": "",
+  "en": "That's Ameku-san for you. It's reassuring to have the best strategist around as my partner.",
   "box": "message"
  },
  {
   "id": "ev0366-42",
   "jp": "べ、べつに、あなたのためじゃないわよ！\\n学園の‥‥いえ、世界のみんなのためなんだからね！",
-  "en": "",
+  "en": "I-I'm not doing it for you! It's for the academy... No, for everyone in the world, understand!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-44",
   "jp": "はいはい。\\nとにかく、よろしくね。",
-  "en": "",
+  "en": "Sure, sure. Anyway, I'm counting on you.",
   "box": "message"
  },
  {
   "id": "ev0366-45",
   "jp": "わかったわ。",
-  "en": "",
+  "en": "Very well.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-46",
   "jp": "（‥‥クライマックス、出てくれ、頼む！）",
-  "en": "",
+  "en": "(...Come on, please let the next card be a climax!)",
   "box": "message"
  },
  {
   "id": "ev0366-47",
   "jp": "ぬわあーっ、ダメージキャンセルならずかあ～！",
-  "en": "",
+  "en": "Nwaaah, no Damage Cancel!?",
   "box": "message"
  },
  {
   "id": "ev0366-48",
   "jp": "詰めが甘いわね、{family}君。",
-  "en": "",
+  "en": "You're careless in the endgame, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-49",
   "jp": "くっそ～‥‥これが経験の差かあ‥‥。",
-  "en": "",
+  "en": "Dammit... So this is the difference in experience, huh...?",
   "box": "message"
  },
  {
   "id": "ev0366-50",
   "jp": "まあ、そんなところね。\\n戦略には『読み』も重要な要素なのよ。",
-  "en": "",
+  "en": "Yes, more or less. 'Reading ahead' is also a vital element of strategy.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-51",
   "jp": "今回の場合、どうすればよかったのかな？",
-  "en": "",
+  "en": "What should I have done this time?",
   "box": "message"
  },
  {
   "id": "ev0366-52",
   "jp": "ちょっと、残りの手札を見せてごらんなさいよ。",
-  "en": "",
+  "en": "Here, let me take a look at the rest of your hand.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-53",
   "jp": "あ‥‥うん‥‥。\\n（天珀さんの手が僕の手に‥‥。）",
-  "en": "",
+  "en": "Ah... okay... (Ameku-san's hand is on mine...)",
   "box": "message"
  },
  {
   "id": "ev0366-54",
   "jp": "‥‥という感じの戦略を立てれば、\\n今回はとても有利に試合が‥‥って、聞いてる？",
-  "en": "",
+  "en": "...So with a strategy along those lines, you'd have had a great advantage in this match, and... Are you listening?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-55",
   "jp": "あっ、ごめん！",
-  "en": "",
+  "en": "Ah, sorry!",
   "box": "message"
  },
  {
   "id": "ev0366-56",
   "jp": "そんなことじゃ、カップ戦に勝てないわよ！\\nなに、ぼーっとしてたの！　言ってみなさい！",
-  "en": "",
+  "en": "You'll never win the Cup Tournament like that! What were you spacing out about!? Tell me!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-58",
   "jp": "言ってみなさい！",
-  "en": "",
+  "en": "I said, tell me!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-59",
   "jp": "‥‥天珀さんの手、柔らかいなって‥‥。",
-  "en": "",
+  "en": "...I was just thinking how soft your hand is, Ameku-san...",
   "box": "message"
  },
  {
   "id": "ev0366-60",
   "jp": "え‥‥。\\n‥‥‥‥！！",
-  "en": "",
+  "en": "Huh...? ......!!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-61",
   "jp": "あ‥‥‥‥。",
-  "en": "",
+  "en": "Ah......",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-62",
   "jp": "‥‥‥‥その‥‥‥‥。",
-  "en": "",
+  "en": "......Um......",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-63",
   "jp": "‥‥‥‥。\\n‥‥‥‥‥‥‥‥はっ！",
-  "en": "",
+  "en": "...... .........Hah!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-64",
   "jp": "なっ‥‥なに考えているのよ、こんな大事な時に！\\nこの、おバカったれ！",
-  "en": "",
+  "en": "Wh... What are you thinking about at such a crucial time!? You... you big dummy!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-66",
   "jp": "‥‥だ、だから、ゴメンって‥‥。",
-  "en": "",
+  "en": "...L-Like I said, I'm sorry...",
   "box": "message"
  },
  {
   "id": "ev0366-67",
   "jp": "本番で負けたら、許さないんだからね！",
-  "en": "",
+  "en": "If you lose when it counts, I will never forgive you!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0366-68",
   "jp": "あっ‥‥。\\n（行っちゃったよ‥‥。）",
-  "en": "",
+  "en": "Ah... (And there she goes...)",
   "box": "message"
  },
  {
   "id": "ev0366-69",
   "jp": "（でも、柔らかかったな‥‥。）",
-  "en": "",
+  "en": "(It really was soft, though...)",
   "box": "message"
  },
  {
   "id": "ev0366-70",
   "jp": "（勝つしかないよな、絶対！\\n　天珀さんのためにも！）",
-  "en": "",
+  "en": "(I've just got to win, no matter what! For Ameku-san's sake, too!)",
   "box": "message"
  },
  {
   "id": "ev0366-73",
   "jp": "学力がすごく上がった\\n魅力が上がった",
-  "en": "",
+  "en": "Academics rose a lot{br}Charm rose",
   "box": "message"
  }
 ]

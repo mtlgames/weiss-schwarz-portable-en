@@ -2,118 +2,118 @@
  {
   "id": "ev0386-18",
   "jp": "はあっ‥‥。\\n（疲れが溜まってるなあ‥‥。）",
-  "en": "",
+  "en": "Haah... (I'm so worn out lately...)",
   "box": "message"
  },
  {
   "id": "ev0386-22",
   "jp": "ねえ、あなた知ってる？　雪乃さんのこと。",
-  "en": "",
+  "en": "Hey, did you hear? About Yukino-san.",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0386-24",
   "jp": "うん、そりゃあ知ってるよぉ。\\n別人のように暗くなっちゃったんでしょ？",
-  "en": "",
+  "en": "Yeah, of course I diiid. She got so gloomy it's like she's a different person, right?",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0386-25",
   "jp": "（あのふたり、ウチのクラスの女子だよな。\\n　‥‥涼花の話、してんのか。）",
-  "en": "",
+  "en": "(Those two are girls from our class, aren't they? ...Are they talking about Suzuka?)",
   "box": "message"
  },
  {
   "id": "ev0386-26",
   "jp": "最近急にだよ？　変だと思わない？",
-  "en": "",
+  "en": "And it was all of a sudden, just lately. Don't you think that's weird?",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0386-27",
   "jp": "ストレスなんじゃない？\\nほら、プチ鬱とかありがちじゃん。",
-  "en": "",
+  "en": "Maybe it's stress? You know, feeling a little depressed is super common.",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0386-28",
   "jp": "いーや、あたしは男と見たね！",
-  "en": "",
+  "en": "Nope, I say there's a guy involved!",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0386-29",
   "jp": "カレシとの別れ話とか？",
-  "en": "",
+  "en": "Like, she's breaking up with her boyfriend?",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0386-30",
   "jp": "そうそう、そんな感じ。純粋培養されたお姫様が\\n外で悪～い男に騙されて、あーれーって感じ？",
-  "en": "",
+  "en": "Yeah, yeah, like that. The sheltered princess gets tricked by some baaad guy from outside, and it's all \"Oh, woe is me!\"",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0386-31",
   "jp": "きゃあ～～～{i:ea4f}",
-  "en": "",
+  "en": "Eeeeek{i:ea4f}",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0386-32",
   "jp": "（‥‥ったく、好き勝手言いやがって！）",
-  "en": "",
+  "en": "(...Sheesh, they're just saying whatever they want!)",
   "box": "message"
  },
  {
   "id": "ev0386-33",
   "jp": "しっ！　噂をすれば、ご本人登場だよ。",
-  "en": "",
+  "en": "Shh! Speak of the devil. Here she comes in person.",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0386-36",
   "jp": "（涼花‥‥！）",
-  "en": "",
+  "en": "(Suzuka...!)",
   "box": "message"
  },
  {
   "id": "ev0386-37",
   "jp": "（‥‥く、暗い。）",
-  "en": "",
+  "en": "(...Sh-She's gloomy.)",
   "box": "message"
  },
  {
   "id": "ev0386-38",
   "jp": "（いや、暗いという言葉さえ生ぬるい‥‥。\\n　言うなれば、どす暗い！）",
-  "en": "",
+  "en": "(No, 'gloomy' doesn't even begin to cover it... She's more like pitch-black gloomy!)",
   "box": "message"
  },
  {
   "id": "ev0386-39",
   "jp": "（ううっ‥‥\\n　とても話しかけられる雰囲気じゃないよな。）",
-  "en": "",
+  "en": "(Urgh... I really can't talk to her when she's like this.)",
   "box": "message"
  },
  {
   "id": "ev0386-42",
   "jp": "（やべ、目が合った！\\n　‥‥いや、ヤバくはないか、べつに。）",
-  "en": "",
+  "en": "(Crap, our eyes met! ...No, wait, what's so bad about that?)",
   "box": "message"
  },
  {
   "id": "ev0386-43",
   "jp": "‥‥や、やあ‥‥。",
-  "en": "",
+  "en": "...H-Hey...",
   "box": "message"
  },
  {
@@ -127,63 +127,63 @@
  {
   "id": "ev0386-46",
   "jp": "ちょ、待てよ‥‥！",
-  "en": "",
+  "en": "H-Hey, wait up...!",
   "box": "message"
  },
  {
   "id": "ev0386-47",
   "jp": "悪～い男って、もしかして‥‥。\\nひそひそ‥‥。",
-  "en": "",
+  "en": "You don't think that baaad guy is... Whisper, whisper...",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0386-48",
   "jp": "まっさか、{family}君だったとはねえ‥‥。\\nひそひそ、ニヤニヤ‥‥。",
-  "en": "",
+  "en": "Who would've thought it was {family}-kun... Whisper, whisper, smirk, smirk...",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0386-49",
   "jp": "（ご、誤解だーっ！！\\n　噂に尾ヒレをつけるなっての！！）",
-  "en": "",
+  "en": "(Y-You've got it all wrong!! Quit making stuff up about me!!)",
   "box": "message"
  },
  {
   "id": "ev0386-50",
   "jp": "（僕は涼花を傷つけるようなこと、\\n　なにもして‥‥！！）",
-  "en": "",
+  "en": "(I never did anything to hurt Suzuka...!!)",
   "box": "message"
  },
  {
   "id": "ev0386-51",
   "jp": "（‥‥‥‥ない、よな？）",
-  "en": "",
+  "en": "(......Did I?)",
   "box": "message"
  },
  {
   "id": "ev0386-52",
   "jp": "（いや、待てよ。知らない間に傷つけたとか‥‥。\\n　となると、やっぱり僕が原因‥‥？）",
-  "en": "",
+  "en": "(No, wait. Maybe I hurt her without knowing it... Then it really could be because of me...?)",
   "box": "message"
  },
  {
   "id": "ev0386-53",
   "jp": "（次の授業はまったくと言っていい程、集中できず、\\n　先生に怒鳴られてしまった。）",
-  "en": "",
+  "en": "(I could barely concentrate at all in the next class, and the teacher ended up yelling at me.)",
   "box": "message"
  },
  {
   "id": "ev0386-54",
   "jp": "（尾ヒレを付けたふたりからは、休み時間の余韻を\\n　貼り付けたままの顔で見られるし、もう最悪だ。）",
-  "en": "",
+  "en": "(The two gossips kept looking at me with those same smirks from the break still stuck on their faces. It was the worst.)",
   "box": "message"
  },
  {
   "id": "ev0386-55",
   "jp": "（とにかく、早いとこ涼花と話し合わないと、\\n　こっちまでどす暗くなりそうだ‥‥。）",
-  "en": "",
+  "en": "(Anyway, if I don't talk things out with Suzuka soon, I'm going to end up pitch-black gloomy, too...)",
   "box": "message"
  }
 ]

@@ -2,58 +2,58 @@
  {
   "id": "ev0725-19",
   "jp": "（片付けに時間かかっちゃったなあ‥‥。）",
-  "en": "",
+  "en": "(Cleaning up sure took a while...)",
   "box": "message"
  },
  {
   "id": "ev0725-22",
   "jp": "（{kishi}たちと、体育祭の特訓する約束だったから、\\n　早くグラウンドいかないと昼休み終わっちまう！）",
-  "en": "",
+  "en": "(I promised {kishi} and the guys I'd do Sports Festival training. Got to get to the sports field before lunch break ends!)",
   "box": "message"
  },
  {
   "id": "ev0725-24",
   "jp": "あら？　{family}君。\\n先ほどの実験の片付けですか？",
-  "en": "",
+  "en": "Oh? {family}-kun. Were you cleaning up after that experiment?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0725-26",
   "jp": "うん。ちょっとしつこいヨゴレに手間取っちゃって。\\nで、これから男子で体育祭の特訓なんだ。",
-  "en": "",
+  "en": "Yeah. Some stubborn stains gave me trouble. And now us guys are doing special training for the Sports Festival.",
   "box": "message"
  },
  {
   "id": "ev0725-27",
   "jp": "なるほどね。じゃあ急がないと。",
-  "en": "",
+  "en": "I see. Then you'd better hurry.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0725-28",
   "jp": "ああ、そのつもりで急いでたんだ。",
-  "en": "",
+  "en": "Yeah, that's just what I was doing.",
   "box": "message"
  },
  {
   "id": "ev0725-29",
   "jp": "頑張ってね。やるからには優勝を目指さないと。\\n私も応援させてもらうから。",
-  "en": "",
+  "en": "Do your best. If you're going to do it, you have to aim for first place. I'll be cheering you on, too.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0725-30",
   "jp": "サンキュー、天珀さん！\\nそれじゃ！",
-  "en": "",
+  "en": "Thanks, Ameku-san! See you!",
   "box": "message"
  },
  {
   "id": "ev0725-32",
   "jp": "こらーっ！　施設内は走るの禁止ーっ！！",
-  "en": "",
+  "en": "Heyyy! No running inside the buildinggg!!",
   "box": "message",
   "speaker": "翠子"
  }

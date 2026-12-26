@@ -2,33 +2,33 @@
  {
   "id": "ev0543-25",
   "jp": "先輩は今から何をしに？",
-  "en": "",
+  "en": "Where are you off to now, senpai?",
   "box": "message"
  },
  {
   "id": "ev0543-26",
   "jp": "プトレマイオスやアレクサンドロスと一緒に\\nプールで水浴びをしようと思っています。",
-  "en": "",
+  "en": "I am going to the pool to splash around with Ptolemaios and Alexandros.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0543-27",
   "jp": "そうですか。\\n楽しんできてくださいね。",
-  "en": "",
+  "en": "Oh, nice. Have a good time.",
   "box": "message"
  },
  {
   "id": "ev0543-28",
   "jp": "はい、ありがとうございます。\\nそれでは{family}君、ごきげんよう。",
-  "en": "",
+  "en": "Yes, thank you very much. Well then, {family}-kun, good day to you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0543-30",
   "jp": "（うちの学校のプールは、\\n　冬でも温室並みの快適さだもんな。）",
-  "en": "",
+  "en": "(Our school's pool is as comfortable as a greenhouse, even in winter.)",
   "box": "message"
  }
 ]

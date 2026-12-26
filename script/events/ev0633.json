@@ -2,92 +2,92 @@
  {
   "id": "ev0633-19",
   "jp": "（‥‥さて、昼ご飯を食べに行くかな。）",
-  "en": "",
+  "en": "(...Now then, I guess I'll go get some lunch.)",
   "box": "message"
  },
  {
   "id": "ev0633-25",
   "jp": "史緒ちゃん、大丈夫！？",
-  "en": "",
+  "en": "Shio-chan, are you okay!?",
   "box": "message"
  },
  {
   "id": "ev0633-27",
   "jp": "ごめーん！\\n{given}くん、大丈夫だった？",
-  "en": "",
+  "en": "Sorryyy! Are you okay, {given}-kun?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0633-29",
   "jp": "僕は大丈夫だけど、史緒ちゃんの方こそ大丈夫？\\nド派手に吹っ飛んでたけど？",
-  "en": "",
+  "en": "I'm okay, but are you, Shio-chan? You went flying pretty spectacularly.",
   "box": "message"
  },
  {
   "id": "ev0633-30",
   "jp": "大丈夫、大丈夫！　へっちゃらだよ！\\n‥‥ごめんね、急いでて。",
-  "en": "",
+  "en": "I'm okay, I'm okay! That was nothing! ...Sorry, I was in a hurry.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0633-32",
   "jp": "校内を爆走してるのを\\n天珀さんに見つかったら怒られるから気をつけてね。",
-  "en": "",
+  "en": "If Ameku-san catches you tearing around the school, she'll be mad, so be careful.",
   "box": "message"
  },
  {
   "id": "ev0633-33",
   "jp": "あっちゃー、そうだね。",
-  "en": "",
+  "en": "Oopsie, you're right.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0633-34",
   "jp": "急ぎの用事ってどうしたの？",
-  "en": "",
+  "en": "What were you in such a hurry for?",
   "box": "message"
  },
  {
   "id": "ev0633-35",
   "jp": "購買部に新しいカードが入荷したみたいだから、\\n居ても立ってもいられなくて！",
-  "en": "",
+  "en": "I heard new cards came in at the school store, and I couldn't sit still anymore!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0633-36",
   "jp": "あー！　{given}くんと話してたら、\\n１分ロスしちゃったよ！",
-  "en": "",
+  "en": "Aaah! I just lost a whole minute talking to you, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0633-37",
   "jp": "売り切れてたらどうしよー！\\n{given}くん！　行ってくるね！",
-  "en": "",
+  "en": "What am I gonna do if they're sold out!? {given}-kun! I'm off!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0633-38",
   "jp": "ごめんよ、史緒ちゃん。\\n急いでいるのに引き止めてしまって。",
-  "en": "",
+  "en": "Sorry, Shio-chan. I shouldn't have kept you when you're in a hurry.",
   "box": "message"
  },
  {
   "id": "ev0633-39",
   "jp": "ぶつかっちゃってごめんねー！\\nじゃあね！　{given}くん！",
-  "en": "",
+  "en": "Sorry for bumping into yooou! Bye, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0633-41",
   "jp": "（‥‥史緒ちゃんのカードに懸ける執念、すごいな。\\n　あらら。やっぱり委員長に捕まっちゃってら。）",
-  "en": "",
+  "en": "(...Shio-chan's obsession with cards is really something. Uh-oh. And sure enough, the class rep caught her.)",
   "box": "message"
  }
 ]

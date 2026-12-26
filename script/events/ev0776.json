@@ -2,56 +2,56 @@
  {
   "id": "ev0776-19",
   "jp": "（もうすぐ文化祭の開催日。）",
-  "en": "",
+  "en": "(The Culture Festival is almost here.)",
   "box": "message"
  },
  {
   "id": "ev0776-22",
   "jp": "（体育館のステージでも、\\n　色々な催し物が企画されているようだ。）",
-  "en": "",
+  "en": "(It looks like all sorts of shows are being planned for the stage in the gym, too.)",
   "box": "message"
  },
  {
   "id": "ev0776-23",
   "jp": "（なので、その準備をする生徒たちは\\n　昼休みでもその準備に余念がない。）",
-  "en": "",
+  "en": "(So the students getting them ready are hard at work on the preparations, even at lunch break.)",
   "box": "message"
  },
  {
   "id": "ev0776-24",
   "jp": "（僕らのクラスは展示だから\\n　関係ないけどね‥‥。）",
-  "en": "",
+  "en": "(Our class is doing an exhibit, so it doesn't concern us, though...)",
   "box": "message"
  },
  {
   "id": "ev0776-25",
   "jp": "（あれ？　あそこにいるのって‥‥\\n　{eg}？）",
-  "en": "",
+  "en": "(Huh? Is that... {eg} over there?)",
   "box": "message"
  },
  {
   "id": "ev0776-26",
   "jp": "（なんだか真剣に話し合ってるみたいだけど、\\n　{eg}もなにか催し物に関係してるのかな？）",
-  "en": "",
+  "en": "(Looks like she's in a serious discussion. Is {eg} involved in one of the shows, too?)",
   "box": "message"
  },
  {
   "id": "ev0776-27",
   "jp": "（なんだか‥‥いつになく真剣っぽいな。\\n　邪魔しちゃ悪いし、ここは退散しますか。）",
-  "en": "",
+  "en": "(She looks... more serious than usual. I don't want to get in the way, so I'd better clear out.)",
   "box": "message"
  },
  {
   "id": "ev0776-29",
   "jp": "違うっす！　そこはもっとババーンな感じで、\\nシュシュシュでズドドドーンとキメっすよ！！",
-  "en": "",
+  "en": "No, no! That part's gotta be more like ba-baaang, then swish-swish-swish, and ka-ka-kaboooom, strike the pose!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0776-32",
   "jp": "（な、なにするんだろ？）",
-  "en": "",
+  "en": "(Wh-What are they going to do?)",
   "box": "message"
  }
 ]

@@ -2,137 +2,137 @@
  {
   "id": "ev0735-19",
   "jp": "天珀さん、帰りかい？",
-  "en": "",
+  "en": "Ameku-san, are you heading back?",
   "box": "message"
  },
  {
   "id": "ev0735-23",
   "jp": "ええ、もう仕事は終わったので、\\n本を返してからね。",
-  "en": "",
+  "en": "Yes, my work is finished, so I will, once I've returned a book.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0735-25",
   "jp": "委員長の仕事って大変だよね。",
-  "en": "",
+  "en": "Being class rep is a tough job, huh?",
   "box": "message"
  },
  {
   "id": "ev0735-26",
   "jp": "そうでもないわよ、慣れれば。\\nそれに‥‥。",
-  "en": "",
+  "en": "Not really, once you're used to it. Besides...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0735-27",
   "jp": "それに？",
-  "en": "",
+  "en": "Besides?",
   "box": "message"
  },
  {
   "id": "ev0735-28",
   "jp": "うちのクラスには、柴さんもいるから。\\nあと、男子は岸君がまとめ役みたいなものだし。",
-  "en": "",
+  "en": "We have Shiba-san in our class as well. And as for the boys, Kishi-kun more or less keeps them together.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0735-29",
   "jp": "{kishi}かあ‥‥そう言われてみれば\\nそういう雰囲気持ってるな、あいつ。",
-  "en": "",
+  "en": "{kishi}, huh...? Now that you mention it, he does kind of have that air about him.",
   "box": "message"
  },
  {
   "id": "ev0735-30",
   "jp": "転校初日の時、僕に声かけてくれたのも\\n{kishi}だったし‥‥。",
-  "en": "",
+  "en": "It was {kishi} who talked to me on my first day after transferring, too...",
   "box": "message"
  },
  {
   "id": "ev0735-31",
   "jp": "岸君は、昔から成績も優秀で\\nスポーツも秀でていたわ。",
-  "en": "",
+  "en": "Kishi-kun has always had excellent grades, and he's always excelled at sports, too.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0735-32",
   "jp": "もし、私が選ばれていなければ、クラス委員には\\n岸君が推されていたんじゃないかしら。",
-  "en": "",
+  "en": "If I hadn't been chosen, I imagine Kishi-kun would have been recommended for class rep.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0735-33",
   "jp": "（あの天珀さんにここまで言わせるとは‥‥\\n　{kishi}スゲー！　あとで教えたら喜ぶかな？）",
-  "en": "",
+  "en": "(For Ameku-san of all people to say that much about him... {kishi}, you're awesome! Would he be happy if I told him later?)",
   "box": "message"
  },
  {
   "id": "ev0735-34",
   "jp": "しかし彼には困った一面もあるわね。\\nどうも、いい加減な部分も多く持っているようです。",
-  "en": "",
+  "en": "However, he has a troublesome side as well. It seems there is also a good deal about him that is slapdash.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0735-36",
   "jp": "（僕的には、いい意味で気安い軽さがあると\\n　思ってるんだけどな‥‥。）",
-  "en": "",
+  "en": "(Personally, I think of it as an easygoing lightness, in a good way...)",
   "box": "message"
  },
  {
   "id": "ev0735-37",
   "jp": "その空気に、他の男子たちもつられてダラける事が、\\n自習時間などによく見受けられますから！",
-  "en": "",
+  "en": "And I often see the other boys get drawn in by that attitude and start slacking off, during study hall and the like!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0735-38",
   "jp": "特に{family}君！\\nあなたと一緒の時は、それが顕著であるわね！",
-  "en": "",
+  "en": "Especially you, {family}-kun! When he's together with you, it is particularly striking!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0735-39",
   "jp": "えっ！？\\n（そりゃ、{kishi}の奴とは仲いいけどさ‥‥。）",
-  "en": "",
+  "en": "Huh!? (Well, sure, {kishi} and I are good friends, but...)",
   "box": "message"
  },
  {
   "id": "ev0735-40",
   "jp": "まあ‥‥そういういい加減な部分が\\n共通しているから‥‥",
-  "en": "",
+  "en": "Well... since you have that slapdash side in common...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0735-41",
   "jp": "{family}君と岸君は、\\n気が合うのかも知れませんけどね。",
-  "en": "",
+  "en": "...perhaps that is why you and Kishi-kun get along so well, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0735-42",
   "jp": "ははは‥‥。\\n（教えない方がいいな、この評価は‥‥。）",
-  "en": "",
+  "en": "Hahaha... (I'd better not tell him about this assessment...)",
   "box": "message"
  },
  {
   "id": "ev0735-43",
   "jp": "（天珀さんの{kishi}評は、実に興味深かったな。）",
-  "en": "",
+  "en": "(Ameku-san's take on {kishi} was really interesting.)",
   "box": "message"
  },
  {
   "id": "ev0735-44",
   "jp": "（でも同時に、天珀さんが僕のことをいい加減な\\n　奴だと思っていた事実を突きつけられたけど。）",
-  "en": "",
+  "en": "(But at the same time, I was confronted with the fact that Ameku-san thinks of me as a slapdash guy.)",
   "box": "message"
  }
 ]

@@ -2,136 +2,136 @@
  {
   "id": "ev0755-20",
   "jp": "（{eg}は、熱心に\\n　小型端末を操作している‥‥。）",
-  "en": "",
+  "en": "({eg} is totally absorbed in working some small handheld device...)",
   "box": "message"
  },
  {
   "id": "ev0755-25",
   "jp": "‥‥‥‥はっ！？",
-  "en": "",
+  "en": "......Hah!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0755-27",
   "jp": "{given}さん。\\nい、一体いつからそこにっ？！",
-  "en": "",
+  "en": "{given}-san. J-Just how long have you been there!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0755-28",
   "jp": "あ、いや、熱心にソレいじってたからさ、\\n悪いと思って声かけにくくて‥‥。",
-  "en": "",
+  "en": "Oh, well, you were so into that thing, I felt bad about interrupting you...",
   "box": "message"
  },
  {
   "id": "ev0755-29",
   "jp": "いやいや、それにはお気遣い無用でゴザルよ。\\n打ちながらでも、お話も普通にできますし。",
-  "en": "",
+  "en": "Nay, nay, there is no need for such concern, good sir. I can type and talk at the same time, no problem.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0755-30",
   "jp": "そうなんだ。すごいな。\\nもしかしてブラインドタッチとかもできたり？",
-  "en": "",
+  "en": "Really? That's amazing. Can you touch-type and stuff, too?",
   "box": "message"
  },
  {
   "id": "ev0755-31",
   "jp": "余裕っすよ～♪\\n片手でパソコンしながらでも、できるっす♪",
-  "en": "",
+  "en": "Piece of caaake♪ I can even do it while I'm usin' a computer with my other hand♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0755-32",
   "jp": "ははは、そうなんだ。\\n（すごいな、僕には到底無理だ。）",
-  "en": "",
+  "en": "Hahaha, is that right? (That's amazing. I could never do that.)",
   "box": "message"
  },
  {
   "id": "ev0755-33",
   "jp": "ところでさ、なにを調べていたの？",
-  "en": "",
+  "en": "By the way, what were you looking up?",
   "box": "message"
  },
  {
   "id": "ev0755-34",
   "jp": "それなんすけどね…‥\\nこれの待ち受けに使う絵を探してたんす。",
-  "en": "",
+  "en": "Oh, that, ya see... I was lookin' for a picture to use as the wallpaper on this.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0755-35",
   "jp": "‥‥その端末の？",
-  "en": "",
+  "en": "...On that device?",
   "box": "message"
  },
  {
   "id": "ev0755-38",
   "jp": "今話題のアニメのヒロインにするか\\n往年の偉大な特撮ヒーローにするか‥‥",
-  "en": "",
+  "en": "Should I go with the heroine of the anime everybody's talkin' about, or a great superhero of days gone by...?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0755-39",
   "jp": "カッチョイイ巨大ロボにするか‥‥\\nはたまた歴史的な戦国武将の絵とか‥‥",
-  "en": "",
+  "en": "Or a super cool giant robot...? Or maybe even a picture of a historic warlord...?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0755-40",
   "jp": "とにかく、候補が多くって\\n嬉しい悲鳴で悩みまくりなのさー！",
-  "en": "",
+  "en": "Anyway, there are so many candidates, I'm agonizin' over it like crazy! It's a real nice problem to haaave!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0755-41",
   "jp": "なるほど、そんなに候補が多いなら\\nいっそ日替わりとかでもいいんじゃない？",
-  "en": "",
+  "en": "I see. If you have that many candidates, why not just use a different one every day?",
   "box": "message"
  },
  {
   "id": "ev0755-42",
   "jp": "おお！　その発想は失念していたのでゴザル！\\n御助言感謝しますぞ、{given}殿！",
-  "en": "",
+  "en": "Ooh! That idea had quite escaped me, good sir! I thank thee for thy counsel, my lord {given}!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0755-43",
   "jp": "（殿‥‥？）",
-  "en": "",
+  "en": "(\"My lord\"...?)",
   "box": "message"
  },
  {
   "id": "ev0755-44",
   "jp": "（日替わりで壁紙を変える案により、\\n　{eg}の悩みは解決したかに見えた‥‥）",
-  "en": "",
+  "en": "(With the idea of changing her wallpaper every day, {eg}'s worries seemed to be over...)",
   "box": "message"
  },
  {
   "id": "ev0755-45",
   "jp": "（‥‥が、今度はどの順番で変えるかで、\\n　より一層悩み始めたのだった‥‥。）",
-  "en": "",
+  "en": "(...But then she started agonizing even more, this time over what order to change them in...)",
   "box": "message"
  },
  {
   "id": "ev0755-46",
   "jp": "（僕なら、なにも考えずに\\n　ファイルの上から順に使ってくかな。）",
-  "en": "",
+  "en": "(If it were me, I'd just use the files in order from the top without thinking about it.)",
   "box": "message"
  },
  {
   "id": "ev0755-47",
   "jp": "（でも、その辺はきっと‥‥\\n　絶対に曲げられないこだわりなんだろうなあ。）",
-  "en": "",
+  "en": "(But I bet for her... that's something she could never, ever compromise on.)",
   "box": "message"
  }
 ]

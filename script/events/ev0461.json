@@ -2,66 +2,66 @@
  {
   "id": "ev0461-19",
   "jp": "よお、{p1}か。\\n久しぶりだな。",
-  "en": "",
+  "en": "Yo, {p1}. Been a while.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0461-23",
   "jp": "襟沢先輩、明けましておめでとうございます。",
-  "en": "",
+  "en": "Happy New Year, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0461-25",
   "jp": "おう。おめでとさん。",
-  "en": "",
+  "en": "Yeah. Happy New Year.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0461-26",
   "jp": "先輩、今日は機嫌が良さそうですね。\\n冬休み中に何かいいことでもあったんですか？",
-  "en": "",
+  "en": "You seem to be in a good mood today, senpai. Did something nice happen over winter break?",
   "box": "message"
  },
  {
   "id": "ev0461-27",
   "jp": "まあな。\\n年末にやったライブが会心の出来栄えでな。",
-  "en": "",
+  "en": "Yeah. That show I played at the end of the year came out just the way I wanted.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0461-28",
   "jp": "オーディエンスも大盛り上がり。\\nやった甲斐があったよ。",
-  "en": "",
+  "en": "The audience went wild, too. It was worth all the work.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0461-29",
   "jp": "へえ、すごいですね！\\nいつか聴きに行ってみたいです。",
-  "en": "",
+  "en": "Wow, that's amazing! I'd love to go hear you sometime.",
   "box": "message"
  },
  {
   "id": "ev0461-30",
   "jp": "おう、今度やる時は呼んでやるよ。",
-  "en": "",
+  "en": "Sure, I'll invite ya next time I play.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0461-31",
   "jp": "では先輩、今年もよろしくお願いしますね。",
-  "en": "",
+  "en": "Well then, senpai, I look forward to another year with you.",
   "box": "message"
  },
  {
   "id": "ev0461-32",
   "jp": "ああ、よろしくな。",
-  "en": "",
+  "en": "Yeah, same here.",
   "box": "message",
   "speaker": "英"
  }

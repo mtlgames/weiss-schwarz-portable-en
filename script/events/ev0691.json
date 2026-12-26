@@ -2,104 +2,104 @@
  {
   "id": "ev0691-19",
   "jp": "ああ、ここにいましたか。",
-  "en": "",
+  "en": "Ah, so this is where you were.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0691-23",
   "jp": "あれ、天珀さん、どうかしたの？",
-  "en": "",
+  "en": "Oh, Ameku-san, is something up?",
   "box": "message"
  },
  {
   "id": "ev0691-25",
   "jp": "ええ、これを{family}君に渡したくて。",
-  "en": "",
+  "en": "Yes, I wanted to give you this, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0691-27",
   "jp": "え？\\n‥‥これは‥‥問題集？",
-  "en": "",
+  "en": "Huh? ...Is this... a workbook?",
   "box": "message"
  },
  {
   "id": "ev0691-28",
   "jp": "そう、２年生の１学期で習う位の範囲が\\nカバーできている内容よ。",
-  "en": "",
+  "en": "That's right. It covers roughly what is taught in the first term of second year.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0691-29",
   "jp": "え～と‥‥どうして僕にこれを？",
-  "en": "",
+  "en": "Umm... Why are you giving this to me?",
   "box": "message"
  },
  {
   "id": "ev0691-30",
   "jp": "{family}君は、他校から転校してきた分、\\nこの学園の勉強の進みに苦労していると思いまして。",
-  "en": "",
+  "en": "Since you transferred from another school, {family}-kun, I thought you must be struggling with the pace of study here.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0691-31",
   "jp": "まあ‥‥それは否定しないし、できないかな。",
-  "en": "",
+  "en": "Well... I won't deny that. I don't think I could.",
   "box": "message"
  },
  {
   "id": "ev0691-32",
   "jp": "ですから、その手助けになるのではと思い立ち、\\n適切な問題集を見繕ってきたの。",
-  "en": "",
+  "en": "That is why it occurred to me that this might help, and I picked out a suitable workbook for you.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0691-33",
   "jp": "へえ‥‥とにかく、ありがとう天珀さん。\\nさっそく、有効活用させてもらうよ。",
-  "en": "",
+  "en": "Wow... Anyway, thank you, Ameku-san. I'll put it to good use right away.",
   "box": "message"
  },
  {
   "id": "ev0691-35",
   "jp": "か、勘違いしないでよね！　委員長として、\\nクラスの成績の底上げをしたかっただけなんだから！",
-  "en": "",
+  "en": "D-Don't get the wrong idea! As class rep, I simply wanted to raise the class average, that's all!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0691-37",
   "jp": "（勘違いはしてないから、安心してよ。）",
-  "en": "",
+  "en": "(I'm not getting any wrong ideas, so don't worry.)",
   "box": "message"
  },
  {
   "id": "ev0691-38",
   "jp": "あ、あと！　全部解いたら、\\n一度私に見せるように、要採点！",
-  "en": "",
+  "en": "A-And another thing! Once you've solved them all, show it to me! It must be graded!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0691-39",
   "jp": "（ええ～っ！？）",
-  "en": "",
+  "en": "(Whaaat!?)",
   "box": "message"
  },
  {
   "id": "ev0691-40",
   "jp": "（せっかくの天珀さんの善意から出た\\n　行動とはいえ‥‥なんか宿題が増えた気分だ。）",
-  "en": "",
+  "en": "(I know Ameku-san did this out of the goodness of her heart... but it kind of feels like I just got extra homework.)",
   "box": "message"
  },
  {
   "id": "ev0691-41",
   "jp": "（正直な話‥‥\\n　有難半分、迷惑半分ってところだな。）",
-  "en": "",
+  "en": "(To be honest... I'm half grateful and half put out.)",
   "box": "message"
  }
 ]

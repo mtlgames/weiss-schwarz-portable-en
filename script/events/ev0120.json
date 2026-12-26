@@ -2,248 +2,248 @@
  {
   "id": "ev0120-19",
   "jp": "放課後は音楽堂の主〈ぬし〉状態ですね、襟沢先輩。",
-  "en": "",
+  "en": "After school, it's like you're the lord of the Concert Hall, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0120-23",
   "jp": "まあ、それも３月までだけどな。",
-  "en": "",
+  "en": "Well, only till March, though.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0120-25",
   "jp": "卒業しちゃうんですよね‥‥。",
-  "en": "",
+  "en": "Because you're graduating, right...?",
   "box": "message"
  },
  {
   "id": "ev0120-26",
   "jp": "あいにく、留年する程、頭は悪くないんでね。",
-  "en": "",
+  "en": "Too bad for you, I ain't dumb enough to get held back.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0120-28",
   "jp": "（そういえば、クイーンになるつもりはないって、\\n　前に聞いたけど、本当のところはどうなんだろ？）",
-  "en": "",
+  "en": "(Come to think of it, she told me before that she's got no plans to become Queen. I wonder what the real story is...?)",
   "box": "message"
  },
  {
   "id": "ev0120-29",
   "jp": "‥‥先輩、ひとつ教えてもらえませんか？",
-  "en": "",
+  "en": "...Senpai, would you tell me one thing?",
   "box": "message"
  },
  {
   "id": "ev0120-30",
   "jp": "あン？　言ってみ。",
-  "en": "",
+  "en": "Hahn? Spit it out.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0120-32",
   "jp": "体育祭の時、ここには成り行きで入ったって\\n言ってましたけど、ホントのところはどうなんです？",
-  "en": "",
+  "en": "At the Sports Festival, you said you just went with the flow and ended up here. But what's the real reason?",
   "box": "message"
  },
  {
   "id": "ev0120-33",
   "jp": "‥‥べつにウソは言っちゃいねーさ。",
-  "en": "",
+  "en": "...It ain't like I was lyin'.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0120-35",
   "jp": "ほんとにクイーンになるつもり、ないんですか？",
-  "en": "",
+  "en": "Do you really have no plans to become Queen?",
   "box": "message"
  },
  {
   "id": "ev0120-36",
   "jp": "ああ、ねーな。そもそも、\\nここに入ったのは成り行きみてーなモンだしさ。",
-  "en": "",
+  "en": "Nope, none. I pretty much just went with the flow and ended up in this place to begin with.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0120-38",
   "jp": "成り行き？",
-  "en": "",
+  "en": "Went with the flow?",
   "box": "message"
  },
  {
   "id": "ev0120-39",
   "jp": "ここはお袋の母校だし、入学を勧める人もいた‥‥。",
-  "en": "",
+  "en": "It's my mom's old school, and there was somebody tellin' me I oughta go here...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0120-41",
   "jp": "気乗りはしなかったが、\\n卒業さえすれば勝ち組なんて言われたら、入るだろ？",
-  "en": "",
+  "en": "I wasn't too keen on it, but if they tell ya that just graduatin' sets ya up for life, you'd go too, right?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0120-43",
   "jp": "‥‥本当にそれだけなんですか？",
-  "en": "",
+  "en": "...Is that really all there is to it?",
   "box": "message"
  },
  {
   "id": "ev0120-44",
   "jp": "あ゛？　くどいぞ、{p1}。",
-  "en": "",
+  "en": "Hahhh? Quit pushin' it, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0120-46",
   "jp": "‥‥すいません。",
-  "en": "",
+  "en": "...Sorry.",
   "box": "message"
  },
  {
   "id": "ev0120-47",
   "jp": "‥‥でも、それ、本当に先輩の真意なんですか？",
-  "en": "",
+  "en": "...But is that really how you feel, senpai?",
   "box": "message"
  },
  {
   "id": "ev0120-50",
   "jp": "‥‥てめえ、あたしがウソこいてるってのか！？",
-  "en": "",
+  "en": "...You sayin' I'm full of it, punk!?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0120-52",
   "jp": "そうは言ってませんよ！",
-  "en": "",
+  "en": "I'm not saying that!",
   "box": "message"
  },
  {
   "id": "ev0120-53",
   "jp": "‥‥でも、勝ち組なんて言葉に釣られる人には、\\nどうしても思えなくて‥‥。",
-  "en": "",
+  "en": "...It's just, I can't see you as somebody who'd fall for a line like \"set for life\"...",
   "box": "message"
  },
  {
   "id": "ev0120-56",
   "jp": "あ‥‥すいません、生意気なこと言って‥‥。\\nそれじゃ、僕はそろそろ失礼しますね。",
-  "en": "",
+  "en": "Ah... I'm sorry, that was out of line... Well, I'd better get going.",
   "box": "message"
  },
  {
   "id": "ev0120-57",
   "jp": "‥‥待てよ、{p1}。",
-  "en": "",
+  "en": "...Hold it, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0120-60",
   "jp": "疑ってごめんなさい！！",
-  "en": "",
+  "en": "I'm sorry I doubted you!!",
   "box": "message"
  },
  {
   "id": "ev0120-61",
   "jp": "‥‥まあいい。",
-  "en": "",
+  "en": "...Ahh, forget it.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0120-66",
   "jp": "信じてますから‥‥先輩のこと。",
-  "en": "",
+  "en": "I believe in you... senpai.",
   "box": "message"
  },
  {
   "id": "ev0120-69",
   "jp": "あ‥‥それじゃ、僕はそろそろ失礼しますね。",
-  "en": "",
+  "en": "Ah... Well, I'd better get going.",
   "box": "message"
  },
  {
   "id": "ev0120-72",
   "jp": "もし、それが本当なら見損ないました。",
-  "en": "",
+  "en": "If that's the truth, then I've lost all respect for you.",
   "box": "message"
  },
  {
   "id": "ev0120-75",
   "jp": "そうでしょう？　勝ち組なんて言葉に釣られるなんて\\n先輩が貫いてきたモンと違うじゃないですか！",
-  "en": "",
+  "en": "Well, wouldn't I? Falling for a line like \"set for life\" goes against everything you've stood for, senpai!",
   "box": "message"
  },
  {
   "id": "ev0120-76",
   "jp": "誰の力も借りず、権力に屈しない‥‥\\n今までの姿こそウソだったんですか！？",
-  "en": "",
+  "en": "Never relying on anybody, never bowing to authority... Was that the real lie all this time!?",
   "box": "message"
  },
  {
   "id": "ev0120-79",
   "jp": "失礼します。\\n‥‥先輩とは、もう２度と会わないと思います。",
-  "en": "",
+  "en": "Excuse me. ...I don't think I'll be seeing you ever again, senpai.",
   "box": "message"
  },
  {
   "id": "ev0120-80",
   "jp": "‥‥おい、待てよ、{p1}！",
-  "en": "",
+  "en": "...Hey, wait up, {p1}!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0120-82",
   "jp": "‥‥なんスか？",
-  "en": "",
+  "en": "...What is it?",
   "box": "message"
  },
  {
   "id": "ev0120-83",
   "jp": "‥‥話すべき時が来たら絶対に話す。\\nだから、それまでは‥‥。",
-  "en": "",
+  "en": "...When the time comes to talk about it, I'll tell ya. I swear. So until then...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0120-85",
   "jp": "‥‥先輩‥‥。",
-  "en": "",
+  "en": "...Senpai...",
   "box": "message"
  },
  {
   "id": "ev0120-87",
   "jp": "（襟沢先輩のあんなにつらそうな顔、\\n　初めて見たな‥‥。）",
-  "en": "",
+  "en": "(That's the first time I've ever seen Erizawa-senpai look so pained...)",
   "box": "message"
  },
  {
   "id": "ev0120-88",
   "jp": "（いったい、どんな事情があるんだろう‥‥？）",
-  "en": "",
+  "en": "(What in the world is going on with her...?)",
   "box": "message"
  },
  {
   "id": "ev0120-187",
   "jp": "ごめんなさい！！",
-  "en": "",
+  "en": "I'm sorry!!",
   "box": "choice"
  },
  {
   "id": "ev0120-188",
   "jp": "見損ないました",
-  "en": "",
+  "en": "I've lost all respect for you",
   "box": "choice"
  }
 ]

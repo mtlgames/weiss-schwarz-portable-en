@@ -2,303 +2,303 @@
  {
   "id": "ev0292-26",
   "jp": "‥‥あ、あれ‥‥こたつで寝落ちしちゃってたのか。\\nくっそ、新年のカウントダウン見損ねた！",
-  "en": "",
+  "en": "...H-Huh...? I fell asleep in the kotatsu? Damn it, I missed the New Year's countdown!",
   "box": "message"
  },
  {
   "id": "ev0292-27",
   "jp": "はーい、今、出まーす！\\n（‥‥誰だろ？　みんな帰郷してるはずなのに。）",
-  "en": "",
+  "en": "Coming, I'll be right there! (...Who could it be? Everybody should've gone back home.)",
   "box": "message"
  },
  {
   "id": "ev0292-29",
   "jp": "С　Новым　годом！",
-  "en": "",
+  "en": "S Novym godom!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-31",
   "jp": "えっ！？　あ‥‥ええっ！？",
-  "en": "",
+  "en": "Huh!? Oh... Whaaat!?",
   "box": "message"
  },
  {
   "id": "ev0292-32",
   "jp": "ああ、やっぱロシア語じゃダメかあ。\\n今、『あけましておめでとう』って言ったんだけど。",
-  "en": "",
+  "en": "Aw, so Russian's no good after all, huh? I just said \"Happy New Year.\"",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-34",
   "jp": "いや、そうじゃなくて‥‥\\n（そっちも驚いたのは確かだけど。）",
-  "en": "",
+  "en": "No, that's not it... (Although that did surprise me, too.)",
   "box": "message"
  },
  {
   "id": "ev0292-35",
   "jp": "あのさ、ロシアに帰ったんじゃないのってこと。",
-  "en": "",
+  "en": "Look, I mean, didn't you go back to Russia?",
   "box": "message"
  },
  {
   "id": "ev0292-36",
   "jp": "冬のコミ祭あるのに帰れるわけないやん！",
-  "en": "",
+  "en": "How in tarnation could I go home when there's Winter ComiFest!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-38",
   "jp": "あ‥‥納得。",
-  "en": "",
+  "en": "Oh... That makes sense.",
   "box": "message"
  },
  {
   "id": "ev0292-39",
   "jp": "でも、その間、どこに泊まってたの？\\n君のお父さんの実家とか？",
-  "en": "",
+  "en": "But where have you been staying all this time? At your father's family's place or something?",
   "box": "message"
  },
  {
   "id": "ev0292-40",
   "jp": "ううん、ネットで知り合った子の家をハシゴ。\\nホテル代浮いた分、たくさん同人誌買ったんだよ！",
-  "en": "",
+  "en": "Nuh-uh, I stayed with one online friend after another. Bought tons of doujinshi with what I saved on hotels!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-42",
   "jp": "私的ベスト５を持ってきたから見せてあげるね{i:ea4f}",
-  "en": "",
+  "en": "I brought my personal top 5, so I'll show 'em to ya{i:ea4f}",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-45",
   "jp": "でも、よく僕が寮に残ってること、わかったね。",
-  "en": "",
+  "en": "I'm surprised you knew I was still at the dorm, though.",
   "box": "message"
  },
  {
   "id": "ev0292-46",
   "jp": "{given}さんのご家族が、\\nあなた抜きで家族旅行に出ちゃった話を知ったから。",
-  "en": "",
+  "en": "That's 'cause I found out your family went off on a family trip without you, {given}-san.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-48",
   "jp": "げっ、なんでそれを知ってるの！？",
-  "en": "",
+  "en": "Urk, how do you know about that!?",
   "box": "message"
  },
  {
   "id": "ev0292-49",
   "jp": "そりゃあ、私の情報網は\\nつぶやきツールの３倍速いっすから。",
-  "en": "",
+  "en": "Well, sure I do. My information network's 3 times faster than tweetin'.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-51",
   "jp": "３倍も！？\\n（‥‥って、速さは関係ない気が。）",
-  "en": "",
+  "en": "3 times!? (...Wait, I don't think speed has anything to do with it.)",
   "box": "message"
  },
  {
   "id": "ev0292-52",
   "jp": "しっかし、日本の年末年始は行事が目白押しで\\n楽しいっすねえ♪　クリスマスに、コミ祭、初詣。",
-  "en": "",
+  "en": "Man, Japan packs so much fun into the holidays♪ Christmas, ComiFest, the first shrine visit of the year...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-54",
   "jp": "あ、初詣はもう行ったの？",
-  "en": "",
+  "en": "Oh, have you been on your first shrine visit of the year already?",
   "box": "message"
  },
  {
   "id": "ev0292-55",
   "jp": "うんにゃ、まだっすよ。だから、\\n{given}さんとこに来たとも言えるワケで。",
-  "en": "",
+  "en": "Nope, not yet. Which is kinda why I came to see ya, {given}-san, you could say.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-57",
   "jp": "そうなんだ。\\nじゃあ、出掛けてみる？",
-  "en": "",
+  "en": "Oh, I see. Want to go now, then?",
   "box": "message"
  },
  {
   "id": "ev0292-58",
   "jp": "おおっ、素早い対応、感謝申し上げ仕りますバイ！",
-  "en": "",
+  "en": "Ooh, such swift service! I do most humbly offer thee my thanks, pardner!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-60",
   "jp": "いっやあ、なかなか賑やかですなあ。\\nお嬢さん方の晴れ着も美しいし、言う事なしっすよ♪",
-  "en": "",
+  "en": "Maaan, it sure is lively here. And the young ladies are lovely in their fancy kimonos. What more could ya want♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-62",
   "jp": "{eg}は晴れ着とか着ないの？",
-  "en": "",
+  "en": "Don't you wear kimonos or anything like that, {eg}?",
   "box": "message"
  },
  {
   "id": "ev0292-63",
   "jp": "‥‥実は、一旦は着てみたんすよ。\\nでも体型的に似合わなかったんで、やめた次第で。",
-  "en": "",
+  "en": "...To tell ya the truth, I did try one on. But it didn't suit my build, so I gave up on it.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-65",
   "jp": "そっか‥‥。それじゃ、仕方ないよね。",
-  "en": "",
+  "en": "Oh... Well, that can't be helped, then.",
   "box": "message"
  },
  {
   "id": "ev0292-66",
   "jp": "まあ、キャラに合わない衣装は着ないってのが\\nポリシーなもんで。",
-  "en": "",
+  "en": "Well, it's my policy never to wear a costume that doesn't fit the character.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-68",
   "jp": "うーん‥‥気にし過ぎだと思うよ。\\n着てみたい物なら着た方が良くない？",
-  "en": "",
+  "en": "Hmm... I think you're worrying too much. If you want to try wearing something, isn't it better to just wear it?",
   "box": "message"
  },
  {
   "id": "ev0292-69",
   "jp": "ダメっす！　キャラに合わない衣装は着ないってのが\\nポリシーなんすから、そこを曲げちゃイカンですよ。",
-  "en": "",
+  "en": "No can do! Never wear a costume that doesn't fit the character: that's my policy, and I mustn't go bendin' it!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-71",
   "jp": "そっか‥‥。",
-  "en": "",
+  "en": "Oh...",
   "box": "message"
  },
  {
   "id": "ev0292-72",
   "jp": "そっか‥‥。でも、残念だなあ。\\n{eg}の晴れ着姿、見たかったのに。",
-  "en": "",
+  "en": "Oh... That's too bad, though. I wanted to see you in a kimono, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0292-73",
   "jp": "あ～でもでも、ご希望とあらば話は別っすよ？\\nこれでもエンタメ精神はある方っすから‥‥。",
-  "en": "",
+  "en": "Umm, but, but, if it's by request, then that's another story, ya know? I do have a bit of the entertainer in me...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-75",
   "jp": "じゃあ、来年はお願いね。",
-  "en": "",
+  "en": "Then I'm counting on you for next year.",
   "box": "message"
  },
  {
   "id": "ev0292-78",
   "jp": "今日は１日連れ回しちゃって、すまんかったっすね。",
-  "en": "",
+  "en": "Sorry for draggin' ya all over the place the whole day.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-80",
   "jp": "いや、べつに暇だったから構わないよ。\\nそれに楽しかったしね。",
-  "en": "",
+  "en": "No, I didn't have anything to do anyway, so I don't mind. Besides, it was fun.",
   "box": "message"
  },
  {
   "id": "ev0292-81",
   "jp": "ホントっすか！\\nそれは連れ回した甲斐があったっす♪",
-  "en": "",
+  "en": "Really!? Then draggin' ya around was worth it♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-83",
   "jp": "連れ回した甲斐って‥‥。",
-  "en": "",
+  "en": "Worth it, huh...?",
   "box": "message"
  },
  {
   "id": "ev0292-84",
   "jp": "じゃあ、私はそろそろ時間ですので失礼をば。",
-  "en": "",
+  "en": "Welp, it's about time for me to be biddin' thee farewell.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-86",
   "jp": "また、ネットで知り合った子の家？",
-  "en": "",
+  "en": "Going to another online friend's house?",
   "box": "message"
  },
  {
   "id": "ev0292-87",
   "jp": "いやいや、今日はコミ祭で仲良くなった子の所っす。\\nみんなで徹夜で魔獣を狩る約束しちゃったもんで。",
-  "en": "",
+  "en": "Nah, today it's a friend I made at ComiFest. We all promised to stay up all night huntin' monsters together.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-89",
   "jp": "そうなんだ。\\nははは‥‥元気だね、{eg}は。",
-  "en": "",
+  "en": "Oh, I see. Hahaha... You sure have a lot of energy, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0292-90",
   "jp": "ではでは、{given}さん。\\n今年もよろしくってことで、バッハハ～イ♪",
-  "en": "",
+  "en": "Well then, toodle-oo, {given}-san. Here's to another good year, and buh-byeee♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0292-92",
   "jp": "（まさか、{eg}と一緒に\\n　初詣に行くとは思ってなかったな‥‥。）",
-  "en": "",
+  "en": "(I never thought I'd be going on my first shrine visit of the year with {eg}...)",
   "box": "message"
  },
  {
   "id": "ev0292-93",
   "jp": "（なんとなく、いい年になりそうな予感がするな。）",
-  "en": "",
+  "en": "(Somehow, I have a feeling it's going to be a good year.)",
   "box": "message"
  },
  {
   "id": "ev0292-204",
   "jp": "仕方ないよね",
-  "en": "",
+  "en": "That can't be helped",
   "box": "choice"
  },
  {
   "id": "ev0292-205",
   "jp": "気にし過ぎだよ",
-  "en": "",
+  "en": "You're worrying too much",
   "box": "choice"
  },
  {
   "id": "ev0292-206",
   "jp": "見てみたかったな",
-  "en": "",
+  "en": "I wanted to see it",
   "box": "choice"
  }
 ]

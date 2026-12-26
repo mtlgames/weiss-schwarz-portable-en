@@ -2,46 +2,46 @@
  {
   "id": "ev0557-23",
   "jp": "ああ、{p1}か‥‥。",
-  "en": "",
+  "en": "Oh, {p1}...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0557-25",
   "jp": "もしよかったら、食堂に飯でも食いに行きませんか？",
-  "en": "",
+  "en": "If you'd like, do you want to go get something to eat at the cafeteria?",
   "box": "message"
  },
  {
   "id": "ev0557-26",
   "jp": "すまねーけど、一人にさせてくれ。\\nやらなきゃなんねえことがあんだよ。",
-  "en": "",
+  "en": "Sorry, but leave me alone for now. There's somethin' I gotta do.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0557-27",
   "jp": "何ですか？",
-  "en": "",
+  "en": "What is it?",
   "box": "message"
  },
  {
   "id": "ev0557-28",
   "jp": "お勉強。\\n課題、さっさと終わらせてえんだ。",
-  "en": "",
+  "en": "Studyin'. I wanna get my homework over with.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0557-29",
   "jp": "そうですか。わかりました。",
-  "en": "",
+  "en": "I see. All right.",
   "box": "message"
  },
  {
   "id": "ev0557-30",
   "jp": "（先輩と勉強って似合わない気がするけど‥‥。\\n　そういえば、先輩って成績はどうなんだろう？）",
-  "en": "",
+  "en": "(Senpai and studying don't seem to go together... Come to think of it, what are her grades like?)",
   "box": "message"
  }
 ]

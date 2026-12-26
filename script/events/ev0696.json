@@ -2,137 +2,137 @@
  {
   "id": "ev0696-19",
   "jp": "あら、{family}君。\\n読書ですか？",
-  "en": "",
+  "en": "Oh, {family}-kun. Are you reading?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0696-23",
   "jp": "あ、うん。たまたま目に付いた本を読んでみようと\\n思ったんだけど、意外とハマっちゃってさ。",
-  "en": "",
+  "en": "Oh, yeah. This book just happened to catch my eye, so I thought I'd give it a read, and I got more hooked than I expected.",
   "box": "message"
  },
  {
   "id": "ev0696-25",
   "jp": "で、どんな本を読んでいたの？\\nよければでいいんだけれど、教えてくれない？",
-  "en": "",
+  "en": "And what sort of book were you reading? Only if you don't mind, but would you tell me?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0696-26",
   "jp": "ああ、古代ギリシャの哲学者\\nソクラテスについての本だよ、ほらこれ。",
-  "en": "",
+  "en": "Oh, it's a book about Socrates, the ancient Greek philosopher. Here, this one.",
   "box": "message"
  },
  {
   "id": "ev0696-27",
   "jp": "ああ、これね。私も読んだことがあるわ。\\n中学の時に。",
-  "en": "",
+  "en": "Ah, this one. I've read it, too. Back in middle school.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0696-28",
   "jp": "へえ、そうなんだ。\\n（さすがは天珀さんだ。）",
-  "en": "",
+  "en": "Oh, really? (That's Ameku-san for you.)",
   "box": "message"
  },
  {
   "id": "ev0696-29",
   "jp": "これって伝記的な部分がかなりドラマチックで、\\n特に終盤はハラハラしちゃったよ。",
-  "en": "",
+  "en": "The biographical parts are pretty dramatic. I was on the edge of my seat, especially toward the end.",
   "box": "message"
  },
  {
   "id": "ev0696-30",
   "jp": "終盤と言うと、裁判から投獄、ソクラテスが\\n毒ニンジンを飲んで刑死するまでの辺りね。",
-  "en": "",
+  "en": "Toward the end would be the part from the trial and imprisonment until Socrates is executed by drinking hemlock, yes?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0696-31",
   "jp": "そう、そこ！　弟子たちに脱獄を勧められても\\n頑なに拒否するところとか、すごいなって。",
-  "en": "",
+  "en": "Yeah, that part! Like how he stubbornly refuses even when his disciples urge him to break out of prison. It's incredible.",
   "box": "message"
  },
  {
   "id": "ev0696-32",
   "jp": "確か彼は、国家の決めた刑罰に背くことは\\n自身の信じる知と信念に反すると考えていましたね。",
-  "en": "",
+  "en": "As I recall, he believed that defying a punishment decided by the state would go against his own wisdom and convictions.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0696-33",
   "jp": "当時は、比較的脱獄が容易で、その気になれば\\nいつでも逃げられたのに‥‥。",
-  "en": "",
+  "en": "In those days, breaking out of prison was relatively easy. He could have escaped anytime he felt like it, and yet...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0696-34",
   "jp": "ああ、そうなんだよね。\\n（昔読んだのに、鮮明に話せるな天珀さん。）",
-  "en": "",
+  "en": "Yeah, exactly. (Ameku-san read it ages ago, and she can still talk about it so vividly.)",
   "box": "message"
  },
  {
   "id": "ev0696-35",
   "jp": "‥‥で、せっかくだから今度別のソクラテス関連の\\n本を借りてみようと思ってるんだ。",
-  "en": "",
+  "en": "...So, since I'm on a roll, I'm thinking of borrowing another book about Socrates next time.",
   "box": "message"
  },
  {
   "id": "ev0696-36",
   "jp": "そうなの？　なら彼の弟子のプラトンの著書と\\nクセノポンの著書が有名ね。",
-  "en": "",
+  "en": "Are you? Then the works of his disciple Plato and those of Xenophon are the famous ones.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0696-38",
   "jp": "ただ、プラトンのものは、後期著書では\\n彼自身の思想の代弁者としての側面が強いわ。",
-  "en": "",
+  "en": "In Plato's later works, however, Socrates serves more as a mouthpiece for Plato's own ideas.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0696-39",
   "jp": "クセノポンのものは読みやすいけれど、\\n逆に哲学的見地からは弱いかしら。",
-  "en": "",
+  "en": "Xenophon's are easy to read, but on the other hand, perhaps a little weak from a philosophical standpoint.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0696-40",
   "jp": "アリストパネスの戯曲は、かなり悪意的だけれど、\\n彼が敵にどう見られていたかを知るにはいいかもね。",
-  "en": "",
+  "en": "Aristophanes's play is quite malicious, but it may be good for learning how his enemies saw him.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0696-41",
   "jp": "ありがとう、参考にさせてもらうよ。",
-  "en": "",
+  "en": "Thanks, I'll keep that in mind.",
   "box": "message"
  },
  {
   "id": "ev0696-43",
   "jp": "（‥‥と、この日は天珀さんと\\n　ソクラテスについて語った。）",
-  "en": "",
+  "en": "(...And so I spent the day talking about Socrates with Ameku-san.)",
   "box": "message"
  },
  {
   "id": "ev0696-44",
   "jp": "（いつか天珀さんと、色々な本について\\n　話せたら、かなり楽しいだろうな。）",
-  "en": "",
+  "en": "(It'd be a lot of fun if I could talk with Ameku-san about all kinds of books someday.)",
   "box": "message"
  },
  {
   "id": "ev0696-45",
   "jp": "（ただまあ、それにはかなり努力しないと\\n　あのレベルには追いつけないけど‥‥。）",
-  "en": "",
+  "en": "(Then again, I'll have to work pretty hard if I'm ever going to catch up to that level...)",
   "box": "message"
  }
 ]

@@ -2,105 +2,105 @@
  {
   "id": "ev0496-19",
   "jp": "（この学園に転校してきてからの日々は、\\n　色々あって怒涛のように過ぎ去っていったなあ。）",
-  "en": "",
+  "en": "(So much has happened since I transferred to this academy. The days have gone rushing by like a raging torrent.)",
   "box": "message"
  },
  {
   "id": "ev0496-23",
   "jp": "どうした？　{family}君か。\\n柄にもなく物想いにふけっているようだが。",
-  "en": "",
+  "en": "What is it, {family}-kun? You seem lost in thought, which is not like you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0496-25",
   "jp": "あっ、柴さん。\\n‥‥柄にもなくってヒドイな。",
-  "en": "",
+  "en": "Oh, Shiba-san. ...'Not like me'? That's mean.",
   "box": "message"
  },
  {
   "id": "ev0496-26",
   "jp": "ハハハ。すまない。",
-  "en": "",
+  "en": "Hahaha. Forgive me.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0496-27",
   "jp": "‥‥何か悩みごとか？",
-  "en": "",
+  "en": "...Is something troubling you?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0496-28",
   "jp": "悩みって訳じゃないんだけど。この学園での生活も\\n転校してから結構経つなあ、としみじみね。",
-  "en": "",
+  "en": "Not really troubling me. It just hit me that it's been quite a while now since I transferred to this academy.",
   "box": "message"
  },
  {
   "id": "ev0496-29",
   "jp": "光陰矢の如しってヤツだな。",
-  "en": "",
+  "en": "Time flies like an arrow, as they say.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0496-30",
   "jp": "どう？　僕の印象って変わった？",
-  "en": "",
+  "en": "So? Has your impression of me changed?",
   "box": "message"
  },
  {
   "id": "ev0496-31",
   "jp": "印象？\\n‥‥‥‥そうだな。",
-  "en": "",
+  "en": "My impression? ......Let me see.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0496-32",
   "jp": "（初めて会った時は穢れるとか言われたけど、\\n　あの時よりは仲良くなっているよな‥‥。）",
-  "en": "",
+  "en": "(She said I'd defile her when we first met, but we get along better now than we did then, right...?)",
   "box": "message"
  },
  {
   "id": "ev0496-33",
   "jp": "‥‥‥‥‥‥あまり変わっていないな。\\n君は隣の席のクラスメイトだ。",
-  "en": "",
+  "en": ".........It has not changed much. You are the classmate who sits next to me.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0496-35",
   "jp": "どうした？\\n君は隣の席のクラスメイトだよ。",
-  "en": "",
+  "en": "What is the matter? You are the classmate who sits next to me.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0496-36",
   "jp": "‥‥‥そ、そうだよね。ハハハ。\\n僕は柴さんの隣の席のクラスメイトだね。",
-  "en": "",
+  "en": "...R-Right, of course. Hahaha. I'm the classmate who sits next to you, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0496-37",
   "jp": "何か変なことでも言ったか？\\n{family}君、顔が引きつっているぞ。",
-  "en": "",
+  "en": "Did I say something strange? {family}-kun, your face is twitching.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0496-38",
   "jp": "そんなことないって！\\n大丈夫、大丈夫！",
-  "en": "",
+  "en": "No, it's not! I'm fine, I'm fine!",
   "box": "message"
  },
  {
   "id": "ev0496-39",
   "jp": "（‥‥２回も言わなくていいのに‥‥。\\n　はあ。たそがれるぜ‥‥。）",
-  "en": "",
+  "en": "(...She didn't have to say it twice... Haah. I feel like gazing off into the sunset...)",
   "box": "message"
  }
 ]

@@ -2,110 +2,110 @@
  {
   "id": "ev0788-24",
   "jp": "{given}さん、チーッス！",
-  "en": "",
+  "en": "{given}-san, 'suuup!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0788-26",
   "jp": "（今日はキャラ付けが強烈だな‥‥。）",
-  "en": "",
+  "en": "(She's really laying the character on thick today...)",
   "box": "message"
  },
  {
   "id": "ev0788-27",
   "jp": "今日も全開バリバリでブッチギリだぜ！",
-  "en": "",
+  "en": "I'm goin' full throttle and leavin' 'em all in the dust today, dude!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0788-28",
   "jp": "ははは、なにかいいことでもあった？",
-  "en": "",
+  "en": "Hahaha, did something good happen?",
   "box": "message"
  },
  {
   "id": "ev0788-29",
   "jp": "そりゃあもう！　今観てる特撮が\\n神回だったんで、テンションアゲアゲなんす！",
-  "en": "",
+  "en": "Oh, you bet! The superhero show I'm watchin' just had a god episode, so I'm totally pumped!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0788-30",
   "jp": "かみ‥‥かい？\\nなにそれ、神様でも出てきたの？",
-  "en": "",
+  "en": "A god... episode? What's that? Did a god show up in it?",
   "box": "message"
  },
  {
   "id": "ev0788-31",
   "jp": "ちっちっちっ‥‥違うんだぜブラザー‥‥。\\nそいつぁ、大きな間違いだぁぜ！",
-  "en": "",
+  "en": "Tsk, tsk, tsk... That ain't it, brother... You're makin' one big mistake, duuude!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0788-32",
   "jp": "神回ってぇのは、神様もビックリ仰天な程の、\\n心に響く面白スゴカッコスゲー話の事なんだぜ！",
-  "en": "",
+  "en": "A god episode's a story so fun-tastic-awesome-cool, it hits ya right in the heart and blows even God's mind, dude!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0788-33",
   "jp": "なるほど、つまり出来のいい回ってことか。",
-  "en": "",
+  "en": "I see, so it's an episode that turned out really well.",
   "box": "message"
  },
  {
   "id": "ev0788-34",
   "jp": "そう！　ジャストっす‥‥だぜ！",
-  "en": "",
+  "en": "Yeah! Right on the nose, ya know... I mean, dude!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0788-35",
   "jp": "（なにも言い直さなくても‥‥。）",
-  "en": "",
+  "en": "(You didn't have to correct yourself...)",
   "box": "message"
  },
  {
   "id": "ev0788-36",
   "jp": "（たぶん、その特撮のキャラの口調なんだろうな、\\n　だぜやら、面白スゴなんとかやらは‥‥。）",
-  "en": "",
+  "en": "(It's probably how the character in that show talks. The \"dude\" and the \"fun-tastic\" whatever...)",
   "box": "message"
  },
  {
   "id": "ev0788-37",
   "jp": "てなワケで！　是非{given}さんにも\\nその番組をオススメするんだっぜ！",
-  "en": "",
+  "en": "And that's why! I gotta recommend that show to you too, {given}-san, duuude!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0788-39",
   "jp": "え～と‥‥。\\n（これは断りにくいテンションだぞ‥‥。）",
-  "en": "",
+  "en": "Ummm... (It's hard to say no when she's this pumped up...)",
   "box": "message"
  },
  {
   "id": "ev0788-40",
   "jp": "（そんな調子で、終始キャラ口調の{eg}に\\n　休日朝にやってる特撮番組をオススメされた。）",
-  "en": "",
+  "en": "(And so {eg}, in character the whole time, recommended me a superhero show that's on in the morning on days off.)",
   "box": "message"
  },
  {
   "id": "ev0788-41",
   "jp": "（でも{eg}‥‥。）",
-  "en": "",
+  "en": "(But {eg}...)",
   "box": "message"
  },
  {
   "id": "ev0788-42",
   "jp": "（そのテンションでの布教活動は、\\n　むしろ逆効果なんじゃないかなあ‥‥。）",
-  "en": "",
+  "en": "(If you try to spread the gospel in that state, I think it might just have the opposite effect...)",
   "box": "message"
  }
 ]

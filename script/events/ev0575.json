@@ -2,67 +2,67 @@
  {
   "id": "ev0575-23",
   "jp": "おお、{p1}か。\\nどうした？",
-  "en": "",
+  "en": "Oh, {p1}. What's up?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0575-25",
   "jp": "先輩の好きなタイプってどんな人ですか？",
-  "en": "",
+  "en": "What type of person do you like, senpai?",
   "box": "message"
  },
  {
   "id": "ev0575-26",
   "jp": "あ゛？　何だよ、急に？",
-  "en": "",
+  "en": "Hahhh? Where'd that come from?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0575-27",
   "jp": "うーん、会話の取っ掛かりとして聞いてみました。",
-  "en": "",
+  "en": "Well, I thought I'd ask, just to get a conversation going.",
   "box": "message"
  },
  {
   "id": "ev0575-28",
   "jp": "取っ掛かりとして‥‥って。",
-  "en": "",
+  "en": "Just to get a conversation goin'...?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0575-29",
   "jp": "いいじゃないですか！\\n教えてくださいよー。",
-  "en": "",
+  "en": "What's the harm! Come on, please tell meee.",
   "box": "message"
  },
  {
   "id": "ev0575-30",
   "jp": "何であたしがお前にそんなことを\\n教えなきゃなんねえんだよ。",
-  "en": "",
+  "en": "Why the hell do I gotta tell you somethin' like that?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0575-31",
   "jp": "まあ、お前じゃないことは確かだよ。",
-  "en": "",
+  "en": "Well, one thing's for sure. It ain't you.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0575-32",
   "jp": "じゃあな。",
-  "en": "",
+  "en": "See ya.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0575-34",
   "jp": "（バッサリ切って捨てられてしまった‥‥。\\n　‥‥切ない。）",
-  "en": "",
+  "en": "(Cut down with a single stroke... ...That hurts.)",
   "box": "message"
  }
 ]

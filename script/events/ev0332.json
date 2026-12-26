@@ -2,755 +2,755 @@
  {
   "id": "ev0332-33",
   "jp": "人間如きだと‥‥！？　ふざけんな！\\n人の身体がなけりゃ、なんもできねーくせに！",
-  "en": "",
+  "en": "'Mere' humans...!? Screw you! You can't do a damn thing without a human body!",
   "box": "message"
  },
  {
   "id": "ev0332-34",
   "jp": "そうだよ！\\n人間をバカにする者は、人間にバカにされるんだよ！",
-  "en": "",
+  "en": "That's right! He who makes fools of humans gets made a fool of by humans!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-36",
   "jp": "（言いたいことは、なんとなくわかるけど、\\n　意味不明だよ、史緒ちゃん‥‥。）",
-  "en": "",
+  "en": "(I kind of get what you're trying to say, but it makes no sense, Shio-chan...)",
   "box": "message"
  },
  {
   "id": "ev0332-37",
   "jp": "むう‥‥貴様、なにが言いたい？\\n我の思考を以てしても理解不能だ。",
-  "en": "",
+  "en": "Mrgh... What are you trying to say? Even my intellect cannot comprehend it.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-39",
   "jp": "（‥‥考えてくれたんだ。\\n　意外といい奴なんじゃないか‥‥？）",
-  "en": "",
+  "en": "(...He actually thought about it. Maybe he's a nicer guy than I expected...?)",
   "box": "message"
  },
  {
   "id": "ev0332-40",
   "jp": "だからね、人間をバカにしてると、\\n巡り巡って自分がバカにされちゃうってことだよ。",
-  "en": "",
+  "en": "What I mean is, if you go around making fun of humans, it all comes back around, and you're the one who gets made fun of!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-42",
   "jp": "（説明してるし！　しかも、なんか丁寧だ！）",
-  "en": "",
+  "en": "(She's explaining it! And she's kind of patient about it, too!)",
   "box": "message"
  },
  {
   "id": "ev0332-43",
   "jp": "むう‥‥深い。",
-  "en": "",
+  "en": "Mrgh... How deep.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-45",
   "jp": "（いや、深くはないと思うぞ。\\n　‥‥って、なにツッコんでんだ、僕は！？）",
-  "en": "",
+  "en": "(No, I don't think it's deep. ...Wait, why am I playing the straight man here!?)",
   "box": "message"
  },
  {
   "id": "ev0332-46",
   "jp": "おいおい、ヘルト・ゼーレン‥‥。\\nお前、いったい、なにしに来たんだよ？",
-  "en": "",
+  "en": "Hey, hey, Held Seelen... What the heck did you come here for, anyway?",
   "box": "message"
  },
  {
   "id": "ev0332-47",
   "jp": "おお、そうであった。転生をせねば‥‥。\\n我としたことが忘れておったわ。",
-  "en": "",
+  "en": "Oh, indeed. I must be reborn... That I, of all beings, should forget such a thing.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-49",
   "jp": "‥‥‥‥。\\n（あれっ‥‥ヤブヘビ？）",
-  "en": "",
+  "en": "... (Uh-oh... Should I have let sleeping snakes lie?)",
   "box": "message"
  },
  {
   "id": "ev0332-50",
   "jp": "では早速、始めるとしよう。",
-  "en": "",
+  "en": "Then let us begin at once.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-53",
   "jp": "ああっ！？\\nえーと‥‥えーと‥‥。",
-  "en": "",
+  "en": "Aaah!? Ummm... ummm...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-55",
   "jp": "し、史緒ちゃん、早く‥‥制御を‥‥！！",
-  "en": "",
+  "en": "Sh-Shio-chan, hurry... Control him...!!",
   "box": "message"
  },
  {
   "id": "ev0332-56",
   "jp": "制御ってったって、どうやったらいいか、\\n私、わかんないよーっ！",
-  "en": "",
+  "en": "You say control him, but I don't know hooow!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-58",
   "jp": "ええーっ‥‥！？\\n‥‥ふぐわぁっ！！　かはっ‥‥！",
-  "en": "",
+  "en": "Whaaat...!? ...Hnggwah!! Kahah...!",
   "box": "message"
  },
  {
   "id": "ev0332-59",
   "jp": "ああっ、{given}君！",
-  "en": "",
+  "en": "Ahh, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-61",
   "jp": "史緒‥‥ちゃん‥‥。\\n（だめだ‥‥。意識が‥‥消えて‥‥。）",
-  "en": "",
+  "en": "Shio... -chan... (It's no good... My mind... is fading...)",
   "box": "message"
  },
  {
   "id": "ev0332-63",
   "jp": "（‥‥意識が‥‥もう‥‥。\\n　ごめん‥‥史緒ちゃん‥‥‥‥。）",
-  "en": "",
+  "en": "(...I'm... almost gone... I'm sorry... Shio-chan......)",
   "box": "message"
  },
  {
   "id": "ev0332-66",
   "jp": "そんなあ‥‥はうう‥‥。",
-  "en": "",
+  "en": "Oh, nooo... Hauuu...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-68",
   "jp": "しかし、我を制御するために立てられたクイーンが、\\nよもやこの程度とは、笑止。",
-  "en": "",
+  "en": "And yet, to think that the Queen appointed to control me amounts to no more than this. Laughable.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-70",
   "jp": "よくも、私の大切な人を！！\\n返してよ、バカバカバカ！！",
-  "en": "",
+  "en": "How dare you do that to someone I care about!! Give him back, stupid, stupid, stupid!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-72",
   "jp": "莫迦は貴様だ。\\n自分の身の程も知らず、我に楯突こうなど。",
-  "en": "",
+  "en": "It is you who are stupid. You do not even know your place, and yet you would defy me.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-74",
   "jp": "うぐぅ‥‥。",
-  "en": "",
+  "en": "Urrrgh...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-76",
   "jp": "あまりにも無力すぎて、命を奪う価値すらないわ。\\nとっとと去るがよい。",
-  "en": "",
+  "en": "You are so utterly powerless that your life is not even worth taking. Begone from my sight.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-78",
   "jp": "私は無力なんかじゃないよ！\\nこれでも、白黒学園の生徒なんだから！！",
-  "en": "",
+  "en": "I am not powerless! I'll have you know I'm a student of Shirokuro Academy!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-80",
   "jp": "ほーう‥‥。\\nならば、問おう。貴様になにができる？",
-  "en": "",
+  "en": "Ohhh...? Then I shall ask you. What is it that you can do?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-82",
   "jp": "そ、それは‥‥。",
-  "en": "",
+  "en": "Th-That's...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-84",
   "jp": "それは？　それはなんだ？　言ってみるがよい。",
-  "en": "",
+  "en": "'That's'? That is what? Out with it.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-88",
   "jp": "なにッ？",
-  "en": "",
+  "en": "What?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-90",
   "jp": "カードゲーム、しよっ！！",
-  "en": "",
+  "en": "Let's play a card game!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-94",
   "jp": "ヌハハ、よかろう。この器の試運転を兼ねて、\\nひと勝負するというのも悪くない。",
-  "en": "",
+  "en": "Nwahaha, very well. One match, by way of a trial run for this vessel, would not be amiss.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-96",
   "jp": "ひと勝負？　なに甘ったれたこと言ってるの？\\nどちらかが諦めるまで勝負は終わらないよ！",
-  "en": "",
+  "en": "One match? What kinda soft talk is that? This isn't over until one of us gives up!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-99",
   "jp": "‥‥まあよい。すぐに音を上げさせてやろう。",
-  "en": "",
+  "en": "...So be it. I shall have you crying uncle soon enough.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-102",
   "jp": "かくして、『第２回ドキッ！　ふたりだけの\\n時間無制限耐久ＷＳ大会』の幕が切って落とされた。",
-  "en": "",
+  "en": "And so the curtain rose on the 2nd 'Ba-dump! The Just-Us-Two, No-Time-Limit WS Endurance Tournament'.",
   "box": "message"
  },
  {
   "id": "ev0332-103",
   "jp": "ううう‥‥また負けたぁ‥‥。",
-  "en": "",
+  "en": "Uuuuu... I lost agaaain...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-105",
   "jp": "ヌハハハ、何度やっても同じだ。\\nいい加減、諦めたらどうだ、人間？",
-  "en": "",
+  "en": "Nwahahaha, it is the same no matter how many times you try. Why not give up already, human?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-107",
   "jp": "まだまだ勝負はこれからだよ！\\n私の辞書には諦めの４文字はないんだから！",
-  "en": "",
+  "en": "The match has only just begun! The six letters of 'give up' aren't in my dictionary!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-109",
   "jp": "‥‥貴様、今、ひらがなで数えたな？",
-  "en": "",
+  "en": "...You did not count the space, did you?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-111",
   "jp": "いいでしょ、べつに。\\n数に間違いはないんだから、褒めてよね！",
-  "en": "",
+  "en": "What's wrong with that? I got the number right, so you should praise me!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-113",
   "jp": "褒めねばならんのかッ！？",
-  "en": "",
+  "en": "I must praise you for that!?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-115",
   "jp": "ほら、次の勝負、始めるよ！\\nはい、じゃんけん、ぽんっ！",
-  "en": "",
+  "en": "Come on, we're starting the next match! Okay, rock, paper, scissors, go!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-117",
   "jp": "勝負は圧倒的だった。",
-  "en": "",
+  "en": "The contest was completely one-sided.",
   "box": "message"
  },
  {
   "id": "ev0332-118",
   "jp": "{family}の記憶を介し、史緒のとる戦術を知る\\nヘルト・ゼーレンに死角など存在しない。",
-  "en": "",
+  "en": "Through {family}'s memories, Held Seelen knew every tactic Shio used. He had no blind spots.",
   "box": "message"
  },
  {
   "id": "ev0332-119",
   "jp": "あーっ、今のはクライマックスの出すタイミング、\\n完全に読み間違えたよ～。",
-  "en": "",
+  "en": "Aaah, I totally misread when to play my climax that time!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-121",
   "jp": "‥‥いい加減、疲れてきたのではないか？",
-  "en": "",
+  "en": "...Are you not growing tired by now?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-123",
   "jp": "ううん、ぜんぜん！\\nようやくエンジンが掛かってきた感じだよ！",
-  "en": "",
+  "en": "Nope, not at all! I feel like I'm finally getting warmed up!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-125",
   "jp": "ヌハハハハハ、その強がり、いつまで保つか。",
-  "en": "",
+  "en": "Nwahahahaha, let us see how long you can keep up that brave front.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-127",
   "jp": "じゃあ、次の勝負、始めるよ！",
-  "en": "",
+  "en": "Okay, we're starting the next match!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-130",
   "jp": "あいよ、カツサンド２つね。",
-  "en": "",
+  "en": "Here you are, dear, two cutlet sandwiches.",
   "box": "message",
   "speaker": "売店のおばさん"
  },
  {
   "id": "ev0332-131",
   "jp": "ありがとう！　またお腹がすいたら出前お願いね！",
-  "en": "",
+  "en": "Thank you! I'll ask for another delivery when I get hungry again!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-133",
   "jp": "はいはい。じゃあ、頑張ってね、史緒ちゃん。",
-  "en": "",
+  "en": "Yes, yes. Well then, do your best, Shio-chan.",
   "box": "message",
   "speaker": "売店のおばさん"
  },
  {
   "id": "ev0332-134",
   "jp": "じゃあ、食べながら対戦しよ！",
-  "en": "",
+  "en": "Okay, let's play while we eat!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-136",
   "jp": "お、おう‥‥。",
-  "en": "",
+  "en": "V-Very well...",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-138",
   "jp": "（な、なんなのだ、この人間は‥‥？\\n　負けても負けても向かってくる‥‥。）",
-  "en": "",
+  "en": "(Wh-What is this human...? No matter how many times she loses, she keeps coming at me...)",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-140",
   "jp": "（もう、いい加減、私が悪うございました、などと\\n　詫びを入れてきても良い頃だというのに‥‥。）",
-  "en": "",
+  "en": "(By now, she ought to have come to me with an apology, something like 'I am sorry, it was all my fault'...)",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-142",
   "jp": "なに、ぼんやりしてるの？\\nほーら、ダイレクトアタックだよっ！",
-  "en": "",
+  "en": "What are you spacing out for? Heeere comes a Direct Attack!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-144",
   "jp": "お、おう、済まぬ‥‥。\\n（我が謝ってどうするッ！？）",
-  "en": "",
+  "en": "Y-Yes, forgive me... (Why am I the one apologizing!?)",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-146",
   "jp": "ああっ、通っちゃったよ‥‥。\\nレベル３になっちゃった‥‥。",
-  "en": "",
+  "en": "Aaah, it got through... Now I'm at level 3...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-148",
   "jp": "‥‥貴様、本当に疲れないのか？\\n（いかん、このままでは器が保たぬ‥‥。）",
-  "en": "",
+  "en": "...Are you truly not tired? (This is bad. At this rate, the vessel will not hold...)",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-150",
   "jp": "ぜんぜん。",
-  "en": "",
+  "en": "Not one bit.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-152",
   "jp": "（なんて奴だ‥‥。こんな人間がいようとは‥‥。）",
-  "en": "",
+  "en": "(What a creature... To think that such a human could exist...)",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-154",
   "jp": "（！？　まさか、我が人間に恐怖しておるだとッ！？\\n　あり得ぬ！　断じてあり得ぬッ！！）",
-  "en": "",
+  "en": "(!? Can it be that I am afraid of a human!? Impossible! Utterly impossible!!)",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-156",
   "jp": "いーや、テメエは恐怖してるんだよ。\\nテメエがバカにした人間ってヤツによ。",
-  "en": "",
+  "en": "Oh yeah, you're afraid, all right, you bastard. Of one of those humans you made fun of.",
   "box": "message"
  },
  {
   "id": "ev0332-157",
   "jp": "その声‥‥{given}君なの！？",
-  "en": "",
+  "en": "That voice... {given}-kun, is that you!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-159",
   "jp": "ああ。身体はまだ乗っ取られたまんまだけど、\\n意識は取り戻したよ。",
-  "en": "",
+  "en": "Yeah. He's still got my body, but I've got my mind back.",
   "box": "message"
  },
  {
   "id": "ev0332-160",
   "jp": "貴様、何故ッ！？",
-  "en": "",
+  "en": "You! How can this be!?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-162",
   "jp": "よくわかんねーけど、誰かさんが恐怖してくれた\\nおかげで、ちょっとした隙ができたみたいでさ。",
-  "en": "",
+  "en": "I don't really get it, but it looks like a certain somebody got scared, and that gave me a bit of an opening.",
   "box": "message"
  },
  {
   "id": "ev0332-163",
   "jp": "で、なんとか復活したって感じかな。",
-  "en": "",
+  "en": "So I managed to make a comeback. Something like that.",
   "box": "message"
  },
  {
   "id": "ev0332-164",
   "jp": "消えてなくて、ほんとによかったよ‥‥。",
-  "en": "",
+  "en": "I'm so, so glad you didn't disappear...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-166",
   "jp": "つっても、自由に動かせるのは口だけなんだけどな。",
-  "en": "",
+  "en": "That said, the only thing I can move freely is my mouth.",
   "box": "message"
  },
  {
   "id": "ev0332-167",
   "jp": "‥‥ってなワケだから、\\nふたりの対戦、しばらく見物させてもらうわ。",
-  "en": "",
+  "en": "...So, that being the case, I'm just gonna sit back and watch you two play for a while.",
   "box": "message"
  },
  {
   "id": "ev0332-171",
   "jp": "‥‥バ、莫迦なッ‥‥。",
-  "en": "",
+  "en": "...I-Impossible...",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-173",
   "jp": "やったあ、ついに勝ったよ、{given}君！",
-  "en": "",
+  "en": "Yaaay! I finally won, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-175",
   "jp": "た、たかが１勝で喜ぶな、人間ッ！",
-  "en": "",
+  "en": "D-Do not rejoice over one mere win, human!",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-177",
   "jp": "たかが１勝？　違うだろ？",
-  "en": "",
+  "en": "One mere win? I don't think so.",
   "box": "message"
  },
  {
   "id": "ev0332-178",
   "jp": "なにッ！？",
-  "en": "",
+  "en": "What!?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-180",
   "jp": "もうテメエの器が限界に来てんだよ。\\nだから、テメエも休眠寸前、集中力ゼロってワケだ。",
-  "en": "",
+  "en": "Your vessel's already hitting its limit, you bastard. So you're about to go dormant too, and your concentration's at zero.",
   "box": "message"
  },
  {
   "id": "ev0332-181",
   "jp": "き、貴様の肉体だぞッ！？\\nなぜ、そんなに余裕なのだ、貴様はッ！？",
-  "en": "",
+  "en": "Th-This is your own body!! How can you be so calm about it!?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-183",
   "jp": "一時は勝てっこねーと思ってた相手が、\\nひと泡ふかされてるトコを見てるから、かな。",
-  "en": "",
+  "en": "Maybe 'cause I'm watching the guy I once thought I could never beat get the rug pulled out from under him.",
   "box": "message"
  },
  {
   "id": "ev0332-184",
   "jp": "今なら、テメエを逆に取り込むことだって、\\nできそうだよ。",
-  "en": "",
+  "en": "Right now, I feel like I could even turn this around and absorb you.",
   "box": "message"
  },
  {
   "id": "ev0332-185",
   "jp": "ふ、ふざけるなッ！！\\nたかが人間の分際で、そのような真似が‥‥！！",
-  "en": "",
+  "en": "D-Do not mock me!! A mere human could never do such a thing...!!",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0332-187",
   "jp": "もしかしたら出来てしまうかもしれない‥‥。\\n今、そう思ったろ、ヘルト・ゼーレン。",
-  "en": "",
+  "en": "'He might actually be able to do it'... That's what you thought just now, isn't it, Held Seelen?",
   "box": "message"
  },
  {
   "id": "ev0332-190",
   "jp": "戦いってのは、死を覚悟した奴が生き残り、\\n生き残りたいって思った奴がくたばる‥‥。",
-  "en": "",
+  "en": "In a battle, the guy who's ready to die survives, and the guy who wants to survive drops dead...",
   "box": "message"
  },
  {
   "id": "ev0332-191",
   "jp": "テメエが１番知ってるハズなのに、\\n皮肉なモンだよな‥‥。",
-  "en": "",
+  "en": "You should know that better than anybody, you bastard. Pretty ironic, huh...?",
   "box": "message"
  },
  {
   "id": "ev0332-197",
   "jp": "‥‥勝ったよ、史緒ちゃん‥‥。\\n僕たちが‥‥世界を救ったんだ‥‥。",
-  "en": "",
+  "en": "...We won, Shio-chan... We... saved the world...",
   "box": "message"
  },
  {
   "id": "ev0332-198",
   "jp": "ううう‥‥ごめんなさい‥‥。\\nこんなになるまで戦わせちゃって‥‥ずずっ‥‥。",
-  "en": "",
+  "en": "Uuu... I'm so sorry... I made you fight until you ended up like this... Snff...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-200",
   "jp": "いいんだよ。\\n史緒ちゃんこそ、よく頑張ったね‥‥。",
-  "en": "",
+  "en": "It's okay. You're the one who did a great job, Shio-chan...",
   "box": "message"
  },
  {
   "id": "ev0332-201",
   "jp": "うん‥‥うん‥‥。",
-  "en": "",
+  "en": "Yeah... yeah...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-203",
   "jp": "そうだ、史緒ちゃん。\\n僕と１回だけヴァイスしない？",
-  "en": "",
+  "en": "Oh yeah, Shio-chan. How about one game of Weiss with me?",
   "box": "message"
  },
  {
   "id": "ev0332-204",
   "jp": "へ‥‥？",
-  "en": "",
+  "en": "Huh...?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-206",
   "jp": "ふたりの対戦見てたら、僕もやりたくって\\nうずうずしてたんだよね‥‥。",
-  "en": "",
+  "en": "Watching you two play, I was itching to play, too...",
   "box": "message"
  },
  {
   "id": "ev0332-207",
   "jp": "うん！　カードゲーム、しよ！",
-  "en": "",
+  "en": "Okay! Let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-210",
   "jp": "んっんー‥‥。\\nあらっ？　私、こんな所でなに寝てるのかしら？",
-  "en": "",
+  "en": "Mmm... Oh? What am I doing asleep in a place like this?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0332-213",
   "jp": "たしか‥‥卒業式に出てて‥‥。",
-  "en": "",
+  "en": "Lemme see... I was at the graduation ceremony, and then...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0332-216",
   "jp": "そうだよ！　あの時のヴァイスシュヴァルツ大会で\\n倒れたんだよ！",
-  "en": "",
+  "en": "That's right! We collapsed at that Weiss Schwarz tournament!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0332-219",
   "jp": "‥‥それで結局、卒業式はどうなったんだ？",
-  "en": "",
+  "en": "...So what became of the graduation ceremony in the end?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0332-222",
   "jp": "どうなったのでしょう‥‥？\\nとりあえず、着替えたら体育館に行ってみませんか？",
-  "en": "",
+  "en": "I wonder what became of it...? For now, once we've changed, why don't we go to the gym?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0332-224",
   "jp": "これは‥‥カップ戦かなあ？",
-  "en": "",
+  "en": "Is this... the Cup Tournament, maybe?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0332-226",
   "jp": "ちょっと、あそこを見て！",
-  "en": "",
+  "en": "Wait, look over there!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0332-228",
   "jp": "あれは‥‥！？",
-  "en": "",
+  "en": "Is that...!?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0332-230",
   "jp": "史緒ちゃんと‥‥{given}くん！？",
-  "en": "",
+  "en": "Shio-chan and... {given}-kun!?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0332-232",
   "jp": "どういうことなんだ、いったい‥‥？",
-  "en": "",
+  "en": "What in the world is going on...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0332-234",
   "jp": "事の経緯は知らねえが、\\nあの穏やかなツラ、見てみろよ。",
-  "en": "",
+  "en": "Dunno how it came to this, but get a load of those peaceful mugs.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0332-236",
   "jp": "きっと、なにかをやり遂げたのでしょうね。\\n満足そうな寝顔ですわ。",
-  "en": "",
+  "en": "They must have accomplished something wonderful. What satisfied sleeping faces.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0332-239",
   "jp": "うむ。神々しくもあるな。",
-  "en": "",
+  "en": "Mm. There is even something divine about them.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0332-241",
   "jp": "（それから５日後、死んだように爆睡した僕たちは、\\n　研究棟の集中治療室の中で目を覚ました。）",
-  "en": "",
+  "en": "(Five days later, after sleeping like the dead, we woke up in the Research Building's intensive care unit.)",
   "box": "message"
  },
  {
   "id": "ev0332-242",
   "jp": "（ヘルト・ゼーレンの吸収‥‥。）",
-  "en": "",
+  "en": "(We absorbed Held Seelen...)",
   "box": "message"
  },
  {
   "id": "ev0332-243",
   "jp": "（誰ひとり称えることのない栄光だけど、\\n　僕たちは、それでいいと思っている。）",
-  "en": "",
+  "en": "(It's a glory that nobody will ever praise us for, but we're fine with that.)",
   "box": "message"
  },
  {
   "id": "ev0332-244",
   "jp": "（やり遂げた満足感は、\\n　ふたりだけの勲章なのだから‥‥。）",
-  "en": "",
+  "en": "(Because the satisfaction of having seen it through is a medal that belongs to just the two of us...)",
   "box": "message"
  },
  {
   "id": "ev0332-245",
   "jp": "（‥‥あ。\\n　他に知ってる人がいた‥‥。）",
-  "en": "",
+  "en": "(...Oh. There was someone else who knew...)",
   "box": "message"
  },
  {
   "id": "ev0332-246",
   "jp": "史緒ちゃんが退院したら、\\n特製カツサンド、プレゼントしようかしら、うふふ。",
-  "en": "",
+  "en": "Once Shio-chan's out of the hospital, maybe I'll treat her to a special cutlet sandwich. Ufufu.",
   "box": "message",
   "speaker": "売店のおばさん"
  }

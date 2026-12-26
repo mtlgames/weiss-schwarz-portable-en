@@ -2,74 +2,74 @@
  {
   "id": "ev0503-23",
   "jp": "お疲れさま、柴さん。",
-  "en": "",
+  "en": "Good work today, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0503-25",
   "jp": "ああ‥‥{family}君か。\\nお疲れさまだな‥‥。",
-  "en": "",
+  "en": "Ah... {family}-kun. Good work to you as well...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0503-26",
   "jp": "どうしたの、柴さん？\\nものすごい憂鬱な顔してるけど‥‥。",
-  "en": "",
+  "en": "What's wrong, Shiba-san? You look incredibly gloomy...",
   "box": "message"
  },
  {
   "id": "ev0503-27",
   "jp": "今からある会合に顔を出しに行かねばならないんだ。",
-  "en": "",
+  "en": "I must now go and show my face at a certain gathering.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0503-28",
   "jp": "ある会合？",
-  "en": "",
+  "en": "A certain gathering?",
   "box": "message"
  },
  {
   "id": "ev0503-29",
   "jp": "聞かないでくれ‥‥。",
-  "en": "",
+  "en": "Do not ask...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0503-31",
   "jp": "キャー！　柴さーん！",
-  "en": "",
+  "en": "Kyaaah! Shiba-saaan!",
   "box": "message",
   "speaker": "女子生徒たち"
  },
  {
   "id": "ev0503-33",
   "jp": "こんな所にいたんですかあ！？　探しましたよお！",
-  "en": "",
+  "en": "So this is where you werrre! We've been looking for youuu!",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0503-35",
   "jp": "さあ、行きましょう！",
-  "en": "",
+  "en": "Come on, let's go!",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0503-37",
   "jp": "先輩の分の外出届もありますから！",
-  "en": "",
+  "en": "We've got a request to leave campus for you, too, senpai!",
   "box": "message",
   "speaker": "女子生徒Ｃ"
  },
  {
   "id": "ev0503-39",
   "jp": "（どこに連れて行かれたんだろう？　柴さん‥‥。）",
-  "en": "",
+  "en": "(Where in the world did they take her? Shiba-san...)",
   "box": "message"
  }
 ]

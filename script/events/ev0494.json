@@ -2,53 +2,53 @@
  {
   "id": "ev0494-19",
   "jp": "ふー、間に合ったー。\\n柴さん。おはよう。",
-  "en": "",
+  "en": "Whew, I made iiit. Good morning, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0494-23",
   "jp": "おはよう。{family}君。\\n遅刻寸前じゃないか。",
-  "en": "",
+  "en": "Good morning, {family}-kun. You were on the very verge of being late.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0494-25",
   "jp": "布団が心地よくて、なかなか出られないんだよ。",
-  "en": "",
+  "en": "My futon's so comfy, I just can't get out of it.",
   "box": "message"
  },
  {
   "id": "ev0494-26",
   "jp": "惰眠を貪らず、朝早く起きて鍛錬を行う。\\n精神を鍛える絶好の機会じゃないか。",
-  "en": "",
+  "en": "Rise early and train, instead of wallowing in sleep. Is it not a perfect chance to discipline your spirit?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0494-27",
   "jp": "ランニングでもしたらどうだ？\\n空気が澄んでいて心が洗われるよ。",
-  "en": "",
+  "en": "Why not go for a run? The air is clear, and it cleanses the heart.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0494-28",
   "jp": "弛んだ心を引き締めて生活してみるのも\\nいいんじゃないか？",
-  "en": "",
+  "en": "It might do you good to tighten up that slack spirit of yours and live accordingly.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0494-29",
   "jp": "確かに。最近、ちょっと怠けすぎかもしれない。\\n柴さん、忠告をありがとう。",
-  "en": "",
+  "en": "You're right. Maybe I have been slacking off a bit too much lately. Thanks for the advice, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0494-30",
   "jp": "（鉄人のような柴さんと違って、庶民の僕には\\n　布団の誘惑に抗うことは難しいんだよなあ。）",
-  "en": "",
+  "en": "(Shiba-san's made of iron. But for an ordinary guy like me, the temptation of the futon is hard to resist...)",
   "box": "message"
  }
 ]

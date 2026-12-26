@@ -2,125 +2,125 @@
  {
   "id": "ev0560-23",
   "jp": "襟沢先輩、お疲れさまです。\\nどうしたんですか？　そんなに恐い顔して。",
-  "en": "",
+  "en": "Hello, Erizawa-senpai. What's wrong? You've got such a scary look on your face.",
   "box": "message"
  },
  {
   "id": "ev0560-26",
   "jp": "ああ、{p1}か。\\nすまない。気がつかなかったわ。",
-  "en": "",
+  "en": "Oh, {p1}. Sorry. Didn't notice ya there.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0560-28",
   "jp": "‥‥音楽、聴いていたんですか？",
-  "en": "",
+  "en": "...Were you listening to music?",
   "box": "message"
  },
  {
   "id": "ev0560-29",
   "jp": "ああ。\\nなあ、ちょっとこれ聴いてみてくれるか？",
-  "en": "",
+  "en": "Yeah. Hey, could ya give this a listen for me?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0560-30",
   "jp": "いいすけど‥‥。\\nじゃあ、そのプレーヤーお借りしますね。",
-  "en": "",
+  "en": "Sure, but... Okay, I'll borrow your player, then.",
   "box": "message"
  },
  {
   "id": "ev0560-31",
   "jp": "おう。ほらよ。",
-  "en": "",
+  "en": "Yeah. Here.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0560-32",
   "jp": "これって今一番人気のロックバンドの曲ですよね？\\nサビの部分はよく耳にしますね。",
-  "en": "",
+  "en": "This is a song by the most popular rock band around right now, isn't it? I hear the chorus all the time.",
   "box": "message"
  },
  {
   "id": "ev0560-33",
   "jp": "ああ。\\nそんなに人気ならと思って、聴いてみたんだけどよ。",
-  "en": "",
+  "en": "Yeah. I figured if they're that popular, I'd give 'em a listen.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0560-34",
   "jp": "ちょっと聴いてみますね。",
-  "en": "",
+  "en": "Let me have a listen.",
   "box": "message"
  },
  {
   "id": "ev0560-35",
   "jp": "どうだった？",
-  "en": "",
+  "en": "What'd ya think?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0560-36",
   "jp": "キャッチーなメロディだし、\\n歌詞も幅広い年齢に受け入れられやすそうですよね。",
-  "en": "",
+  "en": "The melody's catchy, and the lyrics seem like something people of all ages could get into.",
   "box": "message"
  },
  {
   "id": "ev0560-37",
   "jp": "思うところアリって感じですね、先輩。",
-  "en": "",
+  "en": "You look like you've got something on your mind, senpai.",
   "box": "message"
  },
  {
   "id": "ev0560-38",
   "jp": "‥‥こいつらに信念はあんのかな？\\nそう思っちまってよ。",
-  "en": "",
+  "en": "...Do these guys believe in anything? That's what I got to wonderin'.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0560-39",
   "jp": "売れることが悪いとは言わねえよ。\\nでもさ‥‥。",
-  "en": "",
+  "en": "I'm not sayin' it's bad to sell. But, y'know...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0560-40",
   "jp": "ただ周りに流されて、自分っつうものを持ってない。\\nそんな奴らが作った曲だよ。これは。",
-  "en": "",
+  "en": "They just go with the flow and got nothin' of their own. That's the kinda people who made this song.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0560-41",
   "jp": "素人考えですけど、事務所とかスポンサーとか、\\nしがらみが多そうな気がしますね。",
-  "en": "",
+  "en": "I'm no expert, but I imagine they've got a lot of strings attached, with their agency and sponsors and all.",
   "box": "message"
  },
  {
   "id": "ev0560-42",
   "jp": "あたしの考えが甘いのかもしれねえけどさ、\\n自分の魂を込めた曲を作れなきゃ、意味ねえよ。",
-  "en": "",
+  "en": "Maybe I'm bein' naive, but if ya can't make a song with your own soul in it, there's no point.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0560-43",
   "jp": "‥‥柄にもなく、長話しちまった。\\n意見、ありがとうな。",
-  "en": "",
+  "en": "...It ain't like me to go on so long. Thanks for tellin' me what ya think.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0560-44",
   "jp": "（先輩の音楽に対する情熱を聴くことが出来た。\\n　そんな休み時間だった。）",
-  "en": "",
+  "en": "(And so I spent the break hearing about senpai's passion for music.)",
   "box": "message"
  }
 ]

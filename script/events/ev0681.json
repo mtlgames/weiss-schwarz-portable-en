@@ -2,123 +2,123 @@
  {
   "id": "ev0681-20",
   "jp": "（ちょっと寒いけど、くつろぐには\\n　やっぱりいいよな、中庭って。）",
-  "en": "",
+  "en": "(It's a little chilly, but the courtyard's still a great place to relax.)",
   "box": "message"
  },
  {
   "id": "ev0681-26",
   "jp": "あれ？　アリアじゃないか。",
-  "en": "",
+  "en": "Huh? If it isn't Aria.",
   "box": "message"
  },
  {
   "id": "ev0681-27",
   "jp": "{given}を探しておったのだ。\\nときにそなた、冬休みに予定はあるか？",
-  "en": "",
+  "en": "I have been looking for you, {given}. By the by, do you have any plans for winter vacation?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0681-28",
   "jp": "え？　冬休み？　里帰りはしようと\\n思ってるけど、基本的にはそれくらいかな。",
-  "en": "",
+  "en": "Huh? Winter vacation? I'm thinking of going back home, but that's basically it.",
   "box": "message"
  },
  {
   "id": "ev0681-29",
   "jp": "おお、そうであるか！\\nならば決まりだな。",
-  "en": "",
+  "en": "Ooh, is that so!? Then it is settled.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0681-30",
   "jp": "え‥‥決まりって‥‥なにが？\\n（嫌な予感がする‥‥。）",
-  "en": "",
+  "en": "Huh...? What's... settled? (I've got a bad feeling about this...)",
   "box": "message"
  },
  {
   "id": "ev0681-31",
   "jp": "うむ！　冬休み、{given}はわたしと一緒に\\n全国のパワースポットめぐりをするのだ！",
-  "en": "",
+  "en": "Mm! Over winter vacation, {given}, you shall tour the nation's power spots with me!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0681-32",
   "jp": "えーと、里帰りするって言ったよね、僕？",
-  "en": "",
+  "en": "Um, I did just say I'm going back home, right?",
   "box": "message"
  },
  {
   "id": "ev0681-33",
   "jp": "なにも問題はないぞ？\\nわたしが、その都度迎えに行くからな。",
-  "en": "",
+  "en": "That is no problem at all. I shall come and pick you up each time.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0681-34",
   "jp": "その都度って‥‥。",
-  "en": "",
+  "en": "Each time...?",
   "box": "message"
  },
  {
   "id": "ev0681-35",
   "jp": "わたしの超常グッズを使えば、造作もない。",
-  "en": "",
+  "en": "With my Paranormal Gadgets, it is child's play.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0681-36",
   "jp": "それにだ、北海道から沖縄に至るまで\\nすべて日帰りで移動できるのだぞ。",
-  "en": "",
+  "en": "What is more, from Hokkaido to Okinawa, we can make every one of them a day trip.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0681-37",
   "jp": "（それってつまり‥‥原理はともかく、\\n　里帰りしても休ませてくれないってこと？）",
-  "en": "",
+  "en": "(So in other words... never mind how it works, she won't let me rest even when I'm back home?)",
   "box": "message"
  },
  {
   "id": "ev0681-38",
   "jp": "‥‥アリア？\\nちなみに‥‥どこに行く予定なの？",
-  "en": "",
+  "en": "...Aria? Just out of curiosity... where are you planning to go?",
   "box": "message"
  },
  {
   "id": "ev0681-39",
   "jp": "わたしの厳選したパワースポット‥‥\\n全部で８８ヶ所だ！",
-  "en": "",
+  "en": "To the power spots that I have carefully selected... 88 in all!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0681-40",
   "jp": "（えーと、冬休みって何日間あったっけ‥‥。）",
-  "en": "",
+  "en": "(Um, how many days long is winter vacation, again...?)",
   "box": "message"
  },
  {
   "id": "ev0681-42",
   "jp": "悪いアリア、それは断る。",
-  "en": "",
+  "en": "Sorry, Aria, I'll have to pass.",
   "box": "message"
  },
  {
   "id": "ev0681-43",
   "jp": "なんと！？　こんなご利益に与れるチャンスなど、\\n他にはないのだぞ！　考え直すのだ！",
-  "en": "",
+  "en": "What!? You will have no other chance to receive such divine favor! Reconsider!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0681-45",
   "jp": "（ご利益授かる前に、\\n　体が壊れるって、そのスケジュール‥‥。）",
-  "en": "",
+  "en": "(On that schedule, my body would give out before I got any divine favor...)",
   "box": "message"
  }
 ]

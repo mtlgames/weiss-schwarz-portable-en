@@ -2,117 +2,117 @@
  {
   "id": "ev0519-20",
   "jp": "こんにちはです、呉尾先輩。",
-  "en": "",
+  "en": "Hello, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0519-26",
   "jp": "あの、えーと、先輩。\\nちょっと聞きたいことがあるんですけど。",
-  "en": "",
+  "en": "Um, well, senpai. There's something I'd like to ask you.",
   "box": "message"
  },
  {
   "id": "ev0519-28",
   "jp": "先輩の好きなタイプってどんなひとですか？",
-  "en": "",
+  "en": "What kind of person is your type, senpai?",
   "box": "message"
  },
  {
   "id": "ev0519-29",
   "jp": "え！？",
-  "en": "",
+  "en": "Oh!?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0519-31",
   "jp": "えーと‥‥そうですね！？",
-  "en": "",
+  "en": "Um... W-Well, let me see!?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0519-36",
   "jp": "駄目ですよ、アレクサンドロスにプトレマイオス。\\n‥‥ハラスメントで訴える、なんて言っては。",
-  "en": "",
+  "en": "You mustn't, Alexandros, Ptolemaios. ...You mustn't say that we shall sue him for harassment.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0519-37",
   "jp": "あっ、すみません、先輩。\\n無理に答えなくていいですから‥‥。",
-  "en": "",
+  "en": "Oh, I'm sorry, senpai. You don't have to answer if you don't want to...",
   "box": "message"
  },
  {
   "id": "ev0519-38",
   "jp": "いえ、そんな！\\n‥‥で、では、答えますね。",
-  "en": "",
+  "en": "No, not at all! ...Th-Then I shall answer.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0519-39",
   "jp": "‥‥辛いことを笑い飛ばせる人は、強い人。\\n私はそんな人を尊敬します。",
-  "en": "",
+  "en": "...A person who can laugh off hard times is a strong person. That is the sort of person I admire.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0519-40",
   "jp": "そうですか。\\n先輩、教えてくれてありがとうございますね。",
-  "en": "",
+  "en": "I see. Thank you for telling me, senpai.",
   "box": "message"
  },
  {
   "id": "ev0519-41",
   "jp": "で、では、私はこれで失礼しますね。\\nご、ごきげんよう！",
-  "en": "",
+  "en": "W-Well then, I shall be going now. G-Good day to you!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0519-43",
   "jp": "（辛いことを笑い飛ばせる人‥‥か。\\n　よし、そんな人になってやろうじゃないか！）",
-  "en": "",
+  "en": "(A person who can laugh off hard times... huh. All right, then that's the kind of person I'll be!)",
   "box": "message"
  },
  {
   "id": "ev0519-44",
   "jp": "グハッ！",
-  "en": "",
+  "en": "Gwah!",
   "box": "message"
  },
  {
   "id": "ev0519-45",
   "jp": "（ったく、誰だよ！屋上でバレーボールなんて‥‥。\\n　‥‥いやいや、怒るな、怒るな、自分！）",
-  "en": "",
+  "en": "(Damn it, who's playing volleyball on the roof!? ...No, no, don't get mad, don't get mad, me!)",
   "box": "message"
  },
  {
   "id": "ev0519-47",
   "jp": "すまない、{family}君！\\nスパイクの手元が狂ってしまって‥‥。",
-  "en": "",
+  "en": "I am sorry, {family}-kun! My hand slipped on a spike...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0519-48",
   "jp": "大丈夫だよ、柴さん。\\nほら、ボール。",
-  "en": "",
+  "en": "I'm fine, Shiba-san. Here, your ball.",
   "box": "message"
  },
  {
   "id": "ev0519-49",
   "jp": "うっ！　‥‥何なんだ？\\n{family}君、その薄気味悪い笑顔は‥‥。",
-  "en": "",
+  "en": "Ugh! ...What is this? {family}-kun, that creepy smile on your face is...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0519-50",
   "jp": "まさか君は‥‥痛いのを喜んで‥‥？\\n‥‥そ、そういう趣味だったとは！",
-  "en": "",
+  "en": "Do not tell me that you... are happy to have been hit...? ...T-To think that you had such odd tastes!",
   "box": "message",
   "speaker": "美波"
  }

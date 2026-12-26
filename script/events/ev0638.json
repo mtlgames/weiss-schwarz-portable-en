@@ -2,57 +2,57 @@
  {
   "id": "ev0638-19",
   "jp": "さて、授業も終わったことだし‥‥。\\nこれからどうしようかな。",
-  "en": "",
+  "en": "Well, classes are over... What should I do now?",
   "box": "message"
  },
  {
   "id": "ev0638-22",
   "jp": "（おっ！？　向こうにいるのは、史緒ちゃんか。\\n　暇だし、ヴァイスシュヴァルツを誘ってみよう。）",
-  "en": "",
+  "en": "(Oh!? Is that Shio-chan over there? I've got time, so I'll ask her to play Weiss Schwarz.)",
   "box": "message"
  },
  {
   "id": "ev0638-23",
   "jp": "史緒ちゃん！　\\nもし暇だったら、僕と一緒に‥‥。",
-  "en": "",
+  "en": "Shio-chan! If you've got time, do you want to...",
   "box": "message"
  },
  {
   "id": "ev0638-25",
   "jp": "ごめーん！　みんな、どいてどいてー！",
-  "en": "",
+  "en": "I'm sorryyy! Everybody, out of the way, out of the waaay!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0638-27",
   "jp": "‥‥ヴァイスシュヴァルツ、やらないかい？",
-  "en": "",
+  "en": "...play Weiss Schwarz with me?",
   "box": "message"
  },
  {
   "id": "ev0638-28",
   "jp": "（あれ！？　史緒ちゃんがいない！）",
-  "en": "",
+  "en": "(Huh!? Shio-chan's gone!)",
   "box": "message"
  },
  {
   "id": "ev0638-29",
   "jp": "購買部のカードが売り切れちゃうよー！",
-  "en": "",
+  "en": "The cards at the school store are gonna sell ouuut!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0638-30",
   "jp": "（そんなに欲しいカードがあるのかな‥‥。\\n　それにしても史緒ちゃん、物凄いスピードだな。）",
-  "en": "",
+  "en": "(I wonder if there's a card she wants that badly... Still, Shio-chan's incredibly fast.)",
   "box": "message"
  },
  {
   "id": "ev0638-31",
   "jp": "（ヴァイスに関係することだと、\\n　無我夢中になるんだなあ、史緒ちゃん。）",
-  "en": "",
+  "en": "(When it comes to Weiss, Shio-chan really does lose herself in it completely.)",
   "box": "message"
  }
 ]

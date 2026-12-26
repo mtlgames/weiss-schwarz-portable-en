@@ -2,103 +2,103 @@
  {
   "id": "ev0726-19",
   "jp": "（盛り上がりを見せた体育祭も終わったなあ‥‥。）",
-  "en": "",
+  "en": "(And so the Sports Festival, with all its excitement, is over...)",
   "box": "message"
  },
  {
   "id": "ev0726-22",
   "jp": "（こうしてグラウンドを眺めてると、\\n　あの時の興奮がよみがえってくるようで‥‥。）",
-  "en": "",
+  "en": "(Gazing at the sports field like this, it feels like the thrill of that day is coming back to me...)",
   "box": "message"
  },
  {
   "id": "ev0726-24",
   "jp": "{family}君。\\nなにをしているのかしら？",
-  "en": "",
+  "en": "{family}-kun. What might you be doing?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0726-26",
   "jp": "ああ、天珀さんか。ちょっと、ね。\\n体育祭の事を思い出していたんだよ。",
-  "en": "",
+  "en": "Oh, it's you, Ameku-san. Nothing much. I was just thinking back on the Sports Festival.",
   "box": "message"
  },
  {
   "id": "ev0726-27",
   "jp": "体育祭の？",
-  "en": "",
+  "en": "The Sports Festival?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0726-28",
   "jp": "うん。すごい盛況だったから。僕も、\\n参加者の１人として、燃えたーって感じだったよ！",
-  "en": "",
+  "en": "Yeah. It was such a huge success. And as somebody who took part, I felt totally fired up!",
   "box": "message"
  },
  {
   "id": "ev0726-29",
   "jp": "それに、学園のレベルの高さも肌で感じられたし。\\n見るのも参加するのも大興奮のイベントだったね。",
-  "en": "",
+  "en": "Plus, I got to feel firsthand how high the level is at this academy. It was super exciting, both to watch and to take part in.",
   "box": "message"
  },
  {
   "id": "ev0726-30",
   "jp": "そうね。インターハイ常連の生徒も大勢いるもの。",
-  "en": "",
+  "en": "Yes. After all, many of our students are Inter-High regulars.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0726-32",
   "jp": "さすがにそんな連中には敵わないけどさ、\\n敵わないなりにも食らいついていきたいと思ったな。",
-  "en": "",
+  "en": "I'm obviously no match for people like that, but even so, I wanted to hang in there and give them a run for their money.",
   "box": "message"
  },
  {
   "id": "ev0726-33",
   "jp": "{family}君がそう考えているなら\\n来年はもっと活躍できるようにしないとね。",
-  "en": "",
+  "en": "If that is how you feel, {family}-kun, then we must see to it that you can do even better next year.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0726-34",
   "jp": "ああ、できれば僕もそうしたいよ。",
-  "en": "",
+  "en": "Yeah, I'd like that too, if I can.",
   "box": "message"
  },
  {
   "id": "ev0726-35",
   "jp": "ナイトとして恥じることのない体力を身につけるのは\\nこの学園の生徒としての本懐ですし‥‥。",
-  "en": "",
+  "en": "Building the stamina to be a Knight without shame is the true ambition of every student of this academy, after all...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0726-36",
   "jp": "要特訓！　ですね。",
-  "en": "",
+  "en": "Special training required! Isn't it?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0726-38",
   "jp": "（後日、この時のやり取りを\\n　たまたま見ていた{eg}に、）",
-  "en": "",
+  "en": "(Later on, {eg}, who'd happened to see this conversation, told me...)",
   "box": "message"
  },
  {
   "id": "ev0726-39",
   "jp": "（『まるで、女幹部と戦闘員その１のよう\\n　でしたっすよ！』と言われて脱力した‥‥。）",
-  "en": "",
+  "en": "('Ya looked just like an evil lady commander and Grunt No. 1, ya know!' That took the wind right out of my sails...)",
   "box": "message"
  },
  {
   "id": "ev0726-40",
   "jp": "（せめて、幹部とはいかないまでも\\n　怪人くらいには言われたかったなあ‥‥。）",
-  "en": "",
+  "en": "(Okay, so I'm no commander, but couldn't she at least have made me the monster of the week...?)",
   "box": "message"
  }
 ]

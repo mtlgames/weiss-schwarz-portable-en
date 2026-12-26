@@ -2,60 +2,60 @@
  {
   "id": "ev0539-19",
   "jp": "こんにちは、呉尾先輩。",
-  "en": "",
+  "en": "Hello, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0539-25",
   "jp": "先輩は好きな科目とか、得意な科目ってありますか？",
-  "en": "",
+  "en": "Do you have a favorite subject, senpai? Or one you're good at?",
   "box": "message"
  },
  {
   "id": "ev0539-26",
   "jp": "そうですね。\\n強いて挙げるなら、生物でしょうか。",
-  "en": "",
+  "en": "Let me see. If I had to name one, I suppose it would be biology.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0539-27",
   "jp": "生物ですか。\\n僕、生物が苦手なので、今度教えてくれませんか？",
-  "en": "",
+  "en": "Biology, huh? I'm not very good at it, so could you teach me sometime?",
   "box": "message"
  },
  {
   "id": "ev0539-28",
   "jp": "私がですか？",
-  "en": "",
+  "en": "Me?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0539-29",
   "jp": "‥‥私なんかが教えられるかしら。",
-  "en": "",
+  "en": "...I wonder if someone like me could teach anybody.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0539-32",
   "jp": "プトレマイオスがこう言っていますわ。\\n勉学とは人の手を借りるものではない、と。",
-  "en": "",
+  "en": "Ptolemaios has this to say. 'Learning is not a thing for which one borrows the help of others.'",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0539-33",
   "jp": "私もそう思います。\\n{family}君、頑張ってくださいね。では。",
-  "en": "",
+  "en": "I think so, too. Please do your best, {family}-kun. Good day to you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0539-34",
   "jp": "（カメレオンに説教されるとは‥‥。）",
-  "en": "",
+  "en": "(I can't believe I got lectured by a chameleon...)",
   "box": "message"
  }
 ]

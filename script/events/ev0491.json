@@ -2,60 +2,60 @@
  {
   "id": "ev0491-23",
   "jp": "あれ？　柴さん、どうしたの？\\nこんな所で本なんて読んで。",
-  "en": "",
+  "en": "Huh? What's up, Shiba-san? Reading a book in a place like this?",
   "box": "message"
  },
  {
   "id": "ev0491-25",
   "jp": "なっ！　{family}君じゃないか！\\n居るなら居ると言ってくれ！",
-  "en": "",
+  "en": "Wha-! {family}-kun! If you are there, say that you are there!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0491-27",
   "jp": "いや‥‥、気配を察知できなかった私が悪かった。\\n私もまだまだだな。",
-  "en": "",
+  "en": "No... The fault is mine for failing to sense you. I, too, still have much to learn.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0491-30",
   "jp": "なになに？\\n源氏物語‥‥。",
-  "en": "",
+  "en": "Let's see, let's see... The Tale of Genji...",
   "box": "message"
  },
  {
   "id": "ev0491-31",
   "jp": "すごいね、柴さん！\\nしかも、現代語訳じゃないバージョン！",
-  "en": "",
+  "en": "That's amazing, Shiba-san! And it's not even the modern translation!",
   "box": "message"
  },
  {
   "id": "ev0491-32",
   "jp": "あ、ああ。\\n古典の授業の自習をしようと思ってな！",
-  "en": "",
+  "en": "Y-Yes. I thought I would study for our classics class!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0491-33",
   "jp": "決して光源氏の恋物語を楽しんでいた訳ではない！\\nか、勘違いするなよ！",
-  "en": "",
+  "en": "I was most certainly not enjoying the romances of Hikaru Genji! D-Do not get the wrong idea!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0491-34",
   "jp": "そ、それでは失礼する！",
-  "en": "",
+  "en": "N-Now then, please excuse me!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0491-35",
   "jp": "（‥‥柴さんは疾風の如く駆け抜けていった。）",
-  "en": "",
+  "en": "(...Shiba-san raced away like a gale.)",
   "box": "message"
  }
 ]

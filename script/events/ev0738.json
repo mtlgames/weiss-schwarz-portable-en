@@ -2,111 +2,111 @@
  {
   "id": "ev0738-18",
   "jp": "掃除はもう終わったかしら？",
-  "en": "",
+  "en": "Have you finished cleaning yet?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0738-22",
   "jp": "うん、さっきの指摘部分をやり直したから\\n大丈夫なはずだよ。",
-  "en": "",
+  "en": "Yeah, I redid the parts you pointed out earlier, so it should be okay.",
   "box": "message"
  },
  {
   "id": "ev0738-24",
   "jp": "確認します。\\n‥‥‥‥。",
-  "en": "",
+  "en": "I will check. ......",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0738-25",
   "jp": "見たところ問題なさそうですね。\\nこれで終了していいわよ。",
-  "en": "",
+  "en": "From what I can see, there doesn't seem to be a problem. You may finish here.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0738-27",
   "jp": "（よかったあ～。）",
-  "en": "",
+  "en": "(Thank goodnesss.)",
   "box": "message"
  },
  {
   "id": "ev0738-28",
   "jp": "あ、あと天珀さん、さっきこれを拾ったんだけど。",
-  "en": "",
+  "en": "Oh, and Ameku-san, I found this just now.",
   "box": "message"
  },
  {
   "id": "ev0738-29",
   "jp": "これは‥‥懐中時計。\\n落し物かしら？",
-  "en": "",
+  "en": "This is... a pocket watch. I wonder if somebody dropped it?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0738-30",
   "jp": "多分ね。珍しいものだからさ、\\n無くした人が困ってるんじゃないかと思って。",
-  "en": "",
+  "en": "Probably. It's an unusual thing to have, so I thought whoever lost it might be upset.",
   "box": "message"
  },
  {
   "id": "ev0738-31",
   "jp": "とりあえず、先生に届けましょうか。",
-  "en": "",
+  "en": "For now, let's take it to a teacher.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0738-32",
   "jp": "多分、紛失物として後日掲示が出るはずだから。\\nそれで、落とし主が見つかると思うわ。",
-  "en": "",
+  "en": "A notice will probably go up in a few days, listing it as lost property. I think the owner will be found that way.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0738-33",
   "jp": "なるほど、この学園の落し物の管理法って\\nそういう風になってたんだ。",
-  "en": "",
+  "en": "I see. So that's how lost property is handled at this academy.",
   "box": "message"
  },
  {
   "id": "ev0738-34",
   "jp": "ええ、そう。{family}君もなにか落とした時は\\n教室棟の掲示板を確認するといいわ。",
-  "en": "",
+  "en": "Yes, that's right. If you ever lose something, {family}-kun, you should check the bulletin board in the Classroom Building.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0738-35",
   "jp": "うん。でもまあ、落し物を出さないのが\\n一番いいんだけど。",
-  "en": "",
+  "en": "Yeah. Though I guess the best thing is not to lose anything in the first place.",
   "box": "message"
  },
  {
   "id": "ev0738-36",
   "jp": "まあ、それは当然そうよね。\\nじゃあ、職員室に行きましょうか。",
-  "en": "",
+  "en": "Well, that goes without saying. Now then, shall we go to the faculty room?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0738-39",
   "jp": "（後日、懐中時計は無事に落とし主の元へと戻った。\\n　掲示板は、やはり役に立ったようだ。）",
-  "en": "",
+  "en": "(A few days later, the pocket watch made it safely back to its owner. The bulletin board really did do its job.)",
   "box": "message"
  },
  {
   "id": "ev0738-40",
   "jp": "（落とし主が、僕と天珀さんの所へお礼に来て、\\n　思わず感涙したのにはビックリしたけど。）",
-  "en": "",
+  "en": "(I was surprised, though, when the owner came to thank Ameku-san and me, and ended up moved to tears.)",
   "box": "message"
  },
  {
   "id": "ev0738-41",
   "jp": "（なにはともあれ、大切な物を取り戻す\\n　手助けができて、よかったよな。）",
-  "en": "",
+  "en": "(Anyway, I'm glad we could help somebody get back something precious to them.)",
   "box": "message"
  }
 ]

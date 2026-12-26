@@ -2,25 +2,25 @@
  {
   "id": "ev0160-22",
   "jp": "（外出届は出したものの、 \\n　特になにをするっていう予定もないんだよな。）",
-  "en": "",
+  "en": "(I did hand in a request to leave campus, but I don't actually have any plans.)",
   "box": "message"
  },
  {
   "id": "ev0160-23",
   "jp": "（せっかくのゴールデンウィークなんだし、 \\n　誰か誘って出掛けようかなあ‥‥。）",
-  "en": "",
+  "en": "(It's Golden Week, after all. Maybe I should ask someone to go out somewhere...)",
   "box": "message"
  },
  {
   "id": "ev0160-26",
   "jp": "（まあ、気軽に誘えそうって点では\\n　史緒ちゃんとか{kishi}も候補だよな。）",
-  "en": "",
+  "en": "(Well, if we're talking about people who are easy to ask, there's Shio-chan and {kishi}, too.)",
   "box": "message"
  },
  {
   "id": "ev0160-104",
   "jp": "史緒ちゃん、岸　の誰かを選ぶ",
-  "en": "",
+  "en": "Choose from Shio-chan and Kishi",
   "box": "choice"
  }
 ]

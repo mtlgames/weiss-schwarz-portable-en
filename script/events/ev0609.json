@@ -2,96 +2,96 @@
  {
   "id": "ev0609-20",
   "jp": "ねーねー、{given}くん。\\nこれひいてみて。",
-  "en": "",
+  "en": "Hey, hey, {given}-kun. Try drawing one of these.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0609-24",
   "jp": "‥‥何だこれ？",
-  "en": "",
+  "en": "...What is this?",
   "box": "message"
  },
  {
   "id": "ev0609-26",
   "jp": "しよみくじ！\\nさあさあ、開けて開けて！",
-  "en": "",
+  "en": "It's a Let's-Play Fortune! Come on, come on, open it, open it!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0609-28",
   "jp": "じゃーん♪　おめでとうございまーす！\\n{given}くんは「凄吉」でしたー！",
-  "en": "",
+  "en": "Ta-daaa♪ Congratulaaations! {given}-kun, you got \"Awesome Luck\"!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0609-30",
   "jp": "カード名…凄吉\\nイベント…しよみくじ",
-  "en": "",
+  "en": "Card name... Awesome Luck{br}Event... Let's-Play Fortune",
   "box": "message"
  },
  {
   "id": "ev0609-31",
   "jp": "レベル…凄\\nコスト…吉",
-  "en": "",
+  "en": "Level... Awesome{br}Cost... Luck",
   "box": "message"
  },
  {
   "id": "ev0609-32",
   "jp": "凄吉「ボクを引き当てるなんて、\\n　　　キミ、凄いよ！何か持ってるよ！」",
-  "en": "",
+  "en": "Awesome Luck: \"Wow, you drew me! You're awesome! You must have something special!\"",
   "box": "message"
  },
  {
   "id": "ev0609-33",
   "jp": "効果…\\nあなたは凄く元気になり、",
-  "en": "",
+  "en": "Effect...{br}You become awesomely energetic,",
   "box": "message"
  },
  {
   "id": "ev0609-34",
   "jp": "凄くカードゲームがしたくなり、\\n新しいデッキを凄く作りたくなり、",
-  "en": "",
+  "en": "awesomely want to play card games, awesomely want to build a new deck,",
   "box": "message"
  },
  {
   "id": "ev0609-35",
   "jp": "凄く大会に出たくなり、\\n凄くみんなで楽しみたくなる。",
-  "en": "",
+  "en": "awesomely want to enter a tournament, and awesomely want to have fun with everybody.",
   "box": "message"
  },
  {
   "id": "ev0609-36",
   "jp": "（何からどう突っ込んでいいのやら‥‥。）",
-  "en": "",
+  "en": "(I don't even know where to begin...)",
   "box": "message"
  },
  {
   "id": "ev0609-37",
   "jp": "凄吉の他にも、超吉、特吉、しよ吉があるんだよ！",
-  "en": "",
+  "en": "Besides Awesome Luck, there's Super Luck, Special Luck and Let's-Play Luck!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0609-38",
   "jp": "し、しよ吉って何かな？",
-  "en": "",
+  "en": "Wh-What's Let's-Play Luck?",
   "box": "message"
  },
  {
   "id": "ev0609-39",
   "jp": "さすが{given}くん、お目が高い！\\nしよ吉は、超豪華景品と交換できるんだよ♪",
-  "en": "",
+  "en": "I'd expect no less from you, {given}-kun! You've got a fine eye! You can trade Let's-Play Luck for a super-deluxe prize♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0609-41",
   "jp": "（しよみくじと交換できるという「超豪華景品」。\\n　知りたいような、どーでもいーような‥‥。）",
-  "en": "",
+  "en": "(A \"super-deluxe prize\" you can trade a Let's-Play Fortune for. I kind of want to know, and I kind of couldn't care less...)",
   "box": "message"
  }
 ]

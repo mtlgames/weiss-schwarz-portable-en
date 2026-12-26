@@ -2,191 +2,191 @@
  {
   "id": "ev0082-19",
   "jp": "（『ナイトたる者、話題は豊富たるべき』か‥‥。\\n　とりあえず、今日はこの辺りを読んでみるかな。）",
-  "en": "",
+  "en": "('A Knight must be rich in topics of conversation,' huh... I guess I'll try reading something around here today.)",
   "box": "message"
  },
  {
   "id": "ev0082-23",
   "jp": "{family}君も旅行記を？",
-  "en": "",
+  "en": "Are you here for a travelogue too, {family}-kun?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0082-27",
   "jp": "ごきげんよう、{family}君。",
-  "en": "",
+  "en": "Good day to you, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0082-29",
   "jp": "あ、こんにちは、呉尾先輩。\\n先輩は旅行記をよく読まれるんですか？",
-  "en": "",
+  "en": "Oh, hello, Kureo-senpai. Do you read a lot of travelogues?",
   "box": "message"
  },
  {
   "id": "ev0082-30",
   "jp": "ええ。ここに通っているうちは長期の旅行が\\n無理ですからね。せめて行ったつもりになろうと。",
-  "en": "",
+  "en": "Yes. Long trips are out of the question while I am a student here, you see. So I like to at least feel as though I have gone.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0082-31",
   "jp": "ああ、なるほど。",
-  "en": "",
+  "en": "Ah, that makes sense.",
   "box": "message"
  },
  {
   "id": "ev0082-32",
   "jp": "今日は外国の旅行記を読もうと思ってるんですけど、\\nどこかお勧めはありますか？",
-  "en": "",
+  "en": "I was thinking of reading a travelogue about a foreign country today. Is there anywhere you would recommend?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0082-33",
   "jp": "オーストラリアなんてどうです？　都会から\\nエアーズロックのような大自然まで揃ってますよ。",
-  "en": "",
+  "en": "How about Australia? It's got everything from big cities to the great outdoors, like Ayers Rock.",
   "box": "message"
  },
  {
   "id": "ev0082-34",
   "jp": "そうですね、カンガルーとコアラの国ですし、\\nいいかもしれませんね。",
-  "en": "",
+  "en": "Yes, and it is the land of kangaroos and koalas, too. That may be a good choice.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0082-36",
   "jp": "（喜んでくれたみたいだ。）",
-  "en": "",
+  "en": "(She seems happy with that.)",
   "box": "message"
  },
  {
   "id": "ev0082-37",
   "jp": "では、この棚の１番上にある、\\n『グレートサンディ砂漠ひとり旅』にしますわ。",
-  "en": "",
+  "en": "Then I shall take 'Alone Across the Great Sandy Desert', on the very top of this shelf.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0082-38",
   "jp": "ああ、じゃあ、僕が取りますよ。\\n脚立は‥‥。",
-  "en": "",
+  "en": "Oh, I'll get it for you, then. Now, the stepladder...",
   "box": "message"
  },
  {
   "id": "ev0082-39",
   "jp": "マダガスカルはどうですか？　原猿たちの楽園ですし\\nアレクサンドロスも喜ぶかと思いますよ。",
-  "en": "",
+  "en": "How about Madagascar? It's a paradise for lemurs and the like, so I bet Alexandros would be happy, too.",
   "box": "message"
  },
  {
   "id": "ev0082-40",
   "jp": "ありがとうございます。しかし、そこの本は\\n既にすべて読んでしまっているもので‥‥。",
-  "en": "",
+  "en": "Thank you very much. But I am afraid I have already read every one of the books on it here...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0082-42",
   "jp": "そ、そうですよね‥‥。\\n（読んでないはずがないよな‥‥。）",
-  "en": "",
+  "en": "O-Of course you have... (There's no way she wouldn't have read them...)",
   "box": "message"
  },
  {
   "id": "ev0082-43",
   "jp": "では、この棚の１番上にある、\\n『ボツワナ旅行記～ゾウと共に～』にしますわ。",
-  "en": "",
+  "en": "Then I shall take 'Botswana Travels: With the Elephants', on the very top of this shelf.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0082-44",
   "jp": "アメリカなんてどうです？　大都会ニューヨークに、\\nジャズで有名なニューオリンズ、いろいろあります。",
-  "en": "",
+  "en": "How about America? There's the big city of New York, New Orleans with its famous jazz, all kinds of places.",
   "box": "message"
  },
  {
   "id": "ev0082-45",
   "jp": "あ‥‥ごめんなさい。\\n私、北半球の国にはあまり興味がなくて‥‥。",
-  "en": "",
+  "en": "Ah... I am sorry. I have little interest in the countries of the Northern Hemisphere...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0082-47",
   "jp": "え‥‥そうなんですか‥‥。\\n（南半球専門なんだ‥‥。）",
-  "en": "",
+  "en": "Oh... Is that right... (So she only does the Southern Hemisphere...)",
   "box": "message"
  },
  {
   "id": "ev0082-48",
   "jp": "（よし、これだな‥‥。）",
-  "en": "",
+  "en": "(All right, it's this one...)",
   "box": "message"
  },
  {
   "id": "ev0082-49",
   "jp": "（なんだ、今の音‥‥？\\n　なんか、いやーな予感‥‥。）",
-  "en": "",
+  "en": "(What was that sound just now...? I've got a baaad feeling about this...)",
   "box": "message"
  },
  {
   "id": "ev0082-50",
   "jp": "{family}君、気をつけて！\\n脚立の金具が外れてしまって‥‥！",
-  "en": "",
+  "en": "{family}-kun, be careful! A metal fitting has come off the stepladder...!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0082-53",
   "jp": "うっ、うわわわわ～～っ！？",
-  "en": "",
+  "en": "Whoa, w-w-whoaaaa!?",
   "box": "message"
  },
  {
   "id": "ev0082-54",
   "jp": "いててて‥‥！！\\n（お、おしりが割れた！！）",
-  "en": "",
+  "en": "Owowow...!! (M-My butt's got a crack in it!!)",
   "box": "message"
  },
  {
   "id": "ev0082-55",
   "jp": "（なんとか、目的の本は取ってあげられたけど、\\n　かっこ悪い姿を晒しちまったな‥‥。）",
-  "en": "",
+  "en": "(I managed to get the book she wanted, but man, I made myself look so uncool...)",
   "box": "message"
  },
  {
   "id": "ev0082-56",
   "jp": "（保健室の先生には、おしりを見られるしさ‥‥。\\n　はあ‥‥。）",
-  "en": "",
+  "en": "(And then the school nurse had to take a look at my butt... Haah...)",
   "box": "message"
  },
  {
   "id": "ev0082-57",
   "jp": "（骨に異常がなかっただけ儲けモンと考えなきゃ、\\n　やってられねーよ‥‥。）",
-  "en": "",
+  "en": "(I've just got to tell myself I'm lucky I didn't break any bones, or I'll never get over this...)",
   "box": "message"
  },
  {
   "id": "ev0082-144",
   "jp": "オーストラリア",
-  "en": "",
+  "en": "Australia",
   "box": "choice"
  },
  {
   "id": "ev0082-145",
   "jp": "マダガスカル",
-  "en": "",
+  "en": "Madagascar",
   "box": "choice"
  },
  {
   "id": "ev0082-146",
   "jp": "アメリカ",
-  "en": "",
+  "en": "America",
   "box": "choice"
  }
 ]

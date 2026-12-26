@@ -2,140 +2,140 @@
  {
   "id": "ev0515-20",
   "jp": "（あれ？　呉尾先輩だ。\\n　女子と喋っているようだけど‥‥。）",
-  "en": "",
+  "en": "(Huh? It's Kureo-senpai. Looks like she's talking with some girls...)",
   "box": "message"
  },
  {
   "id": "ev0515-24",
   "jp": "ちょっとぉ。呉尾さん！\\nあなた、朝にカラスに餌付けしてるって本当！？",
-  "en": "",
+  "en": "Heyyy, Kureo-san! Is it true you've been feeding the crows in the morning!?",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0515-26",
   "jp": "勘弁してよねぇ！\\nカラスがこの学園に居ついたりしたらどうすんの？",
-  "en": "",
+  "en": "Give us a break! What are you gonna do if they decide to move in here?",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0515-27",
   "jp": "不衛生じゃないのよ。",
-  "en": "",
+  "en": "It's so unsanitary.",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0515-28",
   "jp": "ただでさえ、あんたがいると辛気臭いっていうのに。",
-  "en": "",
+  "en": "It's gloomy enough just having you around.",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0515-30",
   "jp": "ご、ごめんなさい。\\nでも、私はちゃんと‥‥。",
-  "en": "",
+  "en": "I-I am sorry. But I always make sure to...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0515-32",
   "jp": "カラスとあなた。\\n不幸を呼ぶ魔女って感じでお似合いね！",
-  "en": "",
+  "en": "You and crows. It's a perfect match for a witch who brings bad luck!",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0515-33",
   "jp": "アハハ！　ウケるー！",
-  "en": "",
+  "en": "Ahaha! That's hilarious!",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0515-34",
   "jp": "あのー、呉尾先輩？",
-  "en": "",
+  "en": "Umm, Kureo-senpai?",
   "box": "message"
  },
  {
   "id": "ev0515-35",
   "jp": "あっ、{family}君‥‥。",
-  "en": "",
+  "en": "Ah, {family}-kun...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0515-36",
   "jp": "大丈夫ですか？\\n‥‥あんな言い方することないのに。",
-  "en": "",
+  "en": "Are you all right? ...They didn't have to talk to you like that.",
   "box": "message"
  },
  {
   "id": "ev0515-37",
   "jp": "聞いていたんですか？",
-  "en": "",
+  "en": "You heard us?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0515-39",
   "jp": "‥‥カラスも生き辛くなったようで\\n餌を手に入れるのも大変なんです。",
-  "en": "",
+  "en": "...It seems life has become hard for the crows, too. It is a struggle for them just to find food.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0515-40",
   "jp": "彼らも人々から嫌われているのはわかっています。\\nでも生きるのに必死なんです！",
-  "en": "",
+  "en": "I know that people hate them. But they are trying so desperately to live!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0515-41",
   "jp": "‥‥彼らとお話をして、\\nこの学校には居つかないように頼んでみます。",
-  "en": "",
+  "en": "...I shall have a talk with them, and ask them not to settle down at this school.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0515-42",
   "jp": "カラスも人間も、皆が仲良くなれればいいですね。",
-  "en": "",
+  "en": "It'd be nice if crows and people could all get along.",
   "box": "message"
  },
  {
   "id": "ev0515-43",
   "jp": "僕はカラスって苦手だったけど、\\n先輩の話を聞いて、少し見方が変わった気がします。",
-  "en": "",
+  "en": "I never really liked crows, but after listening to you, senpai, I feel like I see them a little differently.",
   "box": "message"
  },
  {
   "id": "ev0515-44",
   "jp": "動物の心がわかる先輩だったら、\\n懸け橋になれるかもしれないですね。",
-  "en": "",
+  "en": "You understand how animals feel, senpai, so maybe you could be a bridge between us and them.",
   "box": "message"
  },
  {
   "id": "ev0515-45",
   "jp": "{family}君‥‥。\\nありがとうございます。",
-  "en": "",
+  "en": "{family}-kun... Thank you very much.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0515-47",
   "jp": "（その日以来、朝の決まった時間に\\n　カラスがモーニングコールに来るようになった。）",
-  "en": "",
+  "en": "(Ever since that day, crows have been coming to give me a wake-up call at the same time every morning.)",
   "box": "message"
  },
  {
   "id": "ev0515-48",
   "jp": "（遅刻が激減して、カラス達には感謝なんだけど。\\n　‥‥やっぱりちょっと目覚めが悪いなあ。）",
-  "en": "",
+  "en": "(I'm hardly ever late now, so I'm grateful to them. ...But it's still not the most pleasant way to wake up.)",
   "box": "message"
  }
 ]

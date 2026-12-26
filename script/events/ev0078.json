@@ -2,216 +2,216 @@
  {
   "id": "ev0078-20",
   "jp": "（今日も日差しがキツイなあ‥‥。）",
-  "en": "",
+  "en": "(The sun's harsh again today...)",
   "box": "message"
  },
  {
   "id": "ev0078-23",
   "jp": "（しっかし、敷地が広いってのも考えもんだよなあ。\\n　図書館にも廊下伝いで行けないなんてさ‥‥。）",
-  "en": "",
+  "en": "(Man, having grounds this big isn't all good. You can't even get to the library by hallway...)",
   "box": "message"
  },
  {
   "id": "ev0078-24",
   "jp": "（でもま、中庭まで来れば、緑がある分、\\n　少しだけ涼しく感じるけど。‥‥ん？）",
-  "en": "",
+  "en": "(But hey, once I'm in the courtyard, there's greenery, so it feels a little bit cooler. ...Hm?)",
   "box": "message"
  },
  {
   "id": "ev0078-26",
   "jp": "ピーチュクリーチュル。\\nピーチュクリーチュル。",
-  "en": "",
+  "en": "Tweet, twitter, tweedle-dee. Tweet, twitter, tweedle-dee.",
   "box": "message",
   "speaker": "ヒバリの鳴き声"
  },
  {
   "id": "ev0078-27",
   "jp": "（呉尾先輩の周りに野鳥が集まってるけど、\\n　なにが行われてるんだろ？）",
-  "en": "",
+  "en": "(There are wild birds gathering around Kureo-senpai. I wonder what's going on?)",
   "box": "message"
  },
  {
   "id": "ev0078-28",
   "jp": "こんにちは、呉尾先輩！",
-  "en": "",
+  "en": "Hello, Kureo-senpai!",
   "box": "message"
  },
  {
   "id": "ev0078-30",
   "jp": "あっ、{family}君、こんにちは。",
-  "en": "",
+  "en": "Ah, {family}-kun, hello.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0078-32",
   "jp": "ずいぶん懐いてますね。\\nもしかして、先輩が餌付けとかしてるんですか？",
-  "en": "",
+  "en": "They're really attached to you. Have you been feeding them or something?",
   "box": "message"
  },
  {
   "id": "ev0078-33",
   "jp": "いいえ、警戒心の低下が怖いので、特に餌は‥‥。\\nでも、自然と寄ってくるんですよね。",
-  "en": "",
+  "en": "No, I am afraid they would let down their guard, so I don't feed them... But they come to me all on their own.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0078-35",
   "jp": "先輩の異能って、動物に好かれることですか？",
-  "en": "",
+  "en": "Is your Gift being loved by animals, senpai?",
   "box": "message"
  },
  {
   "id": "ev0078-36",
   "jp": "さ、さあ‥‥それは、どうなんでしょう？\\n意思の疎通ができるのは、そうだと思いますけど。",
-  "en": "",
+  "en": "W-Well... I wonder. I do believe that being able to communicate with them is part of my Gift.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0078-38",
   "jp": "アレクサンドロスなら、わかるかもしれませんし、\\n聞いてみてはどうですか？",
-  "en": "",
+  "en": "Alexandros might know, so why not try asking him?",
   "box": "message"
  },
  {
   "id": "ev0078-39",
   "jp": "ああ、なるほど‥‥。\\n‥‥教えてくれる、アレクサンドロス？",
-  "en": "",
+  "en": "Ah, I see... ...Will you tell me, Alexandros?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0078-43",
   "jp": "ええっ！？　そ、そうですか‥‥。\\nちょっと恥ずかしいですわ‥‥。",
-  "en": "",
+  "en": "Whaaat!? I-Is that so...? That is a little embarrassing...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0078-45",
   "jp": "（なにを言われたんだろう‥‥？）",
-  "en": "",
+  "en": "(I wonder what he told her...?)",
   "box": "message"
  },
  {
   "id": "ev0078-46",
   "jp": "心がキレイな人には動物が寄ってくるって話、\\n聞いたことがありますよ。",
-  "en": "",
+  "en": "I've heard that animals come to people with a pure heart, you know.",
   "box": "message"
  },
  {
   "id": "ev0078-47",
   "jp": "え‥‥？　い、いやですわ‥‥。\\n年上をからかってはいけませんよ。",
-  "en": "",
+  "en": "Oh...? Y-You mustn't... It is not nice to tease your elders.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0078-49",
   "jp": "い、いえ、べつに、からかってなんて‥‥。",
-  "en": "",
+  "en": "N-No, I wasn't teasing you or anything...",
   "box": "message"
  },
  {
   "id": "ev0078-50",
   "jp": "あっ、そうだ、僕、図書館に行く途中だったんで、\\nここら辺で失礼しますね。",
-  "en": "",
+  "en": "Oh, that's right, I was on my way to the library, so I'd better get going.",
   "box": "message"
  },
  {
   "id": "ev0078-51",
   "jp": "そうなんですか。\\nそれでは、ごきげんよう。",
-  "en": "",
+  "en": "Is that so? Well then, good day to you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0078-54",
   "jp": "（あ、また野鳥が飛んできた‥‥\\n　呉尾先輩大人気だな‥‥って、え！）",
-  "en": "",
+  "en": "(Oh, more wild birds are flying in... Kureo-senpai sure is popular... Wait, huh!?)",
   "box": "message"
  },
  {
   "id": "ev0078-55",
   "jp": "うわわっ、フンを落とされた！",
-  "en": "",
+  "en": "Whoa, it pooped on me!",
   "box": "message"
  },
  {
   "id": "ev0078-56",
   "jp": "落ち着いて、{family}君。\\n今、ティッシュで取ってあげますから。",
-  "en": "",
+  "en": "Stay calm, {family}-kun. I will wipe it off with a tissue for you right now.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0078-57",
   "jp": "は、はい‥‥。\\n（先輩の顔が、こんな近くで‥‥。）",
-  "en": "",
+  "en": "O-Okay... (Senpai's face is this close...)",
   "box": "message"
  },
  {
   "id": "ev0078-58",
   "jp": "（しかし、先輩のこの行為が野鳥たちの嫉妬を買い、\\n　その後数日、フン攻撃を受けることになった。）",
-  "en": "",
+  "en": "(But what she did made the wild birds jealous, and I spent the next few days under poop bombardment.)",
   "box": "message"
  },
  {
   "id": "ev0078-59",
   "jp": "ピーチュクリーチュル！\\nピーチュクリーチュル！",
-  "en": "",
+  "en": "Tweet, twitter, tweedle-dee! Tweet, twitter, tweedle-dee!",
   "box": "message",
   "speaker": "ヒバリの鳴き声"
  },
  {
   "id": "ev0078-60",
   "jp": "うわっ！　フン落とされた！\\n（肩にベットリ‥‥。）",
-  "en": "",
+  "en": "Whoa! It pooped on me! (All over my shoulder...)",
   "box": "message"
  },
  {
   "id": "ev0078-61",
   "jp": "え？　わ！　連続できたぞ！？\\n（‥‥両肩に鳥のフンが並んだよ‥‥。）",
-  "en": "",
+  "en": "Huh? Whoa! There's another one!? (...Now I've got a matching pair of bird poops, one on each shoulder...)",
   "box": "message"
  },
  {
   "id": "ev0078-62",
   "jp": "（ううう‥‥\\n　渡り廊下を作ってくれないかなあ‥‥。）",
-  "en": "",
+  "en": "(Ughhh... I wish they'd build a covered walkway...)",
   "box": "message"
  },
  {
   "id": "ev0078-63",
   "jp": "ピーチュクリーチュル！！\\nピーチュクリーチュル！！",
-  "en": "",
+  "en": "Tweet, twitter, tweedle-dee!! Tweet, twitter, tweedle-dee!!",
   "box": "message",
   "speaker": "ヒバリの鳴き声"
  },
  {
   "id": "ev0078-64",
   "jp": "うわーっ！　もう勘弁してーーーっ！！\\n（うげ、頭に直撃‥‥く、くそーーーっ！）",
-  "en": "",
+  "en": "Uwaaah! Please, give me a breeeak!! (Urgh, a direct hit on the head... D-Damn iiit!)",
   "box": "message"
  },
  {
   "id": "ev0078-156",
   "jp": "それが異能ですか？",
-  "en": "",
+  "en": "Is that your Gift?",
   "box": "choice"
  },
  {
   "id": "ev0078-157",
   "jp": "アレクに聞いてみては？",
-  "en": "",
+  "en": "Why not ask Alexandros?",
   "box": "choice"
  },
  {
   "id": "ev0078-158",
   "jp": "心がキレイだから",
-  "en": "",
+  "en": "It's your pure heart",
   "box": "choice"
  }
 ]

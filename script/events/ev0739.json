@@ -2,185 +2,185 @@
  {
   "id": "ev0739-18",
   "jp": "{family}君、丁度いいところに。",
-  "en": "",
+  "en": "{family}-kun, you've come at just the right time.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0739-22",
   "jp": "あ‥‥。\\n（逃げた方がいい、と直感が告げた。）",
-  "en": "",
+  "en": "Uh... (Better run, my instincts told me.)",
   "box": "message"
  },
  {
   "id": "ev0739-24",
   "jp": "仕事があるの、手伝ってくれない？",
-  "en": "",
+  "en": "I have some work to do. Won't you help me?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0739-26",
   "jp": "（瞳に、有無を言わさぬ圧力を感じた。）",
-  "en": "",
+  "en": "(In her eyes, I felt a pressure that would not take no for an answer.)",
   "box": "message"
  },
  {
   "id": "ev0739-27",
   "jp": "あ、ああ‥‥いいよ。\\n（{given}は、いいえを選べなかった。）",
-  "en": "",
+  "en": "S-Sure... Okay. ({given} was unable to select 'No.')",
   "box": "message"
  },
  {
   "id": "ev0739-28",
   "jp": "助かるわ。\\nじゃあ、ついてきてちょうだい。",
-  "en": "",
+  "en": "That's a great help. Then follow me, please.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0739-30",
   "jp": "（{given}は、天珀さんのパーティに\\n　半ば強制的に加入した‥‥。）",
-  "en": "",
+  "en": "({given} was more or less forced to join Ameku-san's party...)",
   "box": "message"
  },
  {
   "id": "ev0739-31",
   "jp": "（ここは、学年ごとの連絡事項が\\n　張り出される、大掲示板の前だ。）",
-  "en": "",
+  "en": "(We're now in front of the big bulletin board, where they post the announcements for each year.)",
   "box": "message"
  },
  {
   "id": "ev0739-32",
   "jp": "じゃあ{family}君、この連絡事項を\\n全部貼りたいから、台に乗ってくれない？",
-  "en": "",
+  "en": "Now, {family}-kun, I'd like to put up all of these announcements, so would you get up on the step stool?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0739-33",
   "jp": "（天珀さんは結構な量の紙束を持ってるな。\\n　うう‥‥これは大変だぞ‥‥。）",
-  "en": "",
+  "en": "(That's quite a stack of paper Ameku-san's got there. Urgh... This is going to be tough...)",
   "box": "message"
  },
  {
   "id": "ev0739-34",
   "jp": "（古くて必要のない張り紙をまずは外し、\\n　まだ貼る予定の張り紙は場所を移す。）",
-  "en": "",
+  "en": "(First, we take down the old notices that aren't needed, and move the ones that are staying up to a new spot.)",
   "box": "message"
  },
  {
   "id": "ev0739-35",
   "jp": "（そうして空けたスペースに、最新の情報が記された\\n　張り紙を貼っていく‥‥。）",
-  "en": "",
+  "en": "(Then, in the space we've cleared, we put up the notices with the latest information...)",
   "box": "message"
  },
  {
   "id": "ev0739-36",
   "jp": "（一言でいえばそれまでだが、\\n　ここまで２０分ぐらいはかかってるぞ‥‥。）",
-  "en": "",
+  "en": "(It doesn't sound like much when you sum it up, but it's already taken us about 20 minutes to get this far...)",
   "box": "message"
  },
  {
   "id": "ev0739-37",
   "jp": "{family}君、それは内容的に３番目でいいわ。\\nそれよりも、こっちを１番目立つところに貼って。",
-  "en": "",
+  "en": "{family}-kun, going by the content, that one can go third. More importantly, put this one up in the most visible spot.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0739-38",
   "jp": "了解‥‥っと。これでいいかな？",
-  "en": "",
+  "en": "Roger... there we go. Is this okay?",
   "box": "message"
  },
  {
   "id": "ev0739-39",
   "jp": "上出来。じゃあ、次はこれとこれを。",
-  "en": "",
+  "en": "Excellent. Now, this one and this one next.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0739-40",
   "jp": "わかったよ。ん？　これは購買部の\\n特売セールの案内だ。覚えておこ。",
-  "en": "",
+  "en": "Got it. Hm? This is a notice about a special sale at the School Store. I'll have to remember that.",
   "box": "message"
  },
  {
   "id": "ev0739-41",
   "jp": "無駄口は叩かない、手を動かして！",
-  "en": "",
+  "en": "Less idle chatter, more moving your hands!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0739-42",
   "jp": "へーい。\\n（はあ‥‥こうなりゃ、一刻も早く終わらせるぞ。）",
-  "en": "",
+  "en": "Yes, ma'aaam. (Sigh... If that's how it is, I'll get this over with as fast as I can.)",
   "box": "message"
  },
  {
   "id": "ev0739-43",
   "jp": "ふう‥‥ようやく終わったあ。\\n（結局３０分以上かかってしまった。）",
-  "en": "",
+  "en": "Phew... Finally finished. (It ended up taking more than 30 minutes.)",
   "box": "message"
  },
  {
   "id": "ev0739-44",
   "jp": "お疲れ様、本当に助かったわ。\\n私ひとりだったら、倍以上かかってたと思う。",
-  "en": "",
+  "en": "Good work. You really were a great help. By myself, I think it would have taken more than twice as long.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0739-46",
   "jp": "（だよなあ‥‥そんな仕事をいつもやってくれてる\\n　天珀さんには、頭が上がらないよな。）",
-  "en": "",
+  "en": "(No kidding... Ameku-san does jobs like this for us all the time. I really have to take my hat off to her.)",
   "box": "message"
  },
  {
   "id": "ev0739-47",
   "jp": "さて‥‥と。",
-  "en": "",
+  "en": "Now... then.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0739-48",
   "jp": "（なにかお礼でもしてくれるのか？\\n　鬼の目にも涙、なんてことわざもあるし。）",
-  "en": "",
+  "en": "(Is she going to thank me somehow? They do say even a demon can shed a tear.)",
   "box": "message"
  },
  {
   "id": "ev0739-49",
   "jp": "次の仕事なんだけれど‥‥。",
-  "en": "",
+  "en": "About the next job...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0739-51",
   "jp": "ええーっ！？\\n（マジですか？）",
-  "en": "",
+  "en": "Whaaat!? (Are you serious?)",
   "box": "message"
  },
  {
   "id": "ev0739-52",
   "jp": "（結局、天珀さんの仕事を最後まで手伝っていたら\\n　日が暮れてしまっていた‥‥。）",
-  "en": "",
+  "en": "(In the end, I helped Ameku-san with her work to the very last, and by then the sun had gone down...)",
   "box": "message"
  },
  {
   "id": "ev0739-53",
   "jp": "（さすがに天珀さんも悪いと思ったのか、\\n　学食で甘いものをおごってくれた。）",
-  "en": "",
+  "en": "(I guess even Ameku-san felt bad about it, because she treated me to something sweet at the cafeteria.)",
   "box": "message"
  },
  {
   "id": "ev0739-54",
   "jp": "（でも‥‥次からは、いいえと言える男になろう\\n　‥‥と固く心に誓った。）",
-  "en": "",
+  "en": "(But... from now on, I'm going to be a man who can say 'No'... I swore firmly in my heart.)",
   "box": "message"
  }
 ]

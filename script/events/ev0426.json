@@ -2,187 +2,187 @@
  {
   "id": "ev0426-18",
   "jp": "あ、涼花。今日は読書？",
-  "en": "",
+  "en": "Oh, Suzuka. Reading today?",
   "box": "message"
  },
  {
   "id": "ev0426-22",
   "jp": "うん。ちょうど盛り上がってるとこなんで、\\n一気に読んじゃおう、ってね。",
-  "en": "",
+  "en": "Yeah. I'm right at the exciting part, so I thought I'd read it all in one go.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0426-24",
   "jp": "で、なに読んでるの？",
-  "en": "",
+  "en": "So, what are you reading?",
   "box": "message"
  },
  {
   "id": "ev0426-25",
   "jp": "最近ハマりだした\\nヒロイック・ファンタジー小説の最新刊だよ。",
-  "en": "",
+  "en": "It's the latest volume of a heroic fantasy series I just got hooked on.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0426-26",
   "jp": "へえ、そんなのも読むんだね。",
-  "en": "",
+  "en": "Wow, I didn't know you read that kind of thing.",
   "box": "message"
  },
  {
   "id": "ev0426-27",
   "jp": "主人公のラルスファルコがかっこいいんだ！\\n強くて優しいスーパーマンって感じで！",
-  "en": "",
+  "en": "The hero, Lars Falco, is so cool! He's like a superman who's both strong and kind!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0426-29",
   "jp": "それに女神の末裔を助けたお礼として、\\n幸運と知恵も身につけててさ、まさに無敵なの！",
-  "en": "",
+  "en": "Plus, he got luck and wisdom as a reward for saving a descendant of the goddess. He's totally invincible!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0426-31",
   "jp": "ああ、こんな人がホントにいたら素敵だろうなあ。",
-  "en": "",
+  "en": "Ahh, it'd be so wonderful if there really were somebody like that.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0426-33",
   "jp": "そんなの本の中の人物だろ？　いるわけないって。",
-  "en": "",
+  "en": "He's just a character in a book, right? There's no way he'd be real.",
   "box": "message"
  },
  {
   "id": "ev0426-34",
   "jp": "だから、『もしも』の話だよ！\\nわかってないなあ、{given}くんは。",
-  "en": "",
+  "en": "That's why I said 'if'! You just don't get it, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0426-36",
   "jp": "（はあ‥‥悪い印象与えちゃったかな‥‥。）",
-  "en": "",
+  "en": "(Sigh... Did I just make a bad impression...?)",
   "box": "message"
  },
  {
   "id": "ev0426-37",
   "jp": "ああ、そうだね。そんな人物なら、\\n男女関わらずカリスマを発揮するだろうしね。",
-  "en": "",
+  "en": "Yeah, true. Somebody like that would have charisma to spare, with guys and girls alike.",
   "box": "message"
  },
  {
   "id": "ev0426-40",
   "jp": "（ファンタジー小説の主人公か‥‥。\\n　ははっ、僕とはかけ離れた存在だな。）",
-  "en": "",
+  "en": "(The hero of a fantasy novel, huh...? Haha, he and I couldn't be further apart.)",
   "box": "message"
  },
  {
   "id": "ev0426-41",
   "jp": "強くて優しくて、ラッキーで頭もいい人物ねえ‥‥。\\nなんか、あまり人間ぽくない気がするんだけど‥‥。",
-  "en": "",
+  "en": "Strong, kind, lucky, and smart too, huh...? He doesn't really sound all that human to me...",
   "box": "message"
  },
  {
   "id": "ev0426-42",
   "jp": "うーん‥‥そう言われてみると、そうかも‥‥。",
-  "en": "",
+  "en": "Hmm... Now that you mention it, maybe you're right...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0426-44",
   "jp": "そう考えると、{given}くんって人間ぽいね。",
-  "en": "",
+  "en": "When you think of it that way, you're really human, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0426-45",
   "jp": "悪かったね、欠点だらけで。",
-  "en": "",
+  "en": "Well, sorry for being full of flaws.",
   "box": "message"
  },
  {
   "id": "ev0426-46",
   "jp": "あ、ごめんごめん、気を悪くしないで。\\nそういう意味で言ったんじゃないんだから。",
-  "en": "",
+  "en": "Ah, sorry, sorry, don't be upset. I didn't mean it like that.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0426-48",
   "jp": "べつにいいけどさ‥‥。\\nヒーローと程遠いのは真実だし。",
-  "en": "",
+  "en": "I don't really mind... It's true that I'm a long way from being a hero.",
   "box": "message"
  },
  {
   "id": "ev0426-49",
   "jp": "‥‥英雄（ヒーロー）なんて‥‥\\n本当はいない方がいいんだけどね‥‥。",
-  "en": "",
+  "en": "...Heroes... The truth is, it'd be better if there weren't any...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0426-52",
   "jp": "ううん、なんでもない‥‥。",
-  "en": "",
+  "en": "No, it's nothing...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0426-54",
   "jp": "あ‥‥そろそろ昼休みも終わりだから、\\n続きはまたあとにしよっと。",
-  "en": "",
+  "en": "Ah... Lunch break's almost over, so I'll save the rest for later.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0426-56",
   "jp": "ハマってるなあ、涼花。",
-  "en": "",
+  "en": "You're really hooked, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0426-57",
   "jp": "（小説の主人公に憧れるなんて涼花らしいな。\\n　機会があったら僕も読んでみようかな。）",
-  "en": "",
+  "en": "(Looking up to the hero of a novel is just like Suzuka. Maybe I'll read it too, if I get the chance.)",
   "box": "message"
  },
  {
   "id": "ev0426-58",
   "jp": "（‥‥あ、タイトル聞くの忘れた。）",
-  "en": "",
+  "en": "(...Ah, I forgot to ask her the title.)",
   "box": "message"
  },
  {
   "id": "ev0426-59",
   "jp": "（え～と‥‥主人公の名前は‥‥なんだっけ？\\n　なんとかファルコン的な感じだったような‥‥。）",
-  "en": "",
+  "en": "(Umm... What was the hero's name again...? I feel like it was something Falcon, or along those lines...)",
   "box": "message"
  },
  {
   "id": "ev0426-146",
   "jp": "いるわけないって",
-  "en": "",
+  "en": "There's no way he'd be real",
   "box": "choice"
  },
  {
   "id": "ev0426-147",
   "jp": "素敵かもね",
-  "en": "",
+  "en": "Might be wonderful",
   "box": "choice"
  },
  {
   "id": "ev0426-148",
   "jp": "人間ぽくないよ",
-  "en": "",
+  "en": "He doesn't sound human",
   "box": "choice"
  }
 ]

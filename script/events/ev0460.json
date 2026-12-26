@@ -2,77 +2,77 @@
  {
   "id": "ev0460-19",
   "jp": "（‥‥この音は、もしかしたら‥‥。）",
-  "en": "",
+  "en": "(...That sound. Could it be...?)",
   "box": "message"
  },
  {
   "id": "ev0460-22",
   "jp": "（‥‥お邪魔しまーす。）",
-  "en": "",
+  "en": "(...Pardon the intrusion.)",
   "box": "message"
  },
  {
   "id": "ev0460-25",
   "jp": "ひっ！　すみません！",
-  "en": "",
+  "en": "Eek! I'm sorry!",
   "box": "message"
  },
  {
   "id": "ev0460-26",
   "jp": "何だ、{p1}か。",
-  "en": "",
+  "en": "Oh, it's just you, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0460-28",
   "jp": "すみません。\\nギターの練習、邪魔するつもりはなかったんです。",
-  "en": "",
+  "en": "I'm sorry. I didn't mean to interrupt your guitar practice.",
   "box": "message"
  },
  {
   "id": "ev0460-29",
   "jp": "いや、こっちこそすまねえ。\\n気が張ってたもんでな。",
-  "en": "",
+  "en": "Nah, I'm the one who should be sorry. I was kinda on edge.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0460-30",
   "jp": "ライブとかが近かったりするんですか？",
-  "en": "",
+  "en": "Do you have a concert coming up or something?",
   "box": "message"
  },
  {
   "id": "ev0460-31",
   "jp": "まあな。\\n年末に大事なステージがあるんだよ。",
-  "en": "",
+  "en": "Yeah. There's a big show for me at the end of the year.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0460-32",
   "jp": "へえ！　頑張ってください、襟沢先輩。",
-  "en": "",
+  "en": "Wow! Good luck with it, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0460-33",
   "jp": "お、おお。\\nありがとな。",
-  "en": "",
+  "en": "Y-Yeah. Thanks.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0460-34",
   "jp": "じゃあ。\\n練習の邪魔になるんで僕は失礼します。",
-  "en": "",
+  "en": "Well, I don't want to get in the way of your practice, so I'll be going.",
   "box": "message"
  },
  {
   "id": "ev0460-36",
   "jp": "（‥‥襟沢先輩、ライブやるんだ。\\n　聴きに行ってみたいな。）",
-  "en": "",
+  "en": "(...So Erizawa-senpai's playing a concert. I'd love to go hear it.)",
   "box": "message"
  }
 ]

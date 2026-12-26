@@ -2,153 +2,153 @@
  {
   "id": "ev0745-19",
   "jp": "{eg}こんにちは。",
-  "en": "",
+  "en": "Hello, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0745-23",
   "jp": "こんにちはっす。",
-  "en": "",
+  "en": "Hello there!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0745-25",
   "jp": "日本にはもう慣れた？",
-  "en": "",
+  "en": "Are you used to Japan now?",
   "box": "message"
  },
  {
   "id": "ev0745-26",
   "jp": "ボチボチって感じでんなあ～。",
-  "en": "",
+  "en": "Oh, fair to middlin', I reckooon.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0745-27",
   "jp": "そうそう‥‥やっぱりロシアから来たってのは、\\n珍しいものなんすかね、日本人的には。",
-  "en": "",
+  "en": "Oh, right... So is comin' from Russia somethin' unusual after all? From a Japanese person's point of view, I mean.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0745-29",
   "jp": "いや、人と話してると、アメリカやイギリスとか\\nより、ロシアって馴染み薄いのかな～なんて。",
-  "en": "",
+  "en": "See, when I'm talkin' to people, I kinda wonder if Russia's less familiar to 'em than, like, America or England.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0745-30",
   "jp": "ちょっとしたリアクションや、知識の違いで\\nなんとなーくそう感じたりなんかしてたり‥‥。",
-  "en": "",
+  "en": "It's li'l reactions, or differences in what they know, that sorta kinda give me that feelin'...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0745-31",
   "jp": "どうだろうね、個人差もあることだから\\n一概にこう、とは言えないかな。",
-  "en": "",
+  "en": "I wonder. It depends on the person, so I can't really say it's one way or the other.",
   "box": "message"
  },
  {
   "id": "ev0745-32",
   "jp": "なら、{given}さんってロシアについて、\\nどれくらい知ってるのかな？",
-  "en": "",
+  "en": "Then how much do you know about Russia, {given}-san?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0745-34",
   "jp": "私にとっての日本人代表っつーことで、\\n是非リサーチさせてくださいっす。",
-  "en": "",
+  "en": "You can be my representative of the Japanese people, so please, let me do some research on ya.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0745-35",
   "jp": "具体的には、ロシアについての知識を\\nどれくらい知ってるのか聞かせてほしいんすよ。",
-  "en": "",
+  "en": "Specifically, I'd like to hear how much ya know when it comes to Russia.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0745-36",
   "jp": "ああ、そういうことなら、僕でよければ。",
-  "en": "",
+  "en": "Oh, if that's all, I'd be happy to help.",
   "box": "message"
  },
  {
   "id": "ev0745-37",
   "jp": "じゃあ{given}さんは、\\nボルシチって食べたこと、あるっすか？",
-  "en": "",
+  "en": "Okay, {given}-san, have you ever eaten borscht?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0745-39",
   "jp": "ボルシチ‥‥か‥‥え～と‥‥\\nあっ！　あるよ、１回だけだけど。",
-  "en": "",
+  "en": "Borscht, huh... Ummm... Oh! Yeah, I have. Just once, though.",
   "box": "message"
  },
  {
   "id": "ev0745-40",
   "jp": "あの真っ赤なスープだよね、\\n肉が柔らかくて美味しかったな。",
-  "en": "",
+  "en": "It's that bright red soup, right? The meat was tender and really good.",
   "box": "message"
  },
  {
   "id": "ev0745-41",
   "jp": "おお、食べたことがありましたか！\\nそいつぁまっこと嬉しいねぇ‥‥！",
-  "en": "",
+  "en": "Ooh, so ya have eaten it! Well now, that does this old heart good...!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0745-42",
   "jp": "そういえば、あの鮮やかな赤はトマトのものなの？\\nトマト味がしたからそうだと思うんだけど。",
-  "en": "",
+  "en": "Come to think of it, does that vivid red come from tomatoes? It tasted like tomato, so I figured it must.",
   "box": "message"
  },
  {
   "id": "ev0745-44",
   "jp": "ちっちっちっ‥‥そいつぁ違うぜ旦那ぁ。\\nトマトは材料の１つだけど、そうじゃないんだなぁ。",
-  "en": "",
+  "en": "Tsk, tsk, tsk... That's where you're wrong, guv'nor. Tomato's one of the ingredients, but that ain't it.",
   "box": "message",
   "speaker": "瀬利奈 "
  },
  {
   "id": "ev0745-46",
   "jp": "あの赤は、テーブルビートっていうカブに似た赤い\\n根菜で出すんす。日本語で火焔菜とも言うものっす。",
-  "en": "",
+  "en": "The red comes from a root veggie called table beet. It's like a red turnip. In Japanese it's also called 'kaensai.'",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0745-47",
   "jp": "ロシアでは馴染みのあるものですけど、\\nやっぱり日本ではマイナーなんだね。",
-  "en": "",
+  "en": "Everybody knows it in Russia, but I guess it's pretty minor in Japan, huh.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0745-48",
   "jp": "へえ、そういう野菜があるのか。\\n初めて知ったよ。",
-  "en": "",
+  "en": "Wow, so there's a vegetable like that. I never knew.",
   "box": "message"
  },
  {
   "id": "ev0745-49",
   "jp": "やはり実際に聞いてみるとよく分かるっすね！\\n今後もなにか聞きたくなったらよろしくでゴザルよ。",
-  "en": "",
+  "en": "Ya really do learn a lot by actually askin' folks! If I think of more to ask, I shall count on thee again, good sir.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0745-51",
   "jp": "（‥‥と、ロシアの話題について\\n　ちょっと詳しくなった昼休みだった。）",
-  "en": "",
+  "en": "(...And so, that lunch break, I learned a little more about Russia.)",
   "box": "message"
  }
 ]

@@ -2,375 +2,375 @@
  {
   "id": "ev0146-21",
   "jp": "襟沢先輩だよ‥‥。",
-  "en": "",
+  "en": "It's for Erizawa-senpai...",
   "box": "message"
  },
  {
   "id": "ev0146-25",
   "jp": "えっ、もしかしてお前、脅されたのか！？",
-  "en": "",
+  "en": "Wait, don't tell me she threatened you!?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0146-27",
   "jp": "いやいや、違うって。\\nなんで、そういう結論に辿り着くんだよ？",
-  "en": "",
+  "en": "No, no, that's not it. How do you end up with that conclusion?",
   "box": "message"
  },
  {
   "id": "ev0146-28",
   "jp": "いや、だってほら、あの先輩、不良だって噂だし、\\nしょっちゅう他校と揉め事起こしてるしさ。",
-  "en": "",
+  "en": "Well, I mean, there's that rumor she's a delinquent, and she's always getting into trouble with other schools.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0146-30",
   "jp": "揉め事はともかく、不良じゃないと思うんだけど。",
-  "en": "",
+  "en": "I don't know about the trouble, but I don't think she's a delinquent.",
   "box": "message"
  },
  {
   "id": "ev0146-31",
   "jp": "ん～？\\nなんだ、お前、ひょっとしてあの先輩に惚れたのか？",
-  "en": "",
+  "en": "Hmm? What, have you got a thing for her, by any chance?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0146-33",
   "jp": "そ、そんなんじゃないよ！",
-  "en": "",
+  "en": "I-It's not like that!",
   "box": "message"
  },
  {
   "id": "ev0146-34",
   "jp": "どーどーどー、まあ落ち着けって。\\nほれ、土産買い忘れちまうぞ？",
-  "en": "",
+  "en": "Whoa, whoa, whoa, easy there, man. C'mon, you're gonna forget to buy that souvenir.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0146-36",
   "jp": "あっ、そうだ。土産だよ、土産！",
-  "en": "",
+  "en": "Oh, right. The souvenir, the souvenir!",
   "box": "message"
  },
  {
   "id": "ev0146-37",
   "jp": "よし、ここは沖縄土産っぽく、\\n沖縄民謡のＣＤにしよう。",
-  "en": "",
+  "en": "Okay, let's go for something that feels like Okinawa: a CD of Okinawan folk songs.",
   "box": "message"
  },
  {
   "id": "ev0146-38",
   "jp": "まあ、土産っぽくはあるが、\\nあの人が民謡を聴く姿、想像できねえな。",
-  "en": "",
+  "en": "Well, it does feel like a souvenir, but I can't picture her listening to folk songs, man.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0146-40",
   "jp": "そのギャップ、よくない？",
-  "en": "",
+  "en": "Isn't that contrast kind of great?",
   "box": "message"
  },
  {
   "id": "ev0146-41",
   "jp": "‥‥お前、俺にどんな答えを求めてるんだよ？",
-  "en": "",
+  "en": "...What kind of answer are you looking for from me here?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0146-43",
   "jp": "じゃあ、会計済ましてくるから。",
-  "en": "",
+  "en": "Okay, I'll go and pay for it.",
   "box": "message"
  },
  {
   "id": "ev0146-44",
   "jp": "おう、行ってこい。",
-  "en": "",
+  "en": "Sure, go for it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0146-51",
   "jp": "土産？　あたしにかい？",
-  "en": "",
+  "en": "A souvenir? For me?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-53",
   "jp": "物好きな奴もいたもんだな。",
-  "en": "",
+  "en": "Guess it takes all kinds.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-55",
   "jp": "いいから、開けてみてくださいよ。",
-  "en": "",
+  "en": "Just open it already.",
   "box": "message"
  },
  {
   "id": "ev0146-58",
   "jp": "こいつは‥‥沖縄民謡？",
-  "en": "",
+  "en": "Is this... Okinawan folk songs?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-60",
   "jp": "こういうの、なかなか聴く機会ないかと思って。",
-  "en": "",
+  "en": "I figured you don't get many chances to hear this kind of thing.",
   "box": "message"
  },
  {
   "id": "ev0146-61",
   "jp": "そうだな。新しい発見もあるかもしれないし、\\n聴いてみんのもいいかもしれないな。サンキュ。",
-  "en": "",
+  "en": "True. Maybe I'll discover somethin' new, so it might be worth a listen. Thanks.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-63",
   "jp": "（意外と喜んでもらえたかな‥‥。）",
-  "en": "",
+  "en": "(I guess she's happier with it than I expected...)",
   "box": "message"
  },
  {
   "id": "ev0146-64",
   "jp": "で、旅行はどうだった？",
-  "en": "",
+  "en": "So, how was the trip?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-66",
   "jp": "とっても楽しかったですよ。\\n先輩の時はどこへ行ったんですか？",
-  "en": "",
+  "en": "It was a lot of fun. Where did you go for yours, senpai?",
   "box": "message"
  },
  {
   "id": "ev0146-67",
   "jp": "さあ、どこだったかな‥‥？",
-  "en": "",
+  "en": "Beats me, where was it again...?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-69",
   "jp": "えーと‥‥修学旅行へは行ったんですよね？",
-  "en": "",
+  "en": "Um... You did go on your school trip, right?",
   "box": "message"
  },
  {
   "id": "ev0146-70",
   "jp": "行ったことは行ったんだが‥‥\\nなにひとつ印象に残ってないんだよな‥‥。",
-  "en": "",
+  "en": "I went, yeah, but... not one thing about it left an impression on me...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-72",
   "jp": "飛行機に乗っけられて、バスに乗っけられた以外は、\\nホテルでずっとギター弾いてただけだからさ。",
-  "en": "",
+  "en": "Other than gettin' stuck on a plane and stuck on a bus, all I did was play my guitar at the hotel the whole time.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-75",
   "jp": "じゃあ、他に用がないなら、あたしは行くよ。",
-  "en": "",
+  "en": "Well, if there's nothin' else, I'm outta here.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-77",
   "jp": "あ、はい。わざわざ時間を割いてもらって、\\nありがとうございました。",
-  "en": "",
+  "en": "Ah, okay. Thank you for taking the time to see me.",
   "box": "message"
  },
  {
   "id": "ev0146-80",
   "jp": "‥‥言っとくけど、あまりあたしに構うな。",
-  "en": "",
+  "en": "...Just so ya know, don't go hangin' around me too much.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-82",
   "jp": "はい？　いつかみたいな目に遭うってことですか？\\nあれくらい、どうってことないっスよ！",
-  "en": "",
+  "en": "Sorry? You mean I'll end up like that other time? Something like that's no big deal!",
   "box": "message"
  },
  {
   "id": "ev0146-83",
   "jp": "そうじゃない。\\n‥‥群れんの、キライなんだよ、あたしは。",
-  "en": "",
+  "en": "That ain't it. ...I hate runnin' with a pack, that's all.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-87",
   "jp": "（襟沢先輩って、悪い人には見えないんだけど、\\n　無愛想だよな‥‥。）",
-  "en": "",
+  "en": "(Erizawa-senpai doesn't seem like a bad person, but she sure isn't friendly...)",
   "box": "message"
  },
  {
   "id": "ev0146-88",
   "jp": "ふわあ～～‥‥。\\n（用事済ませたら、急に眠気が‥‥。）",
-  "en": "",
+  "en": "Fwaaah... (Now that I've taken care of that, I'm suddenly sleepy...)",
   "box": "message"
  },
  {
   "id": "ev0146-89",
   "jp": "（‥‥寮に戻ってひと眠りするか。\\n　最後の夜、はしゃぎ過ぎたみたいだ‥‥。）",
-  "en": "",
+  "en": "(...Maybe I'll head back to the dorm and take a nap. I think I partied a little too hard on the last night...)",
   "box": "message"
  },
  {
   "id": "ev0146-92",
   "jp": "よし、ここは沖縄でしか買えない\\nインディーズの琉球ロックにしよう。",
-  "en": "",
+  "en": "Okay, let's get a Ryukyu rock CD by an indie band. You can only buy it in Okinawa.",
   "box": "message"
  },
  {
   "id": "ev0146-93",
   "jp": "なるほど、そういう土産もアリだよな。",
-  "en": "",
+  "en": "I see. Yeah, that kind of souvenir works too.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0146-95",
   "jp": "へえ、沖縄のインディーズのバンドか。こっちじゃ、\\n買えないどころか聴くチャンスすらないんだよな。",
-  "en": "",
+  "en": "Ohh, an indie band from Okinawa? Never mind buyin' it, ya don't even get a chance to hear this stuff around here.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-97",
   "jp": "いいモン、ありがとな、{p1}！",
-  "en": "",
+  "en": "This is good stuff. Thanks, {p1}!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-99",
   "jp": "（かなり喜んでもらえてよかったな。）",
-  "en": "",
+  "en": "(I'm glad she's so happy with it.)",
   "box": "message"
  },
  {
   "id": "ev0146-100",
   "jp": "飛行機に乗っけられて、バスに乗っけられた以外は、 \\nホテルでずっとギター弾いてただけだからさ。",
-  "en": "",
+  "en": "Other than gettin' stuck on a plane and stuck on a bus, all I did was play my guitar at the hotel the whole time.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-101",
   "jp": "あ、はい。わざわざ時間を割いてもらって、 \\nありがとうございました。",
-  "en": "",
+  "en": "Ah, okay. Thank you for taking the time to see me.",
   "box": "message"
  },
  {
   "id": "ev0146-102",
   "jp": "はい？　いつかみたいな目に遭うってことですか？ \\nあれくらい、どうってことないっスよ！",
-  "en": "",
+  "en": "Sorry? You mean I'll end up like that other time? Something like that's no big deal!",
   "box": "message"
  },
  {
   "id": "ev0146-103",
   "jp": "（襟沢先輩って、悪い人には見えないんだけど、 \\n　無愛想だよな‥‥。）",
-  "en": "",
+  "en": "(Erizawa-senpai doesn't seem like a bad person, but she sure isn't friendly...)",
   "box": "message"
  },
  {
   "id": "ev0146-104",
   "jp": "よし、沖縄の音楽スクールの子が歌う\\nポップスナンバーにしよう。",
-  "en": "",
+  "en": "Okay, let's go for a pop number sung by a girl from an Okinawan music school.",
   "box": "message"
  },
  {
   "id": "ev0146-105",
   "jp": "そんなの喜ぶのか、あの先輩。",
-  "en": "",
+  "en": "Is that senpai really gonna like something like that?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0146-107",
   "jp": "それは渡してからのお楽しみってヤツだよ。",
-  "en": "",
+  "en": "That's the fun part. You don't know until you hand it over.",
   "box": "message"
  },
  {
   "id": "ev0146-108",
   "jp": "なんか、ドッキリみたいな土産の買い方すんのな、\\n{p2}って。",
-  "en": "",
+  "en": "You buy souvenirs like you're setting up a prank show, {p2}, you know that?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0146-110",
   "jp": "（こうして自由行動の１日も終わり、修学旅行も \\n　残すところ明日の朝発つ飛行機に乗るのみ。）",
-  "en": "",
+  "en": "(And so our free day came to an end, and all that's left of the school trip is to board tomorrow morning's plane.)",
   "box": "message"
  },
  {
   "id": "ev0146-111",
   "jp": "こいつは‥‥なんだ？",
-  "en": "",
+  "en": "What the... What's this?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-113",
   "jp": "沖縄でアイドルを目指してる女の子が出した\\nＣＤですよ。",
-  "en": "",
+  "en": "It's a CD by a girl in Okinawa who's trying to become an idol.",
   "box": "message"
  },
  {
   "id": "ev0146-114",
   "jp": "返す。",
-  "en": "",
+  "en": "Ya can have it back.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0146-116",
   "jp": "‥‥すいません。\\n（もらってもくれないのか‥‥トホホ。）",
-  "en": "",
+  "en": "...I'm sorry. (She won't even take it... Sob.)",
   "box": "message"
  },
  {
   "id": "ev0146-117",
   "jp": "とっても楽しかったですよ。 \\n先輩の時はどこへ行ったんですか？",
-  "en": "",
+  "en": "It was a lot of fun. Where did you go for yours, senpai?",
   "box": "message"
  },
  {
   "id": "ev0146-202",
   "jp": "沖縄民謡のＣＤ",
-  "en": "",
+  "en": "Okinawan folk song CD",
   "box": "choice"
  },
  {
   "id": "ev0146-203",
   "jp": "琉球ロックのＣＤ",
-  "en": "",
+  "en": "Ryukyu rock CD",
   "box": "choice"
  },
  {
   "id": "ev0146-204",
   "jp": "琉球ポップスのＣＤ",
-  "en": "",
+  "en": "Ryukyu pop CD",
   "box": "choice"
  }
 ]

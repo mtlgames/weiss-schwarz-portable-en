@@ -2,116 +2,116 @@
  {
   "id": "ev0597-20",
   "jp": "うむ、これで私の勝ちだな。",
-  "en": "",
+  "en": "Mm. With this, the victory is mine.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0597-24",
   "jp": "ガビーン。　また負けたぁ。",
-  "en": "",
+  "en": "Gaaah! I lost agaaain.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0597-27",
   "jp": "（おっ、史緒ちゃんと柴さんだ。）",
-  "en": "",
+  "en": "(Oh, it's Shio-chan and Shiba-san.)",
   "box": "message"
  },
  {
   "id": "ev0597-29",
   "jp": "やあ。二人とも、お疲れさま。\\nヴァイスシュヴァルツで真剣勝負！　かな？",
-  "en": "",
+  "en": "Hey, you two, good work today. In the middle of a serious Weiss Schwarz duel, I take it?",
   "box": "message"
  },
  {
   "id": "ev0597-30",
   "jp": "うん、やっぱり柴さんは強いねえ！\\n全く歯が立たなかったよ。",
-  "en": "",
+  "en": "Yeah! Shiba-san really is strong! I didn't stand a chance!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0597-31",
   "jp": "今日は特に手札が事故っちゃってて。",
-  "en": "",
+  "en": "And boy, did I have a train wreck hand today!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0597-33",
   "jp": "さすがに最初の手札が５枚全部ＣＸだったときには、\\n無条件勝利できるって都市伝説を信じたくなったよ。",
-  "en": "",
+  "en": "When all 5 cards in my opening hand were climaxes, I wanted to believe the urban legend that says you win on the spot!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0597-35",
   "jp": "うわ、そんなにひどい手札だったんだ。\\nご愁傷様だね。",
-  "en": "",
+  "en": "Whoa, your hand was that awful? You have my condolences.",
   "box": "message"
  },
  {
   "id": "ev0597-36",
   "jp": "河遠さん。　一つ忠告がある。",
-  "en": "",
+  "en": "Kawato-san. I have one piece of advice for you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0597-38",
   "jp": "はい、何ですか？",
-  "en": "",
+  "en": "Yes? What is it?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0597-39",
   "jp": "手札事故や初期手札での無条件勝利という言葉は\\nなるべく使わない方がいい。",
-  "en": "",
+  "en": "It is best to avoid phrases such as 'train wreck hand' and 'an automatic win from your opening hand.'",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0597-40",
   "jp": "あ。",
-  "en": "",
+  "en": "Oh.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0597-41",
   "jp": "敗北や勝利を運のせいにしてしまうことは、\\nデッキ構築やプレイングに対する思考停止を生む。",
-  "en": "",
+  "en": "To blame luck for defeat or victory is to stop thinking about how you build your deck and how you play.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0597-42",
   "jp": "真剣勝負において、その甘えは\\n致命的なものとなると心得ておいて欲しい。",
-  "en": "",
+  "en": "In a serious duel, such softness will prove fatal. I want you to take that to heart.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0597-44",
   "jp": "今度私のトレーニングに付き合ってみるといい。\\n身体と共に精神も鍛えられるからな。",
-  "en": "",
+  "en": "You should join me in my training sometime. It will temper your spirit along with your body.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0597-45",
   "jp": "はい！　ありがとうございます。\\n特訓お願いします！",
-  "en": "",
+  "en": "Okay! Thank you very much! Please give me your special training!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0597-47",
   "jp": "（いいのか、史緒ちゃん。\\n　柴さんのトレーニングは並みじゃないんだよ。）",
-  "en": "",
+  "en": "(Are you sure about that, Shio-chan? Shiba-san's training is no ordinary training, you know.)",
   "box": "message"
  }
 ]

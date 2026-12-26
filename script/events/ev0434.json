@@ -2,137 +2,137 @@
  {
   "id": "ev0434-19",
   "jp": "（今日は特に用事もないし早く帰るか。）",
-  "en": "",
+  "en": "(I don't have anything special to do today, so maybe I'll head home early.)",
   "box": "message"
  },
  {
   "id": "ev0434-22",
   "jp": "やあ涼花。今から帰りかな。",
-  "en": "",
+  "en": "Hey, Suzuka. Heading home now?",
   "box": "message"
  },
  {
   "id": "ev0434-24",
   "jp": "うん、そうだよ。{given}くんも？",
-  "en": "",
+  "en": "Yep, I am. You too, {given}-kun?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0434-26",
   "jp": "ああ。じゃあ一緒に帰る？",
-  "en": "",
+  "en": "Yeah. Want to walk back together, then?",
   "box": "message"
  },
  {
   "id": "ev0434-27",
   "jp": "もちろんＯＫだよ。",
-  "en": "",
+  "en": "Of course, that's fine with me.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0434-29",
   "jp": "そういえば涼花って苦手な食べ物ってあるの？",
-  "en": "",
+  "en": "By the way, Suzuka, are there any foods you don't like?",
   "box": "message"
  },
  {
   "id": "ev0434-30",
   "jp": "どうしたの、いきなり。",
-  "en": "",
+  "en": "Where did that come from?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0434-31",
   "jp": "いや、食べるの大好きだからさ、\\nなんでも美味しく食べられるのかなーと思ってさ。",
-  "en": "",
+  "en": "Well, you love eating so much, I was wondering if everything tastes good to you.",
   "box": "message"
  },
  {
   "id": "ev0434-32",
   "jp": "私にだって苦手なものはあるよ。\\nそりゃ、食べられるに越したことはないけどね。",
-  "en": "",
+  "en": "Even I have things I can't handle. I mean, it'd be best if I could eat them, of course.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0434-33",
   "jp": "そうなんだ。じゃあその苦手って？",
-  "en": "",
+  "en": "Really? So what can't you handle?",
   "box": "message"
  },
  {
   "id": "ev0434-34",
   "jp": "そうだね‥‥まずはすごく辛いもの！\\n舌が痛くて味がわからなくなっちゃうんだよね～。",
-  "en": "",
+  "en": "Let's see... First of all, really spicy things! My tongue hurts so much that I can't taste anything anymooore.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0434-36",
   "jp": "なるほど。\\n（いかにも涼花らしい理由だな。）",
-  "en": "",
+  "en": "I see. (That's such a Suzuka reason.)",
   "box": "message"
  },
  {
   "id": "ev0434-37",
   "jp": "あとは‥‥やたらと熱いもの！",
-  "en": "",
+  "en": "And then... things that are super hot!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0434-38",
   "jp": "猫舌っていうのもあるんだけど、\\nこっちも舌がヤケドしちゃうと味が‥‥ね。",
-  "en": "",
+  "en": "I'm sensitive to heat to begin with, but once you burn your tongue, the taste is... you know.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0434-40",
   "jp": "ははは。味がわからなくなるのが\\n一番の問題ってことか、涼花にとっては。",
-  "en": "",
+  "en": "Hahaha. So for you, Suzuka, the biggest problem is that you can't taste it.",
   "box": "message"
  },
  {
   "id": "ev0434-41",
   "jp": "当たり前だよ。\\nそれが楽しみで食べてるんだし。",
-  "en": "",
+  "en": "Of course it is. Tasting it is the whole fun of eating.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0434-43",
   "jp": "味がわからない料理って、\\n鳥肉の入ってない親子丼みたいなものだよ。",
-  "en": "",
+  "en": "Food you can't taste is like a chicken-and-egg bowl without any chicken in it.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0434-44",
   "jp": "それ出てきたら、かなりガッカリだね。",
-  "en": "",
+  "en": "I'd be pretty let down if somebody served me that.",
   "box": "message"
  },
  {
   "id": "ev0434-45",
   "jp": "でしょ！　やっぱり。",
-  "en": "",
+  "en": "Right!? I knew you'd get it.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0434-47",
   "jp": "（‥‥とまあ、こんな話をしながら\\n　涼花と一緒に帰った。）",
-  "en": "",
+  "en": "(...And so, I walked back with Suzuka, talking about things like that.)",
   "box": "message"
  },
  {
   "id": "ev0434-48",
   "jp": "（その日の夕食、僕と涼花は申し合わせてないにも\\n　係わらず、そろって親子丼を注文していた‥‥。）",
-  "en": "",
+  "en": "(At dinner that night, without having planned it at all, Suzuka and I both ordered chicken-and-egg bowls...)",
   "box": "message"
  }
 ]

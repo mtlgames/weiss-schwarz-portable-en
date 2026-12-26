@@ -2,333 +2,333 @@
  {
   "id": "ev0372-19",
   "jp": "（ここの図書館、こんだけ本があるのに、\\n　まだ空の本棚があるのがすげーよな。）",
-  "en": "",
+  "en": "(This library has so many books, and there are still empty shelves. That's pretty incredible.)",
   "box": "message"
  },
  {
   "id": "ev0372-22",
   "jp": "（最終的に、どのくらい集める気なんだろ‥‥？）",
-  "en": "",
+  "en": "(Just how many do they plan on collecting in the end...?)",
   "box": "message"
  },
  {
   "id": "ev0372-24",
   "jp": "{given}、ちょうどよいところに。",
-  "en": "",
+  "en": "{given}, you have come at just the right time.",
   "box": "message",
   "speaker": "アリアの声"
  },
  {
   "id": "ev0372-25",
   "jp": "ん？　なんだい、アリア？",
-  "en": "",
+  "en": "Hm? What is it, Aria?",
   "box": "message"
  },
  {
   "id": "ev0372-27",
   "jp": "実は、取ってもらいたい本があるのだが。",
-  "en": "",
+  "en": "As it happens, there are some books that I would like you to take down for me.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-29",
   "jp": "ああ、いいよ。‥‥で、どの本？",
-  "en": "",
+  "en": "Sure, no problem. ...So, which ones?",
   "box": "message"
  },
  {
   "id": "ev0372-30",
   "jp": "ここの４段目の右から１３冊目と１７冊目、\\nそれに３段目の左から２３冊目と２５冊目‥‥",
-  "en": "",
+  "en": "On the 4th shelf here, the 13th and 17th from the right, then on the 3rd shelf, the 23rd and 25th from the left...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-31",
   "jp": "それから‥‥",
-  "en": "",
+  "en": "And then...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-32",
   "jp": "そんなに！？\\n順番に取っていくから、いっぺんに言わないで。",
-  "en": "",
+  "en": "That many!? I'll get them one by one, so don't list them all at once.",
   "box": "message"
  },
  {
   "id": "ev0372-33",
   "jp": "うむ、わかったのだ。",
-  "en": "",
+  "en": "Mm, understood.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-34",
   "jp": "はい、これでラストっと‥‥。\\nふう～～っ、やっと終わったあ‥‥。",
-  "en": "",
+  "en": "Okay, and that's the last one... Phewww, finally done...",
   "box": "message"
  },
  {
   "id": "ev0372-35",
   "jp": "ご苦労だった。助かったぞ、{given}よ。",
-  "en": "",
+  "en": "Good work. You have been a great help, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-37",
   "jp": "１度にこんなに本を取って、読み切れるの？",
-  "en": "",
+  "en": "Can you really read this many books in one go?",
   "box": "message"
  },
  {
   "id": "ev0372-38",
   "jp": "それに関しては問題ない。\\n問題は、わたしが求めておる情報があるかどうかだ。",
-  "en": "",
+  "en": "That is no problem at all. The problem is whether they hold the information that I seek.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-39",
   "jp": "どんなこと調べてるの？",
-  "en": "",
+  "en": "What are you looking up?",
   "box": "message"
  },
  {
   "id": "ev0372-40",
   "jp": "これらの書籍は、いずれもこの辺りの民話について\\nまとめられた物ばかりだ。",
-  "en": "",
+  "en": "Every one of these books is a collection of folktales from this region.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-41",
   "jp": "民話の中にある不可思議な出来事の中に、\\nとんでもない真実が隠されておる場合がある。",
-  "en": "",
+  "en": "Among the mysterious events in folktales, there are times when an astonishing truth lies hidden.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-42",
   "jp": "えーと‥‥たとえば？",
-  "en": "",
+  "en": "Umm... Like what?",
   "box": "message"
  },
  {
   "id": "ev0372-43",
   "jp": "有名なところでは、『竹取物語』の最後に出てくる、\\n富士山の地名由来を説き明かす起源説話があるな。",
-  "en": "",
+  "en": "A famous one is the tale at the end of 'The Tale of the Bamboo Cutter', which explains how Mount Fuji got its name.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-44",
   "jp": "わたしは、新たな発見をすべく、\\nあまり有名ではない民話を読むことにしたのだ。",
-  "en": "",
+  "en": "In order to make a new discovery, I have decided to read folktales that are not so well known.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-45",
   "jp": "もしかしたら、河童が宇宙人であるという証拠も\\n見つかるやも知れぬ。",
-  "en": "",
+  "en": "Who knows, I may even find proof that kappa are aliens.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-46",
   "jp": "アリアってさ、\\nいつぐらいからオカルト好きになったの？",
-  "en": "",
+  "en": "Say, Aria, when did you start getting into the occult?",
   "box": "message"
  },
  {
   "id": "ev0372-47",
   "jp": "あれは、６歳になるかならないかの頃だったのう。\\n現代科学の限界を悟り、それを超えたいと思った。",
-  "en": "",
+  "en": "It was when I was about to turn 6, or had just done so. I saw the limits of modern science, and wished to surpass them.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-49",
   "jp": "ろ、６歳で！？",
-  "en": "",
+  "en": "A-At 6!?",
   "box": "message"
  },
  {
   "id": "ev0372-50",
   "jp": "そして、独学で超常科学の道を探求し始めたのだ。",
-  "en": "",
+  "en": "And so, by teaching myself, I began to seek the path of paranormal science.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-52",
   "jp": "ひとつ聞いておきたいんだけど、\\nアリアは、オカルトってどんなモノだって思ってる？",
-  "en": "",
+  "en": "There's one thing I'd like to ask. What do you think the occult is, Aria?",
   "box": "message"
  },
  {
   "id": "ev0372-53",
   "jp": "ふむ‥‥なかなか深い質問であるな‥‥。\\n『万物の理』といったところかのう。",
-  "en": "",
+  "en": "Hmm... That is quite a profound question... I suppose I would call it 'the principle of all things'.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-56",
   "jp": "人間が疑問を持ち、解明を終えたとしておる部分が\\n科学であり、し終えてない部分がオカルトだ。",
-  "en": "",
+  "en": "What humans have questioned and believe they have finished explaining is science. What they have not is the occult.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-57",
   "jp": "また、オカルトの領域を科学以外の手段で\\n解明しようとしたのが宗教であり哲学なのだ。",
-  "en": "",
+  "en": "And the attempts to explain the realm of the occult by means other than science are religion and philosophy.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-58",
   "jp": "つまり、君の中では、\\n科学も宗教も哲学もオカルトの一部ってこと？",
-  "en": "",
+  "en": "So to you, science, religion and philosophy are all just parts of the occult?",
   "box": "message"
  },
  {
   "id": "ev0372-59",
   "jp": "うむ、そういうことだ。",
-  "en": "",
+  "en": "Mm, that is so.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-60",
   "jp": "わたしは、尽きぬ疑問を科学を超えた超常科学を以て\\nひとつずつ解き、我が物にしていきたいのだ。",
-  "en": "",
+  "en": "With paranormal science, which surpasses science, I wish to solve my endless questions one by one and make them my own.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-61",
   "jp": "どうだ？\\n生涯を賭けるに値する仕事だとは思わぬか？",
-  "en": "",
+  "en": "What say you? Do you not think it a task worth staking one's whole life on?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-62",
   "jp": "うん、そうだね‥‥。\\n（超常科学ねえ‥‥。）",
-  "en": "",
+  "en": "Yeah, I guess it is... (Paranormal science, huh...?)",
   "box": "message"
  },
  {
   "id": "ev0372-63",
   "jp": "‥‥アリアさ、周囲から変人扱いされてない？",
-  "en": "",
+  "en": "...Aria, don't people around you treat you like a weirdo?",
   "box": "message"
  },
  {
   "id": "ev0372-64",
   "jp": "したい人間にはさせておけばよい。\\nとやかく言って、どうにかなる問題でもあるまい？",
-  "en": "",
+  "en": "Those who wish to may do so. It is hardly a problem that can be solved by complaining, is it?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-66",
   "jp": "そりゃまあ、そうなんだけど‥‥。\\n大丈夫かなって、つい心配になっちゃうんだよね。",
-  "en": "",
+  "en": "Well, yeah, that's true, but... I just can't help worrying whether you're okay.",
   "box": "message"
  },
  {
   "id": "ev0372-68",
   "jp": "『ミネルバの梟は黄昏になって飛翔する』という\\n言葉を知っておるか？",
-  "en": "",
+  "en": "Do you know the words 'The owl of Minerva takes flight only at dusk'?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-69",
   "jp": "ヘーゲルの『法の哲学』だっけ？",
-  "en": "",
+  "en": "That's from Hegel's 'Philosophy of Right', isn't it?",
   "box": "message"
  },
  {
   "id": "ev0372-70",
   "jp": "さすがは、わたしの運命の人、博識だのう。",
-  "en": "",
+  "en": "That is my destined one for you. How learned you are.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-72",
   "jp": "いや、それほどでも‥‥。\\n‥‥で、その言葉がどうしたの？",
-  "en": "",
+  "en": "Oh, no, not really... ...So, what about those words?",
   "box": "message"
  },
  {
   "id": "ev0372-73",
   "jp": "わたしは、オカルトが科学として認知されるまでには\\nそれ相応の時間が掛かるという意味に解釈しておる。",
-  "en": "",
+  "en": "I take them to mean that it will take a fitting amount of time before the occult is recognized as science.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-74",
   "jp": "奇異な目で見られても動じぬのは、\\nもしかしたら、その言葉のおかげかも知れぬな。",
-  "en": "",
+  "en": "If I am not shaken when people look at me strangely, it may well be thanks to those words.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-75",
   "jp": "そうなんだ‥‥。\\n（強い子だな、ほんとに‥‥。）",
-  "en": "",
+  "en": "I see... (She really is a strong girl...)",
   "box": "message"
  },
  {
   "id": "ev0372-76",
   "jp": "ああ、調べ物の時間、これ以上割いたら悪いし、\\n僕はもう行くね。",
-  "en": "",
+  "en": "Oh, I'd feel bad taking up any more of your research time, so I'll get going.",
   "box": "message"
  },
  {
   "id": "ev0372-77",
   "jp": "うむ。\\nでは、しばしの別れだ、{given}よ。",
-  "en": "",
+  "en": "Mm. Then we part for a little while, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0372-79",
   "jp": "（今日はアリアのプライベートに踏み込んだ話を\\n　聞いちゃったなあ‥‥。）",
-  "en": "",
+  "en": "(I ended up hearing some pretty personal things about Aria today...)",
   "box": "message"
  },
  {
   "id": "ev0372-80",
   "jp": "（なんか、少しだけ前より親しくなった気がする。）",
-  "en": "",
+  "en": "(Somehow, I feel like we've gotten a little closer than before.)",
   "box": "message"
  },
  {
   "id": "ev0372-177",
   "jp": "いつからオカルト好きに？",
-  "en": "",
+  "en": "When did you get into the occult?",
   "box": "choice"
  },
  {
   "id": "ev0372-178",
   "jp": "オカルトってなんだろう？",
-  "en": "",
+  "en": "What is the occult, anyway?",
   "box": "choice"
  },
  {
   "id": "ev0372-179",
   "jp": "‥‥変人扱いされてない？",
-  "en": "",
+  "en": "...Don't they call you a weirdo?",
   "box": "choice"
  }
 ]

@@ -2,84 +2,84 @@
  {
   "id": "ev0689-18",
   "jp": "天珀さん、こんにちは。",
-  "en": "",
+  "en": "Hello, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0689-22",
   "jp": "ああ、{family}君ですか。こんにちは。\\n‥‥どうですか、生活の調子は。",
-  "en": "",
+  "en": "Oh, it's you, {family}-kun. Hello. ...How are you finding life here?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0689-24",
   "jp": "まあ、思ったよりも悪くはないかな。\\n食堂や寮なんか、すごく充実してるし。",
-  "en": "",
+  "en": "Well, it's not as bad as I expected, I guess. The cafeteria and the dorms are really well equipped.",
   "box": "message"
  },
  {
   "id": "ev0689-25",
   "jp": "ＴＶも自由に観られるしさ。来る前は\\nもっとストイックな所かと思ってたから。",
-  "en": "",
+  "en": "And we're free to watch TV, too. Before I came, I pictured a more austere kind of place.",
   "box": "message"
  },
  {
   "id": "ev0689-26",
   "jp": "適度な娯楽の提供は、勉学により一層励むためには、\\n必要な要素ですからね。",
-  "en": "",
+  "en": "Providing a moderate amount of entertainment is a necessary element if we are to devote ourselves further to our studies.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0689-27",
   "jp": "あ、そうそう、\\n天珀さんってさ、普段どんなＴＶ観てるの？",
-  "en": "",
+  "en": "Oh, that reminds me. What do you usually watch on TV, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0689-28",
   "jp": "私‥‥ですか？\\nそうですね‥‥。",
-  "en": "",
+  "en": "Me...? Let me think...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0689-29",
   "jp": "ニュースやドキュメンタリー番組、\\nあと教育情報系のものは良く観ます。",
-  "en": "",
+  "en": "I often watch the news, documentaries, and also educational programs.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0689-30",
   "jp": "（絵に描いたような予想通りの答えだな。\\n　さすがは天珀さん。）",
-  "en": "",
+  "en": "(That's such a textbook answer, exactly what I expected. That's Ameku-san for you.)",
   "box": "message"
  },
  {
   "id": "ev0689-31",
   "jp": "なるほど、なるほど。\\nじゃあバラエティとかは観ないの？",
-  "en": "",
+  "en": "I see, I see. So you don't watch variety shows or anything?",
   "box": "message"
  },
  {
   "id": "ev0689-32",
   "jp": "観ません。観る必要性を感じませんから。",
-  "en": "",
+  "en": "I don't. I see no need to watch them.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0689-34",
   "jp": "（だろうなあ‥‥。）",
-  "en": "",
+  "en": "(Figures...)",
   "box": "message"
  },
  {
   "id": "ev0689-35",
   "jp": "（‥‥と、天珀さんによく観るＴＶ番組のことを\\n　質問した昼休みだった。）",
-  "en": "",
+  "en": "(...And so I spent my lunch break asking Ameku-san about the TV shows she often watches.)",
   "box": "message"
  }
 ]

@@ -2,80 +2,80 @@
  {
   "id": "ev0472-19",
   "jp": "ふぁーーーー！　終わったー。\\nまだ５限かよー。",
-  "en": "",
+  "en": "Fwaaah! It's overrr. And that was only fifth periooood...",
   "box": "message"
  },
  {
   "id": "ev0472-23",
   "jp": "どうしたんだ？　{family}君。",
-  "en": "",
+  "en": "What is the matter, {family}-kun?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0472-25",
   "jp": "何だか最近、疲れが取れなくってさ。\\nもう今の授業とかダルダルだったよ。",
-  "en": "",
+  "en": "I just can't seem to shake off my tiredness lately. I was totally wiped out in class just now.",
   "box": "message"
  },
  {
   "id": "ev0472-26",
   "jp": "{family}君は、運動不足なんじゃないか？",
-  "en": "",
+  "en": "{family}-kun, might it be that you do not get enough exercise?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0472-28",
   "jp": "確かにそうかも。",
-  "en": "",
+  "en": "Yeah, that could be it.",
   "box": "message"
  },
  {
   "id": "ev0472-29",
   "jp": "放課後にトレーニングでもしたらどうだ？",
-  "en": "",
+  "en": "Why not do some training after school?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0472-30",
   "jp": "体育館やグラウンド、プール。\\nこの学校の体育設備は大きいし整っているからね。",
-  "en": "",
+  "en": "The gym, the sports field, the pool. This school's athletic facilities are large and well equipped.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0472-31",
   "jp": "部活動がない曜日なら、\\n皆が使えるように開放されているよ。",
-  "en": "",
+  "en": "On days without club activities, they are open for everyone to use.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0472-32",
   "jp": "身体を鍛えれば、心も鍛えられる。\\nさっきみたいな弱音も吐かなくなるさ。",
-  "en": "",
+  "en": "If you train the body, you train the mind as well. You will no longer whine as you did just now.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0472-33",
   "jp": "あ、うん‥‥。\\nごめん。",
-  "en": "",
+  "en": "Oh, yeah... Sorry.",
   "box": "message"
  },
  {
   "id": "ev0472-34",
   "jp": "じゃあ、私はこれで。",
-  "en": "",
+  "en": "Well then, I shall be going.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0472-36",
   "jp": "（‥‥柴さんにかっこ悪いところ見せちゃったな。\\n　うし！　ちょっと身体、鍛えてみよっかな！）",
-  "en": "",
+  "en": "(...I let Shiba-san see me looking pretty lame. All right! Maybe I'll try getting in shape a little!)",
   "box": "message"
  }
 ]

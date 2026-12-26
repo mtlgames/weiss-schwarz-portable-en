@@ -2,118 +2,118 @@
  {
   "id": "ev0792-19",
   "jp": "（あれ？　{eg}どうしたんだろ、\\n　あんな顔して‥‥悩み事かな？）",
-  "en": "",
+  "en": "(Huh? What's up with {eg}? With a face like that... Is something bothering her?)",
   "box": "message"
  },
  {
   "id": "ev0792-22",
   "jp": "こんにちは、なにかあったの？\\nちょっと怒ってるようにみえるんだけど‥‥。",
-  "en": "",
+  "en": "Hello. Did something happen? You look kind of angry...",
   "box": "message"
  },
  {
   "id": "ev0792-24",
   "jp": "怒ってるように見えるんじゃないんす！\\n実際、怒ってるんすよ！",
-  "en": "",
+  "en": "I don't just look angry! I actually am angry!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0792-26",
   "jp": "えっ？　なにがあったの、一体？\\n（珍しいな、いつもポジティブな{eg}が。）",
-  "en": "",
+  "en": "Huh? What in the world happened? (That's rare. {eg}'s always so positive.)",
   "box": "message"
  },
  {
   "id": "ev0792-27",
   "jp": "聞いてくだされ、{given}さん！\\nこの許し難い所業をっ！",
-  "en": "",
+  "en": "Pray hear me out, {given}-san! Hear of this unforgivable deed!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0792-28",
   "jp": "昨日、時代劇の再放送を見てたんす。\\nそしたら、登場人物の岡っ引きが‥‥",
-  "en": "",
+  "en": "I was watchin' a rerun of a samurai drama yesterday. And then one of the characters, a constable in old Edo...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0792-29",
   "jp": "事もあろうに、\\n『ドンマイ！』なんて言ってたんすよ！",
-  "en": "",
+  "en": "Of all things, he went and said \"No problemo!\"",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0792-30",
   "jp": "あまりの有り得なさに、聞いてからしばらく\\n口がドーナツよりもポカーンとしたってーの！",
-  "en": "",
+  "en": "It was so impossible that my mouth hung open wider than a donut for a good long while after I heard it!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0792-31",
   "jp": "（時代劇好きだからこその、\\n　こだわりってところか‥‥。）",
-  "en": "",
+  "en": "(I guess she's particular about it because she loves samurai dramas...)",
   "box": "message"
  },
  {
   "id": "ev0792-32",
   "jp": "でもさ、{eg}。そういうのは、現代人に\\n分かり易くするための、翻訳みたいなものだって。",
-  "en": "",
+  "en": "But you know, {eg}, that's kind of like a translation, to make it easy for people today to understand.",
   "box": "message"
  },
  {
   "id": "ev0792-33",
   "jp": "と、言われても困るっす！\\nそういうのはどうしても気になるっすよ！",
-  "en": "",
+  "en": "Ya can say that, but it doesn't help! Things like that bug me no matter what!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0792-34",
   "jp": "実際昔の通りの言葉で喋られたら\\n意味が理解できるか難しいだろうし。",
-  "en": "",
+  "en": "If they actually talked the way people did back then, I think it'd be hard to understand what they mean.",
   "box": "message"
  },
  {
   "id": "ev0792-35",
   "jp": "ううむ‥‥‥‥むう。",
-  "en": "",
+  "en": "Hmmmm...... Mrgh.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0792-36",
   "jp": "その辺は、割り切って‥‥ね？",
-  "en": "",
+  "en": "So you just have to accept that part... okay?",
   "box": "message"
  },
  {
   "id": "ev0792-37",
   "jp": "うん、まだ納得はいかないけど\\n{given}さんの言葉に一理アリ、だね。",
-  "en": "",
+  "en": "Yeah. I'm still not convinced, but ya do have a point, {given}-san.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0792-38",
   "jp": "そうと決まれば、今日も帰ったら\\nその時代劇の続きを見るっすよ♪",
-  "en": "",
+  "en": "Now that that's settled, I'm gonna go home and watch the next part of that samurai drama today, too♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0792-40",
   "jp": "（まあ、気になるって気持ちは分かるけど\\n　やっぱり気にしすぎると楽しめなくなるよな。）",
-  "en": "",
+  "en": "(Well, I understand how it can bug you, but if you let it bug you too much, you can't enjoy it anymore.)",
   "box": "message"
  },
  {
   "id": "ev0792-41",
   "jp": "（でも、日本で作られた西部劇を見せたら\\n　本場の人が怒る、的な感覚に近いのかも‥‥。）",
-  "en": "",
+  "en": "(But maybe it's kind of like if you showed people in America a Western made in Japan, and they got mad...)",
   "box": "message"
  }
 ]

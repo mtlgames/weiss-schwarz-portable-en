@@ -2,105 +2,105 @@
  {
   "id": "ev0536-19",
   "jp": "あら、{family}君、こんにちは。\\n私に何かご用ですか？",
-  "en": "",
+  "en": "Oh, hello, {family}-kun. Did you need me for something?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0536-23",
   "jp": "呉尾先輩の好きなタイプってどんな人ですか？",
-  "en": "",
+  "en": "What kind of person is your type, Kureo-senpai?",
   "box": "message"
  },
  {
   "id": "ev0536-25",
   "jp": "えっ？\\n‥‥好きなタイプですか？",
-  "en": "",
+  "en": "Oh? ...My type?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0536-26",
   "jp": "はい。どんな男性が魅力的なのかを女子の皆に\\nリサーチしているんですよ。",
-  "en": "",
+  "en": "Yeah. I'm asking all the girls what makes a guy attractive. You know, for research.",
   "box": "message"
  },
  {
   "id": "ev0536-29",
   "jp": "こら、プトレマイオス。\\nそんなことを言うものではありませんよ？",
-  "en": "",
+  "en": "Now, Ptolemaios. You mustn't say such things.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0536-30",
   "jp": "うっ。\\nプトレマイオスは何と？",
-  "en": "",
+  "en": "Urk. What did Ptolemaios say?",
   "box": "message"
  },
  {
   "id": "ev0536-31",
   "jp": "淑女にいきなりそんなことを聞くとは無礼千万。\\nそう申しておりました。",
-  "en": "",
+  "en": "'To ask a lady such a thing out of the blue is the height of insolence.' That is what he said.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0536-32",
   "jp": "はあ。すみません。",
-  "en": "",
+  "en": "Oh. Sorry.",
   "box": "message"
  },
  {
   "id": "ev0536-33",
   "jp": "いいえ、お気になさらずに。\\nお答えしますね。",
-  "en": "",
+  "en": "Not at all, think nothing of it. I shall answer you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0536-34",
   "jp": "心優しい方ですかね。\\n特に動物たちに優しい方がいいです。",
-  "en": "",
+  "en": "Someone with a kind heart, I suppose. I would especially like someone who is kind to animals.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0536-35",
   "jp": "そうですか。\\n教えてくれてありがとうございます。",
-  "en": "",
+  "en": "I see. Thank you for telling me.",
   "box": "message"
  },
  {
   "id": "ev0536-38",
   "jp": "アレクサンドロスがバッグの中の焼きそばパンを\\n譲って欲しいと言っていますね‥‥。",
-  "en": "",
+  "en": "Alexandros says that he would like you to give him the yakisoba bread in your bag...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0536-39",
   "jp": "ハハハ。どうぞ、どうぞ。\\n僕は動物好きですからね。",
-  "en": "",
+  "en": "Hahaha. Go right ahead. I like animals, after all.",
   "box": "message"
  },
  {
   "id": "ev0536-40",
   "jp": "ありがとうございます。\\n{family}君は、とても優しい方ですね。",
-  "en": "",
+  "en": "Thank you very much. You are such a kind person, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0536-42",
   "jp": "（猿にカツアゲされるとは‥‥。）",
-  "en": "",
+  "en": "(I can't believe I just got shaken down by a monkey...)",
   "box": "message"
  },
  {
   "id": "ev0536-44",
   "jp": "学力が少し上がった",
-  "en": "",
+  "en": "Academics rose a little",
   "box": "message"
  }
 ]

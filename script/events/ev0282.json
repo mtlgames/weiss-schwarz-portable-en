@@ -2,280 +2,280 @@
  {
   "id": "ev0282-29",
   "jp": "あの、{eg}‥‥。",
-  "en": "",
+  "en": "Um, {eg}...",
   "box": "message"
  },
  {
   "id": "ev0282-30",
   "jp": "ひゃうっ！？",
-  "en": "",
+  "en": "Eep!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-32",
   "jp": "な、なんだ、{given}さんじゃない。\\n脅かさんといてつかーさいよ。",
-  "en": "",
+  "en": "O-Oh, it's just you, {given}-san. Don't ye be givin' a poor lass a fright like that.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-34",
   "jp": "どこの言葉だよ、それ？",
-  "en": "",
+  "en": "Where are you supposed to be from?",
   "box": "message"
  },
  {
   "id": "ev0282-35",
   "jp": "つーか、こんな所で、なにうろうろしてたの？",
-  "en": "",
+  "en": "Anyway, what were you wandering around a place like this for?",
   "box": "message"
  },
  {
   "id": "ev0282-36",
   "jp": "えっ？　いや、ええと、なんちゅうか‥‥\\nほら、俗に言う、迷っちまったってヤツっすよ。",
-  "en": "",
+  "en": "Huh? Well, umm, how do I put this... Ya know, it's what they call gettin' lost.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-38",
   "jp": "迷ったって‥‥。\\nそろそろ学園に慣れてもいい頃だと思うけど？",
-  "en": "",
+  "en": "Lost...? I think it's about time you got used to the academy, though.",
   "box": "message"
  },
  {
   "id": "ev0282-39",
   "jp": "まったくもって面目ない‥‥。",
-  "en": "",
+  "en": "I am most dreadfully ashamed...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-41",
   "jp": "‥‥それで、どこへ行きたかったの？",
-  "en": "",
+  "en": "...So, where did you want to go?",
   "box": "message"
  },
  {
   "id": "ev0282-42",
   "jp": "あー‥‥研究棟で、なにを研究したかが見られる\\n資料室みたいな場所はないかなと‥‥。",
-  "en": "",
+  "en": "Uhh... I was wonderin' if the Research Building had some kinda archive where ya can see what they've researched...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-44",
   "jp": "資料室？　‥‥う～ん、この研究棟って、\\n結構ナゾな建物らしいから、僕にもわからないよ。",
-  "en": "",
+  "en": "An archive? ...Hmm, this Research Building is apparently a pretty mysterious place, so I don't know either.",
   "box": "message"
  },
  {
   "id": "ev0282-45",
   "jp": "そうなんすか‥‥。\\nじゃあ、なにを研究してるかも？",
-  "en": "",
+  "en": "Is that so... Then ya don't know what they're researchin', either?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-47",
   "jp": "うん‥‥。\\nたぶん、生徒は誰も知らないんじゃないかな。",
-  "en": "",
+  "en": "No... I don't think any of the students know.",
   "box": "message"
  },
  {
   "id": "ev0282-48",
   "jp": "そいつは残念無念っす‥‥。",
-  "en": "",
+  "en": "Well, ain't that a cryin' shame...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-50",
   "jp": "でもま、思わぬ収穫があったんで、\\n今日のところはよしとしますか！",
-  "en": "",
+  "en": "But hey, I did make an unexpected find, so I'll call it good for today!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-52",
   "jp": "収穫って？",
-  "en": "",
+  "en": "What did you find?",
   "box": "message"
  },
  {
   "id": "ev0282-53",
   "jp": "ふっふっふっ、白黒学園の中で、一番室温が低いのが\\nこの棟だったことが判明したのじゃよ。",
-  "en": "",
+  "en": "Heh heh heh. I have ascertained that this building hath the lowest room temperature in all of Shirokuro Academy.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-56",
   "jp": "日本の夏は思った以上に暑くてのぅ‥‥。\\n前世が雪だるまの私としては溶けちゃいそうぜよ。",
-  "en": "",
+  "en": "Japan's summer be hotter than I reckoned... I was a snowman in a past life, so I be fixin' to melt, arr.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-58",
   "jp": "暑さ寒さも彼岸までっていう諺、知ってる？\\nあと２ヶ月もしないうちに涼しくなるって。",
-  "en": "",
+  "en": "Do you know the proverb \"Heat and cold last only till the equinox\"? It'll cool down in less than two months.",
   "box": "message"
  },
  {
   "id": "ev0282-59",
   "jp": "２ヶ月か‥‥。\\n１クールのアニメの再放送が何本見終わることか。",
-  "en": "",
+  "en": "Two months... Wonder how many single-cour anime reruns I could get through in that time.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-61",
   "jp": "（アニメ算！？　しかも、１クール限定！？）",
-  "en": "",
+  "en": "(She's measuring time in anime!? And only single-cour shows count!?)",
   "box": "message"
  },
  {
   "id": "ev0282-62",
   "jp": "心頭滅却すれば火もまた涼しって諺、知ってる？",
-  "en": "",
+  "en": "Do you know the proverb \"Clear your mind, and even fire feels cool\"?",
   "box": "message"
  },
  {
   "id": "ev0282-63",
   "jp": "たしか、そう言って快川っていうお坊さんは\\n焼死したのよねぇ‥‥。",
-  "en": "",
+  "en": "If I remember right, the monk who said that, Kaisen, got burned to death...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-65",
   "jp": "（‥‥誰スか？）",
-  "en": "",
+  "en": "(...Who's that?)",
   "box": "message"
  },
  {
   "id": "ev0282-66",
   "jp": "住めば都っていう諺、知ってる？\\n嘆いてないで、慣れた方が早いって。",
-  "en": "",
+  "en": "Do you know the proverb \"Home is wherever you live\"? Instead of moaning, it's quicker to just get used to it.",
   "box": "message"
  },
  {
   "id": "ev0282-67",
   "jp": "そっか‥‥。そうだよね！\\n私、留学生だもの、日本の文化、吸収しなきゃ！",
-  "en": "",
+  "en": "Oh... Yeah, you're right! I'm an exchange student, so I've gotta soak up Japanese culture!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-69",
   "jp": "（‥‥暑さは日本の文化じゃないんだけど、\\n　前向きになってくれたから、まあいっか。）",
-  "en": "",
+  "en": "(...Heat isn't Japanese culture, but at least she's thinking positive now, so oh well.)",
   "box": "message"
  },
  {
   "id": "ev0282-70",
   "jp": "この学園って、年末年始しか家に戻れないんだけど、\\n留学生もそうなの？",
-  "en": "",
+  "en": "At this academy, we can only go home over New Year's. Is it the same for exchange students?",
   "box": "message"
  },
  {
   "id": "ev0282-71",
   "jp": "そりゃあ、白黒学園の生徒だもん、当然っすよ！",
-  "en": "",
+  "en": "Well, sure, I'm a Shirokuro Academy student too, ya know!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-73",
   "jp": "それに、お盆で帰省しちゃったら聖地巡礼には\\n行けないし！",
-  "en": "",
+  "en": "Besides, if I went home for Obon, I couldn't go on my pilgrimage to the holy land!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-75",
   "jp": "聖地巡礼？",
-  "en": "",
+  "en": "Pilgrimage to the holy land?",
   "box": "message"
  },
  {
   "id": "ev0282-76",
   "jp": "夏のコミ祭っすよ、コ・ミ・さ・い！！\\nそんなのもわからないなんて、ホントに日本人？",
-  "en": "",
+  "en": "Summer ComiFest, of course! Co-mi-Fest!! Ya don't even know that? Are you really Japanese?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-78",
   "jp": "はあ、すいません‥‥。\\n（なんで謝ってんだろ、自分‥‥。）",
-  "en": "",
+  "en": "Uh, I'm sorry... (Why am I apologizing...?)",
   "box": "message"
  },
  {
   "id": "ev0282-79",
   "jp": "同人サークルやコスプレイヤー、それに企業ブース。\\nこの世の天国、パラダイス！！",
-  "en": "",
+  "en": "Doujin circles and cosplayers, and company booths too. It's heaven on earth! Paradise!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-81",
   "jp": "やっぱ、まずは壁の作品を押さえておかなきゃ。\\nでも、最大手を狙うとなると、ひとりじゃムリか。",
-  "en": "",
+  "en": "First off, I've gotta grab the stuff from the wall circles. But goin' for the biggest ones is too much for one girl...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-83",
   "jp": "‥‥となると、同志による部隊編成は必須だよね。\\n最低５人‥‥できれば８人くらい？",
-  "en": "",
+  "en": "...In that case, I'll have to form a squad of like-minded comrades. At least 5... or 8, if I can get 'em?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-85",
   "jp": "（ロシア語‥‥じゃないよな？\\n　ぜんぜん話についてけないんだけど‥‥。）",
-  "en": "",
+  "en": "(This isn't... Russian, is it? I'm not following any of this at all...)",
   "box": "message"
  },
  {
   "id": "ev0282-86",
   "jp": "おっと、こうしちゃいられない！\\nコミ祭でへばらないためにも、暑さに慣れなくちゃ！",
-  "en": "",
+  "en": "Whoops, no time to be standin' around! If I don't wanna drop at ComiFest, I've gotta get used to the heat!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-88",
   "jp": "てなワケで、私はこれから行くとこがあるから！\\nじゃあまたね、{given}さん！",
-  "en": "",
+  "en": "So with that, I've got someplace to be! See ya later, {given}-san!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0282-91",
   "jp": "（{eg}の熱弁で、\\n　室温が５度くらい上がったように感じる‥‥。）",
-  "en": "",
+  "en": "(I feel like {eg}'s passionate speech just raised the room temperature by about 5 degrees...)",
   "box": "message"
  },
  {
   "id": "ev0282-192",
   "jp": "暑さ寒さも彼岸まで",
-  "en": "",
+  "en": "Heat and cold last only till the equinox",
   "box": "choice"
  },
  {
   "id": "ev0282-193",
   "jp": "心頭滅却すれば‥‥",
-  "en": "",
+  "en": "Clear your mind...",
   "box": "choice"
  },
  {
   "id": "ev0282-194",
   "jp": "住めば都",
-  "en": "",
+  "en": "Home is wherever you live",
   "box": "choice"
  }
 ]

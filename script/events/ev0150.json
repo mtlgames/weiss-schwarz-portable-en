@@ -2,53 +2,53 @@
  {
   "id": "ev0150-23",
   "jp": "はあ‥‥はあ‥‥バカな‥‥。\\nこの俺が‥‥負けただと！？",
-  "en": "",
+  "en": "Hah... hah... Absurd... I... have lost!?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0150-26",
   "jp": "英雄として‥‥なにが足りなかったと言うんだ！？",
-  "en": "",
+  "en": "As a hero... what was it that I lacked!?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0150-29",
   "jp": "誰かを守りたいという心じゃないか。",
-  "en": "",
+  "en": "Maybe it was a heart that wants to protect somebody.",
   "box": "message"
  },
  {
   "id": "ev0150-31",
   "jp": "なに‥‥？",
-  "en": "",
+  "en": "What...?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0150-33",
   "jp": "僕はみんなを守りたかった。\\n涼花も、この学園の人たちも‥‥",
-  "en": "",
+  "en": "I wanted to protect everyone. Suzuka, and all the people at this academy...",
   "box": "message"
  },
  {
   "id": "ev0150-34",
   "jp": "そして{kishi}‥‥お前もな‥‥。",
-  "en": "",
+  "en": "And you, too... {kishi}...",
   "box": "message"
  },
  {
   "id": "ev0150-39",
   "jp": "フッ‥‥なるほど‥‥。\\nこの私欲に溺れた心では‥‥勝てるはずも‥‥。",
-  "en": "",
+  "en": "Hmph... I see... With this heart, drowned in selfish desire... I could never have won...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0150-41",
   "jp": "ぐふぁああっ‥‥！！",
-  "en": "",
+  "en": "Gwaaaagh...!!",
   "box": "message",
   "speaker": "岸"
  },
@@ -62,53 +62,53 @@
  {
   "id": "ev0150-45",
   "jp": "キングを賭けた一戦はね‥‥\\n敗者は勝者のための‥‥生け贄になるのよ‥‥。",
-  "en": "",
+  "en": "In a battle for the title of King, you see... the loser becomes a sacrifice... for the winner...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0150-47",
   "jp": "そんな！？",
-  "en": "",
+  "en": "No way!?",
   "box": "message"
  },
  {
   "id": "ev0150-48",
   "jp": "ふふっ、生け贄になるのは敗者だけじゃないわ‥‥。\\nこの戦いを見届けた観客もまた然り‥‥。",
-  "en": "",
+  "en": "Hehe, and the loser isn't the only sacrifice... The same goes for the spectators who saw this battle through...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0150-50",
   "jp": "もちろん、敗者側についたクイーン候補もね‥‥。",
-  "en": "",
+  "en": "And, of course, for the Queen candidate who took the loser's side...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0150-52",
   "jp": "‥‥みんなが‥‥倒れて‥‥。",
-  "en": "",
+  "en": "...Everyone's... collapsing...",
   "box": "message"
  },
  {
   "id": "ev0150-53",
   "jp": "僕は‥‥こんなの、望んじゃいない！！\\nくそっ‥‥くそーっ！！",
-  "en": "",
+  "en": "I... I never wanted this!! Damn it... Damn iiiit!!",
   "box": "message"
  },
  {
   "id": "ev0150-55",
   "jp": "しっかりして、{given}くん！\\nヘルト・ゼーレンが来るよ！！",
-  "en": "",
+  "en": "Pull yourself together, {given}-kun! Held Seelen is coming!!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0150-57",
   "jp": "くっ‥‥ここからが正念場か‥‥！",
-  "en": "",
+  "en": "Ngh... So this is where it really counts...!",
   "box": "message"
  }
 ]

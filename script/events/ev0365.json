@@ -2,359 +2,359 @@
  {
   "id": "ev0365-19",
   "jp": "（ふう～‥‥ようやっと掃除でＯＫが出たよ‥‥。\\n　ほんと、天珀さんの求める水準は高いよなあ。）",
-  "en": "",
+  "en": "(Phew... My cleaning finally got the okay... Ameku-san's standards really are high.)",
   "box": "message"
  },
  {
   "id": "ev0365-22",
   "jp": "（おかげでもうクタクタだよ。\\n　早く帰ろっと‥‥。）",
-  "en": "",
+  "en": "(And now I'm worn out because of it. Let's hurry back...)",
   "box": "message"
  },
  {
   "id": "ev0365-23",
   "jp": "（あれ？　３組にまだ残ってる奴がいるのか？\\n　誰だろ、居残りさんは？　覗いちゃえ。）",
-  "en": "",
+  "en": "(Huh? Is somebody still in Class 3? I wonder who's staying late. Let's take a peek.)",
   "box": "message"
  },
  {
   "id": "ev0365-24",
   "jp": "ああ、居残りさんは史緒ちゃんだったのか。\\nなあに？　イメトレ？",
-  "en": "",
+  "en": "Oh, so it was you staying late, Shio-chan. What's this? Visualization training?",
   "box": "message"
  },
  {
   "id": "ev0365-26",
   "jp": "今日はデッキを構築してたんだよ。",
-  "en": "",
+  "en": "I was building a deck today!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-28",
   "jp": "へえー。\\n‥‥それで、できたの？",
-  "en": "",
+  "en": "Huh. ...So, did you finish it?",
   "box": "message"
  },
  {
   "id": "ev0365-29",
   "jp": "それが、なかなかムズカしくて‥‥\\nもうちょっと掛かりそうなんだよ。",
-  "en": "",
+  "en": "Well, it's really hard... I think it's gonna take a little longer.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-30",
   "jp": "レベル０のカードをどのくらいの枚数にするかで\\n戦略も変わってくるし‥‥。",
-  "en": "",
+  "en": "The strategy changes depending on how many level 0 cards I put in, too...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-31",
   "jp": "{given}君、少し協力してくれない？",
-  "en": "",
+  "en": "{given}-kun, could you help me out a little?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-32",
   "jp": "えっ？　うん、僕でよければ‥‥。",
-  "en": "",
+  "en": "Huh? Sure, if you're okay with me...",
   "box": "message"
  },
  {
   "id": "ev0365-34",
   "jp": "できたー！　できたよー！\\nこれでもう、誰にも『紙の束』なんて言わせないよ！",
-  "en": "",
+  "en": "It's dooone! I finished it! Now nobody's ever gonna call it 'a stack of paper' again!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-35",
   "jp": "（会話の端々に出てきたけど、『紙の束』って、\\n　よわよわなデッキのことを言うらしい‥‥。）",
-  "en": "",
+  "en": "('A stack of paper' kept coming up as we talked. Apparently, that's what people call a super weak deck...)",
   "box": "message"
  },
  {
   "id": "ev0365-36",
   "jp": "どんな強さを誇るんだろ、わくわくが止まらないよ！",
-  "en": "",
+  "en": "I wonder how strong it is! I'm so excited I can't stand it!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-37",
   "jp": "（ひょっとして、この流れは‥‥？）",
-  "en": "",
+  "en": "(Is this going where I think it's going...?)",
   "box": "message"
  },
  {
   "id": "ev0365-38",
   "jp": "ねえねえ、{given}君。カードゲームしよ！",
-  "en": "",
+  "en": "Hey, hey, {given}-kun! Let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-41",
   "jp": "（今すぐ勝負したいのかな‥‥？）",
-  "en": "",
+  "en": "(Does she want to play right this minute...?)",
   "box": "message"
  },
  {
   "id": "ev0365-42",
   "jp": "（予想通り‥‥。）",
-  "en": "",
+  "en": "(Just as I expected...)",
   "box": "message"
  },
  {
   "id": "ev0365-43",
   "jp": "ここまで付き合ったんだし、\\n毒を食らわば皿まで、受けて立つよ。",
-  "en": "",
+  "en": "I've stuck with you this far, so in for a penny, in for a pound. I accept your challenge.",
   "box": "message"
  },
  {
   "id": "ev0365-44",
   "jp": "ふっふっふ、今日のファイトは、\\n負けた方は何でも言うことをきく罰ゲーム付きだよ！",
-  "en": "",
+  "en": "Heh, heh, heh! Today's fight comes with a penalty game! The loser has to do anything the winner says!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-45",
   "jp": "えっ、事後報告！？\\n（相当な自信があるみたいだけど‥‥。）",
-  "en": "",
+  "en": "Huh, now you tell me!? (She seems awfully confident, though...)",
   "box": "message"
  },
  {
   "id": "ev0365-46",
   "jp": "（‥‥でも、売られた勝負から逃げるなんて真似、\\n　できねーよな！）",
-  "en": "",
+  "en": "(...But no way am I going to run from a challenge!)",
   "box": "message"
  },
  {
   "id": "ev0365-47",
   "jp": "ああ、べつにそれでもいいよ。\\nじゃあ、やろうか！",
-  "en": "",
+  "en": "Yeah, I don't mind that. Okay, let's do it!",
   "box": "message"
  },
  {
   "id": "ev0365-48",
   "jp": "吠え面をかいてもしらないよ！",
-  "en": "",
+  "en": "Don't come crying to me when you lose!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-49",
   "jp": "（こうして、史緒ちゃんのデッキのテストを兼ねた、\\n　罰ゲーム付きのファイトが始まった。）",
-  "en": "",
+  "en": "(And so began a fight that doubled as a test of Shio-chan's deck, complete with a penalty game.)",
   "box": "message"
  },
  {
   "id": "ev0365-50",
   "jp": "（‥‥で、その勝負の行方は‥‥）",
-  "en": "",
+  "en": "(...And the outcome of the match was...)",
   "box": "message"
  },
  {
   "id": "ev0365-51",
   "jp": "ずかびーん！！　負けた‥‥！！",
-  "en": "",
+  "en": "Super shoooock!! I lost...!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-53",
   "jp": "（‥‥デッキ構築以前の問題な気が‥‥。）",
-  "en": "",
+  "en": "(...I get the feeling the problem isn't the deck...)",
   "box": "message"
  },
  {
   "id": "ev0365-54",
   "jp": "（‥‥デッキ構築がどうこうっていう前に、\\n　史緒ちゃんって、弱くね？）",
-  "en": "",
+  "en": "(...Before we even talk about building decks, isn't Shio-chan just plain weak?)",
   "box": "message"
  },
  {
   "id": "ev0365-55",
   "jp": "（‥‥なにはともあれ、勝ちは勝ちだよな。）",
-  "en": "",
+  "en": "(...Anyway, a win's a win.)",
   "box": "message"
  },
  {
   "id": "ev0365-56",
   "jp": "さて、史緒ちゃん‥‥。\\nなんでも言うことをきくんだったよね？",
-  "en": "",
+  "en": "Now then, Shio-chan... You said you'd do anything I say, right?",
   "box": "message"
  },
  {
   "id": "ev0365-57",
   "jp": "ひいい～～っ！\\nそ、それで‥‥どんな罰ゲームなの‥‥？",
-  "en": "",
+  "en": "Eeeek! S-So... what's my penalty game...?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-58",
   "jp": "今日１日、ウサギになるってのはどう？\\n語尾に『ぴょん』を付けて喋るってヤツ。",
-  "en": "",
+  "en": "How about being a bunny, just for today? You know, ending everything you say with 'hop'.",
   "box": "message"
  },
  {
   "id": "ev0365-59",
   "jp": "なあんだ、それくらいならいいよ‥‥ぴょん。",
-  "en": "",
+  "en": "Oh, is that all? Sure, I can do that... hop.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-61",
   "jp": "そうそう、そんな感じ。\\nんじゃ、そろそろ帰ろっか。",
-  "en": "",
+  "en": "Right, right, just like that. Okay, let's head home.",
   "box": "message"
  },
  {
   "id": "ev0365-62",
   "jp": "うん、帰ろっぴょん。",
-  "en": "",
+  "en": "Yeah, let's go home, hop.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-63",
   "jp": "ねえ、史緒ちゃん。\\n今日の夕食はなにが出るか知ってる？",
-  "en": "",
+  "en": "Hey, Shio-chan. Do you know what's for dinner tonight?",
   "box": "message"
  },
  {
   "id": "ev0365-64",
   "jp": "たしか、麻婆ナスだよぴょん！\\nとっても美味しいよね‥‥ぴょん！",
-  "en": "",
+  "en": "I think it's mapo eggplant, hop! It's sooo good, isn't it... hop!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-65",
   "jp": "ははは。\\n（今日１日限りってのは勿体なかったかもな‥‥。）",
-  "en": "",
+  "en": "Hahaha. (Maybe it was a waste to make it just for today...)",
   "box": "message"
  },
  {
   "id": "ev0365-68",
   "jp": "今日１日、妹になるってのはどう？\\n僕のことを『お兄ちゃん』って呼ぶんだけど。",
-  "en": "",
+  "en": "How about being my little sister, just for today? You'd have to call me 'Onii-chan'.",
   "box": "message"
  },
  {
   "id": "ev0365-69",
   "jp": "なあんだ、それくらいならいいよ、お兄ちゃん♪",
-  "en": "",
+  "en": "Oh, is that all? Sure, I can do that, Onii-chan♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-70",
   "jp": "うん、帰ろっ、お兄ちゃん！",
-  "en": "",
+  "en": "Yeah, let's go home, Onii-chan!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-71",
   "jp": "たしか、麻婆ナスだよ！\\nとっても美味しいよね、お兄ちゃん！",
-  "en": "",
+  "en": "I think it's mapo eggplant! It's sooo good, isn't it, Onii-chan!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-72",
   "jp": "今日１日、新妻になるってのはどう？\\n僕が旦那さんって設定で。",
-  "en": "",
+  "en": "How about playing newlyweds, just for today? You're the new bride, and I'm the husband.",
   "box": "message"
  },
  {
   "id": "ev0365-73",
   "jp": "ええっ！？　どうすればいいの！？",
-  "en": "",
+  "en": "Whaaat!? What am I supposed to do!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-75",
   "jp": "うーん‥‥そうだなあ‥‥。\\nちょっとやってみよっか？",
-  "en": "",
+  "en": "Hmm... Let's see... Want to give it a little try?",
   "box": "message"
  },
  {
   "id": "ev0365-76",
   "jp": "そ、そだね‥‥。ちょっと練習させて。",
-  "en": "",
+  "en": "O-Okay... Let me practice a little.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-77",
   "jp": "ただいまー‥‥。",
-  "en": "",
+  "en": "I'm hooome...",
   "box": "message"
  },
  {
   "id": "ev0365-78",
   "jp": "おかえりなさーい！",
-  "en": "",
+  "en": "Welcome hooome!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-79",
   "jp": "はあ、今日は疲れたよ。",
-  "en": "",
+  "en": "Haah, what a long day.",
   "box": "message"
  },
  {
   "id": "ev0365-80",
   "jp": "ごはんにする？　お風呂にする？\\nそれとも‥‥",
-  "en": "",
+  "en": "Do you want dinner? A bath? Or maybe...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-81",
   "jp": "ごくっ‥‥",
-  "en": "",
+  "en": "Gulp...",
   "box": "message"
  },
  {
   "id": "ev0365-82",
   "jp": "カードゲーム、する？",
-  "en": "",
+  "en": "...a card game?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0365-83",
   "jp": "ははは‥‥。\\n（今日１日限りってのは勿体なかったかもな‥‥。）",
-  "en": "",
+  "en": "Hahaha... (Maybe it was a waste to make it just for today...)",
   "box": "message"
  },
  {
   "id": "ev0365-199",
   "jp": "今日１日、ウサギになる",
-  "en": "",
+  "en": "Be a bunny, just for today",
   "box": "choice"
  },
  {
   "id": "ev0365-200",
   "jp": "今日１日、妹になる",
-  "en": "",
+  "en": "Be my little sister, just for today",
   "box": "choice"
  },
  {
   "id": "ev0365-201",
   "jp": "今日１日、新妻になる",
-  "en": "",
+  "en": "Be a new bride, just for today",
   "box": "choice"
  }
 ]

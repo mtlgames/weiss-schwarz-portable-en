@@ -2,210 +2,210 @@
  {
   "id": "ev0423-18",
   "jp": "（なにか面白いことがないかと漠然と思ってても、\\n　そうそう見つかるもんじゃないか‥‥。）",
-  "en": "",
+  "en": "(I was vaguely hoping something fun would come along, but I guess it's not that easy to find...)",
   "box": "message"
  },
  {
   "id": "ev0423-21",
   "jp": "（こうなりゃ昼寝するしかないかな‥‥。）",
-  "en": "",
+  "en": "(At this point, all that's left is to take a nap...)",
   "box": "message"
  },
  {
   "id": "ev0423-22",
   "jp": "ふわあ～～～‥‥。",
-  "en": "",
+  "en": "*Yaaaaawn*...",
   "box": "message"
  },
  {
   "id": "ev0423-24",
   "jp": "うわあっ、大きな口めがけてクマンバチが来たよ！",
-  "en": "",
+  "en": "Whoa, there's a giant hornet heading straight for that big open mouth!",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0423-28",
   "jp": "なあんて、冗談。",
-  "en": "",
+  "en": "Just kidding!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-30",
   "jp": "なんだよ、驚いたじゃないか。",
-  "en": "",
+  "en": "Hey, you scared me.",
   "box": "message"
  },
  {
   "id": "ev0423-31",
   "jp": "ごめんごめん、{given}くんが、\\nあまりにも平和そうにしてたから、つい出来心で。",
-  "en": "",
+  "en": "Sorry, sorry. You just looked so very peaceful, {given}-kun, I couldn't resist.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-33",
   "jp": "平和そうって‥‥ただ退屈してただけだよ。\\nなにか面白い話とかないかな？",
-  "en": "",
+  "en": "Peaceful...? I was just bored, that's all. Got any fun stories for me?",
   "box": "message"
  },
  {
   "id": "ev0423-34",
   "jp": "面白い話ねえ‥‥。う～～ん‥‥。",
-  "en": "",
+  "en": "A fun story, huh... Hmmm...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-35",
   "jp": "じゃあ、２組の柴美波ちゃんの武勇伝はどうかな？",
-  "en": "",
+  "en": "Then how about the heroic tale of Minami Shiba-chan from Class 2?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-37",
   "jp": "柴さんの武勇伝？　うわっ、メチャクチャ面白そう！\\n聞かせてよ！",
-  "en": "",
+  "en": "A heroic tale about Shiba-san? Whoa, that sounds amazing! Let's hear it!",
   "box": "message"
  },
  {
   "id": "ev0423-38",
   "jp": "うん、じゃあ話すね。",
-  "en": "",
+  "en": "Okay, here goes.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-40",
   "jp": "私たちが初等部の林間学校で\\n北海道に行った時の話なんだけどね‥‥。",
-  "en": "",
+  "en": "This happened when we were in the elementary school division and went to Hokkaido for outdoor school...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-41",
   "jp": "山道を歩いていると、\\n１頭の大きなヒグマが現れたんだよ。",
-  "en": "",
+  "en": "We were walking along a mountain path when a great big brown bear appeared.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-42",
   "jp": "ヒ、ヒグマ！？　ヤバイじゃないか、それ！",
-  "en": "",
+  "en": "A b-brown bear!? But that's really dangerous!",
   "box": "message"
  },
  {
   "id": "ev0423-43",
   "jp": "慌てて同行していた警備員が銃を構えたんだけど、\\n美波ちゃんは彼らを制してこう言ったの。",
-  "en": "",
+  "en": "The guards who came with us rushed to raise their guns, but Minami-chan held them back and said this.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-45",
   "jp": "『撃たないでください。この場は自分が収めます。』\\n‥‥ってね。",
-  "en": "",
+  "en": "'Please do not shoot. I shall settle this myself.' ...Just like that.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-46",
   "jp": "そ、それで、どうなったの？",
-  "en": "",
+  "en": "S-So then what happened?",
   "box": "message"
  },
  {
   "id": "ev0423-47",
   "jp": "両者の睨み合いは１分くらい続いたんだけど、\\n先に動いたのは美波ちゃんだった。",
-  "en": "",
+  "en": "The two of them glared at each other for about a minute, but the first one to move was Minami-chan.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-48",
   "jp": "ゴクリ‥‥",
-  "en": "",
+  "en": "*Gulp*...",
   "box": "message"
  },
  {
   "id": "ev0423-49",
   "jp": "美波ちゃんはヒグマにゆっくり近づくと、\\nその頭を優しくなでて、山の方を指差したんだよ。",
-  "en": "",
+  "en": "Minami-chan walked slowly up to the bear, gently patted it on the head, and pointed toward the mountain.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-50",
   "jp": "‥‥で、ヒグマは素直に帰ったの？",
-  "en": "",
+  "en": "...And the bear just went home, nice and quiet?",
   "box": "message"
  },
  {
   "id": "ev0423-51",
   "jp": "うん。ヒグマも私たちも無傷だったよ。",
-  "en": "",
+  "en": "Yep. The bear and all of us were completely unhurt.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-53",
   "jp": "（彼女の前ではヒグマでさえ死を覚悟したわけか。\\n　恐るべし、柴美波‥‥。）",
-  "en": "",
+  "en": "(So even a brown bear thought it was a goner when it faced her. Minami Shiba is a force to be feared...)",
   "box": "message"
  },
  {
   "id": "ev0423-54",
   "jp": "あとで美波ちゃんに怖くなかったかって聞いたらね、\\nほんとはかわいくって抱きつきたかったんだって！",
-  "en": "",
+  "en": "Afterward, I asked Minami-chan if she'd been scared, and she said it was so cute, she'd actually wanted to hug it!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-55",
   "jp": "へ、へえ‥‥。\\n（そんな念を込めて睨まれたら覚悟もするわな。）",
-  "en": "",
+  "en": "O-Oh, wow... (With that much pent-up affection behind her glare, no wonder it thought it was a goner.)",
   "box": "message"
  },
  {
   "id": "ev0423-56",
   "jp": "美波ちゃんって、かっこよくて、かわいくて、\\n女の私から見ても魅力的だよ。",
-  "en": "",
+  "en": "Minami-chan's so cool, and so cute. Even to another girl like me, she's really attractive.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-58",
   "jp": "あ、べつに変な意味じゃないからね。",
-  "en": "",
+  "en": "Oh, but I don't mean that in a weird way, okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-59",
   "jp": "変な意味だったら、ヒグマの話よりビックリだよ。",
-  "en": "",
+  "en": "If you did, that'd be a bigger shock than the bear story.",
   "box": "message"
  },
  {
   "id": "ev0423-60",
   "jp": "あはは、そうだね♪",
-  "en": "",
+  "en": "Ahaha, I guess so♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0423-62",
   "jp": "（それにしても警備員、小学生の女の子を\\n　ヒグマに向かわせるなんて、ずいぶんだよな。）",
-  "en": "",
+  "en": "(Still, those guards were pretty awful, letting a girl in grade school go up against a brown bear.)",
   "box": "message"
  },
  {
   "id": "ev0423-63",
   "jp": "（‥‥って、もしかして、\\n　一瞥（いちべつ）をもって圧殺されたのか‥‥。）",
-  "en": "",
+  "en": "(...Wait, maybe she crushed them, too, with a single glance...)",
   "box": "message"
  }
 ]

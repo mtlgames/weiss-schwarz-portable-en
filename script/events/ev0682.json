@@ -2,148 +2,148 @@
  {
   "id": "ev0682-20",
   "jp": "（はあ‥‥今日から新学期か‥‥・）",
-  "en": "",
+  "en": "(Haah... So the new term starts today...)",
   "box": "message"
  },
  {
   "id": "ev0682-23",
   "jp": "（にしても、家族が僕抜きで海外旅行に行ったから\\n　里帰りが叶わなかったなんて‥‥。）",
-  "en": "",
+  "en": "(Still, to think I couldn't go back home because my family went on a trip overseas without me...)",
   "box": "message"
  },
  {
   "id": "ev0682-24",
   "jp": "（とんだ災難だったよな‥‥。）",
-  "en": "",
+  "en": "(What a disaster that was...)",
   "box": "message"
  },
  {
   "id": "ev0682-26",
   "jp": "あ、天才少女ちゃんだ。\\n新年早々、禁断の愛が燃え上がるのね！",
-  "en": "",
+  "en": "Oh, it's the little girl genius. The year's barely begun and already their forbidden love is ablaze!",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0682-28",
   "jp": "やっぱり休み明けのメンテナンスにきたか。\\n使い魔への、定期検査は重要だもんな、うんうん。",
-  "en": "",
+  "en": "I knew it, she's here for his post-vacation maintenance. Regular checkups are important for a familiar. Yep, yep.",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0682-29",
   "jp": "（うう‥‥みんな僕のこと\\n　なんだと思ってるんだよ‥‥。）",
-  "en": "",
+  "en": "(Ugh... What do they all take me for...?)",
   "box": "message"
  },
  {
   "id": "ev0682-30",
   "jp": "アリア。あけましておめでとう。",
-  "en": "",
+  "en": "Aria. Happy New Year.",
   "box": "message"
  },
  {
   "id": "ev0682-32",
   "jp": "うむ。あけましておめでとうなのだ♪",
-  "en": "",
+  "en": "Mm. A happy New Year to you!♪",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0682-34",
   "jp": "そして、これはお土産なのだ。",
-  "en": "",
+  "en": "And this is a souvenir for you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0682-36",
   "jp": "あ、どうもありがとう、アリア。",
-  "en": "",
+  "en": "Oh, thank you, Aria.",
   "box": "message"
  },
  {
   "id": "ev0682-37",
   "jp": "（えーと、\\n　北海道の‥‥コロポックルの置物？）",
-  "en": "",
+  "en": "(Let's see, it's from Hokkaido... A Korpokkur figurine?)",
   "box": "message"
  },
  {
   "id": "ev0682-38",
   "jp": "アリア、北海道に行ったんだ。",
-  "en": "",
+  "en": "So you went to Hokkaido, Aria.",
   "box": "message"
  },
  {
   "id": "ev0682-39",
   "jp": "北海道だけではないぞ、全国津々浦々の\\nパワースポットをめぐってきたのだぞ。",
-  "en": "",
+  "en": "Not only Hokkaido. I toured power spots in every corner of the nation.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0682-40",
   "jp": "なるほど、充実した冬休みだったみたいだね。",
-  "en": "",
+  "en": "I see. Sounds like you had a very full winter vacation.",
   "box": "message"
  },
  {
   "id": "ev0682-41",
   "jp": "うむ！　そのおかげで、パワースポットへの新たな\\nアプローチの理論がひらめきそうなのだ。",
-  "en": "",
+  "en": "Mm! Thanks to that, I feel I am on the verge of a theory for a new approach to power spots.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0682-42",
   "jp": "ははは。そりゃよかった。\\n僕とは大違いだよ。",
-  "en": "",
+  "en": "Hahaha. Good for you. Couldn't be more different from mine.",
   "box": "message"
  },
  {
   "id": "ev0682-43",
   "jp": "むう、なにかあったのか？\\n話してみよ。",
-  "en": "",
+  "en": "Mmm, did something happen? Tell me about it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0682-44",
   "jp": "実は‥‥。",
-  "en": "",
+  "en": "Well, you see...",
   "box": "message"
  },
  {
   "id": "ev0682-45",
   "jp": "（家族が海外旅行に行ったおかげで、\\n　里帰りできなかったことをアリアに話した‥‥。）",
-  "en": "",
+  "en": "(I told Aria how I couldn't go back home because my family had gone on a trip overseas...)",
   "box": "message"
  },
  {
   "id": "ev0682-46",
   "jp": "なるほどな。しかし、わたしに相談してくれれば\\n即刻解決しておったぞ、そのような事態は。",
-  "en": "",
+  "en": "I see. But had you only consulted me, I would have resolved such a situation at once.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0682-48",
   "jp": "え？　どうやって‥‥。\\n（嫌な予感が‥‥。）",
-  "en": "",
+  "en": "Huh? How...? (I've got a bad feeling...)",
   "box": "message"
  },
  {
   "id": "ev0682-49",
   "jp": "簡単なことだ。{given}の家族のいる場所へ\\n空間跳躍すればよいのだ。",
-  "en": "",
+  "en": "It is simple. You need only make a spatial leap to where your family is, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0682-51",
   "jp": "（やっぱりそういうネタかーっ！？）",
-  "en": "",
+  "en": "(I knew it'd be something like thaaat!)",
   "box": "message"
  }
 ]

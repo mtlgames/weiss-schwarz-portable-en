@@ -2,211 +2,211 @@
  {
   "id": "ev0364-24",
   "jp": "‥‥史緒ちゃん、\\nこんな所で、『ひとりヴァイス』かい？",
-  "en": "",
+  "en": "...Shio-chan, are you playing 'Solo Weiss' in a place like this?",
   "box": "message"
  },
  {
   "id": "ev0364-26",
   "jp": "うん、そうだよ！",
-  "en": "",
+  "en": "Yep, that's right!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0364-28",
   "jp": "残暑はまだ厳しいってのに、なんでまた‥‥\\n（‥‥もしかして、友達がいないのかな？）",
-  "en": "",
+  "en": "The late-summer heat's still brutal, so why would you...? (...Don't tell me she doesn't have any friends?)",
   "box": "message"
  },
  {
   "id": "ev0364-29",
   "jp": "（そっか‥‥。転校生の僕に声を掛けたのも、\\n　友達が欲しくて‥‥。）",
-  "en": "",
+  "en": "(I get it... She talked to me, a transfer student, because she wanted a friend...)",
   "box": "message"
  },
  {
   "id": "ev0364-30",
   "jp": "えーと‥‥なんで目をうるうるさせてるの？",
-  "en": "",
+  "en": "Um... Why are your eyes all teary?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0364-31",
   "jp": "な、なんでもないよ‥‥。",
-  "en": "",
+  "en": "I-It's nothing...",
   "box": "message"
  },
  {
   "id": "ev0364-32",
   "jp": "うそ！　なにか哀しいことがあったんだよね？",
-  "en": "",
+  "en": "Liar! Something sad happened, didn't it?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0364-33",
   "jp": "‥‥史緒ちゃん、今は孤独かもしれないけど、\\nきっといつか、友達１００人くらいできるからね。",
-  "en": "",
+  "en": "...Shio-chan, you may be lonely now, but I'm sure you'll make a hundred friends someday.",
   "box": "message"
  },
  {
   "id": "ev0364-34",
   "jp": "ほへっ？　もっとたくさんいるよ、友達。",
-  "en": "",
+  "en": "Hweh? I've got way more than that! Friends, I mean.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0364-37",
   "jp": "なら聞くけどさ‥‥。\\n史緒ちゃん‥‥君に友達いるの？",
-  "en": "",
+  "en": "Then let me ask you this... Shio-chan... do you have any friends?",
   "box": "message"
  },
  {
   "id": "ev0364-38",
   "jp": "うん、いるよ。たくさん。",
-  "en": "",
+  "en": "Yep, I do! Lots of them!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0364-39",
   "jp": "ウソをつかなくたっていいんだよ。\\nほら、僕にホントのことを言ってごらん。",
-  "en": "",
+  "en": "You don't have to lie to me. Come on, tell me the truth.",
   "box": "message"
  },
  {
   "id": "ev0364-40",
   "jp": "ウソじゃないもん！　ほんとにいるよ！",
-  "en": "",
+  "en": "I'm not lying! I really do!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0364-41",
   "jp": "‥‥‥‥え？",
-  "en": "",
+  "en": "......Huh?",
   "box": "message"
  },
  {
   "id": "ev0364-42",
   "jp": "なんでもないってば‥‥。",
-  "en": "",
+  "en": "I told you, it's nothing...",
   "box": "message"
  },
  {
   "id": "ev0364-43",
   "jp": "とぼけちゃダメだよ！\\nいくら友達がいないからって、すねたら負けだよ！",
-  "en": "",
+  "en": "Don't play dumb! Even if you don't have any friends, you lose if you sulk about it!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0364-46",
   "jp": "{given}君の友達だよ、私は！\\nさあ、心を開いて言ってごらん！",
-  "en": "",
+  "en": "I'm your friend, {given}-kun! Come on, open up your heart and tell me!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0364-47",
   "jp": "ちょ、ちょっと待て！　僕にはいるって！\\n友達がいないのは史緒ちゃんの方だろ？",
-  "en": "",
+  "en": "H-Hold on! I do have friends! You're the one who doesn't have any, aren't you, Shio-chan?",
   "box": "message"
  },
  {
   "id": "ev0364-48",
   "jp": "ええっ！？　私にもたくさんいるよ！",
-  "en": "",
+  "en": "Whaaat!? I've got lots, too!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0364-49",
   "jp": "へっ？　そうなの？",
-  "en": "",
+  "en": "Huh? Really?",
   "box": "message"
  },
  {
   "id": "ev0364-50",
   "jp": "じゃあ、なんで\\nひとりでヴァイスシュヴァルツしてるわけ？",
-  "en": "",
+  "en": "Then why are you playing Weiss Schwarz all by yourself?",
   "box": "message"
  },
  {
   "id": "ev0364-51",
   "jp": "そっ‥‥それは‥‥。",
-  "en": "",
+  "en": "Th... That's...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0364-52",
   "jp": "ほら、言ってごらん？",
-  "en": "",
+  "en": "Come on, tell me.",
   "box": "message"
  },
  {
   "id": "ev0364-53",
   "jp": "‥‥私、負けず嫌いでしつこいって\\nレッテルが貼られちゃってて、誘っても断られるの。",
-  "en": "",
+  "en": "...I've been labeled a sore loser who never knows when to quit, so even when I ask people, they turn me down.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0364-54",
   "jp": "‥‥そうなんだ。\\n（納得。）",
-  "en": "",
+  "en": "...Oh, I see. (That explains it.)",
   "box": "message"
  },
  {
   "id": "ev0364-55",
   "jp": "だから、{given}君‥‥。\\nカードゲーム‥‥しよ？",
-  "en": "",
+  "en": "So, {given}-kun... Wanna play... a card game?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0364-57",
   "jp": "うん、いいよ。\\n（‥‥断れないよな、そんな話、聞かされたら。）",
-  "en": "",
+  "en": "Sure, okay. (...How could I say no after hearing a story like that?)",
   "box": "message"
  },
  {
   "id": "ev0364-58",
   "jp": "（よく史緒ちゃんがひとりでヴァイスしてるのは、\\n　そういう事情があったのか‥‥。）",
-  "en": "",
+  "en": "(So that's the reason Shio-chan's always playing Weiss by herself...)",
   "box": "message"
  },
  {
   "id": "ev0364-59",
   "jp": "（負けず嫌いでしつこい‥‥か。）",
-  "en": "",
+  "en": "(A sore loser who never knows when to quit... huh?)",
   "box": "message"
  },
  {
   "id": "ev0364-60",
   "jp": "（でも、それ、合ってるから。）",
-  "en": "",
+  "en": "(But they've got that right.)",
   "box": "message"
  },
  {
   "id": "ev0364-147",
   "jp": "君の孤独が哀しくて",
-  "en": "",
+  "en": "I'm sad because you're lonely",
   "box": "choice"
  },
  {
   "id": "ev0364-148",
   "jp": "なら聞くけどさ‥‥",
-  "en": "",
+  "en": "Then let me ask you this...",
   "box": "choice"
  },
  {
   "id": "ev0364-149",
   "jp": "なんでもないってば",
-  "en": "",
+  "en": "I told you, it's nothing",
   "box": "choice"
  }
 ]

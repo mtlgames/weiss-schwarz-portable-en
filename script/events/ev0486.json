@@ -2,231 +2,231 @@
  {
   "id": "ev0486-20",
   "jp": "柴さん‥‥ちょっといいかな。",
-  "en": "",
+  "en": "Shiba-san... Do you have a minute?",
   "box": "message"
  },
  {
   "id": "ev0486-24",
   "jp": "ああ、{family}君。\\nどうしたんだ？　改まって。",
-  "en": "",
+  "en": "Yes, {family}-kun. What is it? You are being very formal.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0486-26",
   "jp": "実は‥‥柴さんに会わせたい子を連れてきたんだ。",
-  "en": "",
+  "en": "Actually... I brought someone who I'd like you to meet, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0486-27",
   "jp": "会わせたい子？\\n誰だ？",
-  "en": "",
+  "en": "Someone to meet me? Who is it?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0486-28",
   "jp": "男の子なんだけど‥‥。",
-  "en": "",
+  "en": "Well, he's a boy...",
   "box": "message"
  },
  {
   "id": "ev0486-29",
   "jp": "お、お、男の子ーーー！？",
-  "en": "",
+  "en": "A b-b-booooy!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0486-31",
   "jp": "だ、だ、だ、駄目だぞ。{family}君。\\nて、て、て、丁重にお断りさせてもらう。",
-  "en": "",
+  "en": "Y-Y-You must not, {family}-kun. I m-m-must p-politely decline.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0486-32",
   "jp": "こ、告白など言語同断！\\n受け入れることなど不可能に決まっているだろう！？",
-  "en": "",
+  "en": "A c-confession is out of the question! It is plainly impossible for me to accept!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0486-33",
   "jp": "‥‥柴さん。\\n落ち着いて。",
-  "en": "",
+  "en": "...Shiba-san. Calm down.",
   "box": "message"
  },
  {
   "id": "ev0486-35",
   "jp": "ほら、この子だよ‥‥。",
-  "en": "",
+  "en": "Look, this is him...",
   "box": "message"
  },
  {
   "id": "ev0486-36",
   "jp": "あっ‥‥‥‥重千代。",
-  "en": "",
+  "en": "Ah...... Shigechiyo.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0486-37",
   "jp": "うん。僕が里親になった重千代だよ。",
-  "en": "",
+  "en": "Yeah. It's Shigechiyo. The one I'm foster parent to.",
   "box": "message"
  },
  {
   "id": "ev0486-38",
   "jp": "{family}君。\\n申し訳ないが‥‥私はまだ‥‥。",
-  "en": "",
+  "en": "{family}-kun. I am sorry, but... I am not yet...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0486-39",
   "jp": "まだ会う時期じゃない。\\n柴さんはそう思っているかもしれないけれど‥‥。",
-  "en": "",
+  "en": "It's not time to see him yet. That might be how you feel, Shiba-san, but...",
   "box": "message"
  },
  {
   "id": "ev0486-40",
   "jp": "‥‥重千代が会いたいって聞かなくてさ。",
-  "en": "",
+  "en": "...Shigechiyo just kept insisting that he wanted to see you.",
   "box": "message"
  },
  {
   "id": "ev0486-41",
   "jp": "すまない。",
-  "en": "",
+  "en": "I am sorry.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0486-42",
   "jp": "僕はちょっとぶらついてくるよ。\\n二人きりで積もる話もあるだろうからね。",
-  "en": "",
+  "en": "I'm going to take a little walk. I'm sure you two have a lot to catch up on in private.",
   "box": "message"
  },
  {
   "id": "ev0486-43",
   "jp": "では、５分間だけ。",
-  "en": "",
+  "en": "Then, only for 5 minutes.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0486-44",
   "jp": "５分だけでいいの？",
-  "en": "",
+  "en": "Is 5 minutes enough?",
   "box": "message"
  },
  {
   "id": "ev0486-48",
   "jp": "（少しだけ後ろを振り返ってみると‥‥。\\n　柴さんは重千代をギュッと抱き締めていた。）",
-  "en": "",
+  "en": "(When I stole a little glance behind me... Shiba-san was hugging Shigechiyo tight.)",
   "box": "message"
  },
  {
   "id": "ev0486-52",
   "jp": "{family}君か。お疲れ様。",
-  "en": "",
+  "en": "Ah, {family}-kun. Good work today.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0486-53",
   "jp": "クラスの皆が話しているけど、\\nもうすぐ希望進路のアンケートがあるみたいだね。",
-  "en": "",
+  "en": "Everybody in class is saying there's going to be a survey about our plans after graduation soon.",
   "box": "message"
  },
  {
   "id": "ev0486-54",
   "jp": "そういえばそんな会話を耳にしたな。",
-  "en": "",
+  "en": "Now that you mention it, I did overhear such talk.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0486-55",
   "jp": "進路とか夢とか、全然思いつかないよ。",
-  "en": "",
+  "en": "Plans, dreams, I can't come up with anything at all.",
   "box": "message"
  },
  {
   "id": "ev0486-56",
   "jp": "ねえ、柴さん。\\n柴さんは将来の夢とかある？",
-  "en": "",
+  "en": "Hey, Shiba-san. Do you have a dream for the future?",
   "box": "message"
  },
  {
   "id": "ev0486-57",
   "jp": "夢か‥‥。",
-  "en": "",
+  "en": "A dream...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0486-59",
   "jp": "私は柴の巫女としての務めを果たせればそれでいい。\\nそれが定められた宿命なんだ。",
-  "en": "",
+  "en": "If I can fulfill my duty as the shrine maiden of the Shiba family, that is enough. That is my appointed destiny.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0486-61",
   "jp": "宿命か。",
-  "en": "",
+  "en": "Destiny, huh...",
   "box": "message"
  },
  {
   "id": "ev0486-62",
   "jp": "‥‥君には理解してもらえないよな。",
-  "en": "",
+  "en": "...I do not suppose you can understand.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0486-64",
   "jp": "でもさ‥‥柴さん。",
-  "en": "",
+  "en": "But you know... Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0486-66",
   "jp": "‥‥宿命なんて、僕には縁のない言葉だけど、\\nお願いだから押し潰されないようにしてね。",
-  "en": "",
+  "en": "...Destiny isn't a word that has much to do with me, but please, don't let it crush you.",
   "box": "message"
  },
  {
   "id": "ev0486-68",
   "jp": "人に頼っていいんだからね。\\n例えば‥‥。",
-  "en": "",
+  "en": "It's okay to lean on other people, you know. Like, for example...",
   "box": "message"
  },
  {
   "id": "ev0486-69",
   "jp": "‥‥僕とかさ。",
-  "en": "",
+  "en": "...like me.",
   "box": "message"
  },
  {
   "id": "ev0486-71",
   "jp": "頼りないかもしれないけどさ！",
-  "en": "",
+  "en": "I might not be very reliable, though!",
   "box": "message"
  },
  {
   "id": "ev0486-74",
   "jp": "何か変なことを聞いちゃったね。\\n柴さん、ごめんね。",
-  "en": "",
+  "en": "I guess I asked you something weird. Sorry, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0486-75",
   "jp": "いや、いいんだ。\\n‥‥{family}君、嬉しかったよ。",
-  "en": "",
+  "en": "No, it is all right. ...{family}-kun, it made me happy.",
   "box": "message",
   "speaker": "美波"
  }

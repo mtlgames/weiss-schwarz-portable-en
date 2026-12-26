@@ -2,146 +2,146 @@
  {
   "id": "ev0703-19",
   "jp": "（この学園で定期的に開かれるという、\\n　校内ディスカッション大会。）",
-  "en": "",
+  "en": "(The Academy Discussion Contest, held at this school on a regular basis.)",
   "box": "message"
  },
  {
   "id": "ev0703-22",
   "jp": "（各クラスから代表を１名ずつ選び、\\n　そのメンバーでディスカッションを行う‥‥）",
-  "en": "",
+  "en": "(Each class picks one representative, and those members hold a discussion...)",
   "box": "message"
  },
  {
   "id": "ev0703-23",
   "jp": "（そして、もっとも優れた者を、\\n　生徒・教師の投票で決定するという‥‥）",
-  "en": "",
+  "en": "(Then the students and teachers vote to decide who did best...)",
   "box": "message"
  },
  {
   "id": "ev0703-24",
   "jp": "（数ある白黒学園の各種イベントの中でも\\n　最高レベルに堅苦しい行事だ。）",
-  "en": "",
+  "en": "(Out of all the many events at Shirokuro Academy, it's the stuffiest one of the lot.)",
   "box": "message"
  },
  {
   "id": "ev0703-25",
   "jp": "（我がクラスの代表は、当然ながら\\n　委員長である天珀さんが選ばれ‥‥）",
-  "en": "",
+  "en": "(Naturally, our class rep, Ameku-san, was picked to represent our class...)",
   "box": "message"
  },
  {
   "id": "ev0703-26",
   "jp": "（下馬評通りに優勝をかっさらったのだった。）",
-  "en": "",
+  "en": "(And, just as everybody predicted, she walked away with the win.)",
   "box": "message"
  },
  {
   "id": "ev0703-27",
   "jp": "天珀さん、優勝おめでとう！",
-  "en": "",
+  "en": "Ameku-san, congratulations on winning!",
   "box": "message"
  },
  {
   "id": "ev0703-29",
   "jp": "え、その‥‥‥‥あ、ありがとう。",
-  "en": "",
+  "en": "Oh, um... Th-Thank you.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0703-31",
   "jp": "それにしてもすごかったね。並み居る理論派を\\n向こうに回して、完全論破しちゃったあの雄姿！",
-  "en": "",
+  "en": "You were amazing up there, though. Taking on that whole lineup of logicians and demolishing every argument. So heroic!",
   "box": "message"
  },
  {
   "id": "ev0703-32",
   "jp": "ふ、普通よ、普通。\\nそのために出場してたのだから。",
-  "en": "",
+  "en": "I-It was nothing special. That is what I entered for, after all.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0703-33",
   "jp": "それに、今回は議題が私に有利なのも大きかった。\\nそういう点では運の要素も馬鹿にはできないわ。",
-  "en": "",
+  "en": "Besides, it helped a great deal that the topic favored me this time. In that sense, one can't make light of luck, either.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0703-34",
   "jp": "他の出場者もレベル高かったしね。\\nでも、だからこそ優勝はやっぱり誇らしいって。",
-  "en": "",
+  "en": "The other contestants were really good, too. But that's exactly why winning is something to be proud of.",
   "box": "message"
  },
  {
   "id": "ev0703-35",
   "jp": "まあ、クラスの代表として\\n恥じないように心掛けていたつもりよ。",
-  "en": "",
+  "en": "Well, I did try to conduct myself in a way that would not shame me as our class's representative.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0703-36",
   "jp": "クラスの一員だからってのもあるけどさ、\\n天珀さんの１人の知人として嬉しいんだよ。",
-  "en": "",
+  "en": "It's partly because we're in the same class, but I'm also happy as somebody who knows you, Ameku-san.",
   "box": "message"
  },
  {
   "id": "ev0703-37",
   "jp": "えっ‥‥。",
-  "en": "",
+  "en": "Huh...?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0703-38",
   "jp": "天珀さんの晴れ舞台での晴れ姿が‥‥さ。\\nって、ちょっとオーバーだったかな、言葉が。",
-  "en": "",
+  "en": "Seeing you shine on the big stage, Ameku-san... you know? Haha, maybe that's laying it on a little thick.",
   "box": "message"
  },
  {
   "id": "ev0703-41",
   "jp": "天珀‥‥さん？",
-  "en": "",
+  "en": "Ameku...-san?",
   "box": "message"
  },
  {
   "id": "ev0703-42",
   "jp": "‥‥‥‥も。",
-  "en": "",
+  "en": "......Fl...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0703-43",
   "jp": "も‥‥‥‥？",
-  "en": "",
+  "en": "Fl......?",
   "box": "message"
  },
  {
   "id": "ev0703-44",
   "jp": "もっ‥‥持ち上げるの禁止ーっ！！",
-  "en": "",
+  "en": "Fl... Flattery is prohibited!!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0703-45",
   "jp": "（持ち上げるとかじゃなくて、\\n　素直にそう思っただけなんだけどな‥‥。）",
-  "en": "",
+  "en": "(It wasn't flattery. I just honestly thought so, that's all...)",
   "box": "message"
  },
  {
   "id": "ev0703-46",
   "jp": "（それはともかくとして、ささやかなお祝いがてらに\\n　あの後、天珀さんにお茶をごちそうした。）",
-  "en": "",
+  "en": "(Anyway, that aside, I treated Ameku-san to tea afterward as a modest celebration.)",
   "box": "message"
  },
  {
   "id": "ev0703-48",
   "jp": "￥３００を出費した",
-  "en": "",
+  "en": "You spent 300 yen",
   "box": "message"
  }
 ]

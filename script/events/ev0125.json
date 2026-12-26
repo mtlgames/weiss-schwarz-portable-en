@@ -2,77 +2,77 @@
  {
   "id": "ev0125-19",
   "jp": "（今日は３月１４日。\\n　男の度量が問われる、ホワイトデーだ。）",
-  "en": "",
+  "en": "(Today is March 14th. It's White Day, when a guy's generosity is put to the test.)",
   "box": "message"
  },
  {
   "id": "ev0125-22",
   "jp": "（この日のために、とっておきの逸品を\\n　ひとつ入手したんだよね。ビバ、通販！）",
-  "en": "",
+  "en": "(I got hold of one very special treat just for today. Long live mail order!)",
   "box": "message"
  },
  {
   "id": "ev0125-23",
   "jp": "（じゃあ、さっそく涼花に渡してこようっと。）",
-  "en": "",
+  "en": "(Okay, time to go give it to Suzuka.)",
   "box": "message"
  },
  {
   "id": "ev0125-24",
   "jp": "おっ、いたいた‥‥。\\nおーい、涼花。",
-  "en": "",
+  "en": "Oh, there she is... Heeey, Suzuka!",
   "box": "message"
  },
  {
   "id": "ev0125-26",
   "jp": "あっ、{given}くん。私になにか用？",
-  "en": "",
+  "en": "Oh, {given}-kun. Did you need me for something?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0125-28",
   "jp": "今日、ホワイトデーだろ？\\nだから、はい、これ。",
-  "en": "",
+  "en": "Today's White Day, right? So, here, this is for you.",
   "box": "message"
  },
  {
   "id": "ev0125-29",
   "jp": "えっ、私に？　‥‥いいの？",
-  "en": "",
+  "en": "Huh, for me? ...Are you sure?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0125-31",
   "jp": "もちろんだよ。",
-  "en": "",
+  "en": "Of course.",
   "box": "message"
  },
  {
   "id": "ev0125-32",
   "jp": "うれしい。ありがとう、大事に食べるね。",
-  "en": "",
+  "en": "I'm so happy. Thank you. I'll savor every bite.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0125-34",
   "jp": "‥‥あ、じゃあ、私、もう行くね。",
-  "en": "",
+  "en": "...Oh, well, I'd better get going now.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0125-37",
   "jp": "（喜んでもらえたみたいだな。渡してよかった。）",
-  "en": "",
+  "en": "(Looks like she was happy with it. I'm glad I gave it to her.)",
   "box": "message"
  },
  {
   "id": "ev0125-38",
   "jp": "（こうして、 \\n　ホワイトデーの１日は終わっていった。）",
-  "en": "",
+  "en": "(And so White Day came to an end.)",
   "box": "message"
  }
 ]

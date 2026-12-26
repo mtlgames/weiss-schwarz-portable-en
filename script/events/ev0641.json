@@ -2,217 +2,217 @@
  {
   "id": "ev0641-22",
   "jp": "（今日はたしか、プール開放日だったな。\\n　よし、体力作りにいっちょ行ってみますか！）",
-  "en": "",
+  "en": "(I'm pretty sure the pool's open to everyone today. All right, let's go build up some stamina!)",
   "box": "message"
  },
  {
   "id": "ev0641-26",
   "jp": "あ、{given}くん。\\nどうしたの？",
-  "en": "",
+  "en": "Ah, {given}-kun. What's up?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-28",
   "jp": "ああ、涼花か。\\nプールでひと泳ぎしようと思ってね。",
-  "en": "",
+  "en": "Oh, it's you, Suzuka. I was thinking of going for a swim in the pool.",
   "box": "message"
  },
  {
   "id": "ev0641-29",
   "jp": "へえ、これはまた奇遇ですなあ♪",
-  "en": "",
+  "en": "Well, well, what a coincidence♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-30",
   "jp": "奇遇‥‥って、もしかして涼花も？",
-  "en": "",
+  "en": "A coincidence... Wait, you too, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0641-31",
   "jp": "うん！　私もプールで一息つこうかな～、\\nなんてつもりでね。",
-  "en": "",
+  "en": "Yep! I was just thinking I'd take a little breather at the pool, too.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-33",
   "jp": "じゃあさ、ここで会ったのもなにかの縁ってことで\\n一緒に泳ごうよ。",
-  "en": "",
+  "en": "So hey, it must be fate that we met here. Let's swim together.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-35",
   "jp": "ああ、いいよ。でも‥‥涼花に『なにかの縁』\\nっていまさら言われてもピンとこないなあ。",
-  "en": "",
+  "en": "Yeah, sure. But... 'it must be fate'? It's a little late to be saying that to me, Suzuka. It doesn't really click.",
   "box": "message"
  },
  {
   "id": "ev0641-36",
   "jp": "あはは。\\nそう言われれば確かにそうだね。",
-  "en": "",
+  "en": "Ahaha. Now that you mention it, that's true.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-38",
   "jp": "（さて‥‥さすがに適度に混んでるな、今日は。）",
-  "en": "",
+  "en": "(Now then... Yeah, it's a fair bit crowded today, all right.)",
   "box": "message"
  },
  {
   "id": "ev0641-40",
   "jp": "{given}くん、お待たせーっ。",
-  "en": "",
+  "en": "{given}-kun, sorry to keep you waitiiing.",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0641-41",
   "jp": "今日はやっぱり混んでるねえ。\\nみんな考えることは同じみたいだね。",
-  "en": "",
+  "en": "It really is crowded today. I guess everybody had the same idea.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-42",
   "jp": "まあね。\\nじゃあさらに混まないうちに泳ごっか。",
-  "en": "",
+  "en": "Yeah. Let's swim before it gets even more crowded, then.",
   "box": "message"
  },
  {
   "id": "ev0641-43",
   "jp": "そうだね！　泳ご泳ご！",
-  "en": "",
+  "en": "Yeah! Let's swim, let's swim!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-44",
   "jp": "ふう～、かなり泳ぎこんじゃった。",
-  "en": "",
+  "en": "Phewww, we swam an awful lot.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-45",
   "jp": "うん。途中から涼花と\\n勝負みたいな感じになったからね。",
-  "en": "",
+  "en": "Yeah. Partway through, it kinda turned into a race with you, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0641-46",
   "jp": "それにしても{given}くんは\\n泳ぐの得意なんだね。速かったよ！",
-  "en": "",
+  "en": "You know, you're a really good swimmer, {given}-kun. You were so fast!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-48",
   "jp": "まあ、ね。ここの運動エリート達に\\n唯一対抗できそう‥‥かなあ？",
-  "en": "",
+  "en": "Well, yeah. It might be the one thing where I can keep up with the elite athletes here... maybe?",
   "box": "message"
  },
  {
   "id": "ev0641-49",
   "jp": "いい線いってると思うよ。",
-  "en": "",
+  "en": "I think you'd give them a good run for their money.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-51",
   "jp": "涼花にそう言ってもらえると\\nすこし自信がついた気がするよ。",
-  "en": "",
+  "en": "Hearing that from you, Suzuka, I feel like I've got a little more confidence.",
   "box": "message"
  },
  {
   "id": "ev0641-52",
   "jp": "お世辞じゃないって。",
-  "en": "",
+  "en": "I'm not just flattering you, you know.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-53",
   "jp": "ははは、ありがとう。",
-  "en": "",
+  "en": "Hahaha, thanks.",
   "box": "message"
  },
  {
   "id": "ev0641-54",
   "jp": "でも、プールってなんだか楽しいよね。\\nいくつになっても。",
-  "en": "",
+  "en": "But you know, pools are just fun somehow, aren't they? No matter how old you get.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-56",
   "jp": "うん。なんでかワクワクしちゃうよね。\\n童心に戻れるっていうか‥‥。",
-  "en": "",
+  "en": "Yeah. You just get all excited for some reason. It's like you get to be a kid again...",
   "box": "message"
  },
  {
   "id": "ev0641-57",
   "jp": "そうそう、そんな感じ！",
-  "en": "",
+  "en": "Yep, yep, that's it exactly!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-59",
   "jp": "‥‥それと‥‥。",
-  "en": "",
+  "en": "...And also...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-60",
   "jp": "‥‥一緒にいる人が{given}くんだと、\\n特に、ね‥‥。",
-  "en": "",
+  "en": "...Especially when the person I'm with... is you, {given}-kun...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-62",
   "jp": "え？　今なにか言った？",
-  "en": "",
+  "en": "Huh? Did you say something just now?",
   "box": "message"
  },
  {
   "id": "ev0641-63",
   "jp": "え、あ‥‥ううん、なんでもない！\\nそれよりもうひと泳ぎしようよ。",
-  "en": "",
+  "en": "Huh, ah... No, it's nothing! Come on, let's go for another swim.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-66",
   "jp": "よーし、今度は負けないから！",
-  "en": "",
+  "en": "All right, I won't lose this time!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0641-67",
   "jp": "言ったなあ。連勝記録伸ばしてやる！",
-  "en": "",
+  "en": "Oh, you're on. I'm gonna stretch out my winning streak!",
   "box": "message"
  },
  {
   "id": "ev0641-69",
   "jp": "（この日は、\\n　涼花と時間いっぱいプールを楽しんだ。）",
-  "en": "",
+  "en": "(That day, Suzuka and I enjoyed the pool right up until closing time.)",
   "box": "message"
  },
  {
   "id": "ev0641-70",
   "jp": "（‥‥翌日、普段使わない筋肉が\\n　えらく痛かったけど。）",
-  "en": "",
+  "en": "(...The next day, muscles I don't normally use hurt like crazy, though.)",
   "box": "message"
  }
 ]

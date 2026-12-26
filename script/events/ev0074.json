@@ -2,223 +2,223 @@
  {
   "id": "ev0074-19",
   "jp": "（あっ、やっべ‥‥。借りてた本、\\n　返しに行かなきゃいけないんだった‥‥。）",
-  "en": "",
+  "en": "(Oh, crap... I forgot I have to go and return that book I borrowed...)",
   "box": "message"
  },
  {
   "id": "ev0074-22",
   "jp": "（まだ少し時間があるな‥‥。\\n　よし、とりあえず行ってみよう！）",
-  "en": "",
+  "en": "(I've still got a little time... All right, let's just go and see!)",
   "box": "message"
  },
  {
   "id": "ev0074-23",
   "jp": "ふう～‥‥。\\n（人間、頑張りゃ、なんとかなるもんだな‥‥。）",
-  "en": "",
+  "en": "Phew... (Put your back into it, and somehow you can make it...)",
   "box": "message"
  },
  {
   "id": "ev0074-24",
   "jp": "（あれ‥‥？　あそこにいるのは‥‥。）",
-  "en": "",
+  "en": "(Huh...? That's...)",
   "box": "message"
  },
  {
   "id": "ev0074-25",
   "jp": "呉尾先輩、動物図鑑ですか？",
-  "en": "",
+  "en": "Kureo-senpai, is that an animal encyclopedia?",
   "box": "message"
  },
  {
   "id": "ev0074-27",
   "jp": "ええ。私、動物が大好きなんです。",
-  "en": "",
+  "en": "Yes. I love animals, you see.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0074-29",
   "jp": "でしょうね‥‥。\\n（ひと目でわかりますよ‥‥。）",
-  "en": "",
+  "en": "I bet you do... (Anyone could tell at a glance...)",
   "box": "message"
  },
  {
   "id": "ev0074-30",
   "jp": "でも、それ以上に、\\n先輩は好かれてるみたいですよね。",
-  "en": "",
+  "en": "But it looks like they love you even more, senpai.",
   "box": "message"
  },
  {
   "id": "ev0074-31",
   "jp": "うふふ、なんででしょうねえ？\\n特にこの子たちは私と離れたがらなくて‥‥。",
-  "en": "",
+  "en": "Ufufu, I wonder why that is? These little ones, especially, never want to leave my side...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0074-32",
   "jp": "ああ、それでいつも一緒なんですね。",
-  "en": "",
+  "en": "Ah, so that's why you're always together.",
   "box": "message"
  },
  {
   "id": "ev0074-33",
   "jp": "{family}君は、動物はお好きですか？",
-  "en": "",
+  "en": "Do you like animals, {family}-kun?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0074-34",
   "jp": "イヌが好きですね。人懐っこくて賢くて‥‥。\\nもし、飼える環境があったら絶対に飼ってますよ。",
-  "en": "",
+  "en": "I like dogs. They're friendly and smart... If I lived somewhere I could keep one, I definitely would.",
   "box": "message"
  },
  {
   "id": "ev0074-35",
   "jp": "うふふ、毎日の散歩は大変かもしれませんけど、\\n頼もしいパートナーですわね。",
-  "en": "",
+  "en": "Ufufu, the daily walks might be a lot of work, but a dog makes a dependable partner, doesn't it?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0074-39",
   "jp": "えっ？　あ‥‥ごめんなさい、アレクサンドロス。\\nあなたも頼もしいパートナーですわ。",
-  "en": "",
+  "en": "Oh? Ah... I am sorry, Alexandros. You are a dependable partner, too.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0074-41",
   "jp": "はいはい、わかってますわ。うふふ。",
-  "en": "",
+  "en": "Yes, yes, I know. Ufufu.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0074-42",
   "jp": "（‥‥犬猿の仲って、こーゆーことなのかな？）",
-  "en": "",
+  "en": "(...So it's not just cats and dogs that don't get along. It's monkeys and dogs, too?)",
   "box": "message"
  },
  {
   "id": "ev0074-43",
   "jp": "ネコが好きですね。気まぐれで無愛想だけど、\\nそこがなんとも言えない魅力だったりするわけで。",
-  "en": "",
+  "en": "I like cats. They're moody and standoffish, but that's part of their charm. I can't quite put it into words.",
   "box": "message"
  },
  {
   "id": "ev0074-44",
   "jp": "うふふ、自由に生きる子たちですからね。\\nでも、意外と感情豊かなんですよ？",
-  "en": "",
+  "en": "Ufufu, they are free spirits, after all. But they have richer emotions than you might think, you know?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0074-45",
   "jp": "へえー、そうなんですか。",
-  "en": "",
+  "en": "Huh, is that right?",
   "box": "message"
  },
  {
   "id": "ev0074-46",
   "jp": "オウムがいいですね。言葉を覚えるのはもちろん、\\n寿命がある程度長いですし‥‥。",
-  "en": "",
+  "en": "I'd go for a parrot. They can learn words, of course, and they live a fairly long time, too...",
   "box": "message"
  },
  {
   "id": "ev0074-47",
   "jp": "確かにお別れは寂しいですものね‥‥。",
-  "en": "",
+  "en": "It is true that parting is sad, isn't it...?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0074-51",
   "jp": "えっ‥‥寿命は長さではなくて、\\nどれだけ充実して生きたかという質だ、ですか。",
-  "en": "",
+  "en": "Oh...? Life is not about how long it is, but about its quality, and how fully you have lived it?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0074-52",
   "jp": "‥‥そうですわね。\\nプトレマイオスの言う通りですわね。",
-  "en": "",
+  "en": "...Yes, indeed. It is just as you say, Ptolemaios.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0074-53",
   "jp": "（すげー奴だな、プトレマイオスって‥‥。）",
-  "en": "",
+  "en": "(Man, Ptolemaios is really something...)",
   "box": "message"
  },
  {
   "id": "ev0074-54",
   "jp": "もうすぐ閉館時間ですから、そろそろ出ましょうか。",
-  "en": "",
+  "en": "It is nearly closing time, so shall we be on our way?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0074-56",
   "jp": "うわっ、なんだ！？",
-  "en": "",
+  "en": "Whoa, what's that!?",
   "box": "message"
  },
  {
   "id": "ev0074-57",
   "jp": "{family}君、早く机の下へ！",
-  "en": "",
+  "en": "{family}-kun, get under the desk, quickly!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0074-59",
   "jp": "えっ？　あ、はい‥‥！",
-  "en": "",
+  "en": "Huh? Ah, okay...!",
   "box": "message"
  },
  {
   "id": "ev0074-60",
   "jp": "って、うわあああーーー！？\\n（本の雪崩！？　つーか、本棚がこっちに！？）",
-  "en": "",
+  "en": "Wait, uwaaaaah!? (An avalanche of books!? And the bookshelf's coming this way, too!?)",
   "box": "message"
  },
  {
   "id": "ev0074-61",
   "jp": "（本と巨大な本棚の下敷きになった僕が\\n　救出されたのは、夜の８時過ぎだった。）",
-  "en": "",
+  "en": "(I got buried under the books and a giant bookshelf, and it was past 8 at night when they rescued me.)",
   "box": "message"
  },
  {
   "id": "ev0074-62",
   "jp": "（‥‥にしても、これだけの事故にも関わらず、\\n　軽い打撲と擦り傷で済んだのはラッキーかもな。）",
-  "en": "",
+  "en": "(...Still, for an accident that big, maybe I was lucky to get away with a few light bruises and scrapes.)",
   "box": "message"
  },
  {
   "id": "ev0074-63",
   "jp": "（むしろ、無傷だった呉尾先輩の方が\\n　僕よりもつらそうな顔してたけど。）",
-  "en": "",
+  "en": "(If anything, Kureo-senpai looked like she was hurting more than I was, and she didn't have a scratch on her.)",
   "box": "message"
  },
  {
   "id": "ev0074-154",
   "jp": "イヌが好きです",
-  "en": "",
+  "en": "I like dogs",
   "box": "choice"
  },
  {
   "id": "ev0074-155",
   "jp": "ネコが好きです",
-  "en": "",
+  "en": "I like cats",
   "box": "choice"
  },
  {
   "id": "ev0074-156",
   "jp": "オウムが好きです",
-  "en": "",
+  "en": "I like parrots",
   "box": "choice"
  }
 ]

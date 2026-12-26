@@ -2,108 +2,108 @@
  {
   "id": "ev0626-23",
   "jp": "やあ。二人とも、お疲れさま。\\nどうしたの？",
-  "en": "",
+  "en": "Hey, you two, good work today. What's going on?",
   "box": "message"
  },
  {
   "id": "ev0626-25",
   "jp": "あっ、{given}くん、お疲れさまだよ。",
-  "en": "",
+  "en": "Ah, {given}-kun, good work today!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0626-28",
   "jp": "河遠さんにトレーニング方法について\\nアドバイスしていた所なんだ。",
-  "en": "",
+  "en": "I was just giving Kawato-san some advice on training methods.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0626-30",
   "jp": "トレーニングって‥‥史緒ちゃん、\\n身体を鍛えるのかい？",
-  "en": "",
+  "en": "Training? ...Shio-chan, are you going to work out?",
   "box": "message"
  },
  {
   "id": "ev0626-31",
   "jp": "うん！\\nヴァイスシュヴァルツの上達のためにね！",
-  "en": "",
+  "en": "Yeah! To get better at Weiss Schwarz!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0626-33",
   "jp": "えーと、史緒ちゃん。\\n‥‥カードゲームに体力って必要なの？",
-  "en": "",
+  "en": "Um, Shio-chan. ...Do you really need stamina for a card game?",
   "box": "message"
  },
  {
   "id": "ev0626-34",
   "jp": "{given}くん、馬鹿にするものじゃないぞ。\\nヴァイスシュヴァルツは真剣勝負だ。",
-  "en": "",
+  "en": "{given}-kun, this is no matter for mockery. Weiss Schwarz is a duel in earnest.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0626-35",
   "jp": "真剣勝負に必要なものは、\\n気持ちを強く持ち、己に自信を持つことだ。",
-  "en": "",
+  "en": "What one needs in such a duel is to keep a strong heart, and to have confidence in oneself.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0626-36",
   "jp": "私、ここ一番って所でよわよわになっちゃうんだ。",
-  "en": "",
+  "en": "I always go all wobbly right when it matters the most!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0626-37",
   "jp": "自信を支えるのは、\\n己を鍛えるのに費やした時間が重要なんだ。",
-  "en": "",
+  "en": "And what supports that confidence is the time one has spent on tempering oneself. That is what matters.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0626-38",
   "jp": "美波さんの言うとおりだよ、{given}くん！",
-  "en": "",
+  "en": "It's just like Minami-san says, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0626-39",
   "jp": "だから、これから柴さんに\\nコーチングしてもらうつもりなんだ。",
-  "en": "",
+  "en": "So I'm gonna have Shiba-san coach me from now on!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0626-40",
   "jp": "私の指南は厳しいものになるかもしれない。\\n大丈夫か？",
-  "en": "",
+  "en": "My instruction may prove harsh. Will you be all right?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0626-42",
   "jp": "うん！\\n覚悟はできているよ！",
-  "en": "",
+  "en": "Yeah! I'm ready for anything!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0626-43",
   "jp": "（次の日、史緒ちゃんはカードのシャッフルも\\n　出来ないほどの筋肉痛になってしまったそうだ。）",
-  "en": "",
+  "en": "(I heard that the next day, Shio-chan's muscles were so sore that she couldn't even shuffle her cards.)",
   "box": "message"
  },
  {
   "id": "ev0626-44",
   "jp": "（恐るべし！　柴美波流の特訓法！）",
-  "en": "",
+  "en": "(Minami Shiba's special training method is a force to be reckoned with!)",
   "box": "message"
  }
 ]

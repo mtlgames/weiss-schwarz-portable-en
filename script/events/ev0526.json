@@ -2,123 +2,123 @@
  {
   "id": "ev0526-26",
   "jp": "あ、呉尾先輩、こんにちは。\\nどうしたんですか？",
-  "en": "",
+  "en": "Oh, hello, Kureo-senpai. What's up?",
   "box": "message"
  },
  {
   "id": "ev0526-28",
   "jp": "明朝、お時間ありましたら、\\n一緒にプールで泳ぎませんか？",
-  "en": "",
+  "en": "If you have time tomorrow morning, would you like to go for a swim in the pool with me?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0526-33",
   "jp": "この子たちもあなたと一緒に水浴びしたい、と\\n言っています。",
-  "en": "",
+  "en": "These two say that they want to splash around with you, too.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0526-34",
   "jp": "喜んで！　誘ってくれてありがとうございます！\\n嬉しいです！",
-  "en": "",
+  "en": "I'd love to! Thank you for inviting me! I'm so happy!",
   "box": "message"
  },
  {
   "id": "ev0526-35",
   "jp": "よかった！　誘うの勇気がいりました。\\nでは、明朝。",
-  "en": "",
+  "en": "I am so glad! It took some courage to ask you. Well then, until tomorrow morning.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0526-36",
   "jp": "（楽しみすぎて、一睡もできなかったよ。\\n　遅刻すると悪いし、そろそろプールに行くか。）",
-  "en": "",
+  "en": "(I was looking forward to it so much, I didn't sleep a wink. I'd hate to be late, so I'd better get to the pool.)",
   "box": "message"
  },
  {
   "id": "ev0526-37",
   "jp": "呉尾先輩、早いですね。\\nお待たせしちゃいましたか？",
-  "en": "",
+  "en": "You're early, Kureo-senpai. Did I keep you waiting?",
   "box": "message"
  },
  {
   "id": "ev0526-38",
   "jp": "{family}君、おはようございます！\\n私も今来たところなので、大丈夫ですよ。",
-  "en": "",
+  "en": "Good morning, {family}-kun! I have only just arrived myself, so it is quite all right.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0526-40",
   "jp": "今日はとことん楽しみましょう！",
-  "en": "",
+  "en": "Let's have as much fun as we can today!",
   "box": "message"
  },
  {
   "id": "ev0526-42",
   "jp": "こら！　アレクサンドロス、水かけるのやめろって！",
-  "en": "",
+  "en": "Hey! Alexandros, quit splashing me!",
   "box": "message"
  },
  {
   "id": "ev0526-43",
   "jp": "反撃だ！",
-  "en": "",
+  "en": "Time for a counterattack!",
   "box": "message"
  },
  {
   "id": "ev0526-44",
   "jp": "きゃっ！　冷たーい！",
-  "en": "",
+  "en": "Kyah! It's cooold!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0526-45",
   "jp": "ああ、先輩ごめんなさいです！",
-  "en": "",
+  "en": "Aah, sorry, senpai!",
   "box": "message"
  },
  {
   "id": "ev0526-46",
   "jp": "私も{family}君に反撃しちゃいますよ！",
-  "en": "",
+  "en": "Then I shall counterattack you, too, {family}-kun!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0526-47",
   "jp": "ふー、とっても楽しい時間を過ごせました。\\nこんなにはしゃいだのはの久しぶりです‥‥。",
-  "en": "",
+  "en": "Phew, I had such a lovely time. It has been so long since I let myself go like that...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0526-48",
   "jp": "僕も楽しかったです！\\n今日は誘ってくれてありがとうございました。",
-  "en": "",
+  "en": "I had fun, too! Thank you for inviting me today.",
   "box": "message"
  },
  {
   "id": "ev0526-49",
   "jp": "この学園を離れる前に、\\n素晴らしい思い出が出来ました。",
-  "en": "",
+  "en": "It has given me a wonderful memory before I leave this academy.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0526-52",
   "jp": "（最高に楽しい時間だった。）",
-  "en": "",
+  "en": "(I had the time of my life.)",
   "box": "message"
  },
  {
   "id": "ev0526-53",
   "jp": "（眠気と疲れで日中は爆睡。\\n　天珀さんには怒鳴られっぱなしだったけど。）",
-  "en": "",
+  "en": "(I was so sleepy and worn out, I was dead to the world all day. Ameku-san never stopped yelling at me, though.)",
   "box": "message"
  }
 ]

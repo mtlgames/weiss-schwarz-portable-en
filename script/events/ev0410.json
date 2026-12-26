@@ -2,85 +2,85 @@
  {
   "id": "ev0410-19",
   "jp": "やあ、涼花。\\nよかったら一緒に帰らないか？",
-  "en": "",
+  "en": "Hey, Suzuka. Want to walk home together?",
   "box": "message"
  },
  {
   "id": "ev0410-23",
   "jp": "そうだね。いいよ。",
-  "en": "",
+  "en": "Good idea. Sure.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0410-25",
   "jp": "まだ４時半だってのに、こんなに暗いんだな。",
-  "en": "",
+  "en": "It's only 4:30, and it's already this dark out.",
   "box": "message"
  },
  {
   "id": "ev0410-26",
   "jp": "そりゃあ、もうすぐカボチャの日だからね。",
-  "en": "",
+  "en": "Well, sure, it's almost pumpkin day, after all.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0410-27",
   "jp": "ああ、冬至ね。",
-  "en": "",
+  "en": "Oh, the winter solstice.",
   "box": "message"
  },
  {
   "id": "ev0410-28",
   "jp": "それが過ぎればクリスマス！\\nそして待ちに待ってた冬休みっと！",
-  "en": "",
+  "en": "And once that's over, it's Christmas! And then the winter vacation we've all been waiting for!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0410-30",
   "jp": "そんなに楽しみなんだ。",
-  "en": "",
+  "en": "You're looking forward to it that much, huh?",
   "box": "message"
  },
  {
   "id": "ev0410-31",
   "jp": "だって、寒いと朝起きるのツライじゃない？",
-  "en": "",
+  "en": "I mean, isn't it hard to get up in the morning when it's cold?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0410-33",
   "jp": "ははっ、まあね。",
-  "en": "",
+  "en": "Haha, yeah, I guess.",
   "box": "message"
  },
  {
   "id": "ev0410-34",
   "jp": "それに、家に帰れる唯一の期間だから\\n出される宿題も少ないしね。",
-  "en": "",
+  "en": "Plus, it's the only time we get to go home, so they don't give us much homework, either.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0410-35",
   "jp": "へえ、少ないんだ。そいつは嬉しいな。",
-  "en": "",
+  "en": "Oh, they don't? Well, that's good news.",
   "box": "message"
  },
  {
   "id": "ev0410-36",
   "jp": "でしょでしょ？\\n早く来い来い冬休みぃ♪",
-  "en": "",
+  "en": "Right, right? Winter vacation, come soon, come soooon♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0410-38",
   "jp": "（というような話をしながら、この日は帰った。）",
-  "en": "",
+  "en": "(And that's the kind of thing we talked about as we walked home that day.)",
   "box": "message"
  }
 ]

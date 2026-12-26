@@ -2,137 +2,137 @@
  {
   "id": "ev0595-21",
   "jp": "{given}くん。\\nカードゲーム、しよ！",
-  "en": "",
+  "en": "{given}-kun. Let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0595-25",
   "jp": "やあ、史緒ちゃん。　いつも僕を誘ってくれるけど、\\n他に遊んでくれるお友達はいないのかな？",
-  "en": "",
+  "en": "Hey, Shio-chan. You're always inviting me, but don't you have any other friends who'll play with you?",
   "box": "message"
  },
  {
   "id": "ev0595-27",
   "jp": "ともだち？\\nともだちならいっぱいいるよ～♪",
-  "en": "",
+  "en": "Friends? I've got tons and tons of friends♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0595-28",
   "jp": "だって、一度カードゲームしたら、\\nみんなともだちだからね。",
-  "en": "",
+  "en": "'Cause once we've played a card game together, everybody's my friend!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0595-29",
   "jp": "（いっそ清々しいほどのオープンマインドだな。）",
-  "en": "",
+  "en": "(Her mind's so wide open, it's downright refreshing.)",
   "box": "message"
  },
  {
   "id": "ev0595-30",
   "jp": "{given}くんの、「幼なじみ{i:ea4f}」の\\n涼花ちゃんとも仲いいよ～♪",
-  "en": "",
+  "en": "I'm good friends with your \"childhood friend{i:ea4f}\" Suzuka-chan too, {given}-kun♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0595-31",
   "jp": "あ、噂をすれば涼花ちゃんだ！\\nおーい、涼花ちゃ～ん。",
-  "en": "",
+  "en": "Oh, speak of the devil, it's Suzuka-chan! Heeey, Suzuka-chaaan!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0595-33",
   "jp": "あら、史緒ちゃんに{given}くん。\\n何かご用？",
-  "en": "",
+  "en": "Oh, Shio-chan and {given}-kun. Did you need something?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0595-35",
   "jp": "ねえねえ、涼花ちゃん。\\n涼花ちゃんと私、ともだちだよね～？",
-  "en": "",
+  "en": "Hey, hey, Suzuka-chan. You and me are friends, riiight?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0595-36",
   "jp": "うん♪　もちろんそうだよ。",
-  "en": "",
+  "en": "Yep♪ Of course we are.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0595-37",
   "jp": "えへへ、うれしいなあ。",
-  "en": "",
+  "en": "Ehehe, that makes me so happy!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0595-38",
   "jp": "史緒ちゃん、ともだちいっぱいなんだよね。",
-  "en": "",
+  "en": "You've got lots and lots of friends, don't you, Shio-chan?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0595-39",
   "jp": "うん、こないだもカードゲームでいっぱい対戦して、\\nお礼にレアカードいっぱいあげちゃった♪",
-  "en": "",
+  "en": "Yeah! Just the other day I played a whole bunch of card games, and gave away a whole bunch of rare cards as thanks♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0595-40",
   "jp": "（え！　もしかして、\\n　対戦相手からカードを巻き上げられてる！？）",
-  "en": "",
+  "en": "(What!? Don't tell me her opponents are fleecing her for her cards!?)",
   "box": "message"
  },
  {
   "id": "ev0595-41",
   "jp": "さすが史緒ちゃん、太っ腹だね！",
-  "en": "",
+  "en": "That's our Shio-chan! You're so big-hearted!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0595-42",
   "jp": "やだなあ、涼花ちゃん。　レディーに向かって\\n太っ腹はないんじゃな～い？",
-  "en": "",
+  "en": "Aww, come on, Suzuka-chan. You don't go calling any part of a lady 'big,' do youuu?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0595-43",
   "jp": "ごめんごめん、許してー。　この通り！",
-  "en": "",
+  "en": "Sorry, sorry, forgive meee! I'm begging you!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0595-44",
   "jp": "全然オッケーだよ！",
-  "en": "",
+  "en": "It's totally okay!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0595-45",
   "jp": "あはは、良かったぁ。",
-  "en": "",
+  "en": "Ahaha, what a relief.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0595-48",
   "jp": "（本人が楽しそうだからいいけど、たちの悪い\\n　「ともだち」にカモられてないか心配だなあ。）",
-  "en": "",
+  "en": "(It's fine as long as she's having fun, but I'm worried some nasty \"friends\" are playing her for a sucker.)",
   "box": "message"
  }
 ]

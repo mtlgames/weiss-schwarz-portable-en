@@ -2,305 +2,305 @@
  {
   "id": "ev0294-29",
   "jp": "（はっ！　今、意識が飛んでたような‥‥。\\n　結局、昨日は一睡もできなかったからなあ‥‥。）",
-  "en": "",
+  "en": "(Hah! I think I just blacked out for a second... In the end, I didn't get a wink of sleep last night...)",
   "box": "message"
  },
  {
   "id": "ev0294-30",
   "jp": "（いかん、いかんぞ！　こんな事じゃ。\\n　気合‥‥入れないと！）",
-  "en": "",
+  "en": "(No, this is no good! Not like this. I've got to... fire myself up!)",
   "box": "message"
  },
  {
   "id": "ev0294-31",
   "jp": "（ええーい、しっかりしろ、自分！\\n　{kishi}と戦う前に自分に負けてどーすんだっての！）",
-  "en": "",
+  "en": "(Aaargh, get it together, me! What good is it if I lose to myself before I even fight {kishi}!?)",
   "box": "message"
  },
  {
   "id": "ev0294-32",
   "jp": "おはようございます、襟沢先輩‥‥。",
-  "en": "",
+  "en": "Good morning, Erizawa-senpai...",
   "box": "message"
  },
  {
   "id": "ev0294-34",
   "jp": "ああ、おはよう。\\n‥‥って、おい。ずいぶん眠そうだな？",
-  "en": "",
+  "en": "Yeah, mornin'. ...Wait, hey. Ya look pretty damn sleepy.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-36",
   "jp": "実は、昨日の夜は眠れなくて‥‥。",
-  "en": "",
+  "en": "The truth is, I couldn't sleep last night...",
   "box": "message"
  },
  {
   "id": "ev0294-37",
   "jp": "ったく、しょうがねーなあ。",
-  "en": "",
+  "en": "Sheesh, what am I gonna do with ya?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-40",
   "jp": "とにかく、本番じゃ頼むぜ？\\n気ぃ抜いたら承知しねーかんな！？",
-  "en": "",
+  "en": "Anyway, I'm countin' on ya when it's time for the real thing, okay? If ya slack off, you'll answer to me, got it!?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-42",
   "jp": "は、はいっ！\\n（うおっ、先輩の喝のおかげで目が覚めたよ。）",
-  "en": "",
+  "en": "Y-Yes, ma'am! (Whoa, senpai's pep talk woke me right up.)",
   "box": "message"
  },
  {
   "id": "ev0294-43",
   "jp": "だ、大丈夫です！\\n若いんですから、ひと晩くらい寝なくたって‥‥。",
-  "en": "",
+  "en": "I-I'm fine! I'm young, so what's one night without sleep...?",
   "box": "message"
  },
  {
   "id": "ev0294-44",
   "jp": "ははは、なんだ、{p1}、寝てねーのかよ。",
-  "en": "",
+  "en": "Hahaha, what, ya didn't sleep, {p1}?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-46",
   "jp": "なにも笑うこたぁないでしょう！？\\nひでーなあ‥‥。",
-  "en": "",
+  "en": "You don't have to laugh at me, do you!? That's just mean...",
   "box": "message"
  },
  {
   "id": "ev0294-47",
   "jp": "悪りぃ悪りぃ。\\n‥‥でも、そんなんでホントに大丈夫か？",
-  "en": "",
+  "en": "My bad, my bad. ...But are ya really gonna be okay like that?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-49",
   "jp": "大丈夫ったら、大丈夫です！",
-  "en": "",
+  "en": "When I say I'm fine, I'm fine!",
   "box": "message"
  },
  {
   "id": "ev0294-50",
   "jp": "そっか。\\n‥‥んじゃ、今日は頼むぜ、{p1}！",
-  "en": "",
+  "en": "Yeah? ...All right, I'm countin' on ya today, {p1}!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-52",
   "jp": "は、はいっ！\\n（とにかく、気合で乗り切るっきゃねーな！）",
-  "en": "",
+  "en": "Y-Yes, ma'am! (Anyway, I'll just have to get through this on sheer willpower!)",
   "box": "message"
  },
  {
   "id": "ev0294-53",
   "jp": "襟沢先輩にお願いがあります！",
-  "en": "",
+  "en": "Erizawa-senpai, I have a favor to ask you!",
   "box": "message"
  },
  {
   "id": "ev0294-54",
   "jp": "ん、あたしに？　なんだよ、言ってみ。",
-  "en": "",
+  "en": "Hm, me? What is it? Spit it out.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-56",
   "jp": "気合を一発、入れてください！",
-  "en": "",
+  "en": "Please knock some fighting spirit into me! Just one good one!",
   "box": "message"
  },
  {
   "id": "ev0294-57",
   "jp": "き、気合～っ！？　どーしたんだ、急に？",
-  "en": "",
+  "en": "F-Fightin' spiriiit!? What's gotten into ya all of a sudden?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-59",
   "jp": "今日のことが心配で寝れなかった、\\nたるんだ自分の目を覚まして欲しいんです！",
-  "en": "",
+  "en": "I was so worried about today that I couldn't sleep. I've gone soft, and I want you to wake me up!",
   "box": "message"
  },
  {
   "id": "ev0294-60",
   "jp": "おっ、いいねえ、そーゆーノリ！\\nあたしも１回やってみたかったんだよね～。",
-  "en": "",
+  "en": "Ooh, nice, I like where this is goin'! I always wanted to try that ooonce.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-62",
   "jp": "んじゃ、行くぞ。",
-  "en": "",
+  "en": "All right, here goes.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-64",
   "jp": "お願いします！",
-  "en": "",
+  "en": "Yes, please!",
   "box": "message"
  },
  {
   "id": "ev0294-65",
   "jp": "てぁっ！",
-  "en": "",
+  "en": "Hyah!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-67",
   "jp": "いちちちち‥‥。あ、ありがとうございます！\\n（シャ、シャレになんねー破壊力‥‥。）",
-  "en": "",
+  "en": "Ow-ow-ow-ow... Th-Thank you very much! (Th-That kind of destructive power is no joke...)",
   "box": "message"
  },
  {
   "id": "ev0294-68",
   "jp": "‥‥さて、最強の敵さん、\\nあんまり待たせちゃ悪いよな‥‥。",
-  "en": "",
+  "en": "...Now then, be a shame to keep the strongest enemy of all waitin' too long...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-70",
   "jp": "そっスねえ。\\n‥‥じゃあ、そろそろ行きますか！",
-  "en": "",
+  "en": "Sure would. ...Well, shall we get going?",
   "box": "message"
  },
  {
   "id": "ev0294-77",
   "jp": "テメーもヘルト・ゼーレンも、\\nあたしらがぶっ倒してやる！　覚悟しときな！",
-  "en": "",
+  "en": "You and Held Seelen both, we're gonna beat the crap outta ya! Better be ready for it!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-79",
   "jp": "フ‥‥威勢がいいな、襟沢英。",
-  "en": "",
+  "en": "Hmph... You talk big, Ei Erizawa.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0294-81",
   "jp": "だが、俺は知ってるぞ。\\nそれが怖さ隠しだということを。",
-  "en": "",
+  "en": "But I know the truth. You do it to hide your fear.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0294-85",
   "jp": "父親からヘルト・ゼーレンの話を\\n聞かされ続けてきたお前が恐怖を感じない訳がない。",
-  "en": "",
+  "en": "Your father told you of Held Seelen over and over. There is no way you do not feel terror.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0294-87",
   "jp": "おあいにく様。今のあたしは無敵なんだよ。",
-  "en": "",
+  "en": "Too bad for you. Right now, I'm invincible.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-89",
   "jp": "最強のパートナーがいるからね！",
-  "en": "",
+  "en": "'Cause I got the strongest partner there is!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-91",
   "jp": "なるほど。舎弟を持つことで、一匹狼の強さから\\nリーダーの強さへと変わったということか。",
-  "en": "",
+  "en": "I see. By taking on a lackey, you traded the strength of a lone wolf for the strength of a leader.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0294-93",
   "jp": "いや、だから、舎弟じゃねーし！",
-  "en": "",
+  "en": "Like I keep saying, I'm not her lackey!",
   "box": "message"
  },
  {
   "id": "ev0294-94",
   "jp": "つーか、おい、{kishi}！\\nお前にはパートナーがいないのか？",
-  "en": "",
+  "en": "Anyway, hey, {kishi}! Don't you have a partner?",
   "box": "message"
  },
  {
   "id": "ev0294-95",
   "jp": "ま、卒業式をぶち壊したお前に味方する奴、\\nいるわきゃないか。",
-  "en": "",
+  "en": "Well, you did wreck the graduation ceremony. Guess nobody'd be on your side after that.",
   "box": "message"
  },
  {
   "id": "ev0294-96",
   "jp": "言っとくが、この会場に誰ひとり観客は来ないぜ！",
-  "en": "",
+  "en": "Just so you know, not one single spectator's coming to this place!",
   "box": "message"
  },
  {
   "id": "ev0294-97",
   "jp": "ヘルト・ゼーレンは何をするか、わかんねーからな。\\nあたしらが全校生徒に根回ししておいたのさ！",
-  "en": "",
+  "en": "No tellin' what Held Seelen's gonna do, see. So we got the word out to every student in the school ahead of time!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0294-100",
   "jp": "まあ、用心深いこと。\\nその危機回避能力の高さ、敬服しちゃうわ。",
-  "en": "",
+  "en": "My, how cautious of you. I've just got to admire that talent for dodging danger.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0294-107",
   "jp": "私もここのＯＧ。\\n問題はないはずよねェ、{family}君？",
-  "en": "",
+  "en": "I'm an alumna of this place too. So there shouldn't be any problem, riiight, {family}-kun?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0294-109",
   "jp": "へへっ、もちろん大歓迎ですよ。",
-  "en": "",
+  "en": "Heheh, of course not. You're more than welcome.",
   "box": "message"
  },
  {
   "id": "ev0294-110",
   "jp": "だって、ふたり揃って、その腐った性根‥‥\\n叩き直してやれるんですからね！",
-  "en": "",
+  "en": "I mean, now I get to take those rotten souls of yours... and beat them both back into shape together!",
   "box": "message"
  },
  {
   "id": "ev0294-197",
   "jp": "実は眠れなくて‥‥",
-  "en": "",
+  "en": "Truth is, I couldn't sleep...",
   "box": "choice"
  },
  {
   "id": "ev0294-198",
   "jp": "だ、大丈夫です！",
-  "en": "",
+  "en": "I-I'm fine!",
   "box": "choice"
  },
  {
   "id": "ev0294-199",
   "jp": "気合、入れてください",
-  "en": "",
+  "en": "Knock some spirit into me",
   "box": "choice"
  }
 ]

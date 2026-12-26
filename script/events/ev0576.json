@@ -2,73 +2,73 @@
  {
   "id": "ev0576-19",
   "jp": "襟沢先輩、こんにちは。",
-  "en": "",
+  "en": "Hello, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0576-23",
   "jp": "ああ。{p1}だっけ？",
-  "en": "",
+  "en": "Yeah. {p1}, was it?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0576-25",
   "jp": "ちょっと先輩に聞きたいんですけど、\\n先輩の嫌いなタイプってどんな人ですか？",
-  "en": "",
+  "en": "There's something I'd like to ask you, senpai. What type of person do you hate?",
   "box": "message"
  },
  {
   "id": "ev0576-26",
   "jp": "はあ？\\n何でお前にそんなこと言わなきゃなんねーんだよ。",
-  "en": "",
+  "en": "Hahh? Why the hell do I gotta tell you that?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0576-27",
   "jp": "後学の為にですよ。いいじゃないですか。\\n減るモンじゃないし、教えてくださいよ。",
-  "en": "",
+  "en": "For future reference. Come on, it won't cost you anything, so please tell me.",
   "box": "message"
  },
  {
   "id": "ev0576-28",
   "jp": "ったく、調子イイ奴だな、お前は。\\nそうだな‥‥。",
-  "en": "",
+  "en": "Jeez, you're a real smooth talker, ain't ya. Lemme see...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0576-29",
   "jp": "何事も他人と一緒じゃないと気がすまない。\\nそういう奴っているだろ？　アレが嫌だね。",
-  "en": "",
+  "en": "Y'know the kind that can't stand it unless they do everything together with everybody else? I can't stand them.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0576-30",
   "jp": "何で連れだってトイレに行かなきゃなんねんだよ。\\n馬鹿かって思うね。",
-  "en": "",
+  "en": "Why the hell do ya gotta go to the bathroom in a group? Makes me wonder if they're stupid.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0576-31",
   "jp": "ははは。いますね、そういう人って。\\nありがとうございました。",
-  "en": "",
+  "en": "Hahaha. There really are people like that, aren't there? Thank you very much.",
   "box": "message"
  },
  {
   "id": "ev0576-32",
   "jp": "はあ、たりーな。",
-  "en": "",
+  "en": "Haah, what a drag.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0576-34",
   "jp": "（先輩を昼食に誘おうと思ったけど、\\n　やめて正解だったかも‥‥。）",
-  "en": "",
+  "en": "(I was going to invite senpai to lunch, but maybe I was right not to...)",
   "box": "message"
  }
 ]

@@ -2,155 +2,155 @@
  {
   "id": "ev0664-19",
   "jp": "（はあ‥‥、今月は無駄使いしないように\\n　気をつけないとな‥‥。）",
-  "en": "",
+  "en": "(Sigh... I've got to be careful not to waste any money this month...)",
   "box": "message"
  },
  {
   "id": "ev0664-23",
   "jp": "{given}、どうかしたのか？\\n顔から気が抜けておるぞ。",
-  "en": "",
+  "en": "Is something the matter, {given}? All the life has gone out of your face.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0664-25",
   "jp": "ああ、アリアか‥‥。\\n無駄使いの空しさについて、ちょっと考えててね。",
-  "en": "",
+  "en": "Oh, Aria... I was just thinking about how empty it feels to waste money.",
   "box": "message"
  },
  {
   "id": "ev0664-26",
   "jp": "無駄使いとな？　つまり、所持金が\\n必要な金額に達していないということか。",
-  "en": "",
+  "en": "Waste money, you say? In other words, the money you have does not come to the amount you need?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0664-27",
   "jp": "まあ、そんなとこ。\\n買いたいものって色々あるからさ。",
-  "en": "",
+  "en": "Yeah, something like that. There are all kinds of things I want to buy, you know?",
   "box": "message"
  },
  {
   "id": "ev0664-28",
   "jp": "ならば安心するがよい。\\nわたしが対策を講じてやろう。",
-  "en": "",
+  "en": "Then you may rest easy. I shall devise a countermeasure for you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0664-29",
   "jp": "対策？　それってどんなこと？\\n（乗っちゃいけない気もするが‥‥正直気になる。）",
-  "en": "",
+  "en": "A countermeasure? Like what? (I feel like I shouldn't go along with this... but honestly, I'm curious.)",
   "box": "message"
  },
  {
   "id": "ev0664-30",
   "jp": "{given}よ、そなたの有り金\\n今すぐ全部わたしに寄こすのだ。",
-  "en": "",
+  "en": "{given}, hand over to me all the money you have, right now.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0664-32",
   "jp": "ぜ、全額って‥‥。\\n無一文になっちゃうじゃないか！",
-  "en": "",
+  "en": "A-All of it...? But then I'd be flat broke!",
   "box": "message"
  },
  {
   "id": "ev0664-33",
   "jp": "なにも案ずることはない。\\n１０年後には天文学的数値にして返してやる。",
-  "en": "",
+  "en": "There is nothing to fear. In 10 years, I shall return it to you as an astronomical figure.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0664-34",
   "jp": "天文学的数値！？",
-  "en": "",
+  "en": "An astronomical figure!?",
   "box": "message"
  },
  {
   "id": "ev0664-35",
   "jp": "そうであるぞ。そなたを、\\n世界一の金持ちにすることも可能だ。",
-  "en": "",
+  "en": "Just so. It is even possible to make you the richest man in the world.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0664-37",
   "jp": "でも、日々の生活もあるし‥‥。\\nいきなりは‥‥。",
-  "en": "",
+  "en": "But I've got day-to-day living to think about, too... It's kind of sudden...",
   "box": "message"
  },
  {
   "id": "ev0664-38",
   "jp": "まあ、それはそうではあるな。",
-  "en": "",
+  "en": "Well, that is true enough.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0664-40",
   "jp": "あの、アリア？\\n少しだけ渡すってことは出来ない？",
-  "en": "",
+  "en": "Um, Aria? Couldn't I give you just a little?",
   "box": "message"
  },
  {
   "id": "ev0664-41",
   "jp": "うーむ‥‥‥‥。",
-  "en": "",
+  "en": "Hmmm......",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0664-43",
   "jp": "無理だ。元手が少なすぎると、\\nいくら倍加してもたかが知れておる。",
-  "en": "",
+  "en": "Impossible. If the capital is too small, then however many times it is doubled, it will not amount to much.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0664-44",
   "jp": "ち、ちなみにさ‥‥\\nどれだけあれば、相談に応じてくれるの？",
-  "en": "",
+  "en": "J-Just out of curiosity... how much would I need before you'd consider it?",
   "box": "message"
  },
  {
   "id": "ev0664-45",
   "jp": "そうだな、最低でも１０００万程度。\\n全財産となれば、それくらいは楽に出るであろう？",
-  "en": "",
+  "en": "Let me see, 10 million yen or so, at the very least. If it is your entire fortune, you can put up that much with ease, yes?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0664-46",
   "jp": "それ無理―っ！！",
-  "en": "",
+  "en": "That's impossible!!",
   "box": "message"
  },
  {
   "id": "ev0664-47",
   "jp": "（庶民の僕には、そんなお金\\n　ポンと出せないよ、アリア‥‥。）",
-  "en": "",
+  "en": "(I'm just a commoner. I can't cough up that kind of money just like that, Aria...)",
   "box": "message"
  },
  {
   "id": "ev0664-48",
   "jp": "（しかし、アリアって\\n　いろんなことができちゃうなあ。）",
-  "en": "",
+  "en": "(Still, Aria really can do all sorts of things, huh?)",
   "box": "message"
  },
  {
   "id": "ev0664-49",
   "jp": "（まるで魔法を使ったみたいなことを\\n　実現できるなんて、ちょっとカッコイイよな。）",
-  "en": "",
+  "en": "(Being able to pull off things that seem like magic is kind of cool.)",
   "box": "message"
  },
  {
   "id": "ev0664-50",
   "jp": "（その手段を不問にすればの話だけど‥‥。）",
-  "en": "",
+  "en": "(As long as you don't question her methods, that is...)",
   "box": "message"
  }
 ]

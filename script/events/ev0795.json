@@ -2,117 +2,117 @@
  {
   "id": "ev0795-22",
   "jp": "{given}さんって、\\n私服でＴシャツは着るんすか？",
-  "en": "",
+  "en": "{given}-san, do ya wear T-shirts as casual clothes?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0795-26",
   "jp": "Ｔシャツ？　うん、便利だし楽だし\\nそれなりには持ってるよ。それが？",
-  "en": "",
+  "en": "T-shirts? Yeah, they're handy and comfortable, so I've got a fair number of them. Why?",
   "box": "message"
  },
  {
   "id": "ev0795-28",
   "jp": "なんですとぉ！",
-  "en": "",
+  "en": "Say whaaat!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0795-30",
   "jp": "（え、それって驚くところなの！？）",
-  "en": "",
+  "en": "(Huh? Is that something to be shocked about!?)",
   "box": "message"
  },
  {
   "id": "ev0795-31",
   "jp": "で、ではっ！　その中に日本語以外の\\n文字がプリントされたものとかあったり！？",
-  "en": "",
+  "en": "Th-Then! Do any of 'em have writin' on 'em that isn't in Japanese!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0795-32",
   "jp": "うーん、そういう系は確かなかったかなあ‥‥。\\n無地とか簡単なガラものとかが主だし。",
-  "en": "",
+  "en": "Hmm, I don't think I have any like that... Mine are mostly plain or have simple patterns.",
   "box": "message"
  },
  {
   "id": "ev0795-33",
   "jp": "そうでおじゃったか。\\nいやあ、それなら安心でおじゃる。",
-  "en": "",
+  "en": "Is that so, m'lord. Ahh, then I may set my mind at ease, m'lord.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0795-34",
   "jp": "え？　なにがさ‥‥なんの話？",
-  "en": "",
+  "en": "Huh? About what...? What are you talking about?",
   "box": "message"
  },
  {
   "id": "ev0795-35",
   "jp": "実は‥‥ついさっき、こんな画像を\\n見つけてしまってですね…‥はい。",
-  "en": "",
+  "en": "The truth is... Just now, I came across this picture, ya see...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0795-36",
   "jp": "あ、ありがとう。\\nなんだろ‥‥あ！　あー、なるほど‥‥。",
-  "en": "",
+  "en": "Oh, thanks. What is it...? Oh! Ohhh, I see...",
   "box": "message"
  },
  {
   "id": "ev0795-37",
   "jp": "（そこには、『哀羅武勇』とデカデカと\\n　書かれたＴシャツを着た外国の人の写真が。）",
-  "en": "",
+  "en": "(It's a photo of a foreigner in a T-shirt with \"I love you\" written on it in huge, tough-looking kanji.)",
   "box": "message"
  },
  {
   "id": "ev0795-38",
   "jp": "デザイン重視でＴシャツを選んで、\\nこのような事態に陥ってないか心配だったんですわ。",
-  "en": "",
+  "en": "I was worried ya might've picked a T-shirt for the design and ended up in the same kinda mess.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0795-39",
   "jp": "そうだね、他国語の意味が分からないで、\\n知らずにエライこと書かれてるTシャツ着てる人‥‥",
-  "en": "",
+  "en": "Yeah, some people don't understand the foreign words, and they wear a T-shirt without knowing it says something awful...",
   "box": "message"
  },
  {
   "id": "ev0795-40",
   "jp": "たまにいるもんね。",
-  "en": "",
+  "en": "You do see that sometimes.",
   "box": "message"
  },
  {
   "id": "ev0795-41",
   "jp": "そうなんすよ。ロシア語でかな～りヤバげなことが\\n書かれたＴシャツ着てる人の画像もあったっす。",
-  "en": "",
+  "en": "Ya sure do. I even saw a picture of somebody in a T-shirt that said somethin' preeetty bad in Russian.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0795-42",
   "jp": "もう‥‥なんちゅーか、\\nいたたまれなくて‥‥はい。",
-  "en": "",
+  "en": "It was just... how do I put it... I couldn't bear to look... Yeah...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0795-43",
   "jp": "そっか‥‥僕も気をつけないと‥‥。",
-  "en": "",
+  "en": "I see... I'll have to be careful, too...",
   "box": "message"
  },
  {
   "id": "ev0795-44",
   "jp": "（‥‥と、日常に潜む恐怖？　を\\n　{eg}と語った休み時間だった。）",
-  "en": "",
+  "en": "(...And so I spent the break talking with {eg} about the horrors(?) lurking in everyday life.)",
   "box": "message"
  }
 ]

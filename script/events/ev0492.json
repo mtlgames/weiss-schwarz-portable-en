@@ -2,46 +2,46 @@
  {
   "id": "ev0492-25",
   "jp": "調子はどうだ？\\nこの学園にもかなり慣れ親しんできたんじゃないか？",
-  "en": "",
+  "en": "How are you faring? You must have grown quite used to this academy by now.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0492-26",
   "jp": "おかげさまで。\\n何とか付いていっているよ。",
-  "en": "",
+  "en": "Yeah, thanks to you. I'm managing to keep up somehow.",
   "box": "message"
  },
  {
   "id": "ev0492-27",
   "jp": "君は頑張っていると思うぞ。\\nヴァイスシュヴァルツの腕も上達しているようだし。",
-  "en": "",
+  "en": "I believe you are working hard. You seem to be improving at Weiss Schwarz as well.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0492-28",
   "jp": "学園に来て初めて触れたわけだからね。\\nもっともっと精進しなきゃと思っているよ。",
-  "en": "",
+  "en": "Well, I'd never touched it before I came to this academy. I know I've got to train a whole lot more.",
   "box": "message"
  },
  {
   "id": "ev0492-29",
   "jp": "その意気だ。\\n修練を怠るなよ。",
-  "en": "",
+  "en": "That is the spirit. Do not neglect your training.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0492-30",
   "jp": "ありがとう！　柴さん。",
-  "en": "",
+  "en": "Thanks, Shiba-san!",
   "box": "message"
  },
  {
   "id": "ev0492-31",
   "jp": "では、私はこれで失礼するよ。\\n用があるのでね。",
-  "en": "",
+  "en": "Well then, I shall take my leave. I have business to attend to.",
   "box": "message",
   "speaker": "美波"
  }

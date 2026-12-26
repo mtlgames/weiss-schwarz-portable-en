@@ -2,179 +2,179 @@
  {
   "id": "ev0427-19",
   "jp": "（次の時間は視聴覚室に移動か。\\n　敷地が広いと動くのも大変だよな。）",
-  "en": "",
+  "en": "(Next period's in the audiovisual room, huh? When the campus is this big, just getting around is a lot of work.)",
   "box": "message"
  },
  {
   "id": "ev0427-22",
   "jp": "（あれ‥‥あの後ろ姿って、涼花じゃないか？）",
-  "en": "",
+  "en": "(Huh...? Isn't that Suzuka up ahead?)",
   "box": "message"
  },
  {
   "id": "ev0427-23",
   "jp": "（うん、無視するのもなんだし\\n　声をかけてみるか。）",
-  "en": "",
+  "en": "(Yeah, it'd be weird to just ignore her. I'll go say hi.)",
   "box": "message"
  },
  {
   "id": "ev0427-26",
   "jp": "あっ、{given}くん。ちょうどよかった！",
-  "en": "",
+  "en": "Ah, {given}-kun. Perfect timing!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0427-28",
   "jp": "えっ？　よかったって、なにが？",
-  "en": "",
+  "en": "Huh? Perfect timing for what?",
   "box": "message"
  },
  {
   "id": "ev0427-29",
   "jp": "さっきそこで１０００円拾っちゃったんだけど、\\n職員室に届けてくれないかなあ？",
-  "en": "",
+  "en": "I just found 1000 yen lying over there. Could you turn it in at the faculty room for me?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0427-32",
   "jp": "私のクラス、次の時間、\\n音楽堂に移動しなくちゃならなくて‥‥。",
-  "en": "",
+  "en": "My class has to go all the way to the concert hall for next period...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0427-33",
   "jp": "{given}くんが\\n拾ったことにしちゃっていいから、頼めない？",
-  "en": "",
+  "en": "You can say you're the one who found it, {given}-kun, so could you do me this favor?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0427-35",
   "jp": "‥‥わかった、引き受けるよ。\\n落とした人も困ってるかもしれないしね。",
-  "en": "",
+  "en": "...Okay, I'll do it. Whoever dropped it might be in trouble, after all.",
   "box": "message"
  },
  {
   "id": "ev0427-36",
   "jp": "ありがとう！\\nいいことをした人にはラッキーが来るよ！",
-  "en": "",
+  "en": "Thank you! Good luck comes to people who do good deeds!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0427-38",
   "jp": "ははっ、そうかな‥‥？\\n（頼まれた時点でかなりアンラッキーな気が‥‥。）",
-  "en": "",
+  "en": "Haha, you think so...? (I feel like I got pretty unlucky the moment you asked me...)",
   "box": "message"
  },
  {
   "id": "ev0427-39",
   "jp": "そうだよ、必ずね。\\n‥‥もちろん悪いことした人はその反対。",
-  "en": "",
+  "en": "It does, every time. ...And of course, it's the opposite for people who do bad things.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0427-41",
   "jp": "運の悪い人って、\\n私の嫌いなタイプのひとつなんだよねえ。",
-  "en": "",
+  "en": "You know, people with bad luck are one of the types I can't stand.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0427-43",
   "jp": "えっ、運が悪いだけなのに！？　なぜに！？",
-  "en": "",
+  "en": "Huh? Just for having bad luck!? But why!?",
   "box": "message"
  },
  {
   "id": "ev0427-44",
   "jp": "あれ‥‥？　ずいぶんそこに反応するんだね。",
-  "en": "",
+  "en": "Huh...? That sure got a big reaction out of you.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0427-46",
   "jp": "あ‥‥いや、ちょっと気になるじゃん、理由‥‥。",
-  "en": "",
+  "en": "Ah... No, I mean, anybody would be a little curious why...",
   "box": "message"
  },
  {
   "id": "ev0427-47",
   "jp": "だって、自分までアンラッキーになりそうでしょ？",
-  "en": "",
+  "en": "Because it feels like you'd end up unlucky too, right?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0427-49",
   "jp": "（うおっ、存在自体が迷惑行為なのか！？）",
-  "en": "",
+  "en": "(Whoa, so their very existence is a public nuisance!?)",
   "box": "message"
  },
  {
   "id": "ev0427-50",
   "jp": "あっ、いけない、そろそろ行かなくちゃ！\\nじゃあね、{given}くん！",
-  "en": "",
+  "en": "Ah, oh no, I've got to get going! See you, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0427-53",
   "jp": "（‥‥って、呆けてる場合じゃない！\\n　職員室経由で視聴覚室へ猛ダッシュだ！！）",
-  "en": "",
+  "en": "(...Wait, this is no time to space out! It's a mad dash to the audiovisual room by way of the faculty room!!)",
   "box": "message"
  },
  {
   "id": "ev0427-54",
   "jp": "（‥‥とまあ、大急ぎの迂回ルートを経て、\\n　ギリギリの駆け込みで視聴覚室には間に合った。）",
-  "en": "",
+  "en": "(...And so, after a frantic detour, I ran into the audiovisual room with only seconds to spare.)",
   "box": "message"
  },
  {
   "id": "ev0427-55",
   "jp": "（丁度落とし主が職員室に届け出ていたところで、\\n　無事お金は持ち主の手に戻り、感謝もされた。）",
-  "en": "",
+  "en": "(The owner happened to be in the faculty room reporting it just then, so the money got back to them safely. They even thanked me.)",
   "box": "message"
  },
  {
   "id": "ev0427-56",
   "jp": "（けれど授業後に、駆け込んできた点を天珀さんに\\n　追及され、彼女に雷を落とされてしまう‥‥。）",
-  "en": "",
+  "en": "(But after class, Ameku-san grilled me about running in at the last second, and she really let me have it...)",
   "box": "message"
  },
  {
   "id": "ev0427-57",
   "jp": "（この場合、僕はラッキーだったのか\\n　アンラッキ－だったのか‥‥う～ん‥‥。）",
-  "en": "",
+  "en": "(So in this case, was I lucky, or was I unlucky...? Hmmm...)",
   "box": "message"
  },
  {
   "id": "ev0427-58",
   "jp": "（授業に遅れるのはマズいし、ま、いっか‥‥。）",
-  "en": "",
+  "en": "(It'd be bad to be late for class, so, oh well...)",
   "box": "message"
  },
  {
   "id": "ev0427-59",
   "jp": "（‥‥とまあ、涼花には声をかけずに\\n　まっすぐ視聴覚室へと向かった。）",
-  "en": "",
+  "en": "(...And so, I headed straight for the audiovisual room without calling out to Suzuka.)",
   "box": "message"
  },
  {
   "id": "ev0427-147",
   "jp": "話しかける",
-  "en": "",
+  "en": "Talk to her",
   "box": "choice"
  },
  {
   "id": "ev0427-148",
   "jp": "話しかけない",
-  "en": "",
+  "en": "Don't talk to her",
   "box": "choice"
  }
 ]

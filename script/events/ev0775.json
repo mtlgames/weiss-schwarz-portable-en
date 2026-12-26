@@ -2,103 +2,103 @@
  {
   "id": "ev0775-19",
   "jp": "おはよう、{eg}。\\n隣なんだけど、いい？",
-  "en": "",
+  "en": "Good morning, {eg}. Is the seat next to you free?",
   "box": "message"
  },
  {
   "id": "ev0775-23",
   "jp": "モチのロンっす。\\nささ、ずずずいーとお座りくだされ。",
-  "en": "",
+  "en": "You betcha. Come, come, sit thyself riiight down.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0775-25",
   "jp": "どうも。",
-  "en": "",
+  "en": "Thanks.",
   "box": "message"
  },
  {
   "id": "ev0775-26",
   "jp": "そういえば{given}さん、\\n体育祭で頑張ってたね。",
-  "en": "",
+  "en": "Oh yeah, {given}-san, you worked really hard at the Sports Festival, didn't ya?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0775-27",
   "jp": "え？　見ててくれたんだ。",
-  "en": "",
+  "en": "Huh? You were watching me?",
   "box": "message"
  },
  {
   "id": "ev0775-28",
   "jp": "そりゃあもちろん見たっすよ～、その雄姿！\\n穴が開くほどに！",
-  "en": "",
+  "en": "Well, of course I watched your heroic deeds! So hard I nearly bored a hole in ya!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0775-29",
   "jp": "まあ、自分なりに力は尽くしたつもりだけどね。\\nでも、この学園のレベルの高さを思い知らされたよ。",
-  "en": "",
+  "en": "Well, I think I gave it all I had. But it really brought home to me how high the level is at this academy.",
   "box": "message"
  },
  {
   "id": "ev0775-30",
   "jp": "いやいや、懸命に立ち向かうその姿、\\n決して悪いモノには見えなかったのじゃよ。",
-  "en": "",
+  "en": "Nay, nay. The way ye stood up to it with all yer might was by no means a bad sight, sonny.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0775-31",
   "jp": "ありがとう。そう言ってもらえると嬉しいな。",
-  "en": "",
+  "en": "Thank you. It makes me happy to hear you say that.",
   "box": "message"
  },
  {
   "id": "ev0775-32",
   "jp": "あれ？　そういえば、{eg}の姿、\\n見た記憶がないんだけど‥‥。",
-  "en": "",
+  "en": "Huh? Come to think of it, I don't remember seeing you there, {eg}...",
   "box": "message"
  },
  {
   "id": "ev0775-33",
   "jp": "う、ううむ‥‥実は、調子を悪くしてしまって\\n床に伏しておってな‥‥ゴホッゴホッ。",
-  "en": "",
+  "en": "U-Uhhh... Truth be told, I was feelin' poorly and lay sick in bed, ye see... Cough, cough.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0775-34",
   "jp": "病欠か‥‥なら仕方ないね。\\n{eg}の活躍、見たかったな。",
-  "en": "",
+  "en": "You were out sick...? Then it couldn't be helped. I wish I could've seen you in action, though, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0775-35",
   "jp": "期待させ損になり、申し訳なかですバイ。\\n次の機会があればご期待に応えますバイ！",
-  "en": "",
+  "en": "I'm mighty sorry I got your hopes up for nothin', y'all. If there's a next time, I'll live up to 'em, y'all!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0775-36",
   "jp": "なら期待してるよ。\\nあ、そろそろ食べないと冷めちゃうね。",
-  "en": "",
+  "en": "Then I'll look forward to it. Oh, we'd better eat before it gets cold.",
   "box": "message"
  },
  {
   "id": "ev0775-39",
   "jp": "（ん？　病欠なら僕のこと見られなかったんじゃ？\\n　嘘をついてるようには見えなかったけど‥‥。）",
-  "en": "",
+  "en": "(Hm? If she was out sick, how could she have seen me? She didn't look like she was lying, though...)",
   "box": "message"
  },
  {
   "id": "ev0775-40",
   "jp": "（誰かに録画したのでも、見せてもらったのかな？\\n　‥‥まあ、そんなとこだろう。）",
-  "en": "",
+  "en": "(Maybe somebody recorded it and showed it to her? ...Well, it's probably something like that.)",
   "box": "message"
  }
 ]

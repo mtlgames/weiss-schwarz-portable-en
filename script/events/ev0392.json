@@ -2,135 +2,135 @@
  {
   "id": "ev0392-19",
   "jp": "ふわあ～～‥‥。\\n（昼メシ食べたせいか、眠くなってきた‥‥。）",
-  "en": "",
+  "en": "Fwaaah... (Maybe it's because I just had lunch, but I'm getting sleepy...)",
   "box": "message"
  },
  {
   "id": "ev0392-23",
   "jp": "どうした？　‥‥眠いのか？",
-  "en": "",
+  "en": "What is the matter? ...Are you sleepy?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0392-25",
   "jp": "うん、まあね‥‥。\\n柴さんは食べたあと、こんな感じにならない？",
-  "en": "",
+  "en": "Yeah, a little... Don't you get like this after you eat, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0392-26",
   "jp": "‥‥ないな。常に腹６分目の食事を心掛け、\\n気を張って生活しているからだろうか‥‥？",
-  "en": "",
+  "en": "...I do not. Perhaps it is because I always eat until I am only 60% full, and live with my mind on guard...?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0392-27",
   "jp": "気を張ってばかりいたら疲れない？",
-  "en": "",
+  "en": "Doesn't it wear you out, being on guard all the time?",
   "box": "message"
  },
  {
   "id": "ev0392-28",
   "jp": "そんなことはないぞ。\\n私が慣れているだけかもしれないが‥‥。",
-  "en": "",
+  "en": "Not at all. Though it may only be that I am used to it...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0392-29",
   "jp": "そうだ。体育祭も近いことだし、\\nそれを励みに、気を入れた生活をしてみてはどうだ？",
-  "en": "",
+  "en": "I have it. The Sports Festival is near. Why not take that as your spur, and try living with a firmer spirit?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0392-30",
   "jp": "いや、それ程、\\n体育祭には燃えられないっていうか‥‥。",
-  "en": "",
+  "en": "Well, I'm not really that fired up about the Sports Festival, so...",
   "box": "message"
  },
  {
   "id": "ev0392-31",
   "jp": "情けないことを言うな！\\nたまには意地と根性を見せてみろ。",
-  "en": "",
+  "en": "Do not say such pathetic things! Show some grit and backbone for once.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0392-32",
   "jp": "たまにはって‥‥。\\n（どんだけ軟弱なキャラに見えてんだろ‥‥？）",
-  "en": "",
+  "en": "For once, huh... (Just how big a wimp does she think I am...?)",
   "box": "message"
  },
  {
   "id": "ev0392-33",
   "jp": "うん、それもいいかもね。\\n体育祭までくらいなら、僕にもできそうだし。",
-  "en": "",
+  "en": "Yeah, that might not be a bad idea. Even I could probably manage it until the Sports Festival.",
   "box": "message"
  },
  {
   "id": "ev0392-34",
   "jp": "ああ。\\nとにかく、何事もやってみることが大切だ。",
-  "en": "",
+  "en": "Yes. Whatever it may be, the important thing is to try.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0392-35",
   "jp": "体育祭の競技にも、\\nいい影響を与えるかもしれないからな。",
-  "en": "",
+  "en": "It may even serve you well in the events at the Sports Festival.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0392-36",
   "jp": "そうだね。\\n（柴さん、燃えてるなあ。）",
-  "en": "",
+  "en": "Good point. (Shiba-san sure is fired up.)",
   "box": "message"
  },
  {
   "id": "ev0392-37",
   "jp": "か、考えておくよ‥‥。\\n（実行する可能性は低いと思うけど‥‥。）",
-  "en": "",
+  "en": "I-I'll think about it... (Though the odds of me actually doing it are pretty low...)",
   "box": "message"
  },
  {
   "id": "ev0392-38",
   "jp": "そうか‥‥。\\nまあ、覚悟を決める時間は必要かもしれないな。",
-  "en": "",
+  "en": "I see... Well, perhaps you do need time to steel your resolve.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0392-39",
   "jp": "え‥‥？　あ、うん‥‥。\\n（覚悟がいるんだ、やっぱり‥‥。）",
-  "en": "",
+  "en": "Huh...? Oh, yeah... (So it does take resolve, after all...)",
   "box": "message"
  },
  {
   "id": "ev0392-40",
   "jp": "（体育祭か‥‥。この学園のやることだから、\\n　かなり盛大なものになりそうだよな。）",
-  "en": "",
+  "en": "(The Sports Festival, huh... Knowing this academy, it's bound to be a pretty grand affair.)",
   "box": "message"
  },
  {
   "id": "ev0392-121",
   "jp": "それ程、体育祭には‥‥",
-  "en": "",
+  "en": "Not that into the Sports Festival...",
   "box": "choice"
  },
  {
   "id": "ev0392-122",
   "jp": "それもいいかもね",
-  "en": "",
+  "en": "That might not be bad",
   "box": "choice"
  },
  {
   "id": "ev0392-123",
   "jp": "か、考えておくよ‥‥",
-  "en": "",
+  "en": "I-I'll think about it...",
   "box": "choice"
  }
 ]

@@ -2,116 +2,116 @@
  {
   "id": "ev0573-19",
   "jp": "（‥‥あれ？　襟沢先輩だ。）",
-  "en": "",
+  "en": "(...Huh? It's Erizawa-senpai.)",
   "box": "message"
  },
  {
   "id": "ev0573-22",
   "jp": "（ノートに何か熱心書き込んでいるみたいだ。）",
-  "en": "",
+  "en": "(She seems to be really absorbed in writing something in a notebook.)",
   "box": "message"
  },
  {
   "id": "ev0573-23",
   "jp": "先輩！　お疲れさまっす。",
-  "en": "",
+  "en": "Hello, senpai!",
   "box": "message"
  },
  {
   "id": "ev0573-25",
   "jp": "ひゃうっ！",
-  "en": "",
+  "en": "Hyau!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0573-26",
   "jp": "んだよ！　{p1}かよ！\\n驚かせんじゃねーよ！",
-  "en": "",
+  "en": "Damn it! It's just you, {p1}! Don't scare me like that!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0573-28",
   "jp": "すいません。\\n（‥‥ひゃうっ！ってかわいいな）",
-  "en": "",
+  "en": "I'm sorry. (...That 'Hyau!' was cute.)",
   "box": "message"
  },
  {
   "id": "ev0573-29",
   "jp": "襟沢先輩、何書いていたんですか？",
-  "en": "",
+  "en": "Erizawa-senpai, what were you writing?",
   "box": "message"
  },
  {
   "id": "ev0573-30",
   "jp": "何でもいいだろ！？\\n気にすんなって。",
-  "en": "",
+  "en": "What does it matter!? Don't worry about it.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0573-31",
   "jp": "もしかして歌詞ですか？",
-  "en": "",
+  "en": "Could it be song lyrics?",
   "box": "message"
  },
  {
   "id": "ev0573-32",
   "jp": "うっ！",
-  "en": "",
+  "en": "Urk!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0573-33",
   "jp": "図星っすね。\\nちょっと見せてくださいよ。",
-  "en": "",
+  "en": "Bull's-eye, huh. Come on, let me have a look.",
   "box": "message"
  },
  {
   "id": "ev0573-34",
   "jp": "いや、これは断じて見せられねえ。\\nまだ途中だしよ。",
-  "en": "",
+  "en": "Nah, no way in hell am I showin' ya this. It ain't even finished yet.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0573-35",
   "jp": "なに恥ずかしがっているんですか。\\n僕も先輩の力になりたいんです。",
-  "en": "",
+  "en": "What are you so embarrassed about? I want to help you too, senpai.",
   "box": "message"
  },
  {
   "id": "ev0573-36",
   "jp": "ちょっ、お前やめろって！\\nやーめーろ！",
-  "en": "",
+  "en": "Wait, hey, cut it out! I said cut it ouuut!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0573-37",
   "jp": "ぐわぼしゅぅ‥‥！",
-  "en": "",
+  "en": "Gwabosh...!",
   "box": "message"
  },
  {
   "id": "ev0573-38",
   "jp": "やべっ！　{p1}、大丈夫か？\\nすまん、すまん！",
-  "en": "",
+  "en": "Crap! {p1}, are ya okay? Sorry, sorry!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0573-39",
   "jp": "（延髄に後ろ回し蹴りの直撃を喰らった僕は、\\n　薄れゆく意識の中でこう思った‥‥。）",
-  "en": "",
+  "en": "(Having taken a spinning back kick straight to the base of the skull, I had one thought as I faded out...)",
   "box": "message"
  },
  {
   "id": "ev0573-40",
   "jp": "（ラブソングだったのではないかと‥‥。）",
-  "en": "",
+  "en": "(Maybe it was a love song...)",
   "box": "message"
  }
 ]

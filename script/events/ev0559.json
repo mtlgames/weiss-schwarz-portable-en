@@ -2,84 +2,84 @@
  {
   "id": "ev0559-19",
   "jp": "（うー、もう次の時間に迫って来ちゃったよ‥‥。\\n　嫌だなあ。）",
-  "en": "",
+  "en": "(Uuh, next period is almost here... I don't want to do this.)",
   "box": "message"
  },
  {
   "id": "ev0559-22",
   "jp": "（手のひらに人って書いて‥‥。）",
-  "en": "",
+  "en": "(Write the character for 'person' on my palm, and...)",
   "box": "message"
  },
  {
   "id": "ev0559-24",
   "jp": "何だよ、{p1}‥‥。\\n手のひらをベロベロ舐めて。汚ねーな。",
-  "en": "",
+  "en": "What the heck, {p1}... Slobberin' all over your palm like that. Gross.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0559-26",
   "jp": "ああ、襟沢先輩！\\n別に舐めてはいないですよ！",
-  "en": "",
+  "en": "Ah, Erizawa-senpai! I wasn't licking it!",
   "box": "message"
  },
  {
   "id": "ev0559-27",
   "jp": "何してたんだよ？",
-  "en": "",
+  "en": "So what were ya doin'?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0559-28",
   "jp": "いやあ、緊張しちゃって‥‥。",
-  "en": "",
+  "en": "Well, I'm just so nervous...",
   "box": "message"
  },
  {
   "id": "ev0559-29",
   "jp": "次の時間、クラス全員の前で\\n研究発表をしなきゃならないんです。",
-  "en": "",
+  "en": "Next period, I have to give a research presentation in front of the whole class.",
   "box": "message"
  },
  {
   "id": "ev0559-30",
   "jp": "人前に出て発表とか苦手なんですよ、僕。\\n緊張しないコツ、教えてください。",
-  "en": "",
+  "en": "I'm no good at getting up and presenting in front of people. Please tell me the trick to not getting nervous.",
   "box": "message"
  },
  {
   "id": "ev0559-31",
   "jp": "苦手っつったってよー。\\nやらなきゃいけねーんだろ？",
-  "en": "",
+  "en": "No good at it, ya say... But ya gotta do it, right?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0559-32",
   "jp": "腹括れば、大抵は何とかなるよ。\\n失敗を気にしねえことだよ。",
-  "en": "",
+  "en": "If ya just steel yourself, things mostly work out. The trick is not worryin' about messin' up.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0559-33",
   "jp": "そうすね。\\nさすが先輩っす。ありがとうございました。",
-  "en": "",
+  "en": "You're right. That's senpai for you. Thank you very much.",
   "box": "message"
  },
  {
   "id": "ev0559-34",
   "jp": "柄にもねえこと言っちまったわ。\\nじゃ、あたしは行くわ。",
-  "en": "",
+  "en": "Talkin' like that ain't like me at all. Well, I'm off.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0559-36",
   "jp": "（‥‥失敗を気にしない、か。\\n　ほんの少し気が楽になった。）",
-  "en": "",
+  "en": "(...Don't worry about messing up, huh. I feel just a little bit better.)",
   "box": "message"
  }
 ]

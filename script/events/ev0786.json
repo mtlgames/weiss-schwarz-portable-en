@@ -2,125 +2,125 @@
  {
   "id": "ev0786-19",
   "jp": "あっ、{eg}。こんにちは。",
-  "en": "",
+  "en": "Oh, {eg}. Hello.",
   "box": "message"
  },
  {
   "id": "ev0786-23",
   "jp": "こんにちはナリ♪",
-  "en": "",
+  "en": "A good day to thee, it is♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0786-25",
   "jp": "どう、ここの生活には慣れた？\\n僕は段々なんとか‥‥って感じかな。",
-  "en": "",
+  "en": "So, have you gotten used to life here? I guess I'm managing, little by little...",
   "box": "message"
  },
  {
   "id": "ev0786-26",
   "jp": "うん♪　みんな親切だし、特撮やアニメは観れるし、\\n故国ロシアにいた時よりも楽しいヨン♪",
-  "en": "",
+  "en": "Yeah♪ Everybody's nice, and I can watch superhero shows and anime. It's more fun than back home in Russia♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0786-27",
   "jp": "ははは、そりゃよかった。",
-  "en": "",
+  "en": "Hahaha, I'm glad to hear it.",
   "box": "message"
  },
  {
   "id": "ev0786-28",
   "jp": "でもネー‥‥便利だけどちょっと物足りない\\n部分もあるカナー、なんて‥‥。",
-  "en": "",
+  "en": "Buuut... it's convenient, but I guess there's somethin' a li'l bit missin', tooo...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0786-30",
   "jp": "例えばどんなこと？",
-  "en": "",
+  "en": "Like what?",
   "box": "message"
  },
  {
   "id": "ev0786-31",
   "jp": "全寮制なとことか。確かに敷地内に寮と校舎があって\\n近いから登下校がラクチンでいいんだけどね‥‥。",
-  "en": "",
+  "en": "Like the fact that everybody lives in dorms. Sure, the dorm and school are on the same grounds, so the walk's a breeze, but...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0786-32",
   "jp": "ロマンスがないんだよね。",
-  "en": "",
+  "en": "There's no romance in it.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0786-33",
   "jp": "ロ、ロマンス？\\n（どういうこと‥‥それ。）",
-  "en": "",
+  "en": "R-Romance? (What does she mean... by that?)",
   "box": "message"
  },
  {
   "id": "ev0786-34",
   "jp": "そりゃー学生のロマンス言ったら、\\n下校イベントなんじゃーねーのぉ？",
-  "en": "",
+  "en": "Weeell, when ya talk about romance for students, it's gotta be the walk-home event, don't it?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0786-35",
   "jp": "下校‥‥イベント？",
-  "en": "",
+  "en": "The walk-home... event?",
   "box": "message"
  },
  {
   "id": "ev0786-36",
   "jp": "好きな異性とドキドキしながら下校してさ、\\n途中で買い食いしたり、ゲーセン寄ったり‥‥",
-  "en": "",
+  "en": "Ya walk home with your heart poundin' next to somebody ya like, and grab a snack on the way, or stop at the arcade...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0786-37",
   "jp": "突然の雨に見舞われて雨宿りしたり、\\n車にひかれそうな子犬を助けたり‥‥。",
-  "en": "",
+  "en": "Or ya get caught in a sudden shower and take shelter from the rain, or save a puppy that's about to get hit by a car...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0786-38",
   "jp": "そーゆー素敵イベントが体験できないのは、\\n学生として残念至極と言っていいはずだぜ？",
-  "en": "",
+  "en": "Not gettin' to experience lovely events like those has gotta be a student's greatest regret, wouldn't ya say, dude?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0786-39",
   "jp": "（言われてみればそうかも‥‥でも、\\n　子犬を助けるのは明らかになにかが違うぞ。）",
-  "en": "",
+  "en": "(Now that she mentions it, maybe so... But saving a puppy is clearly a different kind of thing.)",
   "box": "message"
  },
  {
   "id": "ev0786-40",
   "jp": "{eg}の言う事は、確かに一理ある‥‥。\\nでも、まずは相手を見つけない事には‥‥ね。",
-  "en": "",
+  "en": "You've definitely got a point there, {eg}... But first you'd have to find somebody to walk home with... right?",
   "box": "message"
  },
  {
   "id": "ev0786-41",
   "jp": "ぐっ、ぐはあああああ～～っ！！\\nそ、それは言ってはいけない禁断の言葉ッ！",
-  "en": "",
+  "en": "Gh, gwahaaaaah!! Th-Those are the forbidden words that must never be spoken!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0786-43",
   "jp": "（僕の言葉が、{eg}のクリティカルな\\n　なにかを激しくヒットしてしまったらしい‥‥。）",
-  "en": "",
+  "en": "(It seems my words landed a massive critical hit on something in {eg}...)",
   "box": "message"
  }
 ]

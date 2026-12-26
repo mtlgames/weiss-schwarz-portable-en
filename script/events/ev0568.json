@@ -2,72 +2,72 @@
  {
   "id": "ev0568-19",
   "jp": "おい！\\n{p1}、ちょっと来い！",
-  "en": "",
+  "en": "Hey! {p1}, get over here a sec!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0568-23",
   "jp": "あっ、襟沢先輩、お疲れさまです。\\nどうしたんすか？",
-  "en": "",
+  "en": "Ah, Erizawa-senpai, hello. What's up?",
   "box": "message"
  },
  {
   "id": "ev0568-25",
   "jp": "お前にちょっと頼みたいことがあってよ‥‥。",
-  "en": "",
+  "en": "There's somethin' I wanna ask ya to do for me...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0568-27",
   "jp": "何すか？　このＣＤ。",
-  "en": "",
+  "en": "What is this? A CD?",
   "box": "message"
  },
  {
   "id": "ev0568-28",
   "jp": "新曲を作ったんだ。その仮録音のデモテープ。\\nよかったら聴いて、感想教えてくれよ。",
-  "en": "",
+  "en": "I wrote a new song. That's a rough demo recordin' of it. If ya feel like it, give it a listen and tell me what ya think.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0568-30",
   "jp": "あっ、ありがとうございます！\\n光栄っす！",
-  "en": "",
+  "en": "Oh, th-thank you! I'm honored!",
   "box": "message"
  },
  {
   "id": "ev0568-31",
   "jp": "お前、喜びすぎだよ！\\n周りの奴が見てんじゃねーか！",
-  "en": "",
+  "en": "You're way too happy about it! Everybody's starin' at us!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0568-32",
   "jp": "すみません。",
-  "en": "",
+  "en": "I'm sorry.",
   "box": "message"
  },
  {
   "id": "ev0568-33",
   "jp": "じゃあ、あたしは行くわ。\\nそれ作るので徹夜だったからよ。",
-  "en": "",
+  "en": "Well, I'm off. I was up all night makin' that.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0568-35",
   "jp": "（襟沢先輩がビッグになったら、\\n　これはプレミアものになるな。大切にしよう！）",
-  "en": "",
+  "en": "(When Erizawa-senpai makes it big, this'll be a real collector's item. I'm going to treasure it!)",
   "box": "message"
  },
  {
   "id": "ev0568-37",
   "jp": "体力が少し上がった\\n魅力が上がった",
-  "en": "",
+  "en": "Stamina rose a little{br}Charm rose",
   "box": "message"
  }
 ]

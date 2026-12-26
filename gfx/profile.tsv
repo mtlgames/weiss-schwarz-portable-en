@@ -1,0 +1,557 @@
+# profile: profile and records screens, ID cards, gallery menus, result screens, trial-deck lists
+# Prizes and results
+5956_194CC	14,4,74,16	0	profile_pill	Reward CVP	rows
+5956_194CC	28,26,46,17	0	profile_pill	Prize	rows
+5956_300	2,29,20,130	90	profile_finish	Finishing Card	alpha
+5956_300	26,106,21,39	90	profile_small	Total	alpha
+5956_300	26,146,21,24	90	profile_small	times	alpha
+5956_72A64	84,164,44,90	90	profile_win	Victory	alpha
+5956_72A64	38,164,44,90	90	profile_lose	Defeat	alpha
+5956_6CCFC	45,32,18,94	90	profile_auto	Turn Victory!	alpha
+5956_6CCFC	25,32,19,94	90	profile_auto	Turn Defeat...	alpha
+5956_69A3C	4,46,24,96	90	profile_result	Results	rows
+5956_66B40	4,34,23,22	90	profile_small	st	alpha
+5956_67840	4,34,23,22	90	profile_small	nd	alpha
+5956_68540	4,34,23,22	90	profile_small	rd	alpha
+8472_AE80	1,1,30,19	0	profile_small	1st	alpha
+8472_B780	1,1,30,19	0	profile_small	2nd	alpha
+8472_C080	1,1,30,19	0	profile_small	3rd	alpha
+# Gallery menu
+6051_30D00C	0,100,128,28	0	profile_gal	Character Profiles	alpha
+6051_31154C	0,100,128,28	0	profile_gal	Illustration Album	alpha
+6051_31BFC0	0,100,128,28	0	profile_gal	Memories	alpha
+6051_3204C0	0,100,128,28	0	profile_gal	Position Combo List	alpha
+6051_3075D0	36,3,90,12	0	profile_small		#00000000
+# Gallery headings
+6051_2D8334	19,58,26,93	0	profile_bannerk		copy:19,330
+6051_2D8334	19,151,26,93	0	profile_bannerk		copy:19,330
+6051_2D8334	19,58,26,186	90	profile_bannerk	Character Profiles	none
+6051_2E3C34	19,80,26,96	0	profile_bannerk		copy:19,330
+6051_2E3C34	19,176,26,96	0	profile_bannerk		copy:19,330
+6051_2E3C34	19,80,26,192	90	profile_bannerk	Position Combo List	none
+6051_2EC8B4	19,56,27,88	0	profile_bannerk		copy:19,330
+6051_2EC8B4	19,144,27,88	0	profile_bannerk		copy:19,330
+6051_2EC8B4	19,56,27,176	90	profile_bannerk	Illustration Album	none
+6051_2F54F4	19,87,26,78	90	profile_bannerk	Memories	copy:19,330
+6051_2E102C	13,26,14,94	90	profile_vertk	Character Profiles	copy:13,140
+8949_1A11E8	0,1,32,272	90	profile_make	Character Creation	alpha
+6051_2D357C	18,33,40,15	0	profile_blackc	Page	alpha
+# Chibi / normal switch
+6051_A69A0	17,9,14,49	90	profile_vertw	Chibi	alpha
+6051_A69A0	1,23,14,31	90	profile_vertw	Normal	alpha
+# Parameters
+8472_E8F30	41,3,21,37	90	profile_tab	Stamina	rows
+8472_E8F30	17,3,22,37	90	profile_acad	Academics	rows
+8472_E8F30	41,82,21,36	90	profile_tab	Luck	rows
+8472_E8F30	17,82,22,36	90	profile_tab	Charm	rows
+8472_E8F30	48,162,15,92	90	profile_small	Best So Far	alpha
+# Card list filter and counters
+6051_1A0548	15,0,17,230	90	profile_white16	Choose the titles to limit to.	alpha
+6051_1A6F40	8,12,20,76	90	profile_tab	Total Items	rows
+6051_1A6F40	40,12,20,76	90	profile_tab	Total Cards	rows
+6051_1A6F40	41,160,21,38	90	profile_tab	Cards	rows
+# Profile screens
+8949_63504	27,0,18,54	90	profile_blackc	Deck	alpha
+8949_63504	89,0,20,38	90	profile_blackc	Name	alpha
+8949_63504	81,186,19,42	90	profile_blackc	Looks	alpha
+8472_3DA3C	50,42,44,21	0	profile_blackc	Name	rows
+8472_3DA3C	238,42,44,21	0	profile_blackc	Looks	rows
+8472_3DA3C	50,97,56,20	0	profile_blackc	Deck	rows
+8472_3DA3C	72,153,86,16	0	profile_white	Last Updated	rows
+8472_3DA3C	372,0,140,20	0	profile_tab	Profile	alpha
+8472_3DA3C	372,20,140,20	0	profile_tab	Story Info	alpha
+8472_3DA3C	372,40,140,20	0	profile_tab	Title Love	alpha
+8472_3DA3C	372,60,140,20	0	profile_tab	Card Love	alpha
+8472_3DA3C	372,80,140,20	0	profile_tab	Card Fight Stamina	#00000000
+8472_3DA3C	372,100,140,20	0	profile_tab	Card Fight Burst Power	#00000000
+8472_3DA3C	372,120,140,20	0	profile_tab	Collection	#00000000
+8472_A2138	225,122,11,24	90	profile_vertpale	Name	rows
+8472_A2138	225,322,11,52	90	profile_vertpale	Last Updated	rows
+8472_A2138	240,150,13,135	90	profile_vertw	Profile List	rows
+8472_A2138	239,334,11,43	90	profile_vertgold	Owned	rows
+8949_42FC0	158,117,30,116	90	profile_bannerk	Transfer Procedures	rows
+# Profile statistics
+8472_19500	0,0,88,13	0	profile_stat	Money Spent	#00000000
+8472_19500	110,0,78,13	0	profile_stat	CVP Spent	#00000000
+8472_19500	0,13,150,13	0	profile_stat	Story Mode Playthroughs	#00000000
+8472_19500	0,26,150,12	0	profile_stat	Story Tournament Wins	#00000000
+8472_19500	0,38,150,12	0	profile_stat	Requests Met	#00000000
+8472_19500	0,50,158,13	0	profile_stat	Most Frequent Fight Partner	#00000000
+8472_19500	88,63,86,12	0	profile_statr	Heroine (Story)	#00000000
+8472_19500	0,75,158,13	0	profile_stat	Most Frequent Fight Partner	#00000000
+8472_19500	88,88,104,13	0	profile_statr	Heroine (Ad Hoc)	#00000000
+8472_19500	214,85,36,15	0	profile_series	Turns	#00000000
+8472_19500	17,101,214,16	0	profile_stathead	Fights with Neo-Standard Decks	#00000000
+8472_19500	1,118,101,14	0	profile_series	Magical Girl Lyrical Nanoha	#00000000
+8472_19500	103,118,81,14	0	profile_series	Haruhi Suzumiya	#00000000
+8472_19500	186,118,67,14	0	profile_series	Bandai Namco	#00000000
+8472_19500	1,135,202,14	0	profile_series	A Certain Magical Index / A Certain Scientific Railgun	#00000000
+8472_19500	2,151,128,17	0	profile_series	Angel Beats! / Kud Wafter	#00000000
+8472_19500	132,151,123,17	0	profile_series	Detective Opera Milky Holmes	#00000000
+8472_19500	66,168,119,17	0	profile_finish	Finishing Card	#00000000
+8472_19500	187,168,13,17	0	profile_series	x	#00000000
+8472_19500	201,168,15,17	0	profile_series	x	#00000000
+8472_19500	218,168,15,17	0	profile_series	W	#00000000
+8472_19500	235,168,15,17	0	profile_series	pc	#00000000
+8472_19500	0,185,72,16	0	profile_stat	Fights	#00000000
+8472_19500	72,185,68,16	0	profile_statc	(Story)	#00000000
+8472_19500	140,185,96,16	0	profile_statc	(Ad Hoc)	#00000000
+8472_19500	0,201,46,15	0	profile_stat	Wins	#00000000
+8472_19500	46,201,92,15	0	profile_statc	(Standard)	#00000000
+8472_19500	138,201,100,15	0	profile_statc	(Neo-Standard)	#00000000
+8472_19500	0,217,164,16	0	profile_stat	Damage Cancels	#00000000
+8472_19500	171,217,75,15	0	profile_series	Macross F Movie	#00000000
+8472_19500	0,233,158,16	0	profile_stat	Event Cards Used	#00000000
+8472_19500	160,233,95,16	0	profile_stat	Attacks Made	#00000000
+8472_19500	0,249,215,15	0	profile_stat	Cards Placed in the Clock Phase	#00000000
+8472_19500	217,249,39,15	0	profile_series	Damage	#00000000
+8472_19500	0,265,202,14	0	profile_stat	Damage Cancels in One Fight	#00000000
+8472_19500	0,280,214,13	0	profile_stat	Times Canceled in One Fight	#00000000
+8472_19500	0,294,200,14	0	profile_stat	Highest Power in One Fight	#00000000
+8472_19500	0,308,200,14	0	profile_stat	Most Damage in One Attack	#00000000
+8472_19500	0,322,200,13	0	profile_stat	Most Cards in Your Memory	#00000000
+8472_19500	78,336,132,14	0	profile_statr	in One Fight	#00000000
+8472_19500	212,336,44,14	0	profile_series	Sleeves	#00000000
+8472_19500	0,350,208,13	0	profile_stat	Most Cards in Opponent's Memory	#00000000
+8472_19500	211,350,45,13	0	profile_series	Playmats	#00000000
+8472_19500	78,364,132,14	0	profile_statr	in One Fight	#00000000
+8472_19500	211,364,45,14	0	profile_series	Voice Sets	#00000000
+8472_19500	0,378,168,14	0	profile_stat	Longest Fight (Turns)	#00000000
+8472_19500	199,378,57,14	0	profile_series	Deck Holders	#00000000
+8472_19500	0,392,168,14	0	profile_stat	Shortest Fight (Turns)	#00000000
+8472_19500	190,392,64,14	0	profile_series	Macross F Movie	#00000000
+8472_19500	16,406,147,15	0	profile_stathead	Card Completion by Title	#00000000
+8472_19500	16,421,156,14	0	profile_stathead	Fight Item Completion	#00000000
+8472_19500	193,421,59,14	0	profile_series	With Shiyoko	#00000000
+8472_19500	1,436,96,14	0	profile_series	Lyrical Nanoha A's	#00000000
+8472_19500	154,436,45,14	0	profile_series	Kud Wafter	#00000000
+8472_19500	199,436,56,14	0	profile_series	Bandai Namco	#00000000
+8472_19500	1,451,115,14	0	profile_series	Lyrical Nanoha StrikerS	#00000000
+8472_19500	117,451,66,14	0	profile_series	Haruhi Suzumiya	#00000000
+8472_19500	1,466,137,14	0	profile_series	Lyrical Nanoha The Movie 1st	#00000000
+8472_19500	139,466,100,14	0	profile_series	Milky Holmes	#00000000
+8472_19500	1,481,80,14	0	profile_series	Magical Index	#00000000
+8472_19500	1,496,80,14	0	profile_series	Scientific Railgun	#00000000
+# Name sheet
+6051_423A4	0,0,64,32	0	profile_namer	Suzuka	alpha
+6051_423A4	64,0,64,32	0	profile_name	Yukino	alpha
+6051_423A4	0,32,64,32	0	profile_namer	Suiko	alpha
+6051_423A4	64,32,64,32	0	profile_name	Ameku	alpha
+6051_423A4	0,64,64,32	0	profile_namer	Minami	alpha
+6051_423A4	64,64,64,32	0	profile_name	Shiba	alpha
+6051_423A4	0,96,56,32	0	profile_namer	Serina	alpha
+6051_423A4	56,96,72,32	0	profile_name	Ega	alpha
+6051_423A4	0,128,64,32	0	profile_namer	Aria	alpha
+6051_423A4	64,128,64,32	0	profile_name	Yozuki	alpha
+6051_423A4	0,160,64,32	0	profile_namer	Nana	alpha
+6051_423A4	64,160,64,32	0	profile_name	Kureo	alpha
+6051_423A4	0,192,64,32	0	profile_namer	Ei	alpha
+6051_423A4	64,192,64,32	0	profile_name	Erizawa	alpha
+6051_423A4	0,224,64,32	0	profile_namer	Shio	alpha
+6051_423A4	64,224,64,32	0	profile_name	Kawato	alpha
+6051_423A4	128,0,62,32	0	profile_namer	Asao	alpha
+6051_423A4	190,0,66,32	0	profile_name	Kishi	alpha
+6051_423A4	128,32,62,32	0	profile_namer	Iko	alpha
+6051_423A4	190,32,66,32	0	profile_name	Nishida	alpha
+6051_423A4	128,64,64,32	0	profile_va	Aoi Yuki	alpha
+6051_423A4	192,64,64,32	0	profile_va	Minami Tsuda	alpha
+6051_423A4	128,96,64,32	0	profile_va	Sayuri Yahagi	alpha
+6051_423A4	192,96,64,32	0	profile_va	Suzuko Mimori	alpha
+6051_423A4	128,128,64,32	0	profile_va	Miyuki|Sawashiro	alpha
+6051_423A4	192,128,64,32	0	profile_va	Shuta|Morishima	alpha
+6051_423A4	128,160,64,32	0	profile_va	Yoshino Nanjo	alpha
+6051_423A4	192,160,64,32	0	profile_va	Natsumi|Takamori	alpha
+6051_423A4	128,192,64,32	0	profile_va	Hisako Kanemoto	alpha
+6051_423A4	128,224,64,32	0	profile_va	Saori Hayami	alpha
+# Series list
+6051_18E180	0,5,240,22	0	profile_list	Magical Girl Lyrical Nanoha	#00000000
+6051_18E180	0,37,240,22	0	profile_list	The Melancholy of Haruhi Suzumiya	#00000000
+6051_18E180	0,63,240,18	0	profile_list	A Certain Magical Index	#00000000
+6051_18E180	0,81,240,18	0	profile_list	     / A Certain Scientific Railgun	#00000000
+6051_18E180	0,103,240,22	0	profile_list	Angel Beats! / Kud Wafter	#00000000
+6051_18E180	0,198,240,20	0	profile_list	Detective Opera Milky Holmes	#00000000
+6051_18E180	0,230,240,22	0	profile_list	Macross Frontier the Movie	#00000000
+# ID cards
+6051_1E5C	138,14,186,26	0	profile_idhead	Shirokuro Academy Student ID	inpaint
+6051_1E5C	123,71,60,17	0	profile_id	Name	inpaint
+6051_1E5C	123,92,60,18	0	profile_id	Birthday	inpaint
+6051_1E5C	123,112,60,18	0	profile_id	Blood Type	inpaint
+6051_1E5C	123,132,60,18	0	profile_id	Class	inpaint
+6051_1E5C	20,156,60,19	0	profile_id	Personality	inpaint
+6051_1E5C	138,270,186,26	0	profile_idhead	Shirokuro Academy Faculty ID	inpaint
+6051_1E5C	123,327,60,17	0	profile_id	Name	inpaint
+6051_1E5C	123,348,60,18	0	profile_id	Birthday	inpaint
+6051_1E5C	123,368,60,18	0	profile_id	Blood Type	inpaint
+6051_1E5C	123,388,66,18	0	profile_id	Subject	inpaint
+6051_1E5C	20,412,60,19	0	profile_id	Personality	inpaint
+# Series logos, sheet 1
+6051_14DC38	33,10,191,52	0	profile_nanohasub		#00000000
+6051_14DC38	33,62,191,44	0	profile_nanohasub		#00000000
+6051_14DC38	33,22,191,22	0	profile_nanohasub	Magical Girl Lyrical	none
+6051_14DC38	33,44,191,38	0	profile_nanoha	Nanoha A's	none
+6051_14DC38	325,26,63,7	0	profile_small		copy:392,26
+6051_14DC38	350,61,48,7	0	profile_small		copy:399,61
+6051_14DC38,8949_104878	380,86,89,9	0	profile_dstars	Dearly Stars	#101010
+8949_104878	335,31,64,6	0	profile_small		copy:400,31
+8949_104878	350,62,48,5	0	profile_small		copy:399,62
+6051_14DC38	360,223,50,8	0	profile_small		#00000000
+6051_14DC38	50,151,28,74	90	profile_haruhi	The Melancholy of	alpha
+6051_14DC38	174,159,32,68	90	profile_haruhi	Haruhi Suzumiya	alpha
+6051_14DC38	33,291,104,57	0	profile_index	A Certain Magical|Index	alpha
+6051_14DC38	145,257,57,127	90	profile_railgun	A Certain Scientific|Railgun	alpha
+6051_14DC38	302,278,174,86	0	profile_milky		alpha
+6051_14DC38	305,290,166,22	0	profile_milky	Detective Opera	none
+6051_14DC38	305,312,166,42	0	profile_milkybig	Milky Holmes	none
+6051_14DC38	146,423,41,6	0	profile_small		rows
+6051_14DC38	295,420,182,62	0	profile_small		alpha
+6051_14DC38	330,420,70,56	0	profile_macf	F	none
+6051_14DC38	300,422,80,15	0	profile_macmovie	The Movie	none
+6051_14DC38	296,436,180,28	0	profile_macross	Macross Frontier	none
+6051_14DC38	340,464,130,16	0	profile_macsub	~The False Songstress~	none
+6051_14DC38	50,452,166,52	0	profile_kud	Kud Wafter	alpha
+# Series logos, sheet 2
+8949_104878	46,13,113,49	0	profile_nanohasub		#00000000
+8949_104878	46,62,80,8	0	profile_nanohasub		#00000000
+8949_104878	46,16,113,19	0	profile_nanohasub	Magical Girl Lyrical	none
+8949_104878	46,34,113,28	0	profile_nanoha	Nanoha A's	none
+8949_104878	128,61,44,17	0	profile_nanohasub		#00000000
+8949_104878	112,69,56,12	0	profile_nanohasub		#00000000
+8949_104878	92,63,100,16	0	profile_nanohasub	Lyrical Nanoha	none
+8949_104878	328,209,37,8	0	profile_small		#00000000
+8949_104878	378,247,27,8	0	profile_small		#00000000
+8949_104878	412,247,23,8	0	profile_small		#00000000
+8949_104878	50,149,28,76	90	profile_haruhi	The Melancholy of	alpha
+8949_104878	174,159,32,68	90	profile_haruhi	Haruhi Suzumiya	alpha
+8949_104878	34,268,112,57	0	profile_index	A Certain Magical|Index	alpha
+8949_104878	88,326,110,56	0	profile_railgun	A Certain Scientific|Railgun	alpha
+8949_104878	302,278,174,86	0	profile_milky		#00000000
+8949_104878	305,290,166,22	0	profile_milky	Detective Opera	none
+8949_104878	305,312,166,42	0	profile_milkybig	Milky Holmes	none
+8949_104878	146,423,41,6	0	profile_small		rows
+8949_104878	303,390,180,101	0	profile_small		alpha
+8949_104878	325,391,66,48	0	profile_macf	F	none
+8949_104878	303,392,70,13	0	profile_macmovie	The Movie	none
+8949_104878	303,403,145,22	0	profile_macross	Macross Frontier	none
+8949_104878	345,424,110,14	0	profile_macsub	~The False Songstress~	none
+8949_104878	363,441,66,48	0	profile_macf	F	none
+8949_104878	341,442,70,13	0	profile_macmovie	The Movie	none
+8949_104878	338,453,145,22	0	profile_macross	Macross Frontier	none
+8949_104878	383,474,100,15	0	profile_macsubred	~The Wings of Goodbye~	none
+8949_104878	35,452,166,52	0	profile_kud	Kud Wafter	alpha
+# 8949_827F4, column at 0,0
+8949_827F4	0,1,135,11	0	profile_deck	Bewildered Fate	#00000000
+8949_827F4	0,13,135,11	0	profile_deck	Signum, Knight of the Sword	#00000000
+8949_827F4	0,25,135,11	0	profile_deck	Fate VS Signum	#00000000
+8949_827F4	0,37,135,11	0	profile_deck	Precia, Kind Mother	#00000000
+8949_827F4	0,49,135,11	0	profile_deck	Fate & Arf at Play	#00000000
+8949_827F4	0,61,135,11	0	profile_deck	"Yagami Family" Signum	#00000000
+8949_827F4	0,73,135,11	0	profile_deck	Fate, Sonic Form	#00000000
+8949_827F4	0,85,135,11	0	profile_deck	Sturmfalken	#00000000
+8949_827F4	0,97,135,11	0	profile_decks	Reinforce, World's Happiest Magic Tome	#00000000
+8949_827F4	0,109,135,11	0	profile_deck	"Yagami Family" Shamal	#00000000
+8949_827F4	0,121,135,11	0	profile_deck	Gil Graham, Battle-Tested Hero	#00000000
+8949_827F4	0,133,135,11	0	profile_deck	"Yagami Family" Hayate	#00000000
+8949_827F4	0,145,135,11	0	profile_deck	"Yagami Family" Zafira	#00000000
+8949_827F4	0,157,135,11	0	profile_deck	Curse of the Book of Darkness	#00000000
+8949_827F4	0,169,135,11	0	profile_deck	For the One I Love	#00000000
+8949_827F4	0,181,135,11	0	profile_deck	Siblings on the Battlefield	#00000000
+8949_827F4	0,193,135,11	0	profile_deck	Hayate & Signum	#00000000
+8949_827F4	0,205,135,11	0	profile_decks	Nanoha & Fate, Irreplaceable Friendship	#00000000
+8949_827F4	0,217,135,11	0	profile_deck	Nanoha & Fate & Hayate, Battle Garb	#00000000
+8949_827F4	0,229,135,11	0	profile_deck	Stand By, Ready	#00000000
+# 8949_827F4, column at 170,0
+8949_827F4	170,1,131,11	0	profile_deck	Haruhi Suzumiya	#00000000
+8949_827F4	170,13,131,11	0	profile_deck	Haruhi with an Armful of Flowers	#00000000
+8949_827F4	170,25,131,11	0	profile_deck	Haruhi & Mikuru in Yukatas	#00000000
+8949_827F4	170,37,131,11	0	profile_deck	Vocalist Haruhi	#00000000
+8949_827F4	170,49,131,11	0	profile_deck	Haruhi in Cat Ears	#00000000
+8949_827F4	170,61,131,11	0	profile_deck	Haruhi, Declaring Victory	#00000000
+8949_827F4	170,73,131,11	0	profile_deck	Party Popper Haruhi	#00000000
+8949_827F4	170,85,131,11	0	profile_deck	Trouble Girl Haruhi	#00000000
+8949_827F4	170,97,131,11	0	profile_deck	The SOS Brigade Is Born!	#00000000
+8949_827F4	170,109,131,11	0	profile_deck	Someday in the Rain	#00000000
+8949_827F4	170,121,131,11	0	profile_deck	Nagato at the Christmas Party	#00000000
+8949_827F4	170,133,131,11	0	profile_deck	Nagato in Cat Ears	#00000000
+8949_827F4	170,145,131,11	0	profile_deck	Nagato Eating Watermelon	#00000000
+8949_827F4	170,157,131,11	0	profile_deck	Haruhi & Nagato in Swimsuits	#00000000
+8949_827F4	170,169,131,11	0	profile_deck	Nagato & Mikuru at the Hot Springs	#00000000
+8949_827F4	170,181,131,11	0	profile_deck	Data Link Termination	#00000000
+8949_827F4	170,193,131,11	0	profile_deck	I Will Tell You About Myself	#00000000
+8949_827F4	170,205,131,11	0	profile_deck	The Usual Haruhi & Mikuru	#00000000
+8949_827F4	170,217,131,11	0	profile_deck	The Usual Nagato	#00000000
+# 8949_827F4, column at 341,0
+8949_827F4	341,1,135,11	0	profile_deck	Uiharu, Crowned with Flowers	#00000000
+8949_827F4	341,13,135,11	0	profile_deck	Awatsuki, Swim Club	#00000000
+8949_827F4	341,25,135,11	0	profile_deck	Kiyama, Developer of Level Upper	#00000000
+8949_827F4	341,37,135,11	0	profile_deck	Uiharu, Kuroko's Partner	#00000000
+8949_827F4	341,49,135,11	0	profile_deck	Mii Konori	#00000000
+8949_827F4	341,61,135,11	0	profile_deck	The Best of Friends	#00000000
+8949_827F4	341,73,135,11	0	profile_deck	Kuroko Shirai	#00000000
+8949_827F4	341,85,135,11	0	profile_deck	"Electromaster" Mikoto	#00000000
+8949_827F4	341,97,135,11	0	profile_deck	Aggressive Kuroko	#00000000
+8949_827F4	341,109,135,11	0	profile_decks	Mikoto & Kuroko, A Show of Affection	#00000000
+8949_827F4	341,121,135,11	0	profile_deck	Kuroko, Mikoto's Partner	#00000000
+8949_827F4	341,133,135,11	0	profile_deck	"Invincible Electric Princess" Mikoto	#00000000
+8949_827F4	341,145,135,11	0	profile_deck	Pool Cleaning	#00000000
+8949_827F4	341,157,135,11	0	profile_deck	Railgun	#00000000
+8949_827F4	341,169,135,11	0	profile_decks	Uiharu, Sakugawa Middle School Student	#00000000
+8949_827F4	341,181,135,11	0	profile_decks	Mikoto, Tokiwadai Middle School Student	#00000000
+8949_827F4	341,193,135,11	0	profile_decks	Saten, Sakugawa Middle School Student	#00000000
+8949_827F4	341,205,135,11	0	profile_deck	The Two Girls' Promise	#00000000
+8949_827F4	341,217,135,11	0	profile_decks	Kuroko, Tokiwadai Middle School Student	#00000000
+# 8949_827F4, column at 0,256
+8949_827F4	0,257,135,11	0	profile_deck	Iwasawa, Charismatic Vocalist	#00000000
+8949_827F4	0,269,135,11	0	profile_deck	Hisako, Big Sister Type	#00000000
+8949_827F4	0,281,135,11	0	profile_deck	Yui, Iwasawa's Successor	#00000000
+8949_827F4	0,293,135,11	0	profile_deck	Angel, Enemy of the Battlefront	#00000000
+8949_827F4	0,305,135,11	0	profile_deck	Iwasawa, GirlDeMo's Leader	#00000000
+8949_827F4	0,317,135,11	0	profile_deck	Otonashi, No Memory of His Life	#00000000
+8949_827F4	0,329,135,11	0	profile_deck	A Woman's Greatest Happiness	#00000000
+8949_827F4	0,341,135,11	0	profile_deck	Himuro, Science Club President	#00000000
+8949_827F4	0,353,135,11	0	profile_decks	A-chan-senpai, Home Ec Club President	#00000000
+8949_827F4	0,365,135,11	0	profile_deck	Himuro, Fresh from the Bath	#00000000
+8949_827F4	0,377,135,11	0	profile_deck	Kud, Shopping	#00000000
+8949_827F4	0,389,135,11	0	profile_deck	A-chan-senpai, Retired Old Lady	#00000000
+8949_827F4	0,401,135,11	0	profile_deck	Poolside Encounter	#00000000
+8949_827F4	0,413,135,11	0	profile_deck	An Eggzotic Vow	#00000000
+8949_827F4	0,425,135,11	0	profile_deck	Kanade, Girl Called "Angel"	#00000000
+8949_827F4	0,437,135,11	0	profile_deck	Kud, Girl with Wings	#00000000
+8949_827F4	0,449,135,11	0	profile_deck	Girl Who Stands Against Destiny	#00000000
+8949_827F4	0,461,135,11	0	profile_deck	Yui, GirlDeMo's Biggest Fan	#00000000
+8949_827F4	0,473,135,11	0	profile_deck	"Franklyyy" Kud	#00000000
+# 8949_827F4, column at 170,256
+8949_827F4	170,257,131,11	0	profile_deck	Haruka, Ordinary Girl	#00000000
+8949_827F4	170,269,131,11	0	profile_deck	Makoto, Sports Lover	#00000000
+8949_827F4	170,281,131,11	0	profile_deck	Makoto, Gallant & Fearless	#00000000
+8949_827F4	170,293,131,11	0	profile_deck	Makoto, Prince	#00000000
+8949_827F4	170,305,131,11	0	profile_deck	Yayoi, 200% Energy!	#00000000
+8949_827F4	170,317,131,11	0	profile_deck	Yayoi, High Five	#00000000
+8949_827F4	170,329,131,11	0	profile_deck	Makoto, Powerful Girl	#00000000
+8949_827F4	170,341,131,11	0	profile_deck	Haruka, Passion for Song	#00000000
+8949_827F4	170,353,131,11	0	profile_deck	Present	#00000000
+8949_827F4	170,365,131,11	0	profile_deck	I Want	#00000000
+8949_827F4	170,377,131,11	0	profile_deck	Kotori, Support Role	#00000000
+8949_827F4	170,389,131,11	0	profile_deck	Chihaya, Cool & Stoic	#00000000
+8949_827F4	170,401,131,11	0	profile_deck	Chihaya, Vocalist	#00000000
+8949_827F4	170,413,131,11	0	profile_deck	Azusa, Slow & Easy	#00000000
+8949_827F4	170,425,131,11	0	profile_deck	Ritsuko, All-Rounder	#00000000
+8949_827F4	170,437,131,11	0	profile_deck	The Moment Our Eyes Meet	#00000000
+8949_827F4	170,449,131,11	0	profile_deck	Haruka, Who Loves to Sing	#00000000
+8949_827F4	170,461,131,11	0	profile_deck	Chihaya, Tireless Worker	#00000000
+# 8949_827F4, column at 341,256
+8949_827F4	341,257,135,11	0	profile_deck	Saber, Fresh from the Bath	#00000000
+8949_827F4	341,269,135,11	0	profile_deck	Ayako Mitsuzuri	#00000000
+8949_827F4	341,281,135,11	0	profile_deck	Issei Ryuudou	#00000000
+8949_827F4	341,293,135,11	0	profile_deck	Saber, the Finest Heroic Spirit	#00000000
+8949_827F4	341,305,135,11	0	profile_deck	Gilgamesh, Golden King of Heroes	#00000000
+8949_827F4	341,317,135,11	0	profile_deck	Master Fuji	#00000000
+8949_827F4	341,329,135,11	0	profile_deck	Saber, Wielder of the Holy Sword	#00000000
+8949_827F4	341,341,135,11	0	profile_deck	Summoning Saber	#00000000
+8949_827F4	341,353,135,11	0	profile_deck	Funny Lion	#00000000
+8949_827F4	341,365,135,11	0	profile_deck	Excalibur: Sword of Promised Victory	#00000000
+8949_827F4	341,377,135,11	0	profile_deck	Archer, the Red Knight	#00000000
+8949_827F4	341,389,135,11	0	profile_deck	Rin, the Red Devil	#00000000
+8949_827F4	341,401,135,11	0	profile_deck	Rin Tohsaka	#00000000
+8949_827F4	341,413,135,11	0	profile_deck	Rin, Bloodline of Jewel Magecraft	#00000000
+8949_827F4	341,425,135,11	0	profile_deck	Archer, Heroic Spirit of Wrought Iron	#00000000
+8949_827F4	341,437,135,11	0	profile_deck	Sakura, the Black Holy Grail	#00000000
+8949_827F4	341,449,135,11	0	profile_deck	Words of Parting	#00000000
+8949_827F4	341,461,135,11	0	profile_deck	Mischievous Smile	#00000000
+8949_827F4	341,473,135,11	0	profile_deck	Saber & Sakura in Swimsuits	#00000000
+8949_827F4	341,485,135,11	0	profile_deck	Houseguests of the Emiya Home	#00000000
+# 8949_C2D34, column at 0,0
+8949_C2D34	0,1,135,11	0	profile_deck	Nero, Full of Energy	#00000000
+8949_C2D34	0,13,135,11	0	profile_deck	Kokoro & Sharo, Joint Investigation	#00000000
+8949_C2D34	0,25,135,11	0	profile_deck	Sharo on a Cherry-Lined Path	#00000000
+8949_C2D34	0,37,135,11	0	profile_deck	Nero, Troublesome Girl	#00000000
+8949_C2D34	0,49,135,11	0	profile_deck	Kokoro, Leader of G4	#00000000
+8949_C2D34	0,61,135,11	0	profile_deck	Nero, Very Big Eater	#00000000
+8949_C2D34	0,73,135,11	0	profile_deck	Sharo, Brave and Earnest	#00000000
+8949_C2D34	0,85,135,11	0	profile_deck	Direct Hack	#00000000
+8949_C2D34	0,97,135,11	0	profile_deck	Psychokinesis	#00000000
+8949_C2D34	0,109,135,11	0	profile_deck	Cordelia Glauca	#00000000
+8949_C2D34	0,121,135,11	0	profile_deck	Elly, Shrinking Violet	#00000000
+8949_C2D34	0,133,135,11	0	profile_deck	Arsene, Phantom Thief	#00000000
+8949_C2D34	0,145,135,11	0	profile_deck	Kobayashi, Former Great Detective	#00000000
+8949_C2D34	0,157,135,11	0	profile_deck	Elly, Shy Girl	#00000000
+8949_C2D34	0,169,135,11	0	profile_deck	Cat-Eared Magnifying Glass	#00000000
+8949_C2D34	0,181,135,11	0	profile_deck	"Milky Holmes" Sharo	#00000000
+8949_C2D34	0,193,135,11	0	profile_deck	"Milky Holmes" Cordelia	#00000000
+8949_C2D34	0,205,135,11	0	profile_deck	"Milky Holmes" Elly	#00000000
+8949_C2D34	0,217,135,11	0	profile_deck	Milky Holmes Formed!	#00000000
+8949_C2D34	0,229,135,11	0	profile_deck	"Milky Holmes" Nero	#00000000
+# 8949_C2D34, column at 0,256
+8949_C2D34	0,257,135,11	0	profile_deck	Mission Code "Galactic Fairy" Sheryl	#00000000
+8949_C2D34	0,269,135,11	0	profile_deck	Sheryl at the Lakeside	#00000000
+8949_C2D34	0,281,135,11	0	profile_deck	"Hint of a Rival" Sheryl	#00000000
+8949_C2D34	0,293,135,11	0	profile_deck	Love Slinger Sheryl	#00000000
+8949_C2D34	0,305,135,11	0	profile_deck	Sheryl Nome, the Galactic Fairy	#00000000
+8949_C2D34	0,317,135,11	0	profile_deck	"Diamond Crevasse" Sheryl	#00000000
+8949_C2D34	0,329,135,11	0	profile_deck	Obelisk	#00000000
+8949_C2D34	0,341,135,11	0	profile_deck	Universal Bunny	#00000000
+8949_C2D34	0,353,135,11	0	profile_deck	Starlight Natto Ranka	#00000000
+8949_C2D34	0,365,135,11	0	profile_deck	Ranka, First Commercial Song	#00000000
+8949_C2D34	0,377,135,11	0	profile_decks	Ranka Lee, Super Dimension Cinderella	#00000000
+8949_C2D34	0,389,135,11	0	profile_deck	Ranka, All Alone	#00000000
+8949_C2D34	0,401,135,11	0	profile_deck	Ranka, Rescued	#00000000
+8949_C2D34	0,413,135,11	0	profile_deck	Aimo	#00000000
+8949_C2D34	0,425,135,11	0	profile_deck	Ranka on That Day	#00000000
+8949_C2D34	0,437,135,11	0	profile_deck	Sheryl, Begging Bunny	#00000000
+8949_C2D34	0,449,135,11	0	profile_deck	Sheryl, Incognito Date	#00000000
+8949_C2D34	0,461,135,11	0	profile_deck	Sheryl, the False Songstress	#00000000
+8949_C2D34	0,473,135,11	0	profile_deck	Ranka, Poster Girl	#00000000
+# ruled lines under the names: letters that ran into them taken out
+8949_827F4	0,12,135,1	0	profile_deck		#94614580
+8949_827F4	0,24,135,1	0	profile_deck		#94614580
+8949_827F4	0,36,135,1	0	profile_deck		#94614580
+8949_827F4	0,48,135,1	0	profile_deck		#94614580
+8949_827F4	0,60,135,1	0	profile_deck		#94614580
+8949_827F4	0,72,135,1	0	profile_deck		#94614580
+8949_827F4	0,84,135,1	0	profile_deck		#94614580
+8949_827F4	0,96,135,1	0	profile_deck		#94614580
+8949_827F4	0,108,135,1	0	profile_deck		#94614580
+8949_827F4	0,120,135,1	0	profile_deck		#94614580
+8949_827F4	0,132,135,1	0	profile_deck		#94614580
+8949_827F4	0,144,135,1	0	profile_deck		#94614580
+8949_827F4	0,156,135,1	0	profile_deck		#94614580
+8949_827F4	0,168,135,1	0	profile_deck		#94614580
+8949_827F4	0,180,135,1	0	profile_deck		#94614580
+8949_827F4	0,192,135,1	0	profile_deck		#94614580
+8949_827F4	0,204,135,1	0	profile_deck		#94614580
+8949_827F4	0,216,135,1	0	profile_deck		#94614580
+8949_827F4	0,228,135,1	0	profile_deck		#94614580
+8949_827F4	0,240,135,1	0	profile_deck		#94614580
+8949_827F4	170,12,131,1	0	profile_deck		#94614580
+8949_827F4	170,24,131,1	0	profile_deck		#94614580
+8949_827F4	170,36,131,1	0	profile_deck		#94614580
+8949_827F4	170,48,131,1	0	profile_deck		#94614580
+8949_827F4	170,60,131,1	0	profile_deck		#94614580
+8949_827F4	170,72,131,1	0	profile_deck		#94614580
+8949_827F4	170,84,131,1	0	profile_deck		#94614580
+8949_827F4	170,96,131,1	0	profile_deck		#94614580
+8949_827F4	170,108,131,1	0	profile_deck		#94614580
+8949_827F4	170,120,131,1	0	profile_deck		#94614580
+8949_827F4	170,132,131,1	0	profile_deck		#94614580
+8949_827F4	170,144,131,1	0	profile_deck		#94614580
+8949_827F4	170,156,131,1	0	profile_deck		#94614580
+8949_827F4	170,168,131,1	0	profile_deck		#94614580
+8949_827F4	170,180,131,1	0	profile_deck		#94614580
+8949_827F4	170,192,131,1	0	profile_deck		#94614580
+8949_827F4	170,204,131,1	0	profile_deck		#94614580
+8949_827F4	170,216,131,1	0	profile_deck		#94614580
+8949_827F4	170,228,131,1	0	profile_deck		#94614580
+8949_827F4	341,12,135,1	0	profile_deck		#94614580
+8949_827F4	341,24,135,1	0	profile_deck		#94614580
+8949_827F4	341,36,135,1	0	profile_deck		#94614580
+8949_827F4	341,48,135,1	0	profile_deck		#94614580
+8949_827F4	341,60,135,1	0	profile_deck		#94614580
+8949_827F4	341,72,135,1	0	profile_deck		#94614580
+8949_827F4	341,84,135,1	0	profile_deck		#94614580
+8949_827F4	341,96,135,1	0	profile_deck		#94614580
+8949_827F4	341,108,135,1	0	profile_deck		#94614580
+8949_827F4	341,120,135,1	0	profile_deck		#94614580
+8949_827F4	341,132,135,1	0	profile_deck		#94614580
+8949_827F4	341,144,135,1	0	profile_deck		#94614580
+8949_827F4	341,156,135,1	0	profile_deck		#94614580
+8949_827F4	341,168,135,1	0	profile_deck		#94614580
+8949_827F4	341,180,135,1	0	profile_deck		#94614580
+8949_827F4	341,192,135,1	0	profile_deck		#94614580
+8949_827F4	341,204,135,1	0	profile_deck		#94614580
+8949_827F4	341,216,135,1	0	profile_deck		#94614580
+8949_827F4	341,228,135,1	0	profile_deck		#94614580
+8949_827F4	0,268,135,1	0	profile_deck		#94614580
+8949_827F4	0,280,135,1	0	profile_deck		#94614580
+8949_827F4	0,292,135,1	0	profile_deck		#94614580
+8949_827F4	0,304,135,1	0	profile_deck		#94614580
+8949_827F4	0,316,135,1	0	profile_deck		#94614580
+8949_827F4	0,328,135,1	0	profile_deck		#94614580
+8949_827F4	0,340,135,1	0	profile_deck		#94614580
+8949_827F4	0,352,135,1	0	profile_deck		#94614580
+8949_827F4	0,364,135,1	0	profile_deck		#94614580
+8949_827F4	0,376,135,1	0	profile_deck		#94614580
+8949_827F4	0,388,135,1	0	profile_deck		#94614580
+8949_827F4	0,400,135,1	0	profile_deck		#94614580
+8949_827F4	0,412,135,1	0	profile_deck		#94614580
+8949_827F4	0,424,135,1	0	profile_deck		#94614580
+8949_827F4	0,436,135,1	0	profile_deck		#94614580
+8949_827F4	0,448,135,1	0	profile_deck		#94614580
+8949_827F4	0,460,135,1	0	profile_deck		#94614580
+8949_827F4	0,472,135,1	0	profile_deck		#94614580
+8949_827F4	0,484,135,1	0	profile_deck		#94614580
+8949_827F4	170,268,131,1	0	profile_deck		#94614580
+8949_827F4	170,280,131,1	0	profile_deck		#94614580
+8949_827F4	170,292,131,1	0	profile_deck		#94614580
+8949_827F4	170,304,131,1	0	profile_deck		#94614580
+8949_827F4	170,316,131,1	0	profile_deck		#94614580
+8949_827F4	170,328,131,1	0	profile_deck		#94614580
+8949_827F4	170,340,131,1	0	profile_deck		#94614580
+8949_827F4	170,352,131,1	0	profile_deck		#94614580
+8949_827F4	170,364,131,1	0	profile_deck		#94614580
+8949_827F4	170,376,131,1	0	profile_deck		#94614580
+8949_827F4	170,388,131,1	0	profile_deck		#94614580
+8949_827F4	170,400,131,1	0	profile_deck		#94614580
+8949_827F4	170,412,131,1	0	profile_deck		#94614580
+8949_827F4	170,424,131,1	0	profile_deck		#94614580
+8949_827F4	170,436,131,1	0	profile_deck		#94614580
+8949_827F4	170,448,131,1	0	profile_deck		#94614580
+8949_827F4	170,460,131,1	0	profile_deck		#94614580
+8949_827F4	170,472,131,1	0	profile_deck		#94614580
+8949_827F4	341,268,135,1	0	profile_deck		#94614580
+8949_827F4	341,280,135,1	0	profile_deck		#94614580
+8949_827F4	341,292,135,1	0	profile_deck		#94614580
+8949_827F4	341,304,135,1	0	profile_deck		#94614580
+8949_827F4	341,316,135,1	0	profile_deck		#94614580
+8949_827F4	341,328,135,1	0	profile_deck		#94614580
+8949_827F4	341,340,135,1	0	profile_deck		#94614580
+8949_827F4	341,352,135,1	0	profile_deck		#94614580
+8949_827F4	341,364,135,1	0	profile_deck		#94614580
+8949_827F4	341,376,135,1	0	profile_deck		#94614580
+8949_827F4	341,388,135,1	0	profile_deck		#94614580
+8949_827F4	341,400,135,1	0	profile_deck		#94614580
+8949_827F4	341,412,135,1	0	profile_deck		#94614580
+8949_827F4	341,424,135,1	0	profile_deck		#94614580
+8949_827F4	341,436,135,1	0	profile_deck		#94614580
+8949_827F4	341,448,135,1	0	profile_deck		#94614580
+8949_827F4	341,460,135,1	0	profile_deck		#94614580
+8949_827F4	341,472,135,1	0	profile_deck		#94614580
+8949_827F4	341,484,135,1	0	profile_deck		#94614580
+8949_827F4	341,496,135,1	0	profile_deck		#94614580
+8949_C2D34	0,12,135,1	0	profile_deck		#94614580
+8949_C2D34	0,24,135,1	0	profile_deck		#94614580
+8949_C2D34	0,36,135,1	0	profile_deck		#94614580
+8949_C2D34	0,48,135,1	0	profile_deck		#94614580
+8949_C2D34	0,60,135,1	0	profile_deck		#94614580
+8949_C2D34	0,72,135,1	0	profile_deck		#94614580
+8949_C2D34	0,84,135,1	0	profile_deck		#94614580
+8949_C2D34	0,96,135,1	0	profile_deck		#94614580
+8949_C2D34	0,108,135,1	0	profile_deck		#94614580
+8949_C2D34	0,120,135,1	0	profile_deck		#94614580
+8949_C2D34	0,132,135,1	0	profile_deck		#94614580
+8949_C2D34	0,144,135,1	0	profile_deck		#94614580
+8949_C2D34	0,156,135,1	0	profile_deck		#94614580
+8949_C2D34	0,168,135,1	0	profile_deck		#94614580
+8949_C2D34	0,180,135,1	0	profile_deck		#94614580
+8949_C2D34	0,192,135,1	0	profile_deck		#94614580
+8949_C2D34	0,204,135,1	0	profile_deck		#94614580
+8949_C2D34	0,216,135,1	0	profile_deck		#94614580
+8949_C2D34	0,228,135,1	0	profile_deck		#94614580
+8949_C2D34	0,240,135,1	0	profile_deck		#94614580
+8949_C2D34	0,268,135,1	0	profile_deck		#94614580
+8949_C2D34	0,280,135,1	0	profile_deck		#94614580
+8949_C2D34	0,292,135,1	0	profile_deck		#94614580
+8949_C2D34	0,304,135,1	0	profile_deck		#94614580
+8949_C2D34	0,316,135,1	0	profile_deck		#94614580
+8949_C2D34	0,328,135,1	0	profile_deck		#94614580
+8949_C2D34	0,340,135,1	0	profile_deck		#94614580
+8949_C2D34	0,352,135,1	0	profile_deck		#94614580
+8949_C2D34	0,364,135,1	0	profile_deck		#94614580
+8949_C2D34	0,376,135,1	0	profile_deck		#94614580
+8949_C2D34	0,388,135,1	0	profile_deck		#94614580
+8949_C2D34	0,400,135,1	0	profile_deck		#94614580
+8949_C2D34	0,412,135,1	0	profile_deck		#94614580
+8949_C2D34	0,424,135,1	0	profile_deck		#94614580
+8949_C2D34	0,436,135,1	0	profile_deck		#94614580
+8949_C2D34	0,448,135,1	0	profile_deck		#94614580
+8949_C2D34	0,460,135,1	0	profile_deck		#94614580
+8949_C2D34	0,472,135,1	0	profile_deck		#94614580
+8949_C2D34	0,484,135,1	0	profile_deck		#94614580

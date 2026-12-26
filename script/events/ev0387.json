@@ -2,242 +2,242 @@
  {
   "id": "ev0387-19",
   "jp": "（今日はこの本を借りてこっと。）",
-  "en": "",
+  "en": "(I think I'll borrow this book today.)",
   "box": "message"
  },
  {
   "id": "ev0387-22",
   "jp": "（ああ、そうだ。\\n　ちょっと新書コーナーを覗いてくかな。）",
-  "en": "",
+  "en": "(Oh, right. Maybe I'll take a quick look at the new releases, too.)",
   "box": "message"
  },
  {
   "id": "ev0387-23",
   "jp": "（さすが新書はどれも人気が高いなあ。\\n　ほとんどが誰かに借りられてるよ。）",
-  "en": "",
+  "en": "(New releases really are popular. Almost all of them are checked out already.)",
   "box": "message"
  },
  {
   "id": "ev0387-27",
   "jp": "ああ、涼花。君もなにか借りに？",
-  "en": "",
+  "en": "Oh, Suzuka. Are you here to borrow something, too?",
   "box": "message"
  },
  {
   "id": "ev0387-29",
   "jp": "ううん、さっきまで読んでた本を返しに来たんだよ。",
-  "en": "",
+  "en": "Nope, I came to return a book I just finished reading.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0387-31",
   "jp": "そうなんだ。どんな本を借りてたの？",
-  "en": "",
+  "en": "I see. What kind of book was it?",
   "box": "message"
  },
  {
   "id": "ev0387-32",
   "jp": "今、女子の間でブレイク中の\\nイニシャル相性占いだよ。",
-  "en": "",
+  "en": "It's initials compatibility fortune-telling. It's all the rage with the girls right now.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0387-34",
   "jp": "お互いのイニシャルの組み合わせ別に、\\n相性の良し悪しがパーセントで出されてるの。",
-  "en": "",
+  "en": "It gives you a percentage for how good or bad a match you are, for every combination of your initials.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0387-35",
   "jp": "{given}くんは、こういうの好き？",
-  "en": "",
+  "en": "Do you like this kind of thing, {given}-kun?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0387-37",
   "jp": "あまり占いは興味ないかな、ははっ。",
-  "en": "",
+  "en": "I'm not really that into fortune-telling, haha.",
   "box": "message"
  },
  {
   "id": "ev0387-38",
   "jp": "ふふっ、だと思った。\\nそんな感じだよね、{given}くんって。",
-  "en": "",
+  "en": "Hehe, I figured. You just seem like that type, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0387-40",
   "jp": "（どんな感じだよ、それって？）",
-  "en": "",
+  "en": "(And what type is that, exactly?)",
   "box": "message"
  },
  {
   "id": "ev0387-41",
   "jp": "まあ、わりと好きかな。\\n朝の星占いで１位を取ると気分いいし。",
-  "en": "",
+  "en": "Well, I guess I kind of like it. It feels good when my star sign takes first place in the morning horoscope.",
   "box": "message"
  },
  {
   "id": "ev0387-42",
   "jp": "へえ、そうなんだ。ちょっと意外かも。",
-  "en": "",
+  "en": "Wow, really? That's a little surprising.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0387-44",
   "jp": "でも、信じてるかって言われると、\\nそうじゃない部分が大きいけどね。",
-  "en": "",
+  "en": "But if you ask me whether I believe in it, then for the most part, not really.",
   "box": "message"
  },
  {
   "id": "ev0387-45",
   "jp": "占いは統計学の一種って話だから、\\n四柱推命なら、わりと興味があるよ。",
-  "en": "",
+  "en": "They say fortune-telling is a type of statistics, so I'm kind of interested in the Four Pillars of Destiny.",
   "box": "message"
  },
  {
   "id": "ev0387-46",
   "jp": "おっ、お客さん、シブいところを突いてくるねえ。",
-  "en": "",
+  "en": "Ooh, sir, you've got refined tastes, I see.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0387-48",
   "jp": "よかったら今度、占いソフト、貸そうか？\\nさすがに初心者向けしか持ってないけど。",
-  "en": "",
+  "en": "Want me to lend you some fortune-telling software sometime? All I've got is for beginners, though.",
   "box": "message"
  },
  {
   "id": "ev0387-49",
   "jp": "うん、貸して貸して！\\n１度トライしてみたかったんだよねえ！",
-  "en": "",
+  "en": "Yeah, lend it to me! I've always wanted to give it a try!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0387-51",
   "jp": "ところでさ‥‥当たった？　その相性占い。",
-  "en": "",
+  "en": "By the way... was it accurate? That compatibility fortune.",
   "box": "message"
  },
  {
   "id": "ev0387-52",
   "jp": "う～ん‥‥パーセンテージが書かれてるだけだから、\\n当たる、外れるっていう感覚じゃないんだよね。",
-  "en": "",
+  "en": "Hmmm... It only gives you a percentage, so it doesn't really feel like it's right or wrong.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0387-54",
   "jp": "ああ、ちなみに{given}くんとの相性は\\n８０％だったよ。",
-  "en": "",
+  "en": "Oh, and by the way, my compatibility with you was 80%, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0387-56",
   "jp": "へ、へえ‥‥。\\n（わわっ、ガマンしないと破顔しそうだ！）",
-  "en": "",
+  "en": "O-Oh, yeah...? (Whoa, if I don't hold back, I'm going to break into a huge grin!)",
   "box": "message"
  },
  {
   "id": "ev0387-57",
   "jp": "あっ、いっけなーい、もうこんな時間！",
-  "en": "",
+  "en": "Oh nooo, look at the time!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0387-59",
   "jp": "急ぎの用があるんだったら僕が返しておこうか？",
-  "en": "",
+  "en": "If you're in a hurry, do you want me to return that for you?",
   "box": "message"
  },
  {
   "id": "ev0387-60",
   "jp": "ありがとう！　ほんと助かるよ。\\nこのお礼はいつかするからね。",
-  "en": "",
+  "en": "Thank you! You're a real lifesaver. I'll pay you back for this someday, okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0387-62",
   "jp": "ははは、べつにいいって、そんなの。",
-  "en": "",
+  "en": "Hahaha, don't worry about it. It's nothing.",
   "box": "message"
  },
  {
   "id": "ev0387-63",
   "jp": "じゃあね、{given}くん。",
-  "en": "",
+  "en": "See you, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0387-65",
   "jp": "（これが例の本か。相性８０％って言ってたけど、\\n　なにが書かれてたんだろ‥‥？）",
-  "en": "",
+  "en": "(So this is the book. She said our compatibility was 80%, but I wonder what else it says...?)",
   "box": "message"
  },
  {
   "id": "ev0387-66",
   "jp": "（ちょっとだけ見ちゃえ。\\n　涼花のイニシャルはＳＹだから‥‥えーと‥‥。）",
-  "en": "",
+  "en": "(I'll just take a little peek. Suzuka's initials are S.Y., so... let's see...)",
   "box": "message"
  },
  {
   "id": "ev0387-67",
   "jp": "（‥‥あれ‥‥６０％？\\n　‥‥‥‥ＹＳで占うのかな？）",
-  "en": "",
+  "en": "(...Huh...? 60%? ......Maybe you're supposed to look it up as Y.S.?)",
   "box": "message"
  },
  {
   "id": "ev0387-68",
   "jp": "（‥‥う～ん‥‥やっぱり６０％じゃん。\\n　‥‥涼花、見間違えたんじゃないのか？）",
-  "en": "",
+  "en": "(...Hmmm... It still says 60%. ...Did Suzuka read it wrong?)",
   "box": "message"
  },
  {
   "id": "ev0387-69",
   "jp": "（べつに占いなんか信じちゃいないけど、\\n　マイナス２０％は妙にくやしい気がする。）",
-  "en": "",
+  "en": "(It's not like I believe in fortune-telling or anything, but losing 20% is weirdly frustrating.)",
   "box": "message"
  },
  {
   "id": "ev0387-71",
   "jp": "（‥‥プラス２０％するやり方があるとか？）",
-  "en": "",
+  "en": "(...Is there some way to get that extra 20%?)",
   "box": "message"
  },
  {
   "id": "ev0387-74",
   "jp": "学力が上がった\\n幸運がすごく上がった",
-  "en": "",
+  "en": "Academics rose{br}Luck rose a lot",
   "box": "message"
  },
  {
   "id": "ev0387-161",
   "jp": "あまり興味ない",
-  "en": "",
+  "en": "Not that into it",
   "box": "choice"
  },
  {
   "id": "ev0387-162",
   "jp": "わりと好きかな",
-  "en": "",
+  "en": "I kind of like it",
   "box": "choice"
  },
  {
   "id": "ev0387-163",
   "jp": "四柱推命なら",
-  "en": "",
+  "en": "Maybe the Four Pillars of Destiny",
   "box": "choice"
  }
 ]

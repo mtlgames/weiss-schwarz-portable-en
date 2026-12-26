@@ -2,117 +2,117 @@
  {
   "id": "ev0784-20",
   "jp": "はあ‥‥ションボリっす。",
-  "en": "",
+  "en": "Haah... I'm all down in the dumps.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0784-24",
   "jp": "あれ、{eg}‥‥どうしたの、\\nすごく落ち込んでるように見えるけど。",
-  "en": "",
+  "en": "Huh? {eg}... What's wrong? You look really depressed.",
   "box": "message"
  },
  {
   "id": "ev0784-26",
   "jp": "{given}さん‥‥\\n実は、ちとしくじっちまいやしてねぇ‥‥。",
-  "en": "",
+  "en": "{given}-san... Truth is, I went and made a li'l blunder, guv'nor...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0784-27",
   "jp": "え‥‥なにがあったの？",
-  "en": "",
+  "en": "Oh... What happened?",
   "box": "message"
  },
  {
   "id": "ev0784-28",
   "jp": "はあ、さっき廊下でこれを操作してたら\\n間違えて大音量を出しちまいやして。",
-  "en": "",
+  "en": "Haah, I was usin' this thing in the hallway earlier, and I accidentally had it blarin' at full volume.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0784-29",
   "jp": "そこに翠子の姉さんが来て、大目玉‥‥\\nという次第なんですわぁ‥‥。",
-  "en": "",
+  "en": "Then along came big sis Suiko, and I got the scoldin' of a lifetime... And that's the long and short of it...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0784-30",
   "jp": "なるほど‥‥天珀さんに怒られると\\n色々とヘコむよね‥‥。",
-  "en": "",
+  "en": "I see... Getting scolded by Ameku-san really gets you down in all sorts of ways, doesn't it...?",
   "box": "message"
  },
  {
   "id": "ev0784-31",
   "jp": "僕もよく怒られるからさ、\\n気持ちはすごく分かるよ。",
-  "en": "",
+  "en": "She scolds me a lot too, so I know exactly how you feel.",
   "box": "message"
  },
  {
   "id": "ev0784-32",
   "jp": "よくっすか？",
-  "en": "",
+  "en": "A lot?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0784-33",
   "jp": "うんまあ、ね。\\n掃除のダメ出しとかしょっちゅう。",
-  "en": "",
+  "en": "Well, yeah. She's always finding fault with how I clean, for one thing.",
   "box": "message"
  },
  {
   "id": "ev0784-34",
   "jp": "う～ん、私はたまーに怒られるくらいだけど、\\n{given}さんほどじゃあないと思うなあ。",
-  "en": "",
+  "en": "Hmmm, I only get scolded once in a whiiile, so I don't think I'm on your level, {given}-san.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0784-35",
   "jp": "怒られポイントは圧倒的に\\n{given}さんの方が上なはずっすよ。",
-  "en": "",
+  "en": "You've gotta have waaay more scoldin' points than me, {given}-san.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0784-36",
   "jp": "う‥‥。\\n（なにその、貯めたくないポイントは‥‥。）",
-  "en": "",
+  "en": "Urk... (What are those? I don't want to collect points like that...)",
   "box": "message"
  },
  {
   "id": "ev0784-37",
   "jp": "だから{given}さん‥‥\\n要反省っす！　‥‥な～んてね♪",
-  "en": "",
+  "en": "So, {given}-san... Reflect on that! ...Just kiddin'♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0784-38",
   "jp": "は、はは‥‥。\\n（励ますつもりが、逆に励まされてるっすよ‥‥。）",
-  "en": "",
+  "en": "H-Haha... (I meant to cheer her up, and now I'm the one gettin' cheered up, ya know...)",
   "box": "message"
  },
  {
   "id": "ev0784-39",
   "jp": "（その日の掃除の時間‥‥）",
-  "en": "",
+  "en": "(And then, at cleaning time that day...)",
   "box": "message"
  },
  {
   "id": "ev0784-40",
   "jp": "（{eg}の激励？　のかいもなく、油断して\\n　本物の『要反省！』を食らってしまった‥‥。）",
-  "en": "",
+  "en": "(In spite of {eg}'s pep talk(?), I let my guard down and got hit with a genuine \"Reflect on that!\"...)",
   "box": "message"
  },
  {
   "id": "ev0784-41",
   "jp": "（はあ‥‥こりゃ本当に\\n　要反省＆改善！　だな‥‥。）",
-  "en": "",
+  "en": "(Haah... I really do need to reflect on that and improve on that...)",
   "box": "message"
  }
 ]

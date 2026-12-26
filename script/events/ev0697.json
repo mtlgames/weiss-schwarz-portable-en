@@ -2,306 +2,306 @@
  {
   "id": "ev0697-21",
   "jp": "（あ、あそこにいるのは‥‥。）",
-  "en": "",
+  "en": "(Oh, those two over there...)",
   "box": "message"
  },
  {
   "id": "ev0697-24",
   "jp": "（な、何事かあったのかな‥‥\\n　平穏無事なことを祈る。）",
-  "en": "",
+  "en": "(D-Did something happen...? I pray for peace and quiet.)",
   "box": "message"
  },
  {
   "id": "ev0697-25",
   "jp": "や、やあ、天珀さん、アリア。\\nどうしたの？",
-  "en": "",
+  "en": "H-Hey, Ameku-san, Aria. What's going on?",
   "box": "message"
  },
  {
   "id": "ev0697-30",
   "jp": "おお、{given}よ。\\nそなたからも、このメガネ乳に言ってほしいのだ！",
-  "en": "",
+  "en": "Oho, {given}. I would have you give this four-eyed lummox a talking-to as well!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0697-32",
   "jp": "（メガネ乳って‥‥\\n　ストレートすぎるよ、アリア。）",
-  "en": "",
+  "en": "(Four-eyed lummox... That's way too blunt, Aria.)",
   "box": "message"
  },
  {
   "id": "ev0697-33",
   "jp": "誰がなんと言おうと、\\n私の主張は一貫して変わりありません。",
-  "en": "",
+  "en": "No matter what anyone says, my position is consistent and will not change.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0697-34",
   "jp": "え～と‥‥。\\n（どうみても平穏無事じゃないよな‥‥。）",
-  "en": "",
+  "en": "Ummm... (No matter how you look at it, this isn't peace and quiet...)",
   "box": "message"
  },
  {
   "id": "ev0697-35",
   "jp": "どうしたのさ、一体？\\nよければ理由を教えてよ。",
-  "en": "",
+  "en": "What on earth happened? Tell me why you're arguing, if you don't mind.",
   "box": "message"
  },
  {
   "id": "ev0697-36",
   "jp": "夜月さんがオカルトの存在を声高に訴えるので、\\nその証拠を示してほしいと言ったまでです。",
-  "en": "",
+  "en": "Yozuki-san was loudly insisting that the occult exists, so I merely asked her to show me proof of it.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0697-37",
   "jp": "証拠はいくらでも提示できる。\\nだが、証拠などなくともオカルトは実在するのだ。",
-  "en": "",
+  "en": "I can present any amount of proof. Yet even without proof, the occult is real.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0697-38",
   "jp": "それを理解せぬ者にオカルト現象を見せても、\\nあれやこれやと言って否定するのがオチであろう！",
-  "en": "",
+  "en": "Show an occult phenomenon to one who does not grasp that, and they will only find this or that excuse to deny it!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0697-39",
   "jp": "そんな事を勝手に決めつけないでくれる？\\nですから、まず証拠を見せて。",
-  "en": "",
+  "en": "Would you please not decide that on your own? As I said, show me the proof first.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0697-41",
   "jp": "証拠があり、データを取って、そこから\\n初めて検証と分析ができるのではないかしら？",
-  "en": "",
+  "en": "Only once there is proof, and data has been collected from it, can one verify and analyze. Is that not so?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0697-42",
   "jp": "だから、さっきから言っておろう！\\nとにかく信じるのが先だ！",
-  "en": "",
+  "en": "That is what I have been telling you all this time! Belief comes first, I say!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0697-44",
   "jp": "いいえ、証拠が先です！",
-  "en": "",
+  "en": "No, proof comes first!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0697-45",
   "jp": "信じるのだ！",
-  "en": "",
+  "en": "Believe!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0697-46",
   "jp": "要証拠提示！",
-  "en": "",
+  "en": "Present your proof!",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0697-47",
   "jp": "（困った‥‥このふたりの性格上、\\n　どちらの意見もどうにも曲がらないぞ。）",
-  "en": "",
+  "en": "(This is bad... With personalities like theirs, neither one is ever going to budge.)",
   "box": "message"
  },
  {
   "id": "ev0697-48",
   "jp": "ええい、ラチがあかぬ！\\nよかろう、今すぐに見せてやろう！",
-  "en": "",
+  "en": "Argh, this is getting us nowhere! Very well, I shall show you this very instant!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0697-49",
   "jp": "なにを呼び出してやろうか‥‥\\n悪魔、死神、魔物‥‥好きなのを選ぶのだ！",
-  "en": "",
+  "en": "What shall I summon, I wonder... A devil, a reaper, a monster... Choose whichever you like!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0697-50",
   "jp": "（マ、マズイ‥‥アリアは本気だ。\\n　本当に呼べるかどうかは分からないけど‥‥）",
-  "en": "",
+  "en": "(Th-This is bad... Aria's serious. I don't know if she can really summon them or not, but...)",
   "box": "message"
  },
  {
   "id": "ev0697-51",
   "jp": "（もし実際に呼べるのだとしたら、シャレにならない\\n　事態が発生する危険がある‥‥！）",
-  "en": "",
+  "en": "(if she actually can, we're in danger of a situation that's no laughing matter...!)",
   "box": "message"
  },
  {
   "id": "ev0697-52",
   "jp": "アリア！　そういうのは日の高いうちに\\n呼び出すのは、あんまりよくないんじゃ‥‥？",
-  "en": "",
+  "en": "Aria! Isn't it kind of a bad idea to summon that sort of thing while the sun's still high...?",
   "box": "message"
  },
  {
   "id": "ev0697-53",
   "jp": "確かにそうではあるが、この者を納得させるには\\nこの場で呼び出す他にはなかろう？",
-  "en": "",
+  "en": "That is indeed so, but to convince this one, is there any way other than to summon it here and now?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0697-54",
   "jp": "ほ、ほら！　呼ばれる側だってこんな時間じゃ\\n勤務外時間だって、きっと。だから困るって！",
-  "en": "",
+  "en": "B-But look! At this hour, I bet even the ones being summoned are off duty. So you'd be putting them out!",
   "box": "message"
  },
  {
   "id": "ev0697-56",
   "jp": "私は、証拠を提示してくれるのであれば\\n何時だって構わないわよ。",
-  "en": "",
+  "en": "As long as you present me with proof, I don't mind what time it is.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0697-57",
   "jp": "アリア、天珀さんもこう言ってるんだし、\\n今は‥‥ね？",
-  "en": "",
+  "en": "Aria, Ameku-san says it's fine too, so for now... okay?",
   "box": "message"
  },
  {
   "id": "ev0697-58",
   "jp": "うむ、わかったのだ。ちゃんとオンタイムの時に\\n呼び出して、しっかり働いてもらうのだ。",
-  "en": "",
+  "en": "Mm, very well. I shall summon them when they are properly on the clock, and have them do an honest day's work.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0697-60",
   "jp": "というわけで、{given}にメガネ乳よ。\\n今晩１０時にグラウンドに来るのだ、よいな？",
-  "en": "",
+  "en": "And so, {given}, and you, four-eyed lummox. Come to the sports field at 10 tonight. Understood?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0697-61",
   "jp": "わかりました。こちらも言いだした以上は\\n異論はないです。その時間にその場所に伺います。",
-  "en": "",
+  "en": "Understood. I was the one who raised this, so I have no objection. I will be at that place at that time.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0697-63",
   "jp": "あ、ああ、了解だよアリア。\\n（なんか巻き込まれてるし‥‥。）",
-  "en": "",
+  "en": "S-Sure, got it, Aria. (Somehow I've been dragged into this...)",
   "box": "message"
  },
  {
   "id": "ev0697-66",
   "jp": "（ほっ‥‥とりあえずこの場は助かった。）",
-  "en": "",
+  "en": "(Phew... At least we're safe for now.)",
   "box": "message"
  },
  {
   "id": "ev0697-67",
   "jp": "悪かったわね、\\n巻き込むような形になってしまって。",
-  "en": "",
+  "en": "I'm sorry. It seems we ended up dragging you into this.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0697-69",
   "jp": "あ、うん。もしここでなにかあったら困るしね。\\nあと、ふたりともヒートアップしてたし。",
-  "en": "",
+  "en": "Oh, it's fine. It'd be trouble if something happened here. And you were both getting pretty heated.",
   "box": "message"
  },
  {
   "id": "ev0697-70",
   "jp": "本当はね‥‥別にオカルトの実在を信じても\\n構わなかったのよ‥‥心情的にはね。",
-  "en": "",
+  "en": "The truth is... I wouldn't have minded believing that the occult is real... Emotionally speaking, that is.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0697-71",
   "jp": "え、そうなんだ‥‥。",
-  "en": "",
+  "en": "Oh, really...?",
   "box": "message"
  },
  {
   "id": "ev0697-72",
   "jp": "でも、物事の理解のプロセスとしては、まず\\n疑ってかかって、証拠を見てからでないと‥‥",
-  "en": "",
+  "en": "But as a process for understanding things, unless I start by doubting them, and then see the proof...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0697-74",
   "jp": "性格上、どうしても納得がいかないの。\\nたとえ、どんなものが対象でもね。",
-  "en": "",
+  "en": "By my very nature, I simply can't be satisfied. No matter what the subject may be.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0697-75",
   "jp": "（頑固というかなんというか‥‥。\\n　それ以上に、天珀さんっぽいというか‥‥。）",
-  "en": "",
+  "en": "(I don't know if I'd call that stubborn, or what... More than that, it's just so very Ameku-san...)",
   "box": "message"
  },
  {
   "id": "ev0697-76",
   "jp": "まあ、証拠については今晩明らかになるみたいだし、\\nそれを待ってみようよ。",
-  "en": "",
+  "en": "Well, it sounds like we'll get our proof tonight, so let's wait and see.",
   "box": "message"
  },
  {
   "id": "ev0697-77",
   "jp": "そうね、それを楽しみにしておきましょう。\\nあと‥‥付き合ってくれて、感謝するわ。",
-  "en": "",
+  "en": "Yes, let's look forward to it. And... thank you for going along with this.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0697-79",
   "jp": "ああ、どういたしまして。",
-  "en": "",
+  "en": "Sure, you're welcome.",
   "box": "message"
  },
  {
   "id": "ev0697-80",
   "jp": "（それにしても、魔物や悪魔や死神の類って、\\n　夜勤シフトだったんだ‥‥。）",
-  "en": "",
+  "en": "(Still, who knew that monsters and devils and reapers worked the night shift...?)",
   "box": "message"
  },
  {
   "id": "ev0697-81",
   "jp": "（その夜、僕と天珀さんはアリアに指定された\\n　時間と場所を守って集合した‥‥。）",
-  "en": "",
+  "en": "(That night, Ameku-san and I met up at the time and place Aria had told us...)",
   "box": "message"
  },
  {
   "id": "ev0697-82",
   "jp": "（‥‥‥‥。\\n　その時のことはあえて多くを語らないでおこう。）",
-  "en": "",
+  "en": "(....... I think I'll refrain from saying much about what happened then.)",
   "box": "message"
  },
  {
   "id": "ev0697-83",
   "jp": "（ただ、僕と天珀さんが翌日からオカルトの存在を\\n　確実に信じるようになったとだけ‥‥。）",
-  "en": "",
+  "en": "(Only that from the next day on, Ameku-san and I firmly believed in the existence of the occult...)",
   "box": "message"
  },
  {
   "id": "ev0697-84",
   "jp": "（‥‥で、できるだけ、\\n　思い出さないようにしないと‥‥。うう‥‥。）",
-  "en": "",
+  "en": "(...I-I've got to try not to remember it... Ugh...)",
   "box": "message"
  }
 ]

@@ -2,179 +2,179 @@
  {
   "id": "ev0299-19",
   "jp": "（今日は音楽堂、静かだな。\\n　誰もいないんなら、楽器の練習でもしよっかな。）",
-  "en": "",
+  "en": "(The Concert Hall's quiet today. If nobody's here, maybe I'll practice an instrument.)",
   "box": "message"
  },
  {
   "id": "ev0299-22",
   "jp": "（ピアノは敷居が高いし、\\n　この歳で１からやるなら、なにがいいんだろ？）",
-  "en": "",
+  "en": "(The piano's a high hurdle. If I'm starting from scratch at my age, what would be good...?)",
   "box": "message"
  },
  {
   "id": "ev0299-23",
   "jp": "（うーん‥‥。）",
-  "en": "",
+  "en": "(Hmmm...)",
   "box": "message"
  },
  {
   "id": "ev0299-25",
   "jp": "なんだ、先客がいたのか。",
-  "en": "",
+  "en": "Huh, somebody beat me here.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0299-27",
   "jp": "今日も練習ですか、襟沢先輩？\\n僕のことなら気にしないで、どうぞ。",
-  "en": "",
+  "en": "Are you practicing again today, Erizawa-senpai? Don't mind me, go right ahead.",
   "box": "message"
  },
  {
   "id": "ev0299-28",
   "jp": "いや、今日はなんとなく来ただけだ。",
-  "en": "",
+  "en": "Nah, I just kinda felt like comin' today, that's all.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0299-29",
   "jp": "はあ‥‥なんとなく、ですか。",
-  "en": "",
+  "en": "Uh-huh... Just kind of felt like it?",
   "box": "message"
  },
  {
   "id": "ev0299-30",
   "jp": "ここは落ち着くからな。",
-  "en": "",
+  "en": "I can relax here, y'know.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0299-31",
   "jp": "‥‥なあ、{p1}は音楽は好きか？",
-  "en": "",
+  "en": "...Hey, {p1}, d'ya like music?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0299-32",
   "jp": "聴くのは好きですよ。\\n流行ってる歌は、だいたいわかりますし。",
-  "en": "",
+  "en": "I like listening to it. I know most of the songs that are popular.",
   "box": "message"
  },
  {
   "id": "ev0299-33",
   "jp": "よく流される曲は自然と耳に入ってくるしな。",
-  "en": "",
+  "en": "Yeah, songs that get played a lot just find their way into your ears.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0299-35",
   "jp": "でも、それ以外の曲となると庶民の小遣いじゃ‥‥。",
-  "en": "",
+  "en": "But when it comes to anything else, on a commoner's allowance...",
   "box": "message"
  },
  {
   "id": "ev0299-36",
   "jp": "なるほどな。\\nんじゃ、あたしのお勧めのＣＤ、持ってきてやるよ。",
-  "en": "",
+  "en": "I get it. Then I'll bring ya some CDs I recommend.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0299-38",
   "jp": "借りパクすんなよ？",
-  "en": "",
+  "en": "And don't ya go keepin' 'em, got it?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0299-39",
   "jp": "しませんって。",
-  "en": "",
+  "en": "I won't, I promise.",
   "box": "message"
  },
  {
   "id": "ev0299-40",
   "jp": "カラオケは割と好きですよ。\\nまあ、上手いかどうかは別問題ですけど。",
-  "en": "",
+  "en": "I like karaoke pretty well. Although whether I'm any good at it is another matter.",
   "box": "message"
  },
  {
   "id": "ev0299-41",
   "jp": "人に聴かせるのが目的じゃねえなら、\\nべつに気にするこたぁねーだろ。",
-  "en": "",
+  "en": "If ya ain't doin' it so people can listen, there's no need to worry about that.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0299-43",
   "jp": "そうですよね。自分で楽しむだけですから。",
-  "en": "",
+  "en": "That's true. I'm only doing it for my own fun.",
   "box": "message"
  },
  {
   "id": "ev0299-44",
   "jp": "いや、あまり‥‥。",
-  "en": "",
+  "en": "No, not really...",
   "box": "message"
  },
  {
   "id": "ev0299-45",
   "jp": "だとしたら、いい音楽と出会えてなかっただけさ。\\nこれからでも変われっから、毛嫌いはすんなよ？",
-  "en": "",
+  "en": "Then ya just haven't come across any good music yet. It ain't too late for that to change, so don't go hatin' it, okay?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0299-47",
   "jp": "わかりました。\\nあ、もし、お勧めがあったら教えてくださいね。",
-  "en": "",
+  "en": "Okay. Oh, if you have anything to recommend, please let me know.",
   "box": "message"
  },
  {
   "id": "ev0299-48",
   "jp": "そうだな。まあ、そのうちにな。",
-  "en": "",
+  "en": "Sure. Well, one of these days.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0299-49",
   "jp": "（結局、この日の放課後は\\n　襟沢先輩とずるずるダベって終わってしまった。）",
-  "en": "",
+  "en": "(In the end, I spent that whole afternoon after school just shooting the breeze with Erizawa-senpai.)",
   "box": "message"
  },
  {
   "id": "ev0299-50",
   "jp": "（これから楽器を学ぶなら何がいいかも聞いたけど、\\n　どれも一朝一夕にはいかないとのこと‥‥。）",
-  "en": "",
+  "en": "(I also asked her what instrument would be good to learn from here, but she said you can't pick up any of them overnight...)",
   "box": "message"
  },
  {
   "id": "ev0299-51",
   "jp": "（はあ‥‥。\\n　とりあえず、楽譜を読めるようになろっと‥‥。）",
-  "en": "",
+  "en": "(Haah... I guess I'll start by learning how to read sheet music...)",
   "box": "message"
  },
  {
   "id": "ev0299-142",
   "jp": "聴くのは好きです",
-  "en": "",
+  "en": "I like listening to it",
   "box": "choice"
  },
  {
   "id": "ev0299-143",
   "jp": "カラオケは割と",
-  "en": "",
+  "en": "I like karaoke pretty well",
   "box": "choice"
  },
  {
   "id": "ev0299-144",
   "jp": "いや、あまり‥‥",
-  "en": "",
+  "en": "No, not really...",
   "box": "choice"
  }
 ]

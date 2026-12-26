@@ -2,79 +2,79 @@
  {
   "id": "ev0454-19",
   "jp": "{family}君ですか。\\nちょうど良かったです。少しお時間ありますか？",
-  "en": "",
+  "en": "Is that you, {family}-kun? What good timing. Do you have a moment?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0454-23",
   "jp": "はあ。\\n先輩、どうされたんですか？",
-  "en": "",
+  "en": "Uh, sure. What is it, senpai?",
   "box": "message"
  },
  {
   "id": "ev0454-25",
   "jp": "私は卒業してしまうけど、\\nあなたにこれだけは言っておきたかったんです。",
-  "en": "",
+  "en": "I am about to graduate, but there was one thing I wanted to be sure to tell you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0454-26",
   "jp": "私にまつわる噂を知っていたはずなのに、\\n私と知り合いになってくれてありがとう。",
-  "en": "",
+  "en": "You must have known the rumors about me, and yet you still became my friend. Thank you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0454-27",
   "jp": "私の不幸体質のせいで、\\nあなたにはたくさん迷惑をかけてしまいましたね。",
-  "en": "",
+  "en": "Because of my unlucky constitution, I have caused you such a great deal of trouble.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0454-28",
   "jp": "何を言っているんですか、先輩！\\n迷惑だなんてとんでもないです！",
-  "en": "",
+  "en": "What are you talking about, senpai!? You were never any trouble at all!",
   "box": "message"
  },
  {
   "id": "ev0454-29",
   "jp": "僕の方こそ、感謝しています。\\n先輩にはたくさんお世話になりました！",
-  "en": "",
+  "en": "I'm the one who should be thanking you. You did so much for me, senpai!",
   "box": "message"
  },
  {
   "id": "ev0454-30",
   "jp": "３年生は、今よりも大変になると思いますが、\\n頑張ってくださいね。",
-  "en": "",
+  "en": "Your third year will be harder than this one, I think, but please do your best.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0454-31",
   "jp": "何だか湿っぽくなっちゃいましたね。",
-  "en": "",
+  "en": "It's gotten kind of misty in here, hasn't it?",
   "box": "message"
  },
  {
   "id": "ev0454-32",
   "jp": "そうでしたね。\\n私が変なことを言ってしまったから。",
-  "en": "",
+  "en": "Yes, it has. That is because I said something strange.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0454-33",
   "jp": "そんな！　とんでもないです！\\n‥‥じゃあ、僕は失礼しますね。",
-  "en": "",
+  "en": "No! Not at all! ...Well, I'd better be going.",
   "box": "message"
  },
  {
   "id": "ev0454-36",
   "jp": "（高校生にもなって水鉄砲遊びなんてするなよな！\\n　‥‥湿っぽくというか、湿りすぎだよ‥‥。）",
-  "en": "",
+  "en": "(High schoolers have no business playing with water guns! ...Forget misty, I'm completely soaked...)",
   "box": "message"
  }
 ]

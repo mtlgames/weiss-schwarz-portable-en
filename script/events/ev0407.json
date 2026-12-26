@@ -2,78 +2,78 @@
  {
   "id": "ev0407-18",
   "jp": "（はあ、すっかり遅くなっちゃったな‥‥。）",
-  "en": "",
+  "en": "(Man, it got really late...)",
   "box": "message"
  },
  {
   "id": "ev0407-22",
   "jp": "あれ、今帰り？",
-  "en": "",
+  "en": "Oh, are you heading home now?",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0407-24",
   "jp": "うん。図書委員の奴に仕事頼まれたせいでね。\\n涼花は？",
-  "en": "",
+  "en": "Yeah. A guy on the library committee roped me into some work. How about you, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0407-26",
   "jp": "私はクラスの出し物のメニュー作り。\\nもうすぐ文化祭でしょ？",
-  "en": "",
+  "en": "I was making the menu for our class's event. The culture festival's coming up soon, right?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0407-27",
   "jp": "ああ、そうだね。",
-  "en": "",
+  "en": "Oh, yeah, it is.",
   "box": "message"
  },
  {
   "id": "ev0407-28",
   "jp": "私たちのクラスは喫茶店やるんだよ。\\n{given}くんのクラスは？",
-  "en": "",
+  "en": "Our class is running a cafe. What about yours, {given}-kun?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0407-30",
   "jp": "ウチのクラスは詩の展示だってさ。\\n委員長のゴリ押しで決まっちゃったんだよなあ。",
-  "en": "",
+  "en": "They say we're doing a poetry exhibit. The class rep steamrolled it through, and that was that.",
   "box": "message"
  },
  {
   "id": "ev0407-31",
   "jp": "詩？\\nあはは、{given}くん、センスに自信ある？",
-  "en": "",
+  "en": "Poetry? Ahaha, are you confident in your talent, {given}-kun?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0407-33",
   "jp": "あったら、こんな憂鬱な顔してないって。\\nてゆーか、笑いながら質問するってどうなんだよ？",
-  "en": "",
+  "en": "If I were, I wouldn't look this depressed. And who asks a question like that while laughing?",
   "box": "message"
  },
  {
   "id": "ev0407-34",
   "jp": "ごめんごめん‥‥ぷくく‥‥。",
-  "en": "",
+  "en": "Sorry, sorry... Pfft, hehe...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0407-37",
   "jp": "（文化祭かあ、楽しみだなあ。\\n　‥‥詩を書かなきゃならないのは嫌だけど。）",
-  "en": "",
+  "en": "(The culture festival, huh? I can't wait. ...Though I hate that I have to write a poem.)",
   "box": "message"
  },
  {
   "id": "ev0407-38",
   "jp": "（にしても、涼花の質問はひどいよなあ。\\n　明らかに確信犯じゃん！）",
-  "en": "",
+  "en": "(Still, that question of Suzuka's was just mean. She obviously knew exactly what she was doing!)",
   "box": "message"
  }
 ]

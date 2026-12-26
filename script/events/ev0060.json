@@ -2,650 +2,650 @@
  {
   "id": "ev0060-19",
   "jp": "（ふっ‥‥今日も空が青いぜ‥‥。）",
-  "en": "",
+  "en": "(Heh... The sky's blue again today...)",
   "box": "message"
  },
  {
   "id": "ev0060-24",
   "jp": "ん‥‥？",
-  "en": "",
+  "en": "Hm...?",
   "box": "message"
  },
  {
   "id": "ev0060-25",
   "jp": "あれっ、アレクサンドロスじゃないか。\\n今日は呉尾先輩と一緒じゃないのか？",
-  "en": "",
+  "en": "Oh, hey, it's Alexandros. You're not with Kureo-senpai today?",
   "box": "message"
  },
  {
   "id": "ev0060-27",
   "jp": "え‥‥手紙？　これを僕に？",
-  "en": "",
+  "en": "Huh...? A letter? For me?",
   "box": "message"
  },
  {
   "id": "ev0060-28",
   "jp": "アッアッ！",
-  "en": "",
+  "en": "Eek, eek!",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0060-29",
   "jp": "うん、ありがとう。確かに受け取ったよ。\\n（先輩からだ‥‥って、そりゃそーだろうけど。）",
-  "en": "",
+  "en": "Okay, thanks. Consider it delivered. (It's from senpai... Well, yeah, of course it is.)",
   "box": "message"
  },
  {
   "id": "ev0060-30",
   "jp": "えっ、受取証？　ここにサインしろって？\\n‥‥マジですごいな、お前。",
-  "en": "",
+  "en": "Huh, a receipt? You want me to sign here? ...Man, you're seriously amazing.",
   "box": "message"
  },
  {
   "id": "ev0060-31",
   "jp": "アア‥‥。",
-  "en": "",
+  "en": "Eeek...",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0060-32",
   "jp": "（いっちょ前に照れてるし‥‥。）",
-  "en": "",
+  "en": "(He's actually blushing, like a real little gentleman...)",
   "box": "message"
  },
  {
   "id": "ev0060-33",
   "jp": "はい、先輩に渡しといてくれよ。",
-  "en": "",
+  "en": "Here, give this to senpai for me.",
   "box": "message"
  },
  {
   "id": "ev0060-34",
   "jp": "ア！",
-  "en": "",
+  "en": "Eek!",
   "box": "message",
   "speaker": "アレクサンドロス"
  },
  {
   "id": "ev0060-35",
   "jp": "（‥‥相変わらず素早いな、アレクサンドロス。\\n　はは、もうあんなところにいっちゃったよ。）",
-  "en": "",
+  "en": "(...Quick as ever, that Alexandros. Haha, he's already way over there.)",
   "box": "message"
  },
  {
   "id": "ev0060-36",
   "jp": "（えーと、なになに‥‥？）",
-  "en": "",
+  "en": "(Let's see, what does it say...?)",
   "box": "message"
  },
  {
   "id": "ev0060-37",
   "jp": "（‥‥‥‥？　達筆すぎて読めん。）",
-  "en": "",
+  "en": "(......? Her handwriting's so elegant, I can't read a word of it.)",
   "box": "message"
  },
  {
   "id": "ev0060-38",
   "jp": "（‥‥推測するに、\\n　放課後、聖櫃の間に行けばいいのかな‥‥。）",
-  "en": "",
+  "en": "(...If I had to guess, I think I'm supposed to go to the Ark Chamber after school...)",
   "box": "message"
  },
  {
   "id": "ev0060-39",
   "jp": "（ううっ‥‥天珀さんチェックで\\n　掃除がやり直しになるなんて‥‥。）",
-  "en": "",
+  "en": "(Ugh... I can't believe I had to redo the cleaning because of Ameku-san's inspection...)",
   "box": "message"
  },
  {
   "id": "ev0060-40",
   "jp": "すいません、遅くなっちゃって！\\n‥‥って、あれ？",
-  "en": "",
+  "en": "Sorry I'm so late! ...Wait, huh?",
   "box": "message"
  },
  {
   "id": "ev0060-41",
   "jp": "呉尾先輩、どこですかあ‥‥？",
-  "en": "",
+  "en": "Kureo-senpai, where are you...?",
   "box": "message"
  },
  {
   "id": "ev0060-43",
   "jp": "‥‥ここです。",
-  "en": "",
+  "en": "...I am here.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-45",
   "jp": "ああ、そこでしたか。\\nあの、それで、用件は‥‥？",
-  "en": "",
+  "en": "Oh, there you are. Um, so, what did you want to see me about...?",
   "box": "message"
  },
  {
   "id": "ev0060-46",
   "jp": "はい？　手紙、お読みにはならなかったんですか？",
-  "en": "",
+  "en": "Pardon? Did you not read my letter?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-48",
   "jp": "えーと‥‥ははは‥‥すいません。\\n先輩の、達筆すぎて僕にはちょっと‥‥。",
-  "en": "",
+  "en": "Uh... Hahaha... I'm sorry. Your handwriting was a little too elegant for me, senpai...",
   "box": "message"
  },
  {
   "id": "ev0060-49",
   "jp": "そうでしたか‥‥。",
-  "en": "",
+  "en": "Oh, I see...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-51",
   "jp": "では、口頭で説明しますね。\\n今日は私のお話をさせて頂こうかと思ったんです。",
-  "en": "",
+  "en": "Then I shall explain it in person. I thought that today, I would tell you my story.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-53",
   "jp": "先輩の話‥‥？",
-  "en": "",
+  "en": "Your story...?",
   "box": "message"
  },
  {
   "id": "ev0060-54",
   "jp": "パートナーとして、今よりもっと信頼を深めなければ\\nヘルト・ゼーレンには、太刀打ちできませんから。",
-  "en": "",
+  "en": "As partners, we must deepen our trust in each other even further, or we shall be no match for Held Seelen.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-56",
   "jp": "太刀打ちできないって‥‥もしかして先輩は既に、\\nその存在を知ってたんですか‥‥？",
-  "en": "",
+  "en": "No match for...? Senpai, don't tell me you already knew that thing existed...?",
   "box": "message"
  },
  {
   "id": "ev0060-57",
   "jp": "はい‥‥。\\n‥‥と言いましても、今年の元日にですが‥‥。",
-  "en": "",
+  "en": "Yes... Although I only learned of it on New Year's Day this year...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-59",
   "jp": "その時は、さすがに気が動転してしまって、\\nなにも羽織らず、家を飛び出してしまいました‥‥。",
-  "en": "",
+  "en": "I was so terribly shaken at the time that I ran out of the house without so much as a coat...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-61",
   "jp": "なるほど。それで、あの時‥‥。",
-  "en": "",
+  "en": "I see. So that's why, back then...",
   "box": "message"
  },
  {
   "id": "ev0060-62",
   "jp": "わかりました。お話、最後まで聞かせてください。",
-  "en": "",
+  "en": "All right. Please tell me your story, right to the end.",
   "box": "message"
  },
  {
   "id": "ev0060-65",
   "jp": "‥‥私が他人を不幸にしてしまう体質は、\\n私の大お婆様‥‥曾祖母の光代が起因となってます。",
-  "en": "",
+  "en": "...My unlucky constitution brings misfortune to others. It all began with Great-Grandmother... with Mitsuyo.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-67",
   "jp": "この学園は、敗戦色が濃くなった昭和１８年に\\nとある目的で設立されたのです。",
-  "en": "",
+  "en": "This academy was founded in 1943, as the signs of defeat in the war grew ever clearer, for a certain purpose.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-69",
   "jp": "とある目的？",
-  "en": "",
+  "en": "A certain purpose?",
   "box": "message"
  },
  {
   "id": "ev0060-70",
   "jp": "敵国の将軍、将校らを日本にいながら、\\n異能のチカラをもって呪殺する人員の育成です。",
-  "en": "",
+  "en": "To train people who could use the power of their Gifts to curse enemy generals and officers to death from here in Japan.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-72",
   "jp": "じゅ、呪殺！？\\nなんか‥‥とんでも学校だったんスね‥‥。",
-  "en": "",
+  "en": "C-Curse them to death!? Wow... This used to be one crazy school, huh...",
   "box": "message"
  },
  {
   "id": "ev0060-73",
   "jp": "（‥‥って、今でもとんでも学校なんだけどさ。）",
-  "en": "",
+  "en": "(...Well, it's still a crazy school even now.)",
   "box": "message"
  },
  {
   "id": "ev0060-74",
   "jp": "神仏などに頼らなければならない程、\\n状況は逼迫していたということです。",
-  "en": "",
+  "en": "That is how desperate the situation had become. They had no choice but to turn to gods and Buddhas.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-76",
   "jp": "そして、その切り札ともいうべき存在が\\nドイツでは扱えなかったヘルト・ゼーレンなのです。",
-  "en": "",
+  "en": "And the one that was meant to be their trump card was Held Seelen, which Germany had been unable to handle.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-78",
   "jp": "（だから、ドイツ語なんだ‥‥。\\n　‥‥ってことは、ヴァイスシュヴァルツも‥‥？）",
-  "en": "",
+  "en": "(So that's why the name's German... Wait, does that go for Weiss Schwarz, too...?)",
   "box": "message"
  },
  {
   "id": "ev0060-79",
   "jp": "元々霊力が強かった大お婆様も、\\nその１期生のひとりでした。",
-  "en": "",
+  "en": "Great-Grandmother, who had always had strong spirit power, was one of the very first class of students.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-81",
   "jp": "当時、大お婆様にはお付き合いしていた男性が\\nいらっしゃいました。‥‥私の大お爺様です。",
-  "en": "",
+  "en": "At the time, there was a gentleman whom Great-Grandmother was seeing. ...He is my great-grandfather.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-83",
   "jp": "しかし、大お爺様は絶対国防圏死守を命じられていた\\nとある南方戦線へ送られてしまいます。",
-  "en": "",
+  "en": "But Great-Grandfather was sent to a southern front, under orders to defend the Absolute National Defense Zone to the death.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-85",
   "jp": "なので、その無事を祈願するために、\\n大お婆様は龍峯神社へ行きました‥‥。",
-  "en": "",
+  "en": "And so, to pray for his safety, Great-Grandmother went to Tatsumine Shrine...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-87",
   "jp": "そして、そこで自らを『英霊』と名乗る霊体の声を\\n聞いたんだそうです。",
-  "en": "",
+  "en": "I am told that there, she heard the voice of a spirit that called itself a 'Heroic Spirit'.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-89",
   "jp": "『英霊』‥‥ですか？",
-  "en": "",
+  "en": "A 'Heroic Spirit'...?",
   "box": "message"
  },
  {
   "id": "ev0060-90",
   "jp": "日本語ではなかったので、\\n大お婆様がそう解釈したようです。",
-  "en": "",
+  "en": "It did not speak Japanese, so it seems that was how Great-Grandmother interpreted it.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-92",
   "jp": "日本語じゃないっていうと何語なんです？",
-  "en": "",
+  "en": "If it wasn't Japanese, then what language was it?",
   "box": "message"
  },
  {
   "id": "ev0060-93",
   "jp": "そこまでは‥‥。他の国の言葉かもしれませんし、\\nなにか特別な波長のようなものかもしれません。",
-  "en": "",
+  "en": "That, I do not know... It may have been the language of another country, or perhaps some special kind of wavelength.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-95",
   "jp": "しかし、大お婆様は、\\nそれとのコンタクトに成功したのは確かなんです。",
-  "en": "",
+  "en": "But it is certain that Great-Grandmother succeeded in making contact with it.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-97",
   "jp": "『なんでも差し上げますから』‥‥。\\n水晶玉を通して、大お爺様の無事を訴えました。",
-  "en": "",
+  "en": "'I will give you anything you ask'... Through her crystal ball, she pleaded for Great-Grandfather's safety.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-99",
   "jp": "『英霊』はそれを聞き届けました。",
-  "en": "",
+  "en": "The 'Heroic Spirit' granted her plea.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-101",
   "jp": "度重なる絶望的な状況をはね除け、一時は総員玉砕と\\n思われた島で、大お爺様は生き残ったのです。",
-  "en": "",
+  "en": "Time and again, Great-Grandfather defied the odds and survived on an island where the entire garrison was thought lost.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-103",
   "jp": "しかも、『軍神』という異名を受ける程の\\n武功まで立てて‥‥。",
-  "en": "",
+  "en": "What is more, his feats in battle were so great that he came to be called a 'God of War'...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-105",
   "jp": "やがて戦争は終わり、大お爺様は無事帰国。\\n商家の後を継ぎ、ビジネスを拡張していきました。",
-  "en": "",
+  "en": "In time the war ended, and Great-Grandfather came home safely. He took over the family's trading house and expanded the business.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-107",
   "jp": "信じられない幸運もあって、昭和５０年代初頭までに\\n歴史的財閥に匹敵する程の資産を築き上げました。",
-  "en": "",
+  "en": "With unbelievable good luck on his side as well, by the late 1970s he had built a fortune to rival the historic zaibatsu.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-109",
   "jp": "‥‥月日は流れ、私が生まれたその夜、大お婆様の\\n水晶玉を介して、突如あの『英霊』が現れたのです。",
-  "en": "",
+  "en": "...The years went by, and on the night I was born, that 'Heroic Spirit' suddenly appeared through Great-Grandmother's crystal ball.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-111",
   "jp": "かつての対価を受け取りに‥‥。",
-  "en": "",
+  "en": "It had come to collect its price for that long-ago favor...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-113",
   "jp": "それで、なにを要求されたんですか‥‥？",
-  "en": "",
+  "en": "And what did it demand...?",
   "box": "message"
  },
  {
   "id": "ev0060-114",
   "jp": "私が本来持っている幸運だそうです‥‥。",
-  "en": "",
+  "en": "I am told it was the good luck that was meant to be mine...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-116",
   "jp": "そんなことって‥‥。",
-  "en": "",
+  "en": "That can't be...",
   "box": "message"
  },
  {
   "id": "ev0060-117",
   "jp": "もちろん、大お婆様は拒んだそうです。\\n‥‥しかし、半ば強奪するような形で‥‥。",
-  "en": "",
+  "en": "Of course, Great-Grandmother refused. ...But the spirit took my luck anyway, practically by force...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-119",
   "jp": "それじゃあ、先輩のご家族も大変でしたね‥‥。",
-  "en": "",
+  "en": "Then your family must have had a hard time of it too, senpai...",
   "box": "message"
  },
  {
   "id": "ev0060-120",
   "jp": "いえ、それが‥‥\\n私の不運は血縁の者には作用しないんです‥‥。",
-  "en": "",
+  "en": "No, you see... my bad luck does not affect my own blood relatives...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-122",
   "jp": "へっ‥‥？　どうしてですか？",
-  "en": "",
+  "en": "Huh...? Why not?",
   "box": "message"
  },
  {
   "id": "ev0060-123",
   "jp": "作用してしてしまうと私自身の生命活動が脅かされ、\\n本来回収すべき量が霊体に渡らなくなるからです。",
-  "en": "",
+  "en": "If it did, my own life would be in danger, and the spirit would no longer receive the full amount it was meant to collect.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-125",
   "jp": "対価として釣り合いが取れないとなると、\\n身内の誰かがそれを支払わなくてはなりません‥‥。",
-  "en": "",
+  "en": "And if the price paid falls short of the debt, someone else in the family must pay it instead...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-127",
   "jp": "だから、私は、大お婆様たちが借用した幸福を、\\n支払い終わるまで死ぬことが許されないんです‥‥。",
-  "en": "",
+  "en": "So I am not allowed to die until I have finished paying back the happiness that Great-Grandmother and the others borrowed...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-129",
   "jp": "そんな‥‥。\\n返済だけが義務付けられた人生なんて‥‥。",
-  "en": "",
+  "en": "That's just... To have your whole life devoted to paying off someone else's debt...",
   "box": "message"
  },
  {
   "id": "ev0060-130",
   "jp": "どうして私ばかりが‥‥そう泣いた日もあります。\\n‥‥でも、これは宿命なんです。",
-  "en": "",
+  "en": "\"Why must it always be me...?\" There were days when I wept over it. ...But this is my destiny.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-132",
   "jp": "宿命‥‥？\\nまさか、『英霊』を名乗った霊体って‥‥。",
-  "en": "",
+  "en": "Your destiny...? Wait, that spirit that called itself a 'Heroic Spirit'... It can't be...",
   "box": "message"
  },
  {
   "id": "ev0060-133",
   "jp": "お察しの通り、\\nヘルト・ゼーレンに間違いないでしょう。",
-  "en": "",
+  "en": "It is just as you have guessed. There can be no doubt that it was Held Seelen.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-135",
   "jp": "器が確定すれば、残りの対価すべてを奪いに\\n必ず私の前に現れるはずです。",
-  "en": "",
+  "en": "Once its vessel is decided, it is sure to appear before me, to take everything that is left of the price.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-137",
   "jp": "それを元旦に‥‥？",
-  "en": "",
+  "en": "And you found that out on New Year's Day...?",
   "box": "message"
  },
  {
   "id": "ev0060-138",
   "jp": "はい。私が１８歳になった日に渡すよう頼まれていた\\n大お婆様からの手紙に、そう書かれていました。",
-  "en": "",
+  "en": "Yes. It was written in a letter from Great-Grandmother, which she had asked to be given to me the day I turned 18.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-140",
   "jp": "おそらく、大お婆様には見えていたんです‥‥。\\nこうして私が戦う日が来ることが‥‥。",
-  "en": "",
+  "en": "I believe Great-Grandmother could see it... That the day would come when I would have to fight like this...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-142",
   "jp": "それで、なにか打つ手みたいなモノ‥‥\\nヒントとか、攻略法とかは書かれてありましたか！？",
-  "en": "",
+  "en": "So did she write anything about what we can do...? Like a hint, or some way to beat it!?",
   "box": "message"
  },
  {
   "id": "ev0060-143",
   "jp": "いえ、特には‥‥。ただ‥‥。",
-  "en": "",
+  "en": "No, nothing in particular... Only...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-145",
   "jp": "ただ‥‥？　ただ、なんです！？",
-  "en": "",
+  "en": "Only...? Only what!?",
   "box": "message"
  },
  {
   "id": "ev0060-146",
   "jp": "『夜にならなければ星は見えない』‥‥。\\n大お婆様が今際の際に私に言った言葉です。",
-  "en": "",
+  "en": "'You cannot see the stars until night falls'... Those were the words Great-Grandmother said to me on her deathbed.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-148",
   "jp": "それがヒントなんでしょうか‥‥？",
-  "en": "",
+  "en": "You think that's a hint...?",
   "box": "message"
  },
  {
   "id": "ev0060-149",
   "jp": "その言葉がなにを意味するのか、\\n今以てわかりません‥‥。",
-  "en": "",
+  "en": "To this day, I still do not know what those words mean...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-154",
   "jp": "呉尾先輩‥‥。もしもの話ですけど、\\nヘルト・ゼーレンをやっつけたらどうなります？",
-  "en": "",
+  "en": "Kureo-senpai... This is just a \"what if,\" but what happens if we beat Held Seelen?",
   "box": "message"
  },
  {
   "id": "ev0060-155",
   "jp": "はい‥‥？",
-  "en": "",
+  "en": "Pardon...?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-157",
   "jp": "もしかして、先輩の大お婆さんの借りたモノ、\\n踏み倒せませんか？",
-  "en": "",
+  "en": "I mean, couldn't we skip out on what your great-grandmother borrowed, senpai?",
   "box": "message"
  },
  {
   "id": "ev0060-158",
   "jp": "ええっ‥‥！？\\nそれはまあ、そうかもしれませんが‥‥。",
-  "en": "",
+  "en": "Whaaat...!? Well, I suppose that might be possible, but...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-160",
   "jp": "だったら、四の五の言わず、やるっきゃないですよ！\\nふたりで、そいつをぶっ潰しましょう！",
-  "en": "",
+  "en": "Then no ifs, ands, or buts, we've just got to do it! Let's crush that thing, the two of us!",
   "box": "message"
  },
  {
   "id": "ev0060-162",
   "jp": "まだ手段まではわかりませんが、\\nやることは至ってシンプルです。",
-  "en": "",
+  "en": "I don't know exactly how yet, but what we have to do is as simple as it gets.",
   "box": "message"
  },
  {
   "id": "ev0060-163",
   "jp": "ヴァイスで{kishi}に勝ち、僕に取り憑いてきたそいつに\\n最後まで乗っ取られなけりゃ、いいんです！",
-  "en": "",
+  "en": "We beat {kishi} at Weiss, and when that thing possesses me, I just don't let it take me over, right to the end!",
   "box": "message"
  },
  {
   "id": "ev0060-164",
   "jp": "そりゃあ、人外のモノが相手ですし、\\nそんなに簡単にいかないかもしれません‥‥。",
-  "en": "",
+  "en": "I mean, we're up against something that isn't human, so maybe it won't be all that easy...",
   "box": "message"
  },
  {
   "id": "ev0060-165",
   "jp": "でも、必ずなにか手はあるはずです！\\n最後まで諦めないで考えましょう！！",
-  "en": "",
+  "en": "But there's got to be some way! Let's keep thinking and not give up till the very end!!",
   "box": "message"
  },
  {
   "id": "ev0060-167",
   "jp": "‥‥うふふ、そうですね。\\n一緒に考えていきましょうね。",
-  "en": "",
+  "en": "...Ufufu, you are right. Let us think of a way together.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-169",
   "jp": "おっしゃあ！　燃えてきたーっ！\\n絶対に勝って、借りたモン、踏み倒してやるぞ！！",
-  "en": "",
+  "en": "All riiight! Now I'm fired up! We're going to win no matter what, and skip out on that debt!!",
   "box": "message"
  },
  {
   "id": "ev0060-170",
   "jp": "ええ！　私も頑張ります！",
-  "en": "",
+  "en": "Yes! I shall do my very best, too!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0060-172",
   "jp": "（‥‥空元気だってことは自分でもわかってる。\\n　でも、気持ち以外で勝てる要素が見つからない。）",
-  "en": "",
+  "en": "(...I know I'm just putting on a brave face. But apart from our spirit, I can't find a single thing that gives us a chance of winning.)",
   "box": "message"
  },
  {
   "id": "ev0060-173",
   "jp": "（神仏に頼りたくなる気持ちって、\\n　きっと、こんななんだろうな‥‥。）",
-  "en": "",
+  "en": "(I bet this is what it feels like when you want to turn to gods and Buddhas...)",
   "box": "message"
  },
  {
   "id": "ev0060-174",
   "jp": "（先輩が幸せになれるんだったら、\\n　なんでもやるって、僕でも言っちまうよ‥‥。）",
-  "en": "",
+  "en": "(If it meant she could be happy, even I'd end up saying I'll do anything...)",
   "box": "message"
  },
  {
   "id": "ev0060-176",
   "jp": "次の自由行動が、\\n行動可能な最後の機会となります。",
-  "en": "",
+  "en": "Your next free action will be your last chance to act.",
   "box": "message"
  },
  {
   "id": "ev0060-177",
   "jp": "ゲームデータのセーブや、カードの購入、\\n聖櫃の間の利用、デッキの編集など‥‥",
-  "en": "",
+  "en": "Save your game data, buy cards, use the Ark Chamber, edit your deck...",
   "box": "message"
  },
  {
   "id": "ev0060-178",
   "jp": "必要な行動を全て済ませて、\\nカップ戦に臨みましょう！",
-  "en": "",
+  "en": "Do everything you need to do, and get ready to face the Cup Tournament!",
   "box": "message"
  }
 ]

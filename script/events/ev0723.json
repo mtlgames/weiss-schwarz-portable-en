@@ -2,118 +2,118 @@
  {
   "id": "ev0723-18",
   "jp": "（今日の放課後は、なにして過ごそうかな‥‥。）",
-  "en": "",
+  "en": "(What should I do after school today...?)",
   "box": "message"
  },
  {
   "id": "ev0723-22",
   "jp": "もう学園には慣れましたか、{family}君？",
-  "en": "",
+  "en": "Have you gotten used to the academy yet, {family}-kun?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0723-24",
   "jp": "ああ、天珀さん。\\nちょうどよかった、ちょっと聞きたいことがあって。",
-  "en": "",
+  "en": "Oh, Ameku-san. Perfect timing. There's something I wanted to ask you.",
   "box": "message"
  },
  {
   "id": "ev0723-25",
   "jp": "なんでしょう？",
-  "en": "",
+  "en": "What is it?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0723-27",
   "jp": "ここの学園でお勧めのスポットとかあったら、\\n教えてほしいんだけど。",
-  "en": "",
+  "en": "If there are any spots you'd recommend here at the academy, I'd like to hear about them.",
   "box": "message"
  },
  {
   "id": "ev0723-28",
   "jp": "お勧めですか‥‥？\\n私見でもよいのであれば教えますが。",
-  "en": "",
+  "en": "Recommendations...? I can tell you, if you don't mind my personal opinion.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0723-29",
   "jp": "うん。もちろんＯＫだよ。",
-  "en": "",
+  "en": "Yeah, of course that's okay.",
   "box": "message"
  },
  {
   "id": "ev0723-30",
   "jp": "そうですね‥‥。やはり図書館ですね。\\n１５３０万冊の蔵書は世界に誇れる規模です。",
-  "en": "",
+  "en": "Let me see... It would have to be the library. Its collection of 15.3 million books is on a scale we can boast of to the world.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0723-31",
   "jp": "そ、そんなに！？",
-  "en": "",
+  "en": "Th-That many!?",
   "box": "message"
  },
  {
   "id": "ev0723-32",
   "jp": "しかも、現在も尚、着実に増えていますし、\\nいずれ世界一になるかもしれません。",
-  "en": "",
+  "en": "What is more, it is still growing steadily even now, and may one day become the largest in the world.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0723-33",
   "jp": "すごいんだね‥‥。",
-  "en": "",
+  "en": "That's amazing...",
   "box": "message"
  },
  {
   "id": "ev0723-34",
   "jp": "もちろん、初等部、中等部の蔵書を合わせれば、\\n更に本の冊数は増し、おそらく２８００万冊以上に",
-  "en": "",
+  "en": "Of course, if you include the collections of the elementary and middle school divisions, the number grows further still, likely to",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0723-35",
   "jp": "なるはずです。これは現在世界一の蔵書数を誇る\\nアメリカ議会図書館とほぼ同数となります。",
-  "en": "",
+  "en": "over 28 million. That is roughly equal to America's Library of Congress, which currently boasts the world's largest collection.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0723-36",
   "jp": "この数字は国内最大の図書館、\\n国立国会図書館の実に４．４倍であり‥‥‥‥",
-  "en": "",
+  "en": "This figure is fully 4.4 times that of the National Diet Library, the largest library in Japan, and......",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0723-37",
   "jp": "ちょ、天珀さん‥‥。\\n（ダメだ、喋り出したら止まらない‥‥。）",
-  "en": "",
+  "en": "Um, Ameku-san... (It's no use. Once she gets talking, there's no stopping her...)",
   "box": "message"
  },
  {
   "id": "ev0723-38",
   "jp": "‥‥‥‥また、図書以外にも‥‥‥‥\\n‥‥など、実にさまざまな分野にわたる資料を‥‥",
-  "en": "",
+  "en": "......Furthermore, aside from books...... ...and so on, materials from a truly wide variety of fields...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0723-39",
   "jp": "（延々と説明を聞かされ、\\n　この日の放課後は終わってしまった‥‥。）",
-  "en": "",
+  "en": "(I was made to listen to her explanation on and on, and that was the end of my after-school time that day...)",
   "box": "message"
  },
  {
   "id": "ev0723-40",
   "jp": "（説明は途中から頭に入らなくなったけど、\\n　天珀さんが図書館ラブってことだけは理解した。）",
-  "en": "",
+  "en": "(I stopped taking in the explanation partway through, but I did learn one thing: Ameku-san loves the library.)",
   "box": "message"
  }
 ]

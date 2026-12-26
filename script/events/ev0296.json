@@ -2,137 +2,137 @@
  {
   "id": "ev0296-32",
   "jp": "うん！　とにかく、頑張らなくっちゃね！",
-  "en": "",
+  "en": "Yeah! Anyway, we've gotta do our best!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0296-34",
   "jp": "そうだね。今までふたりが積み上げてきたものを\\nぜんぶ出し切ってみよう！",
-  "en": "",
+  "en": "You're right. Let's give it everything the two of us have built up until now!",
   "box": "message"
  },
  {
   "id": "ev0296-37",
   "jp": "ヴァイスシュヴァルツを愛するチカラ‥‥\\nそれだけは誰にも負けないんだから！",
-  "en": "",
+  "en": "The power of loving Weiss Schwarz... That's the one thing I won't lose at to anybody!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0296-39",
   "jp": "ははは、その意気その意気！",
-  "en": "",
+  "en": "Hahaha, that's the spirit, that's the spirit!",
   "box": "message"
  },
  {
   "id": "ev0296-40",
   "jp": "あははっ、それじゃ、そろそろ行こ！",
-  "en": "",
+  "en": "Ahaha! Okay, let's get going!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0296-47",
   "jp": "ヴァイスシュヴァルツを使って悪いことしたら、\\nいけないんだよ！",
-  "en": "",
+  "en": "You can't use Weiss Schwarz to do bad things!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0296-49",
   "jp": "やはり、お前を制御するクイーンはそいつか。\\n‥‥高等部最弱と誉れ高い彼女で大丈夫か？",
-  "en": "",
+  "en": "So the Queen who controls you is her after all. ...The acclaimed weakest player in the high school division. Are you sure she'll do?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0296-51",
   "jp": "同情すんじゃねーよ！\\nいいだろ、誰と組んだってさ‥‥！",
-  "en": "",
+  "en": "Don't you pity me! Who cares who I team up with...!",
   "box": "message"
  },
  {
   "id": "ev0296-52",
   "jp": "そりゃまあ、そうだが‥‥。",
-  "en": "",
+  "en": "Well, that is true, but...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0296-54",
   "jp": "ああ、もちろん大丈夫だ！！\\n以前の彼女と思ってたら、痛い目見るぜ？",
-  "en": "",
+  "en": "Yeah, of course she'll do!! Go on thinking she's the same girl as before, and you're gonna get hurt!",
   "box": "message"
  },
  {
   "id": "ev0296-55",
   "jp": "えっへん！",
-  "en": "",
+  "en": "Ahem!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0296-57",
   "jp": "そうか。‥‥まあ、いい。",
-  "en": "",
+  "en": "I see. ...Well, no matter.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0296-59",
   "jp": "しょうがねーじゃん、他の子いねーんだから！",
-  "en": "",
+  "en": "What choice did I have!? There aren't any other girls!",
   "box": "message"
  },
  {
   "id": "ev0296-60",
   "jp": "‥‥試合が終わったら、語り合おうね。",
-  "en": "",
+  "en": "...When the match is over, you and I are gonna have a nice long talk.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0296-62",
   "jp": "あ‥‥ごめん。",
-  "en": "",
+  "en": "Ah... Sorry.",
   "box": "message"
  },
  {
   "id": "ev0296-65",
   "jp": "それはそうと、お前にはクイーンはいないのか？",
-  "en": "",
+  "en": "That aside, don't you have a Queen?",
   "box": "message"
  },
  {
   "id": "ev0296-66",
   "jp": "ははっ、そうだよな。\\n全員倒れちまったもんなあ。",
-  "en": "",
+  "en": "Haha, of course you don't. Everyone collapsed, after all.",
   "box": "message"
  },
  {
   "id": "ev0296-68",
   "jp": "クイーンになれるのは生徒だけじゃないこと、\\nあなたたちは知らなかったようね。",
-  "en": "",
+  "en": "Students aren't the only ones who can become a Queen. It seems you two didn't know that.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0296-170",
   "jp": "同情するな！",
-  "en": "",
+  "en": "Don't pity me!",
   "box": "choice"
  },
  {
   "id": "ev0296-171",
   "jp": "大丈夫だ！！",
-  "en": "",
+  "en": "Of course she'll do!!",
   "box": "choice"
  },
  {
   "id": "ev0296-172",
   "jp": "他の子、いねーじゃん",
-  "en": "",
+  "en": "There aren't any other girls",
   "box": "choice"
  }
 ]

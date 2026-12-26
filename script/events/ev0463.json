@@ -2,72 +2,72 @@
  {
   "id": "ev0463-19",
   "jp": "襟沢先輩、お疲れさまです。",
-  "en": "",
+  "en": "Hello, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0463-23",
   "jp": "よお、{p1}か。",
-  "en": "",
+  "en": "Yo, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0463-25",
   "jp": "先輩って卒業後はどうされるんですか？",
-  "en": "",
+  "en": "What are you going to do after you graduate, senpai?",
   "box": "message"
  },
  {
   "id": "ev0463-26",
   "jp": "音楽一筋だよ。\\n留学して武者修行でもしようかと思ってる。",
-  "en": "",
+  "en": "Music, all the way. I'm thinkin' of goin' abroad to study and test my skills.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0463-27",
   "jp": "へえ、かっこいいですね。",
-  "en": "",
+  "en": "Wow, that's so cool.",
   "box": "message"
  },
  {
   "id": "ev0463-28",
   "jp": "有名になったら、\\n{p1}もライブに呼んでやるからよ。",
-  "en": "",
+  "en": "When I get famous, I'll invite ya to one of my shows, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0463-29",
   "jp": "ありがとうございます。\\nその時は、バックステージパスもよろしくです。",
-  "en": "",
+  "en": "Thank you very much. When that time comes, I'll take a backstage pass, too.",
   "box": "message"
  },
  {
   "id": "ev0463-30",
   "jp": "ハハハ、ちゃっかりしてやがる。",
-  "en": "",
+  "en": "Hahaha, ya don't miss a trick, do ya?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0463-31",
   "jp": "じゃあ、僕は行きますね。\\nお邪魔しました。",
-  "en": "",
+  "en": "Well, I'll be going. Sorry for taking up your time.",
   "box": "message"
  },
  {
   "id": "ev0463-32",
   "jp": "おう、じゃあな。",
-  "en": "",
+  "en": "Yeah, see ya.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0463-34",
   "jp": "（進路かあ。やりたいことがあるって尊敬するな。\\n　‥‥僕も将来を見すえなきゃな。）",
-  "en": "",
+  "en": "(The future, huh. I really respect people who know what they want to do. ...I need to think about mine, too.)",
   "box": "message"
  }
 ]

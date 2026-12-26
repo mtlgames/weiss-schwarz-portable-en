@@ -2,268 +2,268 @@
  {
   "id": "ev0127-25",
   "jp": "（とにかく、残すなんてもったいない。\\n　ひとつでも多く供養せねば。）",
-  "en": "",
+  "en": "(Anyway, it'd be a waste to leave any of this. I must lay as many of these to rest as I can.)",
   "box": "message"
  },
  {
   "id": "ev0127-26",
   "jp": "はぐはぐ‥‥むしゃむしゃ‥‥。",
-  "en": "",
+  "en": "Munch, munch... chomp, chomp...",
   "box": "message"
  },
  {
   "id": "ev0127-27",
   "jp": "（おおっ！　さっき{kishi}の奴に勧められた、\\n　ピリ辛ターキーナゲット、美味ーっ！！）",
-  "en": "",
+  "en": "(Whoa! These spicy turkey nuggets {kishi} recommended just now are deliciousss!!)",
   "box": "message"
  },
  {
   "id": "ev0127-28",
   "jp": "はぐはぐ‥‥むしゃむしゃ‥‥。\\n（これなら、いくらでも入りそうだよ！）",
-  "en": "",
+  "en": "Munch, munch... chomp, chomp... (I could eat these forever!)",
   "box": "message"
  },
  {
   "id": "ev0127-30",
   "jp": "わっ！！",
-  "en": "",
+  "en": "BOO!!",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0127-34",
   "jp": "メリークリスマス、{given}君！\\nどう？　驚いた？",
-  "en": "",
+  "en": "Merry Christmas, {given}-kun! Well? Did I surprise you?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0127-36",
   "jp": "‥‥うぐぐ‥‥。\\n（ノドにターキーが‥‥。）",
-  "en": "",
+  "en": "...Mmgh... (There's turkey stuck in my throat...)",
   "box": "message"
  },
  {
   "id": "ev0127-40",
   "jp": "今度の試合、また補欠？",
-  "en": "",
+  "en": "Are you gonna be a benchwarmer again in your next match?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0127-42",
   "jp": "‥‥‥‥。\\n（部活入ってねーし‥‥。）",
-  "en": "",
+  "en": "... (I'm not even in a club...)",
   "box": "message"
  },
  {
   "id": "ev0127-43",
   "jp": "赤点取った？　お腹すいた？",
-  "en": "",
+  "en": "Did you flunk a test? Are you hungry?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0127-45",
   "jp": "‥‥‥‥。\\n（よし、このノンアルコールシャンパンで‥‥。）",
-  "en": "",
+  "en": "... (Okay, some of this non-alcoholic champagne should...)",
   "box": "message"
  },
  {
   "id": "ev0127-46",
   "jp": "ごくっ‥‥ごくっ‥‥。",
-  "en": "",
+  "en": "Gulp... gulp...",
   "box": "message"
  },
  {
   "id": "ev0127-47",
   "jp": "ぷはあ～～っ、助かった‥‥。",
-  "en": "",
+  "en": "Phewww, I'm saved...",
   "box": "message"
  },
  {
   "id": "ev0127-48",
   "jp": "なあんだ。ノドに詰まらせてたんだあ。\\nそれならそうと言ってくれればよかったのに。",
-  "en": "",
+  "en": "Oh, is that all? You had something stuck in your throat! You should've just said so!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0127-50",
   "jp": "いや、言いたくても言えない状況だったから‥‥。",
-  "en": "",
+  "en": "Well, I wanted to say so, but I wasn't exactly able to...",
   "box": "message"
  },
  {
   "id": "ev0127-51",
   "jp": "それもそっかあ。あははっ。",
-  "en": "",
+  "en": "Oh yeah, good point! Ahaha!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0127-53",
   "jp": "ああ、そうだ。メリークリスマス、史緒ちゃん。\\nこれ、僕からのプレゼントだよ。",
-  "en": "",
+  "en": "Oh, right. Merry Christmas, Shio-chan. Here's a present from me.",
   "box": "message"
  },
  {
   "id": "ev0127-54",
   "jp": "えっ、本当！？　中身はなんだろなあ？",
-  "en": "",
+  "en": "Huh, really!? I wonder what's inside!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0127-56",
   "jp": "うわあ、ありがとう！　これほしかったんだあ。\\n今夜からさっそく使わせてもらうね！",
-  "en": "",
+  "en": "Wow, thank you! I've been wanting one of these! I'm gonna start using it tonight!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0127-58",
   "jp": "ははは、喜んでもらえてよかったよ。\\n（意外な値段だったよな‥‥。）",
-  "en": "",
+  "en": "Hahaha, I'm glad you like it. (The price sure was a surprise...)",
   "box": "message"
  },
  {
   "id": "ev0127-59",
   "jp": "こっこれは、\\nＴＣＧステーション店長、サキオカさんの！",
-  "en": "",
+  "en": "Th-This is from Sakioka-san, the manager of TCG Station!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0127-61",
   "jp": "喜んでもらえるかと思って頼み込んだんだ。\\n（交通費が結構かかったよな。）",
-  "en": "",
+  "en": "I thought you might like it, so I begged him for it. (The travel costs really added up, though.)",
   "box": "message"
  },
  {
   "id": "ev0127-62",
   "jp": "ありがとう！　何枚持っててもうれしいよね！",
-  "en": "",
+  "en": "Thank you! It doesn't matter how many of these I have, I'm always happy to get another!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0127-64",
   "jp": "ははは‥‥。\\n（まさか既にゲット済みだったとは‥‥。）",
-  "en": "",
+  "en": "Hahaha... (I never dreamed she'd already have one...)",
   "box": "message"
  },
  {
   "id": "ev0127-65",
   "jp": "あったかそうだね。ありがとう。",
-  "en": "",
+  "en": "It looks nice and warm. Thank you.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0127-67",
   "jp": "どういたしまして。\\n（無難すぎたかな？　反応薄いんだけど‥‥。）",
-  "en": "",
+  "en": "You're welcome. (Did I play it too safe? That wasn't much of a reaction...)",
   "box": "message"
  },
  {
   "id": "ev0127-68",
   "jp": "あっ、そうそう、\\n私からもプレゼントがあったんだっけ。",
-  "en": "",
+  "en": "Oh, that's right! I've got a present for you, too!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0127-70",
   "jp": "僕に？　ははは、嬉しいなあ。",
-  "en": "",
+  "en": "For me? Hahaha, I'm so happy.",
   "box": "message"
  },
  {
   "id": "ev0127-71",
   "jp": "はい、プレゼント！",
-  "en": "",
+  "en": "Here, your present!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0127-73",
   "jp": "ありがとう。‥‥中身はなんだろ？\\n（サイズと重さ、馴染みがあり過ぎるんだけど。）",
-  "en": "",
+  "en": "Thank you. ...I wonder what's inside? (The size and weight are a little too familiar.)",
   "box": "message"
  },
  {
   "id": "ev0127-74",
   "jp": "ヴァイスシュヴァルツだよ！",
-  "en": "",
+  "en": "It's Weiss Schwarz!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0127-76",
   "jp": "へ、へえ‥‥。\\n（やっぱり‥‥。）",
-  "en": "",
+  "en": "O-Oh, wow... (I knew it...)",
   "box": "message"
  },
  {
   "id": "ev0127-77",
   "jp": "このあと、テキトーなところで抜け出して、\\nカードゲームしよ！",
-  "en": "",
+  "en": "Let's sneak out when we get a chance later! Let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0127-79",
   "jp": "（史緒ちゃんとのクリスマスイブは\\n　こんな感じに楽しく過ぎていった。）",
-  "en": "",
+  "en": "(And that's how I had a fun Christmas Eve with Shio-chan.)",
   "box": "message"
  },
  {
   "id": "ev0127-80",
   "jp": "（サンタに入ってくる隙を与えない、\\n　ハードな連戦になった点を除けば‥‥。）",
-  "en": "",
+  "en": "(If you ignore the grueling string of matches that didn't leave Santa a single opening to drop by...)",
   "box": "message"
  },
  {
   "id": "ev0127-82",
   "jp": "萌えキャラの抱き枕の購入費用\\n￥１００００を出費した",
-  "en": "",
+  "en": "You spent 10000 yen to buy a moe character body pillow",
   "box": "message"
  },
  {
   "id": "ev0127-83",
   "jp": "史緒の{given}への興味が最高になった",
-  "en": "",
+  "en": "Shio's interest in {given} reached its peak",
   "box": "message"
  },
  {
   "id": "ev0127-84",
   "jp": "店長のサイン色紙をもらいに行くのにかかった費用\\n￥２５００を出費した",
-  "en": "",
+  "en": "You spent 2500 yen on the trip to get the store manager's autograph",
   "box": "message"
  },
  {
   "id": "ev0127-86",
   "jp": "毛糸のマフラーの購入費用\\n￥１０００を出費した",
-  "en": "",
+  "en": "You spent 1000 yen to buy a woolen scarf",
   "box": "message"
  },
  {
   "id": "ev0127-183",
   "jp": "萌えキャラの抱き枕　（￥１００００）",
-  "en": "",
+  "en": "Moe character body pillow (10000 yen)",
   "box": "choice"
  },
  {
   "id": "ev0127-184",
   "jp": "店長のサイン色紙　（￥２５００）",
-  "en": "",
+  "en": "Store manager's autograph (2500 yen)",
   "box": "choice"
  },
  {
   "id": "ev0127-185",
   "jp": "毛糸のマフラー　（￥１０００）",
-  "en": "",
+  "en": "Woolen scarf (1000 yen)",
   "box": "choice"
  }
 ]

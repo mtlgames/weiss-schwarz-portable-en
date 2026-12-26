@@ -2,54 +2,54 @@
  {
   "id": "ev0501-25",
   "jp": "最近、調子はどうだ？",
-  "en": "",
+  "en": "How have you been of late?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0501-26",
   "jp": "寝不足気味で授業中がつらいよ。",
-  "en": "",
+  "en": "I'm kind of short on sleep, so class is rough.",
   "box": "message"
  },
  {
   "id": "ev0501-27",
   "jp": "夜更かしばかりしているんじゃないか？",
-  "en": "",
+  "en": "Are you not staying up late too often?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0501-28",
   "jp": "うん、実は。",
-  "en": "",
+  "en": "Yeah, actually.",
   "box": "message"
  },
  {
   "id": "ev0501-29",
   "jp": "ハッ！\\nもしや‥‥{family}君。",
-  "en": "",
+  "en": "Hah! Could it be... {family}-kun.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0501-30",
   "jp": "君は毎晩、思春期特有の夢想に身悶えし‥‥、\\nそれで眠れないのではなかろうな！？",
-  "en": "",
+  "en": "Do you lie awake every night, tossing and turning over the lovesick daydreams of youth...!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0501-31",
   "jp": "け、汚らわしいぞ、{family}君！",
-  "en": "",
+  "en": "H-How indecent, {family}-kun!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0501-32",
   "jp": "（‥‥妄想を繰り広げているのは、\\n　柴さんの方じゃないかなあ‥‥。）",
-  "en": "",
+  "en": "(...I think the one letting her imagination run wild here is you, Shiba-san...)",
   "box": "message"
  }
 ]

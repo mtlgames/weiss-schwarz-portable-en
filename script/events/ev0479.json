@@ -2,86 +2,86 @@
  {
   "id": "ev0479-19",
   "jp": "{family}君。\\nちょっといいか？",
-  "en": "",
+  "en": "{family}-kun. Do you have a moment?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0479-23",
   "jp": "あっ、お疲れさま。柴さん。\\nどうしたの？",
-  "en": "",
+  "en": "Oh, hey, Shiba-san. What's up?",
   "box": "message"
  },
  {
   "id": "ev0479-25",
   "jp": "折り入って頼みたいことがあるのだが。",
-  "en": "",
+  "en": "There is a favor I must ask of you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0479-27",
   "jp": "なんだい？",
-  "en": "",
+  "en": "What is it?",
   "box": "message"
  },
  {
   "id": "ev0479-28",
   "jp": "放課後の日直当番、代わってもらえないだろうか？",
-  "en": "",
+  "en": "Would you be willing to take my place on class duty after school?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0479-29",
   "jp": "別に用事ないから構わないよ。\\nでも、何かあったの？",
-  "en": "",
+  "en": "I don't have any plans, so I don't mind. But did something happen?",
   "box": "message"
  },
  {
   "id": "ev0479-30",
   "jp": "剣道部に『放課後すぐに稽古をつけて欲しい』と\\n泣きつかれてしまってな‥‥。",
-  "en": "",
+  "en": "The kendo club came to me in tears, begging me to 'train them right after school'...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0479-31",
   "jp": "本来は当番を終えて行くのが筋なのだが‥‥。",
-  "en": "",
+  "en": "By rights, I ought to finish my duties before I go...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0479-32",
   "jp": "大会の前で、\\n彼女たちも１分１秒が大事だと焦っていて。",
-  "en": "",
+  "en": "But their tournament is near, and they are anxious, feeling that every minute and second counts.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0479-33",
   "jp": "（‥‥天珀さんの日直メニュー、\\n　軽く１時間は超えるからな‥‥）",
-  "en": "",
+  "en": "(...Ameku-san's class duty menu easily takes over an hour...)",
   "box": "message"
  },
  {
   "id": "ev0479-34",
   "jp": "ＯＫ！　いいよ！\\n頼まれた！",
-  "en": "",
+  "en": "Okay! Sure! Leave it to me!",
   "box": "message"
  },
  {
   "id": "ev0479-35",
   "jp": "本当にありがとう。\\n恩に着る。",
-  "en": "",
+  "en": "Thank you so very much. I am in your debt.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0479-37",
   "jp": "頑張ってね。",
-  "en": "",
+  "en": "Good luck.",
   "box": "message"
  }
 ]

@@ -2,65 +2,65 @@
  {
   "id": "ev0685-20",
   "jp": "おお、{given}。おはようなのだ。",
-  "en": "",
+  "en": "Ooh, {given}. Good morning.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0685-24",
   "jp": "おはよう、アリア。\\n‥‥って朝から占い？",
-  "en": "",
+  "en": "Morning, Aria. ...Wait, fortune-telling, first thing in the morning?",
   "box": "message"
  },
  {
   "id": "ev0685-26",
   "jp": "うむ。そなたを占っていたのだ。",
-  "en": "",
+  "en": "Mm. I was telling your fortune.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0685-29",
   "jp": "喜ぶがよいぞ。\\n今日の{given}の運勢は良好だ。",
-  "en": "",
+  "en": "Rejoice. Your fortune today is favorable, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0685-30",
   "jp": "なので、好きなことをやるがいい。\\n驚くほどに素晴らしい結果が望めるぞ。",
-  "en": "",
+  "en": "So do whatever you like. You may expect astonishingly wonderful results.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0685-31",
   "jp": "はは、ありがとうアリア。\\n期待させてもらうよ。",
-  "en": "",
+  "en": "Haha, thanks, Aria. I'll look forward to it.",
   "box": "message"
  },
  {
   "id": "ev0685-34",
   "jp": "（確かにアリアの言う通り、その日の僕は\\n　色々な意味で絶好調だった。）",
-  "en": "",
+  "en": "(Just as Aria said, I was in top form that day, in all sorts of ways.)",
   "box": "message"
  },
  {
   "id": "ev0685-35",
   "jp": "（でもその翌日‥‥。）",
-  "en": "",
+  "en": "(But the day after that...)",
   "box": "message"
  },
  {
   "id": "ev0685-36",
   "jp": "（その反動か、\\n　なにをしても最悪の１日だった‥‥。）",
-  "en": "",
+  "en": "(Maybe it was the backlash, but no matter what I did, it was the worst day ever...)",
   "box": "message"
  },
  {
   "id": "ev0685-37",
   "jp": "（うう‥‥やっぱり普通が一番だよな。）",
-  "en": "",
+  "en": "(Ugh... I guess ordinary really is best.)",
   "box": "message"
  }
 ]

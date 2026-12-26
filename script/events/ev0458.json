@@ -2,65 +2,65 @@
  {
   "id": "ev0458-19",
   "jp": "襟沢先輩、お疲れさまです。\\n（‥‥うう、重い。）",
-  "en": "",
+  "en": "Hello, Erizawa-senpai. (...Uuh, so heavy.)",
   "box": "message"
  },
  {
   "id": "ev0458-23",
   "jp": "おお。お前か。\\n机なんて持ってどうしたんだ？",
-  "en": "",
+  "en": "Oh. It's you. What's with the desk you're carryin'?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0458-25",
   "jp": "うちのクラスの委員長に仰せつかった\\n文化祭準備という特命がありまして‥‥。",
-  "en": "",
+  "en": "Our class rep has entrusted me with a special mission: preparing for the Culture Festival...",
   "box": "message"
  },
  {
   "id": "ev0458-26",
   "jp": "ふーん、大変だな、お前も。",
-  "en": "",
+  "en": "Hmm. Ya got it rough too, huh.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0458-27",
   "jp": "先輩は文化祭の出し物で気になるのはありますか？",
-  "en": "",
+  "en": "Is there anything at the Culture Festival you're interested in, senpai?",
   "box": "message"
  },
  {
   "id": "ev0458-28",
   "jp": "強いて言うなら、音楽祭かな。",
-  "en": "",
+  "en": "If I had to pick, I'd say the Music Festival.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0458-29",
   "jp": "音楽祭かあ。僕も観に行きたいですよ。\\n何だかすごい本格的なセットも組むみたいだし。",
-  "en": "",
+  "en": "The Music Festival, huh. I'd like to go see it too. I hear they're even building a really professional set.",
   "box": "message"
  },
  {
   "id": "ev0458-30",
   "jp": "セットがすごくたってなあ。",
-  "en": "",
+  "en": "A fancy set don't mean much, though.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0458-31",
   "jp": "先輩。そろそろ失礼します。\\n腕が‥‥ぷるぷるしてきました。",
-  "en": "",
+  "en": "Senpai, I'd better get going. My arms are... starting to shake.",
   "box": "message"
  },
  {
   "id": "ev0458-34",
   "jp": "（先輩、あまり期待している感じではなかったな。）",
-  "en": "",
+  "en": "(Senpai didn't seem to be expecting much from it.)",
   "box": "message"
  }
 ]

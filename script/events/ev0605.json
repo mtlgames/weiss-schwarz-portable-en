@@ -2,96 +2,96 @@
  {
   "id": "ev0605-20",
   "jp": "（よし無駄のない最高のコーナリングだ！\\n　この調子なら間に合うぞ！）",
-  "en": "",
+  "en": "(Yes, perfect cornering, not a single wasted move! At this rate, I'll make it!)",
   "box": "message"
  },
  {
   "id": "ev0605-23",
   "jp": "（今、僕は、風になる！）",
-  "en": "",
+  "en": "(Now, I become the wind!)",
   "box": "message"
  },
  {
   "id": "ev0605-24",
   "jp": "（よし！　もうゴールは目の前だ！）",
-  "en": "",
+  "en": "(Yes! The finish line is right in front of me!)",
   "box": "message"
  },
  {
   "id": "ev0605-25",
   "jp": "いてっ！\\n（う、今衝撃はマズイ！）",
-  "en": "",
+  "en": "Ow! (Ugh, an impact is the last thing I need right now!)",
   "box": "message"
  },
  {
   "id": "ev0605-27",
   "jp": "いててて。　あ、{given}くん♪",
-  "en": "",
+  "en": "Ow, ow, ow. Ah, {given}-kun♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0605-31",
   "jp": "史緒ちゃん！？\\n今だけは！　今だけは見逃してくれ！",
-  "en": "",
+  "en": "Shio-chan!? Not now! Just this once, please let me go!",
   "box": "message"
  },
  {
   "id": "ev0605-32",
   "jp": "だーめ。\\nこの先に行きたかったら私を倒してからにしなさい！",
-  "en": "",
+  "en": "Nooope. If you want to go beyond this point, you'll have to defeat me first!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0605-33",
   "jp": "（史緒ちゃん‥‥。\\n　いったい何のアニメの影響を受けたんだい？）",
-  "en": "",
+  "en": "(Shio-chan... What anime have you been watching?)",
   "box": "message"
  },
  {
   "id": "ev0605-34",
   "jp": "‥‥なんて余裕はナッシング！\\n早くそこをどいて！　お願いだから！",
-  "en": "",
+  "en": "...I've got no time to wonder about that! Hurry up and get out of the way! I'm begging you!",
   "box": "message"
  },
  {
   "id": "ev0605-35",
   "jp": "ヴァイスシュヴァルツに生きるものとして、\\n決着はカードファイトで付けるのが流儀！",
-  "en": "",
+  "en": "For those who live by Weiss Schwarz, the way to settle things is with a Card Fight!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0605-36",
   "jp": "いざ、尋常に勝負、勝負ぅ～！",
-  "en": "",
+  "en": "Come, have at you, fair and squaaare!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0605-37",
   "jp": "ゴメン！",
-  "en": "",
+  "en": "Sorry!",
   "box": "message"
  },
  {
   "id": "ev0605-38",
   "jp": "あ～れ～！",
-  "en": "",
+  "en": "Eeeeeek!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0605-39",
   "jp": "（ふぅ～、間に合った。）",
-  "en": "",
+  "en": "(Phewww, I made it.)",
   "box": "message"
  },
  {
   "id": "ev0605-40",
   "jp": "（ごめんね史緒ちゃん。\\n　生理現象には逆らえなかったんだよ。）",
-  "en": "",
+  "en": "(Sorry, Shio-chan. I couldn't fight the call of nature.)",
   "box": "message"
  }
 ]

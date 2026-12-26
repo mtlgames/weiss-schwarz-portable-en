@@ -2,97 +2,97 @@
  {
   "id": "ev0782-19",
   "jp": "あ、{eg}こんにちは。",
-  "en": "",
+  "en": "Oh, hello, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0782-23",
   "jp": "これはこれは{given}さん、\\nごぶさたでやんす。",
-  "en": "",
+  "en": "Well, well, if it ain't {given}-san. Long time no see, pardner.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0782-25",
   "jp": "ごぶさたってほど、ごぶさただったっけ？",
-  "en": "",
+  "en": "Has it really been long enough to say \"long time no see\"?",
   "box": "message"
  },
  {
   "id": "ev0782-26",
   "jp": "にゃはは♪　どうでしたっけね～。",
-  "en": "",
+  "en": "Nyahaha♪ Has it now, I wonderrr.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0782-28",
   "jp": "（{eg}はいつもテンション高いよな。）",
-  "en": "",
+  "en": "({eg}'s always so full of energy.)",
   "box": "message"
  },
  {
   "id": "ev0782-29",
   "jp": "ところで{given}さんは、\\n今どのアニメを観てるっすか？",
-  "en": "",
+  "en": "By the way, {given}-san, which anime are ya watchin' right now?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0782-30",
   "jp": "え～と、最近アニメはあんまり観てないかな‥‥。\\n（観てること前提なんだ。）",
-  "en": "",
+  "en": "Ummm, I guess I haven't been watching much anime lately... (She just assumes I'm watching some.)",
   "box": "message"
  },
  {
   "id": "ev0782-31",
   "jp": "なんですと！　それは勿体無い！\\n勿体無い妖怪に襲われちゃうよ。",
-  "en": "",
+  "en": "Say whaaat!? What a waste! The Waste-Not Yokai's gonna come and getcha.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0782-32",
   "jp": "（なにその妖怪‥‥。）",
-  "en": "",
+  "en": "(What kind of yokai is that...?)",
   "box": "message"
  },
  {
   "id": "ev0782-33",
   "jp": "ちなみに今の私的１番のオススメは、\\n『歴ミス』と『晴れ曇』っすかね～♪",
-  "en": "",
+  "en": "By the way, my No. 1 recommendation right now would have to be 'RekiMis' and 'HareKumo'♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0782-34",
   "jp": "れき‥‥と、はれ‥‥なに？\\n（１番が２つあったんだけど、それはいいの？）",
-  "en": "",
+  "en": "Reki... and Hare... what? (That's two No. 1s. Is that okay?)",
   "box": "message"
  },
  {
   "id": "ev0782-35",
   "jp": "『歴ミス』ってのはファンの間での略称でして、\\n本当のタイトルはですね‥‥。",
-  "en": "",
+  "en": "'RekiMis' is just what the fans call it for short. The real title is...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0782-36",
   "jp": "（こんな感じで、よく分からないまま{eg}に\\n　オススメアニメの話を一方的に聞かされた。）",
-  "en": "",
+  "en": "(And so I sat there without really getting it while {eg} went on and on about the anime she recommends.)",
   "box": "message"
  },
  {
   "id": "ev0782-37",
   "jp": "（一応観る約束はしたんだけど、どれも深夜帯の\\n　番組だから生視聴は厳しいなあ‥‥。）",
-  "en": "",
+  "en": "(I did promise to watch them, but they're all on late at night, so catching them live will be tough...)",
   "box": "message"
  },
  {
   "id": "ev0782-38",
   "jp": "（残念だけど、{eg}のご期待には\\n　応えられそうにはないかも‥‥。）",
-  "en": "",
+  "en": "(It's a shame, but I may not be able to live up to {eg}'s expectations...)",
   "box": "message"
  }
 ]

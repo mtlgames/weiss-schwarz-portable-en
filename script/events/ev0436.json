@@ -2,67 +2,67 @@
  {
   "id": "ev0436-23",
   "jp": "はっ！　はっ！　はっ！",
-  "en": "",
+  "en": "Hah! Hah! Hah!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0436-25",
   "jp": "あ、柴さん。\\n素振りかい？",
-  "en": "",
+  "en": "Oh, Shiba-san. Doing practice swings?",
   "box": "message"
  },
  {
   "id": "ev0436-26",
   "jp": "{family}君か。\\n精神集中にはこれが一番だからな。",
-  "en": "",
+  "en": "Ah, {family}-kun. Nothing is better for focusing the mind.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0436-28",
   "jp": "そっか‥‥なら、\\n邪魔じゃなければ見学してても‥‥いいかな？",
-  "en": "",
+  "en": "I see... Then, if I wouldn't be in the way... could I stay and watch?",
   "box": "message"
  },
  {
   "id": "ev0436-29",
   "jp": "見学？",
-  "en": "",
+  "en": "Watch?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0436-31",
   "jp": "ああ、別に構わないよ。",
-  "en": "",
+  "en": "Very well. I do not mind.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0436-33",
   "jp": "はっ！　はっ！",
-  "en": "",
+  "en": "Hah! Hah!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0436-34",
   "jp": "やぁ！",
-  "en": "",
+  "en": "Yah!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0436-35",
   "jp": "‥‥‥‥。\\n（見てるだけで、身が引き締まるな。）",
-  "en": "",
+  "en": "...... (Just watching her makes me want to stand up straighter.)",
   "box": "message"
  },
  {
   "id": "ev0436-36",
   "jp": "（‥‥と、柴さんの練習を\\n　見学して過ごした午後だった。）",
-  "en": "",
+  "en": "(...And so I spent the afternoon watching Shiba-san practice.)",
   "box": "message"
  }
 ]

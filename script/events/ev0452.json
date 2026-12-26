@@ -2,113 +2,113 @@
  {
   "id": "ev0452-19",
   "jp": "あれ？　呉尾先輩、何を描いているんですか？",
-  "en": "",
+  "en": "Huh? What are you drawing, Kureo-senpai?",
   "box": "message"
  },
  {
   "id": "ev0452-23",
   "jp": "アレクサンドロスとプトレマイオスがご機嫌斜めで。\\n彼らの絵を描いたら、喜んでくれると思って。",
-  "en": "",
+  "en": "Alexandros and Ptolemaios are in a bad mood, so I thought it might cheer them up if I drew a picture of them.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0452-25",
   "jp": "彼らはどうして？",
-  "en": "",
+  "en": "What are they upset about?",
   "box": "message"
  },
  {
   "id": "ev0452-26",
   "jp": "実は、冬休みの間に実家に戻っていたのですが‥‥。",
-  "en": "",
+  "en": "Well, you see, I went back to my family home over winter break...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0452-27",
   "jp": "普段会えない動物たちを可愛がってあげていたら、\\n彼らを構う時間が少なくて拗ねてしまったんです。",
-  "en": "",
+  "en": "I was so busy doting on the animals I cannot usually see that I had less time for these two, and now they are sulking.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0452-28",
   "jp": "アハハ、こいつらも可愛い所がありますね。\\nでも、それだけ先輩のことが好きなんですね。",
-  "en": "",
+  "en": "Ahaha, so these guys have a cute side, too. But that just shows how much they love you, senpai.",
   "box": "message"
  },
  {
   "id": "ev0452-29",
   "jp": "もう少しで終わりますから、\\nしばらく待っていてもらえますか？",
-  "en": "",
+  "en": "I shall be done very soon. Would you wait just a little while?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0452-30",
   "jp": "あっ、はい。",
-  "en": "",
+  "en": "Oh, sure.",
   "box": "message"
  },
  {
   "id": "ev0452-31",
   "jp": "出来ました！\\nどうです、あなたたち？",
-  "en": "",
+  "en": "All finished! What do you think, you two?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0452-36",
   "jp": "そんな、天才だなんて！\\nお世辞が過ぎますわ。",
-  "en": "",
+  "en": "Goodness, you call me a genius! You flatter me far too much.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0452-38",
   "jp": "{family}君、アレクサンドロスが\\n私の絵はどうかと聞いています。",
-  "en": "",
+  "en": "{family}-kun, Alexandros is asking what you think of my picture.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0452-39",
   "jp": "うっ。えーと‥‥とても独創的でいいと思います。\\n（なんか怖いな‥‥。）",
-  "en": "",
+  "en": "Urk. Uh... I think it's very original. Really nice. (There's something scary about it, though...)",
   "box": "message"
  },
  {
   "id": "ev0452-40",
   "jp": "あら、プトレマイオスったら、\\n何を言っているの！？",
-  "en": "",
+  "en": "Oh my, Ptolemaios, what are you saying!?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0452-42",
   "jp": "あなたの肖像画を描いたらどうだ、と\\n言われました。そんなの恥ずかしいですわ。",
-  "en": "",
+  "en": "He told me I should draw your portrait. I would be far too embarrassed.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0452-43",
   "jp": "あっ、えーと‥‥先輩もお忙しいと思いますので、\\n遠慮させていただきますよ。お気持ちだけで。",
-  "en": "",
+  "en": "Oh, um... I'm sure you're busy, senpai, so I'll have to pass. It's the thought that counts.",
   "box": "message"
  },
  {
   "id": "ev0452-44",
   "jp": "あら、そうですか。",
-  "en": "",
+  "en": "Oh, is that so?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0452-45",
   "jp": "（先輩の絵は呪われそうだからな‥‥。）",
-  "en": "",
+  "en": "(I feel like a picture drawn by senpai would put a curse on me...)",
   "box": "message"
  }
 ]

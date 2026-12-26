@@ -2,105 +2,105 @@
  {
   "id": "ev0569-19",
   "jp": "よう、{p1}か。\\nあたしに用か？",
-  "en": "",
+  "en": "Yo, {p1}. Ya need me for somethin'?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0569-23",
   "jp": "先輩って将来の夢とかってあります？",
-  "en": "",
+  "en": "Senpai, do you have a dream for the future?",
   "box": "message"
  },
  {
   "id": "ev0569-25",
   "jp": "ぷはっ！\\nいきなり何を言い出すかと思えば‥‥。",
-  "en": "",
+  "en": "Pfft! That's what ya came out with, just like that...?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0569-26",
   "jp": "ちょっ！　笑わないでくださいよ。\\n真剣に悩んでいるんですから。",
-  "en": "",
+  "en": "Hey! Please don't laugh. I'm seriously worried about this.",
   "box": "message"
  },
  {
   "id": "ev0569-27",
   "jp": "どうしたんだよ？\\n先輩が出血大サービスで相談に乗ってやっからよ。",
-  "en": "",
+  "en": "What's the matter? I'm feelin' real generous today, so your senpai here'll hear ya out.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0569-28",
   "jp": "進路面談があったんですけど、担当の先生に\\nもっと将来のことを考えろと怒られちゃいましたよ。",
-  "en": "",
+  "en": "I had my career counseling interview, and the teacher told me off. I need to think more about my future.",
   "box": "message"
  },
  {
   "id": "ev0569-29",
   "jp": "僕、やりたいこととか全然ないんですよね。\\nその点、先輩は目指すものがあっていいですよね。",
-  "en": "",
+  "en": "There's nothing I really want to do, you see. I envy you there, senpai. You've got something to aim for.",
   "box": "message"
  },
  {
   "id": "ev0569-30",
   "jp": "まあ、そういう意味じゃ、\\nあたしは幸運なのかもしれないな。",
-  "en": "",
+  "en": "Well, I guess ya could say I'm lucky that way.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0569-31",
   "jp": "クラスの連中も将来を見据えてる奴ばかりで、\\n何だか気後れしちゃいますよ‥‥。",
-  "en": "",
+  "en": "Everybody in my class has their eyes on the future, too. It makes me feel kind of small...",
   "box": "message"
  },
  {
   "id": "ev0569-32",
   "jp": "別に焦ることはねーんじゃねえか？\\n周りとかも気にすんなよ。自分は自分だ。",
-  "en": "",
+  "en": "There's no need to rush it, is there? Don't worry about the people around ya, either. You're you.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0569-33",
   "jp": "そういうもんですかね。",
-  "en": "",
+  "en": "Is that how it works?",
   "box": "message"
  },
  {
   "id": "ev0569-34",
   "jp": "ハハハ、大いに悩めよ、青年。\\n柄にもなく、相談なんか乗っちまったよ。",
-  "en": "",
+  "en": "Hahaha, go ahead and worry all ya want, young man. Givin' advice like this ain't like me at all.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0569-35",
   "jp": "つーわけで、相談料を頂こうか？\\n１万円。",
-  "en": "",
+  "en": "So, how about ya pay me my consultation fee? 10000 yen.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0569-36",
   "jp": "まじっすか！",
-  "en": "",
+  "en": "Seriously!?",
   "box": "message"
  },
  {
   "id": "ev0569-37",
   "jp": "ハハハ、嘘だよ！",
-  "en": "",
+  "en": "Hahaha, I'm kiddin'!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0569-39",
   "jp": "（う、嘘に聞こえなかったよ‥‥。）",
-  "en": "",
+  "en": "(I-It didn't sound like she was kidding...)",
   "box": "message"
  }
 ]

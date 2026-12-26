@@ -2,295 +2,295 @@
  {
   "id": "ev0370-20",
   "jp": "よう、昼メシ、一緒に食おうぜ。",
-  "en": "",
+  "en": "Yo, let's grab lunch together.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0370-24",
   "jp": "ああ、いいぜ。んじゃ、行くか。",
-  "en": "",
+  "en": "Yeah, sure. All right, let's go.",
   "box": "message"
  },
  {
   "id": "ev0370-26",
   "jp": "ああ、そうそう、お前、知ってるか？\\n河遠さんの噂。",
-  "en": "",
+  "en": "Oh, right, have you heard? The rumor about Kawato-san.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0370-27",
   "jp": "噂？　ううん、知らないけど。",
-  "en": "",
+  "en": "A rumor? No, I haven't.",
   "box": "message"
  },
  {
   "id": "ev0370-28",
   "jp": "なんでも、初等部低学年の奴にまで負けたらしいぜ。\\nしかも、かなりの惨敗だったそうだ。",
-  "en": "",
+  "en": "They say she even lost to a kid from the lower grades of the elementary school division. And it was a pretty crushing defeat, too.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0370-29",
   "jp": "ええっ！？　マジでか！？\\n（‥‥充分あり得るけど。）",
-  "en": "",
+  "en": "Whaaat!? Seriously!? (...I can totally believe it, though.)",
   "box": "message"
  },
  {
   "id": "ev0370-30",
   "jp": "ええっ！？　マジでか！？",
-  "en": "",
+  "en": "Whaaat!? Seriously!?",
   "box": "message"
  },
  {
   "id": "ev0370-31",
   "jp": "（さすがにそれは、落ち込んでるだろうな‥‥。）",
-  "en": "",
+  "en": "(Even she must be feeling down after that...)",
   "box": "message"
  },
  {
   "id": "ev0370-32",
   "jp": "（もう放課後か‥‥。ずっと史緒ちゃんのこと\\n　考えてたから、授業が頭に残ってないよ‥‥。）",
-  "en": "",
+  "en": "(It's after school already... I was thinking about Shio-chan the whole time, so none of my classes stuck in my head...)",
   "box": "message"
  },
  {
   "id": "ev0370-33",
   "jp": "（もし、こんな所でハチ合わせとかしちゃったら、\\n　なんて言ってやりゃあいいんだろ‥‥？）",
-  "en": "",
+  "en": "(If I happened to run into her in a place like this, what would I even say to her...?)",
   "box": "message"
  },
  {
   "id": "ev0370-34",
   "jp": "（あっ！？）",
-  "en": "",
+  "en": "(Ah!?)",
   "box": "message"
  },
  {
   "id": "ev0370-35",
   "jp": "（どーしよ、引き返すか？　いや、それは不自然か。\\n　じゃあ、いつも通りを装っとくか‥‥。）",
-  "en": "",
+  "en": "(What do I do, turn back? No, that'd be unnatural. Then I'll just act like I always do...)",
   "box": "message"
  },
  {
   "id": "ev0370-36",
   "jp": "や、やあ、史緒ちゃん‥‥。ごきげんよう。\\n（ムチャクチャ不自然だろ、自分！！）",
-  "en": "",
+  "en": "H-Hey there, Shio-chan... Good day to you. (I couldn't be any more unnatural!!)",
   "box": "message"
  },
  {
   "id": "ev0370-38",
   "jp": "あ‥‥{given}君。",
-  "en": "",
+  "en": "Oh... {given}-kun.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0370-40",
   "jp": "え、えーと‥‥お腹すいてるかい？\\nチョコレートバーくらいなら持ってるけど‥‥。",
-  "en": "",
+  "en": "U-Um... are you hungry? I've got a chocolate bar, if nothing else...",
   "box": "message"
  },
  {
   "id": "ev0370-41",
   "jp": "‥‥もしかして、聞いちゃった？　噂。",
-  "en": "",
+  "en": "...Did you hear about it, maybe? The rumor.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0370-42",
   "jp": "え！？　い、いやっ、その‥‥なんだ‥‥。",
-  "en": "",
+  "en": "Huh!? N-No, uh... I mean...",
   "box": "message"
  },
  {
   "id": "ev0370-43",
   "jp": "‥‥やっぱり聞いちゃったんだね。",
-  "en": "",
+  "en": "...So you did hear about it.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0370-45",
   "jp": "勝負だもん、勝ち負けが出るのは当然だよね。",
-  "en": "",
+  "en": "It's a match, so of course somebody wins and somebody loses.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0370-46",
   "jp": "そうだね‥‥。",
-  "en": "",
+  "en": "That's right...",
   "box": "message"
  },
  {
   "id": "ev0370-47",
   "jp": "でもね‥‥。\\nあの負けはダメダメで最低な負け方だったんだよ。",
-  "en": "",
+  "en": "But you know... that was the most no-good, awful way to lose there is.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0370-49",
   "jp": "最低な負け方？",
-  "en": "",
+  "en": "An awful way to lose?",
   "box": "message"
  },
  {
   "id": "ev0370-50",
   "jp": "最初のうちは、その子に花を持たせようとして‥‥\\nその手抜きが後々になって響いて‥‥",
-  "en": "",
+  "en": "At first, I was trying to let the kid have a moment to shine... And then all that slacking off came back to bite me...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0370-51",
   "jp": "ヴァイスは常に真剣勝負ってことを忘れた自分が\\n情けなくて‥‥はううう～～‥‥。",
-  "en": "",
+  "en": "I forgot that Weiss is always serious business, and I feel so pathetic... Hauuu...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0370-52",
   "jp": "人間なんだからさ、しょうがないよ。\\n小さい子相手に手加減ナシなんて、普通できないよ。",
-  "en": "",
+  "en": "You're only human, so it can't be helped. Most people couldn't go all out against a little kid.",
   "box": "message"
  },
  {
   "id": "ev0370-54",
   "jp": "多少手加減したって勝てるくらいの実力をつければ\\nいいだけの話だよ。それには何が必要か、わかるね？",
-  "en": "",
+  "en": "You just need to get good enough to win even when you go a little easy. And you know what that takes, don't you?",
   "box": "message"
  },
  {
   "id": "ev0370-55",
   "jp": "うん！　実戦を重ねるのみだね！",
-  "en": "",
+  "en": "Yeah! Nothing but match after match after match!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0370-56",
   "jp": "それじゃ、{given}君、\\nヴァイスシュヴァルツしよ！",
-  "en": "",
+  "en": "Okay then, {given}-kun, let's play Weiss Schwarz!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0370-59",
   "jp": "ほんと、情けないね。ダメダメＭＡＸだよ！\\nその甘さが君の最大の弱点かもしれない！",
-  "en": "",
+  "en": "You really are pathetic. You're no-good to the MAX! That softness might be your greatest weakness!",
   "box": "message"
  },
  {
   "id": "ev0370-60",
   "jp": "あうっ‥‥そこまで追い打ちをかける、フツー？",
-  "en": "",
+  "en": "Awuh... Who kicks a girl when she's down like that?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0370-61",
   "jp": "史緒ちゃんはもっと強くなれると思ってるから、\\n厳しいことを言ってるんだよ！",
-  "en": "",
+  "en": "I'm being hard on you because I think you can get much stronger, Shio-chan!",
   "box": "message"
  },
  {
   "id": "ev0370-62",
   "jp": "負けて悔しかった？　僕の叱咤にムカついた？",
-  "en": "",
+  "en": "Were you frustrated when you lost? Did my scolding tick you off?",
   "box": "message"
  },
  {
   "id": "ev0370-63",
   "jp": "そりゃもう！　胃液がポコポコ言うくらい！",
-  "en": "",
+  "en": "You bet it did! So much that my stomach acid's going blub-blub-blub!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0370-64",
   "jp": "だったら、そのエネルギーを\\nヴァイスシュヴァルツにぶつけるんだ！",
-  "en": "",
+  "en": "Then take all that energy and hurl it into Weiss Schwarz!",
   "box": "message"
  },
  {
   "id": "ev0370-65",
   "jp": "そっか！　わかったよ、{given}君、\\nヴァイスシュヴァルツの特訓しよ！",
-  "en": "",
+  "en": "Oh, I get it! Okay, {given}-kun, let's do some special Weiss Schwarz training!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0370-67",
   "jp": "史緒ちゃんの言いたいことはよくわかった。\\nでも、このまま後悔してたって、しょうがないだろ？",
-  "en": "",
+  "en": "I understand what you're trying to say, Shio-chan. But there's no point in just going on regretting it, is there?",
   "box": "message"
  },
  {
   "id": "ev0370-68",
   "jp": "それは、そうだけど‥‥。",
-  "en": "",
+  "en": "Well, that's true, but...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0370-69",
   "jp": "とりあえず、ヴァイスシュヴァルツしない？\\n悩みもスッキリするし、実力もつくと思うけど？",
-  "en": "",
+  "en": "For now, why don't we play Weiss Schwarz? It'll clear your head, and I think it'll make you better, too.",
   "box": "message"
  },
  {
   "id": "ev0370-70",
   "jp": "‥‥そだね。\\nヴァイスシュヴァルツ、しよっかな‥‥。",
-  "en": "",
+  "en": "...You're right. Maybe I'll play some Weiss Schwarz...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0370-72",
   "jp": "（僕とのファイトで、\\n　なんとか、いつもの史緒ちゃんに戻ってくれた。）",
-  "en": "",
+  "en": "(Our Card Fight somehow got Shio-chan back to her usual self.)",
   "box": "message"
  },
  {
   "id": "ev0370-73",
   "jp": "負けた！　もう１回！！",
-  "en": "",
+  "en": "I lost! One more game!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0370-74",
   "jp": "（‥‥しつこさ‥‥じゃなくて、根性も元通りだ。）",
-  "en": "",
+  "en": "(...Her stubbornness... I mean, her fighting spirit is back to normal, too.)",
   "box": "message"
  },
  {
   "id": "ev0370-75",
   "jp": "（‥‥こんな、しつこい‥‥じゃなくて、\\n　根性のある子だったとは知らなかったなあ‥‥。）",
-  "en": "",
+  "en": "(...I never knew she was this stubborn... I mean, that she had this much fighting spirit...)",
   "box": "message"
  },
  {
   "id": "ev0370-182",
   "jp": "慰めなきゃ‥‥",
-  "en": "",
+  "en": "I've got to cheer her up...",
   "box": "choice"
  },
  {
   "id": "ev0370-183",
   "jp": "甘さを叱らなきゃ",
-  "en": "",
+  "en": "I've got to scold her for being soft",
   "box": "choice"
  },
  {
   "id": "ev0370-184",
   "jp": "ヴァイスに誘おう",
-  "en": "",
+  "en": "I'll invite her to play Weiss",
   "box": "choice"
  }
 ]

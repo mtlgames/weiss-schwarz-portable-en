@@ -2,112 +2,112 @@
  {
   "id": "ev0791-19",
   "jp": "{eg}、いま帰りなの？",
-  "en": "",
+  "en": "{eg}, are you on your way home?",
   "box": "message"
  },
  {
   "id": "ev0791-23",
   "jp": "{given}さん、こんにちはっす。",
-  "en": "",
+  "en": "Hello there, {given}-san.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0791-25",
   "jp": "そうなんです、本を何冊か借りてから\\n帰る予定なんだ。",
-  "en": "",
+  "en": "That's right. I'm plannin' to borrow a few books and then go home.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0791-26",
   "jp": "アニメ誌に、特撮雑誌に‥‥\\nＴＶ雑誌の最終回特集特別ムックに‥‥",
-  "en": "",
+  "en": "Anime magazines, superhero magazines... a special TV magazine issue all about final episodes...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0791-27",
   "jp": "あはは。\\n（やっぱりそっち系の雑誌が大半か。）",
-  "en": "",
+  "en": "Ahaha. (So it's mostly that sort of magazine after all.)",
   "box": "message"
  },
  {
   "id": "ev0791-28",
   "jp": "ところで、{given}さんも帰りっすか？\\nおひとりで。",
-  "en": "",
+  "en": "By the way, are you headin' home too, {given}-san? By yourself?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0791-29",
   "jp": "うん、そうだけど。それがどうかした？",
-  "en": "",
+  "en": "Yeah, I am. Why do you ask?",
   "box": "message"
  },
  {
   "id": "ev0791-30",
   "jp": "いや、男友達と一緒にいるところって、\\n意外と見ないなあ‥‥と思って。",
-  "en": "",
+  "en": "Well, I was just thinkin'... I don't see ya with guy friends all that much, surprisingly.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0791-31",
   "jp": "そっか、そう言われるとそうかも。\\n{kishi}の奴とはよくツルんだりはするけど。",
-  "en": "",
+  "en": "Huh, now that you mention it, maybe not. I do hang out with {kishi} a lot, though.",
   "box": "message"
  },
  {
   "id": "ev0791-32",
   "jp": "ほっほう‥‥するってぇと、{given}さんは\\n私のイメージ通りの人ってことになるねぇ。",
-  "en": "",
+  "en": "Ho hooo... Which would mean, {given}-san, that you're just the person I imagined ya to be, guv'nor.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0791-34",
   "jp": "イメージ‥‥通り？",
-  "en": "",
+  "en": "The person... you imagined?",
   "box": "message"
  },
  {
   "id": "ev0791-35",
   "jp": "そう！　ズバズバっと説明しちゃいますと！\\n先輩って、恋愛ゲーの主人公っぽいんす！",
-  "en": "",
+  "en": "Yeah! Allow me to give it to ya straight! Senpai, you're just like the main character of a dating sim!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0791-36",
   "jp": "な、れ‥‥恋愛ゲー！？\\n（予想外のところから不意打ち来たぞ！？）",
-  "en": "",
+  "en": "Wha... A d-dating sim!? (Now there's a sneak attack from somewhere I never expected!)",
   "box": "message"
  },
  {
   "id": "ev0791-37",
   "jp": "色んなタイプの女の子と知り合いで、\\nかつ男友達も少ない‥‥",
-  "en": "",
+  "en": "You know girls of all different types, and ya don't have many guy friends...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0791-38",
   "jp": "かつ、唯一岸先輩とは仲がいいとくれば、\\nもう条件は揃ったも同然だァー！！",
-  "en": "",
+  "en": "And if ya add that the only one you're close to is Kishi-senpai, you've as good as met all the conditiooons!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0791-39",
   "jp": "どんな条件だよそれって！？",
-  "en": "",
+  "en": "What kind of conditions are those!?",
   "box": "message"
  },
  {
   "id": "ev0791-40",
   "jp": "（‥‥と、おかしな評価を\\n　{eg}に下されたのだった‥‥。）",
-  "en": "",
+  "en": "(...And so {eg} passed a strange judgment on me...)",
   "box": "message"
  }
 ]

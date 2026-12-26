@@ -2,172 +2,172 @@
  {
   "id": "ev0598-20",
   "jp": "し～ろとく～ろでよよいのよい！",
-  "en": "",
+  "en": "Whiiite and blaaack, and one, two, three!",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0598-23",
   "jp": "たまにはグレーもあるのよね！",
-  "en": "",
+  "en": "And sometimes there's even gray!",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0598-25",
   "jp": "やった！　また勝った～♪",
-  "en": "",
+  "en": "Yay! I won agaaain♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0598-26",
   "jp": "くー！　これで１０連敗っす！\\nコテンパンっす。　ダメダメっす。",
-  "en": "",
+  "en": "Arrrgh! That's 10 losses in a row now! I'm gettin' clobbered. I'm hopeless.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0598-28",
   "jp": "（え！　まさか史緒ちゃん、\\n　急にヴァイスシュヴァルツの才能が開花した？）",
-  "en": "",
+  "en": "(What!? Don't tell me Shio-chan's talent for Weiss Schwarz has suddenly blossomed?)",
   "box": "message"
  },
  {
   "id": "ev0598-29",
   "jp": "（史緒ちゃんに負け続けるって、ある意味\\n　特異な才能を持った相手っていったい‥‥）",
-  "en": "",
+  "en": "(And who on earth is this opponent? Losing to Shio-chan over and over takes a kind of rare talent, too...)",
   "box": "message"
  },
  {
   "id": "ev0598-31",
   "jp": "あ、{given}さん！　ちわっす。",
-  "en": "",
+  "en": "Oh, {given}-san! Howdy.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0598-33",
   "jp": "やあ{eg}。\\n史緒ちゃんとヴァイスシュヴァルツの勝負？",
-  "en": "",
+  "en": "Hey, {eg}. Are you having a Weiss Schwarz match with Shio-chan?",
   "box": "message"
  },
  {
   "id": "ev0598-34",
   "jp": "そ、それが‥‥。",
-  "en": "",
+  "en": "W-Well, about that...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0598-35",
   "jp": "ねえ{given}くん。　聞いて聞いて！\\n今日私めちゃめちゃ勝負運いいみたいなんだよ！",
-  "en": "",
+  "en": "Hey, {given}-kun. Listen, listen! I've got super good luck in contests today!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0598-37",
   "jp": "なんとこれまで１０連勝負けなし！\\n願い続けていれば、こんな日もくるんだね～。",
-  "en": "",
+  "en": "Guess what! I've won 10 in a row, without a single loss! If you keep on wishing, days like this really do come!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0598-38",
   "jp": "そんなまさか‥‥。\\n{eg}、それって本当？",
-  "en": "",
+  "en": "No way... {eg}, is that true?",
   "box": "message"
  },
  {
   "id": "ev0598-39",
   "jp": "恥ずかしながら本当のことっす‥‥。\\nあいこまでは行くんですがそこから全く勝てなくて。",
-  "en": "",
+  "en": "I'm ashamed to say it's true... I can get as far as a tie, but after that, I just can't win at all.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0598-40",
   "jp": "（あいこ？）",
-  "en": "",
+  "en": "(A tie?)",
   "box": "message"
  },
  {
   "id": "ev0598-41",
   "jp": "ふっふっふ。\\n{given}くんも、私の餌食になってみる？",
-  "en": "",
+  "en": "Heh heh heh. Do you want to be my next victim, too, {given}-kun?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0598-42",
   "jp": "（なんだ？　このすごい自信は！）",
-  "en": "",
+  "en": "(What? Where does all this confidence come from!?)",
   "box": "message"
  },
  {
   "id": "ev0598-43",
   "jp": "‥‥よし、その勝負乗った！",
-  "en": "",
+  "en": "...All right, you're on!",
   "box": "message"
  },
  {
   "id": "ev0598-44",
   "jp": "（ゴクリ）とツバをのみ、キンチョーする私。",
-  "en": "",
+  "en": "(Gulp) goes my throat, as I look on, all tense.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0598-46",
   "jp": "じゃあいくよ！\\nせ～の！",
-  "en": "",
+  "en": "Okay, here we go! Ready, set!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0598-49",
   "jp": "どうしたの？　じゃんけんだよ。",
-  "en": "",
+  "en": "What's the matter? It's rock-paper-scissors.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0598-50",
   "jp": "あ、そうそう、そうだね。",
-  "en": "",
+  "en": "Oh, right, right, so it is.",
   "box": "message"
  },
  {
   "id": "ev0598-51",
   "jp": "では気を取り直して、\\nし～ろとく～ろでよよいのよい！",
-  "en": "",
+  "en": "Okay, let's try that again. Whiiite and blaaack, and one, two, three!",
   "box": "message",
   "speaker": "史緒＆瀬利奈"
  },
  {
   "id": "ev0598-52",
   "jp": "（あ、あいこだ。）",
-  "en": "",
+  "en": "(Ah, it's a tie.)",
   "box": "message"
  },
  {
   "id": "ev0598-53",
   "jp": "（負けた。）",
-  "en": "",
+  "en": "(I lost.)",
   "box": "message"
  },
  {
   "id": "ev0598-54",
   "jp": "また勝った～！　私最強～♪",
-  "en": "",
+  "en": "I won agaaain! I'm the strongest there iiis♪",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0598-55",
   "jp": "（って、じゃんけんの勝負かよ！\\n　ヴァイスは？　カードゲームは？　え？　え？）",
-  "en": "",
+  "en": "(Wait, it was a rock-paper-scissors match!? What about Weiss? What about the card game? Huh? Huh?)",
   "box": "message"
  }
 ]

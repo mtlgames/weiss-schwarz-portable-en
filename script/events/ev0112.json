@@ -327,13 +327,13 @@
  {
   "id": "ev0112-189",
   "jp": "えっ？　‥‥ヴァイスに勝ったあと、\\nヘルト・ゼーレンと対峙すんのにですか！？",
-  "en": "What? ...Even though we'll be facing Held Seelen after we win at Weiss!?",
+  "en": "What? ...Even though we'll be facing Held Seelen after we win at Weiss Schwarz!?",
   "box": "message"
  },
  {
   "id": "ev0112-190",
   "jp": "こないだ{p1}にいろんなコト、\\n打ち明けた時に、開き直ったってのもあるけど‥‥。",
-  "en": "Part of it's that I stopped givin' a damn when I spilled all that stuff to ya the other day, {p1}, but...",
+  "en": "Part of it's that I decided to face whatever comes when I opened up to ya the other day, {p1}, but...",
   "box": "message",
   "speaker": "英"
  },

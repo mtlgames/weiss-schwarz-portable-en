@@ -2,275 +2,275 @@
  {
   "id": "ev0307-19",
   "jp": "‥‥ん～‥‥。\\n（なんだ、この匂い‥‥？）",
-  "en": "",
+  "en": "...Mmmm... (What's that smell...?)",
   "box": "message"
  },
  {
   "id": "ev0307-23",
   "jp": "ズズズズズーーー。",
-  "en": "",
+  "en": "Sluuuuurp.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0307-24",
   "jp": "（この音はラーメン‥‥？）",
-  "en": "",
+  "en": "(That sound... Ramen...?)",
   "box": "message"
  },
  {
   "id": "ev0307-25",
   "jp": "あ、あれ‥‥襟沢先輩？",
-  "en": "",
+  "en": "H-Huh...? Erizawa-senpai?",
   "box": "message"
  },
  {
   "id": "ev0307-27",
   "jp": "なんで{p1}がここに？\\n次の時間、音楽堂はフリーのハズだぜ？",
-  "en": "",
+  "en": "What're ya doin' here, {p1}? The Concert Hall's supposed to be free next period.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0307-29",
   "jp": "そっか‥‥音楽の時間、寝ちゃって、\\nそのまま放置されたんだ‥‥。",
-  "en": "",
+  "en": "Oh, right... I fell asleep in music class, and they just left me here...",
   "box": "message"
  },
  {
   "id": "ev0307-30",
   "jp": "あははは、だっせーの！",
-  "en": "",
+  "en": "Ahahaha, that's so lame!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0307-32",
   "jp": "てゆーか、先輩。今、２時間目休みですよね？\\nもうカップ麺の早弁ですか？",
-  "en": "",
+  "en": "More to the point, senpai, isn't this the break after second period? And you're already having cup noodles for an early lunch?",
   "box": "message"
  },
  {
   "id": "ev0307-33",
   "jp": "失礼な！　これはブランチだ。",
-  "en": "",
+  "en": "How rude! This is brunch.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0307-34",
   "jp": "‥‥ははーん。さては、朝寝坊して、\\n２時間目から授業に参加したんですね？",
-  "en": "",
+  "en": "...Ah-haaa. Let me guess, you overslept and didn't make it to class until second period?",
   "box": "message"
  },
  {
   "id": "ev0307-35",
   "jp": "うっ‥‥。\\nあンだよ、悪りーかよ？",
-  "en": "",
+  "en": "Urk... What, ya got a problem with that?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0307-36",
   "jp": "そりゃまあ、遅刻ですからね‥‥。\\n（開き直ったよ、この人は‥‥。）",
-  "en": "",
+  "en": "Well, yeah, that's called being late... (And now she's acting like she did nothing wrong...)",
   "box": "message"
  },
  {
   "id": "ev0307-37",
   "jp": "それはともかく、\\n朝はいつも、こんなモン食べてるんですか？",
-  "en": "",
+  "en": "Anyway, do you always eat stuff like this in the morning?",
   "box": "message"
  },
  {
   "id": "ev0307-38",
   "jp": "毎日じゃねーよ。\\n食パンと交互に食べてるからな。",
-  "en": "",
+  "en": "Not every day. I switch off between this and sliced bread.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0307-39",
   "jp": "えーと‥‥先輩の食生活って、どんなですか？",
-  "en": "",
+  "en": "Um... What exactly do you live on, senpai?",
   "box": "message"
  },
  {
   "id": "ev0307-40",
   "jp": "朝はさっき言った通り、昼は焼きそばパン、\\n夜は外で買ってきたコンビニ弁当ってトコだな。",
-  "en": "",
+  "en": "Mornings, like I just said. Lunch is yakisoba bread, and dinner's a convenience store bento I pick up outside.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0307-41",
   "jp": "早い話、乱れまくってるワケですね。",
-  "en": "",
+  "en": "In short, your diet's a total disaster.",
   "box": "message"
  },
  {
   "id": "ev0307-42",
   "jp": "おい、人聞きの悪いこと言うんじゃねーよ！\\nただちょっと偏りがあるだけだろが？",
-  "en": "",
+  "en": "Hey, don't make it sound so bad! It's just a liiittle unbalanced, that's all!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0307-43",
   "jp": "いずれにしても、ダメなことは変わらないっスよ。",
-  "en": "",
+  "en": "Either way, it's still no good.",
   "box": "message"
  },
  {
   "id": "ev0307-44",
   "jp": "そりゃまあ‥‥あたしだって、わーってるよ。",
-  "en": "",
+  "en": "Well, yeah... I know that much myself.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0307-45",
   "jp": "でもさー、群れんのキライなんだよ、あたしは。\\n食堂で仲良くみんなで食うなんて、まっぴらだね。",
-  "en": "",
+  "en": "But maaan, I hate runnin' with a pack. Eatin' in the cafeteria with everybody all buddy-buddy? Count me out.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0307-46",
   "jp": "なら、せめて料理してくださいよ。",
-  "en": "",
+  "en": "Then at least cook something for yourself.",
   "box": "message"
  },
  {
   "id": "ev0307-47",
   "jp": "自慢じゃねーが、あたしは料理なんざできねーんだ。",
-  "en": "",
+  "en": "Not to brag, but I can't cook to save my life.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0307-48",
   "jp": "（確かに自慢じゃないな‥‥。）",
-  "en": "",
+  "en": "(That's definitely nothing to brag about...)",
   "box": "message"
  },
  {
   "id": "ev0307-49",
   "jp": "ただやらないだけでしょう？\\n僕は知ってますよ、先輩はやれば出来る子です！",
-  "en": "",
+  "en": "You just don't try, that's all! I know you, senpai. You're a good kid who can do anything when she puts her mind to it!",
   "box": "message"
  },
  {
   "id": "ev0307-50",
   "jp": "ぷははは！　なんだよ、それ！？\\nお前、どこの親御さんだよ、ぷくく‥‥。",
-  "en": "",
+  "en": "Bwahahaha! What the heck's that!? Whose mom are ya supposed to be? Pfft, kuku...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0307-51",
   "jp": "（‥‥笑いのツボがわからん。）",
-  "en": "",
+  "en": "(...I don't get what she finds funny.)",
   "box": "message"
  },
  {
   "id": "ev0307-52",
   "jp": "そーですか。それじゃ、僕はもう知りませんからね。",
-  "en": "",
+  "en": "Is that so? Well, then don't come crying to me.",
   "box": "message"
  },
  {
   "id": "ev0307-53",
   "jp": "骨粗ショウ症になって、ギター弾けなくなっても、\\n激しい曲を歌ってプッツンいっても知りません！",
-  "en": "",
+  "en": "If you get osteoporosis and can't play guitar, or you sing something wild and burst a blood vessel, it's not my problem!",
   "box": "message"
  },
  {
   "id": "ev0307-54",
   "jp": "あ、あたしを脅す気か！？\\nひっでーヤロウだな、お前って‥‥。",
-  "en": "",
+  "en": "A-Are ya tryin' to scare me!? You're a real jerk, y'know that...?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0307-56",
   "jp": "（ビビってるビビってる。\\n　これで少しは改善してくれると、いいんだけど。）",
-  "en": "",
+  "en": "(She's scared, she's scared. I hope this gets her to eat at least a little better.)",
   "box": "message"
  },
  {
   "id": "ev0307-57",
   "jp": "そんなんじゃ、いいお嫁さんになれませんよ！",
-  "en": "",
+  "en": "You'll never make a good wife like that!",
   "box": "message"
  },
  {
   "id": "ev0307-58",
   "jp": "べ、べつにいいよ、ンなモンにならなくたって。\\nビッグになって毎日外食すっからよ。",
-  "en": "",
+  "en": "F-Fine by me, who wants to be one of those anyway? I'm gonna make it big and eat out every day.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0307-60",
   "jp": "（‥‥あまり効果はなかったかな。\\n　少しは改善してくれると思ったんだけど‥‥。）",
-  "en": "",
+  "en": "(...I guess that didn't do much. I thought it'd get her to eat at least a little better...)",
   "box": "message"
  },
  {
   "id": "ev0307-61",
   "jp": "‥‥あの、先輩。３食とまでは言いませんから、\\nせめて朝だけは食堂で食べてください。",
-  "en": "",
+  "en": "...Um, senpai. I'm not saying all three meals, but please, at least eat breakfast in the cafeteria.",
   "box": "message"
  },
  {
   "id": "ev0307-62",
   "jp": "あン？",
-  "en": "",
+  "en": "Hahn?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0307-63",
   "jp": "睨んだってダメですよ。\\n寝坊とかしたら、女子寮まで押しかけますからね！",
-  "en": "",
+  "en": "Glaring at me won't work. If you oversleep or anything, I'll storm the girls' dorm to get you!",
   "box": "message"
  },
  {
   "id": "ev0307-64",
   "jp": "わーったよ。\\n‥‥ったく、{p1}にゃ、かなわねーな。",
-  "en": "",
+  "en": "All riiight, I get it. ...Sheesh, I'm no match for you, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0307-66",
   "jp": "（しっかし、襟沢先輩のメチャクチャな食生活には\\n　驚かされたなあ‥‥。）",
-  "en": "",
+  "en": "(Man, Erizawa-senpai's messed-up diet really was a shock, though...)",
   "box": "message"
  },
  {
   "id": "ev0307-67",
   "jp": "（でもま、これからは少しは改善されるかな‥‥。\\n　されるといいな‥‥。頼むから、して‥‥。）",
-  "en": "",
+  "en": "(But hey, maybe it'll get a little better from now on... I hope it does... Please, let it...)",
   "box": "message"
  },
  {
   "id": "ev0307-167",
   "jp": "やれば出来ますよ！",
-  "en": "",
+  "en": "You can if you try!",
   "box": "choice"
  },
  {
   "id": "ev0307-168",
   "jp": "もう知りませんよ！",
-  "en": "",
+  "en": "Don't come crying to me!",
   "box": "choice"
  },
  {
   "id": "ev0307-169",
   "jp": "いいお嫁さんには‥‥",
-  "en": "",
+  "en": "You'll never make a good wife...",
   "box": "choice"
  }
 ]

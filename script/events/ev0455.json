@@ -2,59 +2,59 @@
  {
   "id": "ev0455-23",
   "jp": "お、{p1}じゃねーか。",
-  "en": "",
+  "en": "Oh, if it ain't {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0455-25",
   "jp": "襟沢先輩。\\n気合入ってましたね、今の演奏。",
-  "en": "",
+  "en": "Erizawa-senpai. You were really fired up in that performance just now.",
   "box": "message"
  },
  {
   "id": "ev0455-26",
   "jp": "たりめーよ！\\n今は気分がノッてんだ！",
-  "en": "",
+  "en": "Damn right! I'm in the groove right now!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0455-27",
   "jp": "あれ？　襟沢先輩。\\nどうしたんですか？",
-  "en": "",
+  "en": "Huh? Erizawa-senpai. What brings you here?",
   "box": "message"
  },
  {
   "id": "ev0455-28",
   "jp": "ちょっとした用事に必要な書類があって、\\nソイツをわざわざ取りに来たんだよ。",
-  "en": "",
+  "en": "I needed some papers for a li'l errand, so I came all this way to get 'em.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0455-29",
   "jp": "んで、モノはついでってコトで、\\n思う存分演奏していこうかと思ってな。",
-  "en": "",
+  "en": "And I figured, long as I'm here, I might as well play to my heart's content.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0455-30",
   "jp": "そうっすか、それはいいですね！",
-  "en": "",
+  "en": "Oh yeah? That sounds great!",
   "box": "message"
  },
  {
   "id": "ev0455-31",
   "jp": "もしよければですけど、\\n先輩の演奏聞いていても、いいですか？",
-  "en": "",
+  "en": "If it's all right with you, could I stay and listen to you play, senpai?",
   "box": "message"
  },
  {
   "id": "ev0455-32",
   "jp": "ああ！　構わねーぜ。",
-  "en": "",
+  "en": "Sure! I don't mind.",
   "box": "message",
   "speaker": "英"
  },
@@ -69,13 +69,13 @@
  {
   "id": "ev0455-34",
   "jp": "おおおおおお！\\n（パチパチパチパチ！）",
-  "en": "",
+  "en": "Whoooooa! (Clap clap clap clap!)",
   "box": "message"
  },
  {
   "id": "ev0455-35",
   "jp": "（‥‥と、襟沢先輩のスゴい演奏を\\n　間近で満喫して過ごした午後だった。）",
-  "en": "",
+  "en": "(...And so I spent the afternoon enjoying Erizawa-senpai's amazing playing from up close.)",
   "box": "message"
  }
 ]

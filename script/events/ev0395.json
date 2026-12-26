@@ -2,87 +2,87 @@
  {
   "id": "ev0395-19",
   "jp": "{given}君、見ーっけ！",
-  "en": "",
+  "en": "Found you, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0395-23",
   "jp": "ああ、史緒ちゃん、おはよう。\\nなにやってるの？",
-  "en": "",
+  "en": "Oh, good morning, Shio-chan. What are you up to?",
   "box": "message"
  },
  {
   "id": "ev0395-25",
   "jp": "あまったカードを持ってる人との交渉行脚だよ。",
-  "en": "",
+  "en": "I'm on a pilgrimage, making deals with people who have extra cards.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0395-27",
   "jp": "いらなくなったカードがあったら、\\n私のと交換しよって。",
-  "en": "",
+  "en": "I ask them if they've got any cards they don't need anymore, and if they'll trade them for mine.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0395-28",
   "jp": "なんか、ちり紙交換みたいだね。",
-  "en": "",
+  "en": "That's kind of like those trucks that go around trading toilet paper for old newspapers.",
   "box": "message"
  },
  {
   "id": "ev0395-29",
   "jp": "あっ、そうだ、{given}君はどう？\\nいらなくなったカードはない？",
-  "en": "",
+  "en": "Oh, right, how about you, {given}-kun? Got any cards you don't need anymore?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0395-30",
   "jp": "今、いらないカードはないから、\\n今回はパスね。",
-  "en": "",
+  "en": "I don't have any cards to spare right now, so I'll pass this time.",
   "box": "message"
  },
  {
   "id": "ev0395-31",
   "jp": "そっかあ。残念だけどしょーがないよね。\\nじゃあ、また機会があったらね。",
-  "en": "",
+  "en": "Oh, okay. Too bad, but I guess it can't be helped. Next time you get the chance, then!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0395-33",
   "jp": "ご不要になったカードは\\nありませんかー？",
-  "en": "",
+  "en": "Any cards you don't need anymooore?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0395-34",
   "jp": "（あのアグレッシブ・パワーは\\n　どこから来るんだろ？）",
-  "en": "",
+  "en": "(Where does she get that aggressive power from?)",
   "box": "message"
  },
  {
   "id": "ev0395-36",
   "jp": "史緒ちゃん、カード交換、お願い！",
-  "en": "",
+  "en": "Shio-chan, I'd like to trade cards, please!",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0395-37",
   "jp": "はい、毎度っ！",
-  "en": "",
+  "en": "Okay, thanks for coming back!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0395-38",
   "jp": "（ま、毎度！？\\n　もしかして史緒ちゃん、いつもやってんの？）",
-  "en": "",
+  "en": "(C-Coming back!? Does Shio-chan do this all the time?)",
   "box": "message"
  }
 ]

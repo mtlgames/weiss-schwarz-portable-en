@@ -2,292 +2,292 @@
  {
   "id": "ev0135-20",
   "jp": "ちょっと、少し遅刻よ、{family}君！",
-  "en": "",
+  "en": "Excuse me, you're a little laaate, {family}-kun!",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0135-24",
   "jp": "すいません！　以後、気をつけます！\\n（ううう‥‥ウチのクラスの小姑め‥‥。）",
-  "en": "",
+  "en": "I'm sorry! I'll be more careful from now on! (Urgh... Our class's very own professional nitpicker...)",
   "box": "message"
  },
  {
   "id": "ev0135-26",
   "jp": "‥‥それで僕たち、今度はなにを？",
-  "en": "",
+  "en": "...So, what are we doing this time?",
   "box": "message"
  },
  {
   "id": "ev0135-27",
   "jp": "あなたたちは、これから３日間、\\nヴァイスシュヴァルツに触れること禁止ね。",
-  "en": "",
+  "en": "For the next three days, you two are forbidden to touch Weiss Schwarz.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0135-30",
   "jp": "ええーっ！？　そんなあ～～！",
-  "en": "",
+  "en": "Whaaat!? Oh, nooo!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0135-32",
   "jp": "こないだは放課後呼び出されて対戦させられ、\\n今回は禁止って‥‥なんなんですか、いったい！？",
-  "en": "",
+  "en": "The other day you called us in after school and made us play, and now we're forbidden...? What is going on here!?",
   "box": "message"
  },
  {
   "id": "ev0135-33",
   "jp": "それが私にも、よくわかんないのよねェ。\\n科学技術局から言われてることだから。",
-  "en": "",
+  "en": "The thing iiis, I don't really know, either. It's what the Science and Technology Bureau told me to do.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0135-35",
   "jp": "科学技術局？",
-  "en": "",
+  "en": "The Science and Technology Bureau?",
   "box": "message"
  },
  {
   "id": "ev0135-36",
   "jp": "ああ、とにかく、ちゃんと見返りは用意するから、\\nもうちょっと協力してくんない？　ねっ？",
-  "en": "",
+  "en": "Oh, anyway, I'll make sure you get something in return, so won't you help out just a little more? Hmmm?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0135-38",
   "jp": "僕の方はともかく‥‥。\\n‥‥どうする？",
-  "en": "",
+  "en": "I don't mind so much, but... ...What do you want to do?",
   "box": "message"
  },
  {
   "id": "ev0135-39",
   "jp": "‥‥ポーンに落とされるかどうかの私には、\\n拒否権はないよ‥‥。",
-  "en": "",
+  "en": "...I might get dropped to Pawn, so I don't have the right to refuse...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0135-41",
   "jp": "もしかして、見返りって‥‥。",
-  "en": "",
+  "en": "That something in return, is it by any chance...?",
   "box": "message"
  },
  {
   "id": "ev0135-42",
   "jp": "協力してくれたらァ、根回ししといてあげるから。",
-  "en": "",
+  "en": "If you help me ouuut, I'll pull a few strings for you.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0135-44",
   "jp": "（‥‥ポーンなんかに落とされたら、\\n　史緒ちゃんの夢もそこで‥‥。）",
-  "en": "",
+  "en": "(...If Shio-chan gets dropped to Pawn, her dream ends right there...)",
   "box": "message"
  },
  {
   "id": "ev0135-45",
   "jp": "ポーン？　なにそれ？",
-  "en": "",
+  "en": "Pawn? What's that?",
   "box": "message"
  },
  {
   "id": "ev0135-46",
   "jp": "ああ、{family}君は知らなかったのね、\\n最下層ランカーのこと。",
-  "en": "",
+  "en": "Oh, you didn't know, {family}-kun? It's what we call the lowest-ranked players.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0135-48",
   "jp": "ま、教師である私の口から多くは言えないんだけど、\\n学園側の人間しか知らない極秘情報ってヤツよ。",
-  "en": "",
+  "en": "Well, as a teacher, I can't say too much. It's top-secret information that only people on the academy's side know.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0135-50",
   "jp": "‥‥ってことは、ポーンの生徒も\\n自分がそう呼ばれてることを知らない‥‥？",
-  "en": "",
+  "en": "...So even the Pawn students don't know that that's what they're called...?",
   "box": "message"
  },
  {
   "id": "ev0135-51",
   "jp": "そーゆーことになるわねェ。",
-  "en": "",
+  "en": "That's about the size of iiit.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0135-53",
   "jp": "‥‥そんなのに落とされたら、\\n私の夢もそこで‥‥。",
-  "en": "",
+  "en": "...If I get dropped to something like that, my dream ends right there...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0135-57",
   "jp": "‥‥わかりました、条件を呑みます。",
-  "en": "",
+  "en": "...All right. We accept your terms.",
   "box": "message"
  },
  {
   "id": "ev0135-58",
   "jp": "おっし、契約成立っと～♪",
-  "en": "",
+  "en": "Yesss, we have a deal♪",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0135-60",
   "jp": "ああ、それじゃ、これ渡しておくわねェ。",
-  "en": "",
+  "en": "Oh, then let me give you theeese.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0135-62",
   "jp": "えーと‥‥なんですか、この変わった腕時計は？",
-  "en": "",
+  "en": "Um... what are these strange-looking wristwatches?",
   "box": "message"
  },
  {
   "id": "ev0135-63",
   "jp": "解禁日には、これを付けて思う存分対戦するように。\\nいいわね？",
-  "en": "",
+  "en": "On the day the ban is lifted, put them on and play to your hearts' content. All right?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0135-68",
   "jp": "（こうして、僕たちの禁欲〈？〉生活が始まった。）",
-  "en": "",
+  "en": "(And so our life of abstinence (?) began.)",
   "box": "message"
  },
  {
   "id": "ev0135-69",
   "jp": "（そして、瞬く間に３日が過ぎ去り、\\n　解禁日を迎えた。）",
-  "en": "",
+  "en": "(And then three days flew by in the blink of an eye, and the day the ban was lifted arrived.)",
   "box": "message"
  },
  {
   "id": "ev0135-70",
   "jp": "（もっとも、史緒ちゃんにとっては、地獄の拷問が\\n　未来永劫続くかの時間だったようだが‥‥。）",
-  "en": "",
+  "en": "(For Shio-chan, though, it seems to have felt like the torments of hell going on for all eternity...)",
   "box": "message"
  },
  {
   "id": "ev0135-71",
   "jp": "ふう～。やっと解禁日だよ！\\n苦しかったなあ、もう！",
-  "en": "",
+  "en": "Phewww! The ban's finally lifted! Man, that was painful!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0135-73",
   "jp": "先生は思う存分って言ってたけど、\\nさすがに正月のようにはいかないしね‥‥。",
-  "en": "",
+  "en": "Sensei said to our hearts' content, but we can't exactly go at it like we did over New Year's...",
   "box": "message"
  },
  {
   "id": "ev0135-74",
   "jp": "今日は日曜日だし、今からプチ強化合宿ってことで！",
-  "en": "",
+  "en": "It's Sunday today, so let's have a mini intensive training camp, starting now!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0135-76",
   "jp": "‥‥どこでやるか、聞いていいかな？",
-  "en": "",
+  "en": "...Can I ask where we'd be doing that?",
   "box": "message"
  },
  {
   "id": "ev0135-77",
   "jp": "{given}君の部屋に満場一致で決定ね！",
-  "en": "",
+  "en": "The whole assembly has voted, and it's unanimous: your room, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0135-79",
   "jp": "満場でもなければ、一致もしてねーって！",
-  "en": "",
+  "en": "There's no assembly, and it's not unanimous, either!",
   "box": "message"
  },
  {
   "id": "ev0135-80",
   "jp": "じゃあ、私の部屋に来てする？",
-  "en": "",
+  "en": "Then you wanna come play in my room?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0135-82",
   "jp": "‥‥いや、それはもっとマズい。\\n我がクラスのパパラッチの本拠地だし‥‥。",
-  "en": "",
+  "en": "...No, that'd be an even worse idea. That's the home base of our class paparazzi...",
   "box": "message"
  },
  {
   "id": "ev0135-83",
   "jp": "ううう‥‥苦しいよお‥‥。\\nヴァイスができなくて死んじゃうよお‥‥。",
-  "en": "",
+  "en": "Uuuh... It huuurts... I can't play Weiss, so I'm gonna dieee...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0135-85",
   "jp": "どこの中毒患者だよ？",
-  "en": "",
+  "en": "What are you, some kind of addict?",
   "box": "message"
  },
  {
   "id": "ev0135-86",
   "jp": "‥‥しょうがない。\\nやっぱり僕の部屋しか選択肢がなさそうだ。",
-  "en": "",
+  "en": "...Oh, well. It looks like my room is the only option after all.",
   "box": "message"
  },
  {
   "id": "ev0135-87",
   "jp": "うわーい、やったあ！",
-  "en": "",
+  "en": "Yaaay, hooray!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0135-89",
   "jp": "（いろいろと問題はあるけど‥‥\\n　嬉しそうだから、いっか。）",
-  "en": "",
+  "en": "(There are all sorts of problems with this, but... she looks happy, so oh, well.)",
   "box": "message"
  },
  {
   "id": "ev0135-90",
   "jp": "（てなわけで、史緒ちゃんを満足させるために、\\n　ヴァイス大会が開催された。名付けて‥‥）",
-  "en": "",
+  "en": "(And so, to satisfy Shio-chan, a Weiss tournament was held. It was called...)",
   "box": "message"
  },
  {
   "id": "ev0135-91",
   "jp": "『ドキッ！　ふたりだけの時間無制限耐久ＷＳ大会』\\nはっじまるよーっ！　パフパフ！",
-  "en": "",
+  "en": "'Ba-dump! The Just-Us-Two, No-Time-Limit WS Endurance Tournament' is about to begiiin! Toot, toot!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0135-93",
   "jp": "（誰に向かって言ったんだろう‥‥？）",
-  "en": "",
+  "en": "(Who was she saying that to...?)",
   "box": "message"
  },
  {
   "id": "ev0135-94",
   "jp": "んふふっ、思った通りだわ‥‥。",
-  "en": "",
+  "en": "Mm-hmhm, just as I thooought...",
   "box": "message",
   "speaker": "西田"
  }

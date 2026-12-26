@@ -2,115 +2,115 @@
  {
   "id": "ev0394-19",
   "jp": "（さて‥‥、と。次の授業が始まるまでに\\n　さっさと買い物済ませとくか。）",
-  "en": "",
+  "en": "(All right, then... I'd better get my shopping done before the next class starts.)",
   "box": "message"
  },
  {
   "id": "ev0394-22",
   "jp": "あっ、呉尾先輩。こんにちはです。",
-  "en": "",
+  "en": "Oh, Kureo-senpai. Hello there.",
   "box": "message"
  },
  {
   "id": "ev0394-26",
   "jp": "{family}君は、お散歩ですか？\\n私は、これから購買部に行くところなんですよ。",
-  "en": "",
+  "en": "{family}-kun, are you out for a walk? I am just on my way to the school store.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0394-27",
   "jp": "奇遇ですね、僕もこれから買い物なんです。\\n一緒に行きませんか？",
-  "en": "",
+  "en": "What a coincidence. I'm on my way to buy something, too. Want to go together?",
   "box": "message"
  },
  {
   "id": "ev0394-28",
   "jp": "はい、私でよろしければ。",
-  "en": "",
+  "en": "Yes, if you do not mind my company.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0394-29",
   "jp": "（購買部はいつも活気があるよな。\\n　えらい混みようだ。）",
-  "en": "",
+  "en": "(The school store's always so lively. It's crazy crowded today.)",
   "box": "message"
  },
  {
   "id": "ev0394-30",
   "jp": "（なんだ？　人垣が割れて道ができたけど‥‥？）",
-  "en": "",
+  "en": "(What's this? The crowd just parted and made a path...?)",
   "box": "message"
  },
  {
   "id": "ev0394-31",
   "jp": "今まで結構賑わってたんですけどね‥‥。\\nみんな、急にどうしたんでしょう？",
-  "en": "",
+  "en": "It was pretty packed in here until just now... I wonder what got into everyone?",
   "box": "message"
  },
  {
   "id": "ev0394-32",
   "jp": "‥‥私のせいなんです。\\n私が現れると、カードの引きが悪くなるから‥‥。",
-  "en": "",
+  "en": "...It is because of me. When I show up, their card pulls get worse...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0394-33",
   "jp": "いや、そんなことは‥‥。\\n（ないと言い切れない自分がもどかしい‥‥。）",
-  "en": "",
+  "en": "No, that's... (I can't bring myself to say \"not true,\" and it's so frustrating...)",
   "box": "message"
  },
  {
   "id": "ev0394-34",
   "jp": "いいカードを出したかったけど‥‥\\nみんなの迷惑になりますから出直しますね‥‥。",
-  "en": "",
+  "en": "I was hoping to pull a good card, but... I would only be a nuisance to everyone, so I shall come back another time...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0394-35",
   "jp": "とにかく、元気出してください。\\n心が折れなければ、なんとでもなりますって！",
-  "en": "",
+  "en": "Anyway, please cheer up. As long as you don't lose heart, there's always a way!",
   "box": "message"
  },
  {
   "id": "ev0394-36",
   "jp": "そうですね。{family}君の言う通りです。\\n私、きっと目的のカードを手に入れてみせます。",
-  "en": "",
+  "en": "Yes. It is just as you say, {family}-kun. I shall get the card I am after, I am sure of it.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0394-37",
   "jp": "その意気ですよ、先輩！",
-  "en": "",
+  "en": "That's the spirit, senpai!",
   "box": "message"
  },
  {
   "id": "ev0394-38",
   "jp": "あっ、もう休み時間が終わりますね。",
-  "en": "",
+  "en": "Oh, break's almost over.",
   "box": "message"
  },
  {
   "id": "ev0394-39",
   "jp": "それでは、私は教室へ戻りますね。\\nごきげんよう、{family}君。",
-  "en": "",
+  "en": "Well then, I shall go back to my classroom. Good day to you, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0394-40",
   "jp": "（さて、僕も戻るかな‥‥。）",
-  "en": "",
+  "en": "(Well, I guess I'll head back, too...)",
   "box": "message"
  },
  {
   "id": "ev0394-41",
   "jp": "（しまった‥‥。次の時間に使う教材を\\n　買いに行ったの完全に忘れてた‥‥。）",
-  "en": "",
+  "en": "(Oh, crap... I completely forgot I'd gone there to buy the materials for next period...)",
   "box": "message"
  }
 ]

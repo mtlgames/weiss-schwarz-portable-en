@@ -2,291 +2,291 @@
  {
   "id": "ev0769-19",
   "jp": "（‥‥やっと放課後だ。なにしようかな。）",
-  "en": "",
+  "en": "(...School's finally out. What should I do now?)",
   "box": "message"
  },
  {
   "id": "ev0769-22",
   "jp": "（おや‥‥あれは‥‥？）",
-  "en": "",
+  "en": "(Oh... Is that...?)",
   "box": "message"
  },
  {
   "id": "ev0769-24",
   "jp": "涼花先輩、用事というのはもしかして？",
-  "en": "",
+  "en": "Suzuka-senpai, when ya said ya had business with me, could it be...?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0769-27",
   "jp": "うん、そのまさかだよ。\\nあ、そっちの子は‥‥？",
-  "en": "",
+  "en": "Yep, it's exactly what you're thinking. Oh, and who's this...?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0769-30",
   "jp": "あ、はい。セリなん‥‥江賀さんのクラスメートの\\n宇治家佐都美です、雪乃先輩。",
-  "en": "",
+  "en": "Oh, hello. I'm Serinan's... I mean, Ega-san's classmate, Satomi Ujiie, Yukino-senpai.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0769-31",
   "jp": "さとっちも、この計画の協力者なんすよ。",
-  "en": "",
+  "en": "Satocchi's in on this plan, too.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0769-32",
   "jp": "そっか～、よろしくね。",
-  "en": "",
+  "en": "Ohhh, I see. Nice to meet you!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0769-33",
   "jp": "じゃあ、これを渡しまーす。",
-  "en": "",
+  "en": "Then allow me to hand this ooover.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0769-34",
   "jp": "はい、これが頼まれてたレシピの載ってる本。\\n瀬利奈ちゃん、佐都美ちゃん。",
-  "en": "",
+  "en": "Here, this is the book with the recipe you asked for. Serina-chan, Satomi-chan.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0769-35",
   "jp": "ありがとう、涼花先輩！\\n恩に着るっす！",
-  "en": "",
+  "en": "Thank you, Suzuka-senpai! I owe ya one!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0769-37",
   "jp": "ありがとうございます、雪乃先輩。\\nやったね、やったねセリなん！",
-  "en": "",
+  "en": "Thank you very much, Yukino-senpai. We did it, we did it, Serinan!",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0769-38",
   "jp": "おお、でガンス！\\nこれであのメニューが再現できるでガンス。",
-  "en": "",
+  "en": "Hot diggity, by gum! Now we can recreate that dish, by gum!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0769-39",
   "jp": "やあ、みんなでなにしてるの？",
-  "en": "",
+  "en": "Hey, what are you all up to?",
   "box": "message"
  },
  {
   "id": "ev0769-40",
   "jp": "あ、{given}さん♪",
-  "en": "",
+  "en": "Oh, {given}-san♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0769-42",
   "jp": "こんにちは、{family}先輩。",
-  "en": "",
+  "en": "Hello, {family}-senpai.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0769-43",
   "jp": "{given}くんは今帰り？",
-  "en": "",
+  "en": "Are you on your way home, {given}-kun?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0769-44",
   "jp": "うん、そしたら皆が楽しそうにしてるのが\\n目に入ったんだ。それで、ね。",
-  "en": "",
+  "en": "Yeah, and then all of you caught my eye, since you looked like you were having fun. So, you know.",
   "box": "message"
  },
  {
   "id": "ev0769-45",
   "jp": "ほっほ～う。瀬利奈ちゃんが目に入ったから、\\nつい寄ってきた、と。",
-  "en": "",
+  "en": "Oh hooo. So Serina-chan caught your eye, and you just couldn't help coming over.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0769-47",
   "jp": "え！？　ちょ、涼花‥‥別にそういうワケじゃ！",
-  "en": "",
+  "en": "Huh!? H-Hey, Suzuka... It's not like that!",
   "box": "message"
  },
  {
   "id": "ev0769-48",
   "jp": "私にもそう言っているように聞こえましたよ、先輩？\\nむしろ、そうとしか聞こえませんでしたよ、先輩？",
-  "en": "",
+  "en": "That's what it sounded like to me too, Senpai? In fact, I couldn't hear it any other way, Senpai?",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0769-49",
   "jp": "涼花先輩！　さとっち！\\nな、なに言っとりやがるんですかぁー！",
-  "en": "",
+  "en": "Suzuka-senpai! Satocchi! Wh-What in tarnation are you two sayiiin'!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0769-50",
   "jp": "そ、そうだよ！？　ふたりとも早合点しすぎだって！\\n‥‥あ、そういえば！　その本はなんの本なの？",
-  "en": "",
+  "en": "Y-Yeah!? You're both jumping to conclusions! ...Oh, that reminds me! What's that book about?",
   "box": "message"
  },
  {
   "id": "ev0769-51",
   "jp": "あ、逃げた。",
-  "en": "",
+  "en": "Oh, nice dodge.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0769-52",
   "jp": "こ、これはですね‥‥とある料理漫画に出てきた\\n伝説のメニューが載ってるレシピ本っす。",
-  "en": "",
+  "en": "Th-This here is, um... a recipe book with a legendary dish that was in a certain cookin' manga.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0769-53",
   "jp": "これを作りたいと思い立って、涼花先輩に頼んで\\n載ってる本を見つけてきてもらったんですよ。",
-  "en": "",
+  "en": "I got it in my head to make it, so I asked Suzuka-senpai to track down a book that had it.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0769-54",
   "jp": "そっか、そうだったんだ。",
-  "en": "",
+  "en": "I see, so that's what it was.",
   "box": "message"
  },
  {
   "id": "ev0769-55",
   "jp": "ちなみに、漫画の方では光り輝いてますけど\\n実際はそんなことないっすからね♪",
-  "en": "",
+  "en": "By the way, in the manga it gives off a dazzlin' light, but the real thing doesn't do that, 'kay♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0769-56",
   "jp": "そりゃ分かるって。",
-  "en": "",
+  "en": "Yeah, I figured.",
   "box": "message"
  },
  {
   "id": "ev0769-57",
   "jp": "でも、そのレシピがほしい理由が、\\nまさに{family}先輩なんですよね。",
-  "en": "",
+  "en": "But the reason she wants the recipe is none other than you, {family}-senpai, you know.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0769-58",
   "jp": "さ、さとっち！？",
-  "en": "",
+  "en": "S-Satocchi!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0769-59",
   "jp": "え？　なになに？\\nそこんところ、詳しく教えてほしいなあ～♪",
-  "en": "",
+  "en": "Huh? What, what? I'd love to hear more about that part♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0769-60",
   "jp": "えと、セリなんがこの料理を{family}先輩に\\n是非食べさせたいと言い出してですね…‥えと。",
-  "en": "",
+  "en": "Um, Serinan started saying she just had to have {family}-senpai try this dish, and... um.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0769-61",
   "jp": "おお～っ！　瀬利奈ちゃん積極的～！",
-  "en": "",
+  "en": "Ooooh! How booold of you, Serina-chan!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0769-62",
   "jp": "そ、そういうことは、言わぬが花っすよお！",
-  "en": "",
+  "en": "S-Some things are better left unsaid, ya know!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0769-64",
   "jp": "（な、なんだろ‥‥嬉しいけど‥‥\\n　スゲー恥ずかしい‥‥。）",
-  "en": "",
+  "en": "(Wh-What is this...? I'm happy, but... this is super embarrassing...)",
   "box": "message"
  },
  {
   "id": "ev0769-65",
   "jp": "じゃあ佐都美ちゃん。私たちはお邪魔だから、\\nこれから一緒にパフェでも食べに行かない？",
-  "en": "",
+  "en": "Well then, Satomi-chan. We're in the way here, so why don't we go get some parfaits together?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0769-66",
   "jp": "あ、いいですね。お供させてください涼花先輩♪\\nそれは色んな意味で、いいですね♪",
-  "en": "",
+  "en": "Oh, that sounds good. Please let me come along, Suzuka-senpai♪ It's good in all sorts of ways, isn't it♪",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0769-67",
   "jp": "それじゃあね、瀬利奈ちゃん。\\n{given}くん。",
-  "en": "",
+  "en": "See you later, Serina-chan. You too, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0769-68",
   "jp": "セリなん、それじゃあまた明日ね、セリなん。\\n{family}先輩、失礼します。",
-  "en": "",
+  "en": "Serinan, see you tomorrow, then, Serinan. Goodbye, {family}-senpai.",
   "box": "message",
   "speaker": "宇治家"
  },
  {
   "id": "ev0769-69",
   "jp": "ふ、ふたりともストップっす！\\nカムバックっす～！！",
-  "en": "",
+  "en": "S-Stop right there, you two! Come baaack!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0769-71",
   "jp": "その‥‥なんつーか‥‥。",
-  "en": "",
+  "en": "Um... how do I put this...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0769-73",
   "jp": "（女子ふたりのはからい？　によって、\\n　僕と{eg}は向かいあったまま硬直した。）",
-  "en": "",
+  "en": "(Thanks to the two girls' thoughtfulness(?), {eg} and I were left facing each other, frozen stiff.)",
   "box": "message"
  },
  {
   "id": "ev0769-74",
   "jp": "（お互い‥‥夕焼けよりも顔を赤くしたまま‥‥。）",
-  "en": "",
+  "en": "(Both of us... with faces redder than the sunset...)",
   "box": "message"
  }
 ]

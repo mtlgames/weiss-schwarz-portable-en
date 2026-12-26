@@ -2,168 +2,168 @@
  {
   "id": "ev0652-19",
   "jp": "ふあ～～っ‥‥。\\n（今日も１日よく頑張ったなあ。）",
-  "en": "",
+  "en": "Yaaaawn... (I worked hard all day today, too.)",
   "box": "message"
  },
  {
   "id": "ev0652-22",
   "jp": "（部屋に戻ったら、なにをしようかな‥‥？）",
-  "en": "",
+  "en": "(What should I do once I'm back in my room...?)",
   "box": "message"
  },
  {
   "id": "ev0652-24",
   "jp": "あっ、今帰り？",
-  "en": "",
+  "en": "Ah, are you heading home now?",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0652-26",
   "jp": "うん、そうだよ。涼花もそうなの？",
-  "en": "",
+  "en": "Yeah, I am. You too, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0652-28",
   "jp": "うん。よかったら一緒に帰らない？",
-  "en": "",
+  "en": "Yeah. Want to walk back together, if you'd like?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0652-30",
   "jp": "いいよ。\\nじゃあ、帰ろっか。",
-  "en": "",
+  "en": "Sure. Let's head back, then.",
   "box": "message"
  },
  {
   "id": "ev0652-31",
   "jp": "ひゃあ、寒っ‥‥。\\n早く春が来ないかなあ‥‥。",
-  "en": "",
+  "en": "Brrr, it's cold... I wish spring would hurry up and come...",
   "box": "message"
  },
  {
   "id": "ev0652-32",
   "jp": "手袋とかマフラーは持ってないの？",
-  "en": "",
+  "en": "Don't you have gloves or a scarf?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0652-33",
   "jp": "いや、持ってはいるんだけど、教室棟から寮までの\\n距離のために重武装するのも面倒でさあ‥‥。",
-  "en": "",
+  "en": "No, I do have them, but it's a pain to gear up like that just to get from the Classroom Building to the dorm...",
   "box": "message"
  },
  {
   "id": "ev0652-34",
   "jp": "ふふっ、めんどくさがり屋さんだなあ、もう。\\nじゃあ‥‥手‥‥出して。",
-  "en": "",
+  "en": "Hehe, you're so lazy, honestly. Then... hold out... your hand.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0652-36",
   "jp": "手？　‥‥なにするの？",
-  "en": "",
+  "en": "My hand? ...What for?",
   "box": "message"
  },
  {
   "id": "ev0652-37",
   "jp": "手と手をね‥‥つなぐんだよ。\\nきっと、あったかくなるよ‥‥ふたりとも。",
-  "en": "",
+  "en": "So we can... hold hands. I'm sure it'll make us warm... both of us.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0652-39",
   "jp": "あっ‥‥えと、あったかくはなると思うけど‥‥。\\nその‥‥涼花はいいの？　僕と手をつないで‥‥。",
-  "en": "",
+  "en": "Ah... Um, I'm sure it'd make us warm, but... Uh... are you okay with that, Suzuka? Holding hands with me...",
   "box": "message"
  },
  {
   "id": "ev0652-40",
   "jp": "あ、あのね‥‥\\n{given}くんだから、いいんだよ‥‥？",
-  "en": "",
+  "en": "Y-You see... It's okay... because it's you, {given}-kun...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0652-42",
   "jp": "あ、え‥‥っ‥‥と。\\nそ、そ、それじゃ‥‥お願い、しま、す。",
-  "en": "",
+  "en": "Ah, uh... um... Th-Th-Then... please... and thank you.",
   "box": "message"
  },
  {
   "id": "ev0652-43",
   "jp": "う、うん‥‥‥‥っ。",
-  "en": "",
+  "en": "Y-Yeah......",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0652-44",
   "jp": "あっ‥‥‥‥。\\n（やわらかくて‥‥あったかい‥‥。）",
-  "en": "",
+  "en": "Ah...... (It's so soft... and warm...)",
   "box": "message"
  },
  {
   "id": "ev0652-45",
   "jp": "{given}くんの手‥‥おっきいね。",
-  "en": "",
+  "en": "Your hand's... so big, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0652-46",
   "jp": "そ‥‥そうか、な‥‥？",
-  "en": "",
+  "en": "Y-You... think so...?",
   "box": "message"
  },
  {
   "id": "ev0652-47",
   "jp": "‥‥‥‥そう、だよ。",
-  "en": "",
+  "en": "......I do.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0652-48",
   "jp": "す、涼花の手は‥‥やわらかい‥‥ね。",
-  "en": "",
+  "en": "Y-Your hand's... really soft... Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0652-49",
   "jp": "そ、そう‥‥そうなん、だ‥‥‥‥。",
-  "en": "",
+  "en": "I-It is...? Is it... really......?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0652-51",
   "jp": "あ‥‥そ、そろそろ‥‥行こうか。\\n寒くは、なくなったけど‥‥。",
-  "en": "",
+  "en": "Ah... Sh-Should we... get going? I mean, I'm not... cold anymore, but...",
   "box": "message"
  },
  {
   "id": "ev0652-52",
   "jp": "うん、そうだね‥‥‥‥。\\nあったかい‥‥ね。",
-  "en": "",
+  "en": "Yeah, let's...... It's... so warm.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0652-54",
   "jp": "（１０年以上もの時間を超えて、\\n　僕の右手に涼花のぬくもりが帰ってきた。）",
-  "en": "",
+  "en": "(After more than ten years, Suzuka's warmth had come back to my right hand.)",
   "box": "message"
  },
  {
   "id": "ev0652-55",
   "jp": "（でも、このぬくもりは‥‥１０年前とは\\n　別の意味を持つ、そんなぬくもりなんだと思う。）",
-  "en": "",
+  "en": "(But I think this warmth... means something different from the warmth of ten years ago.)",
   "box": "message"
  }
 ]

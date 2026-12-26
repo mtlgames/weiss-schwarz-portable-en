@@ -2,104 +2,104 @@
  {
   "id": "ev0783-19",
   "jp": "むむむむむ‥‥。",
-  "en": "",
+  "en": "Hmmmmmm...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0783-23",
   "jp": "{eg}どうしたの！？",
-  "en": "",
+  "en": "{eg}, what's wrong!?",
   "box": "message"
  },
  {
   "id": "ev0783-24",
   "jp": "あ、{given}さんではないデスか。\\nどうかしたんデス？",
-  "en": "",
+  "en": "Oh, if it is not {given}-san. Is something the matter?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0783-26",
   "jp": "いや、目を閉じて難しそうな顔してたからさ。\\nなにか問題でも抱えてるのかと思って‥‥。",
-  "en": "",
+  "en": "Well, you had your eyes closed and this serious look on your face. I thought you might be having some kind of problem...",
   "box": "message"
  },
  {
   "id": "ev0783-27",
   "jp": "いやいや、ちょーっとだけ考え事してただけっすよ。\\nでも、心配してくれて感謝なのデスよ。",
-  "en": "",
+  "en": "Nah, nah, I was just doin' a teeny bit of thinkin'. But I do thank you for worryin' about me.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0783-28",
   "jp": "そうだったんだ。で、考え事ってなに？\\n僕で相談に乗れることなら、話聞くけど。",
-  "en": "",
+  "en": "Oh, I see. So what were you thinking about? If it's something I can help with, I'll listen.",
   "box": "message"
  },
  {
   "id": "ev0783-29",
   "jp": "おお、日本の人に聞くのがやっぱり筋ってもん\\nですな。で、考え事とはひとつの疑問なんす。",
-  "en": "",
+  "en": "Ooh, it does stand to reason to ask a Japanese person. See, what I was thinkin' about is a certain question.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0783-30",
   "jp": "疑問？",
-  "en": "",
+  "en": "A question?",
   "box": "message"
  },
  {
   "id": "ev0783-31",
   "jp": "そうっす。日本には、春休み、夏休み、冬休みの\\n風習があるのに、なぜ秋休みがないのか、って。",
-  "en": "",
+  "en": "Yup. Japan's got the custom of spring break, summer break, and winter break, so why isn't there a fall break?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0783-32",
   "jp": "秋休み‥‥か、確かに。あれば嬉しいね。\\n（そして、ない理由は僕も知りたいよ。）",
-  "en": "",
+  "en": "A fall break... You've got a point. It'd be great if we had one. (And I'd like to know why we don't, too.)",
   "box": "message"
  },
  {
   "id": "ev0783-33",
   "jp": "その通りっす！　秋休みがあれば、\\n特撮やアニメをもっと観られるんす！",
-  "en": "",
+  "en": "Exactly! If there was a fall break, I could watch even more superhero shows and anime!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0783-35",
   "jp": "（やっぱり、そういう利用法なんだ。）",
-  "en": "",
+  "en": "(So that's what she'd use it for. I knew it.)",
   "box": "message"
  },
  {
   "id": "ev0783-36",
   "jp": "で、秋休みがあれば秋のコミ祭だって\\nきっと開かれてるはずなのに！",
-  "en": "",
+  "en": "And if there was a fall break, I just know they'd be holdin' a Fall ComiFest, too!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0783-37",
   "jp": "（それは、どうなんだろうか？）",
-  "en": "",
+  "en": "(I'm not so sure about that one.)",
   "box": "message"
  },
  {
   "id": "ev0783-38",
   "jp": "（と、こんな感じで暴走気味の{eg}に\\n　架空の秋休みのプランを延々と聞かされた。）",
-  "en": "",
+  "en": "(And so {eg}, running a little wild, told me on and on about her plans for an imaginary fall break.)",
   "box": "message"
  },
  {
   "id": "ev0783-39",
   "jp": "（でもね‥‥それは、獲らぬタヌキの皮算用\\n　って言うんだよ。）",
-  "en": "",
+  "en": "(But you know... That's what they call counting your chickens before they hatch.)",
   "box": "message"
  }
 ]

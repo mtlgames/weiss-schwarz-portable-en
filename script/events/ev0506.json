@@ -2,118 +2,118 @@
  {
   "id": "ev0506-23",
   "jp": "あら、{family}君。こんにちは。",
-  "en": "",
+  "en": "Oh, hello, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0506-27",
   "jp": "アレクサンドロスも挨拶していますわ。",
-  "en": "",
+  "en": "Alexandros says hello, too.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0506-28",
   "jp": "アレクサンドロスは珍しい種類の猿なんですか？\\n動物園とかでも観たことないんですけど。",
-  "en": "",
+  "en": "Is Alexandros some rare kind of monkey? I've never seen one like him, not even at a zoo.",
   "box": "message"
  },
  {
   "id": "ev0506-29",
   "jp": "はい。シロクロエリマキキツネザルといって、\\n絶滅が危険視されている希少種です。",
-  "en": "",
+  "en": "Yes. He is a black-and-white ruffed lemur, a rare species that is in danger of extinction.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0506-30",
   "jp": "小さい頃に家族で行ったマダガスカルで、\\n彼ととても仲良くなってしまって。",
-  "en": "",
+  "en": "When I was little, my family took a trip to Madagascar, and he and I became the very best of friends.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0506-31",
   "jp": "絶滅が危険視って‥‥。\\n連れて帰れるものなんですか？",
-  "en": "",
+  "en": "In danger of extinction...? Can you even take one of those home with you?",
   "box": "message"
  },
  {
   "id": "ev0506-32",
   "jp": "帰国する時も、彼は私から離れたくないの一点張りで\\n大暴れして大変だったんです。",
-  "en": "",
+  "en": "When it was time to go home, he insisted that he would not leave me, and made such a terrible fuss.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0506-33",
   "jp": "家族が尽力してくれて、政府や保護団体と交渉し、\\n引き取ることになったんです。",
-  "en": "",
+  "en": "My family did everything they could. They negotiated with the government and a conservation group, and we took him in.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0506-34",
   "jp": "（政府と交渉！？\\n　すごいな、先輩の家族って。）",
-  "en": "",
+  "en": "(Negotiated with the government!? Senpai's family is really something.)",
   "box": "message"
  },
  {
   "id": "ev0506-36",
   "jp": "あら、アレクサンドロス？\\n{family}君と遊びたいのですか？",
-  "en": "",
+  "en": "Oh, Alexandros? You want to play with {family}-kun?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0506-37",
   "jp": "そう言ってるんですか？",
-  "en": "",
+  "en": "Is that what he's saying?",
   "box": "message"
  },
  {
   "id": "ev0506-38",
   "jp": "はい。\\nよろしいですか？",
-  "en": "",
+  "en": "Yes. Would that be all right?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0506-39",
   "jp": "構いませんよ。",
-  "en": "",
+  "en": "Sure, I don't mind.",
   "box": "message"
  },
  {
   "id": "ev0506-40",
   "jp": "（肩に飛び乗ってきた。\\n　じゃれついてきて、結構かわいい奴じゃん。）",
-  "en": "",
+  "en": "(He jumped up on my shoulder. He's so playful. He's actually a pretty cute little guy.)",
   "box": "message"
  },
  {
   "id": "ev0506-41",
   "jp": "アレクサンドロスがとても喜んでいますよ。\\n{family}君、ありがとうございます。",
-  "en": "",
+  "en": "Alexandros is very happy. Thank you, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0506-42",
   "jp": "（先輩と少しだけ仲良くなれた気がした。\\n　とても有意義な休み時間だった。）",
-  "en": "",
+  "en": "(I feel like senpai and I got a little closer. That was a very worthwhile break.)",
   "box": "message"
  },
  {
   "id": "ev0506-44",
   "jp": "（教室に戻ってみると、\\n 柴さんに変な臭いがすると非難された‥‥。）",
-  "en": "",
+  "en": "(When I got back to the classroom, Shiba-san complained that I smelled funny...)",
   "box": "message"
  },
  {
   "id": "ev0506-45",
   "jp": "（うー、アレクサンドロスの臭いかなあ。）",
-  "en": "",
+  "en": "(Ugh, is it Alexandros's smell?)",
   "box": "message"
  }
 ]

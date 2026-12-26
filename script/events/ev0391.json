@@ -2,109 +2,109 @@
  {
   "id": "ev0391-23",
   "jp": "（襟沢先輩、ヴァイスシュヴァルツのカード、\\n　買ったみたいだな。）",
-  "en": "",
+  "en": "(Looks like Erizawa-senpai bought some Weiss Schwarz cards.)",
   "box": "message"
  },
  {
   "id": "ev0391-26",
   "jp": "（あっちゃあー‥‥\\n　狙ったモノが出なかったらしい。）",
-  "en": "",
+  "en": "(Yikes... I guess she didn't get the one she was after.)",
   "box": "message"
  },
  {
   "id": "ev0391-27",
   "jp": "（こりゃあ、機嫌が悪そうだな‥‥。\\n　ここは、気付かれないように立ち去るが吉‥‥）",
-  "en": "",
+  "en": "(Oh boy, she looks like she's in a bad mood... The smart move here is to slip away before she notices me...)",
   "box": "message"
  },
  {
   "id": "ev0391-28",
   "jp": "‥‥このあたしをガン無視して、\\nどこへ行く気だ、{p1}？",
-  "en": "",
+  "en": "...And where d'ya think you're goin', {p1}, actin' like I ain't even here?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0391-30",
   "jp": "いや、あの‥‥ちょっと‥‥ははは‥‥。\\n（ヤバいよヤバいよ‥‥。）",
-  "en": "",
+  "en": "No, um... I was just... Ahaha... (This is bad, this is bad...)",
   "box": "message"
  },
  {
   "id": "ev0391-31",
   "jp": "それで、いったいどうしたんですか‥‥？\\n（想像はつくけど、一応聞いとこう‥‥。）",
-  "en": "",
+  "en": "So, what exactly happened...? (I can guess, but I'd better ask anyway...)",
   "box": "message"
  },
  {
   "id": "ev0391-32",
   "jp": "欲しいカードが出なくてさ、\\nちょっとばっかイラッとキテたんだよな‥‥。",
-  "en": "",
+  "en": "I didn't get the card I wanted, so I was a li'l bit ticked off...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0391-33",
   "jp": "なるほど‥‥。\\n（やっぱり‥‥。）",
-  "en": "",
+  "en": "I see... (Knew it...)",
   "box": "message"
  },
  {
   "id": "ev0391-34",
   "jp": "なあ、ちょっと{p1}のカードを見せろや。",
-  "en": "",
+  "en": "Hey, {p1}, lemme have a look at your cards.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0391-37",
   "jp": "ん～～‥‥。",
-  "en": "",
+  "en": "Hmmm...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0391-39",
   "jp": "な、なんでしょう‥‥？",
-  "en": "",
+  "en": "Wh-What is it...?",
   "box": "message"
  },
  {
   "id": "ev0391-40",
   "jp": "あたしが欲しかったカードがあったんだよ。\\n変わりにコレやるからよ。",
-  "en": "",
+  "en": "Ya got the card I wanted. I'll give ya this one for it.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0391-41",
   "jp": "先輩すみません。\\nちょっと無理っす‥‥。",
-  "en": "",
+  "en": "Sorry, senpai. I can't really do that...",
   "box": "message"
  },
  {
   "id": "ev0391-42",
   "jp": "わーってるよ！　痩せても枯れても、\\n他人のお情けなんて、まっぴらゴメンだね。",
-  "en": "",
+  "en": "I know, I know! I may be down on my luck, but I ain't about to take anybody's charity.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0391-43",
   "jp": "（‥‥もしかして、怒ってません？）",
-  "en": "",
+  "en": "(...Is she mad, by any chance?)",
   "box": "message"
  },
  {
   "id": "ev0391-44",
   "jp": "（先輩からカードを守り抜いたのはよかったけど、\\n　『小さい男』って見られてたらヤだなあ‥‥。）",
-  "en": "",
+  "en": "(I'm glad I managed to protect my card from senpai, but I'd hate it if she saw me as a 'petty guy'...)",
   "box": "message"
  },
  {
   "id": "ev0391-45",
   "jp": "（‥‥って、ウジウジ考えてること自体が\\n　小さいんだけどさ‥‥。）",
-  "en": "",
+  "en": "(...Then again, sitting here fretting about it is pretty petty in itself...)",
   "box": "message"
  }
 ]

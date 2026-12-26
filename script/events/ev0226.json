@@ -2,344 +2,344 @@
  {
   "id": "ev0226-25",
   "jp": "あのさ、もしよかったら一緒に回らない？",
-  "en": "",
+  "en": "Hey, if you want, why don't we go around together?",
   "box": "message"
  },
  {
   "id": "ev0226-26",
   "jp": "うん、ＯＫだよ。\\nちょうど私も誰か誘おうと思ってたとこだったしね。",
-  "en": "",
+  "en": "Yep, okay! I was just thinking about asking somebody, too!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-28",
   "jp": "そうなんだ。\\n（ラッキーだったな。）",
-  "en": "",
+  "en": "Oh, really? (Lucky me.)",
   "box": "message"
  },
  {
   "id": "ev0226-29",
   "jp": "それで、どこへ行くつもり？",
-  "en": "",
+  "en": "So, where are you planning to go?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-31",
   "jp": "定番中の定番だけど、水族館に行こうと思って。",
-  "en": "",
+  "en": "It's the classic of classics, but I thought I'd go to the aquarium.",
   "box": "message"
  },
  {
   "id": "ev0226-32",
   "jp": "わあ！　私も見たかったの、そこ！",
-  "en": "",
+  "en": "Wow! I wanted to see that, too!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-34",
   "jp": "なら、よかった。\\nじゃあ、そろそろバスの時間だし、行こっか。",
-  "en": "",
+  "en": "Great. It's almost time for the bus, so shall we get going?",
   "box": "message"
  },
  {
   "id": "ev0226-37",
   "jp": "（えーと‥‥\\n　目的地までは、あと２時間ちょいってとこかな。）",
-  "en": "",
+  "en": "(Let's see... I guess it's a little over 2 more hours until we get there.)",
   "box": "message"
  },
  {
   "id": "ev0226-38",
   "jp": "ねえ、{given}君。",
-  "en": "",
+  "en": "Hey, {given}-kun!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-40",
   "jp": "ん？　なんだい、史緒ちゃん。",
-  "en": "",
+  "en": "Hm? What is it, Shio-chan?",
   "box": "message"
  },
  {
   "id": "ev0226-41",
   "jp": "カードゲーム、しよっ。",
-  "en": "",
+  "en": "Let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-43",
   "jp": "え？　今？",
-  "en": "",
+  "en": "Huh? Now?",
   "box": "message"
  },
  {
   "id": "ev0226-44",
   "jp": "うん！　デッキは持ってきてるよね？",
-  "en": "",
+  "en": "Yep! You brought your deck, right?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-46",
   "jp": "まあ、一応は。\\nいつ何時、対戦を挑まれるかわからないからね。",
-  "en": "",
+  "en": "Well, yeah, just in case. You never know when somebody's going to challenge you to a match.",
   "box": "message"
  },
  {
   "id": "ev0226-47",
   "jp": "じゃあ、カードゲーム、しよっ。",
-  "en": "",
+  "en": "Then let's play a card game!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-49",
   "jp": "しょうがないなあ‥‥。１ゲームだけだよ。",
-  "en": "",
+  "en": "Oh, all right... Just one game, okay?",
   "box": "message"
  },
  {
   "id": "ev0226-50",
   "jp": "やったあ！",
-  "en": "",
+  "en": "Yaaay!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-52",
   "jp": "‥‥いやだよ。\\nこんな所で対戦するのは。",
-  "en": "",
+  "en": "...No way. I'm not playing a match in a place like this.",
   "box": "message"
  },
  {
   "id": "ev0226-55",
   "jp": "なんでー？　じゃなくって！\\n‥‥ほら、他の人の迷惑になるじゃん。",
-  "en": "",
+  "en": "Don't you 'but whyyy' me! ...Look, we'd be bothering other people.",
   "box": "message"
  },
  {
   "id": "ev0226-58",
   "jp": "‥‥ううっ‥‥ぐすっ‥‥。",
-  "en": "",
+  "en": "...Uuu... sniffle...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-60",
   "jp": "おわっ！？\\n（泣くーっ！？　僕、イジメてないよな！？）",
-  "en": "",
+  "en": "Whoa!? (She's cryyying!? I'm not bullying her, am I!?)",
   "box": "message"
  },
  {
   "id": "ev0226-61",
   "jp": "‥‥ずずっ‥‥。",
-  "en": "",
+  "en": "...Snff...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-63",
   "jp": "ほら、デッキ出して。‥‥１ゲームだけだよ？",
-  "en": "",
+  "en": "Come on, get your deck out. ...Just one game, okay?",
   "box": "message"
  },
  {
   "id": "ev0226-66",
   "jp": "えーと‥‥あとでね‥‥。",
-  "en": "",
+  "en": "Um... Later, okay...?",
   "box": "message"
  },
  {
   "id": "ev0226-67",
   "jp": "今じゃダメ？",
-  "en": "",
+  "en": "Can't we do it now?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-69",
   "jp": "うん‥‥まあ。",
-  "en": "",
+  "en": "Yeah... not really.",
   "box": "message"
  },
  {
   "id": "ev0226-70",
   "jp": "そんなこと言わないで、しようよ。ねっねっ？",
-  "en": "",
+  "en": "Don't say that, let's play! Please, please?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-72",
   "jp": "だあーっ！　わかったよ、１ゲームだけだよ？\\nそれから、他の人の迷惑にならないようにね。",
-  "en": "",
+  "en": "Gaaah! Okay, okay, just one game, all right? And we can't bother the other people.",
   "box": "message"
  },
  {
   "id": "ev0226-75",
   "jp": "これをレストして‥‥１コスト払って、４枚めくって！",
-  "en": "",
+  "en": "I rest this one... pay 1 cost, and flip over 4 cards!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-77",
   "jp": "ガビーン！　クライマックス出なかった！！",
-  "en": "",
+  "en": "Shoooock! I didn't get a climax!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-79",
   "jp": "ははは！　引きが弱いなあ、君は！",
-  "en": "",
+  "en": "Hahaha! You've got terrible draws!",
   "box": "message"
  },
  {
   "id": "ev0226-80",
   "jp": "そ、そんなことないもん！\\n今はたまたま出なかっただけだよ！！",
-  "en": "",
+  "en": "N-No, I don't! It just didn't come up this time, that's all!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-83",
   "jp": "んっんーっ！",
-  "en": "",
+  "en": "A-HEM!",
   "box": "message",
   "speaker": "男性客"
  },
  {
   "id": "ev0226-84",
   "jp": "あ‥‥少しトーンを抑えようか。",
-  "en": "",
+  "en": "Ah... maybe we should tone it down a little.",
   "box": "message"
  },
  {
   "id": "ev0226-85",
   "jp": "そうだね‥‥。うん、そうしよ。",
-  "en": "",
+  "en": "You're right... Yeah, let's do that.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-87",
   "jp": "ここでダイレクトアターック！！\\nトリガーがのって３ダメージだよ！！",
-  "en": "",
+  "en": "And here's my Direct Attaaack!! With the trigger, that's 3 damage!!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-89",
   "jp": "甘いな！　ダメージキャンセル！！",
-  "en": "",
+  "en": "Too easy! Damage Cancel!!",
   "box": "message"
  },
  {
   "id": "ev0226-90",
   "jp": "ズガビーン！！　これも通らないの～っ！？",
-  "en": "",
+  "en": "Super shoooock!! This one won't go through eitherrr!?",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-93",
   "jp": "おっほん‥‥！",
-  "en": "",
+  "en": "Ahem...!",
   "box": "message",
   "speaker": "女性客"
  },
  {
   "id": "ev0226-94",
   "jp": "ご、ごめんなさーい‥‥。",
-  "en": "",
+  "en": "S-Sorryyy...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-96",
   "jp": "‥‥大丈夫？",
-  "en": "",
+  "en": "...Are you okay?",
   "box": "message"
  },
  {
   "id": "ev0226-97",
   "jp": "うん、なんとか‥‥。",
-  "en": "",
+  "en": "Yeah, just barely...",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-99",
   "jp": "それより、ごめんね。\\nバス酔いでＵターンすることになっちゃうなんて。",
-  "en": "",
+  "en": "Never mind that, I'm sorry. I can't believe we had to make a U-turn because I got bus-sick.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-101",
   "jp": "ううん。僕もこうなることを考えずに\\n６回もプレイしたんだからさ、おあいこだよ。",
-  "en": "",
+  "en": "No, I played 6 whole games without thinking it might end up like this, so we're even.",
   "box": "message"
  },
  {
   "id": "ev0226-102",
   "jp": "それに、僕も少し酔っちゃったしね‥‥。",
-  "en": "",
+  "en": "Besides, I got a little sick, too...",
   "box": "message"
  },
  {
   "id": "ev0226-103",
   "jp": "‥‥お魚、見たかったね。",
-  "en": "",
+  "en": "...I wanted to see the fish.",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-105",
   "jp": "お土産でジンベイザメのグッズでも買おっか。",
-  "en": "",
+  "en": "Want to buy something with a whale shark on it as a souvenir?",
   "box": "message"
  },
  {
   "id": "ev0226-106",
   "jp": "ははっ、うん！",
-  "en": "",
+  "en": "Haha, yeah!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0226-109",
   "jp": "（それにしても、思い出深いものになったよな。\\n　‥‥いろんな意味で。）",
-  "en": "",
+  "en": "(Still, it turned into a trip to remember. ...In more ways than one.)",
   "box": "message"
  },
  {
   "id": "ev0226-110",
   "jp": "（これも史緒ちゃんのおかげだな‥‥。）",
-  "en": "",
+  "en": "(This is thanks to Shio-chan, too...)",
   "box": "message"
  },
  {
   "id": "ev0226-204",
   "jp": "１ゲームなら‥‥",
-  "en": "",
+  "en": "If it's just one game...",
   "box": "choice"
  },
  {
   "id": "ev0226-205",
   "jp": "‥‥いやだ",
-  "en": "",
+  "en": "...No way",
   "box": "choice"
  },
  {
   "id": "ev0226-206",
   "jp": "あとでね‥‥",
-  "en": "",
+  "en": "Later, okay...?",
   "box": "choice"
  }
 ]

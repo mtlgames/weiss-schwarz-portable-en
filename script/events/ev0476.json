@@ -2,174 +2,174 @@
  {
   "id": "ev0476-24",
   "jp": "柴さん、お疲れ。\\nどうしたの？",
-  "en": "",
+  "en": "Hey, Shiba-san. What's wrong?",
   "box": "message"
  },
  {
   "id": "ev0476-26",
   "jp": "ああ、{family}君か。\\n携帯電話をどこかに落としてしまったみたいなんだ。",
-  "en": "",
+  "en": "Ah, {family}-kun. It seems that I have dropped my cell phone somewhere.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0476-27",
   "jp": "それは大変だね。同じクラスで行動範囲も近いから、\\n気にかけておくよ。特徴を教えてくれる？",
-  "en": "",
+  "en": "That's rough. We're in the same class and go to the same places, so I'll keep an eye out. Any traits to look for?",
   "box": "message"
  },
  {
   "id": "ev0476-28",
   "jp": "うっ。そ、そうだな。\\n‥‥薄いピンク色の携帯だ。",
-  "en": "",
+  "en": "Urk. W-Well... ...It is a pale pink cell phone.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0476-29",
   "jp": "いや、でも君に探してもらうまでもない。\\n気持ちだけは感謝しておくよ。",
-  "en": "",
+  "en": "No, but there is no need for you to search for it. I thank you for the thought alone.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0476-32",
   "jp": "（あっ！　薄ピンクの携帯電話だ。柴さんのかな？\\n　でも、クマのストラップが付いているな。）",
-  "en": "",
+  "en": "(Oh! A pale pink cell phone. Is it Shiba-san's? It's got a bear strap on it, though.)",
   "box": "message"
  },
  {
   "id": "ev0476-33",
   "jp": "（クマのストラップのことは言っていなかったけど。\\n　人の携帯、見る訳にもいかないしなあ。）",
-  "en": "",
+  "en": "(She didn't say anything about a bear strap. But I can't exactly go looking through somebody's phone...)",
   "box": "message"
  },
  {
   "id": "ev0476-34",
   "jp": "（とりあえず持っていくだけ持っていってみるか。\\n　違ったら、その時に考えればいいしな。）",
-  "en": "",
+  "en": "(For now, I'll just take it to her. If it's not hers, I can worry about it then.)",
   "box": "message"
  },
  {
   "id": "ev0476-35",
   "jp": "（グラウンドは部活動で賑わっているな。\\n　えーと、柴さんいるかな。）",
-  "en": "",
+  "en": "(The sports field's bustling with club activities. Let's see, is Shiba-san around?)",
   "box": "message"
  },
  {
   "id": "ev0476-36",
   "jp": "（いた！）",
-  "en": "",
+  "en": "(There she is!)",
   "box": "message"
  },
  {
   "id": "ev0476-37",
   "jp": "柴さーん！",
-  "en": "",
+  "en": "Shiba-saaan!",
   "box": "message"
  },
  {
   "id": "ev0476-38",
   "jp": "ん？　{family}君？",
-  "en": "",
+  "en": "Hm? {family}-kun?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0476-39",
   "jp": "はっ！　危ないぞ！",
-  "en": "",
+  "en": "Hah! Look out!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0476-40",
   "jp": "え？\\n（‥‥陸上部の砲丸が‥‥迫って‥‥！）",
-  "en": "",
+  "en": "Huh? (...The track team's shot put... It's coming... right at me...!)",
   "box": "message"
  },
  {
   "id": "ev0476-41",
   "jp": "はあ‥‥はあ‥‥。\\n大丈夫か？　{family}君。",
-  "en": "",
+  "en": "Haah... haah... Are you all right, {family}-kun?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0476-43",
   "jp": "う、うん。\\n（一振りで砲丸が吹っ飛んだ‥‥。すげえ。）",
-  "en": "",
+  "en": "Y-Yeah. (She sent that shot put flying with one swing... Incredible.)",
   "box": "message"
  },
  {
   "id": "ev0476-44",
   "jp": "全く‥‥。不注意だぞ。",
-  "en": "",
+  "en": "Honestly... That was careless of you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0476-45",
   "jp": "柴さん、本当にありがとう。",
-  "en": "",
+  "en": "Thank you so much, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0476-46",
   "jp": "いや、いいんだ。気にするな。\\nしかし、どうしたんだ？　私に何か用だったのか？",
-  "en": "",
+  "en": "No, it is quite all right. Think nothing of it. But what brings you here? Did you want something from me?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0476-47",
   "jp": "そうだ。携帯を拾ったから、柴さんのかと思って。",
-  "en": "",
+  "en": "Oh, right. I found a cell phone, and I thought it might be yours, Shiba-san.",
   "box": "message"
  },
  {
   "id": "ev0476-48",
   "jp": "た、確かに‥‥。私のだ。\\nありがとう。感謝する。",
-  "en": "",
+  "en": "Th-That is indeed... mine. Thank you. I am grateful.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0476-50",
   "jp": "よかった。ストラップが柴さんらしくなかったから、\\n確信が持てなくて。",
-  "en": "",
+  "en": "Good. The strap didn't really seem like you, Shiba-san, so I wasn't sure.",
   "box": "message"
  },
  {
   "id": "ev0476-51",
   "jp": "はっ！　な、中身を見ていないだろうな！？\\n女子の携帯を覗き見るとは言語道断だぞ！",
-  "en": "",
+  "en": "Hah! Y-You did not look inside, did you!? To peek into a girl's phone would be an outrage!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0476-53",
   "jp": "み、見てないってば！",
-  "en": "",
+  "en": "I-I didn't look, I swear!",
   "box": "message"
  },
  {
   "id": "ev0476-54",
   "jp": "本当だな！\\n嘘だったらタダではすまないぞ！？",
-  "en": "",
+  "en": "That had better be true! If it is a lie, you shall answer for it!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0476-55",
   "jp": "（砲丸と同じ運命は嫌だよ‥‥。）",
-  "en": "",
+  "en": "(I don't want to end up like that shot put...)",
   "box": "message"
  },
  {
   "id": "ev0476-57",
   "jp": "体力がすごく上がった\\n幸運が上がった",
-  "en": "",
+  "en": "Stamina rose a lot{br}Luck rose",
   "box": "message"
  }
 ]

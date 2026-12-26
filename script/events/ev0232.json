@@ -2,349 +2,349 @@
  {
   "id": "ev0232-19",
   "jp": "（こうして、僕は呉尾先輩と城跡公園へ向かった。）",
-  "en": "",
+  "en": "(And so, Kureo-senpai and I headed for Castle Ruins Park.)",
   "box": "message"
  },
  {
   "id": "ev0232-23",
   "jp": "うふふ、見てください、{family}君。\\n綺麗なお花がたくさん咲いてますよ！",
-  "en": "",
+  "en": "Ufufu, look, {family}-kun. So many pretty flowers are in bloom!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-25",
   "jp": "ほんとですね。",
-  "en": "",
+  "en": "You're right, they are.",
   "box": "message"
  },
  {
   "id": "ev0232-26",
   "jp": "（子どもの時は退屈な場所って印象だったけど、\\n　今、見てみると割といい場所だよな、ここ。）",
-  "en": "",
+  "en": "(I remember this place being boring when I was a kid, but looking at it now, it's actually pretty nice.)",
   "box": "message"
  },
  {
   "id": "ev0232-29",
   "jp": "ここは熱帯と同じ環境ですから、\\nプトレマイオスも喜んでます！",
-  "en": "",
+  "en": "The environment here is the same as in the tropics, so Ptolemaios is delighted, too!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-31",
   "jp": "ははは、それはなによりです。",
-  "en": "",
+  "en": "Hahaha, I'm very glad to hear it.",
   "box": "message"
  },
  {
   "id": "ev0232-32",
   "jp": "{family}君がここへ来るきっかけを作ってくれた\\nおかげです。ありがとうございます。",
-  "en": "",
+  "en": "It is thanks to you for giving us a reason to come here, {family}-kun. Thank you very much.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-34",
   "jp": "（呉尾先輩、本当に嬉しそうだな。）",
-  "en": "",
+  "en": "(Kureo-senpai looks really happy.)",
   "box": "message"
  },
  {
   "id": "ev0232-35",
   "jp": "呉尾先輩も楽しそうですよ。",
-  "en": "",
+  "en": "You look like you're having fun, too, Kureo-senpai.",
   "box": "message"
  },
  {
   "id": "ev0232-36",
   "jp": "ええ、もちろんです！\\nここはみんなが幸せになれる場所ですから。",
-  "en": "",
+  "en": "Yes, of course! This is a place where everyone can be happy.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-40",
   "jp": "アレクサンドロスも、ここはまるでパラダイスだ、\\n素晴らしいと言ってます。",
-  "en": "",
+  "en": "Alexandros also says that this place is wonderful, just like a paradise.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-42",
   "jp": "へ、へえ‥‥。\\n（そんな長いセリフだったかな‥‥？）",
-  "en": "",
+  "en": "O-Oh... (Was what he said really that long...?)",
   "box": "message"
  },
  {
   "id": "ev0232-43",
   "jp": "こんなこと聞くのもなんなんですが‥‥\\n先輩、ほんとに動物の言ってることがわかるんスか？",
-  "en": "",
+  "en": "Maybe I shouldn't ask this, but... can you really understand what animals are saying, senpai?",
   "box": "message"
  },
  {
   "id": "ev0232-44",
   "jp": "もちろんです！　{family}君は理解しようとする\\n努力が足りないから、わからないんですよ！",
-  "en": "",
+  "en": "Of course I can! You only fail to understand, {family}-kun, because you do not try hard enough!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-46",
   "jp": "いや、努力と言われましても‥‥。\\n（機嫌、損ねちゃったかな‥‥？）",
-  "en": "",
+  "en": "Well, even if you tell me to try harder... (Did I make her mad...?)",
   "box": "message"
  },
  {
   "id": "ev0232-47",
   "jp": "すいません、変なこと聞いちゃって‥‥。",
-  "en": "",
+  "en": "I'm sorry for asking something weird...",
   "box": "message"
  },
  {
   "id": "ev0232-48",
   "jp": "あ‥‥いえ。\\n私の方こそ、声を荒げてしまってごめんなさい。",
-  "en": "",
+  "en": "Oh... No, I am the one who should be sorry, for raising my voice.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-51",
   "jp": "まあ、アレクサンドロスも一緒に謝ってくれたのね。\\nありがとう。",
-  "en": "",
+  "en": "Oh my, you apologized along with me, Alexandros. Thank you.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-53",
   "jp": "（現場に来てみれば、なにか遭難にまつわるヒントが\\n　あるかと思ったけど、なんもなさそうだな。）",
-  "en": "",
+  "en": "(I thought if we came to the scene, I'd find some clue about how her friend got lost, but it doesn't look like there's anything.)",
   "box": "message"
  },
  {
   "id": "ev0232-54",
   "jp": "（いったい、どうやって遭難したってんだろ？）",
-  "en": "",
+  "en": "(How on earth could anyone get hopelessly lost here?)",
   "box": "message"
  },
  {
   "id": "ev0232-55",
   "jp": "（‥‥ん？　なんだ、この赤い花？\\n　こんなの、あったかな‥‥？）",
-  "en": "",
+  "en": "(...Hm? What's this red flower? Was this here before...?)",
   "box": "message"
  },
  {
   "id": "ev0232-56",
   "jp": "その匂いを嗅いではだめです！",
-  "en": "",
+  "en": "You mustn't smell that!",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-59",
   "jp": "‥‥あ、あれ‥‥身体が‥‥しびれて‥‥？",
-  "en": "",
+  "en": "...H-Huh...? My body's... going numb...?",
   "box": "message"
  },
  {
   "id": "ev0232-60",
   "jp": "‥‥んっ‥‥んん‥‥。",
-  "en": "",
+  "en": "...Nn... Nnn...",
   "box": "message"
  },
  {
   "id": "ev0232-61",
   "jp": "あっ、気がつきましたか、{family}君。",
-  "en": "",
+  "en": "Ah, you are awake, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-63",
   "jp": "あの‥‥僕はいったい‥‥？",
-  "en": "",
+  "en": "Um... What happened to me...?",
   "box": "message"
  },
  {
   "id": "ev0232-64",
   "jp": "あなたは『ネムリイモ』の花の匂いを嗅いで\\n眠りに落ちてしまったのですよ。",
-  "en": "",
+  "en": "You smelled the flower of the 'slumber yam' and fell fast asleep.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-66",
   "jp": "えっ？　そんな強力なんですか！？",
-  "en": "",
+  "en": "Huh? It's that powerful!?",
   "box": "message"
  },
  {
   "id": "ev0232-67",
   "jp": "ええ。去年一緒に行った友人も、\\n私とはぐれた間にあれにやられてしまって‥‥。",
-  "en": "",
+  "en": "Yes. The friend who came with me last year was struck down by it as well, while we were separated...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-69",
   "jp": "もしかして、それが遭難？",
-  "en": "",
+  "en": "Wait, is that how she got lost?",
   "box": "message"
  },
  {
   "id": "ev0232-70",
   "jp": "倒れた所が、ちょうど誰の目にも死角になる場所で、\\nそのまま夜まで寝続けたそうなんです。",
-  "en": "",
+  "en": "She happened to collapse in a spot where no one could see her, and I am told she slept there until nightfall.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-72",
   "jp": "あの時は警察騒ぎにもなって大変でした。",
-  "en": "",
+  "en": "Even the police were called. It was quite an ordeal.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-74",
   "jp": "そんな危険な花、あそこにあったらマズいんじゃ？",
-  "en": "",
+  "en": "Isn't it kind of bad to have a flower that dangerous in there?",
   "box": "message"
  },
  {
   "id": "ev0232-75",
   "jp": "あの植物は、日本では花をつけられないというのが\\n定説だったので、一昨年の冬に植えられたんです。",
-  "en": "",
+  "en": "It was planted the winter before last, because it was commonly held that the plant could not flower in Japan.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-77",
   "jp": "でも、去年、今年と咲いたんだよね？",
-  "en": "",
+  "en": "But it bloomed last year and this year, right?",
   "box": "message"
  },
  {
   "id": "ev0232-78",
   "jp": "はい。１日しかもたない花が\\n私が行く日に限って咲きました。",
-  "en": "",
+  "en": "Yes. A flower that lasts only a single day bloomed on the very days I went there.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-80",
   "jp": "‥‥あの植物だけが特殊なのかな？",
-  "en": "",
+  "en": "...Maybe there's something special about that one plant?",
   "box": "message"
  },
  {
   "id": "ev0232-81",
   "jp": "もちろん、真っ先にその説が浮上したそうです。",
-  "en": "",
+  "en": "Of course, I hear that was the very first theory that came up.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-83",
   "jp": "ですが、あの個体を株分けしても、\\n他の場所では蕾さえもつけなかったそうです。",
-  "en": "",
+  "en": "But even when they divided that plant and grew it in other places, it would not put out so much as a bud.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-85",
   "jp": "‥‥つまり、日本で唯一花が咲く貴重な場所だから、\\nどかすにどかせない、と‥‥？",
-  "en": "",
+  "en": "...In other words, it's the one precious place in Japan where it blooms, so they can't just get rid of it...?",
   "box": "message"
  },
  {
   "id": "ev0232-86",
   "jp": "そういうことです。",
-  "en": "",
+  "en": "That is exactly it.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-88",
   "jp": "（ある意味、すっごく貴重な体験したのかも‥‥。）",
-  "en": "",
+  "en": "(In a way, maybe I just had an incredibly rare experience...)",
   "box": "message"
  },
  {
   "id": "ev0232-89",
   "jp": "それはそうと、ご気分の方はどうですか？",
-  "en": "",
+  "en": "By the way, how are you feeling?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-91",
   "jp": "はい。もう、この通り、大丈夫です。",
-  "en": "",
+  "en": "Good. As you can see, I'm all better now.",
   "box": "message"
  },
  {
   "id": "ev0232-92",
   "jp": "よかった‥‥。",
-  "en": "",
+  "en": "Thank goodness...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-94",
   "jp": "それでは、私たちはそろそろお暇しますね。",
-  "en": "",
+  "en": "Well then, we shall be taking our leave.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-96",
   "jp": "あ‥‥今日は迷惑かけてすいませんでした。",
-  "en": "",
+  "en": "Oh... I'm sorry for all the trouble I caused you today.",
   "box": "message"
  },
  {
   "id": "ev0232-97",
   "jp": "いえいえ、アクシデントはありましたが、\\nとても楽しかったですよ。",
-  "en": "",
+  "en": "Not at all. There was a little accident, but I had a lovely time.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-99",
   "jp": "それでは、お大事に。",
-  "en": "",
+  "en": "Well then, please take care of yourself.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0232-101",
   "jp": "（こんな感じで、ゴールデンウィークの１日は\\n　終わっていった。）",
-  "en": "",
+  "en": "(And that was how one day of my Golden Week came to an end.)",
   "box": "message"
  },
  {
   "id": "ev0232-102",
   "jp": "（‥‥しかし、呉尾先輩と夜まで一緒だったのに、\\n　ほとんど寝てたとは、勿体ないことをしたなあ。）",
-  "en": "",
+  "en": "(...Still, I was with Kureo-senpai until nightfall, and I slept through most of it. What a waste.)",
   "box": "message"
  },
  {
   "id": "ev0232-196",
   "jp": "なによりです。",
-  "en": "",
+  "en": "I'm very glad to hear it",
   "box": "choice"
  },
  {
   "id": "ev0232-197",
   "jp": "先輩も楽しそうです",
-  "en": "",
+  "en": "You look happy, too, senpai",
   "box": "choice"
  },
  {
   "id": "ev0232-198",
   "jp": "ほんとにわかるんですか？",
-  "en": "",
+  "en": "Can you really understand?",
   "box": "choice"
  }
 ]

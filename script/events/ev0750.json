@@ -2,78 +2,78 @@
  {
   "id": "ev0750-23",
   "jp": "{eg}どうしたの、\\n朝っぱらからそんなに眠そうな顔してさ？",
-  "en": "",
+  "en": "What's wrong, {eg}? Why do you look so sleepy this early in the morning?",
   "box": "message"
  },
  {
   "id": "ev0750-25",
   "jp": "ああ‥‥{given}さんデシタカ‥‥\\nこれはこれはおはようデス‥‥。",
-  "en": "",
+  "en": "Ohhh... It is you, {given}-san... Well, well... Good morning... to you...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0750-27",
   "jp": "（語尾に元気がない‥‥。）",
-  "en": "",
+  "en": "(There's no life in the ends of her sentences...)",
   "box": "message"
  },
  {
   "id": "ev0750-28",
   "jp": "実は、昨夜徹夜で携帯ゲームをしてまシテネ、\\nそれで眠いのなんのって‥‥。",
-  "en": "",
+  "en": "The truth is... I was up all night playing a handheld game... So I am unbelievably sleepy...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0750-29",
   "jp": "ゲームで徹夜か‥‥あんまり感心できないな。",
-  "en": "",
+  "en": "An all-nighter for a game, huh... I can't say I approve.",
   "box": "message"
  },
  {
   "id": "ev0750-30",
   "jp": "それは分かってるんダケド‥‥\\nどうしても倒さないと気が済まない敵がイテ‥‥",
-  "en": "",
+  "en": "I know that, but... There was this enemy that I just had to beat, no matter what...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0750-31",
   "jp": "そいつを倒すために四苦八苦してたら、\\n気付くと空が明るく‥‥たははは。",
-  "en": "",
+  "en": "I was strugglin' every which way to beat him, and before I knew it, the sky was gettin' light... Tahahaha.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0750-32",
   "jp": "気持ちは分かるけど、ほどほどにね。それに、\\n体壊しちゃ好きなゲームも自由にできなくなるだろ？",
-  "en": "",
+  "en": "I know how you feel, but take it easy. Besides, if you wreck your health, you won't be able to play the games you love, right?",
   "box": "message"
  },
  {
   "id": "ev0750-33",
   "jp": "そっすね‥‥。でもゲーマーには絶対に負けられない\\n戦いってのが‥‥あるん‥‥す‥‥‥‥",
-  "en": "",
+  "en": "True... But for a gamer, there are some battles... ya just can't... ever... lose......",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0750-35",
   "jp": "{eg}！　立ったまま寝ちゃ駄目ーっ！",
-  "en": "",
+  "en": "{eg}! Don't fall asleep standing uuup!",
   "box": "message"
  },
  {
   "id": "ev0750-36",
   "jp": "（そのあと、{eg}をなんとか起こして\\n　１年１組まで連れて行ってあげた。）",
-  "en": "",
+  "en": "(After that, I managed to wake {eg} up and walked her all the way to Class 1-1.)",
   "box": "message"
  },
  {
   "id": "ev0750-37",
   "jp": "（ホームルームに遅刻して、天珀さんに\\n　怒られてしまったけど‥‥。）",
-  "en": "",
+  "en": "(It made me late for homeroom, though, and I got scolded by Ameku-san...)",
   "box": "message"
  }
 ]

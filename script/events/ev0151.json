@@ -2,509 +2,509 @@
  {
   "id": "ev0151-22",
   "jp": "ほう‥‥貴様が我の転生先となる器か。",
-  "en": "",
+  "en": "Oh? So you are the vessel into which I shall be reborn.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-26",
   "jp": "この声が‥‥ヘルト・ゼーレン‥‥！？",
-  "en": "",
+  "en": "That voice... Is that... Held Seelen...!?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0151-29",
   "jp": "どこだ！？　どこにいる！？",
-  "en": "",
+  "en": "Where are you!? Where are you hiding!?",
   "box": "message"
  },
  {
   "id": "ev0151-31",
   "jp": "我にとって名も姿も無意味。故に空なり。\\nそして、人間如きとの会話もまた無意味。",
-  "en": "",
+  "en": "To me, both name and form are meaningless. Thus, I am void. And to converse with mere humans is equally meaningless.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-33",
   "jp": "如き‥‥？　よくそんなことが言えるよね、\\n人間の身体を借りなければ何もできないくせに！",
-  "en": "",
+  "en": "'Mere' humans...? You've got some nerve, when you can't do a thing without borrowing a human body!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0151-35",
   "jp": "む‥‥貴様、我を封じ込めていた者の血縁か。\\nどこまでも我に楯突くとは許すまじき血脈‥‥。",
-  "en": "",
+  "en": "Mm... You are of the same blood as the one who kept me sealed. An unforgivable bloodline, to defy me to the very last...",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-37",
   "jp": "転生後、貴様から始末してくれよう。",
-  "en": "",
+  "en": "Once I am reborn, you shall be the first I destroy.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-39",
   "jp": "うぐぁっ！！　ぼ、僕の身体の中に‥‥！？",
-  "en": "",
+  "en": "Gwaaah!! I-It's inside my body...!?",
   "box": "message"
  },
  {
   "id": "ev0151-40",
   "jp": "制御してみせる！！　だから、もう少し頑張って！！",
-  "en": "",
+  "en": "I'll control it, I swear!! So please, hold on just a little longer!!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0151-42",
   "jp": "う、うん‥‥ぐうっ！！",
-  "en": "",
+  "en": "O-Okay... Guhh!!",
   "box": "message"
  },
  {
   "id": "ev0151-43",
   "jp": "愚かな奴め。我を受け入れればそのような苦しみから\\n解放されるというのに。",
-  "en": "",
+  "en": "Foolish wretch. You need only accept me, and you would be freed from this suffering.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-45",
   "jp": "へっ、誰が従うかってんだよ‥‥！！",
-  "en": "",
+  "en": "Heh, like hell I'll do what you say...!!",
   "box": "message"
  },
  {
   "id": "ev0151-46",
   "jp": "若さ故の反抗か。そのような愚直さ、嫌いではない。\\nよかろう、ならば我も本気で応えよう。",
-  "en": "",
+  "en": "The defiance of youth, is it? I do not dislike such simple honesty. Very well. Then I, too, shall answer in earnest.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-48",
   "jp": "ぐ‥‥！？\\n（な、なんだ。今までとは雲泥の‥‥！！）",
-  "en": "",
+  "en": "Gh...!? (Wh-What is this? It's on a whole different level from before...!!)",
   "box": "message"
  },
  {
   "id": "ev0151-49",
   "jp": "くうっ‥‥！！\\nだ、だめ‥‥もう‥‥抑え切れない‥‥。",
-  "en": "",
+  "en": "Nngh...!! I-It's no good... I can't... hold it back... any longer...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0151-51",
   "jp": "涼‥‥。\\n（だめだ‥‥。意識が‥‥消えて‥‥。）",
-  "en": "",
+  "en": "Suzu... (It's no good... I'm... losing consciousness...)",
   "box": "message"
  },
  {
   "id": "ev0151-53",
   "jp": "屈しちゃだめだよ、ふたりとも‥‥！",
-  "en": "",
+  "en": "Don't give in, you two...!",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0151-55",
   "jp": "え‥‥？\\n（誰だ‥‥？）",
-  "en": "",
+  "en": "Huh...? (Who's that...?)",
   "box": "message"
  },
  {
   "id": "ev0151-56",
   "jp": "涼花が‥‥ふたり‥‥？",
-  "en": "",
+  "en": "There are... two... Suzukas...?",
   "box": "message"
  },
  {
   "id": "ev0151-57",
   "jp": "‥‥お姉、ちゃん‥‥？",
-  "en": "",
+  "en": "...Big... sis...?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0151-60",
   "jp": "キングの容れ物が誕生した時‥‥ヘルト・ゼーレンを\\n封印していた龍峯神社の祠が開放されたの‥‥。",
-  "en": "",
+  "en": "When the King's vessel came into being... the little shrine at Tatsumine Shrine where Held Seelen was sealed... opened...",
   "box": "message",
   "speaker": "本物の涼花"
  },
  {
   "id": "ev0151-62",
   "jp": "同時に‥‥私も、その呪縛から解かれて‥‥。",
-  "en": "",
+  "en": "And at the same time... I was freed from that curse, too...",
   "box": "message",
   "speaker": "本物の涼花"
  },
  {
   "id": "ev0151-64",
   "jp": "焔花‥‥あいつを‥‥封印しよう‥‥。",
-  "en": "",
+  "en": "Honoka... Let's seal... that thing away...",
   "box": "message",
   "speaker": "本物の涼花"
  },
  {
   "id": "ev0151-66",
   "jp": "封印‥‥？",
-  "en": "",
+  "en": "Seal it...?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0151-68",
   "jp": "ふたりのチカラを合わせて‥‥{given}くんの\\n身体から離して‥‥２度と出られないように‥‥。",
-  "en": "",
+  "en": "We'll put our powers together... and pull it out of {given}-kun's body... so that it can never get out again...",
   "box": "message",
   "speaker": "本物の涼花"
  },
  {
   "id": "ev0151-70",
   "jp": "そんな身体で‥‥\\nお姉ちゃんが保たないよ‥‥！",
-  "en": "",
+  "en": "But in your condition... You won't make it, Sis...!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0151-72",
   "jp": "保つ保たないの話じゃなくて‥‥\\nもう、やるしかないの‥‥。",
-  "en": "",
+  "en": "It's not about whether I'll make it or not... We just have to do it...",
   "box": "message",
   "speaker": "本物の涼花"
  },
  {
   "id": "ev0151-74",
   "jp": "しぶとい奴め！　とっとと諦めぬか！",
-  "en": "",
+  "en": "You stubborn wretch! Will you not yield already!?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-76",
   "jp": "ぐあああっ‥‥！！",
-  "en": "",
+  "en": "Gaaaaah...!!",
   "box": "message"
  },
  {
   "id": "ev0151-77",
   "jp": "ああっ、{given}くん‥‥！",
-  "en": "",
+  "en": "Ahh, {given}-kun...!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0151-79",
   "jp": "焔花、決断して‥‥！　{given}くんを\\n助けられるのは私たちしかいないんだよ‥‥！",
-  "en": "",
+  "en": "Honoka, make up your mind...! We're the only ones who can save {given}-kun...!",
   "box": "message",
   "speaker": "本物の涼花"
  },
  {
   "id": "ev0151-83",
   "jp": "‥‥‥‥わかった。やろう、お姉ちゃん！",
-  "en": "",
+  "en": "......Okay. Let's do it, Sis!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0151-85",
   "jp": "いくよ、焔花‥‥\\n集中して私の波動に合わせて‥‥！",
-  "en": "",
+  "en": "Here we go, Honoka... Concentrate, and match my wavelength...!",
   "box": "message",
   "speaker": "本物の涼花"
  },
  {
   "id": "ev0151-90",
   "jp": "はあああーーーーっ！！",
-  "en": "",
+  "en": "Haaaaaaaah!!",
   "box": "message",
   "speaker": "ふたりの涼花"
  },
  {
   "id": "ev0151-92",
   "jp": "うぬぅっ！？　まだこんなチカラが残っていただと？\\nフン、こしゃくな人間めがっ！！",
-  "en": "",
+  "en": "Nngh!? You still had this much power left? Hmph, impudent humans!!",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-94",
   "jp": "せりゃあああーーーーっ！！！",
-  "en": "",
+  "en": "Seyaaaaaaaah!!!",
   "box": "message",
   "speaker": "ふたりの涼花"
  },
  {
   "id": "ev0151-96",
   "jp": "な、なにっ！？　うっ、うぐあああーーっ！！！！",
-  "en": "",
+  "en": "Wh-What!? Ngh, gwaaaaaah!!!!",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-98",
   "jp": "はあ、はあ‥‥あと少しだよ、お姉ちゃん‥‥！",
-  "en": "",
+  "en": "Hah, hah... Just a little more, Sis...!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0151-100",
   "jp": "ぜえ、ぜえ‥‥ごめん、焔花‥‥\\n私は‥‥もう‥‥‥‥",
-  "en": "",
+  "en": "Haah, haah... I'm sorry, Honoka... I... can't......",
   "box": "message",
   "speaker": "本物の涼花"
  },
  {
   "id": "ev0151-102",
   "jp": "お姉ちゃん‥‥！？　お姉‥‥ちゃ‥‥‥‥",
-  "en": "",
+  "en": "Sis...!? S... Sis......",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0151-104",
   "jp": "どうやら、ここまでだったようだな。\\nヌハハハハ！　余興としてはなかなかだったぞ。",
-  "en": "",
+  "en": "It seems this was as far as you could go. Nwahahaha! As entertainment, it was not half bad.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-106",
   "jp": "いーや、まだだ‥‥。",
-  "en": "",
+  "en": "Nope, not yet...",
   "box": "message"
  },
  {
   "id": "ev0151-107",
   "jp": "むン‥‥？",
-  "en": "",
+  "en": "Mm...?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-109",
   "jp": "今ので、もうすっかり目ェ覚めちまったよ。",
-  "en": "",
+  "en": "Thanks to that, I'm wide awake now.",
   "box": "message"
  },
  {
   "id": "ev0151-110",
   "jp": "なにをほざくかと思えば、\\nフフフハハ‥‥笑わせる。",
-  "en": "",
+  "en": "And here I wondered what you would bark at me. Fuhahaha... How laughable.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-112",
   "jp": "いくばくかの消耗は認めよう。\\nだが、貴様程度の意識を奪うのに支障はない。",
-  "en": "",
+  "en": "I will grant that I have been somewhat drained. But that is no obstacle to seizing a mind as feeble as yours.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-114",
   "jp": "できねーよ。",
-  "en": "",
+  "en": "Like hell you can.",
   "box": "message"
  },
  {
   "id": "ev0151-117",
   "jp": "僕は引っ越しの日‥‥\\nライラックの木の下で涼花に誓ったんだ。",
-  "en": "",
+  "en": "The day I moved away... I made a vow to Suzuka under the lilac tree.",
   "box": "message"
  },
  {
   "id": "ev0151-118",
   "jp": "もし、涼花をいじめた奴がいたら、\\nどこにいても必ずやっつけに行くってな‥‥！",
-  "en": "",
+  "en": "That if anybody ever picked on Suzuka, I'd come and beat them up for sure, no matter where I was...!",
   "box": "message"
  },
  {
   "id": "ev0151-119",
   "jp": "ならば！！",
-  "en": "",
+  "en": "In that case!!",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-121",
   "jp": "ムダだっつってんだろ？",
-  "en": "",
+  "en": "I'm telling you, it's no use, got it?",
   "box": "message"
  },
  {
   "id": "ev0151-122",
   "jp": "なぜだ！？　なぜ憑依できぬ！？",
-  "en": "",
+  "en": "Why!? Why can I not possess you!?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-124",
   "jp": "さっき言ったろ？　目ェ覚めたって。",
-  "en": "",
+  "en": "I just told you, didn't I? I'm wide awake.",
   "box": "message"
  },
  {
   "id": "ev0151-125",
   "jp": "異能者が集められるこの学園に、そんなチカラを\\n持たない僕がなんで入れたのかわからなかった。",
-  "en": "",
+  "en": "This academy is where they gather the Gifted. I never understood how I got in, when I don't have any power like that.",
   "box": "message"
  },
  {
   "id": "ev0151-126",
   "jp": "でも、やっと気付いたんだよ。\\n僕のチカラは‥‥",
-  "en": "",
+  "en": "But I finally figured it out. My power is...",
   "box": "message"
  },
  {
   "id": "ev0151-127",
   "jp": "涼花との約束‥‥その言霊だってな。",
-  "en": "",
+  "en": "...the promise I made to Suzuka. The kotodama, the spirit that lives in those words.",
   "box": "message"
  },
  {
   "id": "ev0151-128",
   "jp": "コトダマだと‥‥？",
-  "en": "",
+  "en": "Kotodama, you say...?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-130",
   "jp": "ヘルト・ゼーレン‥‥涼花をいじめた時点で、\\nテメエはもう詰んでんだよ！",
-  "en": "",
+  "en": "Held Seelen... The moment you picked on Suzuka, you bastard, you were already in checkmate!",
   "box": "message"
  },
  {
   "id": "ev0151-131",
   "jp": "失せやがれっ！！！",
-  "en": "",
+  "en": "Get the hell out!!!",
   "box": "message"
  },
  {
   "id": "ev0151-132",
   "jp": "うぐっ‥‥！！\\nな、なんだと‥‥我が取り込まれていく！？",
-  "en": "",
+  "en": "Urgh...!! Wh-What is this...? I am being absorbed!?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-134",
   "jp": "どうだよ、意識が消されてく気分は？\\n２度と復活できないようにお前の魂を奪ってやる！",
-  "en": "",
+  "en": "So how's it feel, having your mind erased? I'm taking your soul, so you can never come back again!",
   "box": "message"
  },
  {
   "id": "ev0151-135",
   "jp": "わ‥‥我が消滅するだとッ‥‥！？\\nおのれッ！！　おのれーーーッ！！",
-  "en": "",
+  "en": "I... I am being annihilated...!? Curse you!! Curse youuuu!!",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-137",
   "jp": "見苦しいな。最期くらい覚悟を決めろっての！！\\n英雄の名が泣くぜ！？",
-  "en": "",
+  "en": "You're pathetic. At least face your end like a man!! You're a disgrace to the name of hero!",
   "box": "message"
  },
  {
   "id": "ev0151-138",
   "jp": "グッ‥‥グアアアアーーッ！！",
-  "en": "",
+  "en": "Gh... Gwaaaaaah!!",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0151-140",
   "jp": "‥‥‥‥‥‥終わった。",
-  "en": "",
+  "en": "......It's over.",
   "box": "message"
  },
  {
   "id": "ev0151-141",
   "jp": "‥‥勝ったよ、涼花‥‥焔花‥‥。",
-  "en": "",
+  "en": "...We won, Suzuka... Honoka...",
   "box": "message"
  },
  {
   "id": "ev0151-142",
   "jp": "はは‥‥やっぱり少し疲れたのかな‥‥。\\nなんだか眠いよ‥‥",
-  "en": "",
+  "en": "Haha... I guess I really am a little tired... I'm kind of... sleepy...",
   "box": "message"
  },
  {
   "id": "ev0151-143",
   "jp": "‥‥んっん～‥‥。",
-  "en": "",
+  "en": "...Mmm, mmmn...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0151-146",
   "jp": "あ～～っ、死ぬかと思った！",
-  "en": "",
+  "en": "Aaah, I thought I was gonna diiie!",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0151-148",
   "jp": "ンもう、キングの玉の輿計画は大失敗ねェ。\\n当面、まじめに教師生活続けてくしかないかァ。",
-  "en": "",
+  "en": "Oh, pooh. My plan to marry rich with the King was a total flooop. Guess I'm stuck being an honest teacher for nowww.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0151-150",
   "jp": "‥‥って、なによ、この屍累々っぽい光景は！？",
-  "en": "",
+  "en": "...Wait, what is this? There are bodies strewn all over the place!?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0151-152",
   "jp": "キングのはずの{family}君も倒れてるし‥‥\\n一体全体、なにがどーなっちゃったのよ～っ！？",
-  "en": "",
+  "en": "Even {family}-kun's out cold, and he's supposed to be the King... What in the world happened heeere!?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0151-154",
   "jp": "（一早く意識を取り戻した西田先生の機転によって\\n　僕らは皆、研究棟にある集中治療室へ運ばれた。）",
-  "en": "",
+  "en": "(Nishida-sensei came to before anyone else, and thanks to her quick thinking, we were all taken to the ICU in the Research Building.)",
   "box": "message"
  },
  {
   "id": "ev0151-155",
   "jp": "（５日後、ようやっと目を覚ました僕の目の前には、\\n　焔花と涼花の顔があった。）",
-  "en": "",
+  "en": "(Five days later, when I finally woke up, Honoka's and Suzuka's faces were right there in front of me.)",
   "box": "message"
  },
  {
   "id": "ev0151-156",
   "jp": "（少し憔悴したふたりの顔を見て、戦いの壮絶さを\\n　改めて実感する僕に、はいと手鏡を渡す焔花。）",
-  "en": "",
+  "en": "(They looked a little haggard, and it hit me again how fierce the battle was. \"Here,\" said Honoka, handing me a mirror.)",
   "box": "message"
  },
  {
   "id": "ev0151-157",
   "jp": "（そこに映る超絶に憔悴しきった自分の顔に、\\n　僕は思わず突っ込みを入れた。）",
-  "en": "",
+  "en": "(The face in it was mine, and it was so insanely haggard that I couldn't help cracking a joke at my own expense.)",
   "box": "message"
  },
  {
   "id": "ev0151-158",
   "jp": "（この時、３つの笑い声が初めて揃った。）",
-  "en": "",
+  "en": "(And right then, for the very first time, three laughs rang out together.)",
   "box": "message"
  }
 ]

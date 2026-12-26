@@ -2,54 +2,54 @@
  {
   "id": "ev0500-20",
   "jp": "{family}君か！\\n探していたんだ。君に話があって。",
-  "en": "",
+  "en": "{family}-kun! I was looking for you. There is something I must talk to you about.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0500-24",
   "jp": "何だい、柴さん？",
-  "en": "",
+  "en": "What is it, Shiba-san?",
   "box": "message"
  },
  {
   "id": "ev0500-26",
   "jp": "（‥‥柴さん、どうしたんだろう、改まっちゃって。）",
-  "en": "",
+  "en": "(...What's going on with Shiba-san? She's so formal.)",
   "box": "message"
  },
  {
   "id": "ev0500-27",
   "jp": "こほん‥‥。\\nでは、言うぞ。",
-  "en": "",
+  "en": "Ahem... Then I shall say it.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0500-28",
   "jp": "体育の後はシャワーを浴びてくれないか？\\nそれが無理なら制汗スプレーをしてくれ。",
-  "en": "",
+  "en": "Would you please take a shower after P.E.? If that is not possible, use deodorant spray.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0500-30",
   "jp": "私は男子の臭いに敏感でな。\\n苦手なんだ‥‥。",
-  "en": "",
+  "en": "I am sensitive to the smell of boys. I cannot bear it...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0500-31",
   "jp": "では。",
-  "en": "",
+  "en": "That is all.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0500-33",
   "jp": "（へこむわー。）",
-  "en": "",
+  "en": "(Maaaan, that stings.)",
   "box": "message"
  }
 ]

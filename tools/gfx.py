@@ -55,7 +55,9 @@ def styles():
     return {row[0]: dict(zip(names, row[1:])) for row in table(GFX / "styles.tsv", 8)}
 
 
+@functools.cache
 def texture(key):
+    """The original picture; copy it before drawing on it."""
     data = (ROOT / f"work/gim/{key}.gim").read_bytes()
     w, h, rows = gim.to_rgba(data, gim.parse(data)[0])
     return Image.frombytes("RGBA", (w, h), b"".join(rows))
@@ -143,6 +145,8 @@ def sampled(area):
     for y in range(a.shape[0]):
         if inner[y].sum() >= 2:
             rows[y] = np.median(a[y][inner[y]][:, :3], axis=0)
+    if np.isnan(outline).any():
+        raise ValueError("auto colours: no rim to take the outline from")
     good = ~np.isnan(rows[:, 0])
     if not good.any():
         return np.repeat(outline[None], a.shape[0], axis=0), outline
@@ -248,7 +252,8 @@ def draw(group):
     """{key: English texture}, [problems]"""
     images, bad = {}, []
     for key, (x, y, w, h), rot, style, text, clear in labels(group):
-        im = images.setdefault(key, texture(key))
+        im = images.setdefault(key, None) or texture(key).copy()
+        images[key] = im
         if x < 0 or y < 0 or x + w > im.width or y + h > im.height:
             bad.append(f"{key} {x},{y},{w},{h}: outside the {im.width}x{im.height} texture")
             continue

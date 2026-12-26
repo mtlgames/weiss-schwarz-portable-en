@@ -2,54 +2,54 @@
  {
   "id": "ev0640-19",
   "jp": "ねえ、アリア。\\n錬金術って、実在したと思う？",
-  "en": "",
+  "en": "Hey, Aria. Do you think alchemy ever really existed?",
   "box": "message"
  },
  {
   "id": "ev0640-23",
   "jp": "なにを言っておるのだ、{given}は？\\n実在もなにも、それは科学の範疇ではないか。",
-  "en": "",
+  "en": "What are you saying, {given}? It is no matter of whether it existed. It falls within the domain of science.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0640-26",
   "jp": "簡単な例を挙げると、陽子をリチウム原子に\\nぶつけると原子の変換に成功するのだが‥‥",
-  "en": "",
+  "en": "To give a simple example, when one strikes a lithium atom with a proton, one succeeds in transmuting the atom...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0640-27",
   "jp": "この際、陽子が３つのリチウムが、\\n陽子が２つのヘリウムになるのだ。",
-  "en": "",
+  "en": "In the process, lithium, which has 3 protons, becomes helium, which has 2 protons.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0640-28",
   "jp": "この元素が変わる理論を応用すれば、\\n錬金術は可能だ。ここまでは理解できよう？",
-  "en": "",
+  "en": "By applying this theory of changing elements, alchemy is possible. You can follow me this far, yes?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0640-29",
   "jp": "あ‥‥うん‥‥。\\n（ダメだ、オカルト以上についてけないよ‥‥。）",
-  "en": "",
+  "en": "Uh... Yeah... (It's no use. I'm even more lost than when she talks about the occult...)",
   "box": "message"
  },
  {
   "id": "ev0640-30",
   "jp": "質量がエネルギーに変わる。\\nこれがどれ程の意味を持つか、そなたもわかろう？",
-  "en": "",
+  "en": "Mass turns into energy. You, too, must understand just how much that signifies?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0640-31",
   "jp": "う、うん‥‥まあ‥‥。\\n（どこで正直に打ち明けようかな‥‥？）",
-  "en": "",
+  "en": "Y-Yeah... Sort of... (At what point should I come clean...?)",
   "box": "message"
  }
 ]

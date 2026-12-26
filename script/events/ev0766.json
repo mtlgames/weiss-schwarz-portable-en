@@ -2,193 +2,193 @@
  {
   "id": "ev0766-19",
   "jp": "（今日は日替わり定食のボリュームが\\n　すごかったな、大満足だったよ。）",
-  "en": "",
+  "en": "(Today's daily special was huge. I'm totally satisfied.)",
   "box": "message"
  },
  {
   "id": "ev0766-22",
   "jp": "（あれ？　そこにいるのは{eg}。\\n　ちょっと声かけてみるか。）",
-  "en": "",
+  "en": "(Huh? That's {eg} over there. Maybe I'll go say hi.)",
   "box": "message"
  },
  {
   "id": "ev0766-23",
   "jp": "こんにちは、{eg}。",
-  "en": "",
+  "en": "Hello, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0766-25",
   "jp": "あ、これは{given}さん。\\nどもっす。",
-  "en": "",
+  "en": "Oh, if it isn't {given}-san. Hey there.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0766-27",
   "jp": "{eg}は、今日お昼はなに食べた？\\n僕は、日替わり定食を頼んだんだけど‥‥",
-  "en": "",
+  "en": "What did you have for lunch today, {eg}? I got the daily special...",
   "box": "message"
  },
  {
   "id": "ev0766-28",
   "jp": "揚げ物と焼肉の盛り合わせになってて、\\n大ボリュームでおいしかったよ！",
-  "en": "",
+  "en": "It was a big platter of fried food and grilled meat. A huge helping, and really good!",
   "box": "message"
  },
  {
   "id": "ev0766-29",
   "jp": "は、はあ‥‥そうザマスか‥‥。",
-  "en": "",
+  "en": "I-Is that so, dahling...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0766-30",
   "jp": "ん？　どうかしたの？",
-  "en": "",
+  "en": "Hm? Is something wrong?",
   "box": "message"
  },
  {
   "id": "ev0766-31",
   "jp": "くうう‥‥。",
-  "en": "",
+  "en": "Kuuuh...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0766-33",
   "jp": "え？　{eg}‥‥\\nもしかして、お昼まだ食べてなかったの？",
-  "en": "",
+  "en": "Huh? {eg}... Don't tell me you haven't had lunch yet?",
   "box": "message"
  },
  {
   "id": "ev0766-34",
   "jp": "ソウデス‥‥。",
-  "en": "",
+  "en": "THAT IS CORRECT...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0766-35",
   "jp": "（元気がない‥‥。\\n　そして、言葉に抑揚がない‥‥。）",
-  "en": "",
+  "en": "(She's got no energy... And her voice is completely flat...)",
   "box": "message"
  },
  {
   "id": "ev0766-36",
   "jp": "まだ昼休みの時間は残ってるし\\n今から食べに行きなよ。",
-  "en": "",
+  "en": "There's still time left in lunch break. Go and eat something now.",
   "box": "message"
  },
  {
   "id": "ev0766-37",
   "jp": "そ、それは出来ない相談なんじゃん‥‥。",
-  "en": "",
+  "en": "Th-That's somethin' I just can't do, dude...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0766-38",
   "jp": "なんで？　もしかして財布忘れたとか‥‥",
-  "en": "",
+  "en": "Why not? Did you forget your wallet or something...?",
   "box": "message"
  },
  {
   "id": "ev0766-39",
   "jp": "違うぜ。わ、私には目標があって‥‥\\nそれに向かってまっしぐら、なんじゃん。",
-  "en": "",
+  "en": "Nope. I-I've got a goal... and I'm chargin' straight at it, dude.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0766-40",
   "jp": "なので‥‥お昼は食べられないぜ！",
-  "en": "",
+  "en": "And that's why... I can't eat lunch, dude!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0766-41",
   "jp": "も、目標って？",
-  "en": "",
+  "en": "A-A goal?",
   "box": "message"
  },
  {
   "id": "ev0766-42",
   "jp": "今月は欲しいフィギュアが集中して発売するんだよ、\\n業界挙げての嫌がらせか、ってくらいに！",
-  "en": "",
+  "en": "The releases of all the figures I want are concentrated in this month! It's like the whole industry's out to get me!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0766-43",
   "jp": "なので、欲しいもののために、昼食代を\\n使わずに節約してるんでぃ！",
-  "en": "",
+  "en": "So for the sake of what I want, I'm savin' up by not spendin' my lunch money, guv'nor!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0766-44",
   "jp": "な、なるほど‥‥。\\n（{eg}の瞳が燃えている‥‥！）",
-  "en": "",
+  "en": "I-I see... ({eg}'s eyes are blazing...!)",
   "box": "message"
  },
  {
   "id": "ev0766-45",
   "jp": "ひゃうううぅぅ‥‥。",
-  "en": "",
+  "en": "Hyauuuugh...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0766-46",
   "jp": "（でも、やっぱり空元気なようだ。）",
-  "en": "",
+  "en": "(But it looks like she's just putting on a brave face after all.)",
   "box": "message"
  },
  {
   "id": "ev0766-47",
   "jp": "そっか。{eg}の決意は否定しないけどさ、\\n体に無理が出るようなら、ちゃんと食べるんだよ。",
-  "en": "",
+  "en": "I see. I won't tell you you're wrong, {eg}, but if it gets to be too much for your body, make sure you eat.",
   "box": "message"
  },
  {
   "id": "ev0766-48",
   "jp": "わかった？",
-  "en": "",
+  "en": "Got it?",
   "box": "message"
  },
  {
   "id": "ev0766-49",
   "jp": "それはもう、もちろん厳守っすよ。\\nご心配かたじけないでござる。了解っす。",
-  "en": "",
+  "en": "Oh, of course, I'll stick to that, no question. I am much beholden to thee for thy concern, good sir. Gotcha.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0766-50",
   "jp": "じゃあ僕はこれで行くから。\\n本当に無理しちゃ駄目だよ？",
-  "en": "",
+  "en": "Okay, I'm heading off, then. Really, don't push yourself, all right?",
   "box": "message"
  },
  {
   "id": "ev0766-53",
   "jp": "（{eg}‥‥オタク趣味にかける情熱はいいけど\\n　あんまり無茶しないでね‥‥。）",
-  "en": "",
+  "en": "({eg}... It's great that you're so passionate about your otaku hobbies, but please don't overdo it...)",
   "box": "message"
  },
  {
   "id": "ev0766-54",
   "jp": "くうう‥‥ガ、ガマンでゴザル‥‥。",
-  "en": "",
+  "en": "Kuuuh... M-Must... endure, verily...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0766-55",
   "jp": "（や、やっぱり後で、\\n　パンでも差し入れしてあげようかな‥‥。）",
-  "en": "",
+  "en": "(M-Maybe I really should bring her some bread or something later...)",
   "box": "message"
  }
 ]

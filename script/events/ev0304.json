@@ -2,195 +2,195 @@
  {
   "id": "ev0304-19",
   "jp": "（次の時間は美術か‥‥。\\n　意味なく１番乗りでも狙うかな。）",
-  "en": "",
+  "en": "(Next period is art, huh... Maybe I'll try to be the first one there, for no reason at all.)",
   "box": "message"
  },
  {
   "id": "ev0304-23",
   "jp": "‥‥んー‥‥。",
-  "en": "",
+  "en": "...Hmmm...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0304-25",
   "jp": "（あれ？　もう誰か来てるよ‥‥。ちぇー。）",
-  "en": "",
+  "en": "(Huh? Somebody's already here... Awww.)",
   "box": "message"
  },
  {
   "id": "ev0304-26",
   "jp": "（‥‥って、襟沢先輩！？\\n　僕、時間割、間違えた‥‥ってことはないよな？）",
-  "en": "",
+  "en": "(...Wait, Erizawa-senpai!? Did I get my schedule wrong...? No, I couldn't have, right?)",
   "box": "message"
  },
  {
   "id": "ev0304-28",
   "jp": "‥‥あ‥‥次、{p1}のクラスが使うのか？",
-  "en": "",
+  "en": "...Oh... Your class is usin' this place next, {p1}?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0304-29",
   "jp": "はい。\\n‥‥先輩は休み時間使って絵を描いてるんですか？",
-  "en": "",
+  "en": "Yes. ...Are you spending your break painting, senpai?",
   "box": "message"
  },
  {
   "id": "ev0304-30",
   "jp": "あー、これはただの課題消化だ。\\n来週までに上げるんだけどさ、早く片付けたくてな。",
-  "en": "",
+  "en": "Nah, I'm just knockin' out an assignment. It's due by next week, but I wanted to get it out of the way.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0304-31",
   "jp": "でも、なにも休み時間を使ってまで‥‥。",
-  "en": "",
+  "en": "But you don't have to go and use your break for it...",
   "box": "message"
  },
  {
   "id": "ev0304-32",
   "jp": "宿題とか課題なんかで、自分の集中できる\\nプライベートタイムを潰されたかねーんだよ。",
-  "en": "",
+  "en": "I don't want homework and assignments eatin' up the private time when I can really focus.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0304-33",
   "jp": "休み時間はキチッと休みましょうよ。\\nでないと、身体が保ちませんよ？",
-  "en": "",
+  "en": "You should take proper breaks during break time. Your body won't hold up otherwise, you know?",
   "box": "message"
  },
  {
   "id": "ev0304-34",
   "jp": "あたしは、このやり方でずっとやってきたんだよ。\\nこれからも、このスタイルで行くかんな。",
-  "en": "",
+  "en": "This is how I've always done things. And it's how I'm gonna keep doin' 'em, got it?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0304-36",
   "jp": "はあ‥‥。\\n（‥‥まあ、今まで平気だったんなら大丈夫か。）",
-  "en": "",
+  "en": "Uh-huh... (...Well, if she's been fine up to now, I guess she'll be okay.)",
   "box": "message"
  },
  {
   "id": "ev0304-37",
   "jp": "休み時間中にケリがつく課題ならともかく、\\n時間の掛かるモノだと効率悪くないですか？",
-  "en": "",
+  "en": "If you can finish it in one break, sure. But isn't it inefficient for something that takes a lot of time?",
   "box": "message"
  },
  {
   "id": "ev0304-38",
   "jp": "‥‥まあ、そーゆーのあるよな、確かに。\\n例えば、この課題とか‥‥。",
-  "en": "",
+  "en": "...Well, yeah, there's stuff like that, that's for sure. Like this assignment, for one...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0304-40",
   "jp": "休み時間のたびに移動しなきゃなんねーってのは、\\nちょっとなあ‥‥。",
-  "en": "",
+  "en": "Havin' to move from place to place every single break is kinda...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0304-41",
   "jp": "そこら辺は臨機応変に行きましょうよ。",
-  "en": "",
+  "en": "You should just be flexible about that sort of thing.",
   "box": "message"
  },
  {
   "id": "ev0304-42",
   "jp": "そうだな‥‥。テメエのスタイルに拘り過ぎて\\n苦しむってのは、まったく以てバカな話だよな。",
-  "en": "",
+  "en": "Guess so... Makin' it hard on yourself 'cause you're too hung up on your own style is just plain dumb.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0304-43",
   "jp": "サンキュー。\\n{p1}のおかげで変われそうな気がするぜ。",
-  "en": "",
+  "en": "Thanks. I feel like I might be able to change, {p1}, and it's 'cause of you.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0304-46",
   "jp": "ああ、なるほど‥‥。気持ちはわかりますよ。\\n放課後は自分の自由に使いたいですよね。",
-  "en": "",
+  "en": "Ahh, I see... I get how you feel. You want to have your time after school all to yourself, right?",
   "box": "message"
  },
  {
   "id": "ev0304-47",
   "jp": "だろ？\\n話、わかる奴だな、{p1}って。",
-  "en": "",
+  "en": "Right? You really get it, {p1}, y'know that?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0304-49",
   "jp": "ははっ‥‥いや、それ程でも‥‥。",
-  "en": "",
+  "en": "Haha... Oh, it's nothing, really...",
   "box": "message"
  },
  {
   "id": "ev0304-51",
   "jp": "それで、それからどうなったの？",
-  "en": "",
+  "en": "So, so, what happened after that?",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0304-53",
   "jp": "いや、もう、そこからが修羅場なワケよ～。",
-  "en": "",
+  "en": "Oh man, that's when things got really uuugly.",
   "box": "message",
   "speaker": "女子生徒Ｂ"
  },
  {
   "id": "ev0304-54",
   "jp": "‥‥そろそろ集まってくる時間か。\\nんじゃ、あたしはもう行くワ。",
-  "en": "",
+  "en": "...Guess it's about time for people to show up. Well, I'm gonna get goin'.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0304-55",
   "jp": "またな、{p1}。",
-  "en": "",
+  "en": "See ya, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0304-58",
   "jp": "（プライベートタイムを潰されたくない、か‥‥。\\n　襟沢先輩らしいな。）",
-  "en": "",
+  "en": "(She doesn't want anything eating up her private time, huh...? That's just like Erizawa-senpai.)",
   "box": "message"
  },
  {
   "id": "ev0304-59",
   "jp": "（きっと、放課後はぜんぶ、\\n　音楽に費やしてるんだろうな‥‥。）",
-  "en": "",
+  "en": "(I bet she spends all her time after school on music...)",
   "box": "message"
  },
  {
   "id": "ev0304-150",
   "jp": "休みましょうよ",
-  "en": "",
+  "en": "You should take breaks",
   "box": "choice"
  },
  {
   "id": "ev0304-151",
   "jp": "効率悪くないですか？",
-  "en": "",
+  "en": "Isn't that inefficient?",
   "box": "choice"
  },
  {
   "id": "ev0304-152",
   "jp": "気持ちはわかりますよ",
-  "en": "",
+  "en": "I get how you feel",
   "box": "choice"
  }
 ]

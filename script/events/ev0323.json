@@ -2,168 +2,168 @@
  {
   "id": "ev0323-20",
   "jp": "（今日のＡランチはコロッケがメインか。\\n　シンプルだけど美味しいよな。）",
-  "en": "",
+  "en": "(So the main dish in today's Lunch A is croquettes. They're simple, but they sure are good.)",
   "box": "message"
  },
  {
   "id": "ev0323-24",
   "jp": "あっ、{given}さんもＡランチにしたんすね。",
-  "en": "",
+  "en": "Oh, you got Lunch A too, {given}-san!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0323-26",
   "jp": "あっ、{eg}。\\n隣、空いてるけど座る？",
-  "en": "",
+  "en": "Oh, {eg}. The seat next to me's free, if you want it.",
   "box": "message"
  },
  {
   "id": "ev0323-27",
   "jp": "どもっす。\\nちょうど空いてる席を探してたトコだったぜよ♪",
-  "en": "",
+  "en": "Thank ya kindly. I was just moseyin' around lookin' for a free seat, pardner♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0323-29",
   "jp": "ほんじゃま、いっただきまーす♪\\nはむっ‥‥もぐもぐ‥‥。",
-  "en": "",
+  "en": "Well then, let's dig in♪ Chomp... Munch, munch...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0323-30",
   "jp": "へえー、{eg}、箸の持ち方、完璧だね。\\n驚いたよ。",
-  "en": "",
+  "en": "Wow, {eg}, the way you hold your chopsticks is perfect. I'm surprised.",
   "box": "message"
  },
  {
   "id": "ev0323-31",
   "jp": "にゃははは、パーパに教えてもらったっすよ。",
-  "en": "",
+  "en": "Nyahahaha, my papa taught me.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0323-32",
   "jp": "どーすか？\\nこれなら日本人と名乗っても通用するっすかねえ？",
-  "en": "",
+  "en": "Whaddaya think? Could I pass for Japanese like this?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0323-34",
   "jp": "うん、充分通用するよ！",
-  "en": "",
+  "en": "Yeah, you'd pass, no problem!",
   "box": "message"
  },
  {
   "id": "ev0323-35",
   "jp": "おおっ、やったあ！\\n日本人からお墨付きをもらったにゃん！",
-  "en": "",
+  "en": "Ooh, hooray! I got the seal of approval from a real Japanese person, meow!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0323-38",
   "jp": "あ、でも、日本人を名乗るケースってあるの？",
-  "en": "",
+  "en": "Oh, but are there times when you'd need to pass for Japanese?",
   "box": "message"
  },
  {
   "id": "ev0323-39",
   "jp": "そりゃまあ、あるっすよ。‥‥いろいろと。",
-  "en": "",
+  "en": "Well, sure there are. ...This and that.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0323-40",
   "jp": "へえー。いろいろねえ‥‥。",
-  "en": "",
+  "en": "Huh. This and that, you say...",
   "box": "message"
  },
  {
   "id": "ev0323-41",
   "jp": "うーん‥‥箸が使えるのは認めるけど、\\nそれだけじゃ、なんとも言えないなあ‥‥。",
-  "en": "",
+  "en": "Hmm... I'll admit you can use chopsticks, but I can't really say from that alone...",
   "box": "message"
  },
  {
   "id": "ev0323-42",
   "jp": "そーっすか‥‥。確かに敬語はナマラ難しいし‥‥。\\n日本人への道は、まだまだ長いっすねえ‥‥。",
-  "en": "",
+  "en": "That so...? Well, polite speech is wicked hard... The road to bein' Japanese is still a long, long one, huh...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0323-44",
   "jp": "でも、千里の道も１歩からって言うし、\\n頑張ってれば、そのうちにね。",
-  "en": "",
+  "en": "But they say a journey of a thousand miles begins with a single step. Keep at it, and you'll get there someday.",
   "box": "message"
  },
  {
   "id": "ev0323-45",
   "jp": "ま、気長にやってくぴょん。",
-  "en": "",
+  "en": "Welp, I'll just take it slow and steady, hippity-hop.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0323-46",
   "jp": "いや、名乗る必要はないと思うんだけど‥‥。",
-  "en": "",
+  "en": "No, I don't think you need to pass for Japanese in the first place...",
   "box": "message"
  },
  {
   "id": "ev0323-47",
   "jp": "そりゃまあ、そうなんすけどね‥‥。\\nはあっ‥‥マジレスされるとは思わなかったっすよ。",
-  "en": "",
+  "en": "Well, yeah, that's true, but... Haah... I didn't think I'd get a serious reply to that.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0323-50",
   "jp": "‥‥ま、いいっすけど。",
-  "en": "",
+  "en": "...Well, whatever.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0323-51",
   "jp": "（とまあ、こんな会話をしながら、\\n　今日のお昼は{eg}と食べた。）",
-  "en": "",
+  "en": "(And so, chatting away like that, I had lunch with {eg} today.)",
   "box": "message"
  },
  {
   "id": "ev0323-55",
   "jp": "体力が上がった\\n学力が少し上がった",
-  "en": "",
+  "en": "Stamina rose{br}Academics rose a little",
   "box": "message"
  },
  {
   "id": "ev0323-56",
   "jp": "幸運が少し上がった",
-  "en": "",
+  "en": "Luck rose a little",
   "box": "message"
  },
  {
   "id": "ev0323-143",
   "jp": "充分通用するよ",
-  "en": "",
+  "en": "You'd pass, no problem",
   "box": "choice"
  },
  {
   "id": "ev0323-144",
   "jp": "箸だけじゃ‥‥",
-  "en": "",
+  "en": "Chopsticks alone aren't...",
   "box": "choice"
  },
  {
   "id": "ev0323-145",
   "jp": "名乗る必要は‥‥",
-  "en": "",
+  "en": "You don't need to pass...",
   "box": "choice"
  }
 ]

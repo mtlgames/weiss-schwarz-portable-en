@@ -2,40 +2,40 @@
  {
   "id": "ev0497-31",
   "jp": "宿命って大げさだね。",
-  "en": "",
+  "en": "'Destiny' sounds kind of dramatic.",
   "box": "message"
  },
  {
   "id": "ev0497-33",
   "jp": "ごめん。",
-  "en": "",
+  "en": "Sorry.",
   "box": "message"
  },
  {
   "id": "ev0497-34",
   "jp": "いや、いいんだ。\\nでも‥‥。",
-  "en": "",
+  "en": "No, it is all right. But...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0497-35",
   "jp": "君の選択肢は無数にあるはずだ。\\n私と違ってな。",
-  "en": "",
+  "en": "You must have countless paths to choose from. Unlike me.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0497-36",
   "jp": "同学年の私がこんなことを言うのは、\\n出過ぎた真似かもしれないが。",
-  "en": "",
+  "en": "It may be presumptuous of me to say such a thing, being in the same year as you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0497-37",
   "jp": "そんなことないよ。ありがとう。\\n自分のこと、きちんと考えてみるよ。",
-  "en": "",
+  "en": "Not at all. Thank you. I'll give my own future some serious thought.",
   "box": "message"
  }
 ]

@@ -2,78 +2,78 @@
  {
   "id": "ev0437-24",
   "jp": "（じゃあ、さっそくアリアに渡してこようっと。）",
-  "en": "",
+  "en": "(All right, I'll go give this to Aria right away.)",
   "box": "message"
  },
  {
   "id": "ev0437-26",
   "jp": "やあ、アリア、探したよ。",
-  "en": "",
+  "en": "Hey, Aria, I was looking for you.",
   "box": "message"
  },
  {
   "id": "ev0437-28",
   "jp": "おお、{given}ではないか。\\nもしかして、ホワイトデーか？",
-  "en": "",
+  "en": "Ooh, if it is not {given}. Could this be about White Day?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0437-30",
   "jp": "ははは、それも天啓ってヤツ？",
-  "en": "",
+  "en": "Hahaha, is that one of those revelations from heaven, too?",
   "box": "message"
  },
  {
   "id": "ev0437-31",
   "jp": "いや、女の勘というものだ。",
-  "en": "",
+  "en": "No, it is what they call a woman's intuition.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0437-33",
   "jp": "じゃあお返しなんだけど‥‥\\n迷惑じゃないかな？",
-  "en": "",
+  "en": "Well, this is my return gift, but... it's not a bother, is it?",
   "box": "message"
  },
  {
   "id": "ev0437-34",
   "jp": "ありがとなのだ、{given}よ！　運命の人である\\nそなたなら、きっと返しに来ると思っておったぞ！",
-  "en": "",
+  "en": "I thank you, {given}! You are my destined one, so I just knew that you would come to return the favor!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0437-36",
   "jp": "それならよかった。\\nじゃあ、これ。",
-  "en": "",
+  "en": "I'm glad to hear it. Here you go.",
   "box": "message"
  },
  {
   "id": "ev0437-37",
   "jp": "確かに受け取ったぞ、{given}よ。\\nありがとなのだ。",
-  "en": "",
+  "en": "I have received it, {given}. I thank you.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0437-39",
   "jp": "うん。\\n‥‥あ、それじゃ、またね。",
-  "en": "",
+  "en": "Sure. ...Oh, well then, see you.",
   "box": "message"
  },
  {
   "id": "ev0437-40",
   "jp": "うむ。また会おうぞ、{given}。",
-  "en": "",
+  "en": "Mm. Let us meet again, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0437-42",
   "jp": "（とりあえず、喜んでもらえたみたいでよかった。）",
-  "en": "",
+  "en": "(Well, it looks like she was happy with it, so that's good.)",
   "box": "message"
  }
 ]

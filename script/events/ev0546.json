@@ -2,78 +2,78 @@
  {
   "id": "ev0546-20",
   "jp": "（うう。何だか身体がだるいし、\\n　熱っぽい気がするな‥‥。）",
-  "en": "",
+  "en": "(Ugh. My body feels heavy, and I think I've got a fever...)",
   "box": "message"
  },
  {
   "id": "ev0546-24",
   "jp": "あら、{family}君。\\n調子が悪そうですが、大丈夫ですか？",
-  "en": "",
+  "en": "Oh, {family}-kun. You do not look well. Are you all right?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0546-26",
   "jp": "ええ。昨夜から何だか‥‥。",
-  "en": "",
+  "en": "Yeah. Ever since last night, I've felt kind of...",
   "box": "message"
  },
  {
   "id": "ev0546-27",
   "jp": "かわいそうに‥‥。\\n熱はありますか？　計ってみましょう。",
-  "en": "",
+  "en": "You poor thing... Do you have a fever? Let me check.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0546-28",
   "jp": "失礼しますよ。",
-  "en": "",
+  "en": "Pardon me.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0546-29",
   "jp": "（せ、先輩‥‥。優しいなあ。）",
-  "en": "",
+  "en": "(S-Senpai... She's so kind.)",
   "box": "message"
  },
  {
   "id": "ev0546-32",
   "jp": "どうしたんです、アレクサンドロス？\\nそんなにいきり立ったりして。",
-  "en": "",
+  "en": "What is the matter, Alexandros? Why are you so worked up?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0546-35",
   "jp": "風邪をうつされたりしたら大変だから近づくな‥‥。\\nアレクサンドロス、大丈夫ですよ。",
-  "en": "",
+  "en": "'Stay away from him, it would be terrible if you caught his cold'...? Alexandros, I shall be fine.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0546-40",
   "jp": "（動物たちにものすごい睨まれているよ‥‥。\\n　気まずい。）",
-  "en": "",
+  "en": "(Her animals are glaring daggers at me... This is so awkward.)",
   "box": "message"
  },
  {
   "id": "ev0546-41",
   "jp": "せ、先輩。彼らの言うとおりです。\\n先輩に風邪をうつしてしまったら悪いんで‥‥。",
-  "en": "",
+  "en": "S-Senpai, they're right. I'd hate to give you my cold...",
   "box": "message"
  },
  {
   "id": "ev0546-42",
   "jp": "僕はこれで失礼します。",
-  "en": "",
+  "en": "I'd better get going.",
   "box": "message"
  },
  {
   "id": "ev0546-43",
   "jp": "（先輩とお近づきになれるチャンスだったのになあ。\\n　小さなボディガード達め！）",
-  "en": "",
+  "en": "(And that was my chance to get closer to senpai, too. Curse those little bodyguards!)",
   "box": "message"
  }
 ]

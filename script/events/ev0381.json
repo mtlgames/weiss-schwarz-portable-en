@@ -2,270 +2,270 @@
  {
   "id": "ev0381-19",
   "jp": "‥‥‥‥あれ？\\nなんで僕はこんな所に‥‥？",
-  "en": "",
+  "en": "......Huh? What am I doing in a place like this...?",
   "box": "message"
  },
  {
   "id": "ev0381-23",
   "jp": "それは、わたしがここへ招いたからだ。",
-  "en": "",
+  "en": "That is because I invited you here.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-25",
   "jp": "ア、アリア！？\\n招いたって‥‥なんのために？",
-  "en": "",
+  "en": "A-Aria!? You invited me...? What for?",
   "box": "message"
  },
  {
   "id": "ev0381-26",
   "jp": "{given}に、\\n歴史的大事業の生き証人となってもらうためだ。",
-  "en": "",
+  "en": "So that you may be a living witness to a great historic undertaking, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-28",
   "jp": "聞いて驚くがよい。\\nここにタイムトンネルの出口を作ったのだ！",
-  "en": "",
+  "en": "Hear this and be amazed. I have made the exit of a time tunnel here!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-30",
   "jp": "タ、タイムトンネル！？\\nしかも、なんで出口だけ！？",
-  "en": "",
+  "en": "A-A time tunnel!? And why just the exit!?",
   "box": "message"
  },
  {
   "id": "ev0381-31",
   "jp": "それはだな‥‥。このわたしの頭脳を以てしても、\\n未来から過去へ行く時間旅行は、まだ不可能なのだ。",
-  "en": "",
+  "en": "Well, you see... Even with this mind of mine, traveling through time from the future to the past is not yet possible.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-32",
   "jp": "だが、過去の人間があらかじめ出口を開けておけば、\\n未来の人間はそこへ来ることが可能となる。",
-  "en": "",
+  "en": "But if a person of the past opens an exit in advance, it becomes possible for people of the future to come to it.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-33",
   "jp": "じゃあ、恐竜時代へ行くには、\\n恐竜が出口を作ってくれない限り、ムリってこと？",
-  "en": "",
+  "en": "So we can't go to the age of the dinosaurs unless a dinosaur makes an exit for us?",
   "box": "message"
  },
  {
   "id": "ev0381-34",
   "jp": "まあ、現状ではのう‥‥。",
-  "en": "",
+  "en": "Well, as things stand now, no...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-36",
   "jp": "だが、いずれは\\n過去へも自在に行けるようにしてみせよう！",
-  "en": "",
+  "en": "But someday, I will make it possible to travel freely to the past as well!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-37",
   "jp": "既に、時間を逆行する粒子は、\\nミクロの世界で見つけてあるのだ。",
-  "en": "",
+  "en": "I have already found particles that go backward in time, in the microscopic world.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-38",
   "jp": "へ、へえー‥‥。\\n（ごめん、アリア。僕には理解できないや。）",
-  "en": "",
+  "en": "H-Huh... (Sorry, Aria. This is way over my head.)",
   "box": "message"
  },
  {
   "id": "ev0381-39",
   "jp": "それで、僕をここに呼んだ理由って‥‥？",
-  "en": "",
+  "en": "So, the reason you called me here is...?",
   "box": "message"
  },
  {
   "id": "ev0381-40",
   "jp": "{given}に、人類初の時間旅行者という\\n栄えある肩書を与えようと思ってな。",
-  "en": "",
+  "en": "I thought that I would grant you the glorious title of humanity's first time traveler, {given}.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-41",
   "jp": "いやいやいや、結構だよ、僕は！",
-  "en": "",
+  "en": "No, no, no, I'm good, thanks!",
   "box": "message"
  },
  {
   "id": "ev0381-42",
   "jp": "もしかして、過去から未来へはもう行けるの？",
-  "en": "",
+  "en": "Does that mean you can already go from the past to the future?",
   "box": "message"
  },
  {
   "id": "ev0381-43",
   "jp": "無論だ。それ故に出口を作る必要があったのだ。",
-  "en": "",
+  "en": "But of course. That is why it was necessary to make an exit.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-45",
   "jp": "なるほどね‥‥。\\n（理論はわからんが、理由はわかったよ。）",
-  "en": "",
+  "en": "I see... (I don't get the theory, but I get the reason.)",
   "box": "message"
  },
  {
   "id": "ev0381-46",
   "jp": "ときに、{given}。時間旅行へ行く気はないか？\\n今ならば、人類初のという肩書が付くぞ。",
-  "en": "",
+  "en": "By the way, {given}, would you care to travel through time? Go now and you shall be humanity's first time traveler!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-48",
   "jp": "いやいやいや、結構だよ、僕は！\\n（やっぱり人体実験の類が絡むのか‥‥。）",
-  "en": "",
+  "en": "No, no, no, I'm good, thanks! (So it does come down to human experiments after all...)",
   "box": "message"
  },
  {
   "id": "ev0381-49",
   "jp": "あのさ、アリア‥‥。\\nそれって、実証は済んでるんだよね？",
-  "en": "",
+  "en": "Look, Aria... This has already been tested, right?",
   "box": "message"
  },
  {
   "id": "ev0381-50",
   "jp": "いいや、これからだ。",
-  "en": "",
+  "en": "No, that is yet to come.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-52",
   "jp": "これからって‥‥。\\n（イヤな予感がするんだけど、気のせいだよね？）",
-  "en": "",
+  "en": "Yet to come...? (I've got a bad feeling about this, but it's just my imagination, right?)",
   "box": "message"
  },
  {
   "id": "ev0381-53",
   "jp": "いやいやいや、遠慮しておくよ‥‥。\\n（やっぱりきたか‥‥。）",
-  "en": "",
+  "en": "No, no, no, I think I'll pass... (I knew it was coming...)",
   "box": "message"
  },
  {
   "id": "ev0381-54",
   "jp": "そうか‥‥。つまらんのう‥‥。",
-  "en": "",
+  "en": "I see... How dull...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-55",
   "jp": "（歴史的大事業の礎（いしずえ）には\\n　なりたくないって‥‥。）",
-  "en": "",
+  "en": "(I don't want to be the sacrifice some great historic undertaking is built on...)",
   "box": "message"
  },
  {
   "id": "ev0381-56",
   "jp": "でも、アリア。\\nここに、これを作る許可は取ったの？",
-  "en": "",
+  "en": "But Aria, did you get permission to build this here?",
   "box": "message"
  },
  {
   "id": "ev0381-57",
   "jp": "取るわけがなかろう。\\nこれの価値を理解できる者がおるとは思えぬからな。",
-  "en": "",
+  "en": "Of course I did not. I doubt there is anyone who could understand its value.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-58",
   "jp": "マズいだろ、それって？　片付けようよ、ねっ？",
-  "en": "",
+  "en": "Isn't that kind of bad? Let's put it away, okay?",
   "box": "message"
  },
  {
   "id": "ev0381-60",
   "jp": "‥‥この場所の指示も天啓なの？",
-  "en": "",
+  "en": "...Did a revelation from heaven tell you to use this spot, too?",
   "box": "message"
  },
  {
   "id": "ev0381-61",
   "jp": "‥‥いや。そういうわけではないのだが‥‥。\\n出口固定の力場が形成しやすい環境だったゆえ‥‥。",
-  "en": "",
+  "en": "...No. That is not the case... It is only that a force field to anchor the exit forms easily in this environment...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-62",
   "jp": "じゃあ、もっと適した場所があるかもしれないだろ？\\nここはいろんな人が来るし、とりあえずは‥‥ねっ？",
-  "en": "",
+  "en": "Then there might be an even better spot, right? All kinds of people come through here, so for now... okay?",
   "box": "message"
  },
  {
   "id": "ev0381-63",
   "jp": "‥‥そなたが、そこまで言うのであれば、\\n致し方ないのう‥‥。",
-  "en": "",
+  "en": "...If you insist so strongly, then I suppose it cannot be helped...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-64",
   "jp": "あ‥‥休み時間も終わりかあ‥‥。\\nあとでちゃんと片付けておくんだよ？",
-  "en": "",
+  "en": "Oh... Break's almost over, huh...? Make sure you put it all away later, okay?",
   "box": "message"
  },
  {
   "id": "ev0381-65",
   "jp": "‥‥‥‥。\\n‥‥うむ。",
-  "en": "",
+  "en": "...... ...Mm.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0381-66",
   "jp": "（なんだよ、その間は‥‥？）",
-  "en": "",
+  "en": "(What was that pause for...?)",
   "box": "message"
  },
  {
   "id": "ev0381-67",
   "jp": "（未来へ行って帰ってこれるタイムトンネルか‥‥。\\n　テストやヴァイスには使えそうだよな‥‥。）",
-  "en": "",
+  "en": "(A time tunnel that lets you go to the future and come back, huh...? Could be handy for tests and Weiss...)",
   "box": "message"
  },
  {
   "id": "ev0381-68",
   "jp": "（って、いやいや、不正はいけないよな、うん。）",
-  "en": "",
+  "en": "(No, no, wait, cheating is wrong. Yeah.)",
   "box": "message"
  },
  {
   "id": "ev0381-159",
   "jp": "恐竜時代に行くには？",
-  "en": "",
+  "en": "What about the dinosaur age?",
   "box": "choice"
  },
  {
   "id": "ev0381-160",
   "jp": "未来へはもう行けるの？",
-  "en": "",
+  "en": "Can you already go to the future?",
   "box": "choice"
  },
  {
   "id": "ev0381-161",
   "jp": "‥‥実証は済んでるの？",
-  "en": "",
+  "en": "...Has it been tested?",
   "box": "choice"
  }
 ]

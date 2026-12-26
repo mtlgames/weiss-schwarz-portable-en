@@ -2,60 +2,60 @@
  {
   "id": "ev0443-20",
   "jp": "えいっ！ えいっ！",
-  "en": "",
+  "en": "Hyah! Hyah!",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0443-24",
   "jp": "あけましておめでとう、柴さん。\\n朝稽古、お疲れさま！",
-  "en": "",
+  "en": "Happy New Year, Shiba-san. Good work on your morning training!",
   "box": "message"
  },
  {
   "id": "ev0443-26",
   "jp": "{family}君、あけましておめでとう。\\n今年もよろしくな。",
-  "en": "",
+  "en": "Happy New Year, {family}-kun. I look forward to another year with you.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0443-28",
   "jp": "こちらこそ！\\n今年もよろしくお願いします、っと！",
-  "en": "",
+  "en": "Same here! I'm in your hands this year, too!",
   "box": "message"
  },
  {
   "id": "ev0443-29",
   "jp": "冬休みはどうだった？",
-  "en": "",
+  "en": "How was your winter break?",
   "box": "message"
  },
  {
   "id": "ev0443-30",
   "jp": "実に有意義な休暇を過ごすことができたよ。",
-  "en": "",
+  "en": "I was able to spend a truly worthwhile holiday.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0443-31",
   "jp": "年末は大掃除。年始は初詣の参拝客を取り仕切るのに\\nてんてこ舞いだったよ。",
-  "en": "",
+  "en": "I cleaned house at year's end. Then I had my hands full guiding the crowds on their first shrine visit of the year.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0443-32",
   "jp": "山籠りをして寒稽古をし、技と精神を鍛え上げた。\\n苛烈なスケジュールだったよ。",
-  "en": "",
+  "en": "I secluded myself in the mountains for midwinter training, and tempered skill and spirit. It was a grueling schedule.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0443-33",
   "jp": "（す、すげえ。でも、柴さん‥‥。\\n　それはもう休暇とはいえないんじゃ‥‥。）",
-  "en": "",
+  "en": "(Th-That's incredible. But, Shiba-san... I don't think you can call that a holiday anymore...)",
   "box": "message"
  }
 ]

@@ -2,91 +2,91 @@
  {
   "id": "ev0751-19",
   "jp": "あれ？　なに読んでるの{eg}。",
-  "en": "",
+  "en": "Huh? What are you reading, {eg}?",
   "box": "message"
  },
  {
   "id": "ev0751-23",
   "jp": "日本の地図っす。\\n見知らぬ地名や地形が新鮮なもんで。",
-  "en": "",
+  "en": "A map of Japan. All these place names and landforms I've never seen before are so fresh and new.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0751-25",
   "jp": "おお！　ここはあのアニメの舞台っすね！\\nこっちはあのアニメの！　いつか行きたいっすねえ！",
-  "en": "",
+  "en": "Ooh! This place was the stage for that one anime! And this is from that other anime! I wanna go there someday!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0751-27",
   "jp": "（それってある意味、訪れてないのに\\n　よーく見知ってそうな気がするんですが。）",
-  "en": "",
+  "en": "(In a way, I get the feeling she already knows those places really well without ever having been there.)",
   "box": "message"
  },
  {
   "id": "ev0751-28",
   "jp": "でも、知らない土地の地図ってワクワクするよね。\\n僕もロシアの地図を見てみようかな。",
-  "en": "",
+  "en": "But maps of places you don't know are exciting, aren't they? Maybe I'll take a look at a map of Russia.",
   "box": "message"
  },
  {
   "id": "ev0751-29",
   "jp": "是非に是非に～♪　{given}さん、\\nこれを期に、ロシアに詳しくなっちゃいなヨ！",
-  "en": "",
+  "en": "Do, do, by all meeeans♪ Take this chance and become a Russia expert, {given}-san!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0751-30",
   "jp": "そうだね、そういうのも\\n勉強とは違うけど、有意義かもね。",
-  "en": "",
+  "en": "Yeah, it's not the same as studying, but that sort of thing could be worthwhile too.",
   "box": "message"
  },
  {
   "id": "ev0751-31",
   "jp": "まずは首都周辺から見始めて、移動イメージを\\n段々と広げていくのがオススメですぞ。",
-  "en": "",
+  "en": "My recommendation, good sir, is to start with the area 'round the capital, then imagine yourself travelin' farther and farther out.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0751-32",
   "jp": "ロシアの首都か、確か‥‥\\nモスクワだよね。",
-  "en": "",
+  "en": "The capital of Russia... If I remember right, it's Moscow, isn't it?",
   "box": "message"
  },
  {
   "id": "ev0751-33",
   "jp": "正解！　ロシアの首都というだけでなく\\n人口も多い、世界の大都市のひとつで‥‥",
-  "en": "",
+  "en": "Correct! And it's not just Russia's capital, it's got a huge population, too. It's one of the world's great cities...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0751-35",
   "jp": "高層ビルも立派ですけど、各所にある\\n美しい歴史的建造物が一番の見所かなあ。",
-  "en": "",
+  "en": "The skyscrapers are impressive too, but I'd say the best sights are the beautiful historic buildings all over the place.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0751-36",
   "jp": "へえ‥‥！\\n（さすがはロシアからの留学生だ。）",
-  "en": "",
+  "en": "Wow...! (That's an exchange student from Russia for you.)",
   "box": "message"
  },
  {
   "id": "ev0751-37",
   "jp": "（それから、{eg}と一緒にモスクワの美しい\\n　聖堂や教会の写真を本で見て盛り上がった。）",
-  "en": "",
+  "en": "(After that, {eg} and I had a great time looking at photos of Moscow's beautiful cathedrals and churches in a book.)",
   "box": "message"
  },
  {
   "id": "ev0751-38",
   "jp": "（いつか本物にも触れに行けたら\\n　きっと楽しいんだろうな。）",
-  "en": "",
+  "en": "(I'm sure it'd be fun if we could go and see the real things someday.)",
   "box": "message"
  }
 ]

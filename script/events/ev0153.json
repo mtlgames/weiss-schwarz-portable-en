@@ -2,37 +2,37 @@
  {
   "id": "ev0153-20",
   "jp": "（よし、今日は課題に使えそうな資料を探しに、\\n　図書館に行こう。）",
-  "en": "",
+  "en": "(All right, today I'll go to the library and look for material I can use for my assignment.)",
   "box": "message"
  },
  {
   "id": "ev0153-23",
   "jp": "（そうと決まれば、必要な荷物を持って、と‥‥。）",
-  "en": "",
+  "en": "(Now that that's decided, I just need to grab my things, and...)",
   "box": "message"
  },
  {
   "id": "ev0153-24",
   "jp": "（ああ、この本も使えそうかな‥‥。）",
-  "en": "",
+  "en": "(Oh, this book looks like it could be useful too...)",
   "box": "message"
  },
  {
   "id": "ev0153-25",
   "jp": "（じゃあ、とりあえずはこの３冊はキープだな。\\n　それから‥‥って、あれ？）",
-  "en": "",
+  "en": "(Okay, I'll hold on to these three for now. And then... Wait, huh?)",
   "box": "message"
  },
  {
   "id": "ev0153-26",
   "jp": "（襟沢先輩じゃん。\\n　ちょっと挨拶してこなきゃな。）",
-  "en": "",
+  "en": "(It's Erizawa-senpai. I'd better go say hi.)",
   "box": "message"
  },
  {
   "id": "ev0153-27",
   "jp": "おはようございます、襟沢先輩。\\nなにを手帳に書き込んでるんです？",
-  "en": "",
+  "en": "Good morning, Erizawa-senpai. What are you writing in your notebook?",
   "box": "message"
  },
  {
@@ -46,32 +46,32 @@
  {
   "id": "ev0153-31",
   "jp": "あの‥‥もしもし？",
-  "en": "",
+  "en": "Um... Hello?",
   "box": "message"
  },
  {
   "id": "ev0153-32",
   "jp": "♪♪♪～♪♭♪～♪",
-  "en": "",
+  "en": "♪♪♪~♪♪♪~♪",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-34",
   "jp": "えーと‥‥。\\n（気付いてないな‥‥。）",
-  "en": "",
+  "en": "Uh... (She hasn't noticed me...)",
   "box": "message"
  },
  {
   "id": "ev0153-35",
   "jp": "（音楽聴いてるし、作業に集中してるし‥‥。\\n　どうしたものかな‥‥？）",
-  "en": "",
+  "en": "(She's listening to music, and she's focused on her work... What should I do...?)",
   "box": "message"
  },
  {
   "id": "ev0153-36",
   "jp": "（作業がひと段落するまで待つか。）",
-  "en": "",
+  "en": "(I'll wait until she gets to a stopping point.)",
   "box": "message"
  },
  {
@@ -85,7 +85,7 @@
  {
   "id": "ev0153-39",
   "jp": "（あっ、笑った。）",
-  "en": "",
+  "en": "(Oh, she smiled.)",
   "box": "message"
  },
  {
@@ -99,391 +99,391 @@
  {
   "id": "ev0153-42",
   "jp": "（あっ、悩んでる。）",
-  "en": "",
+  "en": "(Oh, she's stuck on something.)",
   "box": "message"
  },
  {
   "id": "ev0153-43",
   "jp": "‥‥おい。\\nなに、あたしの顔ジロジロ見てんだよ？",
-  "en": "",
+  "en": "...Hey. What're ya starin' at my face for?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-45",
   "jp": "うわっ！　すいません！",
-  "en": "",
+  "en": "Whoa! I'm sorry!",
   "box": "message"
  },
  {
   "id": "ev0153-46",
   "jp": "（挨拶しないで帰るのもアレだし、\\n　ここはひとつ、強硬手段でいくか。）",
-  "en": "",
+  "en": "(It'd feel weird to leave without saying hi, so I guess it's time for drastic measures.)",
   "box": "message"
  },
  {
   "id": "ev0153-47",
   "jp": "（襟沢先輩、肩を失礼しますよ‥‥。\\n　ぽん、っと。）",
-  "en": "",
+  "en": "(Pardon me, Erizawa-senpai, just your shoulder... Taaap.)",
   "box": "message"
  },
  {
   "id": "ev0153-48",
   "jp": "ひゃう！",
-  "en": "",
+  "en": "Eep!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-50",
   "jp": "‥‥ああ、なんだ、{p1}か。",
-  "en": "",
+  "en": "...Oh, it's just you, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-52",
   "jp": "おはようです、襟沢先輩。\\n脅かしちゃってすいません‥‥。",
-  "en": "",
+  "en": "Good morning, Erizawa-senpai. Sorry I startled you...",
   "box": "message"
  },
  {
   "id": "ev0153-53",
   "jp": "ま、べつにいいさ。",
-  "en": "",
+  "en": "Ahh, don't worry about it.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-55",
   "jp": "でも、さっきの『ひゃう！』はかわいかったですよ。",
-  "en": "",
+  "en": "But that 'Eep!' just now was cute.",
   "box": "message"
  },
  {
   "id": "ev0153-56",
   "jp": "ほう‥‥あたしにケンカ売りにきたのか？",
-  "en": "",
+  "en": "Ohhh... So ya came here to pick a fight with me, huh?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-58",
   "jp": "ごめんなさい‥‥。",
-  "en": "",
+  "en": "I'm sorry...",
   "box": "message"
  },
  {
   "id": "ev0153-59",
   "jp": "（邪魔しちゃ悪いし、\\n　今日のところは黙って帰るか。）",
-  "en": "",
+  "en": "(I'd hate to bother her, so I guess I'll just head home quietly today.)",
   "box": "message"
  },
  {
   "id": "ev0153-60",
   "jp": "あれ？　{p1}、いつからいたんだ？",
-  "en": "",
+  "en": "Huh? {p1}, how long have ya been there?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-62",
   "jp": "ついさっきからですよ。",
-  "en": "",
+  "en": "I only just got here.",
   "box": "message"
  },
  {
   "id": "ev0153-63",
   "jp": "ふーん。\\n声ぐらい掛けてくれりゃよかったのに。",
-  "en": "",
+  "en": "Hmmm. Ya could've at least said somethin'.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-65",
   "jp": "いや、掛けたんですけど気付かなくて‥‥。",
-  "en": "",
+  "en": "Well, I did, but you didn't notice...",
   "box": "message"
  },
  {
   "id": "ev0153-66",
   "jp": "そうだったのか。悪い。",
-  "en": "",
+  "en": "That right? Sorry.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-68",
   "jp": "‥‥で、なんだ？",
-  "en": "",
+  "en": "...So, what's up?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-70",
   "jp": "ああ、はい。\\nさっきから、なにをしてるのかなと思って‥‥。",
-  "en": "",
+  "en": "Oh, right. I was just wondering what you've been doing all this time...",
   "box": "message"
  },
  {
   "id": "ev0153-71",
   "jp": "音楽雑誌の情報をまとめてたんだよ。",
-  "en": "",
+  "en": "I was puttin' together info from the music magazines.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-73",
   "jp": "新譜とか？",
-  "en": "",
+  "en": "Like new releases?",
   "box": "message"
  },
  {
   "id": "ev0153-74",
   "jp": "いや、サマフェス‥‥\\nサマー・フェスティバルの情報だ。",
-  "en": "",
+  "en": "Nah, Summer Fests... Info on Summer Festivals.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-76",
   "jp": "コンサートみたいなモノですか、それって？",
-  "en": "",
+  "en": "Is that something like a concert?",
   "box": "message"
  },
  {
   "id": "ev0153-77",
   "jp": "ん～～‥‥コンサートっちゃあ、コンサートだな。\\nま、素人参加型の音楽祭って思ってくれ。",
-  "en": "",
+  "en": "Mmmm... I guess ya could call it a concert, yeah. Well, just think of it as a music festival that amateurs can join in on.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-79",
   "jp": "もしかして、出るんですか？",
-  "en": "",
+  "en": "Wait, are you going to play in them?",
   "box": "message"
  },
  {
   "id": "ev0153-80",
   "jp": "まあな。\\nそんで今、参戦スケジュールを組んでたんだ。",
-  "en": "",
+  "en": "Yup. So right now, I was puttin' together my battle schedule.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-82",
   "jp": "へえ。\\n（ははっ、先輩、楽しそうだな。）",
-  "en": "",
+  "en": "Ohhh. (Haha, senpai looks like she's having fun.)",
   "box": "message"
  },
  {
   "id": "ev0153-83",
   "jp": "でも、これが結構ムズいんだよなあ～。",
-  "en": "",
+  "en": "But man, it's a real pain to work ouuut.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-85",
   "jp": "日帰りで、しかも自分のレベルに見合った所って\\nなると、うまいこと噛み合わないのさ。",
-  "en": "",
+  "en": "I gotta get there and back in a day, and it's gotta match my level too. Put those together and nothin' fits right.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-87",
   "jp": "そうなんですか。\\nあ、ちょっと手帳、見せてもらっていいですか？",
-  "en": "",
+  "en": "Is that so? Oh, could I take a quick look at your notebook?",
   "box": "message"
  },
  {
   "id": "ev0153-88",
   "jp": "ああ。‥‥ほらよ。",
-  "en": "",
+  "en": "Sure. ...Here ya go.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-90",
   "jp": "はい。\\n‥‥えーと‥‥。",
-  "en": "",
+  "en": "Thanks. ...Let's see...",
   "box": "message"
  },
  {
   "id": "ev0153-91",
   "jp": "ええっ、こんなにビッシリ！？\\nムチャクチャ殺人スケジュールじゃないですか！？",
-  "en": "",
+  "en": "Whaaat, it's packed this tight!? This is an insanely murderous schedule!",
   "box": "message"
  },
  {
   "id": "ev0153-92",
   "jp": "いくつ詰め込めっかなあ～ってやってたら、\\nいつの間にか、そうなっちまったんだ。",
-  "en": "",
+  "en": "I was just seein' how many I could cram in there, and before I knew it, it ended up like that.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-94",
   "jp": "ちょっと入れ過ぎたかな？",
-  "en": "",
+  "en": "Think I put in a few too many?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-96",
   "jp": "はい、入れ過ぎです。\\nこんなの実行したらマジで死にますよ？",
-  "en": "",
+  "en": "Yes, way too many. If you actually go through with this, you'll seriously die, you know?",
   "box": "message"
  },
  {
   "id": "ev0153-97",
   "jp": "ンなこと、やってみなきゃわかんねーだろ？",
-  "en": "",
+  "en": "Ya don't know that till ya try, do ya?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-99",
   "jp": "いや、死んでからじゃ、わかりませんって。",
-  "en": "",
+  "en": "No, I'm telling you, you won't know anything once you're dead.",
   "box": "message"
  },
  {
   "id": "ev0153-100",
   "jp": "‥‥確かに。",
-  "en": "",
+  "en": "...Good point.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-102",
   "jp": "（結局、あのスケジュールは\\n　ハナから見直すことになった。）",
-  "en": "",
+  "en": "(In the end, we had to rework that schedule from scratch.)",
   "box": "message"
  },
  {
   "id": "ev0153-103",
   "jp": "（そして、先輩がまた暴走しないように、\\n　僕もそれに付き合うことにした。）",
-  "en": "",
+  "en": "(And to keep senpai from going overboard again, I decided to stick around and help.)",
   "box": "message"
  },
  {
   "id": "ev0153-104",
   "jp": "（こうして、丸１日費やして、\\n　ようやくスケジュールの組み直しが終わった。）",
-  "en": "",
+  "en": "(And so, after a whole day's work, we finally finished putting the schedule back together.)",
   "box": "message"
  },
  {
   "id": "ev0153-105",
   "jp": "（自分の本来の目的は果たせなかったけど、\\n　先輩に感謝されたから、まあいっか‥‥。）",
-  "en": "",
+  "en": "(I never got to do what I actually came for, but senpai was grateful to me, so oh well...)",
   "box": "message"
  },
  {
   "id": "ev0153-106",
   "jp": "まあ、先輩なら乗り切れるんじゃないっスか。\\n‥‥僕にはムリですが。",
-  "en": "",
+  "en": "Well, I bet you'll make it through, senpai. ...I never could, though.",
   "box": "message"
  },
  {
   "id": "ev0153-107",
   "jp": "なんか、他人事バンザイ的な言い方だな、おい。",
-  "en": "",
+  "en": "Hey, ya make it sound like, \"Hooray, not my problem!\"",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-109",
   "jp": "いや、そんなことは‥‥。\\nとりあえず応援してますから。",
-  "en": "",
+  "en": "No, that's not what I... Anyway, I'll be cheering for you.",
   "box": "message"
  },
  {
   "id": "ev0153-110",
   "jp": "あっそ。",
-  "en": "",
+  "en": "Yeah, sure.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-112",
   "jp": "今のままじゃ、確かに殺人的ですけど‥‥。\\nここの会場を初日でなく２日目にすれば‥‥ほら！",
-  "en": "",
+  "en": "The way it is now, it's definitely murderous... but if you do this venue on the second day instead of the first... see!",
   "box": "message"
  },
  {
   "id": "ev0153-113",
   "jp": "あっ！　なんか、人間で可能な範囲のモノになった！\\nすげえな、{p1}！",
-  "en": "",
+  "en": "Ah! Now it's somethin' a human bein' could actually do! You're amazin', {p1}!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-115",
   "jp": "こんな感じで見直していきましょう。\\n僕も手伝いますから。",
-  "en": "",
+  "en": "Let's go over the rest of it like this. I'll help you out.",
   "box": "message"
  },
  {
   "id": "ev0153-116",
   "jp": "ああ、よろしくな、{p1}！",
-  "en": "",
+  "en": "Yeah, I'm countin' on ya, {p1}!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0153-118",
   "jp": "（こうして、この日は丸１日費やして、\\n　襟沢先輩のスケジュールを組み直した。）",
-  "en": "",
+  "en": "(And so I spent that whole day putting Erizawa-senpai's schedule back together.)",
   "box": "message"
  },
  {
   "id": "ev0153-119",
   "jp": "（それにはパズル要素があり、なかなか楽しめた。\\n　先輩にも感謝されるし、有意義な１日だった。）",
-  "en": "",
+  "en": "(It was a bit like a puzzle, so it was pretty fun. Senpai was grateful to me, too, so it was a day well spent.)",
   "box": "message"
  },
  {
   "id": "ev0153-120",
   "jp": "（自分の本来の目的を忘れてしまったことを\\n　除けば‥‥。）",
-  "en": "",
+  "en": "(Except for the part where I forgot what I actually came for...)",
   "box": "message"
  },
  {
   "id": "ev0153-210",
   "jp": "見つめる",
-  "en": "",
+  "en": "Stare at her",
   "box": "choice"
  },
  {
   "id": "ev0153-211",
   "jp": "肩を叩く",
-  "en": "",
+  "en": "Tap her shoulder",
   "box": "choice"
  },
  {
   "id": "ev0153-212",
   "jp": "黙って帰る",
-  "en": "",
+  "en": "Go home quietly",
   "box": "choice"
  },
  {
   "id": "ev0153-255",
   "jp": "マジで死にますよ？",
-  "en": "",
+  "en": "You'll seriously die, you know?",
   "box": "choice"
  },
  {
   "id": "ev0153-256",
   "jp": "先輩なら乗り切れます",
-  "en": "",
+  "en": "You'll make it through, senpai",
   "box": "choice"
  },
  {
   "id": "ev0153-257",
   "jp": "少し修正すれば‥‥",
-  "en": "",
+  "en": "If you fix it a little...",
   "box": "choice"
  }
 ]

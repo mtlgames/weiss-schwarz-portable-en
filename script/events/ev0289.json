@@ -2,214 +2,214 @@
  {
   "id": "ev0289-19",
   "jp": "（あれ‥‥？　誰が弾いてんだろ、このギター？\\n　ムチャクチャ上手くないか？）",
-  "en": "",
+  "en": "(Huh...? I wonder who's playing that guitar? Aren't they insanely good?)",
   "box": "message"
  },
  {
   "id": "ev0289-22",
   "jp": "（音楽堂から聞こえてくるのか‥‥。\\n　ちょっと覗いてみよっかな。）",
-  "en": "",
+  "en": "(It's coming from the Concert Hall, huh... Maybe I'll take a little peek.)",
   "box": "message"
  },
  {
   "id": "ev0289-24",
   "jp": "（えっ、襟沢先輩？）",
-  "en": "",
+  "en": "(Huh, Erizawa-senpai?)",
   "box": "message"
  },
  {
   "id": "ev0289-25",
   "jp": "（へえー。先輩って、こんなに上手いんだ‥‥。）",
-  "en": "",
+  "en": "(Wow. I didn't know senpai was this good...)",
   "box": "message"
  },
  {
   "id": "ev0289-27",
   "jp": "（あんなに熱心に‥‥。\\n　ははっ、普段とは印象がかなり違うな。）",
-  "en": "",
+  "en": "(She's so into it... Haha, she's really different from how she usually comes across.)",
   "box": "message"
  },
  {
   "id": "ev0289-28",
   "jp": "（‥‥なんて言ったら失礼だよな、うん。）",
-  "en": "",
+  "en": "(...It'd be rude to say that, though. Yep.)",
   "box": "message"
  },
  {
   "id": "ev0289-29",
   "jp": "誰だ？",
-  "en": "",
+  "en": "Who's there?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0289-31",
   "jp": "あ‥‥僕です。",
-  "en": "",
+  "en": "Ah... It's just me.",
   "box": "message"
  },
  {
   "id": "ev0289-32",
   "jp": "‥‥なんだ、{p1}か。",
-  "en": "",
+  "en": "...Oh, it's you, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0289-34",
   "jp": "あたしさあ、練習してるトコ見られるのって、\\nキライなんだけど。",
-  "en": "",
+  "en": "Look, I hate it when people watch me practicin'.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0289-35",
   "jp": "す、すいません！　つい出来心で！",
-  "en": "",
+  "en": "I-I'm sorry! It was a moment of weakness!",
   "box": "message"
  },
  {
   "id": "ev0289-36",
   "jp": "ぷぷっ、なんだよ、出来心って。くくく‥‥。",
-  "en": "",
+  "en": "Pfft, what's that supposed to mean, a moment of weakness? Kukuku...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0289-38",
   "jp": "ははは‥‥。\\n（先輩も笑うんだな‥‥。）",
-  "en": "",
+  "en": "Hahaha... (So senpai does laugh...)",
   "box": "message"
  },
  {
   "id": "ev0289-39",
   "jp": "えーと‥‥それじゃ、僕は失礼しますね。",
-  "en": "",
+  "en": "Um... Well, I'll be going now.",
   "box": "message"
  },
  {
   "id": "ev0289-40",
   "jp": "あ、ああ、そうしてくれると助かる‥‥ぷくく‥‥。",
-  "en": "",
+  "en": "Y-Yeah, that'd be a big help... Pfft, kuku...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0289-41",
   "jp": "（‥‥どうやら、ツボに入ったみたいだ。）",
-  "en": "",
+  "en": "(...Looks like I hit her funny bone.)",
   "box": "message"
  },
  {
   "id": "ev0289-42",
   "jp": "（襟沢先輩のギター、初めて聴いたけど、\\n　なんていうか、心に響く感じだったよな‥‥。）",
-  "en": "",
+  "en": "(That was the first time I've heard Erizawa-senpai play guitar. How do I put it, it really struck a chord with me...)",
   "box": "message"
  },
  {
   "id": "ev0289-43",
   "jp": "（いつか、じっくり聴いてみたいもんだよ。）",
-  "en": "",
+  "en": "(I'd love to sit down and really listen to her someday.)",
   "box": "message"
  },
  {
   "id": "ev0289-46",
   "jp": "魅力が上がった。",
-  "en": "",
+  "en": "Charm rose.",
   "box": "message"
  },
  {
   "id": "ev0289-47",
   "jp": "あ‥‥すいません。\\nとっても素敵な演奏だったから、つい‥‥。",
-  "en": "",
+  "en": "Ah... I'm sorry. It was such a wonderful performance, I couldn't help it...",
   "box": "message"
  },
  {
   "id": "ev0289-48",
   "jp": "そ、そうか‥‥。そりゃどーも‥‥。",
-  "en": "",
+  "en": "Y-Yeah...? Well, uh, thanks...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0289-50",
   "jp": "（あれ？　もしかして照れてる？）",
-  "en": "",
+  "en": "(Huh? Wait, is she embarrassed?)",
   "box": "message"
  },
  {
   "id": "ev0289-51",
   "jp": "ああ、そうしてくれると助かる。",
-  "en": "",
+  "en": "Yeah, that'd be a big help.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0289-52",
   "jp": "覗いちゃって、すいません！",
-  "en": "",
+  "en": "I'm sorry for peeking!",
   "box": "message"
  },
  {
   "id": "ev0289-53",
   "jp": "練習中は、あれこれ試したいことがありますよね。\\nあまり他の人に聴かれたくないのはわかりますよ。",
-  "en": "",
+  "en": "There are all kinds of things you want to try out when you're practicing, right? I can see why you don't want others to hear.",
   "box": "message"
  },
  {
   "id": "ev0289-54",
   "jp": "へえー。お前って意外とわかってんのな。\\n少し見直したよ。",
-  "en": "",
+  "en": "Ohhh. You get it better than I figured. I think a bit more of ya now.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0289-56",
   "jp": "（先輩って、完全主義者なのかな‥‥？）",
-  "en": "",
+  "en": "(I wonder if senpai's a perfectionist...?)",
   "box": "message"
  },
  {
   "id": "ev0289-57",
   "jp": "あ‥‥それじゃ、僕は失礼しますね。",
-  "en": "",
+  "en": "Ah... Well, I'll be going now.",
   "box": "message"
  },
  {
   "id": "ev0289-58",
   "jp": "ああ、今日のところはそうしてくれ。\\n‥‥いつか聴かせてやっからさ。",
-  "en": "",
+  "en": "Yeah, do that for today. ...I'll let ya hear it sometime.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0289-59",
   "jp": "はい。それまで楽しみにしてますよ。",
-  "en": "",
+  "en": "Okay. I'll look forward to it until then.",
   "box": "message"
  },
  {
   "id": "ev0289-60",
   "jp": "（早く完成したフルバージョン、聴いてみたいな。）",
-  "en": "",
+  "en": "(I can't wait to hear the full version when it's done.)",
   "box": "message"
  },
  {
   "id": "ev0289-159",
   "jp": "つい出来心で！",
-  "en": "",
+  "en": "It was a moment of weakness!",
   "box": "choice"
  },
  {
   "id": "ev0289-160",
   "jp": "素敵でしたよ",
-  "en": "",
+  "en": "It was wonderful",
   "box": "choice"
  },
  {
   "id": "ev0289-161",
   "jp": "完璧な姿しか‥‥",
-  "en": "",
+  "en": "Only when it's perfect...",
   "box": "choice"
  }
 ]

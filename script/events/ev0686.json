@@ -2,143 +2,143 @@
  {
   "id": "ev0686-19",
   "jp": "（今日は澄み渡るような青空だ。）",
-  "en": "",
+  "en": "(The sky's a perfectly clear blue today.)",
   "box": "message"
  },
  {
   "id": "ev0686-22",
   "jp": "（たまには、\\n　のんびりと空でも眺めるとしようかな。）",
-  "en": "",
+  "en": "(Maybe I'll just take it easy and gaze up at the sky for once.)",
   "box": "message"
  },
  {
   "id": "ev0686-24",
   "jp": "（やっぱりいいもんだなあ。\\n　心が洗われるというか‥‥。）",
-  "en": "",
+  "en": "(Ahh, this really is nice. It's like it washes your soul clean...)",
   "box": "message"
  },
  {
   "id": "ev0686-26",
   "jp": "なにをしておるのだ？",
-  "en": "",
+  "en": "What are you doing?",
   "box": "message",
   "speaker": "アリアの声"
  },
  {
   "id": "ev0686-28",
   "jp": "ああ、アリア。\\n空を眺めていたんだよ。",
-  "en": "",
+  "en": "Oh, Aria. I was just looking at the sky.",
   "box": "message"
  },
  {
   "id": "ev0686-30",
   "jp": "空とな！？　もしやＵＦＯでもいたのか！\\nどこだ？　どこにいるのだ！？",
-  "en": "",
+  "en": "The sky, you say!? Could it be that there was a UFO!? Where? Where is it!?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0686-32",
   "jp": "ははは、違うって。空を見ると心が落ち着くだろ？\\nだからリフレッシュに、さ。",
-  "en": "",
+  "en": "Hahaha, no, no. Looking at the sky calms you down, right? So I was just, you know, refreshing myself.",
   "box": "message"
  },
  {
   "id": "ev0686-33",
   "jp": "そうであったか。\\n青色には鎮静効果があるからな。",
-  "en": "",
+  "en": "Is that so? The color blue does have a sedative effect, after all.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0686-34",
   "jp": "（まあ、学術的にはそうなんだろうけどさ。\\n　そういうことじゃないんだよなあ‥‥。）",
-  "en": "",
+  "en": "(Well, I'm sure that's true, scientifically speaking. But that's not really the point...)",
   "box": "message"
  },
  {
   "id": "ev0686-35",
   "jp": "あ、月が見えるよアリア。\\n昼間の月って幻想的でなんかいいよね。",
-  "en": "",
+  "en": "Oh, you can see the moon, Aria. There's something nice and dreamlike about the moon in the daytime.",
   "box": "message"
  },
  {
   "id": "ev0686-36",
   "jp": "うむ。月には人の心を魅了する魔力があるのだ。\\n実際、満月の日には犯罪率が高まるというしな。",
-  "en": "",
+  "en": "Mm. The moon holds a magic that bewitches the human heart. They do say that crime rates rise on days of the full moon.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0686-37",
   "jp": "そ、そうなんだ‥‥。\\n（さわやかな気分が‥‥。）",
-  "en": "",
+  "en": "O-Oh, really...? (There goes my refreshing mood...)",
   "box": "message"
  },
  {
   "id": "ev0686-38",
   "jp": "ときに{given}よ。\\n月の裏側について知っておるか？",
-  "en": "",
+  "en": "By the by, {given}. Do you know about the far side of the moon?",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0686-39",
   "jp": "うーん‥‥確か‥‥\\n表に多い月の海が少ないのが特徴だったっけ？",
-  "en": "",
+  "en": "Hmm... If I remember right... its main trait is that it has few of the lunar seas you see all over the near side?",
   "box": "message"
  },
  {
   "id": "ev0686-40",
   "jp": "まあ、それは一般に公開された\\n当たり障りのない情報でしかないのだ。",
-  "en": "",
+  "en": "Well, that is nothing more than the harmless information that has been released to the public.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0686-41",
   "jp": "実際には、月の裏側には\\n宇宙人の前線基地が作られておるのだぞ！",
-  "en": "",
+  "en": "In reality, aliens have built a forward base on the far side of the moon!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0686-42",
   "jp": "へえ‥‥。\\n（宇宙人って‥‥。）",
-  "en": "",
+  "en": "Oh yeah...? (Aliens, huh...?)",
   "box": "message"
  },
  {
   "id": "ev0686-43",
   "jp": "地球人の観測しにくい裏側に基地を造るところを\\n見るに、宇宙人はシャイなのだ。",
-  "en": "",
+  "en": "Seeing as they built their base on the far side, where Earthlings can hardly observe it, aliens must be shy.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0686-44",
   "jp": "だから、ＵＦＯや宇宙人の目撃情報が\\n未だにあやふやなのはそのせいと推測される。",
-  "en": "",
+  "en": "That, I surmise, is why reports of UFO and alien sightings remain so vague to this day.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0686-45",
   "jp": "彼らには、もうちょっと勇気を出して\\n姿を見せにきてほしいものなのだ。",
-  "en": "",
+  "en": "I do wish that they would muster a little more courage and come show themselves.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0686-47",
   "jp": "ははは‥‥。\\n（アリアって‥‥。）",
-  "en": "",
+  "en": "Hahaha... (Aria is...)",
   "box": "message"
  },
  {
   "id": "ev0686-48",
   "jp": "（現実的なのか、空想的なのか、大人っぽいのか、\\n　子供っぽいのか‥‥よくわかんないよな。）",
-  "en": "",
+  "en": "(Realistic or fanciful? Grown-up or childish...? I really can't figure her out.)",
   "box": "message",
   "speaker": "アリア"
  }

@@ -103,7 +103,7 @@
  {
   "id": "ev0063-46",
   "jp": "そりゃあ‥‥ね。\\n（昔、あれだけ催促されてりゃあね‥‥。）",
-  "en": "Well... yeah. (Back then, she dropped enough hints that I could hardly forget...)",
+  "en": "Well... yeah. (She used to ask me for one so often, how could I forget...?)",
   "box": "message"
  },
  {
@@ -161,7 +161,7 @@
  {
   "id": "ev0063-58",
   "jp": "焼き肉の食べ放題チケットなんだけど‥‥。",
-  "en": "It's a ticket for all-you-can-eat Korean barbecue...",
+  "en": "It's a ticket for all-you-can-eat barbecue...",
   "box": "message"
  },
  {
@@ -206,7 +206,7 @@
  {
   "id": "ev0063-68",
   "jp": "今まで最高のごちそうだと思っていた\\n焼き肉食べ放題‥‥。",
-  "en": "All-you-can-eat Korean barbecue... Until now, I thought it was the greatest feast there was.",
+  "en": "All-you-can-eat barbecue... Until now, I thought it was the greatest feast there was.",
   "box": "message"
  },
  {
@@ -556,7 +556,7 @@
  {
   "id": "ev0063-152",
   "jp": "焼き肉食べ放題チケットの購入費用\\n￥６０００を出費した",
-  "en": "You spent 6000 yen to buy an all-you-can-eat Korean barbecue ticket",
+  "en": "You spent 6000 yen to buy an all-you-can-eat barbecue ticket",
   "box": "message"
  },
  {
@@ -580,7 +580,7 @@
  {
   "id": "ev0063-244",
   "jp": "焼き肉食べ放題チケット　（￥６０００）",
-  "en": "All-you-can-eat Korean barbecue ticket (6000 yen)",
+  "en": "All-you-can-eat barbecue ticket (6000 yen)",
   "box": "choice"
  }
 ]

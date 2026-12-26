@@ -2,71 +2,71 @@
  {
   "id": "ev0547-19",
   "jp": "（ったく！　委員長は人使いが荒いんだから‥‥。\\n　急がなきゃな！）",
-  "en": "",
+  "en": "(Good grief! Our class rep sure works people hard... I've got to hurry!)",
   "box": "message"
  },
  {
   "id": "ev0547-23",
   "jp": "うぅ‥‥。",
-  "en": "",
+  "en": "Ooh...",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0547-25",
   "jp": "ご、ごめんなさい！\\n呉尾先輩‥‥大丈夫ですか？",
-  "en": "",
+  "en": "S-Sorry! Kureo-senpai... are you all right?",
   "box": "message"
  },
  {
   "id": "ev0547-26",
   "jp": "え、ええ‥‥。私は大丈夫です。\\n{family}君はお怪我はありませんでしたか？",
-  "en": "",
+  "en": "Y-Yes... I am quite all right. You are not hurt, are you, {family}-kun?",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0547-27",
   "jp": "僕は大丈夫です。先輩、本当にすみませんでした。\\nちょっと急いでいたもので。",
-  "en": "",
+  "en": "I'm fine. I'm really sorry, senpai. I was in a bit of a hurry.",
   "box": "message"
  },
  {
   "id": "ev0547-28",
   "jp": "いえいえ、こちらこそです。",
-  "en": "",
+  "en": "Not at all, I am the one who should be sorry.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0547-29",
   "jp": "あれ！？\\nアレクサンドロスとプトレマイオスはどこに？",
-  "en": "",
+  "en": "Huh!? Where did Alexandros and Ptolemaios go?",
   "box": "message"
  },
  {
   "id": "ev0547-30",
   "jp": "ああ！\\n{family}君の肩の上に。",
-  "en": "",
+  "en": "Ah! They are on your shoulders, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0547-31",
   "jp": "あれ？　本当だ。\\n‥‥ん？",
-  "en": "",
+  "en": "Huh? Oh, you're right. ...Hm?",
   "box": "message"
  },
  {
   "id": "ev0547-32",
   "jp": "ぎゃあああああああああああ！",
-  "en": "",
+  "en": "GYAAAAAAAAAAAAAAAH!",
   "box": "message"
  },
  {
   "id": "ev0547-33",
   "jp": "（怒った二匹に噛まれ、突かれ、\\n　揉みくちゃにされてしまった。）",
-  "en": "",
+  "en": "(The two angry animals bit me, jabbed me, and roughed me up but good.)",
   "box": "message"
  }
 ]

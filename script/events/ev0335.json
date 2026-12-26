@@ -9,7 +9,7 @@
  {
   "id": "ev0335-36",
   "jp": "（いや、君も同じ線上にいたと思うぞ？）",
-  "en": "(Uh, I'm pretty sure you were right there on the same level, you know?)",
+  "en": "(Uh, weren't you just as high and mighty yourself?)",
   "box": "message"
  },
  {
@@ -140,7 +140,7 @@
  {
   "id": "ev0335-73",
   "jp": "貴様、天啓が降りぬようになっておるのだろう？",
-  "en": "The revelations no longer come to you. Is that not so?",
+  "en": "You no longer receive revelations from heaven. Is that not so?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
@@ -154,7 +154,7 @@
  {
   "id": "ev0335-77",
   "jp": "ヌハハハハ、教えてやろう。\\n今まで貴様に天啓を与えていたのは我だからだ。",
-  "en": "Nwahahaha! Then I shall tell you. It is because the one who has been giving you those revelations all this time is me.",
+  "en": "Nwahahaha! Then I shall tell you! It was I who bestowed those 'revelations from heaven' upon you all along!",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
@@ -202,7 +202,7 @@
  {
   "id": "ev0335-96",
   "jp": "天啓なんて‥‥ハナっから‥‥なかったんだろ？",
-  "en": "There never were... any revelations... from the start... right?",
+  "en": "So those... 'revelations from heaven'... were a sham all along... right?",
   "box": "message"
  },
  {
@@ -240,7 +240,7 @@
  {
   "id": "ev0335-109",
   "jp": "天啓も聞けぬわたしが、\\n未来など切り開けるものか‥‥ううっ‥‥。",
-  "en": "How could I ever carve out a future, when I cannot even hear the revelations...? Uuh...",
+  "en": "How could I ever carve out a future when I cannot even hear the revelations from heaven...? Uuh...",
   "box": "message",
   "speaker": "アリア"
  },
@@ -345,14 +345,14 @@
  {
   "id": "ev0335-146",
   "jp": "おおっ、アリアちゃんの泣き顔ゲット！\\nこれはブログに上げるっきゃないっすね♪",
-  "en": "Ooh, Aria-chan's crying face, get! This one's just gotta go up on my blog, ya know♪",
+  "en": "Ooh, got a shot of Aria-chan in tears! This one's totally goin' on my blog, ya know♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0335-148",
   "jp": "上げたら末代まで呪い殺すぞ、デカ乳。",
-  "en": "Put it up, and I shall curse your line to its last generation, you big lummox.",
+  "en": "Post it and I shall curse you and every last one of your descendants to death, you big lummox.",
   "box": "message",
   "speaker": "アリア"
  },
@@ -464,7 +464,7 @@
  {
   "id": "ev0335-180",
   "jp": "貴様は天啓は我だと言ったな？\\n転生前の休眠中であった貴様がなぜ天啓を出せる？",
-  "en": "You said that the revelations were you, did you not? How could you send revelations while dormant, before your rebirth?",
+  "en": "You claimed to be the source of my 'revelations from heaven'. How did you send them while dormant before your rebirth?",
   "box": "message",
   "speaker": "アリア"
  },
@@ -492,7 +492,7 @@
  {
   "id": "ev0335-190",
   "jp": "貴様には感謝するぞ。『天啓を与えていた』という\\n情報がなかったら、この結論は出せなかった。",
-  "en": "You have my thanks. Had you not told me that you 'gave me the revelations', I could not have reached this conclusion.",
+  "en": "You have my thanks. Had you not admitted to sending those 'revelations from heaven', I could never have deduced this.",
   "box": "message",
   "speaker": "アリア"
  },
@@ -670,7 +670,7 @@
  {
   "id": "ev0335-239",
   "jp": "天啓と称し、わたしを従わせることで、\\nその覚醒を回避させておったのだ。",
-  "en": "By making me obey him in the name of revelations, he was preventing it from ever awakening.",
+  "en": "He kept your Gift from awakening by passing off his orders as 'revelations from heaven' and making me obey.",
   "box": "message",
   "speaker": "アリア"
  },
@@ -832,184 +832,184 @@
  {
   "id": "ev0335-278",
   "jp": "うぐぁっ！？　な、なんだ！？\\n我の中でなにがおこったというのだッ！？",
-  "en": "",
+  "en": "Ugaaah!? Wh-What is this!? What has happened inside of me!?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0335-280",
   "jp": "さあて、こっから世紀の大逆転って感じかな。",
-  "en": "",
+  "en": "All right, I'd say this is where the comeback of the century starts.",
   "box": "message"
  },
  {
   "id": "ev0335-281",
   "jp": "おお、やったか、{given}！",
-  "en": "",
+  "en": "Ooh, you have done it, {given}!",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0335-283",
   "jp": "お待たせ、アリア。\\nこいつの大事そうな部分をいくつか破壊しといたぜ。",
-  "en": "",
+  "en": "Sorry to keep you waiting, Aria. I went ahead and smashed a few parts of this guy that looked important.",
   "box": "message"
  },
  {
   "id": "ev0335-286",
   "jp": "貴様ァーーーッ！！　ゴフッ！？",
-  "en": "",
+  "en": "You bastaaard!! Gfoh!?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0335-288",
   "jp": "悪いな、ヘルト・ゼーレン。\\nテメエがバラバラになんのも時間の問題だ。",
-  "en": "",
+  "en": "Too bad, Held Seelen. It's only a matter of time before you fall to pieces, you bastard.",
   "box": "message"
  },
  {
   "id": "ev0335-289",
   "jp": "うぐっ‥‥！！　我が壊れてゆくだとッ！？\\n我が消滅するだとッ‥‥！？",
-  "en": "",
+  "en": "Ugh...!! I am breaking apart!? I am being annihilated...!?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
  {
   "id": "ev0335-293",
   "jp": "‥‥‥‥‥‥終わったね。",
-  "en": "",
+  "en": "......It's over.",
   "box": "message"
  },
  {
   "id": "ev0335-296",
   "jp": "わたしひとりでは、どうすることもできなかった。\\nこれも、みんなのおかげだ。",
-  "en": "",
+  "en": "Alone, I could have done nothing. This, too, is thanks to everyone.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0335-298",
   "jp": "ありがとうだ、菜々。\\n菜々が結界を解かなければ勝てなかった。",
-  "en": "",
+  "en": "I thank you, Nana. Had you not undone the barrier, we could not have won.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0335-300",
   "jp": "ううん、アリアちゃんが\\nよく頑張ったから勝てたんですよ。",
-  "en": "",
+  "en": "No, no. We won because you tried so very hard, Aria-chan.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0335-302",
   "jp": "そ、そう言われると照れるではないか‥‥。",
-  "en": "",
+  "en": "N-Now, when you say such things, you make me blush...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0335-304",
   "jp": "うふふ。",
-  "en": "",
+  "en": "Ufufu.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0335-306",
   "jp": "ありがとうだ、美波、涼花。\\nそなたたちの活躍がなければ勝てなかったぞ。",
-  "en": "",
+  "en": "I thank you, Minami, Suzuka. We could not have won without your great efforts.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0335-308",
   "jp": "私はみんなの未来を守りたかっただけだ。\\n礼には及ばないさ。",
-  "en": "",
+  "en": "I only wished to protect everyone's future. There is no need to thank me.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0335-310",
   "jp": "えへへ、アリアちゃんに褒められちゃった。\\n頑張った甲斐があったなあ。",
-  "en": "",
+  "en": "Ehehe, Aria-chan praised me! Now I'm really glad I gave it my all.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0335-312",
   "jp": "ありがとうだ、翠子、英。\\nそなたたちの助太刀、心強かったぞ。",
-  "en": "",
+  "en": "I thank you, Suiko, Ei. Your timely backup was most reassuring.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0335-314",
   "jp": "どういたしまして、夜月さん。",
-  "en": "",
+  "en": "You are welcome, Yozuki-san.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0335-316",
   "jp": "まあ、暇つぶしにはなったぜ。",
-  "en": "",
+  "en": "Eh, it killed some time, at least.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0335-318",
   "jp": "‥‥えと‥‥た、助かったぞ、瀬利奈。",
-  "en": "",
+  "en": "...Um... Y-You were a help, Serina.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0335-320",
   "jp": "いやいやあ、アリアちゃんの名推理、\\nかっこよかったっすよ。今日のブログネタ決定～♪",
-  "en": "",
+  "en": "Aw, shucks! That was some slick detective work, Aria-chan! I know what I'm blogging about todaaay♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0335-322",
   "jp": "上げたら末代まで祟るぞ。",
-  "en": "",
+  "en": "Put it up, and I shall curse your line to its last generation.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0335-324",
   "jp": "にゃはは‥‥やっぱりぃ？",
-  "en": "",
+  "en": "Nyahaha... Thought sooo.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0335-326",
   "jp": "‥‥そしてありがとう‥‥ママ。",
-  "en": "",
+  "en": "...And thank you... Mama.",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0335-328",
   "jp": "もっと勉強して、\\nいつの日か必ず、再構築してあげるから‥‥。",
-  "en": "",
+  "en": "I will study even more, and someday, without fail, I will reconstruct you...",
   "box": "message",
   "speaker": "アリア"
  },
  {
   "id": "ev0335-330",
   "jp": "人間がその気になれば、なんだって出来るよ。\\nもちろん未来を変えることもね。",
-  "en": "",
+  "en": "When humans put their minds to it, they can do anything. And that includes changing the future.",
   "box": "message"
  },
  {
   "id": "ev0335-331",
   "jp": "うむ。人類の滅亡も宇宙の終焉も、\\nきっと変えられるな‥‥。",
-  "en": "",
+  "en": "Mm. The extinction of humanity, the end of the universe... I am sure that we can change even those...",
   "box": "message",
   "speaker": "アリア"
  }

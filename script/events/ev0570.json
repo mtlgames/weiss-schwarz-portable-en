@@ -2,156 +2,156 @@
  {
   "id": "ev0570-19",
   "jp": "ちわっす、襟沢先輩。",
-  "en": "",
+  "en": "Hey there, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0570-23",
   "jp": "{p1}か。何か用か？",
-  "en": "",
+  "en": "{p1}, huh. Ya need somethin'?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0570-25",
   "jp": "先輩、よかったら‥‥、\\n放課後にカラオケに行きませんか？",
-  "en": "",
+  "en": "Senpai, if you'd like... do you want to go to karaoke after school?",
   "box": "message"
  },
  {
   "id": "ev0570-26",
   "jp": "カラオケ？",
-  "en": "",
+  "en": "Karaoke?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0570-27",
   "jp": "割引券が２枚あって。",
-  "en": "",
+  "en": "I've got two discount coupons.",
   "box": "message"
  },
  {
   "id": "ev0570-28",
   "jp": "うーーーん‥‥。",
-  "en": "",
+  "en": "Hmmmm...",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0570-29",
   "jp": "いや、駄目ならいいんです！",
-  "en": "",
+  "en": "No, if you can't, that's fine!",
   "box": "message"
  },
  {
   "id": "ev0570-30",
   "jp": "いいぜ。構わねえよ。",
-  "en": "",
+  "en": "Sure. I don't mind.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0570-31",
   "jp": "まじっすか！？\\nあ、ありがとうございます！",
-  "en": "",
+  "en": "Seriously!? Th-Thank you!",
   "box": "message"
  },
  {
   "id": "ev0570-32",
   "jp": "じゃあ、放課後に中庭でいいか？\\n悪いが、あたしの分の外出届も取っておいてくれ。",
-  "en": "",
+  "en": "How about we meet in the courtyard after school? Do me a favor and grab me a 'request to leave campus' form, too.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0570-33",
   "jp": "了解です！\\nでは、中庭で。",
-  "en": "",
+  "en": "Roger that! See you in the courtyard, then.",
   "box": "message"
  },
  {
   "id": "ev0570-34",
   "jp": "おお、{p1}。\\nこっちだ。",
-  "en": "",
+  "en": "Oh, {p1}. Over here.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0570-36",
   "jp": "お待たせしてすみません。\\nじゃあ、行きますか。",
-  "en": "",
+  "en": "Sorry to keep you waiting. Shall we go?",
   "box": "message"
  },
  {
   "id": "ev0570-37",
   "jp": "おい、{p1}。\\nとりあえず、お前が先に歌え。",
-  "en": "",
+  "en": "Hey, {p1}. You sing first.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0570-38",
   "jp": "いや、僕は後輩ですからお先にどうぞ。",
-  "en": "",
+  "en": "No, I'm your junior, so please, after you.",
   "box": "message"
  },
  {
   "id": "ev0570-39",
   "jp": "あ゛？\\nゴチャゴチャ言ってねえでお前が先に歌えっつうの！",
-  "en": "",
+  "en": "Hahhh? Quit your yammerin' and sing first, I said!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0570-40",
   "jp": "わ、わかりました。\\nそれでは歌わせていただきます。",
-  "en": "",
+  "en": "A-All right. Then allow me to sing for you.",
   "box": "message"
  },
  {
   "id": "ev0570-41",
   "jp": "よっ！",
-  "en": "",
+  "en": "Woo!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0570-42",
   "jp": "あんまり歌が上手くないので恐縮なのですが‥‥。",
-  "en": "",
+  "en": "I'm not a very good singer, so I apologize in advance...",
   "box": "message"
  },
  {
   "id": "ev0570-43",
   "jp": "いてっ！\\n（先輩、マラカスは投げる物じゃありません‥‥。）",
-  "en": "",
+  "en": "Ow! (Senpai, maracas aren't for throwing...)",
   "box": "message"
  },
  {
   "id": "ev0570-44",
   "jp": "上手いとか下手とか関係あるかよ！\\nカラオケなんだ。楽しめっつーの！",
-  "en": "",
+  "en": "Who cares if you're good or bad! It's karaoke. Have some fun, will ya!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0570-45",
   "jp": "はい！\\nそれじゃあ、イキますよーーーー！",
-  "en": "",
+  "en": "Yes, ma'am! All right, here I gooooo!",
   "box": "message"
  },
  {
   "id": "ev0570-46",
   "jp": "イエーー！　ＴＨＡＮＫ　ＹＯＵ！",
-  "en": "",
+  "en": "Yeaaah! THANK YOU!",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0570-47",
   "jp": "（襟沢先輩と門限ギリギリまで歌いまくった。\\n　とっても楽しい一日だった。）",
-  "en": "",
+  "en": "(Erizawa-senpai and I sang our heads off right up until curfew. It was a really fun day.)",
   "box": "message"
  }
 ]

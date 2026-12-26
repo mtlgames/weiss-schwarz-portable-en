@@ -2,72 +2,72 @@
  {
   "id": "ev0459-19",
   "jp": "襟沢先輩、文化祭はお疲れさまでした。",
-  "en": "",
+  "en": "Erizawa-senpai, great work at the Culture Festival.",
   "box": "message"
  },
  {
   "id": "ev0459-23",
   "jp": "ああ、お前か。\\n‥‥別に文化祭で疲れることはしてねーよ。",
-  "en": "",
+  "en": "Oh, it's you. ...It's not like I did any work at the Culture Festival.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0459-25",
   "jp": "もしかしてサボったりしたとか？",
-  "en": "",
+  "en": "Don't tell me you skipped it?",
   "box": "message"
  },
  {
   "id": "ev0459-26",
   "jp": "いや、一応は出席したぜ。\\n音楽祭だけ観てすぐに帰ったけど。",
-  "en": "",
+  "en": "Nah, I showed up, technically. I just watched the Music Festival and went straight home, though.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0459-27",
   "jp": "どうでしたか、音楽祭は？\\n僕はすごく盛り上がりましたよ。",
-  "en": "",
+  "en": "How was the Music Festival? I had a blast.",
   "box": "message"
  },
  {
   "id": "ev0459-28",
   "jp": "全く収穫はなかったな。\\nもうちょっと骨のあるバンドがいるかと思ったけど。",
-  "en": "",
+  "en": "Total waste of time. I figured there'd be at least one band with a li'l more backbone.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0459-29",
   "jp": "高校生のアマチュアバンドですから。",
-  "en": "",
+  "en": "Well, they are amateur high school bands.",
   "box": "message"
  },
  {
   "id": "ev0459-30",
   "jp": "はあ？　高校生とかアマチュアとか関係ねえよ。\\n人様の貴重な時間をもらってんだからよ。",
-  "en": "",
+  "en": "Hahh? High school, amateur, that's got nothin' to do with it. They're takin' up people's precious time.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0459-31",
   "jp": "じゃあ、あたしは行くわ。",
-  "en": "",
+  "en": "Well, I'm off.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0459-33",
   "jp": "あっ、さようならです！",
-  "en": "",
+  "en": "Oh, goodbye!",
   "box": "message"
  },
  {
   "id": "ev0459-34",
   "jp": "（先輩は音楽に対しては厳しいひとだなあ。\\n　何か信念があるのかな。）",
-  "en": "",
+  "en": "(Senpai sure is strict when it comes to music. I wonder if she has some kind of principle behind it.)",
   "box": "message"
  }
 ]

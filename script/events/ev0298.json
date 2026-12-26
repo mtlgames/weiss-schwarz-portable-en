@@ -2,170 +2,170 @@
  {
   "id": "ev0298-19",
   "jp": "（ふう～‥‥焼きそばパン、買えてよかった。\\n　あやうくゲットし損なうとこだったけど‥‥。）",
-  "en": "",
+  "en": "(Phewww... I'm glad I managed to buy some yakisoba bread. I almost missed out on it, though...)",
   "box": "message"
  },
  {
   "id": "ev0298-22",
   "jp": "（それじゃ、中庭にでも行って食べるかな。）",
-  "en": "",
+  "en": "(Well then, maybe I'll go eat in the courtyard or something.)",
   "box": "message"
  },
  {
   "id": "ev0298-23",
   "jp": "（今日は割と人がいるな‥‥。\\n　あれ‥‥あそこにいるのは‥‥）",
-  "en": "",
+  "en": "(There are quite a few people here today... Huh? That person over there is...)",
   "box": "message"
  },
  {
   "id": "ev0298-24",
   "jp": "ちわっス。襟沢先輩も焼きそばパンなんですね。",
-  "en": "",
+  "en": "Hey there. So you're having yakisoba bread too, Erizawa-senpai.",
   "box": "message"
  },
  {
   "id": "ev0298-26",
   "jp": "ん？　なんだ、{p1}か。",
-  "en": "",
+  "en": "Hm? Oh, it's just you, {p1}.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0298-28",
   "jp": "先輩って、いつもお昼はひとりで？",
-  "en": "",
+  "en": "Do you always eat lunch alone, senpai?",
   "box": "message"
  },
  {
   "id": "ev0298-29",
   "jp": "まあな。\\nみんなとつるむってのは性に合わねーし。",
-  "en": "",
+  "en": "Yeah. Hangin' out with everybody just ain't my style.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0298-30",
   "jp": "‥‥寂しくないですか？",
-  "en": "",
+  "en": "...Don't you get lonely?",
   "box": "message"
  },
  {
   "id": "ev0298-31",
   "jp": "あ゛？　なんだ、その憐れむ目は？",
-  "en": "",
+  "en": "Hahhh? What's with that look of pity?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0298-33",
   "jp": "い、いえ、なんでも‥‥。\\nそ、それじゃ失礼しますね‥‥。",
-  "en": "",
+  "en": "N-No, it's nothing... W-Well, I'll be going now...",
   "box": "message"
  },
  {
   "id": "ev0298-34",
   "jp": "（はあ‥‥なんか、マズいこと聞いちゃったな。\\n　今度会う時には忘れてくれてるといいけど‥‥。）",
-  "en": "",
+  "en": "(Haah... I guess that was a bad thing to ask. I hope she's forgotten about it by the next time I see her...)",
   "box": "message"
  },
  {
   "id": "ev0298-35",
   "jp": "（仕方ない、今日はひとりで食べるか‥‥。）",
-  "en": "",
+  "en": "(Oh well, I guess I'm eating alone today...)",
   "box": "message"
  },
  {
   "id": "ev0298-39",
   "jp": "もしかして、友達がいないとか？",
-  "en": "",
+  "en": "Don't tell me you don't have any friends?",
   "box": "message"
  },
  {
   "id": "ev0298-40",
   "jp": "‥‥ケンカなら買うぜ？",
-  "en": "",
+  "en": "...If ya want a fight, you got one.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0298-42",
   "jp": "い、いえ、滅相も‥‥。\\nそ、それじゃ失礼します！！",
-  "en": "",
+  "en": "N-No, I'd never dream of... W-Well, I'll be going now!!",
   "box": "message"
  },
  {
   "id": "ev0298-43",
   "jp": "（はあ‥‥非常にマズいこと聞いちゃったな‥‥。\\n　命が惜しいし、今日は教室で食べるか‥‥。）",
-  "en": "",
+  "en": "(Haah... That was a really, really bad thing to ask... I value my life, so I'll eat in the classroom today...)",
   "box": "message"
  },
  {
   "id": "ev0298-44",
   "jp": "（‥‥襟沢先輩、\\n　どうか今度会う時には忘れてますように‥‥！）",
-  "en": "",
+  "en": "(...Erizawa-senpai, please, please have forgotten all about it by the next time I see you...!)",
   "box": "message"
  },
  {
   "id": "ev0298-45",
   "jp": "ご一緒してもいいですか？",
-  "en": "",
+  "en": "Mind if I join you?",
   "box": "message"
  },
  {
   "id": "ev0298-46",
   "jp": "あン？　なんの冗談だよ？",
-  "en": "",
+  "en": "Hahn? What kinda joke is that?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0298-48",
   "jp": "冗談じゃないですって。",
-  "en": "",
+  "en": "It's not a joke, I swear.",
   "box": "message"
  },
  {
   "id": "ev0298-49",
   "jp": "なにが悲しくてお前なんかと一緒に‥‥。",
-  "en": "",
+  "en": "Why the hell would I wanna eat with the likes of you...?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0298-51",
   "jp": "あ‥‥モノ食べてるとこ見られるの、\\n恥ずかしいんですね。そーゆーことなら‥‥。",
-  "en": "",
+  "en": "Oh... You're embarrassed to have people watch you eat, aren't you? Well, in that case...",
   "box": "message"
  },
  {
   "id": "ev0298-52",
   "jp": "ちげーよ！！\\nああ、もう、わかったよ、好きなようにしてくれ。",
-  "en": "",
+  "en": "That ain't it!! Aaargh, all right already, do whatever ya want.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0298-54",
   "jp": "（こうして、この日のお昼は襟沢先輩と食べた。）",
-  "en": "",
+  "en": "(And so I ate lunch with Erizawa-senpai that day.)",
   "box": "message"
  },
  {
   "id": "ev0298-142",
   "jp": "寂しくないですか？",
-  "en": "",
+  "en": "Don't you get lonely?",
   "box": "choice"
  },
  {
   "id": "ev0298-143",
   "jp": "友達がいないとか？",
-  "en": "",
+  "en": "You don't have any friends?",
   "box": "choice"
  },
  {
   "id": "ev0298-144",
   "jp": "ご一緒していいですか？",
-  "en": "",
+  "en": "Mind if I join you?",
   "box": "choice"
  }
 ]

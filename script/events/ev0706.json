@@ -2,184 +2,184 @@
  {
   "id": "ev0706-24",
   "jp": "（天珀さんと{eg}‥‥\\n　なにか起こってなければいいけど‥‥。）",
-  "en": "",
+  "en": "(Ameku-san and {eg}... I hope nothing's going on between them...)",
   "box": "message"
  },
  {
   "id": "ev0706-25",
   "jp": "やあ、天珀さん、{eg}。\\nこんにちは。",
-  "en": "",
+  "en": "Hey, Ameku-san, {eg}. Hello.",
   "box": "message"
  },
  {
   "id": "ev0706-32",
   "jp": "ふたりでなにしてたの？\\n（ほっ、別におかしなことは起きてないみたいだ。）",
-  "en": "",
+  "en": "What were you two up to? (Phew, it doesn't look like anything weird is going on.)",
   "box": "message"
  },
  {
   "id": "ev0706-33",
   "jp": "翠子先輩に、読書感想文の宿題に使う\\nオススメの本を聞いてたんす。",
-  "en": "",
+  "en": "I was askin' Suiko-senpai to recommend a book for my book report homework.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0706-34",
   "jp": "実は、熱血冒険少年漫画のノベライズを題材にしたら\\n先生に再提出を命じられまして‥‥にゃはは。",
-  "en": "",
+  "en": "Truth is, I did mine on the novelization of a hot-blooded shonen adventure manga, and got told to redo it... Nyahaha.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0706-36",
   "jp": "（あー、そりゃ再提出になるって。\\n　どんなに面白くて素晴らしいノベライズでもさ。）",
-  "en": "",
+  "en": "(Yeah, of course you'd have to redo that. No matter how fun and amazing the novelization is.)",
   "box": "message"
  },
  {
   "id": "ev0706-37",
   "jp": "で、どんな本を勧めたんだい、天珀さんは？",
-  "en": "",
+  "en": "So, what kind of book did you recommend, Ameku-san?",
   "box": "message"
  },
  {
   "id": "ev0706-38",
   "jp": "電子機器の開発者に関する自伝よ。少し昔の\\n電子デバイスの開発秘話‥‥といった所かしら。",
-  "en": "",
+  "en": "The autobiography of an electronics developer. It tells the story behind an electronic device from some time ago.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0706-39",
   "jp": "電子‥‥で‥‥ヴァイス‥‥？",
-  "en": "",
+  "en": "Electronic... de... Weiss...?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0706-40",
   "jp": "へえ、面白そうだね。{eg}が\\n読み終えたら、今度は僕が読んでみようかな。",
-  "en": "",
+  "en": "Oh, sounds interesting. Maybe I'll read it next, once {eg} is done with it.",
   "box": "message"
  },
  {
   "id": "ev0706-41",
   "jp": "そうね。いい本だから\\n{family}君にも是非読んでほしいわね。",
-  "en": "",
+  "en": "Yes. It's a good book, so I'd very much like you to read it too, {family}-kun.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0706-43",
   "jp": "わかったでヴァイスよ、{given}さん♪\\n読み終えたらお知らせするでヴァイス。",
-  "en": "",
+  "en": "Roger, de-Weiss, {given}-san♪ When I'm done readin', I'll send ya a notice, de-Weiss!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0706-44",
   "jp": "‥‥‥‥。\\n（{eg}の語尾レパートリーが１つ増えた。）",
-  "en": "",
+  "en": "...... ({eg} has added one more verbal tic to her repertoire.)",
   "box": "message"
  },
  {
   "id": "ev0706-45",
   "jp": "？\\n‥‥お知らせ‥‥デバイス？",
-  "en": "",
+  "en": "? ...A notice... device?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0706-46",
   "jp": "ねえ、江賀さん？\\nそれがそのデバイスなの？",
-  "en": "",
+  "en": "Say, Ega-san? Is that the device in question?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0706-47",
   "jp": "ヴァイスっすか？　\\n天珀先輩も使ってくれて、嬉しいでヴァイス♪",
-  "en": "",
+  "en": "De-Weiss, ya mean? You're usin' it too, Ameku-senpai! That makes me happy, de-Weiss♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0706-48",
   "jp": "‥‥嬉しいデバイス‥‥。\\n確かに性能が高いデバイスの所持は嬉しいわね。",
-  "en": "",
+  "en": "...A happy device... Certainly, one is happy to own a high-performance device.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0706-49",
   "jp": "でも、読み終えたら伝えるのは、直接でヴァイスよ。",
-  "en": "",
+  "en": "But when I'm done readin', I'll tell him direct, de-Weiss.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0706-50",
   "jp": "直接デバイス‥‥それはつまり\\n有線でデータをやり取りする機器なのかしら？",
-  "en": "",
+  "en": "A direct device... In other words, is it equipment that exchanges data over a wire?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0706-51",
   "jp": "（あれ‥‥？　なんだかふたりの会話が\\n　かみ合ってないような‥‥？）",
-  "en": "",
+  "en": "(Huh...? Is it just me, or are these two having completely different conversations...?)",
   "box": "message"
  },
  {
   "id": "ev0706-52",
   "jp": "さてっと！　使う本も決まったし、早速借りてきて\\nソッコーで読むでヴァイス～♪　ではでは～♪",
-  "en": "",
+  "en": "Welp! Book's all picked out, so I'm off to borrow it and speed-read, de-Weiss♪ Toodle-oo♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0706-54",
   "jp": "即行で読むデバイス！？\\n読書補助機能まで付いているの！？",
-  "en": "",
+  "en": "A speed-reading device!? It even has a reading assistance function!?",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0706-55",
   "jp": "小型だけれど\\n見た目以上に優秀なデバイスなのね…‥あれは。",
-  "en": "",
+  "en": "It must be compact, and yet far more capable than it looks... That device.",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0706-57",
   "jp": "（あ‥‥‥‥分かった。\\n　天珀さん、それは違うよ、うん。）",
-  "en": "",
+  "en": "(Ah...... I get it. Ameku-san, that's not it. Nope.)",
   "box": "message"
  },
  {
   "id": "ev0706-58",
   "jp": "（あの後、{eg}に、語尾にヴァイスを\\n　付けるのを止めるようにお願いした。）",
-  "en": "",
+  "en": "(Afterwards, I asked {eg} to stop putting 'de-Weiss' at the end of her sentences.)",
   "box": "message"
  },
  {
   "id": "ev0706-59",
   "jp": "（天珀さんの誤解が、\\n　これ以上こじれないように‥‥。）",
-  "en": "",
+  "en": "(So that Ameku-san's misunderstanding wouldn't get any more tangled than it already was...)",
   "box": "message"
  },
  {
   "id": "ev0706-60",
   "jp": "（でも天珀さん‥‥あんな聞き間違いを真剣に\\n　考察しだすなんて、ちょっと可愛かったな。）",
-  "en": "",
+  "en": "(But still, Ameku-san... Seriously analyzing something she misheard like that was kind of cute.)",
   "box": "message"
  },
  {
   "id": "ev0706-61",
   "jp": "（真実を知ったら恥ずかしがるのか怒りだすのか‥‥\\n　知りたいような、知りたくないような‥‥。）",
-  "en": "",
+  "en": "(If she learned the truth, would she get embarrassed, or angry...? I want to know, and yet I don't...)",
   "box": "message"
  }
 ]
