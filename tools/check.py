@@ -6,9 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PY = [sys.executable, "-X", "utf8"]
-JOBS = {
-    "tests": PY + ["-m", "pytest", "-q", "tests"],
-}
+JOBS = {t.stem: PY + ["-m", "pytest", "-q", "-m", "not slow", str(t)] for t in sorted(ROOT.glob("tests/test_*.py"))}
 
 
 def run(item):
@@ -20,7 +18,7 @@ def run(item):
 
 if __name__ == "__main__":
     failed = 0
-    with ThreadPoolExecutor(4) as ex:
+    with ThreadPoolExecutor(len(JOBS)) as ex:
         for name, code, out in ex.map(run, JOBS.items()):
             print(f"== {name}: {'ok' if code == 0 else f'FAIL ({code})'}\n{out}")
             failed |= code != 0

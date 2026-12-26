@@ -21,3 +21,28 @@ def pools(data):
             strings.append(data[start:data.index(0, start)])
         out.append((pool, tree, strings))
     return out
+
+
+def build(data, changes):
+    """The table with {(pool number, string number): new bytes} replaced; build(data, {}) == data.
+
+    Pools are written back to back (each padded to 4) with their trees unchanged: the trees name strings by number."""
+    found = pools(data)
+    unknown = [k for k in changes if not (k[0] < len(found) and k[1] < len(found[k[0]][2]))]
+    if unknown:
+        raise ValueError(f"no such string: {unknown}")
+    ends = [pool for pool, _, _ in found[1:]] + [len(data)]
+    pos = 8 + 8 * len(found)
+    offsets, parts = [], []
+    for p, ((_, tree, strings), end) in enumerate(zip(found, ends)):
+        strings = [changes.get((p, i), s) for i, s in enumerate(strings)]
+        rel, offs = 4 + 4 * len(strings), []
+        for s in strings:
+            offs.append(rel)
+            rel += len(s) + 1
+        pool = struct.pack(f"<{1 + len(offs)}I", len(offs), *offs) + b"".join(s + b"\0" for s in strings)
+        pool += bytes(-len(pool) % 4)
+        offsets += [pos, pos + len(pool)]
+        parts += [pool, data[tree:end]]
+        pos += len(pool) + end - tree
+    return b"".join([b"BIN\0", struct.pack(f"<{1 + len(offsets)}I", len(found), *offsets), *parts])

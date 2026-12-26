@@ -1,0 +1,369 @@
+[
+ {
+  "id": "b:d82bce1b.8.3",
+  "jp": "{i:ea50}{i:ea51}{i:ea52}{i:ea53}：移動{i:ea56}パラメータ表示切替{i:ea54}決定",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:d82bce1b.8.4",
+  "jp": "ここに移動します。よろしいですか？（時間は経過しません）",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:d82bce1b.8.5",
+  "jp": "ここに移動します。よろしいですか？",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:d82bce1b.8.6",
+  "jp": "はい　移動します",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:d82bce1b.8.7",
+  "jp": "いいえ　移動しません",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.5",
+  "jp": "{i:ea56}詳細{i:ea57}表示切替{i:ea54}決定{i:ea55}戻る",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.6",
+  "jp": "{i:ea56}詳細{i:ea57}表示切替{i:ea54}決定{i:ea55}戻る{i:ea5c}{i:ea5d}検索",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.8",
+  "jp": "魔法少女リリカルなのは{br}　　　　　　　　シリーズ",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.10",
+  "jp": "とある魔術の禁書目録{br}とある科学の超電磁砲",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.11",
+  "jp": "AngelBeats!{br}クドわふたー",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.12",
+  "jp": "Fate/stay night{br}Fate/hollow ataraxia",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.13",
+  "jp": "THE iDOLM@STER{br}　　　　　　シリーズ",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.14",
+  "jp": "探偵オペラ{br}　　ミルキィホームズ",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.15",
+  "jp": "劇場版マクロスＦ{br}　虚空歌姫　恋離飛翼",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.16",
+  "jp": "黄色",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.17",
+  "jp": "緑色",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.18",
+  "jp": "赤色",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.19",
+  "jp": "青色",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.20",
+  "jp": "コモン/コモンＣＸ",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.21",
+  "jp": "アンコモン",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.22",
+  "jp": "レア/レアＣＸ",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.23",
+  "jp": "Ｓレア",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.24",
+  "jp": "開封済み",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.25",
+  "jp": "体",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.26",
+  "jp": "学",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.27",
+  "jp": "幸",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.28",
+  "jp": "魅",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.29",
+  "jp": "信頼Lv",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.30",
+  "jp": "攻略数",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.32",
+  "jp": "CVPを利用して{br}カードを受け取ることができます",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.33",
+  "jp": "カードを聖櫃にささげて{br}CVPを得ることができます",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.34",
+  "jp": "まだ寄進することができないようです{br}時間を空けてお越しください",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.35",
+  "jp": "このカードを拝領しますか？",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:5545edf6.371.38",
+  "jp": "このカードを寄進しますか？",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.16",
+  "jp": "{i:ea52}{i:ea53}購入数変更{i:ea54}決定{i:ea55}戻る",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.17",
+  "jp": "選択したパックを購入しますか？",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.21",
+  "jp": "{i:ea58}{i:ea59}パック切替{i:ea56}詳細{i:ea55}終了",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.22",
+  "jp": "{i:ea58}{i:ea59}タブ切替{i:ea54}決定{i:ea55}戻る",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.23",
+  "jp": "選択したアイテムを購入しますか？",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.24",
+  "jp": "前半",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.25",
+  "jp": "後半",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.28",
+  "jp": "とある魔術の禁書目録/とある科学の超電磁砲",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.29",
+  "jp": "Angel Beats!/クドわふたー",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.31",
+  "jp": "Fate/stay night／Fate/hollow ataraxia",
+  "en": "Fate/stay night/Fate/hollow ataraxia",
+  "box": "messdatainfo",
+  "status": "auto"
+ },
+ {
+  "id": "b:a8e7fcc8.221.32",
+  "jp": "探偵オペラ ミルキィホームズ",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.33",
+  "jp": "劇場版マクロスF",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.35",
+  "jp": "枚数重視",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.36",
+  "jp": "内容重視",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.39",
+  "jp": "設定中",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.40",
+  "jp": "未設定",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.41",
+  "jp": "この条件でカードを出品しますか？",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.42",
+  "jp": "はい　出品します",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.44",
+  "jp": "出品を取りやめます",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.45",
+  "jp": "{i:ea50}{i:ea51}上下切替{i:ea56}詳細{i:ea58}{i:ea59}入札切替{i:ea54}{i:ea5b}{i:ea5a}決定{i:ea55}戻る",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.46",
+  "jp": "この入札とのトレードを確定しますか？",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.47",
+  "jp": "はい　この相手とトレードします",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.48",
+  "jp": "いいえ　トレードしません",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.49",
+  "jp": "出品を取り消します",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.50",
+  "jp": "ここには入札されていません",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.51",
+  "jp": "トレードを取り消します",
+  "en": "",
+  "box": "messdatainfo"
+ },
+ {
+  "id": "b:a8e7fcc8.221.52",
+  "jp": "入札を待ちます",
+  "en": "",
+  "box": "messdatainfo"
+ }
+]

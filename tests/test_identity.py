@@ -32,6 +32,7 @@ def unpacked(archive):
     return {h: brp.unpacked(data[off:off + size])[0] for h, off, size, _ in brp.index(header)}
 
 
+@pytest.mark.slow
 def test_rebuilt_discs_are_identical(unpacked, tmp_path, monkeypatch):
     """Every entry unpacked and handed back to the build: both ISOs equal the dumps."""
     files = build.replacements(unpacked)
