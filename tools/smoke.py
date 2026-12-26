@@ -12,7 +12,8 @@ from skill import SCRIPTS
 def run(name):
     p = subprocess.run([sys.executable, "-X", "utf8", f"{SCRIPTS}/emu.py", str(EDITIONS[name]["out"]),
                         "--out", f"work/qa/smoke/{name}", "--route", "tools/routes/boot.txt", "--smoke"],
-                       cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+                       cwd=ROOT, stdin=subprocess.DEVNULL,  # the harness has no valid stdin handle to inherit
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
     return name, p.returncode, (p.stdout + p.stderr).strip()
 
 

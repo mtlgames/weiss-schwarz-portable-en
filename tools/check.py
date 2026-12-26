@@ -13,7 +13,8 @@ JOBS = {
 
 def run(item):
     name, cmd = item
-    p = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    p = subprocess.run(cmd, cwd=ROOT, stdin=subprocess.DEVNULL,  # the harness has no valid stdin handle to inherit
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
     return name, p.returncode, (p.stdout + p.stderr).strip()
 
 
