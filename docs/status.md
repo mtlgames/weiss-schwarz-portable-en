@@ -2,15 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool next (phase 1 recon done 2026-12-27). The builds are still unmodified copies.
-- **Done:** repo wired; both editions build and cold-boot to the title menu. Recon recorded in `docs/re/`
-  (start at `README.md`): archives, Lua chunks, BIN tables, EBOOT strings, INSTALL.BIN, graphics-text survey.
-  Tools: `tools/brp.py unpack`, `luac.py`, `bin_format.py`, `pgd.py`, `gfx_sheets.py`; `tests/test_recon.py`.
-  No earlier fan patch found (web search).
-- **Next (phase 2, debug tool):**
-  - Reach every mode from a cold boot: story routes, events, tutorial, free fight, deck edit, card list, shop,
-    collection, options. Menus and story flow are Lua (`work/unpacked/*.luac`): a warp may be a patched boot script
-    or EBOOT change (`CORESTART.LUA` is named in the EBOOT). A string viewer must show any string in the game's box.
+- **Phase:** 3. Identity build next (phases 1-2 done 2026-12-27). The builds are still unmodified copies.
+- **Done:** repo wired; both editions build and cold-boot to the title menu. Recon in `docs/re/` (start at
+  `README.md`). No earlier fan patch found (web search). Debug tool (`docs/re/debug.md`): `tools/debug/warp.py`
+  reaches any screen or event from a cold boot (33 scenes in `scenes.tsv`), `viewer.py` shows any string in the
+  game's dialogue box, `regen.py` proves both. The archive's name hash is solved (`tools/brp.py names`).
+- **Next (phase 3, identity build):** unpack and repack `__FINAL.BRP`/`_FINAL.BRH` (and INSTALL.BIN) with no edits,
+  byte-identical, as a test; `tools/build.py` should go through that repack. Also boot a changed file to settle the
+  BRH fourth word (`docs/re/archive.md`).
+- **Seen in the viewer:** the system font draws Latin text readably at about 8 px a character in the dialogue box
+  (one 63-character row was cut at the box edge): font and line widths are phase 5's decision.
 - **Scale (for planning):** about 27,000 unique strings / 770,000 Japanese characters (Lua 634k, BIN 53k, EBOOT
   85k), about 1,147 cards with text printed on three image sizes, and 518 UI textures.
 - **For later phases:** corrupt-and-boot test of the BRH fourth word (phase 3); extend `gim.py` for 1,241

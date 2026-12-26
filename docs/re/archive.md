@@ -14,8 +14,9 @@ size, fourth word. FINAL has n = 11,396, and the files cover the whole BRP.
 - Fourth word: not a checksum of the content (67 groups of identical files all have different values; no
   CRC/Adler/sum/MD5/SHA-1 match). Meaning unknown. **guess:** it need not change when a file does; prove it with a
   corrupt-and-boot test in the identity/marker phases.
-- Name hash: function unknown (tried CRC, djb2, sdbm, FNV, multiplicative, over names found in BIN tables and the
-  EBOOT). Not needed while the build replaces files by their index entry.
+- Name hash: **verified** (read from the game's own table in RAM; matches the scripts it loads): CRC-32 of the
+  upper-case path, polynomial 0x04C11DB7, MSB first, init 0, result inverted (`brp.name_hash`).
+  `python -X utf8 tools/brp.py names` recovers 8,474 of the 11,396 paths into `work/names.tsv`.
 
 ## FINAL contents - verified (all unpacked into `work/unpacked/<hash>.<kind>`)
 | Kind | Count | Notes |

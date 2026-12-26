@@ -1,9 +1,11 @@
 """The game's BRH/BRP archives (docs/re/archive.md).
 
     python -X utf8 tools/brp.py unpack [weiss|schwarz]   # every FINAL entry, gzip unpacked, into work/unpacked/
+    python -X utf8 tools/brp.py names                    # paths recovered from the unpacked data -> work/names.tsv
 
 The file names (`<name hash>.<kind>`) fix the GIM keys in docs/re/graphics.tsv: don't change the scheme."""
 import gzip
+import re
 import struct
 import sys
 
@@ -11,6 +13,72 @@ import iso9660
 from editions import EDITIONS, ROOT
 
 FILES = "/PSP_GAME/USRDIR/FILES/"
+
+
+def _crc_table():
+    table = []
+    for i in range(256):
+        c = i << 24
+        for _ in range(8):
+            c = (c << 1 ^ 0x04C11DB7 if c & 0x80000000 else c << 1) & 0xFFFFFFFF
+        table.append(c)
+    return table
+
+
+_CRC = _crc_table()
+
+
+def _feed(c, text):
+    for x in text.encode("cp932"):
+        c = (c << 8 & 0xFFFFFFFF) ^ _CRC[c >> 24 ^ x]
+    return c
+
+
+def name_hash(path):
+    """The BRH key of a path: CRC-32 (MSB first, init 0, inverted) of its upper-case form."""
+    return _feed(0, path.upper()) ^ 0xFFFFFFFF
+
+
+def names():
+    """-> {hash: path} for every FINAL entry whose path can be rebuilt from strings in the unpacked data."""
+    hashes = {h for h, _, _, _ in index(read_disc("weiss", "_FINAL.BRH"))}
+    words = set()
+    blobs = [p.read_bytes() for p in (ROOT / "work/unpacked").iterdir() if p.suffix in (".luac", ".bin", ".BIN")]
+    blobs.append((ROOT / "work/eboot/Weiss.elf").read_bytes())
+    for blob in blobs:
+        words.update(m.decode() for m in re.findall(rb"[A-Za-z0-9_][A-Za-z0-9_./]{1,79}", blob))
+    words = {w.upper() for w in words}
+    words |= {"LUA/SPOTSHOP.LUA", "LUA/SPOTCOFFINROOM.LUA"}  # built at run time from the school map's spot id
+    dirs = {w[:w.rfind("/") + 1] for w in words if "/" in w} | {""}
+    stems = {w.rsplit("/", 1)[-1].split(".")[0] for w in words} - {""}
+    exts = {"." + w.rsplit(".", 1)[1] for w in words if re.search(r"\.[A-Z0-9]{3}$", w)}
+    found = {}
+
+    def attempt(d, tails):
+        state = _feed(0, d)
+        for t in tails:
+            h = _feed(state, t) ^ 0xFFFFFFFF
+            if h in hashes:
+                found[h] = d + t
+
+    # every literal path, then every literal file name in every directory
+    literal = {w.rsplit("/", 1)[-1] for w in words if "." in w}
+    for d in dirs:
+        attempt(d, literal)
+    attempt("", words)
+    # then stems with numbers, only in directories and extensions that already hit
+    # (bases come from names that already hit: every string's digits would take hours)
+    numbered = {}
+    for n in found.values():
+        d, _, tail = n.rpartition("/")
+        stem, _, ext = tail.partition(".")
+        base = stem.rstrip("0123456789")
+        width = len(stem) - len(base)
+        numbered.setdefault((d + "/" if d else "", "." + ext), set()).update([(base, max(width, 1))])
+    numbered.setdefault(("LUA/EVENT/", ".LUA"), set()).add(("EVENT", 4))
+    for (d, ext), bases in numbered.items():
+        attempt(d, [f"{b}{i:0{w}d}{ext}" for b, w in bases for i in range(10 ** min(w + 1, 4))])
+    return found
 
 
 def index(brh):
@@ -50,6 +118,12 @@ def unpacked(data):
 
 
 def main(argv):
+    if argv == ["names"]:
+        found = names()
+        rows = "".join(f"{h:08x}\t{n}\n" for h, n in sorted(found.items(), key=lambda x: x[1]))
+        (ROOT / "work/names.tsv").write_text(rows, encoding="utf-8")
+        print(len(found), "names -> work/names.tsv")
+        return
     if not argv or argv[0] != "unpack":
         sys.exit(__doc__)
     out = ROOT / "work/unpacked"
