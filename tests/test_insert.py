@@ -33,7 +33,7 @@ def texts():
     table, out = fit.budgets(), {}
     script = extract.existing()
     for n, e in enumerate(e for name in sorted(script) for e in script[name]):
-        if e["box"] not in insert.KEEP_BOXES:
+        if e["box"] not in insert.JAPANESE:
             out[e["jp"]] = fit.ruler(e, insert.tag(n), table) or insert.marker_text(e, insert.tag(n))
     return out
 
@@ -74,9 +74,19 @@ def test_every_reference_reads_the_new_string(patched, texts):
             continue
         for ref in refs[at]:
             assert address(old, ref) == at
-            assert text_at(new, address(new, ref)) == expected(texts, raw), (hex(at), ref)
+            want = raw if at in eboot.NAME_SEARCHES else expected(texts, raw)
+            assert text_at(new, address(new, ref)) == want, (hex(at), ref)
             seen += 1
     assert seen > 3000
+
+
+def test_a_cards_name_is_followed_by_the_japanese_one(patched, texts):
+    """The name list of a card in battle takes the second one, so names are matched as in the original."""
+    old, refs, new = patched
+    for at, fields in eboot.cards(old, refs):
+        raw, name = old.cstr(fields[2]), new.word(at + 8)
+        assert text_at(new, name) == expected(texts, raw)
+        assert text_at(new, name + len(text_at(new, name)) + 1) == raw
 
 
 def test_a_string_reached_through_several_luis(patched, texts):
@@ -97,7 +107,7 @@ def test_keywords_stay(patched):
     old, _, new = patched
     for at in range(*eboot.KEYWORDS, 4):
         assert text_at(new, new.word(at)) == old.cstr(old.word(at))
-    scripts = {e["jp"] for es in extract.existing().values() for e in es if e["box"] in insert.JAPANESE}
+    scripts = {e["jp"] for es in extract.existing().values() for e in es if e["box"] in ("keyword", "unused")}
     assert not scripts & set(insert.english(extract.existing()))
 
 
@@ -105,7 +115,10 @@ def test_code_changes_only_where_meant(patched):
     old, refs, new = patched
     changed = {at for at in range(0, eboot.TEXT[0] & ~3, 4) if old.word(at) != new.word(at)}
     meant = {at for at, _, _ in ebootw.WRAP} | {ebootw.NAME_SLOT[0]} | set(range(0x1BDE8, 0x1BE98, 4))
-    meant |= {at for found in refs.values() for ref in found for at in ref[1:]}
+    meant |= {at for at, _, _ in (*ebootw.NAME_CODE, *ebootw.NAME_CALLS)}
+    relocated = {at for found in refs.values() for ref in found for at in ref[1:]}
+    assert not relocated & {at for at, _, _ in ebootw.NAME_CODE}
+    meant |= relocated
     assert changed <= meant, sorted(map(hex, changed - meant))
     assert all(new.word(at) == word for at, _, word in (*ebootw.WRAP, ebootw.NAME_SLOT))
 
@@ -124,9 +137,11 @@ def test_tables_and_scripts_hold_the_new_strings(archive, texts):
     for h, (data, kind) in files.items():
         new = changed.get(h, data)
         if kind == "luac":
-            pairs = [(a["const"], b["const"]) for a, b in zip(luac.functions(luac.parse(data)),
-                                                              luac.functions(luac.parse(new)), strict=True)]
-            pairs = [([v for t, v in a if t == 4], [v for t, v in b if t == 4]) for a, b in pairs]
+            pairs = []
+            for a, b in zip(luac.functions(luac.parse(data)), luac.functions(luac.parse(new)), strict=True):
+                searched = luatext.name_searches(a)
+                assert all(a["const"][i] == b["const"][i] for i in searched)
+                pairs.append([[v for i, (t, v) in enumerate(f["const"]) if t == 4 and i not in searched] for f in (a, b)])
         elif kind in ("bin", "gz.BIN"):
             pairs = [(a, b) for (_, _, a), (_, _, b) in zip(bin_format.pools(data), bin_format.pools(new), strict=True)]
         else:
@@ -136,6 +151,48 @@ def test_tables_and_scripts_hold_the_new_strings(archive, texts):
                 assert b == (expected(texts, a) if luatext.japanese(a) else a)
                 replaced += a != b
     assert replaced > 30000
+
+
+def test_card_effects_select_the_same_cards():
+    """Every search of the scripts by name, trait or whole name, on both editions of the text: the original's cards."""
+    files, names = extract.load()
+    english = insert.english(extract.existing())
+    old = eboot.Elf(eboot.load("weiss"))
+    new = eboot.Elf(insert.executable("weiss", english).finish())
+    records = [at for at, _ in eboot.cards(old, old.refs())]
+
+    def card(elf, at):
+        """What the game puts in the name list and the trait list of a card in battle."""
+        name = text_at(elf, elf.word(at + 8))
+        if elf is new:
+            name = text_at(elf, elf.word(at + 8) + len(name) + 1)
+        return name, [t for t in (text_at(elf, elf.word(at + 4 * i)) for i in (6, 7)) if t]
+
+    def selected(cards, kind, what):
+        match = {1: lambda name, traits: any(t.startswith(what) for t in traits),
+                 2: lambda name, traits: what in name, 34: lambda name, traits: what == name}[kind]
+        return {n for n, (name, traits) in enumerate(cards) if match(name, traits)}
+
+    def string(chunk, path, i):
+        for n in path:
+            chunk = chunk["protos"][n]
+        return chunk["const"][i][1]
+
+    named = {e["jp"] for es in extract.existing().values() for e in es if e["box"] in ("key", "card-name") and e["en"]}
+    before, after, seen = [card(old, at) for at in records], [card(new, at) for at in records], set()
+    effects = {h: (data, kind) for h, (data, kind) in files.items() if kind == "luac" and b"EXTRACTION" in data}
+    changed = insert.scripts(effects, insert.Lookup(english), names)
+    for h, (data, _) in effects.items():
+        chunk = luac.parse(changed.get(h, data))
+        for path, i, a, uses, _ in luatext.constants(data):
+            for m in filter(None, (re.fullmatch(re.escape(luatext.SEARCH) + r"\((1|2|34)\)#5", u) for u in uses)):
+                kind, b = int(m[1]), string(chunk, path, i)
+                if (kind, a, b) not in seen:
+                    seen.add((kind, a, b))
+                    assert kind == 1 or textcodec.decode(a) in named, a.decode("cp932")  # an entry of its own, as a name
+                    assert selected(before, kind, a) == selected(after, kind, b), (names[h], a.decode("cp932"), b)
+    assert {textcodec.decode(a) for _, a, _ in seen} >= {"凛", "士郎", "なのは", "愛", "舞", "椎菜"} and len(seen) > 150
+    assert (1, "愛".encode("cp932"), b"Love") in seen and (2, *["愛".encode("cp932")] * 2) in seen
 
 
 def test_a_scene_line_holds_in_its_scene_only_and_corrects_the_speaker():

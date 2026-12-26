@@ -3678,7 +3678,7 @@
  {
   "id": "a:533",
   "jp": "{i:ea41} 他のあなたのカード名に「涼」を含むキャラすべてに、レベルを＋1。",
-  "en": "{i:ea41} All your other characters with \"Ryo\" in the card name get +1 level.",
+  "en": "{i:ea41} All your other characters with \"Ryo\" or \"Suzumiya\" in the card name, and \"Suzuka Yukino as Pac-Man\", get +1 level.",
   "box": "ability",
   "card": "IM/SE04-15"
  },
@@ -3692,7 +3692,7 @@
  {
   "id": "a:535",
   "jp": "{i:ea40} [① あなたの山札の上から1枚をクロック置場に置く] このカードが舞台から控え室に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室のカード名に「愛」を含むキャラを1枚選び、手札に戻す。",
-  "en": "{i:ea40} [(1) Put the top card of your deck into your clock] When this card is put into the waiting room from the stage, you may pay the cost. If you do, choose 1 character with \"Ai\" in the card name in your waiting room, and return it to your hand.",
+  "en": "{i:ea40} [(1) Put the top card of your deck into your clock] When this card is put into the waiting room from the stage, you may pay the cost. If you do, choose 1 character with the word \"Ai\" in the card name (also \"Kud, Cute Girlfriend\", but not \"Ai-kun\") in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "IM/SE04-16"
  },
@@ -3706,7 +3706,7 @@
  {
   "id": "a:537",
   "jp": "{i:ea41} このカードのパワーを＋Ｘ。Ｘは他のあなたのカード名に「愛」を含むキャラの中でレベルが1番高いキャラのレベル×500に等しい。",
-  "en": "{i:ea41} This card gets +X power. X is equal to the level of your highest-level other character with \"Ai\" in the card name x500.",
+  "en": "{i:ea41} This card gets +X power. X is equal to the level of your highest-level other character with the word \"Ai\" in the card name (also \"Kud, Cute Girlfriend\", but not \"Ai-kun\") x500.",
   "box": "ability",
   "card": "IM/SE04-18"
  },
@@ -3727,7 +3727,7 @@
  {
   "id": "a:540",
   "jp": "{i:ea41} 他のあなたのカード名に「愛」か「舞」を含むキャラすべてに、パワーを＋500し、『{i:ea40} アンコール ［②］』を与える。",
-  "en": "{i:ea41} All your other characters with \"Ai\" or \"Mai\" in the card name get +500 power and \"{i:ea40} Encore [(2)]\".",
+  "en": "{i:ea41} All your other characters with the word \"Ai\" or \"Mai\" in the card name (also \"Kud, Cute Girlfriend\", \"Cinque, Bomber of Dancing Blades\" and \"Sheryl, Alto's Sickbed Visit\", but not \"Ai-kun\") get +500 power and \"{i:ea40} Encore [(2)]\".",
   "box": "ability",
   "card": "IM/SE04-19"
  },
@@ -3755,7 +3755,7 @@
  {
   "id": "a:544",
   "jp": "{i:ea41} あなたの思い出が2枚以上なら、 他のあなたのカード名に「愛」を含むキャラすべてに、『{i:ea40} アンコール ［手札のキャラを1枚控え室に置く］』を与え、このカードは『{i:ea40} アンコール ［手札のキャラを1枚控え室に置く］』を得る。",
-  "en": "{i:ea41} If there are 2 or more cards in your memory, all your other characters with \"Ai\" in the card name get \"{i:ea40} Encore [Put a character from your hand into the waiting room]\", and this card gets \"{i:ea40} Encore [Put a character from your hand into the waiting room]\".",
+  "en": "{i:ea41} If there are 2 or more cards in your memory, all your other characters with the word \"Ai\" in the card name (also \"Kud, Cute Girlfriend\", but not \"Ai-kun\") get \"{i:ea40} Encore [Put a character from your hand into the waiting room]\", and this card gets \"{i:ea40} Encore [Put a character from your hand into the waiting room]\".",
   "box": "ability",
   "card": "IM/SE04-23"
  },
@@ -3782,7 +3782,7 @@
  {
   "id": "a:548",
   "jp": "{i:ea41} 他のあなたのカード名に「涼」を含むキャラすべてに、パワーを＋500。",
-  "en": "{i:ea41} All your other characters with \"Ryo\" in the card name get +500 power.",
+  "en": "{i:ea41} All your other characters with \"Ryo\" or \"Suzumiya\" in the card name, and \"Suzuka Yukino as Pac-Man\", get +500 power.",
   "box": "ability",
   "card": "IM/SE04-26"
  },
@@ -3824,7 +3824,7 @@
  {
   "id": "a:554",
   "jp": "{i:ea42} [他のあなたのキャラを2枚{i:ea46}する] あなたは自分のカード名に「愛」を含むキャラを1枚選び、そのターン中、ソウルを＋1し、このカードのパワーを＋1000。",
-  "en": "{i:ea42} [{i:ea46} 2 of your other characters] Choose 1 of your characters with \"Ai\" in the card name, and that character gets +1 soul and this card gets +1000 power until end of turn.",
+  "en": "{i:ea42} [{i:ea46} 2 of your other characters] Choose 1 of your characters with the word \"Ai\" in the card name (also \"Kud, Cute Girlfriend\", but not \"Ai-kun\"), and that character gets +1 soul and this card gets +1000 power until end of turn.",
   "box": "ability",
   "card": "IM/SE04-31"
  },
@@ -5813,7 +5813,7 @@
  {
   "id": "a:842",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは自分のカード名に「桜」を含むキャラを1枚選び、控え室に置く。",
-  "en": "{i:ea40} When this card is placed on the stage from your hand, choose 1 of your characters with \"Sakura\" in the card name, and put it into your waiting room.",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, choose 1 of your characters with \"Sakura\" in the card name (also \"Sharo on a Cherry-Lined Path\"), and put it into your waiting room.",
   "box": "ability",
   "card": "FS/S03-051S"
  },
@@ -5931,7 +5931,7 @@
  {
   "id": "a:859",
   "jp": "{i:ea41} 他のあなたのカード名に「桜」を含むキャラすべてに、パワーを＋500。",
-  "en": "{i:ea41} All your other characters with \"Sakura\" in the card name get +500 power.",
+  "en": "{i:ea41} All your other characters with \"Sakura\" in the card name (also \"Sharo on a Cherry-Lined Path\") get +500 power.",
   "box": "ability",
   "card": "FS/S03-013"
  },

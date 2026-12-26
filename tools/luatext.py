@@ -7,8 +7,11 @@ import struct
 import luac
 import luadis
 
-# calls whose string argument selects cards by name or trait: it must match the EBOOT's card text
-KEY_CALLS = ("WSBATTLEFIELD.EXTRACTION", "WSBATTLEFIELD.ADDDISTINCTION", "WSBATTLEFIELD.ADDCARDNAME")
+# Calls whose string argument selects cards. EXTRACTION(0, step, kind, string ...) (0x65dac) by its third argument: 1 the
+# start of a trait, 2 a piece of a card's name, 3 a keyword, 34 a whole name. ADDCARDNAME gives a card one more name to be
+# found by, ADDDISTINCTION one more trait, which is also drawn.
+SEARCH, ADD_NAME, ADD_TRAIT = (f"call:com:WSBATTLEFIELD.{c}" for c in ("EXTRACTION", "ADDCARDNAME", "ADDDISTINCTION"))
+NAME_KINDS, TRAIT_KIND = (2, 34), 1
 
 
 def japanese(value):
@@ -91,6 +94,9 @@ def _function(f, path, out):
             args = [reg.get(r) for r in range(a + 1, a + b if b else a + 12)]
             if label == "be.com":
                 label = "com:" + ".".join(text(r) for r in args[:2])
+                if "call:" + label == SEARCH:
+                    kind = args[4] if len(args) > 4 else None
+                    label += f"({_value(f, kind[1]):g})" if kind and kind[0] == "k" else "(?)"
             for n, r in enumerate(args):
                 use(r, f"call:{label}#{n}")
             for r in [r for r in reg if r >= a]:
@@ -123,6 +129,26 @@ def constants(chunk):
     return out
 
 
+def _is_name_search(use):
+    return use.startswith((ADD_NAME, *(f"{SEARCH}({n})" for n in NAME_KINDS)))
+
+
+def name_searches(f):
+    """The indexes of a function's constants that look for cards by name: they stay Japanese in the build."""
+    if not any(v in (b"EXTRACTION", b"ADDCARDNAME") for _, v in f["const"]):
+        return set()
+    out = []
+    _function({**f, "protos": []}, (), out)
+    found = set()
+    for _, i, raw, uses, _ in out:
+        searches = [_is_name_search(u) for u in uses]
+        if any(u.startswith(SEARCH + "(?)") for u in uses) or any(searches) and not all(searches):
+            raise ValueError(f"{raw.decode('cp932')}: used for more than a search by name: {sorted(uses)}")
+        if any(searches):
+            found.add(i)
+    return found
+
+
 def box(uses):
     """The kind of on-screen place a constant goes to, from its uses."""
     def has(*prefixes):
@@ -136,7 +162,9 @@ def box(uses):
         return "name"
     if has("global:namelist"):
         return "credits"
-    if has(*[f"call:com:{c}" for c in KEY_CALLS]):
+    if has(f"{SEARCH}({TRAIT_KIND})", ADD_TRAIT):
+        return "card-trait"
+    if has(SEARCH, ADD_NAME):
         return "key"
     if has("global:targetcardtext", "global:cardtext"):
         return "ability"

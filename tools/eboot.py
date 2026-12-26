@@ -22,7 +22,8 @@ RECORD_FIELDS = ((5, "b", 0x163768), (6, "b", 0x163774), (7, "b", 0x163778), (8,
                  (14, "<h", 0x163BE0), (16, "<h", 0x163ED8))
 UNUSED_PIECES = 4  # pieces of ABILITIES no record names (tests/test_extract.py)
 CHOICES = (0x14AE2C, 0x14B1FC)  # battle prompts' option labels
-NAME_PARTS = (0x140C88, 0x140CF4, 0x140D00)  # searched for in card names (0x6404c): the English must be part of them
+# Names 0x64040-0x640dc looks for in a card's name in battle: they stay Japanese, as the names it looks in do (ebootw.py)
+NAME_SEARCHES = (0x140C70, 0x140C88, 0x140CDC, 0x140CF4, 0x140D00)
 # A card's trigger mark, only compared with the value a card search sends (the search window is a picture). "None" comes
 # first: scripts draw that word elsewhere, so it is translated in both places.
 TRIGGER_NONE, TRIGGER_MARKS = 0x141330, range(0x141338, 0x141361)

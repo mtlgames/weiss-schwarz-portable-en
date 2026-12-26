@@ -59,7 +59,19 @@ def test_card_names_keep_the_names_effects_search_for(repo):
     batches.merge({"e:1": "Sakura"}, False)
     assert problems("e:2", "Matou Sakura") == []
     assert problems("e:2", "Miss Matou") == ["card effects look for 'Sakura' in this name"]
+    assert problems("e:3", "Sharo Among Cherry Trees") == ["card effects look for 'Sakura' in this name"]
+    (repo / "script/exceptions.tsv").write_text("e:3\tcard effects look for 'Sakura'\tcherry trees\n", encoding="utf-8")
+    batches.exceptions.cache_clear()
     assert problems("e:3", "Sharo Among Cherry Trees") == []
+
+
+def test_card_names_read_as_a_searched_name_only_when_they_are_found(repo, monkeypatch):
+    monkeypatch.setattr(batches, "name_keys", lambda: {"椎菜": "Shiina", "舞": "Mai"})
+    monkeypatch.setattr(batches, "card_names", lambda: {"椎名": "Shiina", "佐倉 舞": "Mai Sakura"})
+    card = lambda jp, en: batches.game_problems({"jp": jp, "box": "card-name"}, en)
+    assert card("メイド 椎名", "Shiina, Maid") == ["reads as 'Shiina', but card effects that look for 椎菜 do not find it"]
+    assert card("メイド", "Maid") == []  # Mai is no word of its own there
+    assert card("水原 舞", "Mai Sakura") == ["the card 佐倉 舞 has the same English"]
 
 
 def test_traits_stay_apart(repo, monkeypatch):
@@ -86,6 +98,9 @@ def test_honorifics_after_the_hero_stay(repo):
     assert batches.game_problems(lord, "My thanks, {given}!") == ["{given}殿 needs {given}-dono"]
     full = {"jp": "{family}{given}君のことが", "box": "message"}
     assert batches.game_problems(full, "You, {given} {family}-kun, are the one.") == []
+    envelope = {"jp": "{family}　{given}　殿", "box": "message"}
+    assert batches.game_problems(envelope, "To {given} {family}-dono:") == []
+    assert batches.game_problems(envelope, "To {given} {family}:") == ["{given}殿 needs {given}-dono"]
 
 
 def test_batches_follow_the_chapters(repo):

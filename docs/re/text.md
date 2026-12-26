@@ -28,9 +28,20 @@ it and keeps the English. Tags (`tools/textcodec.py`): `\n`, `{br}` (§), `{page
 `{i:eaXX}` (glyph codes), `{given} {family} {p1} {p2} {eg} {kishi}` (name placeholders). A rerun carries `en`,
 `status`, `note`, `max`, `dup`.
 
-Box `key` (22 strings): card-name fragments that card effects search for. Their English must be a substring of the
-English card names it selects (`batches.py check` tests it). Trait and card-name strings the scripts search for in full
-share the EBOOT entry, so translating that entry translates both (`insert.py` feeds one table to Lua, BIN and EBOOT).
+Box `key` (26 strings): pieces of card names that card effects search for. They stay Japanese in the build (below); the
+English is what the ability texts quote. A key has an entry of its own even where the same Japanese is something else:
+愛 is the trait "Love" and the name "Ai". Trait strings share one entry between Lua and EBOOT, so both are translated.
+
+**How effects find cards** (`WSBATTLEFIELD.EXTRACTION`, 0x65dac; the string's meaning is the argument before it):
+1 = start of a trait, 2 = piece of a card's name, 34 = whole name, 3 = keyword. The traits select the same cards in
+English. Names don't (椎菜 and 椎名 are both Shiina, "Maid" holds "Mai"), so names are matched in Japanese: the build
+stores each card's name as English, NUL, Japanese; a card in battle (object + 0x1c: list of names) gets the Japanese one,
+the scripts and five constants of the program (`eboot.NAME_SEARCHES`) search in Japanese, and the five places that hand a
+name on to be drawn read the English from the card table (`ebootw.NAME_CODE`, `NAME_CALLS`). **Verified** offline for
+every search (`test_card_effects_select_the_same_cards`) and in a fight (`tools/debug/namecheck.py`).
+The Japanese also finds a kanji inside another word (涼 "Ryo" in 涼宮 "Suzumiya"). `batches.py check` reports each card
+whose English and Japanese disagree about a key; `script/exceptions.tsv` says why it is right, and the abilities name
+such characters.
 Box `keyword`: values a card search or effect compares with the EBOOT's copy and nothing draws (応援, trigger marks such
 as ☆ and 溜) stay Japanese; the search window itself is a picture. Box `unused`: debug and dead text.
 
@@ -93,8 +104,7 @@ get the ASCII shape. FONTDEFAULT and FONTSTORY1 have no backslash at all: the li
 78%), under the codes of the half-width katakana U+FF61-FF9F: one byte each in cp932, no glyph and no text used them. They
 take the places of 63 kanji the English text never shows, since a font must keep its number of glyphs. The script holds
 plain letters; `fit.drawn` turns a text into narrow ones at build time when it belongs to a list or label group
-(`fit.NARROW`), overflows in the normal letters and fits in the narrow ones. Names the game searches for (`card-name`
-pieces with a key) stay normal. Seen in the game's own dialogue box with `tools/debug/viewer.py --tsv`.
+(`fit.NARROW`), overflows in the normal letters and fits in the narrow ones. Seen in the game's own dialogue box with `tools/debug/viewer.py --tsv`.
 
 ## Boxes - verified (`docs/boxes.tsv`, a shot of each in `docs/boxes/`)
 Scripts draw with `be.com("FONT","SET",box,text)`; a box is a `FONTINFO` record of a BIN table: font, canvas width and

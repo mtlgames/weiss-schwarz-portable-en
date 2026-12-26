@@ -116,7 +116,7 @@ def eboot_sources(data):
         if eboot.PLACEHOLDER_VALUES[0] <= at < eboot.PLACEHOLDER_VALUES[1]:
             yield "names", {"id": f"e:{at:x}", "data": s, "box": "name"}
         else:
-            box = ("choice" if at in choices else "key" if at in eboot.NAME_PARTS else "unused" if at in eboot.DEBUG
+            box = ("choice" if at in choices else "key" if at in eboot.NAME_SEARCHES else "unused" if at in eboot.DEBUG
                    else "keyword" if at in eboot.TRIGGER_MARKS else "ui" if at == eboot.TRIGGER_NONE else "system")
             yield "eboot/system", {"id": f"e:{at:x}", "data": s, "box": box}
 
@@ -173,14 +173,22 @@ def auto_english(jp):
     return en if drawable and en != jp else ""
 
 
+def same(box, jp):
+    """Strings of the game with the same value share one entry."""
+    return box == "key", jp
+
+
 def entries(found=None):
     """-> {script file: [entry]}."""
-    seen, out = set(), {}
+    seen, whole, out = set(), set(), {}
     for name, s in found or sources():
         jp = textcodec.decode(s["data"])
-        if jp in seen or not has_text(jp):
+        if s["box"] == "card-name":
+            whole.add(jp)
+        # a piece of a name has an entry of its own beside the same Japanese elsewhere: 愛 is the trait Love and the name Ai
+        if same(s["box"], jp) in seen or not has_text(jp) or s["box"] == "key" and jp in whole:
             continue
-        seen.add(jp)
+        seen.add(same(s["box"], jp))
         entry = {"id": s["id"], "jp": jp, "en": "", "box": s["box"]}
         if s.get("speaker"):
             speaker = textcodec.decode(s["speaker"])
@@ -208,14 +216,14 @@ def scene_lines():
 
 def merged(fresh, old):
     """`fresh` with the English of `old`; -> (entries, translated Japanese that no source has any more)."""
-    done = {e["jp"]: e for es in old.values() for e in es if e.get("en") and e.get("status") != "auto"}
+    done = {same(e["box"], e["jp"]): e for es in old.values() for e in es if e.get("en") and e.get("status") != "auto"}
     for es in fresh.values():
         for e in es:
-            if prior := done.pop(e["jp"], None):
+            if prior := done.pop(same(e["box"], e["jp"]), None):
                 e.update({k: prior[k] for k in KEEP if k in prior})
                 if "status" not in prior:
                     e.pop("status", None)
-    return fresh, sorted(done)
+    return fresh, sorted(jp for _, jp in done)
 
 
 def main(argv):

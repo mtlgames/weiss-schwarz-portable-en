@@ -1,8 +1,26 @@
 [
  {
+  "id": "cardeffect_paycost_paycost0054-31",
+  "jp": "凛",
+  "en": "Rin",
+  "box": "key"
+ },
+ {
+  "id": "cardeffect_paycost_paycost0056-31",
+  "jp": "士郎",
+  "en": "Shirou",
+  "box": "key"
+ },
+ {
   "id": "cardeffect_texteffect_texteffect0007-28",
   "jp": "八神",
   "en": "Yagami",
+  "box": "key"
+ },
+ {
+  "id": "cardeffect_texteffect_texteffect0038-28",
+  "jp": "なのは",
+  "en": "Nanoha",
   "box": "key"
  },
  {
@@ -63,6 +81,12 @@
   "id": "cardeffect_texteffect_texteffect0439-28",
   "jp": "涼",
   "en": "Ryo",
+  "box": "key"
+ },
+ {
+  "id": "cardeffect_texteffect_texteffect0440-29",
+  "jp": "愛",
+  "en": "Ai",
   "box": "key"
  },
  {

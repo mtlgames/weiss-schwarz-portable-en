@@ -44,6 +44,38 @@ WRAP = [  # address, old instruction, new instruction
 # is ever read back as text). The picture's 256 by 16 pixels stay a limit: fit.py's name boxes are all narrower.
 NAME_SLOT = (0x109C8, 0x02313021, 0x24060020)  # addu a2, s1, s1 -> li a2, 32
 
+# Card effects look for pieces of card names, which English cannot copy (椎菜 and 椎名 are both Shiina). So a card's name is
+# stored as English, NUL, Japanese; the name list of a card in battle (object + 0x1c) gets the Japanese, and the scripts
+# search with their Japanese strings. The five places that hand a name on to be drawn take the English from the card table.
+# The code sits in accessors nothing calls (0xeb9d4-0xeba1f); the words left out are the four the loader relocates.
+DRAWN_NAME, HIDDEN_NAME, SAME = 0xEB9D4, 0xEBA0C, 0xD7460  # SAME: jr ra; move v0, a0
+NAME_CODE = [  # address, old instruction, new instruction
+    # DRAWN_NAME(card object): the name field of its record, 0x14c108 + 60 * (short at 0x14b4d0 + 2 * object[0xc])
+    (0xEB9D8, 0x00A52821, 0x8C85000C),  # lw a1, 12(a0)
+    (0xEB9E0, 0x00A62821, 0x00052840),  # sll a1, a1, 1
+    (0xEB9E4, 0x84A50000, 0x00A62821),  # addu a1, a1, a2
+    (0xEB9EC, 0x00053980, 0x84A50000),  # lh a1, 0(a1)
+    (0xEB9F0, 0x00052880, 0x00053980),  # sll a3, a1, 6
+    (0xEB9F4, 0x00E52823, 0x00052880),  # sll a1, a1, 2
+    (0xEB9FC, 0x00A62821, 0x00E52823),  # subu a1, a3, a1
+    (0xEBA00, 0x03E00008, 0x00A62821),  # addu a1, a1, a2
+    (0xEBA04, 0xAC850000, 0x03E00008),  # jr ra
+    (0xEBA08, 0x8C840000, 0x8CA20008),  # lw v0, 8(a1)
+    # HIDDEN_NAME(place, name): 0xd73e8, which stores a string there, with what follows the name's NUL
+    (0xEBA0C, 0x03E00008, 0x90A60000),  # lbu a2, 0(a1)
+    (0xEBA10, 0x8C820000, 0x14C0FFFE),  # bnez a2, 0xeba0c
+    (0xEBA14, 0x8C840000, 0x24A50001),  # addiu a1, a1, 1
+    (0xEBA18, 0x03E00008, 0x1000AE73),  # b 0xd73e8
+    (0xEBA1C, 0x8C820004, 0),
+]
+NAME_CALLS = [  # address of a jal, old target, new target
+    (0x57A74, 0xD73E8, HIDDEN_NAME),
+    *((at, old, new) for site in ((0x5ADDC, 0x5ADE8, 0x5ADF0), (0x5DE80, 0x5DE88, 0x5DE90), (0x5EE94, 0x5EEA0, 0x5EEA8),
+                                  (0x5F604, 0x5F610, 0x5F618), (0x60134, 0x60140, 0x60148))
+      # list(object), item(list, 0) or first(list), text(item) -> the English, which the last two pass on
+      for at, old, new in zip(site, (0xFE0C4, 0xFE9DC if site[0] == 0x5DE80 else 0xFE9C8, 0xFE9C0), (DRAWN_NAME, SAME, SAME))),
+]
+
 
 class Writer:
     def __init__(self, data):
@@ -204,6 +236,13 @@ class Writer:
     def name_slot(self):
         at, old, new = NAME_SLOT
         self.word(at, new, "name slot", old)
+
+    def hidden_names(self):
+        """Call with every card's name replaced by English, NUL, Japanese."""
+        for at, old, new in NAME_CODE:
+            self.word(at, new, "hidden names", old)
+        for at, old, new in NAME_CALLS:
+            self.word(at, 0x0C000000 | new >> 2, "hidden names", 0x0C000000 | old >> 2)
 
     def finish(self):
         if len(self.blob) > BLOB_MAX:

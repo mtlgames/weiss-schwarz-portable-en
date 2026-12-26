@@ -2,11 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started (phases 1-6 done 2026-12-27). All 29,783 entries and 82 scene lines
-  (`script/scene_lines.json`) are in English, and every surveyed picture and card is drawn in English. After phase 6's
-  outside review failed, all five Important points were fixed and all 26 chapters were read again in full by codex, with
-  choices and shared lines marked. None of the 1,096 Critical and Important findings (`docs/findings.tsv`) is open.
-  `python -X utf8 tools/check.py translated` proves it.
+- **Phase:** 7. Insert, fit, check: not started (phases 1-6 done 2026-12-27). All 29,788 entries and 82 scene lines
+  (`script/scene_lines.json`) are in English, and every surveyed picture and card is drawn in English. Phase 6's outside
+  review failed twice; every Critical and Important point of both is fixed. The second one's: card effects now find the
+  same cards as in the original (D30), and the ledger and the check notice a changed speaker, scene line or chapter. None
+  of the 1,096 Critical and Important findings (`docs/findings.tsv`) is open. `python -X utf8 tools/check.py translated`
+  proves it.
 - **Next, in phase 7:**
   1. Put the drawn pictures in (below).
   2. Work through `docs/polish.md`: 1,600 Minor review notes, most with a ready wording. The reviews are older than some
@@ -15,7 +16,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
      It can also open a finding again: `findings.py check`, `settle`, then `review.py rulings`.
   3. Run the skill's `rectcover.py` on the redrawn pictures. The outside review counted 125 rows in 45 textures where old
      lettering may stick out (such as `gfx/battle_10280.tsv:26`); none has been looked at.
-- **Review coverage:** 114 short strings (89 traits, 22 search keys, 3 names) were read only in the story pass and by the
+- **Review coverage:** 118 short strings (89 traits, 26 search keys, 3 names) were read only in the story pass and by the
   lint, not in a line-by-line batch review.
 - **Done:** recon, debug tool, byte-identical repack, extraction, engine work and marker build. Notes start at
   `docs/re/README.md`; the engine part is `docs/re/text.md` (fonts, boxes, name slots, glued texts).
@@ -36,8 +37,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - The build breaks rows at spaces. `{br}` only where the text needs a break; choices in deck popups (rows starting
     with a full-width space) keep one row each.
   - Entries with box `keyword` or `unused` stay Japanese (the tool leaves them out). Box `key` is a piece of a card
-    name that card effects search for: it must appear in the English of each such card's name. Every trait needs its own
-    English word. `batches.py check` tests all three; lines that break a rule on purpose are in `script/exceptions.tsv`.
+    name that card effects search for: the English of a card's name has it exactly when the Japanese does. The build keeps
+    the searches and a hidden copy of every card name Japanese, so a scan for leftover Japanese (`jp_left.py`) will find
+    those names in the EBOOT and the pieces in `CARDEFFECT` scripts. Every trait needs its own English word.
+    `batches.py check` tests all three; lines that break a rule on purpose are in `script/exceptions.tsv`.
   - The install error: e:10c4d8, e:10c524, e:10c598 and e:10c5ec must end in "UMD"; the game adds "®" and e:10c648.
   - Dialogue holds two rows of 384 px, about 70 letters each.
 - **Check:** `tools/check.py` runs the test files, the width gate and the batch lint side by side and skips tests marked

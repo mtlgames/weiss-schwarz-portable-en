@@ -278,7 +278,7 @@
 - [ ] a:8 - Nested double quotation marks make `"Yagami Family" Signum` difficult to read. This recurs throughout the chapter. Use distinct outer and inner quotation marks.
 - [ ] a:93 - Specify “their deck” when returning an opponent's card, consistently with a:37. Similar ambiguity recurs in other deck-placement effects.
 - [ ] a:178 - Use “2 or more copies of "Detour"” for natural English. The same construction recurs at a:444 and a:735.
-- [ ] a:533 - The Japanese name condition 涼 can also occur in names romanized as Suzumiya or Suzuka. Check eligible cards before restricting the displayed condition to “Ryo.” The same concern applies to a:548.
+- [x] a:533 - The Japanese name condition 涼 can also occur in names romanized as Suzumiya or Suzuka. Check eligible cards before restricting the displayed condition to “Ryo.” The same concern applies to a:548.
 - [ ] a:654 - Change “put them in separate slots” to “put each chosen character in a separate slot” to clarify the repeated selection.
 - [ ] a:709 - “If there is at most 1 climax in your waiting room” reads more naturally.
 - [ ] a:914 - Specify “your opponent's deck” for the first placement to distinguish it from the subsequent search of your own deck.
@@ -1605,10 +1605,31 @@
 - [ ] a:93 - “The deck” would be clearer as “your opponent's deck,” consistent with a:37.
 - [ ] a:222 - The long chain of effects would read more clearly with a sentence break before “Choose 1 character facing this card.”
 - [ ] a:310 - Define X immediately after revealing the cards, following a:699, to clarify which cards determine X.
-- [ ] a:533 - Check whether the Japanese name condition 涼 also matches characters such as Suzuka or Suzumiya. “Ryo” alone may conceal eligible cards.
-- [ ] a:548 - Same potential name-matching ambiguity as a:533.
+- [x] a:533 - Check whether the Japanese name condition 涼 also matches characters such as Suzuka or Suzumiya. “Ryo” alone may conceal eligible cards.
+- [x] a:548 - Same potential name-matching ambiguity as a:533.
 - [ ] a:563 - As in a:310, define X immediately after revealing the cards.
 - [ ] a:654 - “Choose up to 1 ... character, and put them in separate slots” has an awkward number shift. Use “Put the chosen characters in separate slots on the stage.”
 - [ ] a:786 - Clarify that the additional placement depends on returning at least 1 standing character through the effect. “If you returned at least 1 character this way” distinguishes it from the activation cost.
 - [ ] a:914 - Specify “your opponent's deck” for the first placement, since the following instruction searches your own deck.
 - [ ] a:971 - The granted ability lacks the automatic ability icon present in a:972. The omission originates in the Japanese, so preserve the existing tags and defer any correction to the source-data review.
+- [ ] n:ev0220-65 - “Stall Boy” sounds like a stable worker. Use “Boy at the Stall.”
+- [ ] n:ev0269-73 - “Boy of the Couple” is awkward. Use “Boyfriend.”
+- [ ] n:ev0269-78 - Match the preceding label with “Girlfriend.”
+- [ ] n:ev0295-66 - “Mysterious Voice's Owner” is overly literal. Use “Speaker Behind the Mysterious Voice.”
+- [ ] e:10cba4 - Use “Use an activated effect” to align with the neighboring activated ability requests.
+- [ ] e:10cbbc - Match the preceding request with “Don't use any activated effects.”
+- [ ] e:10ce60 - “Don't get hit by a Damage Cancel” obscures whose damage is canceled. Use “Don't let your opponent cancel any damage in this Attack Phase.”
+- [ ] b:c52c1222.277.63 - The following answers specify quantities. “How many cards will you add to your hand?” would introduce them more naturally.
+- [ ] a:222 - Split the long sentence after the first power bonus to make the two effects easier to follow.
+- [x] a:533 - Verify whether the Japanese name condition 涼 also covers Suzumiya or Suzuka Yukino character cards. The English condition "Ryo" would exclude them.
+- [x] a:548 - Same potential name-matching issue as a:533.
+- [ ] a:786 - Consider "If you return 1 or more characters this way" to distinguish the effect from the preceding cost.
+- [ ] a:914 - Specify "the bottom of your opponent's deck" to distinguish it from your own deck in the following instruction.
+- [ ] a:222 - Split the sentence after the power increase to make the subsequent choice and ability duration easier to follow.
+- [ ] a:310 - Define X immediately after revealing the cards, as in a:699, to clarify which cards count.
+- [ ] a:563 - Move the definition of X immediately after the Brainstorm reveal, following a:699.
+- [ ] a:654 - Replace “and put them in separate slots” with “Put the chosen characters in separate slots on the stage” to clarify the cumulative selection.
+- [ ] a:714 - “Cannot be reversed by” reads more naturally than “cannot become reversed by.” Preserve the status icon.
+- [ ] a:715 - Apply the same wording adjustment as a:714 to keep the granted ability identical.
+- [ ] a:786 - Use “If you return 1 or more characters this way” to distinguish the effect from returning this card as the cost.
+- [ ] a:914 - Specify “the bottom of your opponent's deck” to distinguish it from the player's deck searched immediately afterward.

@@ -22,8 +22,9 @@ import luatext
 import textcodec
 from editions import ROOT
 
-JAPANESE = ("keyword", "unused")  # stay Japanese in every build: compared with the EBOOT's own copy; never shown
-KEEP_BOXES = (*JAPANESE, "key")  # compared, not drawn: a marker there would break the card effects under test
+# Stay Japanese in every build: compared with the EBOOT's own copy; never shown; looked for in the cards' hidden Japanese
+# names (ebootw.NAME_CODE), and the entry's English is only how the ability texts write it
+JAPANESE = ("keyword", "unused", "key")
 LAYOUT = re.compile(r"(\\n|\{br\}|\{page\})")
 # English characters a marker line gets per Japanese character: about what a translation needs
 FACTOR = 2.2
@@ -76,7 +77,7 @@ def marker(script):
     """{Japanese: marker}, and writes work/marker.tsv: tag, id, box, Japanese."""
     out, rows, table = {}, [], fit.budgets()
     for n, e in enumerate(e for name in sorted(script) for e in script[name]):
-        if e["box"] in KEEP_BOXES:
+        if e["box"] in JAPANESE:
             continue
         out[e["jp"]] = fit.ruler(e, tag(n), table) or marker_text(e, tag(n))
         rows.append(f"{tag(n)}\t{e['id']}\t{e['box']}\t{e['jp']}\n")
@@ -174,8 +175,9 @@ def scripts(files, find, names, lines=()):
             for e in own:
                 if "name" in e and rename_speaker(f, textcodec.encode(e["jp"]), textcodec.encode(e["name"])):
                     renamed.add(e["id"])
+            searched = luatext.name_searches(f)
             for i, (t, value) in enumerate(f["const"]):
-                if t != 4 or not luatext.japanese(value):
+                if t != 4 or i in searched or not luatext.japanese(value):
                     continue
                 if own and (jp := textcodec.decode(value)) in here.texts:
                     used.update(e["id"] for e in own if e["jp"] == jp)
@@ -214,8 +216,12 @@ def executable(edition, texts):
     keywords = {w.elf.word(at) for at in range(*eboot.KEYWORDS, 4)}
     edits = {}
     for at, raw in eboot.strings(w.elf, w.refs).items():
-        if at not in pieces and (new := find(raw)) is not None:
+        if at not in pieces and at not in eboot.NAME_SEARCHES and (new := find(raw)) is not None:
             edits[at] = new
+    for _, fields in eboot.cards(w.elf, w.refs):
+        name = fields[eboot.CARD_FIELDS.index("name")]
+        raw = w.elf.cstr(name)
+        edits[name] = (find(raw) or raw) + b"\0" + raw
     # the joined pieces' slots are free once abilities are whole strings; one that other code reads too stays
     drop = {at for at in pieces - keywords if all(r[0] == "32" and eboot.ABILITIES[0] <= r[1] < eboot.ABILITIES[1]
                                                   for r in w.refs[at])}
@@ -224,6 +230,7 @@ def executable(edition, texts):
     w.abilities([raw if (new := find(raw)) is None else new for raw, _ in records])
     w.word_wrap()
     w.name_slot()
+    w.hidden_names()
     return w
 
 

@@ -45,3 +45,8 @@
 - translation.md: one entry per unique Japanese line makes short replies (ああ。, はい。, うん！) carry one scene's wording into
   forty others. Show shared lines in every scene of the chapter export and let single scenes override them
   (weiss-schwarz-portable `script/scene_lines.json`): the first story pass showed each line once and missed about 30.
+- pipeline.md: a game that looks for pieces of names in names (card effects) can't be translated on both sides: different
+  kanji share a reading and short names hide in English words. Keep the search Japanese on a hidden copy of the name
+  (English, NUL, Japanese) and test every search's result set against the original (weiss-schwarz-portable `ebootw.NAME_CODE`).
+- pipeline.md: an extractor that merges equal Japanese strings also merges their uses: 凛 was first seen in a dead table, so
+  18 live searches were left out of the build. Key the entries by use as well.

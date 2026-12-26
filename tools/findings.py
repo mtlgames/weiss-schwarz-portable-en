@@ -66,12 +66,14 @@ def save(rows):
 
 
 def in_scenes(key, script):
-    """[(scene, English)] of the scenes that word the line differently (script/scene_lines.json: ids KEY.SCENE)."""
-    return [(e["scene"], e["en"]) for i, e in script.items() if "scene" in e and i.rsplit(".", 1)[0] == key]
+    """[(scene, English)] of the scenes that word the line differently (script/scene_lines.json: ids KEY.SCENE), with
+    the speaker third where the scene corrects the name plate."""
+    return [(e["scene"], e["en"], *([e["name"]] if e.get("name") else []))
+            for i, e in script.items() if "scene" in e and i.rsplit(".", 1)[0] == key]
 
 
 def stamp(key, script, seen={}):
-    """Changes with the line and with its wording in single scenes."""
+    """Changes with the line and with its wording and speaker in single scenes."""
     if seen.get("of") is not script:
         special = {i.rsplit(".", 1)[0] for i, e in script.items() if "scene" in e}
         seen.update(of=script, special=special)
@@ -80,11 +82,15 @@ def stamp(key, script, seen={}):
 
 
 def refresh(rows, script):
-    """A line that reads as the reviewer wanted is settled; one that changed after it was settled is open again."""
+    """A line that reads as the reviewer wanted is settled; one that changed after it was settled is open again, also when
+    only a scene's wording or speaker did: then the wanted English alone doesn't settle it a second time."""
     for row in rows:
-        if script[row["id"]]["en"] == row["wanted"]:
-            row.update(state="applied", text=stamp(row["id"], script), confirmed="", reason="")
-        elif row["state"] != "open" and row["text"] != stamp(row["id"], script):
+        now = stamp(row["id"], script)
+        if row["state"] == "settled" and row["text"] == now:
+            continue
+        if script[row["id"]]["en"] == row["wanted"] and row["text"] in ("", now):
+            row.update(state="applied", text=now, confirmed="", reason="")
+        elif row["state"] != "open" and row["text"] != now:
             row.update(state="open", confirmed="")
 
 
@@ -114,7 +120,8 @@ def show(rows, script):
     for r in rows:
         entry = script[r["id"]]
         print(f"## {r['id']} ({r['report']}, {r['level']})\nJP {entry['jp']}\nEN {entry['en']}")
-        print(*(f"EN in {scene} only: {en}\n" for scene, en in in_scenes(r["id"], script)), sep="", end="")
+        print(*(f"EN in {scene} only{f' (name plate corrected to {name[0]})' if name else ''}: {en}\n"
+                for scene, en, *name in in_scenes(r["id"], script)), sep="", end="")
         print(f"FINDING {r['finding']}")
         print(f"SUGGESTED {r['wanted']}" + (f"\nWHY IT STAYS {r['reason']}" if r["reason"] else ""))
 

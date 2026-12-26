@@ -305,16 +305,10 @@ NARROW = {"caption", "card-name", "coffin-title", "confirm-choice", "deck-name",
           "title-limit", "trade-line", "trial-deck", "wish-line"}
 
 
-@functools.cache
-def _searched():
-    """Pieces of card names that card effects look for, byte by byte: a name with one keeps the normal letters."""
-    return tuple(e["en"] for es in extract.existing().values() for e in es if e["box"] == "key" and e.get("en"))
-
-
 def drawn(entry, text, table):
     """The text in the letters the build draws it with: narrow only where the normal ones overflow a box."""
     here = groups(entry)
-    if not here or not set(here) <= NARROW or "card-name" in here and any(piece in text for piece in _searched()):
+    if not here or not set(here) <= NARROW:
         return text
     slim = gamefont.narrow(text)
     return slim if _entry_faults(entry, text, table) and not _entry_faults(entry, slim, table) else text

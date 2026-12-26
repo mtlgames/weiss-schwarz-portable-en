@@ -31,6 +31,7 @@ import hashlib
 import json
 import re
 import sys
+import tempfile
 from collections import Counter
 from pathlib import Path
 
@@ -185,11 +186,26 @@ def ability_problems(jp, en):
     return [f"{j} is {mark.format(e)}" for j, e, mark in dict.fromkeys(quoted) if e and mark.format(e) not in en]
 
 
-def names_key(jp, key):
-    """The card name `jp` names the character `key`: 間桐 桜 does, 桜並木 (cherry trees) and 舞い降りる (descend) don't."""
-    if any(kind(c) != "kanji" for c in key):
-        return key in jp
-    return has_term(jp, key) and not re.search(re.escape(key) + "[いう]", jp)
+def name_problems(jp, en):
+    """The game looks for the Japanese (tools/ebootw.py, NAME_CODE), the player for the English an ability quotes: a card
+    has the English piece in its name when the game finds it, and else not as a word of its own. The game also finds 桜
+    (Sakura) in 桜並木 (cherry trees): script/exceptions.tsv lists those cards."""
+    out = []
+    for j, e in name_keys().items():
+        if j in jp and e not in en:
+            out.append(f"card effects look for {e!r} in this name")
+        elif j not in jp and re.search(rf"(?<!\w){re.escape(e)}(?!\w)", en):
+            out.append(f"reads as {e!r}, but card effects that look for {j} do not find it")
+    return out + [f"the card {j} has the same English" for j, e in card_names().items() if e == en and j != jp]
+
+
+def honorific_problems(jp, en):
+    """{given} and {family} keep their suffix, also after blanks as on an envelope; it follows the family name in English."""
+    called = re.findall(r"(\{(?:given|family)\})[ 　]*(" + "|".join(HONORIFICS) + ")", jp)
+    return [f"{name}{suffix} needs {name}{HONORIFICS[suffix]}" for name, suffix in dict.fromkeys(called)
+            if name + HONORIFICS[suffix] not in en
+            and not (re.search(r"\{family\}[ 　]*\{given\}[ 　]*" + suffix, jp)
+                     and "{given} {family}" + HONORIFICS[suffix] in en)]
 
 
 def game_problems(entry, en):
@@ -198,13 +214,9 @@ def game_problems(entry, en):
         return [f"the trait {j} has the same English" for j, e in traits().items() if e == en and j != entry["jp"]]
     if entry.get("box") == "ability":
         return ability_problems(entry["jp"], en)
-    if entry.get("box") != "card-name":
-        called = re.findall(r"(\{(?:given|family)\})(" + "|".join(HONORIFICS) + ")", entry["jp"])
-        return [f"{name}{jp} needs {name}{HONORIFICS[jp]}" for name, jp in dict.fromkeys(called)
-                if name + HONORIFICS[jp] not in en
-                and not ("{family}{given}" + jp in entry["jp"] and "{given} {family}" + HONORIFICS[jp] in en)]
-    return [f"card effects look for {e!r} in this name" for j, e in name_keys().items()
-            if names_key(entry["jp"], j) and e not in en]
+    if entry.get("box") == "card-name":
+        return name_problems(entry["jp"], en)
+    return honorific_problems(entry["jp"], en)
 
 
 def in_story_order():
@@ -722,6 +734,14 @@ def main(argv):
     if cmd == "fit":
         box, key = opt(args, "--box"), opt(args, "--id")
         return fit(" ".join(args), box, key)
+    if cmd == "chapters" and "--check" in args:  # the reviewed files are what the script reads like now
+        old = ROOT / "work/qa/story/chapters"
+        with tempfile.TemporaryDirectory() as tmp:
+            bad = chapters(ROOT / "docs/synopsis.md", Path(tmp))
+            fresh, there = ({p.name: p.read_bytes() for p in d.glob("*.txt")} for d in (Path(tmp), old))
+        stale_ = sorted(n for n in fresh.keys() | there.keys() if fresh.get(n) != there.get(n))
+        print(f"{len(stale_)} chapter files differ from the script" + (f": {stale_[:8]}" if stale_ else ""))
+        return int(bad or bool(stale_))
     if cmd == "chapters":
         return chapters(ROOT / opt(args, "--synopsis", "docs/synopsis.md"), ROOT / opt(args, "--out", "work/qa/story/chapters"))
     if cmd == "pairs":

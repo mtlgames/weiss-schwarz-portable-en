@@ -16,6 +16,7 @@ LONG = ("test_insert", "test_identity", "test_extract")  # start first, so the s
 TRANSLATED = {"text": PY + ["tools/batches.py", "lint"], "pictures": PY + ["tools/gfx.py", "check"],
               "cards": PY + ["tools/cards.py", "check"],
               "findings": PY + ["tools/findings.py", "check"],
+              "chapters": PY + ["tools/batches.py", "chapters", "--check"],
               "story": PY + ["tools/skill.py", "qa_gate.py", "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts"]}
 
 

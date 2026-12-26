@@ -35,6 +35,7 @@ More tools on the same warp, each with its usage in its docstring:
   one per text group; fails when a group of `docs/boxes.tsv` has no route.
 - `regen.py --tour FOLDER --iso ISO`: shots every 150 frames of every scene, no states.
 - `heapcheck.py ISO SCENE`: finds the code that overruns a buffer.
+- `namecheck.py`: a fight on both the original and the English ISO; which names card effects search and which are drawn.
 - `viewer.py --tsv tools/debug/rulers.tsv`: the font test lines.
 
 A partner's request in a fight needs `G:SHINRAI01` (trust level); without it the original game stops with a Lua error

@@ -55,6 +55,25 @@ def test_a_finding_stays_open_until_applied_or_confirmed(desk):
     assert findings.collect() == 0 and len(findings.load()) == 3  # collecting again adds nothing
 
 
+def test_a_changed_scene_or_speaker_opens_the_finding(desk):
+    """Also when the shared line still reads as the reviewer wanted."""
+    _, script = desk
+    script["ev1-1"]["en"] = "New line"
+    script["ev1-1.0002"] = {"scene": "ev0002", "jp": "あ", "en": "There", "name": "瀬利奈"}
+    findings.collect()
+    state = lambda: next(r["state"] for r in findings.load() if r["id"] == "ev1-1")
+    assert state() == "applied"
+    for field, value in (("name", ""), ("en", "Elsewhere")):
+        old, script["ev1-1.0002"][field] = script["ev1-1.0002"][field], value
+        findings.collect()
+        assert state() == "open"
+        findings.collect()
+        assert state() == "open"  # it stays so until somebody settles it
+        script["ev1-1.0002"][field] = old
+        findings.collect()
+        assert state() == "applied"
+
+
 def test_a_rejected_ruling_is_open_again(desk):
     folder, _ = desk
     findings.collect()
