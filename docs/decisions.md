@@ -17,3 +17,4 @@ D1-D8 come from the owner's standing answers for unattended runs.
 | D7 | 2026-12-27 | Existing saves | none, supplied | None supplied; build the debug tool |
 | D8 | 2026-12-27 | Review agent | claude, codex, opencode, antigravity | codex, through `review_agent.py` |
 | D9 | 2026-12-27 | Which edition to translate (agent default, not a user ruling) | one, both | Both, from one script: the discs' data files are identical, so the second edition costs only its icons, SFO title and EBOOT |
+| D10 | 2026-12-27 | How to redraw about 1,147 cards (agent default, not a user ruling) | hand redraw each image, generate from translated strings | Generate card images from the translated card strings with one layout per card type: D5 asks for cards in English, and hand redraws of three sizes each are not workable |

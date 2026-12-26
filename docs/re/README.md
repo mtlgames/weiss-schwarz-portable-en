@@ -12,4 +12,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [archive.md](archive.md) | disc layout, BRH/BRP, packs, gzip, INSTALL.BIN (PGD) | verified; name hash and BRH fourth word unknown |
+| [text.md](text.md) | encoding, Lua chunks, BIN tables, EBOOT, control codes | containers verified; control codes and font guessed |
+| [graphics.md](graphics.md) + `graphics.tsv` | GIM formats, survey of Japanese drawn as graphics | survey done; 1,241 images need a new encoder |

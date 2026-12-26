@@ -1,0 +1,40 @@
+# Disc, archives, install data
+
+Both editions: every data file is identical (only EBOOT, PARAM.SFO, UMD_DATA, ICON0, PIC0, PIC1 differ).
+
+## Disc (`PSP_GAME/`) - verified (iso9660 listing)
+- `USRDIR/FILES/_FINAL.BRH` + `__FINAL.BRP` (289,748,992 bytes): everything except audio/movies.
+- `USRDIR/FILES/_VOICE.BRH` + `__VOICE.BRP`: 11,309 RIFF audio and 15 PSMF movies.
+- `INSDIR/INSTALL.BIN` (638,976,144 bytes): PGD, see below.
+- `SYSDIR/EBOOT.BIN` `~PSP`-encrypted; `pyeboot.decrypt` gives the plain ELF (1,937,393 bytes). `BOOT.BIN` is zeros.
+
+## BRH / BRP - verified (parsed; every offset and size lands inside the BRP, no overlaps)
+`BRH`: u32 n, u32 n, then four u32[n] arrays: name hash (sorted ascending), offset in the BRP (multiple of 2048),
+size, fourth word. FINAL has n = 11,396, and the files cover the whole BRP.
+- Fourth word: not a checksum of the content (67 groups of identical files all have different values; no
+  CRC/Adler/sum/MD5/SHA-1 match). Meaning unknown. **guess:** it need not change when a file does; prove it with a
+  corrupt-and-boot test in the identity/marker phases.
+- Name hash: function unknown (tried CRC, djb2, sdbm, FNV, multiplicative, over names found in BIN tables and the
+  EBOOT). Not needed while the build replaces files by their index entry.
+
+## FINAL contents - verified (all unpacked into `work/unpacked/<hash>.<kind>`)
+| Kind | Count | Notes |
+|---|---|---|
+| `BIN\0` tables | 6,004 raw + 249 gzip | `docs/re/text.md` |
+| Lua 5.1 chunks | 2,040 | `docs/re/text.md` |
+| gzip | 3,236 total | 2,510 GIM, 249 BIN, 208 OMG models, the rest packs |
+| packs (gzip or raw) | 270 | `u32 align, u32 n, u32 offset[n], u32 size[n]`, then NUL-padded names up to `align`; hold GMO, GIM, 22 PNG, sound banks |
+| RIFF | 109 | audio |
+
+gzip members carry no file name and start `1f 8b 08 00 00 00 00 00 04 00` (XFL 4, OS 0), followed by a raw deflate
+stream that looks like zlib level 1. The identity build keeps the original bytes of unchanged files.
+
+## INSTALL.BIN - verified (`tools/pgd.py`, full decrypt compared with the disc)
+PGD, drm_type 1, key_index 1, data_size 629,145,600 (600 MiB), block_size 1024, data_offset 0x90. No game key: the
+version key comes from the header MAC at 0x70.
+The plain data is **`__FINAL.BRP` followed by zeros**. The BRH stays on the disc.
+- The data-install option copies it to the memory stick, so a player who installs data would read the Japanese
+  archive unless the build rewrites INSTALL.BIN too (or the EBOOT stops using the install).
+- Rewriting it: the keystream depends only on position, so unchanged bytes at unchanged offsets give unchanged
+  ciphertext (small xdelta). Keep unchanged files where they are and append grown ones in the zero area (339 MB
+  free). The block MAC table after the data (at data_offset + data_size) must then be recomputed (not written yet).

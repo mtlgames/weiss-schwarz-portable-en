@@ -2,15 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon next (phase 0 setup done 2026-12-27). The builds are still unmodified copies.
-- **Done:** repo wired (check, build, smoke, pre-commit hook), both editions build and cold-boot to the title menu in PPSSPPHeadless.
-- **Next (phase 1):**
-  - Unpack `USRDIR/FILES/_FINAL.BRH` + `__FINAL.BRP` (and the `_VOICE` pair). The BRP starts with a compiled Lua 5.1 chunk, so scripts and probably text are Lua bytecode. The BRH starts with u32 count 0x2c84 twice, then what look like offsets.
-  - `INSDIR/INSTALL.BIN` (639 MB) is a PGD file, probably the data-install copy of the archives: find out what it holds and whether a patch must touch it.
-  - Decrypt the EBOOTs with `pyeboot.decrypt` (plain ELF, 1,937,393 bytes). `BOOT.BIN` starts with zeros, not an ELF header.
-  - Survey graphics text; look for earlier fan patches.
-- **Facts so far:** the two discs differ only in EBOOT.BIN, PARAM.SFO, UMD_DATA.BIN, ICON0.PNG, PIC0.PNG and PIC1.PNG. The decrypted EBOOTs differ in 66 bytes: two spots near 0x23a48-0x23af8 and one byte at 0x17d560 (probably the edition flag). Disc IDs: Weiss ULJS00422, Schwarz ULJS00420.
-- **Boot route:** `tools/routes/boot.txt` (Start at frame 2400; cross does nothing on the title screen). Title menu: はじめから / つづきから / データインストール.
-- **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`), since the run is unattended. Input reaches the game in the headless emulator.
+- **Phase:** 2. Debug tool next (phase 1 recon done 2026-12-27). The builds are still unmodified copies.
+- **Done:** repo wired; both editions build and cold-boot to the title menu. Recon recorded in `docs/re/`
+  (start at `README.md`): archives, Lua chunks, BIN tables, EBOOT strings, INSTALL.BIN, graphics-text survey.
+  Tools: `tools/brp.py unpack`, `luac.py`, `bin_format.py`, `pgd.py`, `gfx_sheets.py`; `tests/test_recon.py`.
+  No earlier fan patch found (web search).
+- **Next (phase 2, debug tool):**
+  - Reach every mode from a cold boot: story routes, events, tutorial, free fight, deck edit, card list, shop,
+    collection, options. Menus and story flow are Lua (`work/unpacked/*.luac`): a warp may be a patched boot script
+    or EBOOT change (`CORESTART.LUA` is named in the EBOOT). A string viewer must show any string in the game's box.
+- **Scale (for planning):** about 27,000 unique strings / 770,000 Japanese characters (Lua 634k, BIN 53k, EBOOT
+  85k), about 1,147 cards with text printed on three image sizes, and 518 UI textures.
+- **For later phases:** corrupt-and-boot test of the BRH fourth word (phase 3); extend `gim.py` for 1,241
+  unsupported images (before phase 7); rewrite INSTALL.BIN with its block MAC table (`docs/re/archive.md`);
+  font and line widths (phase 5).
+- **Boot route:** `tools/routes/boot.txt` (Start at frame 2400; cross does nothing on the title screen). Title menu:
+  はじめから / つづきから / データインストール.
+- **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`), since the run is unattended.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

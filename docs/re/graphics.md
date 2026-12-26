@@ -1,0 +1,31 @@
+# Graphics text
+
+Rows: `docs/re/graphics.tsv` (`sheet, category, keys, japanese`). Keys are those of `gim.py scan` (below); the
+transcriptions come from a sheet review at reduced size, so re-read each texture before redrawing it.
+
+## Rebuild the sheets
+```
+python tools/skill.py gim.py scan work/unpacked --out work/gim
+python -X utf8 tools/gfx_sheets.py work/gim work/gfx_sheets
+```
+`work/unpacked/` = every FINAL entry, gzip unpacked, named `<name hash>.<kind>` (`docs/re/archive.md`). The keys'
+file index depends on that naming, so phase 4 must reproduce it exactly or re-map the keys by md5.
+
+## Facts - verified
+- GIM (`MIG.00.1PSP`): 7,260 copies, 5,526 unique, in gzip members, packs and inside OMG models. A replacement goes
+  to every copy (`work/gim/index.tsv`).
+- `gim.py roundtrip`: 3,440 byte-identical, 845 pixel-identical, **1,241 unsupported** (RGB565 and other formats the
+  skill's writer can't encode). Extend the encoder before phase 7.
+
+## What holds Japanese
+| Kind | Size | Notes |
+|---|---|---|
+| Cards | 1,147 cards, each in S, M, L (BIN names `XX_W00_000_{S,M,L}`) | name, flavor, ability text, traits printed on the image; climax side panels are sideways. Card names, flavor and abilities are also strings in the EBOOT, so **plan:** generate the English cards from the translated strings with one layout per card type |
+| UI textures | 518 keys | battle menu, zone labels, phase/step names repeated per theme (often mirrored copies), config and tutorial screenshots, data-install and filter labels, trial-deck lists, name plates, request banners, calendar banners |
+| Background signs | 18 keys | some in faint artist notes, never visible |
+| Disc art | ICON0, PIC0, PIC1, `INSDIR/ICON0.PNG` (both editions) | logo is Latin with small kana subtitle ブーストヴァイス / ブーストシュヴァルツ; install icon says インストールデータ |
+| Save icons | 22 PNGs in two packs (`149c89eb`, `9d22277c`) | same logo |
+| Climax movies | 15 PSMF in VOICE (480x272, 6-20 s) | most end on a card image with its Japanese text |
+
+Possible placeholders (check in-game before redrawing): the kana grids `3644_1782F8`, `664_1B4BFC`, `671_15EAAC`,
+the card back `5956_8800` with a 仮データ overprint.

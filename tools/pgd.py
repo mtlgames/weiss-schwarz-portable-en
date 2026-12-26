@@ -1,0 +1,105 @@
+"""PGD (`\\0PGD`) reader for INSDIR/INSTALL.BIN, drm_type 1: no game key needed, it comes from the header MAC.
+
+Port of PPSSPP ext/libkirk/amctrl.c (pgd_open with flag 2, pgd_decrypt_block).
+
+    python -X utf8 tools/pgd.py info INSTALL.BIN
+    python -X utf8 tools/pgd.py x INSTALL.BIN OUT"""
+import struct
+import sys
+
+from Cryptodome.Cipher import AES
+from Cryptodome.Hash import CMAC
+from Cryptodome.Util.strxor import strxor
+
+KEY38 = bytes.fromhex("12468d7e1c42209bba5426835eb03303")
+KEY39 = bytes.fromhex("c43bb6d653ee67493ea95fbc0ced6f8a")
+KEY63 = bytes.fromhex("9c9b1372f8c640cf1c62f5d592ddb582")
+XOR_MAC = bytes.fromhex("e350ed1d910a1fd029bb1c3ef34077fb")  # loc_1CD4
+XOR_OUT = bytes.fromhex("135fa47cab395ba476b8cca98f3a0445")  # loc_1CE4
+XOR_IN = bytes.fromhex("678d7fa32a9ca0d1508ad8385e4b017e")   # loc_1CF4
+FIXED_KEY = bytes.fromhex("ede25d2dbbf812e53c5c5932fae3e243")  # dnas_key1A90 (flag 2)
+
+
+def _cbc(key, iv=bytes(16)):
+    return AES.new(key, AES.MODE_CBC, iv)
+
+
+def _mac(data):
+    return strxor(CMAC.new(KEY38, data, ciphermod=AES).digest(), XOR_MAC)
+
+
+def _bbmac(data, stored, mac_type):
+    """-> the version key that makes `stored` the MAC of `data`."""
+    if mac_type == 3:
+        stored = _cbc(KEY63).decrypt(stored)
+    return strxor(_mac(data), _cbc(KEY38).decrypt(stored))
+
+
+class Stream:
+    """The keystream of one (header key, version key) pair; xor() is its own inverse."""
+
+    def __init__(self, header_key, vkey):
+        k = strxor(strxor(header_key, vkey), XOR_IN)
+        self.base = strxor(_cbc(KEY39).decrypt(k), XOR_OUT)[:12]
+
+    def xor(self, data, pos=0):
+        """data found at byte `pos` (a multiple of 16) of the stream."""
+        first = pos // 16
+        n = len(data) // 16
+        if len(data) % 16:
+            raise ValueError("length must be a multiple of 16")
+        counters = bytearray(n * 16)
+        for i in range(12):
+            counters[i::16] = self.base[i:i + 1] * n
+        nums = struct.pack(f"<{n}I", *range(first + 1, first + n + 1))
+        for i in range(4):
+            counters[12 + i::16] = nums[i::4]
+        prev = self.base + struct.pack("<I", first) if first else bytes(16)
+        ks = _cbc(KEY63, prev).decrypt(bytes(counters))
+        return strxor(data, ks) if n else b""
+
+
+def open_header(head):
+    """head: the first 0x90 bytes. -> dict with vkey, dkey, data_size, block_size, data_offset."""
+    if head[:4] != b"\0PGD":
+        raise ValueError("not a PGD file")
+    key_index, drm_type = struct.unpack_from("<2I", head, 4)
+    if drm_type != 1:
+        raise ValueError(f"drm_type {drm_type} is not supported")
+    mac_type = 3 if key_index > 1 else 1
+    if _bbmac(head[:0x80], head[0x80:0x90], mac_type) != FIXED_KEY:
+        raise ValueError("header MAC check failed")
+    vkey = _bbmac(head[:0x70], head[0x70:0x80], mac_type)
+    desc = Stream(head[0x10:0x20], vkey).xor(head[0x30:0x60])
+    size, block, offset = struct.unpack_from("<3I", desc, 0x14)
+    return {"vkey": vkey, "dkey": desc[:16], "data_size": size, "block_size": block, "data_offset": offset,
+            "key_index": key_index, "mac_type": mac_type}
+
+
+def decrypt(path, out=None, limit=None):
+    """Plain data of the file (first `limit` bytes if given), written to `out` or returned."""
+    with open(path, "rb") as f:
+        info = open_header(f.read(0x90))
+        stream = Stream(info["dkey"], info["vkey"])
+        size = info["data_size"] if limit is None else min(limit, info["data_size"])
+        f.seek(info["data_offset"])
+        chunks, pos = [], 0
+        sink = open(out, "wb") if out else None
+        while pos < size:
+            raw = f.read(min(1 << 24, (size - pos + 15) & ~15))
+            plain = stream.xor(raw, pos)[:size - pos]
+            sink.write(plain) if sink else chunks.append(plain)
+            pos += len(raw)
+        if sink:
+            sink.close()
+    return info if out else b"".join(chunks)
+
+
+if __name__ == "__main__":
+    if len(sys.argv) == 3 and sys.argv[1] == "info":
+        with open(sys.argv[2], "rb") as fh:
+            print({k: v.hex() if isinstance(v, bytes) else v for k, v in open_header(fh.read(0x90)).items()})
+    elif len(sys.argv) == 4 and sys.argv[1] == "x":
+        decrypt(sys.argv[2], sys.argv[3])
+    else:
+        sys.exit(__doc__)

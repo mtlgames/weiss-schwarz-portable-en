@@ -1,0 +1,419 @@
+sheet	category	keys	japanese
+104x104_000.png	none	-	silver frame art
+128x122_000.png	none	-	light burst
+128x128_000.png	card	*	all cells not listed in other rows: small portrait cards; climax cards are landscape art printed sideways in the portrait frame; number-icon sheets (10280_1203C0, 10469_153D80) and 10703_A3328 gradient are not cards and have no Japanese
+128x128_000.png	ui	10083_0	card-sleeve art (IDOLM@STER): large text is English; small print in the logo/credits unreadable, looks Japanese
+128x128_000.png	ui	10486_22E330	購買部
+128x128_000.png	ui	10834_AC78	ヴァイス / シュヴァルツ / あともうちょっと！ (with two speech bubbles)
+128x128_001.png	card	*	all cells not listed in other rows: small portrait cards (climax sideways)
+128x128_001.png	ui	1107_0	sleeve: 涼宮ハルヒの憂鬱 logo
+128x128_001.png	ui	11246_0	sleeve: 劇場版マクロスF イツワリノウタヒメ logo
+128x128_001.png	ui	11287_0	sleeve: とある魔術の禁書目録 logo
+128x128_001.png	ui	129_11A8A4	優勝 / 準優勝 / タイトル限定
+128x128_001.png	ui	129_3E34	優勝 / 準優勝 / 大会形式
+128x128_002.png	card	*	all cells not listed in other rows: small portrait cards (climax sideways)
+128x128_002.png	ui	1621_0	sleeve (Nanoha): small logo text, unreadable, looks Japanese
+128x128_002.png	ui	2014_0,1796_250480	Weiss Schwarz logo (card back / sleeve) with tiny katakana ヴァイスシュヴァルツ
+128x128_002.png	ui	2020_0	sleeve (IDOLM@STER): large text English; small print unreadable, looks Japanese
+128x128_002.png	ui	2241_0	sleeve: とある魔術の禁書目録 logo
+128x128_002.png	ui	2261_0	sleeve: 劇場版マクロスF logo
+128x128_003.png	card	*	all cells not listed in other rows: small portrait cards (climax sideways)
+128x128_003.png	ui	2541_0	sleeve: ワンダーモモ / ミスタードリラー (small, beside MR.DRILLER) / DRUAGA
+128x128_004.png	card	*	all cells not listed in other rows: small portrait cards (climax sideways); 4345_0 card art itself has handwritten Japanese (午後七時 ...)
+128x128_004.png	ui	3967_0	sleeve: ミルキィホームズ logo
+128x128_004.png	ui	4336_0	sleeve: NANOHA The MOVIE 1st with small Japanese title, hard to read
+128x128_005.png	card	*	all cells not listed in other rows: small portrait cards (climax sideways)
+128x128_005.png	ui	473_1A300	sleeve stack: ワンダーモモ / ミスタードリラー
+128x128_005.png	ui	473_2B700,473_2FC00	sleeve stacks: とある魔術の禁書目録
+128x128_005.png	ui	473_34100,473_38600,473_3CB00,473_63800,473_67D00,473_6C200,4643_0	IDOLM@STER and Nanoha sleeves: large text English; small logo print unreadable, looks Japanese
+128x128_005.png	ui	473_41000,473_45500	sleeve stacks: クドわふたー
+128x128_005.png	ui	473_49A00,473_4DF00,473_52400	sleeve stacks: 劇場版マクロスF
+128x128_005.png	ui	473_4A00,473_500	sleeve stacks: Weiss Schwarz logo with tiny katakana and subtitle, hard to read
+128x128_005.png	ui	473_56900,473_5AE00,473_5F300	sleeve stacks: ミルキィホームズ
+128x128_005.png	ui	473_70700,473_74C00	sleeve stacks: とある科学の超電磁砲
+128x128_005.png	ui	473_79100,473_7D600,473_81B00	sleeve stacks: 涼宮ハルヒの憂鬱
+128x128_006.png	card	*	all cells not listed in other rows: small portrait cards (climax sideways); 5767_* are face portraits without text
+128x128_006.png	ui	5265_0	sleeve: 劇場版マクロスF logo
+128x128_006.png	ui	5956_194CC	褒賞CVP / 賞金 (also CVP and yen mark)
+128x128_006.png	ui	5956_8800	red overprint "baseの仮データ" on Weiss Schwarz card back (placeholder texture)
+128x128_007.png	card	*	all cells not listed in other rows: small portrait cards (climax sideways)
+128x128_007.png	ui	6051_3075D0	ギャラリー (over GALLERY)
+128x128_007.png	ui	6051_30D00C	キャラクター紹介
+128x128_007.png	ui	6051_31154C	イラストアルバム
+128x128_007.png	ui	6051_31BFC0	思い出
+128x128_007.png	ui	6051_3204C0	配置コンボリスト
+128x128_007.png	ui	616_0	sleeve: クドわふたー
+128x128_007.png	ui	6519_0	sleeve: 涼宮ハルヒの憂鬱
+128x128_007.png	ui	6722_0	sleeve: ミルキィホームズ
+128x128_008.png	card	*	all cells: small portrait cards (climax sideways); 7244_0 is a Fate sleeve with English only; 7265_110680 icons and 6848_107668 art have no text
+128x128_009.png	card	*	all cells not listed in other rows: small portrait cards (climax sideways)
+128x128_009.png	ui	7772_0	sleeve (Nanoha): small logo text, unreadable, looks Japanese
+128x128_009.png	ui	8257_7D9C4	失敗 / 成功
+128x128_009.png	ui	8447_FDC14	学生寮 / 自室
+128x128_009.png	ui	8655_0	sleeve: クドわふたー
+128x128_010.png	card	*	all cells not listed in other rows: small portrait cards (climax sideways)
+128x128_010.png	ui	8767_0	Weiss Schwarz logo with tiny katakana ヴァイスシュヴァルツ
+128x128_010.png	ui	940_0	sleeve: とある科学の超電磁砲
+128x128_010.png	ui	9453_0	sleeve: ミルキィホームズ
+128x128_010.png	ui	9598_0	sleeve: 涼宮ハルヒの憂鬱
+128x128_011.png	card	*	all cells not listed in other rows: small portrait cards (climax sideways); 997_* shapes and light effects have no text
+128x128_011.png	ui	9740_0	sleeve: とある科学の超電磁砲
+128x128_011.png	ui	997_375D74	聖櫃の間
+128x16_000.png	ui	5916_2B250,5957_113FFC	1いうえおかきく (looks like a font/test string; 6th-8th glyphs hard to read)
+128x16_000.png	ui	997_223F64	カードを拝領する
+128x16_000.png	ui	997_224CBC	カードを寄進する
+128x256_000.png	ui	10280_15F670,10469_190E70,11057_162A70,11259_1B6C50,3440_1660EC,3644_16B730,3905_1691F0	zone labels, also mirrored copy: レベル / クロック / 山札 / ストック / 手札
+128x256_000.png	ui	10280_2824,10469_2824,11057_2824,11259_2524,3440_2824,3644_2824,3905_2824	先攻 / 後攻
+128x256_000.png	ui	10280_2F47C,10469_21458,11057_1D408,3440_316A8,3905_26E10	ゲームスタート(!) drawn vertically; 3905_26E10 also has GAMEST RT
+128x256_000.png	ui	10280_E1D4,11057_E1D4,11259_DEBC,3440_E1BC,3644_E1D4,3905_E1D4	battle menu: ダイレクトアタック / フロントアタック / サイドアタック / 山札を見る / 控え室を見る (10280 reads 控室を見る) / 思い出を見る / 手札を見る / クロックに置く / カードを移動する / 起動能力を選ぶ / カード入れ替え
+128x256_000.png	ui	129_12B00	決 medal / 勝戦 / 対戦相手 / 対戦相手選択
+128x256_000.png	ui	129_1570A0	学内練習試合 / トーナメント!!
+128x256_000.png	ui	129_FEC24	学内練習試合
+128x256_000.png	ui	155_7D38	calendar: 4月-3月 / 1週-4週 / 前半 / 後半
+128x256_000.png	ui	1796_11BBA4	出品内容
+128x256_000.png	ui	1803_22934	A. オープン / B. ネオスタンダード / 学連 カップ戦 / トーナメント / ？？？？？
+128x256_000.png	ui	1803_2BBC0	calendar months 4月-3月
+128x256_000.png	ui	332_11184	Weiss Schwarz Portable logo with katakana ヴァイスシュヴァルツ ポータブル
+128x256_000.png	ui	4234_13B500	待機中... / ファイト トレード
+128x256_000.png	ui	4234_87D80	デッキがありません (x3) / 限定するタイトルを選択してください。
+128x256_000.png	ui	4234_FABBC	series logos with katakana: ゴッドイーター バースト / ミスタードリラー / ワンダーモモ (TALES OF THE ABYSS, DRUAGA English)
+128x256_001.png	ui	5743_1668F0,664_1A9070,671_152F74,7265_153BB0,7749_16BA70	zone labels, also mirrored copy: レベル / クロック / 山札 / ストック / 手札
+128x256_001.png	ui	5743_20CB0,664_42F58	戦闘開始！ / ゲームスタート！
+128x256_001.png	ui	5743_E1D4,664_E1D4,671_E1D4,7265_E1D4	battle menu, same strings as 128x256_000 (7265 reads 控室を見る)
+128x256_001.png	ui	5916_11A430,5916_12CAA0	デッキ情報 / 黄 / 緑 / 赤 / 青
+128x256_001.png	ui	5956_300	フィニッシュカード / 通算 回 (also MVC)
+128x256_001.png	ui	5956_72A64	勝利 / 敗北 (also WIN LOSE)
+128x256_001.png	ui	5957_8AC0	ハイタッチ! / キャンセル
+128x256_001.png	ui	664_2824,671_2824,7265_2834,7749_2824	先攻 / 後攻
+128x256_001.png	ui	6920_1153B4	place names: 自室 / 購買部 / 聖櫃の間 / グラウンド / 中庭 / 体育館 / プール / 教室棟 / 図書館 / 研究棟 / 音楽堂 / 美術室 / 食堂
+128x256_001.png	ui	7265_24750	ゲームスタート (decorative lettering)
+128x256_001.png	ui	8234_9DC40	出品時期 月 週 / 出品カード / 入札条件 / 週経過
+128x256_001.png	ui	8234_AEB40	入札状況
+128x256_001.png	ui	8381_53000	calendar: 4月-3月 / 1週-4週 / 前半 / 後半
+128x256_001.png	ui	8949_63504	氏名 / デッキ / 容姿
+128x32_000.png	none	-	digits only
+128x512_000.png	card	*	all coloured vertical side strips (green/red/blue/yellow): climax-card text panels, portrait 128x512 holding sideways text (effect text, flavour line, card name)
+128x512_000.png	ui	10280_134880,10469_166080,11057_137D00,3440_13B300,3644_140940,3905_13E400,5743_13BB00,664_17E280,7265_128DC0,7749_140D80	ダメージ / キャンセル(!!) with digits 0-9
+128x512_000.png	ui	10280_379D4,10469_299B0,11057_25960,3440_21154,3644_28F58,5743_29208,664_4B4B0,7265_2CCA8,7749_25A98	リフレッシュ!! / 勝利!! / 敗北... / レベルアップ!! (3440_21154 also victory/defeat)
+128x512_000.png	ui	3905_2F368	リフレッシュ!! / レベルアップ!! (WIN/LOSE English)
+128x512_000.png	ui	637_44E80	パートナー
+128x512_000.png	ui	637_7580	デッキ
+128x512_000.png	ui	8257_2C294	おねがい達成 / ごほうび (small)
+128x512_000.png	ui	8381_5B554	ゴールデンウィーク / 修学旅行 / 夏休み開始日 / 猛暑の特異日 / 体育祭 / 文化祭 / クリスマス / 正月 / 卒業式 / バレンタインデー / ホワイトデー / 学連 / トーナメント
+128x64_000.png	ui	4303_C6574	勝利
+16x128_000.png	ui	1803_12C0,1803_1FC0,1803_2CC0,1803_39C0,1803_53C0,1803_60C0,1803_6DC0,1803_7AC0,1803_87C0,1803_94C0,1803_A1C0	vertical "<title> 限定": Fate / 探偵オペラ ミルキィホームズ / 劇場版マクロスF / バンダイナムコ / ヴァイスサイド / シュヴァルツサイド / 魔法少女リリカルなのは / 涼宮ハルヒの憂鬱 / 禁書目録&超電磁砲 / Angel Beats!&クドわふたー / THE IDOLM@STER
+16x128_000.png	ui	1803_46C0,637_4180	ネオスタンダード
+16x128_000.png	ui	1803_5C0	オープン
+16x128_000.png	ui	637_3480	スタンダード
+16x128_000.png	ui	637_4E80	シュヴァルツサイド
+16x128_000.png	ui	637_5B80	ヴァイスサイド
+16x128_000.png	ui	637_6880	タイトル限定
+16x16_000.png	none	-	marker icons; NEW is English
+16x176_000.png	none	-	digits only
+16x256_000.png	ui	10486_2050A4	カードパック名 / 単価 / 購入数
+16x256_000.png	ui	5916_2BCED4,8447_DD74C	アイテム名
+16x32_000.png	none	-	widgets only
+16x4_000.png	none	-	sliver
+16x512_000.png	none	-	gradients
+16x64_000.png	ui	5916_96F6C	デッキ
+16x64_000.png	ui	997_79214	バインダー
+256x128_000.png	ui	11259_3EE7C	ゲームスタート！
+256x128_000.png	ui	129_6D074	最強騎士決定戦 / 学園長賜杯争奪
+256x128_000.png	ui	4303_105B60	勝利 / 優勝 / 準優勝
+256x256_000.png	card	*	all cells: large portrait cards (climax sideways); 10073_41E70 light effect and 10181_* eye parts have no text
+256x256_001.png	card	*	all cells: large portrait cards (climax sideways); 10181_72E00 face parts have no text
+256x256_002.png	card	*	all cells not listed in other rows: large portrait cards; 10509_*/1060_* face parts have no Japanese
+256x256_002.png	ui	10486_20AEC0	パックを購入 / アイテムを購入 / 掲示板を見る / 購買部を出る
+256x256_002.png	ui	10486_234A34	魔法少女リリカルなのは / 涼宮ハルヒの憂鬱 / とある魔術の禁書目録/とある科学の超電磁砲 / Angel Beats! / クドわふたー / THE iDOLM@STER / Fate/stay night Fate/hollow ataraxia / 探偵オペラ ミルキィホームズ / 劇場版マクロスF / バンダイナムコ / 枚数重視 / 内容重視
+256x256_003.png	card	*	all cells: large portrait cards (climax sideways); 10675_48288 feathers have no text
+256x256_004.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell
+256x256_005.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: 11211_413A0 (ui row); large in-art banners in climax cards 11185_0 and 11242_0
+256x256_005.png	sign	11185_0,11242_0	hand-lettered banners inside climax card art: 祝ミルキィホームズ結成！ (11185_0); 早く良くなってね (11242_0, partly hidden)
+256x256_005.png	ui	11211_413A0	tutorial picture: パワー+500！ / パワー+1000!! / パワー+500！ / 両方の効果を受ける / 【応援】パワー+500！ (x2); embedded card thumbnails
+256x256_006.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 11304_*, 11314_*, and blank white 1144_41C68
+256x256_007.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 1198_*, and 129_13801C (ui row)
+256x256_007.png	ui	129_13801C	tournament bracket parts: 回戦 / 決勝 / 勝戦 / 対戦相手 / 1 / 準 / 決; vertical strip on black band is mirrored and rotated, reads 対戦相手表示
+256x256_008.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 1369_*, 1419_*
+256x256_009.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 147_* (147_31980 has Latin mouth-shape labels only), 1492_*
+256x256_010.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 1668_*, sparkle 1685_42C3C
+256x256_011.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: face parts 1798_*, blank UI pieces 1796_*, line effect 184_9F1B0, 1803_36C28 (ui row)
+256x256_011.png	ui	1803_36C28	schedule calendar: 前半 / 後半; 1週 2週 3週 4週
+256x256_012.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 2054_*
+256x256_013.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 2290_*
+256x256_014.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell
+256x256_015.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell
+256x256_016.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 3083_*, 3175_*, light effect 3144_41940
+256x256_017.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 3288_*
+256x256_017.png	sign	3298_0	apron lettering 角川書店 in card art
+256x256_018.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 3390_*
+256x256_018.png	sign	3396_0	vertical red series logo 涼宮ハルヒの憂鬱 printed on Haruhi-series cards (recurs on many sheets; part of card print)
+256x256_019.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: effects 3614_*, font sheet 3644_1782F8 (ui row)
+256x256_019.png	ui	3644_1782F8	kana test/font-like sheet: rows numbered 1-9,0,1-6, each いうえおかさくけこさしすせそた; probably a placeholder or debug texture
+256x256_020.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: gradient 3777_4E0C, eye/mouth parts 3948_*
+256x256_021.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 4073_*
+256x256_022.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 4349_*, 4303_108E4 (ui row)
+256x256_022.png	sign	4277_0,427_0	4277_0 wall sign 消火器; 427_0 held placard, partly cut off, 萌え... 寝...
+256x256_022.png	ui	4303_108E4	result banners: 優勝 / 準優勝
+256x256_023.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; a few retro-game cards with English art text (448_0 ZAP) still carry Japanese effect text
+256x256_024.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 4676_*, effects 464_*, 4707_*
+256x256_025.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: effects 4756_C2CB0, 4872_4DD0C
+256x256_026.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: 507_* (ui rows), light 5128_41960, eye/mouth parts 5138_*; 5093_11DEC and 5093_18A8 are fans of shrunken tilted card images with unreadably small Japanese
+256x256_026.png	ui	507_27050	banner: チュートリアル開始！ (ル wraps to the next line in the atlas; white silhouette copy below)
+256x256_026.png	ui	507_3759C	banner: チュートリアル終了！ (same layout, white silhouette copy below)
+256x256_027.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 5138_*, 5142_*, 5297_*, and 5325_* (ui rows)
+256x256_027.png	ui	5325_11B20	help picture of card trigger icon: ソウル1 (also a small card thumbnail)
+256x256_027.png	ui	5325_15D8	help picture of card trigger icon: なし (also a small card thumbnail)
+256x256_027.png	ui	5325_22068	help picture of card trigger icon: リターン (also a small card thumbnail)
+256x256_028.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 5397_*, line effect 5403_46B14, 5325_* (ui rows)
+256x256_028.png	ui	5325_325B0	help picture of card trigger icon: プール (also a small card thumbnail)
+256x256_028.png	ui	5325_42AF8	help picture of card trigger icon: カムバック (also a small card thumbnail)
+256x256_028.png	ui	5325_53040	help picture of card trigger icon: ドロー (also a small card thumbnail)
+256x256_028.png	ui	5325_63588	help picture of card trigger icon: ショット (also a small card thumbnail)
+256x256_028.png	ui	5325_73AD0	help picture of card trigger icon: トレジャー (also a small card thumbnail)
+256x256_029.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 5532_*; 5588_0 has an English-only speech balloon but Japanese card text
+256x256_029.png	sign	5657_0	armband 超編集長 in card art
+256x256_030.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 573_*, 5775_*, 5786_*
+256x256_031.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 5810_*
+256x256_031.png	sign	5936_0	hanging name scrolls 士郎 / 凛 in card art
+256x256_032.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: 6051_* (panel/thumbnails; text ones in ui rows), eye/mouth parts 6156_*
+256x256_032.png	ui	6051_18E180	series title list: 魔法少女リリカルなのは / 涼宮ハルヒの憂鬱 / とある魔術の禁書目録／とある科学の超電磁砲 / Angel Beats!／クドわふたー / THE iDOLM@STER / Fate staynight／hollow ataraxia / 探偵オペラ ミルキィホームズ / 劇場版マクロスF
+256x256_032.png	ui	6051_423A4	character names with furigana: 雪乃涼花 天珀翠子 柴美波 江賀瀬利奈 夜月アリア 呉尾菜々 襟沢英 河遠史緒 岸麻雄 西田韋子; voice-actor names: 悠木碧 津田美波 矢作紗友里 三森すずこ 沢城みゆき 森嶋秀太 南條愛乃 高森奈津美 金元寿子 早見沙織
+256x256_033.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 6156_*, 6172_*, 6261_*
+256x256_034.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 6576_*, 656_458 (ui row)
+256x256_034.png	sign	6413_0	calligraphy scrolls in background of card art (unreadable, looks Japanese)
+256x256_034.png	ui	656_458	help screenshot of config menu: コンフィグ; ファイトスピード 普通/早い/最速; クライマックス設定 演出ON/演出OFF; ダメージ時ボタン入力 ON/OFF/トドメのみ; ファイトボイス設定 ON/OFF; データインストール ON/OFF
+256x256_035.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: eye/mouth parts 6576_*, 6681_*, silhouettes/sparkles 6583_*, font sheet 664_1B4BFC (ui row)
+256x256_035.png	ui	664_1B4BFC	kana test/font-like sheet: rows numbered 1-9,0,1-6, each いうえおかさくけこさしすせそた; probably a placeholder or debug texture
+256x256_036.png	card	*	card images: portrait character/event cards; climax cards are landscape art stored rotated 90 deg in the portrait cell; non-card: font sheet 671_15EAAC and 6739_4445C (ui rows), effects 6834_44460, 6920_1C094, 6924_41EE4, 6939_41798
+256x256_036.png	ui	671_15EAAC	kana test/font-like sheet: rows numbered 1-9,0,1-6, each いうえおかさくけこさしすせそた; probably a placeholder or debug texture
+256x256_036.png	ui	6739_4445C	8 banners: 涼花/翠子/美波/瀬利奈/アリア/菜々/英/史緒 + のおねがい
+256x256_037.png	card	*	all cards except 6959_* (face parts, no text); portrait (character/event) with landscape climax cards stored rotated in portrait cells; JP name, quote, rules text, traits, series tag
+256x256_038.png	card	*	all cards; portrait + rotated landscape climax cards
+256x256_039.png	card	*	cards (portrait + rotated climax; 7607_153D08/164250/422A0 are tilted small card pictures with transparent border); 752_41E8C, 7632_*, 7654_4AC04 are not cards and have no text
+256x256_039.png	ui	7654_E1E94	series title list: 魔法少女リリカルなのは / 涼宮ハルヒの憂鬱 / とある魔術の禁書目録／とある科学の超電磁砲 / Angel Beats!／クドわふたー / THE iDOLM@STER / Fate/stay night, Fate/hollow ataraxia / 探偵オペラ ミルキィホームズ / 劇場版マクロスF / バンダイナムコ
+256x256_040.png	card	*	cards; portrait + rotated climax; 7745_421C8 and 7916_* are effects/face parts
+256x256_041.png	card	*	cards; portrait + rotated climax; 7931_*, 7974_45014, 7977_41F9C are effects/parts; 7974_CDC2C is a climax card side strip with text (天体観測 + rules text)
+256x256_041.png	ui	8097_C3588	reward labels: アイテム / お金 / CVP / 信頼度プラス / スペシャルアイテム / スペシャルお金 / スペシャルCVP / 謎ボックス
+256x256_042.png	card	*	cards; portrait + rotated climax; 8322_216C0 is face parts
+256x256_043.png	card	*	cards; portrait + rotated climax; 8322_*, 8336_*, 8343_* are face parts/effects
+256x256_043.png	ui	8447_E2040	menu buttons: デッキ編集 / ファイト設定 / 消費アイテム / パートナー確認 / プロフィール / カレンダー / チュートリアル / ギャラリー / 自分のプロフィール / プロフィールリスト / 部屋を出る / セーブ / ロード / タイトルに戻る / アドホックメニュー / フリーファイト / カードコレクション
+256x256_044.png	card	*	all cards; portrait + rotated climax
+256x256_045.png	card	*	all cards (8733_41C68 is blank); portrait + rotated climax
+256x256_046.png	card	*	cards; portrait + rotated climax; 9109_47650 magic circle (Greek/runic letters, not Japanese) and 9170_41F1C are not cards
+256x256_047.png	card	*	cards; portrait + rotated climax; 9180_* are face parts
+256x256_048.png	card	*	cards; portrait + rotated climax; 953_*, 9576_129C, 9595_8CF8 are parts/textures
+256x256_049.png	card	*	cards; portrait + rotated climax; 9613_45014, 9678_*, 9725_* are parts/effects
+256x256_050.png	card	*	cards (rows 1-3 and 9943_0, 9956_0, 9971_0); portrait + rotated climax
+256x256_050.png	ui	997_27A530	card trait list (black text): 特徴 SOS団 アラガミ ウェイトレス オカマ オタク オッドアイ オデコ お菓子 お茶 お弁当 カードゲーム カエル カメラ クローン コック / サーヴァント スイカ スポーツ タバコ テレビ ドリル ドレス ナルシスト ネット パイロット パジャマ バジュラ フォミクリー ヘッドフォン ホムンクルス マスター / マネージャー まゆげ メイド メカ メガネ ユニゾン ラーメン 愛 悪魔 宇宙人 影 炎 王族 音楽 仮面 科学 / 怪盗 改造 眼帯 虚無 警察 傘 使い魔 死 時間 執事 酒 盾 女装 神 神機 人形
+256x256_050.png	ui	997_2E0680	logos: 魔法少女リリカルなのはA's / StrikerS (The MOVIE 1st logo is English)
+256x256_050.png	ui	997_2F0BD0	logo: 涼宮ハルヒの憂鬱
+256x256_050.png	ui	997_301120	logos: とある魔術の禁書目録（インデックス） / とある科学の超電磁砲（レールガン）
+256x256_050.png	ui	997_311670	logos: Angel Beats! エンジェルビーツ / クドわふたー
+256x256_050.png	ui	997_321BC0	logos: Fate/stay night / Fate/hollow ataraxia with small katakana subtitles (フェイト/ホロウアタラクシア)
+256x256_051.png	card	9990_0,9996_0	portrait cards (997_53000 is English "Loading...")
+256x256_051.png	ui	997_332110	logos: THE IDOLM@STER アイドルマスター / Dearly Stars ディアリースターズ
+256x256_051.png	ui	997_342660	logo: 探偵オペラ ミルキィホームズ
+256x256_051.png	ui	997_352BB0	logos: 劇場版マクロスF 虚空歌姫～イツワリノウタヒメ～ / 恋離飛翼～サヨナラノツバサ～
+256x256_051.png	ui	997_363600	buttons: カードを拝領する / カードを寄進する / 聖櫃の間を出る
+256x32_000.png	none	-	digits only
+256x512_000.png	sign	10830_958	name tag 河遠 on the character's swimsuit
+256x512_000.png	ui	10280_4FBFC,10469_703D8,11057_45F40,11259_1E928	turn phase names (colour/style variants): スタンド/ドロー/クロック/メイン/クライマックス/アタック/エンド + フェイズ
+256x512_000.png	ui	10280_73B9C,10469_39F04,11057_71388,11259_BDFAC	attack step names (variants): アタック宣言/トリガー/カウンター/ダメージ/バトル/アンコール + ステップ
+256x512_000.png	ui	10834_9031C	data install messages: データインストールを中止しました。 データインストールが完了しました。 記録メディアをチェックしています。記録メディアを抜かないでください。 インストール済みのデータが見つかりました。上書きしてよろしいですか？ 記録メディアにインストールデータを保存することでロードを高速化できます。 データインストールには約700MB以上の空き容量が必要です。 データインストールを行いますか？ データインストール設定をONにしました。 データインストールには時間がかかります。途中でバッテリーが切れる恐れがあるため、ACアダプターを接続して実行することをお勧めします。 エラーが発生したため、インストール処理を中断しました。 スリープモードへ移行したため、インストール処理を中断しました。 はい いいえ OK
+256x512_000.png	ui	11259_1E928	also the SOS団 logo at the bottom of this texture
+256x512_000.png	ui	113_3544,3237_5758	play mats with logo 魔法少女リリカルなのは (A's / StrikerS); zone labels English
+256x512_000.png	ui	1200_575C	play mat with Dearly Stars logo (ディアリースターズ)
+256x512_000.png	ui	1226_58B8,3159_58B8	play mats with logo とある科学の超電磁砲
+256x512_000.png	ui	1509_5758	play mat with logo とある魔術の禁書目録
+256x512_000.png	ui	1603_575C	play mat with logo ミルキィホームズ
+256x512_000.png	ui	1637_58B8	play mat with logo 涼宮ハルヒの憂鬱
+256x512_000.png	ui	2234_5758	play mat with several game logos with small katakana: ゴッドイーター バースト, ミスタードリラー, ワンダーモモ
+256x512_000.png	ui	270_58B8,2714_575C	play mats with logo クドわふたー
+256x512_001.png	ui	3440_513A4,3644_51BC8,3905_4A198,5743_47B88	turn phase names (style variants), same seven as above
+256x512_001.png	ui	3440_76FE8,3644_764A0,3905_7458C,5743_7564C,664_BE050	attack step names (style variants), same six as above
+256x512_001.png	ui	3572_5758	play mat, THE IDOLM@STER logo with small katakana (unreadable, looks Japanese)
+256x512_001.png	ui	4250_209C0	tutorial lesson list: 第1講座 ヴァイスシュヴァルツの基本編 / 第2 キャラのプレイ編 / 第3 アタック編 / 第4 イベントとキャラの能力編 / 第5 スタートとファイトの流れ編 / 第6 その他のルール編 / 第7 パートナーとおねがい編
+256x512_001.png	ui	4250_40EC0	tutorial sub-lessons: 6.1 基本用語編 6.2 その他のファイト領域編 6.3 山札のリフレッシュ編 6.4 永続能力編 6.5 起動能力編 6.6 自動能力編 6.7 キャラのパワー不足編 6.8 トリガーアイコン編 6.9 キャラの特徴編 6.10 デッキ構築のルール編 6.11 デッキ構築のヒント編 6.12-6.14 勝利への近道編その1-3 6.15 コンフィグ編
+256x512_001.png	ui	4795_5758	play mat with logo とある魔術の禁書目録
+256x512_001.png	ui	507_2F70	pause/config: ポーズ ゲームに戻る チュートリアルをやめる コンフィグ ゲームスピード 早い 普通 遅い クライマックス演出 ボイス 対戦情報 対 ゲーム情報 ターン おねがい情報 フェイズ
+256x512_001.png	ui	5366_35C0	play mat with logo 涼宮ハルヒの憂鬱 (small)
+256x512_001.png	ui	5370_5758	play mat collage with small game logos, unreadable, looks Japanese
+256x512_001.png	ui	5957_138540	fight pause/config: ポーズ コンフィグ ファイトに戻る パートナー確認 ギブアップ ファイトスピード (普通 早い 最速; small, first/third hard to read) クライマックス設定 演出ON/OFF 配置コンボ設定 ダメージ時ボタン入力 トドメのみ ファイトボイス設定 データインストール トクベツなおねがい おねがい おねがい情報 対戦情報 ゲーム情報 ターン フェイズ
+256x512_001.png	ui	6349_58B8	play mat with logo 劇場版マクロスF
+256x512_001.png	ui	664_22A04	turn phase names (blue variant)
+256x512_002.png	card	7607_174798	stack of five tilted small card pictures
+256x512_002.png	sign	6959_950	name tag 河遠 on the character's swimsuit
+256x512_002.png	ui	6850_5758	play mat, Fate/hollow ataraxia logo with small katakana (unreadable, looks Japanese)
+256x512_002.png	ui	6859_575C	fight board zone labels: ストック レベル0-3 クライマックス クロック 後衛 前衛 控え室 山札 思い出 置場 + tiny turn-phase list top right
+256x512_002.png	ui	6920_2C5D4	map location names: 自室 購買部 聖櫃の間 グラウンド 中庭 体育館 プール 教室棟 図書館 研究棟 音楽堂 美術室 食堂
+256x512_002.png	ui	7265_43380,7749_44DD8	turn phase names (words and フェイズ drawn as separate pieces)
+256x512_002.png	ui	7265_674D0,7749_69DA8	attack step names (same six; 7265 has ステップ as a separate piece)
+256x512_002.png	ui	7509_D230	small card-strip pieces at bottom (サムデイ イン ザ レイン and tiny rules text); card art fragment inside an animation parts sheet
+256x512_002.png	ui	8097_15D8	tutorial screenshot: クロックフェイズ banner, レベル クロック ストック etc.
+256x512_002.png	ui	8097_21B20	tutorial screenshot: 双花のおねがい (name partly unreadable) "えーとね、トクベツなおねがいなんだけど… 最後にソウル3(3点)以上のダメージで勝利 どうかな、できそうかな？！" choices これくらい楽勝カンタン！ / 分かった、やってみる / マジすか…
+256x512_002.png	ui	8097_42068	tutorial screenshot: card detail panel with rules text (あなたのターン中、このカードのパワーを+1000。) and dashed highlight
+256x512_002.png	ui	8097_625B0	tutorial screenshot: おねがい! このクロックフェイズでカードを置く
+256x512_002.png	ui	8097_82AF8	tutorial screenshot callouts: 締切! このクロックフェイズでカードを置く / メーター / ごほうびアイコン / メーターが通過したらごほうび獲得！
+256x512_002.png	ui	8097_A3040	tutorial screenshot: おねがい! 失敗… このメインフェイズ中に何かキャラを置く
+256x512_002.png	ui	8097_D3AD0	tutorial screenshot: 締切! クライマックスカードを置かない / callout フィーバーゾーン
+256x512_002.png	ui	8336_39864	Schwarz/Weiss title logo: Weiß Schwarz with katakana ヴァイスシュヴァルツ, ブーストヴァイス, Portable ポータブル
+256x512_002.png	ui	8472_19500	profile statistics labels (many lines): 消費した金額 消費したCVP額 ストーリーモード周回数 ストーリーモード内の大会優勝回数 お願い達成回数 最も多くパートナーとしてファイトしたヒロイン(ストーリー/アドホック対戦) ネオスタンダードデッキでのファイト数 + series names, MVC フィニッシュカード, ファイト回数 勝利数 ダメージキャンセルした回数 イベントカードを使った回数 アタックした回数 クロックフェイズでカードを置いた回数, 1ファイト中の最多/最大 records, タイトル別カードコンプリート率, ファイト用アイテムコンプリート率 (スリーブ プレイマット ボイスセット デッキホルダー)
+256x512_002.png	ui	8472_A2138	panel: プロフィールリスト, 氏名, 最終更新日, 所有枚数 (last one hard to read)
+256x512_002.png	ui	8949_42FC0	panel title 転校手続き
+256x512_002.png	ui	9384_58B8	play mat with logo 劇場版マクロスF
+256x512_002.png	ui	9438_5758	play mat, Fate/stay night logo with small katakana
+256x512_002.png	ui	9576_39874	title logo (black wings): ヴァイスシュヴァルツ, ブーストシュヴァルツ, ポータブル
+256x512_003.png	ui	997_259FE8	deck filter labels (black text): タイトル + series names, その他, カラー 黄 緑 赤 青, 種類, レベル コスト ソウル 能力 無し トリガー カウンター, レアリティ, traits 水着 生徒会 先生 扇子 双子 探偵 団長 男装 虫 超能力 天使 動物 八重歯 鉢巻 秘書 病気 譜術 武器 風紀委員 宝石 本 魔法 竜 錬金術 和服 巫女
+256x64_000.png	ui	155_263CC	status gauges: 体力 幸運 学力 魅力
+256x64_000.png	ui	4740_0	inline icon font: 自 永 起 白 赤 緑 青 黒 赤 緑 青
+2x128_000.png	none	-	gradient strip
+2x2_000.png	none	-	blank
+32x128_000.png	ui	10161_164300,10161_165800,10161_166D00,10161_168200,10161_169700,10161_16AC00,10161_16C100,10161_16D600	character name plates: 雪乃 涼花 / 天珀 翠子 / 柴 美波 / 江賀 瀬利奈 / 夜月 アリア / 呉尾 菜々 / 襟沢 英 (first kanji hard to read) / 河遠 史緒 (last kanji hard to read)
+32x128_000.png	ui	1803_10B80,1803_12080,1803_13580,1803_14A80,1803_15F80,1803_17480,1803_18980,1803_19E80,1803_1B380,1803_1C880,1803_1DD80,1803_1F280,1803_E180,1803_F680	calendar event banners: 卒業式 / 学練 / 学練+トーナメント / カップ戦 / 修学旅行 / 夏休み開始日 / 猛暑の特異日 / 体育祭 / 文化祭 / クリスマス / 正月 / バレンタインデー / ゴールデンウィーク / ホワイトデー
+32x128_000.png	ui	6051_A69A0	L/R switch labels: チビキャラ / 通常
+32x128_000.png	ui	8234_B7040,8234_B8540	auction labels: 首 月 週 ／入札 枚 ; 入札0枚
+32x16_000.png	none	-	arrow
+32x256_000.png	ui	10161_C0F60	button 決定
+32x256_000.png	ui	10834_428F0	データをインストールしています。記録メディアを抜かないでください。
+32x256_000.png	ui	129_1317F4	heading 大会形式選択
+32x256_000.png	ui	4234_27DAC0,4234_2893C0,4234_28B8C0,4234_28DDC0	format names: スタンダード / ネオスタンダード / シュヴァルツサイド限定 / ヴァイスサイド限定
+32x256_000.png	ui	4234_A56EC,4234_A7C30,4234_AA174,4234_AC6B8,4234_B3694,4234_B5BE0,4234_B812C	series names: 魔法少女リリカルなのは / 涼宮ハルヒの憂鬱 / とある魔術の禁書目録／とある科学の超電磁砲 / Angel Beats!／クドわふたー / 探偵オペラ ミルキィホームズ / 劇場版マクロスF / バンダイナムコ (4234_AEBFC and B1148 are English only)
+32x256_000.png	ui	5956_69A3C	banner 結果発表
+32x256_000.png	ui	5957_1BE0	banner カード効果発動！>>>
+32x256_000.png	ui	6051_2E102C	heading キャラクター紹介
+32x256_000.png	ui	8257_6EDF8	banner おねがい結果発表
+32x256_000.png	ui	997_141540,997_143A40,997_2A4E68	shop labels: 貰えるCVP / 小計 / 所持CVP
+32x32_000.png	card	*	mostly tiny card thumbnails (3578_*, text unreadable) plus gradients/icons with no text
+32x32_001.png	card	*	all tiny card thumbnails; text unreadable
+32x32_002.png	card	*	all tiny card thumbnails; text unreadable
+32x32_003.png	card	*	tiny card thumbnails in the upper rows (3578_*); rest are icons
+32x32_003.png	ui	8472_AE80,8472_B780,8472_C080	rank badges 1位 / 2位 / 3位
+32x512_000.png	ui	8949_1A11E8	heading カードリーダー#
+32x64_000.png	ui	10834_8BC70	button label 中止
+32x64_000.png	ui	5916_140B34,5916_141884,5916_1425D0	button hints: 入れる / 取り出す / 詳細
+32x64_000.png	ui	5956_66B40,5956_67840,5956_68540	rank labels 1位 / 2位 / 3位
+480x272_000.png	ui	10703_22640	copyright notice screen with Japanese rights-holder names (鎌池和馬／アスキー・メディアワークス, 窪岡俊之, なのは..., たにはらなつき, 谷川流・いとうのいぢ／SOS団, ビックウエスト／劇場版マクロスF製作委員会); other keys are English logos
+4x4_000.png	none	-	no text
+4x64_000.png	none	-	no text
+512x128_000.png	ui	11259_18C100	ダメージ 0-9 / キャンセル!! (battle pop-up text)
+512x128_000.png	ui	11259_473D4	勝利!! / 敗北・ / リフレッシュ! / レベルアップ!
+512x128_000.png	ui	5916_1E35A8 664_E70C0 8472_101988	kana test/placeholder pattern (numbered rows of いうえお…へほ); probably a font or text buffer dummy, not real UI
+512x16_000.png	ui	129_107FE4 155_19DA4 3644_1518D0 4250_14944 671_139474 8630_1290E4 997_7A8C4	kana test/placeholder line 1いうえお…へほ (4303_10E0A8 is English only)
+512x256_000.png	sign	2149_2E344	faint artist layer note on character-part sheet, "L2 上下反転" (likely never visible in game)
+512x256_000.png	ui	10137_D099C 997_2FAD4	kana test/placeholder pattern
+512x256_000.png	ui	671_422A4	phase names: スタンド/ドロー/クロック/メイン/クライマックス/アタック/エンド フェイズ (English twins drawn in the same texture)
+512x256_000.png	ui	671_6B010	step names: アタック宣言/トリガー/カウンター/ダメージ/バトル/アンコール ステップ (English twins drawn in the same texture)
+512x32_000.png	ui	129_113BD8 2829_480 6475_1938A8 997_2CB5A4 997_86808	kana test/placeholder pattern
+512x512_000.png	card	*	mixed sheet (cards among art); cards are landscape climax cards: text box bottom left, name bar and quote, series logo top right
+512x512_000.png	sign	10073_1928	gym stage banner 卒業証書授与式
+512x512_000.png	ui	10261_40C20	tutorial: 前列 / 上から1枚がクロック置場へ / シャッフル / 控え室 / クライマックス
+512x512_000.png	ui	10261_6D8	tutorial screenshot: リフレッシュが発生しました / リフレッシュ!! / ドローフェイズ / レベル クロック 山札 ストック 手札
+512x512_000.png	ui	1084_338C	kana test/placeholder pattern
+512x512_001.png	card	*	mixed sheet (cards among art); landscape
+512x512_001.png	ui	11211_518E8	tutorial: 効果を発揮! / 【アラーム】 / クロック置場の1番上にある時 / クライマックス / レベル0-3 / ストック / 山札 / 控え室 / 前列 / エンドフェイズ
+512x512_001.png	ui	1488_40EA0	tutorial: 指定されたカードがあれば / 指定された枚数オープンする / 効果を発揮!! / 【集中】 / 能力をプレイ! / 思い出 / 後列
+512x512_001.png	ui	1488_813E8	tutorial: カウンターステップ / パワー3000 / フロントアタック / パワー+2000 / パワー5000!! / 能力をプレイ! / 【助太刀】 / phase list and zone names
+512x512_001.png	ui	1488_958	help: 永 永続能力 ずっと効果を発生し続ける能力 / 起 起動能力 条件を満たした時に自分で使うことができる能力 / 自 自動能力 条件が満たされた時に自動的に発動する能力
+512x512_002.png	card	*	mixed sheet (cards among art); landscape
+512x512_002.png	sign	2149_4E89C	faint artist layer note on character-part sheet, "髪H反転" (likely never visible in game)
+512x512_002.png	ui	2640_40EA0	tutorial: キャラが移動 / マーカーも同じ枠に移動 / 前列 後列 and zone names
+512x512_002.png	ui	2640_813E8	tutorial: 思い出置場 / 控え室 / 手札 / 控え室へ移動 / phase list
+512x512_002.png	ui	2640_958	tutorial screenshot (dimmed board): メインフェイズ / レベル クロック 山札 ストック 手札
+512x512_003.png	card	*	mixed sheet (cards among art); landscape; 3612_5294 has large handwritten 早く良くなってね in the art; 3603_9E28 has its card text box and name bar as separate strips below the art (animation layers)
+512x512_003.png	ui	2961_1025F8	tutorial: 条件を満たしていた場合 / 効果を発揮!! / 思い出置場を参照 / 【記憶】
+512x512_003.png	ui	2961_142B40	tutorial: レベル置場を参照 / 【経験】 / 条件を満たしていた場合 / 効果を発揮!!
+512x512_003.png	ui	2961_41620	tutorial: 舞台から控え室へ / 【アンコール】 / レスト状態で舞台に戻る / 能力をプレイ!
+512x512_003.png	ui	2961_81B68	tutorial: 能力をプレイ! / 指定されたカードがあれば / 【絆】 / 手札からプレイして舞台に置く / 控え室から手札へ!
+512x512_003.png	ui	2961_C20B0	tutorial: 能力をプレイ! / コストとして控え室に置く / 【チェンジ】 / 控え室から同じ位置へ!
+512x512_004.png	card	*	mixed sheet (cards among art); landscape
+512x512_004.png	ui	3922_4110C	tutorial: ターンの流れ / I.スタンドフェイズ II.ドローフェイズ III.クロックフェイズ IV.メインフェイズ V.クライマックスフェイズ VI.アタックフェイズ VII.エンドフェイズ
+512x512_004.png	ui	3922_81654	tutorial: VI.アタックフェイズ / 1.アタック宣言ステップ 2.トリガーステップ 3.カウンターステップ 4.ダメージステップ 5.バトルステップ 6.アンコールステップ
+512x512_004.png	ui	3922_BC4	tutorial numbered board diagram with small zone names (phase list, 前列 後列 山札 控え室 思い出 クロック ストック レベル クライマックス)
+512x512_004.png	ui	4234_BA670	series title logos (なのは, 涼宮ハルヒの憂鬱, とある魔術の禁書目録, とある科学の超電磁砲, ミルキィホームズ, マクロスF etc.)
+512x512_005.png	card	*	mixed sheet (cards among art); landscape; 4766_A56C has the card text box and name bar as a separate layer below the art
+512x512_005.png	ui	5333_41120	tutorial: レベル0 16～19枚 / レベル1 11～13枚 / レベル2,3 10～12枚
+512x512_005.png	ui	5333_81668	tutorial: レベル置場 / クロック置場 / 手札 / ストック / 控え室
+512x512_005.png	ui	5333_BD8	tutorial: 50枚= / クライマックス8枚 + その他のカード42枚
+512x512_005.png	ui	5333_C1BB0	tutorial: レベル+1 パワー+500 / SOS団のキャラ全てにレベル+1、パワー+500 / zone names
+512x512_006.png	card	*	mixed sheet (cards among art); landscape
+512x512_006.png	sign	5770_2830	banners beside the running track (勝利 and others, small)
+512x512_006.png	ui	6051_14DC38	series title logos with Japanese
+512x512_006.png	ui	6051_1E5C	ID card templates: 白黒学園 学生証 (名前 誕生日 血液型 クラス 性格) / 白黒学園 教員証 (名前 誕生日 血液型 担当教科 性格)
+512x512_007.png	card	*	mixed sheet (cards among art); landscape
+512x512_007.png	sign	6924_199C	shop/bulletin board and posters, unreadable, looks Japanese
+512x512_007.png	ui	7128_458	tutorial: パワー1000 / パワー0!! / 効果によってパワーがマイナス! / 控え室に送られる
+512x512_008.png	card	*	mixed sheet (cards among art); landscape
+512x512_008.png	sign	7998_A48	hobby shop signs and price cards (プレミア, 再入荷しました etc.)
+512x512_008.png	ui	7597_458	tutorial screenshot: アタック宣言をするカードを選んでください / ボーカリスト千早 / 音楽 / ダイレクトアタック / 終了 決定 / アタックフェイズ / zone names
+512x512_008.png	ui	7607_1137C0 7607_D3278	series title logo panels (D3278 has Weiß Side / Schwarz side in Latin letters; logos are Japanese)
+512x512_008.png	ui	7607_1D58	tutorial: 50枚ちょうど / 同じ名前のカード4枚まで! / クライマックス8枚まで!
+512x512_008.png	ui	7607_527E8 7607_92D30	collages of card pictures used as tutorial art; card text is tiny, unreadable, looks Japanese
+512x512_008.png	ui	8472_3DA3C	profile screen: 氏名 容姿 デッキ 最終更新日 / プロフィール ストーリー情報 タイトル愛 カード愛 カードファイト持久力 カードファイト瞬発力 コレクション
+512x512_009.png	card	*	mixed sheet (cards among art); landscape
+512x512_009.png	ui	8575_98B4	piracy warning screen: ご注意 / ゲームソフトを権利者の許諾なく…違法となりました… / ダメ!!!違法コピー!!!
+512x512_009.png	ui	8949_104878	series title logos with Japanese
+512x512_009.png	ui	8949_827F4 8949_C2D34	trial-deck lists: card names with counts (x1-x4) baked into the picture, hundreds of lines
+512x512_009.png	ui	8963_40C20	tutorial art of four cards with Japanese card text
+512x512_009.png	ui	8963_6D8	tutorial: トリガーステップ / アタック! / ストック置場へ / トリガーチェック! / zone names
+512x512_009.png	ui	897_40EA0	tutorial: 山札にクライマックスは多くても1枚だけ! / zone names
+512x512_009.png	ui	897_813E8	tutorial: クライマックスを含んだ状態でシャッフル / 控え室 / zone names
+512x512_009.png	ui	897_958	tutorial board screenshot with small zone names
+512x512_010.png	card	*	mixed sheet (cards among art); landscape
+512x512_010.png	sign	9613_4ACC	wall posters, unreadable, looks Japanese
+512x512_010.png	ui	9443_40C20	tutorial: 自分のターン / 相手のターン / レベルアップ! / アタック! / レベル0 / レベル1をプレイ!
+512x512_010.png	ui	9443_6D8	tutorial: ダメージステップ / 5枚目でキャンセル! / ダイレクトアタック! / ソウル2 ダイレクトアタック+1 クライマックス+2 トリガー+1 / ソウル6!
+512x512_011.png	none	-	art only
+512x64_000.png	ui	11259_1DDB68	ターン 0-9
+512x64_000.png	ui	129_838C 4250_A0F8 5957_D77F0 997_11620 997_163C1C	kana test/placeholder pattern
+512x64_000.png	ui	4234_5F370	アドホックメニュー / ルール設定 / 相手を探す / 参加を待つ
+64x125_000.png	none	-	no text
+64x128_000.png	ui	10486_1FEBB4	消費アイテム / スリーブ / プレイマット / デッキホルダー
+64x128_000.png	ui	10486_252590	持っている数
+64x128_000.png	ui	11244_15100 11244_19B00 11244_1C000 11244_1E500 11244_22F00 11244_25400 11244_29E00 11244_2C300 11244_30D00 11244_35700	playmat thumbnails with series logos / small zone labels; unreadable, looks Japanese
+64x128_000.png	ui	5916_2BA98C	デッキホルダー
+64x128_000.png	ui	5956_6CCFC	ターンで勝利! / ターンで敗北…
+64x128_000.png	ui	5957_E9930	おねがい!! / 成功! / 失敗…
+64x128_000.png	ui	6475_2065C0	character names: 雪乃涼花 天珀翠子 柴美波 江賀瀬利奈 夜月アリア 呉尾菜々 襟沢英 河遠史緒
+64x128_000.png	ui	6857_200 6857_2700 6857_4C00 6857_7100 6857_9600 6857_BB00 6857_E000 6857_10500 6857_12A00 6857_14F00 6857_17400 6857_19900	board skins: 手札 ストック 山札 クロック レベル labels (with H S D C L); most also carry a Japanese series logo
+64x128_000.png	ui	8447_D724C	スリーブ / プレイマット / スキン / ボイスセット
+64x132_000.png	ui	4303_821C	敗北
+64x16_000.png	ui	5957_F47C0	kana test/placeholder pattern (1いうえ)
+64x16_000.png	ui	637_1580	中級者
+64x16_000.png	ui	637_1E80	上級者
+64x16_000.png	ui	637_C80	初心者
+64x16_000.png	ui	997_222FBC	聖櫃の間
+64x16_000.png	ui	997_225A14	カード選択
+64x256_000.png	ui	10486_246350	入札条件 / 交換条件① / 交換条件②
+64x256_000.png	ui	129_CF7F4	試合形式選択 / 対戦相手選択 (second one is stored mirrored)
+64x256_000.png	ui	4234_10F9A4 7654_106184	スタンダード ネオスタンダード / シュヴァルツサイド限定 / ヴァイスサイド限定 / タイトル限定
+64x256_000.png	ui	4234_443E4	相手を探す / デッキ編集 / ファイトの相手を募集する / トレードの相手を募集する
+64x256_000.png	ui	4250_661D0	チュートリアル
+64x256_000.png	ui	6051_1A0548	限定するタイトルを選択してください。
+64x256_000.png	ui	6051_1A6F40	合計本数 / 合計枚数 / 枚数
+64x256_000.png	ui	637_33D60	ルール
+64x256_000.png	ui	7654_10F3E4	相手のデッキ選択
+64x256_000.png	ui	7654_FEA9C	フリーファイト
+64x256_000.png	ui	8234_1C7C5C	所持金 / 小計
+64x256_000.png	ui	8234_A6140	出品カード / 出品できます
+64x256_000.png	ui	8234_AA640	入札状況 / 入札0枚
+64x256_000.png	ui	8336_23C60 9576_23C68	title menu: はじめから / つづきから / ファイトを再開 / データインストール
+64x256_000.png	ui	8472_E8F30	体力 / 学力 / 魅力 / 学運 (stat labels, small) / これまでの最大
+64x256_000.png	ui	997_1B0B10	kana test/placeholder pattern
+64x32_000.png	none	-	no text
+64x512_000.png	ui	10161_9FD84	デッキ
+64x512_000.png	ui	10161_B7EBC	パートナー
+64x512_000.png	ui	10161_C6DAC	自分のステータス編集
+64x512_000.png	ui	10280_1882C8 10469_1B9074 11057_18AD80 3440_18E2F0 3644_193934 3905_190F18 5743_18E7EC 664_1D046C 7265_17CFD0	ターン 0-9 (colour variants)
+64x512_000.png	ui	6051_2D8334	キャラクター紹介
+64x512_000.png	ui	6051_2E3C34	配置コンボリスト
+64x512_000.png	ui	6051_2EC8B4	イラストアルバム
+64x512_000.png	ui	6051_2F54F4	思い出
+64x512_000.png	ui	637_2AE30	最終確認
+64x64_000.png	ui	129_EF0	試合数
+64x64_000.png	ui	2984_10200 2984_11700 2984_15600 2984_16B00 2984_18000 2984_19500 2984_1AA00 2984_1BF00 2984_1D400 2984_1E900 2984_1FE00 2984_21300 2984_22800 2984_23D00 2984_25200 2984_26700 2984_27C00 2984_29100 2984_2A600 2984_2BB00 2984_2D000 2984_2E500 2984_2FA00 2984_30F00 2984_3000 2984_4500 2984_AE00 2984_C300 2984_D800 2984_ED00	deck-box icons with series logos (Japanese or with small katakana)
+64x64_000.png	ui	5957_15C7C4	枚まで / 枚
+64x64_000.png	ui	6051_2D357C	ページ (with L R and /)
+64x64_000.png	ui	997_23FEAC 997_2413FC 997_24294C 997_243E9C	聖 / 櫃 / の / 間 (one glyph each, large title)
+8x16_000.png	none	-	no text
+8x256_000.png	none	-	no text
+8x64_000.png	none	-	no text
