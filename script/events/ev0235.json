@@ -20,7 +20,7 @@
  {
   "id": "ev0235-29",
   "jp": "つかぬことを伺うが、このクラスに\\n{family}{given}という名の人物はおるか？",
-  "en": "Pardon the sudden inquiry, but does this class have a person by the name of {given} {family}?",
+  "en": "Pardon the sudden inquiry, but is there a person in this class by the name of {given} {family}?",
   "box": "message",
   "speaker": "？？？"
  },
@@ -65,7 +65,7 @@
  {
   "id": "ev0235-39",
   "jp": "きゃはっ、やっと会えたのだ{i:ea4f}",
-  "en": "Kyaha! At last, we finally meet!{i:ea4f}",
+  "en": "Kyaha! At last we meet!{i:ea4f}",
   "box": "message",
   "speaker": "？？？"
  },
@@ -85,7 +85,7 @@
  {
   "id": "ev0235-44",
   "jp": "はいっ！？\\nなのに、やっと会えたってどーゆーこと？",
-  "en": "Excuse me!? Then what do you mean, \"at last, we finally meet\"?",
+  "en": "Excuse me!? Then what do you mean, \"at last we meet\"?",
   "box": "message"
  },
  {
@@ -345,7 +345,7 @@
  {
   "id": "ev0235-108",
   "jp": "よっ、とんだ災難だったな、{p2}。",
-  "en": "Yo. That was some disaster you ran into, {p2}.",
+  "en": "Yo. Talk about rotten luck, {p2}.",
   "box": "message",
   "speaker": "岸"
  },

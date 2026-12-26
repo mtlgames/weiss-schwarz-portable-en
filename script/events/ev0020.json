@@ -74,13 +74,13 @@
  {
   "id": "ev0020-39",
   "jp": "どれどれ‥‥。",
-  "en": "Let's have a look...",
+  "en": "Let me see...",
   "box": "message"
  },
  {
   "id": "ev0020-40",
   "jp": "へえ、よく描けてるじゃないか！\\nたくさん咲いてるのに、ひとつひとつが丁寧だし。",
-  "en": "Wow, this is really well drawn! There are so many blossoms, and you took care over every single one.",
+  "en": "Wow, this is really well drawn! There are so many blossoms, and you put so much care into every single one.",
   "box": "message"
  },
  {
@@ -150,7 +150,7 @@
  {
   "id": "ev0020-55",
   "jp": "ずいぶんおざなりな意見じゃない？",
-  "en": "Isn't that a pretty half-hearted opinion?",
+  "en": "You didn't put much thought into that, did you?",
   "box": "message",
   "speaker": "涼花"
  },

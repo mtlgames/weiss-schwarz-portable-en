@@ -32,7 +32,7 @@
  {
   "id": "ev0067-38",
   "jp": "（どうか、トラブルの波に呑まれませんように！）",
-  "en": "(Please, don't let this wave of mishaps swallow us up!)",
+  "en": "(Please, don't let a wave of mishaps swallow him up!)",
   "box": "message"
  },
  {
@@ -101,7 +101,7 @@
  {
   "id": "ev0067-104",
   "jp": "数百年にひとり出るか出ないかの歴史上の英雄‥‥\\n彼らは皆、キングの力を手に入れたとされてるの。",
-  "en": "The heroes of history, who come along once in centuries, if at all... All of them are said to have gained the power of the King.",
+  "en": "The heroes of history, who come along once every few centuries, if that... All of them are said to have gained the power of the King.",
   "box": "message",
   "speaker": "西田"
  },
@@ -135,7 +135,7 @@
  {
   "id": "ev0067-113",
   "jp": "ついでに教えちゃうと、キングはヘルト・ゼーレンの\\n単なる依り代。肉体を奪われた魂は消えちゃうの{i:ea4f}",
-  "en": "And while I'm at it, the King is nothing but a vessel for Held Seelen. The soul whose body gets taken just disappears{i:ea4f}",
+  "en": "And while I'm at iiit, the King's just a vessel for Held Seelen. The soul whose body gets taken? It simply disappears{i:ea4f}",
   "box": "message",
   "speaker": "西田"
  },

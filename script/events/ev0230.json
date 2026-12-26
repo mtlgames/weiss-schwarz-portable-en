@@ -91,7 +91,7 @@
  {
   "id": "ev0230-142",
   "jp": "死にたくないのなら試合放棄という道を選べばいい。\\nまだお前には、その選択肢が残っている。",
-  "en": "If you do not wish to die, choose the path of forfeiting the match. That option is still open to you.",
+  "en": "If you do not wish to die, forfeit the match. That choice is still open to you.",
   "box": "message",
   "speaker": "岸"
  },
@@ -105,7 +105,7 @@
  {
   "id": "ev0230-150",
   "jp": "クイーンになれば‥‥\\n外の世界に出られると信じていたのに‥‥。",
-  "en": "I believed that if I became Queen... I could go out into the world outside...",
+  "en": "I believed that if I became Queen... I would get to see the outside world...",
   "box": "message",
   "speaker": "翠子"
  },

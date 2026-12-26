@@ -28,7 +28,7 @@
  {
   "id": "ev0722-31",
   "jp": "残念。ちょっとこれから用事があるんだ。\\n現国の先生に頼まれちゃってさ。",
-  "en": "Too bad. I've got something to take care of now. The modern Japanese teacher asked me to do an errand.",
+  "en": "Aw, what a shame. I've got something to do right now. The modern Japanese teacher asked me to run an errand.",
   "box": "message"
  },
  {
@@ -175,7 +175,7 @@
  {
   "id": "ev0722-63",
   "jp": "{family}君、いますぐ納得して！\\n私がそうじゃないって！",
-  "en": "{family}-kun, accept it this instant! That it isn't like that!",
+  "en": "{family}-kun, believe me this instant! I'm not like that!",
   "box": "message",
   "speaker": "翠子"
  },

@@ -2,25 +2,25 @@
  {
   "id": "e:10c4d8",
   "jp": "記録メディアが見つかりません。\\nインストールデータの読み込みを中止し\\nＵＭＤ",
-  "en": "The storage media was not found.{br}Loading of install data will stop.{br}The game will load from UMD",
+  "en": "The storage media was not found.{br}The game will stop loading install data{br}and load from UMD",
   "box": "system"
  },
  {
   "id": "e:10c524",
   "jp": "インストールデータが壊れています。\\nデータインストールし直して下さい。\\nインストールデータの読み込みを中止し\\nＵＭＤ",
-  "en": "The install data is corrupted. Please install it again.{br}Loading of install data will stop.{br}The game will load from UMD",
+  "en": "The install data is corrupted. Please install it again.{br}The game will stop loading install data{br}and load from UMD",
   "box": "system"
  },
  {
   "id": "e:10c598",
   "jp": "インストールデータが見つかりません。\\nインストールデータの読み込みを中止し\\nＵＭＤ",
-  "en": "The install data was not found.{br}Loading of install data will stop.{br}The game will load from UMD",
+  "en": "The install data was not found.{br}The game will stop loading install data{br}and load from UMD",
   "box": "system"
  },
  {
   "id": "e:10c5ec",
   "jp": "インストールデータの読み込みに失敗しました。\\nインストールデータの読み込みを中止し\\nＵＭＤ",
-  "en": "The install data could not be loaded.{br}Loading of install data will stop.{br}The game will load from UMD",
+  "en": "The install data could not be loaded.{br}The game will stop loading install data{br}and load from UMD",
   "box": "system"
  },
  {
@@ -56,25 +56,25 @@
  {
   "id": "e:10ca08",
   "jp": "このクロックフェイズでカードを置く",
-  "en": "Put a card into your clock in this Clock Phase",
+  "en": "Place a card this Clock Phase",
   "box": "choice"
  },
  {
   "id": "e:10ca2c",
   "jp": "このクロックフェイズでカードを置かない",
-  "en": "Don't put a card into your clock in this Clock Phase",
+  "en": "Don't place a card this Clock Phase",
   "box": "choice"
  },
  {
   "id": "e:10ca54",
   "jp": "このメインフェイズ中はキャラを置かない",
-  "en": "Don't place any characters during this Main Phase",
+  "en": "Don't place any characters this Main Phase",
   "box": "choice"
  },
  {
   "id": "e:10ca7c",
   "jp": "このメインフェイズ中に何かキャラを置く",
-  "en": "Place a character during this Main Phase",
+  "en": "Place any character this Main Phase",
   "box": "choice"
  },
  {
@@ -116,13 +116,13 @@
  {
   "id": "e:10cba4",
   "jp": "なにか起動効果を使う",
-  "en": "Use an ACT effect",
+  "en": "Use an activated effect",
   "box": "choice"
  },
  {
   "id": "e:10cbbc",
   "jp": "起動効果を使わない",
-  "en": "Don't use any ACT effects",
+  "en": "Don't use any activated effects",
   "box": "choice"
  },
  {
@@ -224,7 +224,7 @@
  {
   "id": "e:10ce60",
   "jp": "このアタックフェイズでダメージキャンセルされない",
-  "en": "Don't get hit by a Damage Cancel in this Attack Phase",
+  "en": "Don't let your opponent get a Damage Cancel in this Attack Phase",
   "box": "choice"
  },
  {

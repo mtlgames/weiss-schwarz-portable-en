@@ -210,7 +210,7 @@
  {
   "id": "ev0093-87",
   "jp": "（‥‥とまあ、\\n　半ばグダグダの展開で僕が第五走者となった。）",
-  "en": "(...And so, in that half-shambles of a discussion, I ended up as the 5th runner.)",
+  "en": "(...And so, after all that fumbling around, I somehow ended up as the 5th runner.)",
   "box": "message"
  },
  {
@@ -228,7 +228,7 @@
  {
   "id": "ev0093-90",
   "jp": "（これ以上、順位を下げたら、\\n　いくら柴さんの脚をもってしても厳しいはず。）",
-  "en": "(If we fall back any further, even Shiba-san's legs won't be enough to save us.)",
+  "en": "(If we fall back any further, even Shiba-san's speed won't be enough to save us.)",
   "box": "message"
  },
  {
@@ -340,7 +340,7 @@
  {
   "id": "ev0093-117",
   "jp": "（よし、ゴール寸前で抜いた！！）",
-  "en": "(Yes! She passed them right before the goal!!)",
+  "en": "(Yes! She passed them right before the finish line!!)",
   "box": "message"
  },
  {
@@ -546,7 +546,7 @@
  {
   "id": "ev0093-167",
   "jp": "あ、ああ‥‥。",
-  "en": "Y-Yes...",
+  "en": "R-Right...",
   "box": "message",
   "speaker": "美波"
  },

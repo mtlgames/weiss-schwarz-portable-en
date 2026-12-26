@@ -2,7 +2,7 @@
  {
   "id": "ev0270-32",
   "jp": "準優勝とかは意味がないから！\\n絶対にてっぺんにのし上がるわよ！　いいわね！？",
-  "en": "Second place and all that is worthless, okaaay!? We're clawing our way to the very top, no matter what! Got iiit!?",
+  "en": "Second place means nothing, okaaay!? We're clawing our way to the very top, no matter what! Got iiit!?",
   "box": "message",
   "speaker": "西田"
  },
@@ -133,7 +133,7 @@
  {
   "id": "ev0270-64",
   "jp": "それを変えるとなると、\\nやはり、大量のお守りが必要となる。",
-  "en": "If that is to be changed, then a great quantity of charms is needed, as I thought.",
+  "en": "If we are to change that, then we shall need a great many charms, as I thought.",
   "box": "message",
   "speaker": "アリア"
  },
@@ -203,7 +203,7 @@
  {
   "id": "ev0270-80",
   "jp": "まあ、絶対にって程じゃないけど、\\n勝てるものなら勝ってもらいたいよね。",
-  "en": "Well, I wouldn't say no matter what, but if we can win, I'd like us to win.",
+  "en": "Well, I wouldn't go as far as 'no matter what', but if we've got a shot at it, I'd like us to win.",
   "box": "message"
  },
  {
@@ -291,7 +291,7 @@
  {
   "id": "ev0270-195",
   "jp": "絶対に勝たせたい",
-  "en": "I absolutely want to win",
+  "en": "I want our class to win, no matter what",
   "box": "choice"
  },
  {

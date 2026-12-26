@@ -2,13 +2,13 @@
  {
   "id": "ev0706-24",
   "jp": "（天珀さんと{eg}‥‥\\n　なにか起こってなければいいけど‥‥。）",
-  "en": "(Ameku-san and {eg}... I hope nothing's going on between them...)",
+  "en": "(Ameku-san and {eg}... I hope nothing's happened...)",
   "box": "message"
  },
  {
   "id": "ev0706-25",
   "jp": "やあ、天珀さん、{eg}。\\nこんにちは。",
-  "en": "Hey, Ameku-san, {eg}. Hello.",
+  "en": "Hey there, Ameku-san, {eg}.",
   "box": "message"
  },
  {
@@ -20,7 +20,7 @@
  {
   "id": "ev0706-33",
   "jp": "翠子先輩に、読書感想文の宿題に使う\\nオススメの本を聞いてたんす。",
-  "en": "I was askin' Suiko-senpai to recommend a book for my book report homework.",
+  "en": "I was askin' Suiko-senpai to recommend a book for my book report.",
   "box": "message",
   "speaker": "瀬利奈"
  },
@@ -148,7 +148,7 @@
  {
   "id": "ev0706-55",
   "jp": "小型だけれど\\n見た目以上に優秀なデバイスなのね…‥あれは。",
-  "en": "It must be compact, and yet far more capable than it looks... That device.",
+  "en": "That little device... It must be far more capable than it looks.",
   "box": "message",
   "speaker": "翠子"
  },

@@ -133,7 +133,7 @@
  {
   "id": "ev0032-51",
   "jp": "ノドを鳴らしてるよ。撫でるの、上手だね。",
-  "en": "It's purring. You're good at petting.",
+  "en": "It's purring. You've got the magic touch!",
   "box": "message",
   "speaker": "涼花"
  },
@@ -153,7 +153,7 @@
  {
   "id": "ev0032-56",
   "jp": "前に来た時も{given}くん、\\n今日みたいに触るの躊躇してたよね。",
-  "en": "The last time we came, {given}-kun, you were scared to touch it, just like today.",
+  "en": "The last time we came, {given}-kun, you hesitated to touch it, just like today.",
   "box": "message",
   "speaker": "涼花"
  },
@@ -246,7 +246,7 @@
  {
   "id": "ev0032-84",
   "jp": "違うよ、泣いたのは{given}くんだって！\\nちゃんと思い出してよ～！",
-  "en": "No, I wasn't. You were the one who cried, {given}-kun! Come on, remember it right!",
+  "en": "No, I wasn't. You were the one who cried, {given}-kun! Come ooon, think back!",
   "box": "message",
   "speaker": "涼花"
  },

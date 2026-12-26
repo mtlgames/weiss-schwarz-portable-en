@@ -8,7 +8,7 @@
  {
   "id": "ev0225-21",
   "jp": "（僕も天珀さんも、そして{kishi}たちも、\\n　みんな無事に白黒学園を卒業できたし‥‥）",
-  "en": "(Ameku-san and I, and {kishi} and the others too, all made it safely to graduation from Shirokuro Academy...)",
+  "en": "(Ameku-san, {kishi}, the others and I all managed to graduate from Shirokuro Academy in one piece...)",
   "box": "message"
  },
  {
@@ -58,7 +58,7 @@
  {
   "id": "ev0225-32",
   "jp": "{family}君は白黒学園の大学でしょ。\\nそれも充分すごいんじゃない？",
-  "en": "You're going to Shirokuro Academy's university, aren't you, {family}-kun? Isn't that amazing enough?",
+  "en": "You're going to Shirokuro Academy's university, aren't you, {family}-kun? Isn't that impressive enough in itself?",
   "box": "message",
   "speaker": "翠子"
  },
@@ -84,7 +84,7 @@
  {
   "id": "ev0225-38",
   "jp": "はあっ？　２ヶ月って短いと思った？\\nそんなに私の顔、見たくないわけ？",
-  "en": "Excuse me? Did two months strike you as short? Do you want to see my face that little?",
+  "en": "Excuse me? Did two months strike you as short? Are you that reluctant to see my face?",
   "box": "message",
   "speaker": "翠子"
  },
@@ -175,7 +175,7 @@
  {
   "id": "ev0225-60",
   "jp": "要未体験ゾーン探索！　なんてね。",
-  "en": "Explore the uncharted zone! ...Just kidding.",
+  "en": "Explore uncharted territory! ...Just kidding.",
   "box": "message",
   "speaker": "翠子"
  },
@@ -201,7 +201,7 @@
  {
   "id": "ev0225-68",
   "jp": "（こうして、僕たちは平和な時間を手に入れた。）",
-  "en": "(And so we won ourselves a time of peace.)",
+  "en": "(And so, at last, peace was ours.)",
   "box": "message"
  },
  {

@@ -111,7 +111,7 @@
  {
   "id": "n:ev0017-87",
   "jp": "男子水球部員",
-  "en": "Boys' Water Polo Player",
+  "en": "Boys' Water Polo Club Member",
   "box": "name"
  },
  {
@@ -297,7 +297,7 @@
  {
   "id": "n:ev0073-23",
   "jp": "食堂の男性の声",
-  "en": "Cafeteria Man's Voice",
+  "en": "Man's Voice in the Cafeteria",
   "box": "name"
  },
  {
@@ -699,7 +699,7 @@
  {
   "id": "n:ev0220-65",
   "jp": "模擬店の男子生徒",
-  "en": "Stall Boy",
+  "en": "Boy at the Stall",
   "box": "name"
  },
  {
@@ -867,13 +867,13 @@
  {
   "id": "n:ev0269-73",
   "jp": "カップルの男子生徒",
-  "en": "Boy of the Couple",
+  "en": "Boyfriend",
   "box": "name"
  },
  {
   "id": "n:ev0269-78",
   "jp": "カップルの女子生徒",
-  "en": "Girl of the Couple",
+  "en": "Girlfriend",
   "box": "name"
  },
  {
@@ -945,7 +945,7 @@
  {
   "id": "n:ev0295-66",
   "jp": "謎の声の主",
-  "en": "Mysterious Voice's Owner",
+  "en": "Source of the Mysterious Voice",
   "box": "name"
  },
  {

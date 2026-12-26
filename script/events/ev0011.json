@@ -115,7 +115,7 @@
  {
   "id": "ev0011-42",
   "jp": "（はあ‥‥マジでツイてねー‥‥。\\n　こんな天文学的確率のアンラッキー、初めてだ。）",
-  "en": "(Haah... Talk about rotten luck... I've never been hit by such astronomically bad odds before.)",
+  "en": "(Haah... Talk about rotten luck... I've never had luck this astronomically bad before.)",
   "box": "message"
  },
  {
@@ -200,7 +200,7 @@
  {
   "id": "ev0011-62",
   "jp": "ああ、自己紹介がまだでしたよね。\\n私は３年５組の呉尾菜々といいます。",
-  "en": "Oh, I have yet to introduce myself, haven't I? My name is Nana Kureo, from Class 3-5.",
+  "en": "Oh, I haven't introduced myself yet, have I? My name is Nana Kureo, from Class 3-5.",
   "box": "message",
   "speaker": "菜々"
  },
@@ -384,7 +384,7 @@
  {
   "id": "ev0011-104",
   "jp": "だから、これからもよろしくです、先輩。",
-  "en": "So I hope we'll get along from here on, senpai.",
+  "en": "So I hope we can be friends from now on, senpai.",
   "box": "message"
  },
  {
@@ -424,7 +424,7 @@
  {
   "id": "ev0011-113",
   "jp": "あ、はい。",
-  "en": "Ah, sure.",
+  "en": "Ah, yes.",
   "box": "message"
  },
  {

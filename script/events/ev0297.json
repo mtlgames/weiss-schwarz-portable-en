@@ -96,7 +96,7 @@
  {
   "id": "ev0297-65",
   "jp": "ならば仲良く敗者となるがいい。",
-  "en": "Then the two of you may become losers together, hand in hand.",
+  "en": "Then go down in defeat together, hand in hand.",
   "box": "message",
   "speaker": "岸"
  },
@@ -148,7 +148,7 @@
  {
   "id": "ev0297-78",
   "jp": "言っておくが、この会場に誰ひとり生徒は来ぬぞ。\\nわたしが人払いの結界を張り巡らせたからな。",
-  "en": "Let me tell you now, not one student shall come to this arena. I have put up barriers all around it to keep people away.",
+  "en": "Let me tell you now, not one student shall come to this arena. I have put up a barrier all around it to keep people away.",
   "box": "message",
   "speaker": "アリア"
  },
@@ -182,7 +182,7 @@
  {
   "id": "ev0297-97",
   "jp": "僕の方は、ちっとも残念じゃないぜ、{kishi}。",
-  "en": "Well, I don't think it's a pity one bit, {kishi}.",
+  "en": "Well, I'm not one bit sorry about it, {kishi}.",
   "box": "message"
  }
 ]

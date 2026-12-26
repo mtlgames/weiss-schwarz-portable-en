@@ -8,7 +8,7 @@
  {
   "id": "ev0264-22",
   "jp": "（僕も無事進級することができたし、\\n　まずは万々歳だ。）",
-  "en": "(I managed to move up a grade without any trouble, so that's one big hooray, for starters.)",
+  "en": "(I managed to move up a grade without any trouble, so that's one big win already.)",
   "box": "message"
  },
  {
@@ -51,7 +51,7 @@
  {
   "id": "ev0264-32",
   "jp": "‥‥って、なんでハイキングの予定が、\\n急遽３０００メートル級の登山になるんだよ！？",
-  "en": "...Hold on, how did our hiking plans suddenly turn into climbing a 3000-meter-class mountain!?",
+  "en": "...Hold on, how did our hiking plans suddenly turn into climbing a 3000-meter mountain!?",
   "box": "message"
  },
  {
@@ -135,7 +135,7 @@
  {
   "id": "ev0264-51",
   "jp": "{given}につきまとったのも、\\n半分以上は己の意思だったりするのだ‥‥。",
-  "en": "When I followed you about, {given}, more than half of it was, in fact, of my own will...",
+  "en": "My own wishes accounted for more than half the reason I followed you about, {given}...",
   "box": "message",
   "speaker": "アリア"
  },

@@ -27,7 +27,7 @@
  {
   "id": "ev0069-30",
   "jp": "僕はちょっと探し物を‥‥。あ、そうだ、\\nここにネコのストラップ、落ちてなかったですか？",
-  "en": "I'm just looking for something... Oh, that's right. You didn't happen to see a cat strap lying around here, did you?",
+  "en": "I'm just looking for something... Oh, that's right. You didn't happen to see a cat phone strap lying around here, did you?",
   "box": "message"
  },
  {
@@ -373,7 +373,7 @@
  {
   "id": "ev0069-129",
   "jp": "あ、いえ‥‥なんでもありません。\\n‥‥それより、そろそろここを出ましょうか？",
-  "en": "Oh, no... It was nothing. ...More importantly, shall we be leaving soon?",
+  "en": "Oh, no... It was nothing. ...Anyway, shall we be going soon?",
   "box": "message",
   "speaker": "菜々"
  },
@@ -392,7 +392,7 @@
  {
   "id": "ev0069-134",
   "jp": "（あ‥‥でも、ダメだった時のことを考えると、\\n　過度の期待は禁物だよな‥‥。）",
-  "en": "(Ah... But if I think about what happens if she doesn't, I'd better not get my hopes up too high...)",
+  "en": "(Ah... But what if it doesn't work out? I'd better not get my hopes up too high...)",
   "box": "message"
  },
  {

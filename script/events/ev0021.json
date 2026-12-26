@@ -2,7 +2,7 @@
  {
   "id": "ev0021-19",
   "jp": "白黒学園では２週間に１度のペースで\\nヴァイスシュヴァルツを使っての",
-  "en": "Once every two weeks, Shirokuro Academy puts Weiss Schwarz to use",
+  "en": "Once every two weeks, Shirokuro Academy plays Weiss Schwarz",
   "box": "message"
  },
  {
@@ -38,7 +38,7 @@
  {
   "id": "ev0021-29",
   "jp": "ずいぶんガッチガチじゃないか。\\nお前らしくない。",
-  "en": "Aren't you stiff as a board. That's not like you.",
+  "en": "Man, you're stiff as a board. That's not like you.",
   "box": "message",
   "speaker": "？？？"
  },
@@ -105,7 +105,7 @@
  {
   "id": "ev0021-44",
   "jp": "そしてヴァイスシュヴァルツの一定レギュレーション\\nに沿って行われる『ミニトーナメント』だ。",
-  "en": "Then there's the 'Mini Tournament', which is played under a set Weiss Schwarz regulation.",
+  "en": "Then there's the 'Mini Tournament', which you play under a specific set of Weiss Schwarz rules.",
   "box": "message",
   "speaker": "岸"
  },
@@ -212,7 +212,7 @@
  {
   "id": "ev0021-61",
   "jp": "そう考えればニュアンスも伝わり易いかもな。",
-  "en": "Thinking of it that way might make it easier to get the idea.",
+  "en": "Yeah, if you think of it like that, it's probably easier to get the idea.",
   "box": "message",
   "speaker": "岸"
  },
@@ -252,7 +252,7 @@
  {
   "id": "ev0021-67",
   "jp": "だから、俺から言えるのは、まずは身近な女子に\\nパートナーを頼んでみろってこと。",
-  "en": "So all I can tell you is this: start by asking a girl you're close to if she'll be your partner.",
+  "en": "So all I can tell you is this: start by asking a girl you already know if she'll be your partner.",
   "box": "message",
   "speaker": "岸"
  },

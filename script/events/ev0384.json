@@ -271,7 +271,7 @@
  {
   "id": "ev0384-86",
   "jp": "あっ、そろそろ授業に行かないと‥‥。\\n急ご？",
-  "en": "Oh, we'd better get to class soon... Hurry?",
+  "en": "Oh, we'd better get to class soon... Let's hurry, okay?",
   "box": "message",
   "speaker": "涼花"
  },
@@ -451,13 +451,13 @@
  {
   "id": "ev0384-130",
   "jp": "音楽堂かあ‥‥。\\n（アリアの占い、ドンピシャだよ。すげー！）",
-  "en": "The Concert Hall, huh... (Aria's fortune was right on the money. Wow!)",
+  "en": "The Concert Hall, huh... (Aria's reading was right on the money. Wow!)",
   "box": "message"
  },
  {
   "id": "ev0384-131",
   "jp": "（でも、僕が駆けつけるのが遅かったから\\n　その占いの結果を活かせなかったけど‥‥。）",
-  "en": "(But I was too slow getting there, so I couldn't put that fortune to use...)",
+  "en": "(But I was too slow getting there, so I couldn't put that reading to use...)",
   "box": "message"
  },
  {
@@ -482,7 +482,7 @@
  {
   "id": "ev0384-135",
   "jp": "あっ、そろそろ授業に行かないと‥‥。 \\n急ご？",
-  "en": "Oh, we'd better get to class soon... Hurry?",
+  "en": "Oh, we'd better get to class soon... Let's hurry, okay?",
   "box": "message",
   "speaker": "涼花"
  },
@@ -501,7 +501,7 @@
  {
   "id": "ev0384-138",
   "jp": "（ちなみにこの日の放課後、占いのお礼として \\n　アリアにコアなオカルト雑誌を買ってあげた。）",
-  "en": "(By the way, after school that day, I bought Aria a hardcore occult magazine to thank her for the fortune.)",
+  "en": "(By the way, after school that day, I bought Aria a hardcore occult magazine to thank her for the reading.)",
   "box": "message"
  },
  {
@@ -577,7 +577,7 @@
  {
   "id": "ev0384-154",
   "jp": "これは‥‥大事な‥‥\\n本当に、大事なものだったから‥‥‥‥。",
-  "en": "This is... precious... It's really, truly precious to me, so......",
+  "en": "Because this is... precious... It's really, truly precious to me......",
   "box": "message",
   "speaker": "涼花"
  },

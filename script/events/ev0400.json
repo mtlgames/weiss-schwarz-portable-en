@@ -2,7 +2,7 @@
  {
   "id": "ev0400-19",
   "jp": "はぐはぐ‥‥むしゃむしゃ‥‥。\\n（相変わらず、ここの食堂、レベル高いよな。）",
-  "en": "Chomp, chomp... Munch, munch... (The food in this cafeteria is top-level, as always.)",
+  "en": "Chomp, chomp... Munch, munch... (The food in this cafeteria is top-notch, as always.)",
   "box": "message"
  },
  {
@@ -99,7 +99,7 @@
  {
   "id": "ev0400-43",
   "jp": "本当の話だ。疑うなら、この目を見てみろ。",
-  "en": "It is the truth. If you doubt me, look into these eyes.",
+  "en": "That is the truth. If you don't believe me, take a look into these eyes.",
   "box": "message",
   "speaker": "岸"
  },
@@ -170,7 +170,7 @@
  {
   "id": "ev0400-58",
   "jp": "（どこからともなく鼓膜に届くひそひそ話のせいで、\\n　食べた気がしなかった‥‥。）",
-  "en": "(Thanks to the whispers reaching my eardrums from who knows where, I didn't feel like I'd eaten at all...)",
+  "en": "(With all that whispering reaching me from who knows where, I didn't feel like I'd eaten at all...)",
   "box": "message"
  },
  {

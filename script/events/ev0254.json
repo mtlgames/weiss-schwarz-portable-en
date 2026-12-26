@@ -60,7 +60,7 @@
  {
   "id": "ev0254-41",
   "jp": "ひとつ？　ぜんぶで１６個あるのだぞ？\\n{given}の体質に合わせて調合したのだぞ？",
-  "en": "One? There are 16 of them in all, you know. I blended them to suit {given}'s constitution, you know.",
+  "en": "One? There are 16 of them in all! And I blended every one to suit your constitution, {given}!",
   "box": "message",
   "speaker": "アリア"
  },
@@ -183,7 +183,7 @@
  {
   "id": "ev0254-72",
   "jp": "ほれ、この場で食べてみよ。自然の素材に拘った\\n健康食品である上、とても甘いのだぞ。",
-  "en": "Go on, try one here and now. It is a health food made with a commitment to natural ingredients, and very sweet as well.",
+  "en": "Go on, try one here and now. It is a health food made with carefully chosen natural ingredients, and very sweet as well.",
   "box": "message",
   "speaker": "アリア"
  },
@@ -273,7 +273,7 @@
  {
   "id": "ev0254-99",
   "jp": "いや、表の学会では抹殺されておる私が\\nこうして講義を持てるのだ。感謝するのはこちらだ。",
-  "en": "Nay, I have been struck from the public academic world, yet here I may lecture like this. It is I who should thank you.",
+  "en": "Nay, mainstream academia has all but erased me, yet here I may lecture like this. It is I who should thank you.",
   "box": "message",
   "speaker": "夜月"
  },

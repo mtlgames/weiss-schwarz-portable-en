@@ -2,14 +2,14 @@
  {
   "id": "ev0336-27",
   "jp": "‥‥って、あれっ？\\n‥‥えーと‥‥お呼びでない？",
-  "en": "...Wait, huh? ...Ummm... Was I not invited?",
+  "en": "...Wait, huh? ...Ummm... Am I interrupting something?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0336-32",
   "jp": "‥‥お呼びでない？",
-  "en": "...Not invited?",
+  "en": "...Am I interrupting?",
   "box": "message",
   "speaker": "西田"
  },
@@ -23,7 +23,7 @@
  {
   "id": "ev0336-40",
   "jp": "（その陰には夜月博士の尊い犠牲があったけど、\\n　アリアならきっと救い出せると信じている。）",
-  "en": "(Dr. Yozuki made a noble sacrifice to make this possible, but I believe that Aria is sure to rescue her.)",
+  "en": "(Dr. Yozuki made a noble sacrifice to make this possible, but I believe Aria can rescue her.)",
   "box": "message"
  },
  {

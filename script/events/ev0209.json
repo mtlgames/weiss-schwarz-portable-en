@@ -33,7 +33,7 @@
  {
   "id": "ev0209-33",
   "jp": "あーっ、どっから突っ込むべきか困る対応、\\nしないでくれよ！",
-  "en": "Argh, don't greet me in a way that leaves me no idea what to pick on first!",
+  "en": "Argh! You can't just act like this is normal! I don't even know where to start!",
   "box": "message"
  },
  {
@@ -169,7 +169,7 @@
  {
   "id": "ev0209-66",
   "jp": "（その姿をひと目見ようと多くの生徒が押し寄せ、\\n　気がつけば普段を上回る売り上げとなった模様。）",
-  "en": "(Loads of students flocked in for a glimpse of her, and before we knew it, sales had apparently beaten a normal day's.)",
+  "en": "(Loads of students flocked in for a glimpse of her, and before we knew it, sales were apparently higher than usual.)",
   "box": "message"
  },
  {
@@ -258,7 +258,7 @@
  {
   "id": "ev0209-85",
   "jp": "（‥‥って、カード買い忘れてんじゃん、自分！）",
-  "en": "(...Wait, I forgot to buy any cards, you dummy!)",
+  "en": "(...Wait, I forgot to buy any cards! I'm such an idiot!)",
   "box": "message"
  },
  {

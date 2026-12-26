@@ -15,7 +15,7 @@
  {
   "id": "ev0765-26",
   "jp": "{eg}こそ。",
-  "en": "You too, {eg}.",
+  "en": "Right back at you, {eg}.",
   "box": "message"
  },
  {
@@ -165,7 +165,7 @@
  {
   "id": "ev0765-52",
   "jp": "そうです、情けは人のためならず、ですから。",
-  "en": "That's right. After all, \"kindness is not for the other person's sake.\"",
+  "en": "That's right. After all, \"a kindness done for others comes back to you.\"",
   "box": "message",
   "speaker": "宇治家"
  },

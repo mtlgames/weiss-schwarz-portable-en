@@ -20,7 +20,7 @@
  {
   "id": "ev0287-29",
   "jp": "（１度たりともブービークラスを脅かすことなく、\\n　最下位街道をばく進するその姿は痛々しい‥‥。）",
-  "en": "(It hasn't threatened the second-to-last class even once. It's painful to watch it barrel down the road to last place...)",
+  "en": "(They haven't even threatened the second-to-last class once. It's painful watching them barrel down the road to last place...)",
   "box": "message"
  },
  {
@@ -211,7 +211,7 @@
  {
   "id": "ev0287-72",
   "jp": "おおっ、なんたるご慈悲！\\n{given}さんは仏様っす！",
-  "en": "Ooh, such mercy! {given}-san, you're an angel!",
+  "en": "Ooh, such mercy! You're an angel up in heaven, {given}-san!",
   "box": "message",
   "speaker": "瀬利奈"
  },

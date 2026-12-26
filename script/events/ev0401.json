@@ -67,14 +67,14 @@
  {
   "id": "ev0401-35",
   "jp": "読み返してみると、新たな発見があって面白いな。\\nあの時には感じられなかったこととかもあるしさ。",
-  "en": "Reading it again, I'm discovering new things, and it's great. There's stuff I couldn't feel back then, too.",
+  "en": "Reading it again, I'm discovering new things, and it's great. There's stuff that didn't hit me back then, too.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0401-36",
   "jp": "感じられなかったことって？",
-  "en": "What kind of stuff couldn't you feel?",
+  "en": "What kind of stuff didn't hit you?",
   "box": "message"
  },
  {
@@ -146,7 +146,7 @@
  {
   "id": "ev0401-51",
   "jp": "いやあ、気持ちを共有できて嬉しいぜ！",
-  "en": "Man, I'm so glad I can share this feeling with you!",
+  "en": "Man, it feels great to know we feel the same way!",
   "box": "message",
   "speaker": "岸"
  },

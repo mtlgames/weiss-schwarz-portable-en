@@ -90,7 +90,7 @@
  {
   "id": "ev0063-43",
   "jp": "こっちはセーター渡すのも青息吐息だってのに、\\nこのゴージャスな空間はどうよ？",
-  "en": "Here I am, barely scraping by enough to give you a sweater, and then there's this gorgeous place. I mean, come on.",
+  "en": "Here I can barely afford to buy you a sweater, and then there's this gorgeous place. I mean, come on.",
   "box": "message"
  },
  {
@@ -238,13 +238,13 @@
  {
   "id": "ev0063-75",
   "jp": "幸せねえ‥‥。けど庶民臭が染みついた身としては、\\nこの学園が提示する幸福がでかすぎるんだよね。",
-  "en": "Happiness, huh... But I reek of commoner, and the kind of bliss this academy serves up is just too big for me.",
+  "en": "Happiness, huh... But I'm a commoner through and through, and the kind of bliss this academy serves up is just too big for me.",
   "box": "message"
  },
  {
   "id": "ev0063-78",
   "jp": "少し表に出てみる？\\n人いきれで参っちゃったのかもよ。",
-  "en": "Want to go outside for a bit? Maybe all these people are just wearing you out.",
+  "en": "Want to go outside for a bit? Maybe it's just too hot and stuffy in here with all these people.",
   "box": "message",
   "speaker": "涼花"
  },
@@ -474,7 +474,7 @@
  {
   "id": "ev0063-132",
   "jp": "よく思い出したね。えらいえらい。",
-  "en": "You remembered, well done. Good boy, good boy.",
+  "en": "You remembered! Good boy, good boy.",
   "box": "message",
   "speaker": "涼花"
  },
@@ -526,7 +526,7 @@
  {
   "id": "ev0063-145",
   "jp": "（涼花との１０年ぶりのクリスマスイブは、\\n　こんな感じに楽しく過ぎていった。）",
-  "en": "(And that's how my first Christmas Eve with Suzuka in ten years went by, just as fun as this.)",
+  "en": "(And that's how Suzuka and I spent our first Christmas Eve together in ten years, having a great time.)",
   "box": "message"
  },
  {

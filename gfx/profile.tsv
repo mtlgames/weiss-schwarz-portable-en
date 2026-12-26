@@ -57,7 +57,7 @@
 8472_3DA3C	50,42,44,21	0	profile_blackc	Name	rows
 8472_3DA3C	238,42,44,21	0	profile_blackc	Looks	rows
 8472_3DA3C	50,97,56,20	0	profile_blackc	Deck	rows
-8472_3DA3C	72,153,86,16	0	profile_white	Last Updated	rows
+8472_3DA3C	72,152,86,17	0	profile_white	Last Updated	rows
 8472_3DA3C	372,0,140,20	0	profile_tab	Profile	alpha
 8472_3DA3C	372,20,140,20	0	profile_tab	Story Info	alpha
 8472_3DA3C	372,40,140,20	0	profile_tab	Title Love	alpha
@@ -76,11 +76,11 @@
 8472_19500	0,13,150,13	0	profile_stat	Story Mode Playthroughs	#00000000
 8472_19500	0,26,150,12	0	profile_stat	Story Tournament Wins	#00000000
 8472_19500	0,38,150,12	0	profile_stat	Requests Met	#00000000
-8472_19500	0,50,158,13	0	profile_stat	Most Frequent Fight Partner	#00000000
+8472_19500	0,49,158,14	0	profile_stat	Most Frequent Fight Partner	#00000000
 8472_19500	88,63,86,12	0	profile_statr	Heroine (Story)	#00000000
 8472_19500	0,75,158,13	0	profile_stat	Most Frequent Fight Partner	#00000000
 8472_19500	88,88,104,13	0	profile_statr	Heroine (Ad Hoc)	#00000000
-8472_19500	214,85,36,15	0	profile_series	Turns	#00000000
+8472_19500	214,84,36,16	0	profile_series	Turns	#00000000
 8472_19500	17,101,214,16	0	profile_stathead	Fights with Neo-Standard Decks	#00000000
 8472_19500	1,118,101,14	0	profile_series	Magical Girl Lyrical Nanoha	#00000000
 8472_19500	103,118,81,14	0	profile_series	Haruhi Suzumiya	#00000000
@@ -88,7 +88,7 @@
 8472_19500	1,135,202,14	0	profile_series	A Certain Magical Index / A Certain Scientific Railgun	#00000000
 8472_19500	2,151,128,17	0	profile_series	Angel Beats! / Kud Wafter	#00000000
 8472_19500	132,151,123,17	0	profile_series	Detective Opera Milky Holmes	#00000000
-8472_19500	66,168,119,17	0	profile_finish	Finishing Card	#00000000
+8472_19500	66,167,119,18	0	profile_finish	Finishing Card	#00000000
 8472_19500	187,168,13,17	0	profile_series	x	#00000000
 8472_19500	201,168,15,17	0	profile_series	x	#00000000
 8472_19500	218,168,15,17	0	profile_series	W	#00000000
@@ -107,7 +107,7 @@
 8472_19500	217,249,39,15	0	profile_series	Damage	#00000000
 8472_19500	0,265,202,14	0	profile_stat	Damage Cancels in One Fight	#00000000
 8472_19500	0,280,214,13	0	profile_stat	Times Canceled in One Fight	#00000000
-8472_19500	0,294,200,14	0	profile_stat	Highest Power in One Fight	#00000000
+8472_19500	0,293,200,15	0	profile_stat	Highest Power in One Fight	#00000000
 8472_19500	0,308,200,14	0	profile_stat	Most Damage in One Attack	#00000000
 8472_19500	0,322,200,13	0	profile_stat	Most Cards in Your Memory	#00000000
 8472_19500	78,336,132,14	0	profile_statr	in One Fight	#00000000

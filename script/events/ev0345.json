@@ -78,7 +78,7 @@
  {
   "id": "ev0345-39",
   "jp": "（みんな、すごい形相だよ‥‥。\\n　いつの間にか囲まれてるし‥‥。怖えーよ‥‥。）",
-  "en": "(They all look furious... And they've got me surrounded before I knew it... Man, this is scary...)",
+  "en": "(They all look furious... And somehow they've got me surrounded... Man, this is scary...)",
   "box": "message"
  },
  {
@@ -91,7 +91,7 @@
  {
   "id": "ev0345-43",
   "jp": "事と返答次第じゃあ、許しませんわ！",
-  "en": "Depending on the facts and on your answer, we shall not forgive you!",
+  "en": "Depending on what happened and how you answer, we may never forgive you!",
   "box": "message",
   "speaker": "美波のファンＥ"
  },
@@ -225,7 +225,7 @@
  {
   "id": "ev0345-69",
   "jp": "私のせいで、{family}君に\\nとんだ迷惑を掛けてしまったな‥‥。すまない‥‥。",
-  "en": "You have been put to terrible trouble because of me, {family}-kun... I am sorry...",
+  "en": "I have caused you a great deal of trouble, {family}-kun... I am sorry...",
   "box": "message",
   "speaker": "美波"
  },
@@ -298,7 +298,7 @@
  {
   "id": "ev0345-82",
   "jp": "ちょっ‥‥ま、待って、柴さん！　落ち着いて！\\n僕が見たのは、コケた柴さんであって‥‥",
-  "en": "Hey... W-Wait, Shiba-san! Calm down! All I saw was you tripping over...",
+  "en": "Hey... W-Wait, Shiba-san! Calm down! All I saw was you falling over, and...",
   "box": "message"
  },
  {
@@ -317,7 +317,7 @@
  {
   "id": "ev0345-179",
   "jp": "席が隣ってだけ",
-  "en": "We just sit together",
+  "en": "We just sit next to each other",
   "box": "choice"
  },
  {

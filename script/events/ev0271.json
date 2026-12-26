@@ -27,7 +27,7 @@
  {
   "id": "ev0271-28",
   "jp": "いや、構わないよ。勉強やスポーツだけならともかく\\nアリアのメイドまでやってるんだからさ‥‥。",
-  "en": "No, I don't mind. It's not just studying and sports for you, you're even working as Aria's maid...",
+  "en": "No, I don't mind. It's not just studying and sports for you. You're even working as Aria's maid...",
   "box": "message"
  },
  {
@@ -85,7 +85,7 @@
  {
   "id": "ev0271-43",
   "jp": "おおっ、これこれ！\\nこのヒーローのフィギュアが欲しかったんすよ！！",
-  "en": "Ooh, this is it, this is it! I've been wantin' this hero's figure!!",
+  "en": "Ooh, this is it, this is it! I've been wantin' a figure of this hero!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
@@ -150,7 +150,7 @@
  {
   "id": "ev0271-59",
   "jp": "‥‥‥‥。\\n（なんだよ、このリア充は‥‥。）",
-  "en": ".... (What's with this lovey-dovey normie...?)",
+  "en": "...... (What's with this lovey-dovey normie...?)",
   "box": "message",
   "speaker": "男性客Ａ"
  },

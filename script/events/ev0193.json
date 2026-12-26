@@ -135,7 +135,7 @@
  {
   "id": "ev0193-53",
   "jp": "（体調不良の天珀さんを研究棟に連れて行くと、\\n　医務員が手際よく彼女を担架で運んでいった。）",
-  "en": "(When I got the ailing Ameku-san to the Research Building, the medical staff swiftly carried her off on a stretcher.)",
+  "en": "(I took Ameku-san, who wasn't feeling well, to the Research Building, and the medical staff swiftly carried her off on a stretcher.)",
   "box": "message"
  },
  {
@@ -186,7 +186,7 @@
  {
   "id": "ev0193-65",
   "jp": "なに？　文句あるわけ？\\nなら、私の感謝の気持ち、返しなさい！",
-  "en": "What? Do you have a complaint? Then give me back my feelings of gratitude!",
+  "en": "What? Do you have a complaint? Then give me back my gratitude!",
   "box": "message",
   "speaker": "翠子"
  },

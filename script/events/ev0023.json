@@ -60,7 +60,7 @@
  {
   "id": "ev0023-32",
   "jp": "条件って‥‥前の学練でお前が言ってた、\\n『一定レギュレーションに沿って』ってヤツ？",
-  "en": "A condition... You mean that 'set regulation' you mentioned at the last Practice Meet?",
+  "en": "A condition... You mean that 'specific set of rules' you mentioned at the last Practice Meet?",
   "box": "message"
  },
  {
@@ -79,7 +79,7 @@
  {
   "id": "ev0023-36",
   "jp": "レギュレーションはスケジュール表に書いてある。\\n前もって知ることができるから絶対に見逃すなよ？",
-  "en": "The regulation's written on the schedule. You can find out ahead of time, so don't you dare miss it, okay?",
+  "en": "The rules are written on the schedule. You can find out ahead of time, so make sure you check it, okay?",
   "box": "message",
   "speaker": "岸"
  },
@@ -124,7 +124,7 @@
  {
   "id": "ev0023-45",
   "jp": "（せっかくだし、\\n　ミニトーナメントのほうに出場だ！）",
-  "en": "(Since I'm here anyway, I'm entering the Mini Tournament!)",
+  "en": "(I might as well enter the Mini Tournament!)",
   "box": "message"
  },
  {

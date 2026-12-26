@@ -30,7 +30,7 @@
  {
   "id": "ev0322-43",
   "jp": "制御してみせます！\\n{family}君、少しの辛抱、お願いします！",
-  "en": "I will control you! {family}-kun, please bear with it for just a little while!",
+  "en": "I will bring it under control! {family}-kun, please bear with it for just a little while!",
   "box": "message",
   "speaker": "菜々"
  },
@@ -76,7 +76,7 @@
  {
   "id": "ev0322-57",
   "jp": "如何に足掻こうとも、所詮は蟷螂の斧に過ぎぬ。",
-  "en": "Struggle as you may, you are but an insect shaking its forelegs at a chariot.",
+  "en": "Struggle as you may, you are but a mantis raising its forelegs against a chariot.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
@@ -207,7 +207,7 @@
  {
   "id": "ev0322-104",
   "jp": "そなたと{given}の檜舞台を\\nわたしが見ないわけにはいかぬであろうが。",
-  "en": "It is the grand stage for you and {given}. As if I could possibly fail to watch it.",
+  "en": "This is the grand stage for you and {given}. How could I possibly miss it?",
   "box": "message",
   "speaker": "アリア"
  },
@@ -389,7 +389,7 @@
  {
   "id": "ev0322-160",
   "jp": "それは、{family}君は\\n私の手すら握れない純情ボーイですからね。",
-  "en": "That is because {family}-kun is such a pure-hearted boy that he cannot even hold my hand.",
+  "en": "That is because {family}-kun is such a shy, innocent boy that he cannot even hold my hand.",
   "box": "message",
   "speaker": "菜々"
  },
@@ -487,7 +487,7 @@
  {
   "id": "ev0322-188",
   "jp": "世界の平和‥‥守ったんですね、私たち‥‥。",
-  "en": "We protected... the peace of the world, didn't we...?",
+  "en": "We kept... the world safe, didn't we...?",
   "box": "message",
   "speaker": "菜々"
  },
@@ -588,7 +588,7 @@
  {
   "id": "ev0322-217",
   "jp": "どうしたんですか、呉尾先輩。\\nみんなの声援に応えてあげたらどうです？",
-  "en": "What's wrong, Kureo-senpai? Why don't you give them something for all that cheering?",
+  "en": "What's wrong, Kureo-senpai? Everyone's cheering for you. Why don't you give them a response?",
   "box": "message"
  },
  {

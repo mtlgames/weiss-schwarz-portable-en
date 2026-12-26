@@ -21,14 +21,14 @@
  {
   "id": "ev0122-27",
   "jp": "イメージがあるなら、それ程難しいことはないかな。",
-  "en": "If ya got an image in your head, it ain't all that hard.",
+  "en": "If ya know how ya want it to sound, it ain't all that hard.",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0122-29",
   "jp": "ただ、イメージがあり過ぎると、どれがベストか\\n悩むことになる。‥‥今のあたしがまさにそれ。",
-  "en": "Thing is, if ya got too many images, ya start agonizin' over which one's best. ...And that's me right now.",
+  "en": "Thing is, if ya got too many ideas, ya start agonizin' over which one's best. ...And that's me right now.",
   "box": "message",
   "speaker": "英"
  },
@@ -121,7 +121,7 @@
  {
   "id": "ev0122-52",
   "jp": "へえー、やっぱ{p1}もこっちか。\\n実はあたしもこっちの方がいいかなと思ってたんだ。",
-  "en": "Ohhh, so you're with this one too, {p1}. To tell ya the truth, I was thinkin' it might be the better one myself.",
+  "en": "Ohhh, so ya like this one better too, {p1}. To tell ya the truth, I was thinkin' it might be the better one myself.",
   "box": "message",
   "speaker": "英"
  },
@@ -141,7 +141,7 @@
  {
   "id": "ev0122-57",
   "jp": "うん、イメージが固まってきた！\\n{p1}、サンキューな！",
-  "en": "Yeah, the image is comin' together! Thanks, {p1}!",
+  "en": "Yeah, I can hear it all comin' together! Thanks, {p1}!",
   "box": "message",
   "speaker": "英"
  },

@@ -8,7 +8,7 @@
  {
   "id": "ev0548-23",
   "jp": "{family}君の方こそ、お疲れさまでした。",
-  "en": "Good work to you as well, {family}-kun.",
+  "en": "You worked hard today, too, {family}-kun.",
   "box": "message",
   "speaker": "菜々"
  },
@@ -41,7 +41,7 @@
  {
   "id": "ev0548-34",
   "jp": "はいはい、わかりましたよ。\\nかっこよく描いてあげますからね。",
-  "en": "Yes, yes, I understand. I shall make you both look very handsome.",
+  "en": "Yes, yes, I understand. I shall draw you both looking very handsome.",
   "box": "message",
   "speaker": "菜々"
  },

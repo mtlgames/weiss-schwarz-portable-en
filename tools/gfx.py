@@ -311,7 +311,7 @@ def survey():
 
 
 def groups():
-    return sorted(p.stem for p in GFX.glob("*.tsv") if p.stem not in ("styles", "kept", "not_cards"))
+    return sorted(p.stem for p in GFX.glob("*.tsv") if p.stem not in ("styles", "kept", "not_cards", "rects_ok"))
 
 
 def check():

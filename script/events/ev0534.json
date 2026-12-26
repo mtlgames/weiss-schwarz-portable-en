@@ -56,13 +56,13 @@
  {
   "id": "ev0534-31",
   "jp": "（う～ん、経緯は良く分からないけど、\\n　とにかく聖櫃の間に行ってみようかな。）",
-  "en": "(Hmmm, I don't really get what this is about, but I guess I'll go to the Ark Chamber anyway.)",
+  "en": "(Hmmm, I don't really get how this came about, but I guess I'll go to the Ark Chamber anyway.)",
   "box": "message"
  },
  {
   "id": "ev0534-32",
   "jp": "（やっぱ実際にこの目で見てみないと不安だな。 \\n　聖櫃の間に行ってみよう。）",
-  "en": "(I won't feel easy until I see it with my own eyes. Let's go to the Ark Chamber.)",
+  "en": "(I won't feel at ease until I see it with my own eyes. Let's go to the Ark Chamber.)",
   "box": "message"
  },
  {
@@ -268,7 +268,7 @@
  {
   "id": "ev0534-69",
   "jp": "お、前向きね！\\nその向上心、先生嫌いじゃないわよ♪",
-  "en": "Ooh, how positive! That drive to improve? I don't dislike it one bit♪",
+  "en": "Ooh, look at you, all positive! That kind of drive? I could get used to it♪",
   "box": "message",
   "speaker": "西田"
  },
@@ -336,7 +336,7 @@
  {
   "id": "ev0534-79",
   "jp": "ＣＶＰ？　そういえばカードファイトで勝つと\\n手に入るポイントだったような‥‥。",
-  "en": "CVP? Come to think of it, I think those were the points you get for winning Card Fights...",
+  "en": "CVP? Oh yeah, aren't those the points you get for winning Card Fights...?",
   "box": "message"
  },
  {
@@ -349,7 +349,7 @@
  {
   "id": "ev0534-81",
   "jp": "いわゆる「騎士の誉れ」を数値化した白黒学園独自の\\nポイントで、これがカードの対価となるわ。",
-  "en": "They're Shirokuro Academy's very own points, a \"knight's honor\" turned into numbers, and they're what you pay for cards.",
+  "en": "They're Shirokuro Academy's very own points, a measure of a \"knight's honor,\" and they're what you pay for cards.",
   "box": "message",
   "speaker": "西田"
  },
@@ -443,7 +443,7 @@
  {
   "id": "ev0534-95",
   "jp": "一度に一枚しか寄進できなかったり、\\n拝領時のＣＶＰの額より少なかったりするから、",
-  "en": "You can only donate one card at a time, and you get less CVP than it costs to receive one,",
+  "en": "You can only donate one card at a time, and you get back less CVP than it costs to receive that card,",
   "box": "message",
   "speaker": "西田"
  },

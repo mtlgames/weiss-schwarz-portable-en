@@ -8,7 +8,7 @@
  {
   "id": "ev0640-23",
   "jp": "なにを言っておるのだ、{given}は？\\n実在もなにも、それは科学の範疇ではないか。",
-  "en": "What are you saying, {given}? It is no matter of whether it existed. It falls within the domain of science.",
+  "en": "What are you saying, {given}? Whether it existed is not even in question. It falls within the domain of science.",
   "box": "message",
   "speaker": "アリア"
  },
@@ -42,7 +42,7 @@
  {
   "id": "ev0640-30",
   "jp": "質量がエネルギーに変わる。\\nこれがどれ程の意味を持つか、そなたもわかろう？",
-  "en": "Mass turns into energy. You, too, must understand just how much that signifies?",
+  "en": "Mass turns into energy. Surely you, too, grasp just how significant that is?",
   "box": "message",
   "speaker": "アリア"
  },

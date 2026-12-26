@@ -312,18 +312,18 @@
 8097_42068	93,471,15,19	0	tutorial_a_rules		#101010
 8097_42068	93,471,15,19	90	shop_opt	OK	none
 # ability help: icon letters as on the English cards
-1488_958	187,10,30,30	0	battle_a_pwhite		#181418
-1488_958	187,10,30,30	0	battle_a_pwhite	C	none
-1488_958	187,80,30,30	0	battle_a_pwhite		#181418
-1488_958	187,80,30,30	0	battle_a_pwhite	S	none
-1488_958	187,149,30,30	0	battle_a_pwhite		#181418
-1488_958	187,149,30,30	0	battle_a_pwhite	A	none
-1488_958	228,18,128,28	0	tutorial_a_pr	Continuous Ability	#00000000
-1488_958	228,87,128,28	0	tutorial_a_pr	Activated Ability	#00000000
-1488_958	228,156,128,28	0	tutorial_a_pr	Automatic Ability	#00000000
+1488_958	186,10,31,30	0	battle_a_pwhite		#181418
+1488_958	186,10,31,30	0	battle_a_pwhite	C	none
+1488_958	186,79,31,31	0	battle_a_pwhite		#181418
+1488_958	186,79,31,31	0	battle_a_pwhite	S	none
+1488_958	187,148,30,31	0	battle_a_pwhite		#181418
+1488_958	187,148,30,31	0	battle_a_pwhite	A	none
+1488_958	228,16,128,30	0	tutorial_a_pr	Continuous Ability	#00000000
+1488_958	227,84,129,31	0	tutorial_a_pr	Activated Ability	#00000000
+1488_958	228,153,128,31	0	tutorial_a_pr	Automatic Ability	#00000000
 1488_958	60,47,392,21	0	tutorial_a_desc	An ability whose effect is always active	#00000000
 1488_958	60,116,392,21	0	tutorial_a_desc	An ability you can use yourself once its condition is met	#00000000
-1488_958	60,186,392,23	0	tutorial_a_desc	An ability that activates on its own when its condition is met	#00000000
+1488_958	60,185,392,24	0	tutorial_a_desc	An ability that activates on its own when its condition is met	#00000000
 # refresh: board with clock and waiting room
 10261_40C20	66,27,268,25	0	tutorial_a_call		#fffaf0
 10261_40C20	64,28,272,23	0	tutorial_a_call		#fffaf0

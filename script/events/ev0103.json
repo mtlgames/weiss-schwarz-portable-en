@@ -126,14 +126,14 @@
  {
   "id": "ev0103-53",
   "jp": "はあっ？　ジャンケンだあ？",
-  "en": "Huh? Rock-paper-scissors?",
+  "en": "Haaah? Rock-paper-scissors!?",
   "box": "message",
   "speaker": "英"
  },
  {
   "id": "ev0103-55",
   "jp": "ふっふっふ‥‥。さすがは{given}だ。\\nわたしの得意中の得意を持ってくるとは。",
-  "en": "Heh heh heh... That is my {given}. You have picked the very thing I excel at above all else.",
+  "en": "Heh heh heh... Just what I would expect of you, {given}. You have picked the very thing I excel at above all else.",
   "box": "message",
   "speaker": "アリア"
  },

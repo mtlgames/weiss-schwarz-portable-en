@@ -119,7 +119,7 @@
  {
   "id": "ev0332-61",
   "jp": "史緒‥‥ちゃん‥‥。\\n（だめだ‥‥。意識が‥‥消えて‥‥。）",
-  "en": "Shio... -chan... (It's no good... My mind... is fading...)",
+  "en": "Shio...-chan... (It's no good... My mind... is fading...)",
   "box": "message"
  },
  {
@@ -222,14 +222,14 @@
  {
   "id": "ev0332-96",
   "jp": "ひと勝負？　なに甘ったれたこと言ってるの？\\nどちらかが諦めるまで勝負は終わらないよ！",
-  "en": "One match? What kinda soft talk is that? This isn't over until one of us gives up!",
+  "en": "One match? You think you're getting off that easy? This isn't over until one of us gives up!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0332-99",
   "jp": "‥‥まあよい。すぐに音を上げさせてやろう。",
-  "en": "...So be it. I shall have you crying uncle soon enough.",
+  "en": "...So be it. I shall have you begging for mercy soon enough.",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
@@ -487,7 +487,7 @@
  {
   "id": "ev0332-167",
   "jp": "‥‥ってなワケだから、\\nふたりの対戦、しばらく見物させてもらうわ。",
-  "en": "...So, that being the case, I'm just gonna sit back and watch you two play for a while.",
+  "en": "...So yeah, I'm just gonna sit back and watch you two play for a while.",
   "box": "message"
  },
  {
@@ -590,7 +590,7 @@
  {
   "id": "ev0332-200",
   "jp": "いいんだよ。\\n史緒ちゃんこそ、よく頑張ったね‥‥。",
-  "en": "It's okay. You're the one who did a great job, Shio-chan...",
+  "en": "It's okay. You did a great job yourself, Shio-chan...",
   "box": "message"
  },
  {
@@ -706,7 +706,7 @@
  {
   "id": "ev0332-236",
   "jp": "きっと、なにかをやり遂げたのでしょうね。\\n満足そうな寝顔ですわ。",
-  "en": "They must have accomplished something wonderful. What satisfied sleeping faces.",
+  "en": "They must have accomplished something wonderful. They look so content in their sleep.",
   "box": "message",
   "speaker": "菜々"
  },
@@ -726,7 +726,7 @@
  {
   "id": "ev0332-242",
   "jp": "（ヘルト・ゼーレンの吸収‥‥。）",
-  "en": "(We absorbed Held Seelen...)",
+  "en": "(Absorbing Held Seelen...)",
   "box": "message"
  },
  {

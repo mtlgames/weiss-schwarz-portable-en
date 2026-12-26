@@ -26,7 +26,7 @@
  {
   "id": "ev0100-27",
   "jp": "ああ、{p1}か。\\nスコアを書き込んでんだよ。",
-  "en": "Oh, {p1}. I'm writin' down a score.",
+  "en": "Oh, {p1}. I'm writin' down some music.",
   "box": "message",
   "speaker": "英"
  },
@@ -187,7 +187,7 @@
  {
   "id": "ev0100-64",
   "jp": "ふーん。じゃあ聞くけど、\\nアンタの言うクイーンってなにさ？",
-  "en": "Hmm. Then lemme ask ya. This Queen you're talkin' about, what is it?",
+  "en": "Hmm. Then lemme ask ya. What's this Queen you're talkin' about supposed to be, anyway?",
   "box": "message",
   "speaker": "英"
  },
@@ -254,7 +254,7 @@
  {
   "id": "ev0100-78",
   "jp": "‥‥‥‥。\\n（振り向かずに行っちゃったよ‥‥。）",
-  "en": ".... (She left without even looking back...)",
+  "en": "... (She left without even looking back...)",
   "box": "message"
  },
  {

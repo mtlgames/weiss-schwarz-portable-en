@@ -269,7 +269,7 @@
  {
   "id": "ev0070-89",
   "jp": "{given}もここへ座るがよい。\\n３人でゆるりと楽しもうではないか。",
-  "en": "You sit here as well, {given}. Let us enjoy a leisurely time, the three of us.",
+  "en": "You sit here as well, {given}. Let the three of us pass the time at our leisure.",
   "box": "message",
   "speaker": "アリア"
  },

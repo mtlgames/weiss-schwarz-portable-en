@@ -147,7 +147,7 @@
  {
   "id": "ev0670-56",
   "jp": "{given}くんにアリアちゃん、こんにちは。\\nもう、待ちくたびれちゃったよ～。",
-  "en": "Hello, {given}-kun, Aria-chan. Geez, I got tired of waiting for you~",
+  "en": "Hello, {given}-kun, Aria-chan. Geez, I got so tired of waiting for youuu!",
   "box": "message",
   "speaker": "涼花"
  },
@@ -221,7 +221,7 @@
  {
   "id": "ev0670-73",
   "jp": "いやあ～、青春だねえ。",
-  "en": "Ahh, to be young~",
+  "en": "Ahhh, to be young!",
   "box": "message",
   "speaker": "涼花"
  },
@@ -310,7 +310,7 @@
  {
   "id": "ev0670-88",
   "jp": "（中身は紅茶の葉らしい‥‥、ポットやカップの\\n　用意をするとお湯を沸かし始めた‥‥）",
-  "en": "(It seems to be black tea leaves... She got a pot and cups ready and started boiling some water...)",
+  "en": "(It seems to be black tea leaves... She gets a pot and cups ready and starts boiling some water...)",
   "box": "message"
  },
  {
@@ -442,7 +442,7 @@
  {
   "id": "ev0670-111",
   "jp": "相手にその計画の真意を気付かれちゃダメなんです。\\nでも、それは問題ないと思うんだけどね～。",
-  "en": "He can't find out what you're really up to. But I don't think that'll be a problem~",
+  "en": "He can't find out what you're really up to. But I don't think that'll be a probleeem.",
   "box": "message",
   "speaker": "涼花"
  },

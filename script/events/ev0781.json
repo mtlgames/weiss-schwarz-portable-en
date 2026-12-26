@@ -21,7 +21,7 @@
  {
   "id": "ev0781-28",
   "jp": "こんにちは、{eg}。\\n（なるべく自然に、自然に‥‥。）",
-  "en": "Hello, {eg}. (Act as natural as possible, natural...)",
+  "en": "Hello, {eg}. (Just act natural... Natural...)",
   "box": "message"
  },
  {
@@ -73,9 +73,9 @@
  {
   "id": "ev0781-37",
   "jp": "‥‥‥‥。\\n（‥‥{eg}‥‥？）",
-  "en": "...\\n(...{eg}...?)",
+  "en": "...... (...{eg}...?)",
   "box": "message",
-  "status": "auto"
+  "status": "done"
  },
  {
   "id": "ev0781-39",

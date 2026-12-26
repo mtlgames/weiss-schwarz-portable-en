@@ -60,7 +60,7 @@
  {
   "id": "ev0651-36",
   "jp": "‥‥{given}くんがいないと、\\n不安になっちゃうんだよね、最近‥‥。",
-  "en": "...When you're not around, {given}-kun, I get anxious lately...",
+  "en": "...Lately, I've been getting anxious whenever you're not around, {given}-kun...",
   "box": "message",
   "speaker": "涼花"
  },
@@ -87,7 +87,7 @@
  {
   "id": "ev0651-44",
   "jp": "（‥‥な‥‥なんか‥‥\\n　朝から、すごい‥‥ドキドキだよ‥‥。）",
-  "en": "(...M-Man... My heart's been pounding... like crazy... since first thing in the morning...)",
+  "en": "(...M-Man... It's only morning, and my heart's already... pounding... like crazy...)",
   "box": "message"
  },
  {

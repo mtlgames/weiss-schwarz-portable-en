@@ -59,7 +59,7 @@
  {
   "id": "ev0051-35",
   "jp": "食堂に不定期で働きに来る人が作る、\\n１日限定３０食のカツサンドなんだよ。",
-  "en": "It's a cutlet sandwich made by someone who works in the cafeteria now and then. They only sell 30 a day.",
+  "en": "It's a cutlet sandwich by someone who works in the cafeteria now and then. They only make 30 on the days they're in.",
   "box": "message",
   "speaker": "涼花"
  },
@@ -99,7 +99,7 @@
  {
   "id": "ev0051-43",
   "jp": "大きな声じゃ言えないけど、美味しいだけじゃなくて\\n勝負運もバッチリつくって噂なんだよね‥‥。",
-  "en": "I can't say this too loudly, but rumor has it they're not just delicious, they bring you winning luck, too...",
+  "en": "I can't say this too loudly, but rumor has it they're not just delicious. They bring you luck in matches, too...",
   "box": "message",
   "speaker": "涼花"
  },
@@ -164,7 +164,7 @@
  {
   "id": "ev0051-57",
   "jp": "（ぜひ食べてみたいモンだよな。\\n　復刻版も、オリジナルも。）",
-  "en": "(I'd definitely love to try one. The recreation and the original, both.)",
+  "en": "(I'd love to try them both, the recreation and the original.)",
   "box": "message"
  },
  {

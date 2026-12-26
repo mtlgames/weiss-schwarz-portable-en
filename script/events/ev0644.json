@@ -22,7 +22,7 @@
  {
   "id": "ev0644-26",
   "jp": "ははは、なんだよそれ。\\nそれじゃアウェイはどこだよ？",
-  "en": "Hahaha, what's that supposed to mean? Then where are you playing away?",
+  "en": "Hahaha, what's that supposed to mean? So where do you play your away games?",
   "box": "message"
  },
  {
@@ -61,7 +61,7 @@
  {
   "id": "ev0644-34",
   "jp": "まるで、独創的な世界観のお菓子を作る\\n凄腕パティシエみたいな先生だよね。",
-  "en": "She's like a genius patissier who makes sweets with a creative world all their own.",
+  "en": "She's like a genius pastry chef who puts a whole imaginative world into her sweets.",
   "box": "message",
   "speaker": "涼花"
  },
@@ -74,7 +74,7 @@
  {
   "id": "ev0644-37",
   "jp": "でもね、なんか時々、妙な視線を感じるんだよね。\\n‥‥気のせいかな？",
-  "en": "But you know, sometimes I kind of feel a strange gaze on me. ...Maybe I'm just imagining it?",
+  "en": "But you know, sometimes I get this weird feeling somebody's watching me. ...Maybe I'm just imagining it?",
   "box": "message",
   "speaker": "涼花"
  },
@@ -119,7 +119,7 @@
  {
   "id": "ev0644-46",
   "jp": "（本当にパティシエで、涼花の腕に\\n　ライバル心を‥‥って、んなわけないない。）",
-  "en": "(She's really a patissier, and she sees Suzuka's skills as a rival's... Yeah, right, no way.)",
+  "en": "(She's really a patissier, and she feels threatened by Suzuka's skills... Yeah, right, no way.)",
   "box": "message"
  }
 ]

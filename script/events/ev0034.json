@@ -140,7 +140,7 @@
  {
   "id": "ev0034-50",
   "jp": "外出届、２枚頼めますか‥‥。",
-  "en": "Could I ask you for two requests to leave campus...?",
+  "en": "Could I ask you to put in two requests to leave campus...?",
   "box": "message",
   "speaker": "菜々"
  },
@@ -177,7 +177,7 @@
  {
   "id": "ev0034-57",
   "jp": "（唯一の収穫を失い、失意のまま学園へ戻ろうとする\\n　僕らに、突然の激しい雪が追い打ちを掛ける。）",
-  "en": "(With our only prize lost, we headed back to the academy in despair, and then a sudden heavy snow hit us as the final blow.)",
+  "en": "(With our only prize lost, we were trudging back to the academy in despair when it started snowing hard, just to rub it in.)",
   "box": "message"
  },
  {
@@ -302,14 +302,14 @@
  {
   "id": "ev0034-86",
   "jp": "これは暖かそうですね。\\n色も私の好きなカナリヤイエローで、素敵です。",
-  "en": "This looks so warm. And it's canary yellow, my favorite color. It's lovely.",
+  "en": "These look so warm. And they're canary yellow, my favorite color. They're lovely.",
   "box": "message",
   "speaker": "菜々"
  },
  {
   "id": "ev0034-88",
   "jp": "喜んでもらえてよかったです。\\n（それなりに喜んでもらえたかな‥‥。）",
-  "en": "I'm glad you're happy with it. (I guess she's reasonably happy with it...)",
+  "en": "I'm glad you like them. (I guess she's reasonably happy with them...)",
   "box": "message"
  },
  {
@@ -434,7 +434,7 @@
  {
   "id": "ev0034-119",
   "jp": "ってことは、僕が初めてなんですか！？",
-  "en": "Wait, so I'm your first!?",
+  "en": "Wait, you mean I'm the very first!?",
   "box": "message"
  },
  {
@@ -466,7 +466,7 @@
  {
   "id": "ev0034-126",
   "jp": "‥‥なんか、壊れちゃったみたいです。",
-  "en": "...I think it's broken.",
+  "en": "...I think the lighter's broken.",
   "box": "message"
  },
  {

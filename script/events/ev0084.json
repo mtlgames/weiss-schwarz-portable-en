@@ -8,7 +8,7 @@
  {
   "id": "ev0084-22",
   "jp": "（さ、帰ろ帰ろ。\\n　‥‥って、おや‥‥？）",
-  "en": "(Okay, home, home. ...Huh? Is that...?)",
+  "en": "(All right, time to head home. ...Huh? Is that...?)",
   "box": "message"
  },
  {
@@ -92,7 +92,7 @@
  {
   "id": "ev0084-42",
   "jp": "‥‥だが、いい戒めになった。\\n明日から徹底的に心のたるみを矯正しないとな。",
-  "en": "...But it was a good lesson. From tomorrow, I must thoroughly correct this slackness of spirit.",
+  "en": "...But it was a good lesson. From tomorrow, I must root out this slackness of spirit completely.",
   "box": "message",
   "speaker": "美波"
  },
@@ -182,7 +182,7 @@
  {
   "id": "ev0084-149",
   "jp": "道場破りが来たの？",
-  "en": "A dojo challenger came?",
+  "en": "Someone challenged the dojo?",
   "box": "choice"
  },
  {

@@ -52,7 +52,7 @@
  {
   "id": "ev0057-39",
   "jp": "お願いします‥‥。",
-  "en": "Please do...",
+  "en": "Please...",
   "box": "message",
   "speaker": "菜々"
  },
@@ -72,7 +72,7 @@
  {
   "id": "ev0057-44",
   "jp": "アレクサンドロスの言う通りですわ！\\nプトレマイオスは背後霊ではありませんよ！",
-  "en": "Alexandros is quite right! Ptolemaios is not some ghost that haunts people from behind!",
+  "en": "Alexandros is quite right! Ptolemaios is not some ghost clinging to my back!",
   "box": "message",
   "speaker": "菜々"
  },
@@ -170,7 +170,7 @@
  {
   "id": "ev0057-64",
   "jp": "（なんつー衝撃だよ‥‥。\\n　全身が‥‥バラバラになったような‥‥。）",
-  "en": "(What an impact... It feels like my whole body's... been smashed to pieces...)",
+  "en": "(Man, that hit hard... It feels like my whole body's... been smashed to pieces...)",
   "box": "message"
  },
  {
@@ -194,7 +194,7 @@
  {
   "id": "ev0057-69",
   "jp": "（研究棟内の集中治療室で意識が戻った時には、\\n　自分がミイラになったのかと思ったくらいだ。）",
-  "en": "(When I came to in the intensive care unit in the Research Building, I almost thought I'd turned into a mummy.)",
+  "en": "(When I came to in the Research Building's ICU, I almost thought I'd turned into a mummy.)",
   "box": "message"
  },
  {
@@ -244,7 +244,7 @@
  {
   "id": "ev0057-79",
   "jp": "あの‥‥あなたの方は、もう大丈夫なんですか？",
-  "en": "Um... And are you all right now yourself?",
+  "en": "Um... And what about you? Are you all right now?",
   "box": "message",
   "speaker": "菜々"
  },

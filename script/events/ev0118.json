@@ -78,7 +78,7 @@
  {
   "id": "ev0118-44",
   "jp": "ようこそ、\\n襟沢英、クリスマス・スペシャルライブへ。",
-  "en": "Welcome to Ei Erizawa's Christmas Special Live.",
+  "en": "Welcome to Ei Erizawa's Special Christmas Concert.",
   "box": "message",
   "speaker": "英"
  },
@@ -176,10 +176,10 @@
  {
   "id": "ev0118-67",
   "jp": "Ｉ　ｗｉｓｈ　ｙｏｕ　ａ\\n“Ｍｅｒｒｙ　Ｃｈｒｉｓｔｍａｓ”！！",
-  "en": "I wish you a\\n\"Merry Christmas\"!!",
+  "en": "I wish you a{br}\"Merry Christmas\"!!",
   "box": "message",
   "speaker": "英",
-  "status": "auto"
+  "status": "done"
  },
  {
   "id": "ev0118-69",
@@ -393,7 +393,7 @@
  {
   "id": "ev0118-119",
   "jp": "（こうして、僕たちはクリスマスの町へ繰り出し、\\n　プチデート気分を味わった。）",
-  "en": "(And so we headed out into the town at Christmas, and got a little taste of what a date feels like.)",
+  "en": "(And so we headed out into the Christmas streets, and got a little taste of what a date feels like.)",
   "box": "message"
  },
  {

@@ -169,7 +169,7 @@
  {
   "id": "ev0241-61",
   "jp": "やだ。",
-  "en": "Don't wanna.",
+  "en": "No! I do not want to!",
   "box": "message",
   "speaker": "アリア"
  },
@@ -188,7 +188,7 @@
  {
   "id": "ev0241-66",
   "jp": "‥‥わかったのだ。\\nそなたがそこまで言うのなら仕方がない‥‥。",
-  "en": "...I understand. If you insist to that extent, then I have no choice...",
+  "en": "...I understand. If you insist that much, then I have no choice...",
   "box": "message",
   "speaker": "アリア"
  },
@@ -232,7 +232,7 @@
  {
   "id": "ev0241-75",
   "jp": "それは盲点であった‥‥。",
-  "en": "That was a blind spot...",
+  "en": "I had overlooked that...",
   "box": "message",
   "speaker": "アリア"
  },

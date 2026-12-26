@@ -247,10 +247,10 @@
  {
   "id": "e:10d720",
   "jp": "BD「Assault form cartridge set」",
-  "en": "BD \"Assault form cartridge set\"",
+  "en": "BD: \"Assault form cartridge set\"",
   "box": "card-flavor",
   "card": "NA/W12-007",
-  "status": "auto"
+  "status": "done"
  },
  {
   "id": "e:10d75c",
@@ -619,7 +619,7 @@
  {
   "id": "e:10dfd0",
   "jp": "質問は順番に！　 フェイト困ってるでしょう！",
-  "en": "Ask your questions one at a time! Can't you see Fate's overwhelmed!",
+  "en": "Ask your questions one at a time! Can't you see Fate's overwhelmed?",
   "box": "card-flavor",
   "card": "NA/W12-034"
  },
@@ -969,10 +969,10 @@
  {
   "id": "e:10e7b0",
   "jp": "RH「Axel mode stand by ready」",
-  "en": "RH \"Axel mode stand by ready\"",
+  "en": "RH: \"Axel mode stand by ready\"",
   "box": "card-flavor",
   "card": "NA/W12-057",
-  "status": "auto"
+  "status": "done"
  },
  {
   "id": "e:10e7e8",
@@ -1012,7 +1012,7 @@
  {
   "id": "e:10e8a8",
   "jp": "過去の歴史の調査は、僕らの一族の本業ですから",
-  "en": "Researching the history of the past is my clan's true calling, after all.",
+  "en": "Researching the past is my clan's main line of work, after all.",
   "box": "card-flavor",
   "card": "NA/W12-060"
  },
@@ -1265,7 +1265,7 @@
  {
   "id": "e:10eed4",
   "jp": "三食昼寝付きの休暇をのんびりすごすわ～",
-  "en": "I'll just take it nice and easy on a vacation with three meals a day and naps includeddd.",
+  "en": "I'll just take it niiice and easy on a vacation with three meals a day and naps included.",
   "box": "card-flavor",
   "card": "NA/W12-078"
  },
@@ -1461,7 +1461,7 @@
  {
   "id": "e:10f430",
   "jp": "シグナム「我々は戸惑いながらも……{br}静かな日々を過ごし始めていた」",
-  "en": "Signum: \"Bewildered though we were... we had begun to live out quiet days.\"",
+  "en": "Signum: \"Bewildered though we were... we had begun to settle into quiet days.\"",
   "box": "card-flavor",
   "card": "NA/W12-093"
  },
@@ -1748,7 +1748,7 @@
  {
   "id": "e:10fb0c",
   "jp": "私の歌う『フタリの記憶』で、{br}あなたのハート、落としてあげるわ♪",
-  "en": "With my singing of 'Memories of Us Two,' I'll make your heart mine♪",
+  "en": "I'll sing 'Memories of Us Two' for you and make your heart mine♪",
   "box": "card-flavor",
   "card": "IM/S07-009"
  },
@@ -1804,7 +1804,7 @@
  {
   "id": "e:10fcc0",
   "jp": "うう、もう穴を掘って埋まっておきたいですぅ～！",
-  "en": "Uuu, I just want to dig a hole and stay buried in ittt!",
+  "en": "Uuu, I just want to dig a hole and stay buried in iiit!",
   "box": "card-flavor",
   "card": "IM/S07-013"
  },
@@ -1979,7 +1979,7 @@
  {
   "id": "e:110228",
   "jp": "会場の皆さん！{br}７６５プロのアイドルを応援して下さいね♪",
-  "en": "Everyone in the audience! Please cheer for the idols of 765 Pro♪",
+  "en": "Everyone in the audience! Please cheer for the idols of 765PRO♪",
   "box": "card-flavor",
   "card": "IM/S07-027"
  },
@@ -2112,7 +2112,7 @@
  {
   "id": "e:1105c8",
   "jp": "ねえ、プロデューサー。{br}ミキ達の、思いの全て、受けとめて",
-  "en": "Hey, Producer. Take in all of our feelings, every last one.",
+  "en": "Hey, Producer. Take in everything Miki and the others feel, all of it.",
   "box": "card-flavor",
   "card": "IM/S07-036"
  },
@@ -2231,7 +2231,7 @@
  {
   "id": "e:1108f0",
   "jp": "うう、わたくしは……。{br}どうすればいいのでしょうか……",
-  "en": "Ohh, what am I... What ever am I to do...?",
+  "en": "Ohh, what am I... Whatever am I to do...?",
   "box": "card-flavor",
   "card": "IM/S07-044"
  },
@@ -2378,7 +2378,7 @@
  {
   "id": "e:110d64",
   "jp": "や～りぃ！見てください、プロデューサー！{br}ボクへのファンレター、ついに３通突破です！",
-  "en": "All riiight! Look at this, Producer! My fan letters have finally broken the 3 mark!",
+  "en": "All riiight! Look at this, Producer! I've finally gotten more than 3 fan letters!",
   "box": "card-flavor",
   "card": "IM/S07-054"
  },
@@ -3043,7 +3043,7 @@
  {
   "id": "e:11218c",
   "jp": "……後ろから、見ていて下さい。{br}私のこれからを。そして、未来を",
-  "en": "...Please watch me from behind. Watch where I go from here. And watch my future.",
+  "en": "...Please stay behind me and keep watching. Watch where I go from here. And the future ahead of me.",
   "box": "card-flavor",
   "card": "IM/S07-102"
  },
@@ -3085,7 +3085,7 @@
  {
   "id": "e:112270",
   "jp": "すぺーすしゃとるだ！",
-  "en": "It's a spayce shuttle!",
+  "en": "It's a space shuuuttle!",
   "box": "card-flavor",
   "card": "KW/W11-027R"
  },
@@ -3330,7 +3330,7 @@
  {
   "id": "e:11287c",
   "jp": "貴様…僕は神だぞ？",
-  "en": "You there... I am God, you know?",
+  "en": "You... You do realize I'm God, don't you?",
   "box": "card-flavor",
   "card": "AB/W11-009"
  },
@@ -4255,7 +4255,7 @@
  {
   "id": "e:113d40",
   "jp": "でもそんな恐がり屋さんもきらいじゃないです",
-  "en": "But I don't dislike such a scaredy-cat, either.",
+  "en": "But I'm rather fond of scaredy-cats like that, too.",
   "box": "card-flavor",
   "card": "KW/W11-082"
  },
@@ -4353,7 +4353,7 @@
  {
   "id": "e:113f8c",
   "jp": "おしゃれするのはリキのためなんですから、ね？",
-  "en": "It's for you that I dress up, Riki, okay?",
+  "en": "You're the reason I dress up, Riki, okay?",
   "box": "card-flavor",
   "card": "KW/W11-089"
  },
@@ -4367,7 +4367,7 @@
  {
   "id": "e:113ff0",
   "jp": "今も自分にできることを一途に頑張っている最中です",
-  "en": "Even now, she's working hard, wholeheartedly, at what she can do.",
+  "en": "Even now, she's putting her whole heart into doing what she can.",
   "box": "card-flavor",
   "card": "KW/W11-090"
  },
@@ -4423,7 +4423,7 @@
  {
   "id": "e:114158",
   "jp": "直枝くん、ひとを『縁側でお茶飲んでるお年寄り』{br}みたいな目で見ないでよー",
-  "en": "Naoe-kun, don't look at me like I'm some 'old granny sipping tea on the porch'!",
+  "en": "C'mooon, Naoe-kun, don't look at me like I'm some 'old granny sipping tea on the porch'!",
   "box": "card-flavor",
   "card": "KW/W11-094"
  },
@@ -4577,7 +4577,7 @@
  {
   "id": "e:114644",
   "jp": "ふぅー、やっぱり外の空気はおいしいわ",
-  "en": "Phewww, the air really does taste good outside.",
+  "en": "Phewww, nothing beats fresh air, after all.",
   "box": "card-flavor",
   "card": "KW/W11-T13"
  },
@@ -4626,7 +4626,7 @@
  {
   "id": "e:114784",
   "jp": "『運命が、今静かに動き始めている――』",
-  "en": "'Fate now quietly begins to move--'",
+  "en": "'Destiny is now quietly beginning to move--'",
   "box": "card-flavor",
   "card": "NA/W12-103"
  },
@@ -4745,7 +4745,7 @@
  {
   "id": "e:114a40",
   "jp": "……助けるよ……！いつだって、どんな時だって！",
-  "en": "I'll save you...! Always, no matter when!",
+  "en": "...I'll save you...! Always, no matter when!",
   "box": "card-flavor",
   "card": "NS/W04-052R"
  },
@@ -5522,7 +5522,7 @@
  {
   "id": "e:115bc0",
   "jp": "スターズ１、高町なのは！いきまーすっ！",
-  "en": "Stars 1, Nanoha Takamachi! Here I go!",
+  "en": "Stars 1, Nanoha Takamachi! Here I gooo!",
   "box": "card-flavor",
   "card": "NS/W04-052"
  },
@@ -6069,7 +6069,7 @@
  {
   "id": "e:1168c0",
   "jp": "みんなを運ぶ仕事は……私が引き継ぎます！",
-  "en": "The job of carrying everyone... I'll take it over from here!",
+  "en": "The job of flying everyone where they need to go... I'll take over from here!",
   "box": "card-flavor",
   "card": "NS/W04-095"
  },
@@ -6279,7 +6279,7 @@
  {
   "id": "e:116dc0",
   "jp": "初春「ド～ンと私に任せちゃって下さい」",
-  "en": "Uiharu: \"Just leave everything to me!\"",
+  "en": "Uiharu: \"Just leave it aaall to me!\"",
   "box": "card-flavor",
   "card": "RG/W10-032S"
  },
@@ -6616,7 +6616,7 @@
  {
   "id": "e:117660",
   "jp": "待った～？　って言ってんでしょうが{br}無視すんなやごらぁ～",
-  "en": "I'm saying \"Did you wait looong?\" here, so don't you ignore me, dammiiit!",
+  "en": "I asked if you waited looong! Don't you ignore me, dammiiit!",
   "box": "card-flavor",
   "card": "ID/W10-022"
  },
@@ -6861,7 +6861,7 @@
  {
   "id": "e:117bd8",
   "jp": "お友達が目覚めたときに、{br}キミが倒れていては元も子もないだろう",
-  "en": "It would defeat the whole purpose if you were the one collapsed when your friend wakes up, wouldn't it?",
+  "en": "It would defeat the whole purpose if you were the one out cold when your friend wakes up, wouldn't it?",
   "box": "card-flavor",
   "card": "RG/W10-042"
  },
@@ -7064,7 +7064,7 @@
  {
   "id": "e:118084",
   "jp": "私、信じた正義は決して曲げないって{br}心に誓っておりますの",
-  "en": "I have sworn in my heart never to bend the justice I believe in.",
+  "en": "I have sworn in my heart never to compromise the justice I believe in.",
   "box": "card-flavor",
   "card": "RG/W10-058"
  },
@@ -7120,7 +7120,7 @@
  {
   "id": "e:1181e0",
   "jp": "黒子「常盤台中学が誇る最強無敵の電撃姫ですの」",
-  "en": "Kuroko: \"She is the strongest, invincible Electric Princess, the pride of Tokiwadai Middle School.\"",
+  "en": "Kuroko: \"She is the peerless, invincible Electric Princess, the pride of Tokiwadai Middle School.\"",
   "box": "card-flavor",
   "card": "RG/W10-062"
  },
@@ -7792,7 +7792,7 @@
  {
   "id": "e:119250",
   "jp": "「泣くことは恥ずかしいことじゃない」その言葉{br}をもらえたから、アイドルやってこられたんです",
-  "en": "\"Crying is nothing to be ashamed of.\" It's because someone gave me those words that I've been able to go on as an idol.",
+  "en": "\"Crying is nothing to be ashamed of.\" Hearing those words is what has let me keep going as an idol.",
   "box": "card-flavor",
   "card": "IM/SE04-02"
  },
@@ -7869,7 +7869,7 @@
  {
   "id": "e:1194e4",
   "jp": "トップアイドルの道は１日にしてならずよ。{br}経験と努力を積み重ねて、大きく羽ばたいてね",
-  "en": "The road to top idol isn't traveled in a day. Build up your experience and effort, then spread your wings and soar.",
+  "en": "The road to top idol isn't traveled in a day. Keep working hard and gaining experience, then spread your wings and soar.",
   "box": "card-flavor",
   "card": "IM/SE04-08"
  },
@@ -8135,7 +8135,7 @@
  {
   "id": "e:119de0",
   "jp": "がんばってみない？　わたしといっしょに。{br}ひとりじゃ見られない夢、きっと見られるから",
-  "en": "Won't you give it a try? Together with me. I know we'll get to see a dream that you can't see alone.",
+  "en": "Won't you give it a try? Together with me.{br}I know we can share a dream neither of us could dream alone.",
   "box": "card-flavor",
   "card": "IM/SE04-30"
  },
@@ -8149,7 +8149,7 @@
  {
   "id": "e:119e64",
   "jp": "愛ちゃん、やさしく大きな声、出してみて？{br}ボリュームは大きく、ニュアンスはやわらかく",
-  "en": "Ai-chan, try singing in a loud voice, but gently? Turn the volume up, keep the nuance soft.",
+  "en": "Ai-chan, try singing in a loud voice, but gently? Turn the volume up, but keep your tone soft.",
   "box": "card-flavor",
   "card": "IM/SE04-31"
  },
@@ -8268,7 +8268,7 @@
  {
   "id": "e:11a2a4",
   "jp": "ふんふん、ふんふんふふん♪{br}わたし、自分のチカラでこの歌、作り上げる！",
-  "en": "Hm-hmm, hm-hm-hmmm♪ I'll finish this song with my very own power!",
+  "en": "Hm-hmm, hm-hm-hmmm♪ I'll finish this song all on my own!",
   "box": "card-flavor",
   "card": "IM/SE04-28"
  },
@@ -8618,7 +8618,7 @@
  {
   "id": "e:11a9fc",
   "jp": "…許可を",
-  "en": "...Permission.",
+  "en": "...Requesting permission.",
   "box": "card-flavor",
   "card": "SY/W08-082S"
  },
@@ -9914,7 +9914,7 @@
  {
   "id": "e:11c750",
   "jp": "覚悟なさい、ここから遊びまくるわよー！",
-  "en": "Brace yourselves, because from here on we play like crazy!",
+  "en": "Brace yourselves, because from here on, we're gonna have some serious fun!",
   "box": "card-flavor",
   "card": "FH/SE03-032"
  },
@@ -9977,7 +9977,7 @@
  {
   "id": "e:11c898",
   "jp": "……………じゃあ、わたしは？",
-  "en": "............So, what about me?",
+  "en": "......So, what about me?",
   "box": "card-flavor",
   "card": "FH/SE03-038"
  },
@@ -10355,7 +10355,7 @@
  {
   "id": "e:11d294",
   "jp": "………………馬鹿",
-  "en": "..................Idiot.",
+  "en": "......Idiot.",
   "box": "card-flavor",
   "card": "FH/SE03-032"
  },
@@ -10670,7 +10670,7 @@
  {
   "id": "e:11db40",
   "jp": "うるさいのよ！　アルトのくせに！",
-  "en": "Oh, shut up! You're only Alto!",
+  "en": "Oh, shut up! Who do you think you are, Alto!?",
   "box": "card-flavor",
   "card": "MF/S13-014"
  },
@@ -10852,7 +10852,7 @@
  {
   "id": "e:11df50",
   "jp": "少女「届いてる。クイーンの歌声よ！」",
-  "en": "Girl: \"It's getting through. The Queen's singing voice!\"",
+  "en": "Girl: \"It's getting through. The Queen's song!\"",
   "box": "card-flavor",
   "card": "MF/S13-028R"
  },
@@ -11804,7 +11804,7 @@
  {
   "id": "e:11f710",
   "jp": "フェイト『わたしがずっと……欲しかった時間だ……』",
-  "en": "Fate: \"This is the time... I always... wanted...\"",
+  "en": "Fate: 'This is... the time I always... wanted...'",
   "box": "card-flavor",
   "card": "NA/W12-109"
  },
@@ -11853,7 +11853,7 @@
  {
   "id": "e:11f838",
   "jp": "黒子「お姉様とお買い物ですか～{i:ea5e}」",
-  "en": "Kuroko: \"Out shopping with Sissyyy {i:ea5e}\"",
+  "en": "Kuroko: \"Out shopping with Sissy, are weee? {i:ea5e}\"",
   "box": "card-flavor",
   "card": "RG/W10-106"
  },
@@ -12014,7 +12014,7 @@
  {
   "id": "e:11fc18",
   "jp": "シロウ！ あまりこちらを見ないでください！",
-  "en": "Shirou! Please do not look this way so much!",
+  "en": "Shirou! Please do not stare at me so!",
   "box": "card-flavor",
   "card": "FH/SE03-046"
  },
@@ -12511,7 +12511,7 @@
  {
   "id": "e:120788",
   "jp": "―――問おう。貴方が、私のマスターか",
-  "en": "--I ask of you. Are you my Master?",
+  "en": "--I ask of you: are you my Master?",
   "box": "card-flavor",
   "card": "FS/S03-020"
  },
@@ -13197,7 +13197,7 @@
  {
   "id": "e:1218f8",
   "jp": "うん、いってらっしゃいシロウ！{br}がんばってねー！",
-  "en": "Okay, see you later, Shirou! Good luck!",
+  "en": "Okay, see you later, Shirou! Good luuuck!",
   "box": "card-flavor",
   "card": "FS/S03-078"
  },
@@ -13211,7 +13211,7 @@
  {
   "id": "e:121950",
   "jp": "よ、良かったら{br}お昼ごはん一緒に食べませんか……！",
-  "en": "U-Um, if you'd like, would you have lunch with us...!",
+  "en": "U-Um, would you like to have lunch with us...!",
   "box": "card-flavor",
   "card": "FS/S03-079"
  },
@@ -13414,7 +13414,7 @@
  {
   "id": "e:121dec",
   "jp": "―――うわあ！　シロウ、雪だよ雪！",
-  "en": "--Wow! Shirou, it's snow, snow!",
+  "en": "--Wow! Shirou, look! Snow, it's snow!",
   "box": "card-flavor",
   "card": "FS/S03-095"
  },
@@ -13547,7 +13547,7 @@
  {
   "id": "e:1220f8",
   "jp": "古泉「世界は平和そのものです」",
-  "en": "Koizumi: \"The world is peace itself.\"",
+  "en": "Koizumi: \"The world is perfectly at peace.\"",
   "box": "card-flavor",
   "card": "SY/WE09-01"
  },
@@ -14751,7 +14751,7 @@
  {
   "id": "e:123bdc",
   "jp": "あたしたちもこれまでの現場を回って{br}情報を集めましょう！",
-  "en": "Let's go around the crime scenes so far and gather information too!",
+  "en": "Let's go back around the crime scenes and gather information too!",
   "box": "card-flavor",
   "card": "MK/S11-051"
  },
@@ -15080,7 +15080,7 @@
  {
   "id": "e:124328",
   "jp": "僕のトイズはダイレクトハック。{br}電子機器にふれることでハッキングできる",
-  "en": "My Toys is Direct Hack. I can hack electronic devices just by touching them.",
+  "en": "With my Toys, Direct Hack, I can hack electronic devices just by touching them.",
   "box": "card-flavor",
   "card": "MK/S11-075"
  },
@@ -15227,7 +15227,7 @@
  {
   "id": "e:1246d4",
   "jp": "これくらいのフォローはお任せ下さい",
-  "en": "Leave this much of the support to me.",
+  "en": "You can count on me for that much support.",
   "box": "card-flavor",
   "card": "MK/S11-086"
  },
@@ -15528,7 +15528,7 @@
  {
   "id": "e:124e30",
   "jp": "だから…ほんとの自分をはじめるために……{br}いままでの自分を…終わらせよう！",
-  "en": "So... to begin being my real self... I'll put an end to the self I've been until now!",
+  "en": "So... to begin as my real self... I'll put an end to the me I've been until now!",
   "box": "card-flavor",
   "card": "N1/WE06-07"
  },
@@ -15948,7 +15948,7 @@
  {
   "id": "e:1258f4",
   "jp": "ミルキィホームズ、捜査開始します！",
-  "en": "Milky Holmes, investigation start!",
+  "en": "Milky Holmes is on the case!",
   "box": "card-flavor",
   "card": "MK/S11-112"
  },
@@ -15990,7 +15990,7 @@
  {
   "id": "e:1259e0",
   "jp": "ディープアキバのキャンペーンでは、{br}バルキリーになって歌ったんだ…もちろん変形もね！",
-  "en": "At the Deep Akiba campaign, I turned into a Valkyrie and sang... And I transformed too, of course!",
+  "en": "At the Deep Akiba campaign, I sang as a Valkyrie... And of course, I did the transformation, too!",
   "box": "card-flavor",
   "card": "MF/S13-110"
  },
@@ -16249,7 +16249,7 @@
  {
   "id": "e:125fc0",
   "jp": "生まれた意味を知るRPG",
-  "en": "The RPG of knowing the meaning of your birth",
+  "en": "An RPG about learning the meaning of your birth",
   "box": "card-flavor",
   "card": "BN/WSP-011"
  },

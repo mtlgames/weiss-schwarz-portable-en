@@ -27,7 +27,7 @@
  {
   "id": "ev0269-33",
   "jp": "確かにこの学園におる間はな。‥‥だが、それは、\\n一生のうちのほんのひと握りの時間に過ぎぬのだぞ？",
-  "en": "True, as long as we are at this academy. ...But that is no more than a tiny handful of time out of a whole life, you know?",
+  "en": "True, as long as we are at this academy. ...But that is no more than a brief moment in the span of a lifetime, you know?",
   "box": "message",
   "speaker": "アリア"
  },
@@ -85,7 +85,7 @@
  {
   "id": "ev0269-46",
   "jp": "‥‥そうしたいのは山々なのだが、\\n占い研究会が催す、占いの館に行かねばならぬのだ。",
-  "en": "...I would like nothing better, but I must go to the House of Fortunes, held by the Fortune-Telling Club.",
+  "en": "...I would like nothing better, but I must go to the House of Fortunes, run by the Fortune-Telling Club.",
   "box": "message",
   "speaker": "アリア"
  },
@@ -463,7 +463,7 @@
  {
   "id": "ev0269-133",
   "jp": "（‥‥って、完全に保護者だな、自分。）",
-  "en": "(...Wow, I've turned into a total guardian.)",
+  "en": "(...Wow, I've totally turned into her guardian.)",
   "box": "message"
  },
  {

@@ -8,7 +8,7 @@
  {
   "id": "ev0031-22",
   "jp": "（一般に開放されることが皆無なこの学園において、\\n　唯一の例外的な１日と言えるかもしれない。）",
-  "en": "(At this academy, which is never open to the public, it's probably the one exceptional day of the year.)",
+  "en": "(This is probably the one day of the year when this academy, which never opens to the public, makes an exception.)",
   "box": "message"
  },
  {
@@ -149,7 +149,7 @@
  {
   "id": "ev0031-57",
   "jp": "はい。りんごは実家で欠かしたことはないくらい、\\n馴染みの深い果物なんですよ。",
-  "en": "Yes. Apples are a very familiar fruit to me. We never run out of them at my family home.",
+  "en": "Yes. Apples are a fruit I have known all my life. We never run out of them at my family home.",
   "box": "message",
   "speaker": "菜々"
  },
@@ -188,7 +188,7 @@
  {
   "id": "ev0031-66",
   "jp": "それだけ美味しいって評判の店なんですよ、きっと。",
-  "en": "That just means the stall is famous for being delicious, I'm sure.",
+  "en": "I bet that just means this stall's famous for its food.",
   "box": "message"
  },
  {
@@ -425,7 +425,7 @@
  {
   "id": "ev0031-117",
   "jp": "（でもま、先輩の思い出の１ページとして残れるなら\\n　それもありかなって気がする。）",
-  "en": "(But hey, if it goes down as a page in her memories, I feel like that's not so bad, either.)",
+  "en": "(But hey, if I get to stay in her memories of today, I guess that's not so bad, either.)",
   "box": "message"
  },
  {

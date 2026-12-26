@@ -200,7 +200,7 @@
  {
   "id": "b:c52c1222.275.18",
   "jp": "山札の一番上のカードをトリガーチェックします",
-  "en": "Trigger checking the top card of the deck",
+  "en": "Performing a trigger check on the top card of the deck",
   "box": "messdatainfo"
  },
  {
@@ -224,13 +224,13 @@
  {
   "id": "b:c52c1222.275.22",
   "jp": "アンコールを行うか選んでください",
-  "en": "Choose whether to encore",
+  "en": "Choose whether to use Encore",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.275.23",
   "jp": "相手がアンコールを行うか選んでいます",
-  "en": "Your opponent is choosing whether to encore",
+  "en": "Your opponent is choosing whether to use Encore",
   "box": "messdatainfo"
  },
  {
@@ -254,7 +254,7 @@
  {
   "id": "b:c52c1222.275.27",
   "jp": "リフレッシュが発生しました",
-  "en": "A refresh has occurred",
+  "en": "The deck has been refreshed",
   "box": "messdatainfo"
  },
  {
@@ -464,7 +464,7 @@
  {
   "id": "b:c52c1222.276.19",
   "jp": "おねがいされていません",
-  "en": "There is no Request",
+  "en": "No Active Request",
   "box": "messdatainfo"
  },
  {
@@ -603,13 +603,13 @@
  {
   "id": "b:c52c1222.277.16",
   "jp": "はい　相手のキャラを選びます",
-  "en": "Yes, choose an opponent's character",
+  "en": "Yes, choose one of their characters",
   "box": "messdatainfo"
  },
  {
   "id": "b:c52c1222.277.17",
   "jp": "いいえ　相手のキャラを選びません",
-  "en": "No, don't choose an opponent's character",
+  "en": "No, don't choose one of their characters",
   "box": "messdatainfo"
  },
  {
@@ -645,7 +645,7 @@
  {
   "id": "b:c52c1222.277.23",
   "jp": "相手の控え室のカードを山札の上に置きますか？",
-  "en": "Put a card from your opponent's waiting room on top of the deck?",
+  "en": "Put a card from your opponent's waiting room on top of their deck?",
   "box": "messdatainfo"
  },
  {
@@ -867,7 +867,7 @@
  {
   "id": "b:c52c1222.277.60",
   "jp": "どちらの舞台のキャラを選びますか？",
-  "en": "Choose a character from which stage?",
+  "en": "Whose stage do you want to choose a character from?",
   "box": "messdatainfo"
  },
  {

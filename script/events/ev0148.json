@@ -342,7 +342,7 @@
  {
   "id": "ev0148-104",
   "jp": "（すごい‥‥。\\n　あれ程の敵をたった１フレーズで圧殺した！）",
-  "en": "(Incredible... She crushed that many enemies with just one phrase!)",
+  "en": "(Incredible... She crushed that whole hostile crowd with just one phrase!)",
   "box": "message"
  },
  {
@@ -374,7 +374,7 @@
  {
   "id": "ev0148-112",
   "jp": "あのＥｉが現れるなんて‥‥！",
-  "en": "I can't believe the Ei showed up here...!",
+  "en": "I can't believe THE Ei showed up here...!",
   "box": "message",
   "speaker": "女性Ａ"
  },
@@ -481,7 +481,7 @@
  {
   "id": "ev0148-138",
   "jp": "なんつーか、心臓に悪かったですよ‥‥。\\n先輩がミスしないか心配で心配で‥‥。",
-  "en": "How do I put it, it was bad for my heart... I was so, so worried you'd make a mistake...",
+  "en": "How do I put it... My heart could barely take it. I was so, so worried you'd make a mistake...",
   "box": "message"
  },
  {
@@ -621,7 +621,7 @@
  {
   "id": "ev0148-331",
   "jp": "心臓に悪かったです‥‥",
-  "en": "It was bad for my heart...",
+  "en": "My heart could barely take it...",
   "box": "choice"
  }
 ]

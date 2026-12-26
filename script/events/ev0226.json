@@ -163,7 +163,7 @@
  {
   "id": "ev0226-69",
   "jp": "うん‥‥まあ。",
-  "en": "Yeah... not really.",
+  "en": "Yeah... I guess.",
   "box": "message"
  },
  {
@@ -276,7 +276,7 @@
  {
   "id": "ev0226-99",
   "jp": "それより、ごめんね。\\nバス酔いでＵターンすることになっちゃうなんて。",
-  "en": "Never mind that, I'm sorry. I can't believe we had to make a U-turn because I got bus-sick.",
+  "en": "Never mind that, I'm sorry. I can't believe we had to turn back because I got sick on the bus.",
   "box": "message",
   "speaker": "史緒"
  },

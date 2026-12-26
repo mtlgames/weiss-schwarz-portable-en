@@ -55,7 +55,7 @@
  {
   "id": "ev0016-42",
   "jp": "今日はここで焼きそばパン買っていこうぜ。\\nお勧め中のお勧めだ。",
-  "en": "Today, let's grab some yakisoba bread to go. It's my top pick of all my top picks.",
+  "en": "Today, let's grab some yakisoba bread to go. It's my absolute number one pick.",
   "box": "message",
   "speaker": "岸"
  },
@@ -271,14 +271,14 @@
  {
   "id": "ev0016-93",
   "jp": "ここはな‥‥出るんだよ。",
-  "en": "You see, in this place... they appear.",
+  "en": "You see, in this place... it shows up.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0016-95",
   "jp": "出る？　出るって、なにが？",
-  "en": "Appear? What does?",
+  "en": "Shows up? What does?",
   "box": "message"
  },
  {
@@ -357,7 +357,7 @@
  {
   "id": "ev0016-117",
   "jp": "なっ、出たろ？",
-  "en": "See? It appeared, right?",
+  "en": "See? It showed up, didn't it?",
   "box": "message",
   "speaker": "岸"
  },
@@ -376,7 +376,7 @@
  {
   "id": "ev0016-121",
   "jp": "ここ第１美術室は汎用的な作業をするために\\n作られたから、ムダなものが一切ない設計なんだ。",
-  "en": "This is Art Room 1. It was built for general-purpose work, so there's nothing in the design that doesn't need to be there.",
+  "en": "This is Art Room 1. It was built for general-purpose work, so they kept the design simple, with no extras at all.",
   "box": "message",
   "speaker": "岸"
  },
@@ -651,7 +651,7 @@
  {
   "id": "ev0016-186",
   "jp": "異能のチカラを使い物になるよう鍛えるのが\\n学園の目的で、その教材がＷＳなんだとさ。",
-  "en": "The academy's goal is to train the power of our Gifts until it's of use, and I'm told WS is the teaching material.",
+  "en": "The academy's goal is to train the power of our Gifts until it's of use, and apparently, WS is what they teach us with.",
   "box": "message",
   "speaker": "岸"
  },
@@ -872,7 +872,7 @@
  {
   "id": "ev0016-241",
   "jp": "いきなり、対戦っスか！？\\n（しかも、質問を華麗にスルーしたし！）",
-  "en": "A match, just like that!? (And she breezed right past my question!)",
+  "en": "Whoa, we're playin' a match already!? (And she breezed right past my question!)",
   "box": "message"
  },
  {

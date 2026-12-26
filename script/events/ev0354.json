@@ -197,7 +197,7 @@
  {
   "id": "ev0354-65",
   "jp": "（そうだ！　ニセの情報を流そう！\\n　そうすれば、きっと‥‥。）",
-  "en": "(I know! I'll spread some false information! If I do that, then surely...)",
+  "en": "(I know! I'll feed them a phony story! If I do that, then surely...)",
   "box": "message"
  },
  {
@@ -296,7 +296,7 @@
  {
   "id": "ev0354-84",
   "jp": "君にとって、余計なお世話かもしれないけど、\\n女子寮の手前まで送るよ。",
-  "en": "This might be none of my business, but let me walk you as far as the girls' dorm.",
+  "en": "This might be none of my business, but let me walk you back to just outside the girls' dorm.",
   "box": "message"
  },
  {
@@ -525,7 +525,7 @@
  {
   "id": "ev0354-235",
   "jp": "ニセの情報を流そう！",
-  "en": "Spread false information!",
+  "en": "Feed them a phony story!",
   "box": "choice"
  },
  {

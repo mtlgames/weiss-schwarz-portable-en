@@ -2,7 +2,7 @@
  {
   "id": "ev0279-39",
   "jp": "行くな！　行ってはならぬ！\\n行けば必ず、海底の蟹についばまれることになるぞ！",
-  "en": "Do not go! You must not go! If you do, you are certain to be pecked at by the crabs on the ocean floor!",
+  "en": "Do not go! You must not go! If you do, you are certain to be picked at by the crabs on the ocean floor!",
   "box": "message",
   "speaker": "アリア"
  },
@@ -35,7 +35,7 @@
  {
   "id": "ev0279-48",
   "jp": "（蟹についばまれるのはイヤだしさ‥‥。）",
-  "en": "(I mean, I don't want to get pecked at by crabs...)",
+  "en": "(I mean, I don't want to get picked at by crabs...)",
   "box": "message"
  }
 ]

@@ -40,7 +40,7 @@
  {
   "id": "ev0071-34",
   "jp": "それは嬉しいのだ。",
-  "en": "That makes me happy.",
+  "en": "That pleases me greatly.",
   "box": "message",
   "speaker": "アリア"
  },
@@ -191,7 +191,7 @@
  {
   "id": "ev0071-75",
   "jp": "さすがは{given}だ。よくわかっておる。",
-  "en": "That is my {given}. You understand well.",
+  "en": "Just what I would expect of you, {given}. You understand well.",
   "box": "message",
   "speaker": "アリア"
  },

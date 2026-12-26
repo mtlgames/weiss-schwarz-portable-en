@@ -252,7 +252,7 @@
  {
   "id": "ev0342-78",
   "jp": "でも、ちょっと残念。\\nギャップがあった方が面白いとも思ってたから。",
-  "en": "It's a bit of a shame, though. I also thought it'd be more fun if there was a gap between the image and the real you.",
+  "en": "It's a bit of a shame, though. I also thought it'd be fun if you had a side that didn't match your image.",
   "box": "message"
  },
  {
@@ -265,7 +265,7 @@
  {
   "id": "ev0342-80",
   "jp": "い、いや‥‥イメージ通りでなによりだよ‥‥。\\n（やっべ、殺される‥‥。）",
-  "en": "N-No... I'm just glad you're exactly like your image... (Crap, she's gonna kill me...)",
+  "en": "N-No... I'm just glad you're exactly as I pictured you... (Crap, she's gonna kill me...)",
   "box": "message"
  },
  {
@@ -308,7 +308,7 @@
  {
   "id": "ev0342-196",
   "jp": "イメージ通りだね",
-  "en": "Just like your image",
+  "en": "Just as I pictured you",
   "box": "choice"
  }
 ]

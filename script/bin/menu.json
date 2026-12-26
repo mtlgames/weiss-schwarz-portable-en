@@ -104,7 +104,7 @@
  {
   "id": "b:2381fee1.25.21",
   "jp": "この大会の決勝に参加します{br}よろしいですか？",
-  "en": "You will play in the final of this tournament. Is that OK?",
+  "en": "You will enter the tournament final.{br}Is that OK?",
   "box": "messdatainfo"
  },
  {
@@ -344,7 +344,7 @@
  {
   "id": "b:2381fee1.25.61",
   "jp": "花山院",
-  "en": "Kazanin",
+  "en": "Kazan'in",
   "box": "messdatainfo"
  },
  {
@@ -524,7 +524,7 @@
  {
   "id": "b:2381fee1.25.92",
   "jp": "帯刀",
-  "en": "Taito",
+  "en": "Tatewaki",
   "box": "messdatainfo"
  },
  {
@@ -536,7 +536,7 @@
  {
   "id": "b:2381fee1.25.96",
   "jp": "「ネオスタンダード」の構築条件を満たすデッキを使用できます。{br}タイトルの指定はありません。",
-  "en": "You can use a deck that meets the Neo-Standard deck building rules.{br}No title is specified.",
+  "en": "Use a deck that meets the Neo-Standard construction rules.{br}No title is specified.",
   "box": "messdatainfo"
  },
  {
@@ -1064,7 +1064,7 @@
  {
   "id": "b:8bea4a2f.27.15",
   "jp": "好きなキャラを手札にどんどん集められる！{br}サポート効果を持つキャラを集めて万全の体制に！",
-  "en": "Keep gathering the characters you like into your hand!{br}Collect the ones with support effects and be fully prepared!",
+  "en": "Keep filling your hand with the characters you like!{br}Collect the ones with support effects and be fully prepared!",
   "box": "messdatainfo"
  },
  {
@@ -1257,7 +1257,7 @@
  {
   "id": "b:c60bc77b.319.16",
   "jp": "クライマックスカードは８枚までしか{br}入れることはできません",
-  "en": "You can only put in{br}up to 8 climax cards",
+  "en": "Your deck can contain{br}only up to 8 climax cards",
   "box": "messdatainfo"
  },
  {
@@ -1504,7 +1504,7 @@
  {
   "id": "b:d24d7f85.300.41",
   "jp": "プロフィールを{br}新規登録しました",
-  "en": "The profile was{br}newly registered",
+  "en": "The new profile{br}was registered",
   "box": "messdatainfo"
  },
  {
@@ -1588,7 +1588,7 @@
  {
   "id": "b:d24d7f85.301.9",
   "jp": "呉尾菜々（くれお・なな）　３年５組（上級生）{br}いつも珍しいペットを連れている。　超お嬢様らしい。{br}ちょっと影のある笑顔が、なぜか気になってしまう。",
-  "en": "Nana Kureo, Class 3-5 (upper year){br}Always has her rare pets with her. A super-rich young lady, they say. Something about her slightly shadowed smile stays with me.",
+  "en": "Nana Kureo, Class 3-5 (upper year){br}Always has her rare pets with her. A super-rich young lady, they say. There's a hint of sadness in her smile that somehow stays with me.",
   "box": "messdatainfo"
  },
  {
@@ -1606,19 +1606,19 @@
  {
   "id": "b:d24d7f85.301.14",
   "jp": "（今日は、気まぐれな両親の元に生まれたことを、{br}　感謝もしくは悔やむことになる、運命の日だ。）{page}（祈るような気持ちで仕送りの金額を確認すると、{br}　￥５０００　が入金されていた。）{page}（ちぇ、ツイてないなあ‥‥。）",
-  "en": "(Today is the fateful day when I'll either be grateful for being born to such fickle parents, or regret it.){page}(I checked the amount of my allowance as if in prayer, and 5000 yen had been deposited.){page}(Tch, just my luck...)",
+  "en": "(Today's the fateful day when I find out if I'll be grateful for being born to such fickle parents, or regret it.){page}(I said a little prayer and checked my allowance. 5000 yen had been deposited.){page}(Tch, just my luck...)",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.15",
   "jp": "（今日は、気まぐれな両親の元に生まれたことを、{br}　感謝もしくは悔やむことになる、運命の日だ。）{page}（祈るような気持ちで仕送りの金額を確認すると、{br}　￥８０００　が入金されていた。）{page}（ホッ、いつも通りの金額だった。）",
-  "en": "(Today is the fateful day when I'll either be grateful for being born to such fickle parents, or regret it.){page}(I checked the amount of my allowance as if in prayer, and 8000 yen had been deposited.){page}(Phew, it's the usual amount.)",
+  "en": "(Today's the fateful day when I find out if I'll be grateful for being born to such fickle parents, or regret it.){page}(I said a little prayer and checked my allowance. 8000 yen had been deposited.){page}(Phew, it's the usual amount.)",
   "box": "messdatainfo"
  },
  {
   "id": "b:d24d7f85.301.16",
   "jp": "（今日は、気まぐれな両親の元に生まれたことを、{br}　感謝もしくは悔やむことになる、運命の日だ。）{page}（祈るような気持ちで仕送りの金額を確認すると、{br}　￥１００００　が入金されていた。）{page}（おおっ、ラッキー！）",
-  "en": "(Today is the fateful day when I'll either be grateful for being born to such fickle parents, or regret it.){page}(I checked the amount of my allowance as if in prayer, and 10000 yen had been deposited.){page}(Whoa, lucky!)",
+  "en": "(Today's the fateful day when I find out if I'll be grateful for being born to such fickle parents, or regret it.){page}(I said a little prayer and checked my allowance. 10000 yen had been deposited.){page}(Whoa, lucky!)",
   "box": "messdatainfo"
  },
  {
@@ -1630,7 +1630,7 @@
  {
   "id": "b:d24d7f85.301.18",
   "jp": "幼なじみだけあって、涼花と話してるとついつい{br}思い出話で盛り上がってしまう。{br}そんなとき、たまに感じる違和感は何だろう‥‥？",
-  "en": "Being childhood friends, Suzuka and I always end up having a great time talking about old memories. So what's that odd feeling I get now and then when we do...?",
+  "en": "Suzuka and I are childhood friends, so we always get carried away talking about old memories. So what's that odd feeling I get now and then when we do...?",
   "box": "messdatainfo"
  },
  {
@@ -1642,7 +1642,7 @@
  {
   "id": "b:d24d7f85.301.20",
   "jp": "いつも明るかった涼花の暗い表情は放っておけない。{br}悩みがあったら僕に打ち明けて欲しいんだ。{br}これからは一緒に頑張ろう！",
-  "en": "Suzuka was always so cheerful. I can't ignore that gloomy look on her face. If something's troubling you, I want you to tell me. From now on, let's do our best together!",
+  "en": "Suzuka was always so cheerful. I can't ignore that gloomy look on her face. If something's troubling her, I want her to tell me. From now on, we'll do our best together!",
   "box": "messdatainfo"
  },
  {
@@ -1660,7 +1660,7 @@
  {
   "id": "b:d24d7f85.301.23",
   "jp": "天珀さんは相変わらず僕に厳しい。　しかしそんな{br}彼女にも意外な一面がある事に僕は気付いてしまった。{br}どうやら少々世間知らずなところがあるみたいだ。",
-  "en": "Ameku-san is as strict with me as ever. But I've noticed that even she has an unexpected side. It seems she's a little naive about the ways of the world.",
+  "en": "Ameku-san is as strict with me as ever. But I've noticed that even she has an unexpected side. It seems she's a little sheltered.",
   "box": "messdatainfo"
  },
  {
@@ -1672,7 +1672,7 @@
  {
   "id": "b:d24d7f85.301.25",
   "jp": "真面目でお堅い天珀さん。　危なっかしい面は僕の{br}柔軟なポジティブ思考でサポートするよ。{br}「柔よく剛を制す」とも言うし一緒に頑張ろう！",
-  "en": "Serious, straitlaced Ameku-san. Where she's on shaky ground, my flexible positive thinking will back her up. They do say \"soft overcomes hard\", so let's do our best together!",
+  "en": "Serious, straitlaced Ameku-san. Where she's on shaky ground, I'll back her up with a flexible, positive attitude. They do say the willow outlasts the oak, so let's do our best together!",
   "box": "messdatainfo"
  },
  {
@@ -1696,7 +1696,7 @@
  {
   "id": "b:d24d7f85.301.29",
   "jp": "日々、巫女と剣の修行に打ち込んでいるみたいだ。{br}初めて会った時に比べて、かなり打ち解けたよなあ。{br}最近、柴さんファンの女の子達の視線が痛いよ‥‥。",
-  "en": "She seems to devote every day to her shrine maiden and sword training. She's opened up a lot since we first met. Lately, the glares from the girls who are Shiba-san fans hurt...",
+  "en": "She seems to devote every day to her shrine maiden and sword training. She's opened up a lot since we first met. Lately, Shiba-san's fangirls have been glaring daggers at me...",
   "box": "messdatainfo"
  },
  {
@@ -1726,7 +1726,7 @@
  {
   "id": "b:d24d7f85.301.34",
   "jp": "学園のあちこちでカメラを持った江賀さんを見かける。{br}ブログの取材に熱心なのはいいけど、最近は個人情報の{br}取り扱いとか気を付けないと面倒なことになるよ。",
-  "en": "I see Ega-san all over the academy with her camera. It's great that she's so keen on material for her blog, but be careful with people's personal information these days, or there'll be trouble.",
+  "en": "I see Ega-san all over the academy with her camera. It's great that she's so keen on material for her blog, but she'd better be careful with people's personal information these days, or there'll be trouble.",
   "box": "messdatainfo"
  },
  {
@@ -1768,7 +1768,7 @@
  {
   "id": "b:d24d7f85.301.41",
   "jp": "「運命の人」と慕ってくれるのは嬉しいけれど‥‥。{br}アリアのペースに巻き込まれると、大変なんだよな。{br}さすがに僕の身がもたないよ‥‥。",
-  "en": "I'm happy that she adores me as her \"destined one\", but... it's rough once I get swept up in Aria's pace. My body really can't take it...",
+  "en": "I'm happy that she adores me as her \"destined one\", but... it's rough once Aria sweeps me along at her pace. I'll wear myself out at this rate...",
   "box": "messdatainfo"
  },
  {
@@ -1786,7 +1786,7 @@
  {
   "id": "b:d24d7f85.301.44",
   "jp": "一人ぼっちで寂しそうだった呉尾先輩も明るくなってきた。{br}ペットたちも僕のことを認めてくれている気がする。{br}‥‥不運なトラブルになんか負けないぞ。",
-  "en": "Kureo-senpai seemed so lonely all by herself, but she's cheering up. I feel like her pets are starting to accept me, too. ...I won't let some unlucky trouble beat me.",
+  "en": "Kureo-senpai seemed so lonely all by herself, but she's cheering up. I feel like her pets are starting to accept me, too. ...I won't let a little bad luck get the better of me.",
   "box": "messdatainfo"
  },
  {
@@ -1816,7 +1816,7 @@
  {
   "id": "b:d24d7f85.301.49",
   "jp": "群れるのは嫌いだと言っているけれど、{br}襟沢先輩とは結構仲良くさせてもらっていると思う。{br}本当は一人でいるの寂しいんじゃないかな。",
-  "en": "She says she hates running with a pack, but I think Erizawa-senpai lets me be pretty good friends with her. Maybe she's actually lonely on her own.",
+  "en": "She says she hates running with a pack, but I think Erizawa-senpai and I have gotten pretty close. Maybe she's actually lonely on her own.",
   "box": "messdatainfo"
  },
  {
@@ -1852,7 +1852,7 @@
  {
   "id": "b:d24d7f85.301.55",
   "jp": "史緒ちゃんはカードゲームが大好きだ。　「好きこそ{br}ものの上手なれ」とも言うし、誰にも負けないカード{br}ゲーム愛で、目指せヴァイスシュヴァルツの伝道師！",
-  "en": "Shio-chan loves card games. They do say you get good at the things you love, so with a love of card games second to none, aim to be an evangelist of Weiss Schwarz!",
+  "en": "Shio-chan loves card games. They do say you get good at the things you love. With a love of card games second to none, aim to be an evangelist of Weiss Schwarz!",
   "box": "messdatainfo"
  },
  {
@@ -1918,7 +1918,7 @@
  {
   "id": "b:d24d7f85.301.67",
   "jp": "特設会場でパーティーが開催されます。{br}聖夜を特別なひとと過ごすのもよいですね。{br}特別な出来事が起きるかも‥‥",
-  "en": "A party will be held at a special venue.{br}Spending the holy night with someone special would be nice, too.{br}Something special might happen...",
+  "en": "A party will be held at a special venue.{br}Spending Christmas Eve with someone special would be nice, too.{br}Something special might happen...",
   "box": "messdatainfo"
  },
  {
@@ -1948,7 +1948,7 @@
  {
   "id": "b:d24d7f85.301.72",
   "jp": "「学練」Ａ：オープン／Ｂ：ネオスタン{br}練習試合とは言え、貴重な実戦の場です。{br}デッキの準備をお忘れなく。",
-  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}They may be practice matches, but it's valuable real experience.{br}Don't forget to get your deck ready.",
+  "en": "\"Practice Meet\" A: Open, B: Neo-Standard{br}Even practice matches give you valuable real experience.{br}Don't forget to get your deck ready.",
   "box": "messdatainfo"
  },
  {
@@ -2297,7 +2297,7 @@
  {
   "id": "b:cb1c14a1.140.5",
   "jp": "真面目で厳しい主人公のクラスの委員長。{br}上がりやすいパラメータ：学力",
-  "en": "The serious, strict class rep of the hero's class.{br}Parameter that rises easily: Academics",
+  "en": "The hero's serious, strict class rep.{br}Parameter that rises easily: Academics",
   "box": "messdatainfo"
  },
  {

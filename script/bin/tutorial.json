@@ -80,7 +80,7 @@
  {
   "id": "b:316c4d80.2.25",
   "jp": "つづいてつづいて…{page}{hl}ゲームの領域{/hl}について説明しちゃうよ",
-  "en": "And next, and next...{page}I'll tell you about the {hl}zones of the game{/hl}!",
+  "en": "Next up, next up...{page}I'll tell you about the {hl}zones of the game{/hl}!",
   "box": "tutorial1message"
  },
  {
@@ -140,7 +140,7 @@
  {
   "id": "b:316c4d80.2.35",
   "jp": "ズガビーン！{br}レベル４になって、ゲームに負けちゃうよー！{page}はぁはぁ……",
-  "en": "KABOOOM! You're at level 4, and you lose the game!{page}Pant, pant......",
+  "en": "KABOOOM! You're at level 4, and you lose the game!{page}Pant, pant...",
   "box": "tutorial1message"
  },
  {
@@ -158,7 +158,7 @@
  {
   "id": "b:316c4d80.2.38",
   "jp": "カードは順番に上に重ねて置かれていって{br}最後に置いたカードから{hl}コスト{/hl}として使われるよ{page}ストックは自分のキャラがアタックした時や{br}カードの効果で増やすことができるよ{page}ゲームの後半にはたくさんコストが{br}必要になることが多いから",
-  "en": "Cards are stacked here one on top of the other, and the last one placed is the first one used to pay a {hl}cost{/hl}.{page}Your stock grows when your characters attack, or through card effects.{page}In the second half of the game, you'll often need to pay lots of costs,",
+  "en": "Cards are stacked here one on top of the other, and the last one placed is the first one used to pay a {hl}cost{/hl}.{page}Your stock grows when your characters attack, or through card effects.{page}In the second half of the game, you'll often have lots of costs to pay,",
   "box": "tutorial1message"
  },
  {
@@ -296,7 +296,7 @@
  {
   "id": "b:52bd73a1.2.26",
   "jp": "条件その２{br}コストに書かれてる数字以上の枚数のカードが{br}ストック置場にあること",
-  "en": "Condition 2:{br}Your stock must have at least as many cards as the number written as the cost.",
+  "en": "Condition 2:{br}You need at least as many cards in your stock as the number written as the cost.",
   "box": "tutorial2message"
  },
  {
@@ -314,7 +314,7 @@
  {
   "id": "b:52bd73a1.2.29",
   "jp": "あ、でも、{br}さっきプレイしたレベル０のキャラは例外で{br}最後の色の条件は関係なくプレイできるよ{page}覚えておいてねっ",
-  "en": "Oh, but level 0 characters, like the ones you played just now, are an exception. You can play them no matter what the last condition, color, says.{page}Keep that in mind, okay?",
+  "en": "Oh, but level 0 characters, like the ones you played just now, are an exception. You can ignore the last condition, color, when you play them!{page}Keep that in mind, okay?",
   "box": "tutorial2message"
  },
  {
@@ -536,7 +536,7 @@
  {
   "id": "b:8fb292d3.2.32",
   "jp": "チェックしたカードはストックとして{br}ストック置場に{hl}裏向き{/hl}で置かれるよ",
-  "en": "The card you checked is placed {hl}face down{/hl} in the stock zone as stock.",
+  "en": "The card you checked goes {hl}face down{/hl} into the stock zone.",
   "box": "tutorial3message"
  },
  {
@@ -560,7 +560,7 @@
  {
   "id": "b:8fb292d3.2.36",
   "jp": "ダメージの分だけ山札からカードがめくられて、{br}開かれたカードはクロック置場に置かれるよ",
-  "en": "Cards are flipped over from the deck, as many as the damage dealt, and the revealed cards are placed in the clock.",
+  "en": "1 card is flipped over from the deck for each point of damage, and the revealed cards are placed in the clock.",
   "box": "tutorial3message"
  },
  {
@@ -710,7 +710,7 @@
  {
   "id": "b:8fb292d3.2.62",
   "jp": "でも、ここで注意っ{page}レベル置場に置いたカードは{br}ゲーム中に使えなくなっちゃうから{br}気をつけてねっ",
-  "en": "But watch out here!{page}You can't use the card you place in your level zone for the rest of the game, so be careful!",
+  "en": "But watch out here!{page}You can't play the card you place in your level zone for the rest of the game, so be careful!",
   "box": "tutorial3message"
  },
  {
@@ -920,7 +920,7 @@
  {
   "id": "b:951f0fe3.2.20",
   "jp": "このキャラは{hl}応援{/hl}という能力を持ってるよ{page}応援は、そのキャラを舞台の後列に置くことで{br}前にいるキャラに効果を発揮する能力{page}{i:ea41}は{hl}永続能力{/hl}を表していて、{br}条件を満たしている限り、{br}ずっと効果を発揮しつづける能力ということだよ",
-  "en": "This character has an ability called {hl}Assist{/hl}.{page}Assist is an ability that affects the characters in front when you place this character in the back stage.{page}{i:ea41} stands for a {hl}continuous ability{/hl}, an ability that keeps having its effect the whole time, as long as its conditions are met.",
+  "en": "This character has an ability called {hl}Assist{/hl}.{page}Assist is an ability that affects the characters in front when you place this character in the back stage.{page}{i:ea41} stands for a {hl}continuous ability{/hl}, an ability that stays in effect for as long as its conditions are met.",
   "box": "tutorial4message"
  },
  {
@@ -1010,7 +1010,7 @@
  {
   "id": "b:951f0fe3.2.35",
   "jp": "まずは、起動能力からプレイして、みよっ{page}{i:ea66}Ｒボタン{/hl}で{hl}起動能力を選ぶ{/hl}を選んで{br}{i:ea66}○ボタン{/hl}で決定{page}そのあと、能力をプレイするためのコストとして{br}レストさせるキャラを舞台から選んで{br}{i:ea66}○ボタン{/hl}でチェックをつけて、{i:ea66}□ボタン{/hl}を押してね",
-  "en": "Let's try it!{page}Use {i:ea66}R{/hl} to pick {hl}Choose Activated Ability{/hl}.{br}Press {i:ea66}○{/hl}.{page}For the cost,{br}pick a character on stage to rest.{br}Mark it with {i:ea66}○{/hl}, then press {i:ea66}□{/hl}!",
+  "en": "Let's try the activated ability first!{page}Use {i:ea66}R{/hl} to pick {hl}Choose Activated Ability{/hl}.{br}Press {i:ea66}○{/hl}.{page}For the cost,{br}pick a character on stage to rest.{br}Mark it with {i:ea66}○{/hl}, then press {i:ea66}□{/hl}!",
   "box": "tutorial4message"
  },
  {
@@ -1034,7 +1034,7 @@
  {
   "id": "b:951f0fe3.2.39",
   "jp": "あ、でもっ{page}永続能力だけは条件を満たしていれば{br}ずっと効果がつづくよっ",
-  "en": "Oh, but!{page}Continuous abilities are the exception. As long as their conditions are met, their effects keep on going!",
+  "en": "Oh, but wait!{page}Continuous abilities are the exception. As long as their conditions are met, their effects keep on going!",
   "box": "tutorial4message"
  },
  {
@@ -1058,7 +1058,7 @@
  {
   "id": "b:951f0fe3.2.43",
   "jp": "今、ストック置場のカードは２枚しかないから、{br}アンコールできない……っ？",
-  "en": "You only have 2 cards in your stock now, so you can't Encore......?",
+  "en": "You only have 2 cards in your stock now, so you can't Encore...?",
   "box": "tutorial4message"
  },
  {
@@ -1070,7 +1070,7 @@
  {
   "id": "b:951f0fe3.2.45",
   "jp": "これで第４講座{br}イベントとキャラの能力編は終了だよ{page}イベントやキャラの能力は{br}とっても強力で心強いんだけど、{br}能力のプレイにコストが必要だったり、{page}能力を持ったキャラは{br}能力を持ってないキャラに比べて{page}パワーが低かったり、{br}プレイするコストが高かったりするの",
-  "en": "And that's the end of Lesson 4, Events and Character Abilities!{page}Events and character abilities are really strong and really reassuring to have, but some abilities have a cost to play,{page}and compared to characters without abilities, characters with abilities{page}might have lower power, or a higher cost to play.",
+  "en": "And that's the end of Lesson 4, Events and Character Abilities!{page}Events and character abilities are super strong and great to have on your side, but some of them have a cost to play,{page}and compared to characters without any,{page}characters with abilities might have lower power, or cost more to play.",
   "box": "tutorial4message"
  },
  {
@@ -1094,7 +1094,7 @@
  {
   "id": "b:4810ee91.2.13",
   "jp": "私が説明するチュートリアルも{br}いよいよ、これで最後{page}ちょっとさびしいけど、 {br}元気ださなきゃ、だね",
-  "en": "This is finally the last tutorial that I'll be explaining.{page}I'm a little sad, but I've got to cheer up!",
+  "en": "And here we are at last: the final tutorial I'll be explaining to you.{page}I'm a little sad, but I've got to cheer up!",
   "box": "tutorial5message"
  },
  {
@@ -1172,13 +1172,13 @@
  {
   "id": "b:4810ee91.2.26",
   "jp": "いよいよゲームスタートっ！",
-  "en": "Game start, at last!",
+  "en": "And now, let's start the game!",
   "box": "tutorial5message"
  },
  {
   "id": "b:4810ee91.2.27",
   "jp": "ヴァイスシュヴァルツは{br}自分が行動する順番と相手が行動する順番が{br}交互にまわってくるんだけど{page}この順番のことを{hl}ターン{/hl}っていうの",
-  "en": "In Weiss Schwarz, you and your opponent take it in turns to act.{page}Each player's time to act is called a {hl}turn{/hl}!",
+  "en": "In Weiss Schwarz, first one player acts, then the other, back and forth.{page}Each player's time to act is called a {hl}turn{/hl}!",
   "box": "tutorial5message"
  },
  {
@@ -1190,7 +1190,7 @@
  {
   "id": "b:4810ee91.2.29",
   "jp": "{hl}スタンドフェイズ{/hl}は{br}レスト状態になっているキャラを{br}スタンド状態に起こすフェイズだよ",
-  "en": "The {hl}Stand Phase{/hl} is the phase where you stand your characters in the Rest state back up, into the Stand state.",
+  "en": "The {hl}Stand Phase{/hl} is when you bring your characters from the Rest state back to the Stand state!",
   "box": "tutorial5message"
  },
  {
@@ -1286,7 +1286,7 @@
  {
   "id": "b:4810ee91.2.45",
   "jp": "これで基本はバッチリっ{br}あとは実践あるのみ、だよっ！",
-  "en": "so you've got the basics down pat! All that's left is to go out and practice!",
+  "en": "so you've got the basics down pat! Now all that's left is to get out there and play!",
   "box": "tutorial5message"
  },
  {
@@ -1346,7 +1346,7 @@
  {
   "id": "b:1b517b93.2.18",
   "jp": "５．ストック置場{br}自分のストックを表すカードが{br}裏向きで置かれる領域です{page}ここに置かれたカードは{br}上から１枚ずつコストとして使用されます",
-  "en": "5. Stock{br}The zone where the cards that make up your stock are placed face down.{page}The cards placed here are used to pay costs, one at a time from the top.",
+  "en": "5. Stock{br}The zone where the cards that make up your stock are placed face down.{page}The cards placed here are used to pay costs, 1 at a time from the top.",
   "box": "tutorial601message"
  },
  {
@@ -1400,7 +1400,7 @@
  {
   "id": "b:1b517b93.2.27",
   "jp": "ＩＶ．メインフェイズ{br}キャラをプレイ、イベントをプレイ、{br}キャラの起動能力をプレイ、キャラを動かす{page}この４つの行動をコストと条件を満たす限り{br}好きな回数、好きな順番で行うことができます",
-  "en": "IV. Main Phase{br}Play characters, play events, play characters' activated abilities, and move characters.{page}You can do these 4 things as many times as you like, in any order you like, as long as you meet the costs and conditions.",
+  "en": "IV. Main Phase{br}Play characters, play events, play characters' activated abilities, and move characters.{page}You can do these 4 things as many times as you like, in any order you like, as long as you pay the costs and meet the conditions.",
   "box": "tutorial601message"
  },
  {
@@ -1418,7 +1418,7 @@
  {
   "id": "b:1b517b93.2.30",
   "jp": "ＶＩＩ．エンドフェイズ{br}ここで手札が７枚を超えている場合は{br}控え室に送るカードを選択して手札を７枚にします{page}このターンでクライマックスを{br}プレイした場合は、ここで控え室に送られ、{page}同時に、このターン中に発揮された効果は{br}永続能力を除いて、基本的にここで終了します{br}エンドフェイズが終了すると次は相手のターンです",
-  "en": "VII. End Phase{br}If you have more than 7 cards in your hand here, choose cards to put into the waiting room until you have 7.{page}If you played a climax this turn, it is put into the waiting room now,{page}and at the same time, the effects used during this turn basically end here, except for continuous abilities. When the End Phase is over, it is your opponent's turn.",
+  "en": "VII. End Phase{br}If you have more than 7 cards in your hand here, choose cards to put into the waiting room until you have 7.{page}If you played a climax this turn, it is put into the waiting room now,{page}and at the same time, most effects used during this turn end, except for continuous abilities. When the End Phase is over, it is your opponent's turn.",
   "box": "tutorial601message"
  },
  {
@@ -1442,7 +1442,7 @@
  {
   "id": "b:a58fa4c0.2.12",
   "jp": "ゲームを進めていくと、{br}カードが引かれる時やダメージを受けた時に{br}山札が無くなることがあります{page}その場合はリフレッシュが発生し、{br}山札が無くなった時点で{br}ゲームの処理は一時中断されます",
-  "en": "As the game goes on, your deck may run out when you draw cards or take damage.{page}When that happens, a Refresh occurs, and whatever the game was processing is paused at the moment the deck ran out.",
+  "en": "As the game goes on, your deck may run out when you draw cards or take damage.{page}When that happens, a Refresh occurs, and the game is paused the moment your deck runs out.",
   "box": "tutorial603message"
  },
  {
@@ -1460,7 +1460,7 @@
  {
   "id": "b:bf2239f0.2.13",
   "jp": "ここでは３つの能力のうちのひとつ{br}永続能力について説明します{page}永続能力は条件を満たす限り、{br}ずっと効果を発揮し続ける能力を意味しています{page}代表的な能力のキーワードとして、{br}応援、アラーム、記憶、経験があります",
-  "en": "This lesson explains one of the 3 types, continuous abilities.{page}A continuous ability is one that keeps having its effect the whole time, as long as its conditions are met.{page}Typical ability keywords are Assist, Alarm, Memory and Experience.",
+  "en": "This lesson explains one of the 3 types, continuous abilities.{page}A continuous ability is one that stays in effect for as long as its conditions are met.{page}Typical ability keywords are Assist, Alarm, Memory and Experience.",
   "box": "tutorial604message"
  },
  {
@@ -1502,7 +1502,7 @@
  {
   "id": "b:622dd882.2.14",
   "jp": "１．集中{br}プレイヤーがこの能力をプレイすることで山札から{br}指定された枚数のカードが控え室に置かれます{page}この時、控え室に置かれたカードの内容により、{br}指定された効果を発揮します",
-  "en": "1. Brainstorm{br}When a player plays this ability, the given number of cards is put into the waiting room from the deck.{page}The ability then has the given effect, depending on which cards were put into the waiting room.",
+  "en": "1. Brainstorm{br}When you play this ability, the given number of cards is put into the waiting room from your deck.{page}The ability then has the given effect, depending on which cards were put into the waiting room.",
   "box": "tutorial605message"
  },
  {
@@ -1616,7 +1616,7 @@
  {
   "id": "b:e9a83db1.2.14",
   "jp": "特徴の数に制限はなく、{br}いずれかのカードの効果によって{br}キャラが３つ以上の特徴を持つこともあります",
-  "en": "There is no limit to the number of traits, and a character may even have 3 or more through the effect of some card.",
+  "en": "There is no limit to the number of traits, and a character may even have 3 or more thanks to a card effect.",
   "box": "tutorial609message"
  },
  {
@@ -1700,7 +1700,7 @@
  {
   "id": "b:34e6c4a9.2.14",
   "jp": "レベル０のカード…１６～１９枚{br}レベル０のカードはプレイヤーのレベルが{br}０の時からプレイすることができます{page}レベル０のカードがデッキの中に少ないと{br}ゲームの序盤に何もできないことが{br}たびたび起こってしまうかもしれません",
-  "en": "Level 0 cards... 16 to 19{br}You can play level 0 cards from the time your own level is 0.{page}If there are too few level 0 cards in your deck, you may often find that you can't do anything early in the game.",
+  "en": "Level 0 cards... 16 to 19{br}You can play level 0 cards{br}from level 0 onward.{page}If there are too few level 0 cards in your deck,{br}you may often find that you can't do anything{br}early in the game.",
   "box": "tutorial611message"
  },
  {
@@ -1730,7 +1730,7 @@
  {
   "id": "b:5737fa88.2.12",
   "jp": "カードの行方を覚えて、意識しましょう{page}自分のカードはもちろんですが、{br}相手のカードの行方も覚えるように意識しましょう",
-  "en": "Remember where cards go, and keep them in mind.{page}That means your own cards, of course, but try to remember where your opponent's cards go, too.",
+  "en": "Keep track of where cards go.{page}That means your own cards, of course, but try to keep track of your opponent's cards, too.",
   "box": "tutorial612message"
  },
  {
@@ -1772,7 +1772,7 @@
  {
   "id": "b:4d9a67b8.2.12",
   "jp": "１．ファイトスピード{br}ファイトが進むスピードを設定します{page}２．クライマックス設定{br}クライマックス演出のオン／オフを設定します{page}３．ダメージ時ボタン入力{br}ダメージを受けた際、山札から{br}カードをめくる動作を○ボタンで行います{page}４．ファイトボイス設定{br}ファイト中に再生される{br}ボイスのオン／オフを設定します{page}５．データインストール{br}インストールされたデータを使用して{br}ロードを高速化します{page}ＯＮにする場合は、{br}あらかじめゲームデータのインストールを{br}行う必要があります",
-  "en": "1. Fight Speed{br}Sets how fast fights proceed.{page}2. Climax Settings{br}Turns the climax effects on or off.{page}3. Button Input on Damage{br}When you take damage, you flip over the cards from your deck with the ○ button.{page}4. Fight Voice Settings{br}Turns the voices played during fights on or off.{page}5. Data Install{br}Uses installed data to load faster.{page}To turn this ON, you need to install the game data first.",
+  "en": "1. Fight Speed{br}Sets how fast fights proceed.{page}2. Climax Settings{br}Turns the climax visual effects on or off.{page}3. Button Input on Damage{br}When you take damage, you flip over the cards from your deck with the ○ button.{page}4. Fight Voice Settings{br}Turns the voices played during fights on or off.{page}5. Data Install{br}Uses installed data to load faster.{page}To turn this ON, you need to install the game data first.",
   "box": "tutorial615message"
  },
  {
@@ -1802,13 +1802,13 @@
  {
   "id": "b:f6ce31c2.2.16",
   "jp": "ゲーム中におねがいを達成することで{br}{hl2}ＥＭゲージ{/hl2}の{hl2}メーター{/hl2}が増加します{page}ＥＭゲージ上には{hl2}ごほうびアイコン{/hl2}が配置され{br}メーターが通過することで{br}ごほうびを獲得できます",
-  "en": "Meeting Requests during the game raises the {hl2}meter{/hl2} on the {hl2}EM Gauge{/hl2}.{page}There are {hl2}Reward icons{/hl2} placed along the EM Gauge, and when the meter passes one, you get the Reward.",
+  "en": "Meeting Requests during the game raises the {hl2}meter{/hl2} on the {hl2}EM Gauge{/hl2}.{page}There are {hl2}Reward Icons{/hl2} placed along the EM Gauge, and when the meter passes one, you get the Reward.",
   "box": "tutorial7message"
  },
  {
   "id": "b:f6ce31c2.2.17",
   "jp": "おねがいに失敗すると{br}メーターは減ってしまいますが、{br}主人公の{hl2}パラメータ{/hl2}が少しだけ上昇します{page}メーターが減少する際に{br}ごほうびアイコンを通過しても{br}ごほうびを獲得することができます",
-  "en": "If you fail a Request, the meter drops, but the hero's {hl2}parameters{/hl2} rise just a little.{page}Even if the meter passes a Reward icon as it drops, you still get the Reward.",
+  "en": "If you fail a Request, the meter drops, but the hero's {hl2}parameters{/hl2} rise just a little.{page}Even if the meter passes a Reward Icon as it drops, you still get the Reward.",
   "box": "tutorial7message"
  },
  {
@@ -1820,7 +1820,7 @@
  {
   "id": "b:f6ce31c2.2.19",
   "jp": "おねがいを{hl2}３連続以上{/hl2}で達成すると{br}{hl2}フィーバー{/hl2}が発生する場合があります{page}フィーバー中は{hl2}フィーバーゾーン{/hl2}に{br}新たなごほうびアイコンが追加されます{page}ゲージの最大までメーターが上がると{br}アイテムの前まで戻るため、{br}連続獲得のチャンスとなります{page}おねがいを失敗するとフィーバーは終了します",
-  "en": "If you meet {hl2}3 or more{/hl2} Requests in a row, a {hl2}Fever{/hl2} may occur.{page}During a Fever, new Reward icons are added in the {hl2}Fever Zone{/hl2}.{page}When the meter reaches the top of the gauge, it goes back to just before the items, so this is your chance to get Rewards one after another.{page}The Fever ends if you fail a Request.",
+  "en": "If you meet {hl2}3 or more{/hl2} Requests in a row, a {hl2}Fever{/hl2} may occur.{page}During a Fever, new Reward Icons are added in the {hl2}Fever Zone{/hl2}.{page}When the meter reaches the top of the gauge, it goes back to just before the items, so this is your chance to get Rewards one after another.{page}The Fever ends if you fail a Request.",
   "box": "tutorial7message"
  }
 ]

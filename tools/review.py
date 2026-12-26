@@ -178,10 +178,10 @@ def apply(specs):
     entries, terms = batches.index(), batches.glossary()
     good = {}
     for spec in specs:
-        story = not re.match(r"b\d", spec)
+        story = spec[0].isdigit()  # a chapter: 01_common_scenes_1
         path = (STORY / "reports" if story else REVIEW) / f"fix_{spec}.tsv"
         rows = [(r[0], "\t".join(r[1:])) for r in batches.read_tsv(path)]
-        if not story:
+        if re.match(r"b\d", spec):
             old, rows = batches.stale(rows, f"work/review/{spec}.txt")
             print(*(f"{spec} {i}: edited since the review" for i, _ in old), sep="\n", end="\n" * bool(old))
         for i, en in rows:

@@ -104,7 +104,7 @@
  {
   "id": "ev0121-44",
   "jp": "‥‥でも、素直に謝れるって、\\n{given}くんのいいところだよね。",
-  "en": "...You know, {given}-kun, being able to say sorry so easily is one of your good points.",
+  "en": "...You know, {given}-kun, being able to just come out and say sorry is one of the nice things about you.",
   "box": "message",
   "speaker": "涼花"
  },
@@ -218,7 +218,7 @@
  {
   "id": "ev0121-73",
   "jp": "ぷくくっ‥‥あははは！\\nそれで{given}くん、慰めモードに？　あはは！",
-  "en": "Pfft, hehe... Ahahaha! So that's why you went into comforting mode, {given}-kun? Ahaha!",
+  "en": "Pfft, hehe... Ahahaha! So that's why you went into cheer-me-up mode, {given}-kun? Ahaha!",
   "box": "message",
   "speaker": "涼花"
  },

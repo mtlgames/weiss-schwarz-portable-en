@@ -212,7 +212,7 @@
  {
   "id": "b:62bc795b.1.6",
   "jp": "インストールに失敗しました。{br}記憶メディアの空き容量が不足しています。{br}　{br}データインストールには{br}約700MB以上の空き容量が必要です。",
-  "en": "Installation failed.{br}There is not enough free space on the storage media.{br}{br}Data Install requires about 700MB or more{br}of free space.",
+  "en": "Installation failed.{br}There is not enough free space on the storage media.{br}{br}Data Install requires at least about 700MB{br}of free space.",
   "box": "messdatainfo"
  },
  {
@@ -254,7 +254,7 @@
  {
   "id": "b:ef9ef69c.0.39",
   "jp": "こんなおねがい、どうかな？",
-  "en": "How about a Request like this?",
+  "en": "How's this for a Request?",
   "box": "dbonegaispecbase"
  },
  {
@@ -344,7 +344,7 @@
  {
   "id": "b:ef9ef69c.0.96",
   "jp": "どう？これくらいは普通よね？",
-  "en": "Well? This much is only normal, isn't it?",
+  "en": "Well? Surely this much is standard, isn't it?",
   "box": "dbonegaispecbase"
  },
  {
@@ -416,7 +416,7 @@
  {
   "id": "b:ef9ef69c.0.144",
   "jp": "出来ればでいいが、そう無理でもないはずだ",
-  "en": "Only if you can, but it should not be impossible.",
+  "en": "Only if you can, but it should be within your power.",
   "box": "dbonegaispecbase"
  },
  {
@@ -488,7 +488,7 @@
  {
   "id": "b:ef9ef69c.0.198",
   "jp": "どーすか、チョイチョイっとひとつ！",
-  "en": "How 'bout it? Just whip it up for me real quick!",
+  "en": "How 'bout it? Just knock it out for me real quick!",
   "box": "dbonegaispecbase"
  },
  {
@@ -560,7 +560,7 @@
  {
   "id": "b:ef9ef69c.0.246",
   "jp": "ふむ？少し簡単すぎるかもしれんのぅ",
-  "en": "Hmm? It may be a little too simple.",
+  "en": "Hmm? A touch too simple, perhaps.",
   "box": "dbonegaispecbase"
  },
  {
@@ -680,7 +680,7 @@
  {
   "id": "b:ef9ef69c.0.326",
   "jp": "…どうか心の片隅にでも…",
-  "en": "...please, just keep it in a corner of your heart...",
+  "en": "...please, if you would just keep it in mind...",
   "box": "dbonegaispecbase"
  },
  {
@@ -710,13 +710,13 @@
  {
   "id": "b:ef9ef69c.0.349",
   "jp": "はぁ、どーすっかな……んー",
-  "en": "*Sigh* What should I pick... Hmm.",
+  "en": "*Sigh* What'll it be... Hmm.",
   "box": "dbonegaispecbase"
  },
  {
   "id": "b:ef9ef69c.0.350",
   "jp": "ってのはどうだ？悪かねーだろ",
-  "en": "How about that? Not bad, right?",
+  "en": "How's that? Ain't bad, right?",
   "box": "dbonegaispecbase"
  },
  {
@@ -1100,7 +1100,7 @@
  {
   "id": "b:ef9ef69c.3.17",
   "jp": "なんとかしてみるよ！",
-  "en": "I'll manage it somehow!",
+  "en": "I'll see what I can do!",
   "box": "dbonegaispecanswer"
  },
  {
@@ -1304,7 +1304,7 @@
  {
   "id": "b:4801729b.32.4",
   "jp": "男をなめるなよ！",
-  "en": "Don't Underrate Men!",
+  "en": "Don't Underestimate Men!",
   "box": "deckinfo"
  },
  {
@@ -1382,7 +1382,7 @@
  {
   "id": "b:4801729b.45.4",
   "jp": "健康スポーツ少女系",
-  "en": "Healthy Sporty Girls",
+  "en": "Fit and Sporty Girls",
   "box": "deckinfo"
  },
  {
@@ -1694,7 +1694,7 @@
  {
   "id": "b:4801729b.97.4",
   "jp": "歌う２人の歌姫",
-  "en": "Two Singing Songstresses",
+  "en": "A Duet of Songstresses",
   "box": "deckinfo"
  },
  {
@@ -1880,7 +1880,7 @@
  {
   "id": "b:4801729b.129.4",
   "jp": "えきぞちっくなでっき",
-  "en": "An Eggzotic Deck",
+  "en": "A Vewy Exotic Deck",
   "box": "deckinfo"
  },
  {
@@ -1964,7 +1964,7 @@
  {
   "id": "b:14ef4ee1.0.10",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}標準　黒",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Standard: Black",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Standard: Black",
   "box": "dbfolderitem"
  },
  {
@@ -1976,7 +1976,7 @@
  {
   "id": "b:14ef4ee1.0.12",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}標準　白",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Standard: White",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Standard: White",
   "box": "dbfolderitem"
  },
  {
@@ -1988,7 +1988,7 @@
  {
   "id": "b:14ef4ee1.0.14",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}リリカルなのは　黄",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Lyrical Nanoha: Yellow",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Lyrical Nanoha: Yellow",
   "box": "dbfolderitem"
  },
  {
@@ -2000,7 +2000,7 @@
  {
   "id": "b:14ef4ee1.0.16",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}リリカルなのは　緑",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Lyrical Nanoha: Green",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Lyrical Nanoha: Green",
   "box": "dbfolderitem"
  },
  {
@@ -2012,7 +2012,7 @@
  {
   "id": "b:14ef4ee1.0.18",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}リリカルなのは　赤",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Lyrical Nanoha: Red",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Lyrical Nanoha: Red",
   "box": "dbfolderitem"
  },
  {
@@ -2024,7 +2024,7 @@
  {
   "id": "b:14ef4ee1.0.20",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}リリカルなのは　青",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Lyrical Nanoha: Blue",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Lyrical Nanoha: Blue",
   "box": "dbfolderitem"
  },
  {
@@ -2036,7 +2036,7 @@
  {
   "id": "b:14ef4ee1.0.22",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}涼宮ハルヒの憂鬱　黄",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}The Melancholy of Haruhi Suzumiya: Yellow",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}The Melancholy of Haruhi Suzumiya: Yellow",
   "box": "dbfolderitem"
  },
  {
@@ -2048,7 +2048,7 @@
  {
   "id": "b:14ef4ee1.0.24",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}涼宮ハルヒの憂鬱　緑",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}The Melancholy of Haruhi Suzumiya: Green",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}The Melancholy of Haruhi Suzumiya: Green",
   "box": "dbfolderitem"
  },
  {
@@ -2060,7 +2060,7 @@
  {
   "id": "b:14ef4ee1.0.26",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}涼宮ハルヒの憂鬱　赤",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}The Melancholy of Haruhi Suzumiya: Red",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}The Melancholy of Haruhi Suzumiya: Red",
   "box": "dbfolderitem"
  },
  {
@@ -2072,7 +2072,7 @@
  {
   "id": "b:14ef4ee1.0.28",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}涼宮ハルヒの憂鬱　青",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}The Melancholy of Haruhi Suzumiya: Blue",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}The Melancholy of Haruhi Suzumiya: Blue",
   "box": "dbfolderitem"
  },
  {
@@ -2084,7 +2084,7 @@
  {
   "id": "b:14ef4ee1.0.30",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}禁書目録　黄",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Index: Yellow",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Index: Yellow",
   "box": "dbfolderitem"
  },
  {
@@ -2096,7 +2096,7 @@
  {
   "id": "b:14ef4ee1.0.32",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}禁書目録　青",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Index: Blue",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Index: Blue",
   "box": "dbfolderitem"
  },
  {
@@ -2108,7 +2108,7 @@
  {
   "id": "b:14ef4ee1.0.34",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}超電磁砲　緑",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Railgun: Green",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Railgun: Green",
   "box": "dbfolderitem"
  },
  {
@@ -2120,7 +2120,7 @@
  {
   "id": "b:14ef4ee1.0.36",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}超電磁砲　赤",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Railgun: Red",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Railgun: Red",
   "box": "dbfolderitem"
  },
  {
@@ -2132,7 +2132,7 @@
  {
   "id": "b:14ef4ee1.0.38",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}ＡＢ　黄",
-  "en": "Match your deck's title{br}and color with a holder{br}for perfect organization!{br}Angel Beats!: Yellow",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Angel Beats!: Yellow",
   "box": "dbfolderitem"
  },
  {
@@ -2144,7 +2144,7 @@
  {
   "id": "b:14ef4ee1.0.40",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}ＡＢ　赤",
-  "en": "Match your deck's title{br}and color with a holder{br}for perfect organization!{br}Angel Beats!: Red",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Angel Beats!: Red",
   "box": "dbfolderitem"
  },
  {
@@ -2156,7 +2156,7 @@
  {
   "id": "b:14ef4ee1.0.42",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}クドわふたー　緑",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Kud Wafter: Green",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Kud Wafter: Green",
   "box": "dbfolderitem"
  },
  {
@@ -2168,7 +2168,7 @@
  {
   "id": "b:14ef4ee1.0.44",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}クドわふたー　青",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Kud Wafter: Blue",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Kud Wafter: Blue",
   "box": "dbfolderitem"
  },
  {
@@ -2180,7 +2180,7 @@
  {
   "id": "b:14ef4ee1.0.46",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}アイドルマスター　黄",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}THE IDOLM@STER: Yellow",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}THE IDOLM@STER: Yellow",
   "box": "dbfolderitem"
  },
  {
@@ -2192,7 +2192,7 @@
  {
   "id": "b:14ef4ee1.0.48",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}アイドルマスター　緑",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}THE IDOLM@STER: Green",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}THE IDOLM@STER: Green",
   "box": "dbfolderitem"
  },
  {
@@ -2204,7 +2204,7 @@
  {
   "id": "b:14ef4ee1.0.50",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}アイドルマスター　赤",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}THE IDOLM@STER: Red",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}THE IDOLM@STER: Red",
   "box": "dbfolderitem"
  },
  {
@@ -2216,7 +2216,7 @@
  {
   "id": "b:14ef4ee1.0.52",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}アイドルマスター　青",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}THE IDOLM@STER: Blue",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}THE IDOLM@STER: Blue",
   "box": "dbfolderitem"
  },
  {
@@ -2228,7 +2228,7 @@
  {
   "id": "b:14ef4ee1.0.54",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}Ｆａｔｅ　黄",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Fate: Yellow",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Fate: Yellow",
   "box": "dbfolderitem"
  },
  {
@@ -2240,7 +2240,7 @@
  {
   "id": "b:14ef4ee1.0.56",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}Ｆａｔｅ　緑",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Fate: Green",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Fate: Green",
   "box": "dbfolderitem"
  },
  {
@@ -2252,7 +2252,7 @@
  {
   "id": "b:14ef4ee1.0.58",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}Ｆａｔｅ　赤",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Fate: Red",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Fate: Red",
   "box": "dbfolderitem"
  },
  {
@@ -2264,7 +2264,7 @@
  {
   "id": "b:14ef4ee1.0.60",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}Ｆａｔｅ　青",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Fate: Blue",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Fate: Blue",
   "box": "dbfolderitem"
  },
  {
@@ -2276,7 +2276,7 @@
  {
   "id": "b:14ef4ee1.0.62",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}ミルキィホームズ　黄",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Milky Holmes: Yellow",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Milky Holmes: Yellow",
   "box": "dbfolderitem"
  },
  {
@@ -2288,7 +2288,7 @@
  {
   "id": "b:14ef4ee1.0.64",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}ミルキィホームズ　緑",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Milky Holmes: Green",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Milky Holmes: Green",
   "box": "dbfolderitem"
  },
  {
@@ -2300,7 +2300,7 @@
  {
   "id": "b:14ef4ee1.0.66",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}ミルキィホームズ　赤",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Milky Holmes: Red",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Milky Holmes: Red",
   "box": "dbfolderitem"
  },
  {
@@ -2312,7 +2312,7 @@
  {
   "id": "b:14ef4ee1.0.68",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}ミルキィホームズ　青",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Milky Holmes: Blue",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Milky Holmes: Blue",
   "box": "dbfolderitem"
  },
  {
@@ -2324,7 +2324,7 @@
  {
   "id": "b:14ef4ee1.0.70",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}マクロスＦ　黄",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Macross Frontier: Yellow",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Macross Frontier: Yellow",
   "box": "dbfolderitem"
  },
  {
@@ -2336,7 +2336,7 @@
  {
   "id": "b:14ef4ee1.0.72",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}マクロスＦ　緑",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Macross Frontier: Green",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Macross Frontier: Green",
   "box": "dbfolderitem"
  },
  {
@@ -2348,7 +2348,7 @@
  {
   "id": "b:14ef4ee1.0.74",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}マクロスＦ　赤",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Macross Frontier: Red",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Macross Frontier: Red",
   "box": "dbfolderitem"
  },
  {
@@ -2360,7 +2360,7 @@
  {
   "id": "b:14ef4ee1.0.76",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}マクロスＦ　青",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Macross Frontier: Blue",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Macross Frontier: Blue",
   "box": "dbfolderitem"
  },
  {
@@ -2372,7 +2372,7 @@
  {
   "id": "b:14ef4ee1.0.78",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}バンダイナムコ　黄",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Bandai Namco: Yellow",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Bandai Namco: Yellow",
   "box": "dbfolderitem"
  },
  {
@@ -2384,7 +2384,7 @@
  {
   "id": "b:14ef4ee1.0.80",
   "jp": "作成したデッキのタイトルと{br}色に合わせたホルダーで、{br}デッキの整理はカンペキ！{br}バンダイナムコ　緑",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Bandai Namco: Green",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Bandai Namco: Green",
   "box": "dbfolderitem"
  },
  {
@@ -2396,7 +2396,7 @@
  {
   "id": "b:14ef4ee1.0.82",
   "jp": "作成したデッキのタイトルと {br}色に合わせたホルダーで、 {br}デッキの整理はカンペキ！ {br}バンダイナムコ　赤",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Bandai Namco: Red",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Bandai Namco: Red",
   "box": "dbfolderitem"
  },
  {
@@ -2408,7 +2408,7 @@
  {
   "id": "b:14ef4ee1.0.84",
   "jp": "作成したデッキのタイトルと {br}色に合わせたホルダーで、 {br}デッキの整理はカンペキ！ {br}バンダイナムコ　青",
-  "en": "Holders to match your deck's title and color. Perfect sorting!{br}Bandai Namco: Blue",
+  "en": "Holders to match your deck's title and color. Perfectly organized!{br}Bandai Namco: Blue",
   "box": "dbfolderitem"
  },
  {
@@ -3932,7 +3932,7 @@
  {
   "id": "b:7c6d1018.0.19",
   "jp": "炭水化物に炭水化物を挟んだ{br}いつの時代も大人気、{br}不朽の定番商品！{br}【体↑】",
-  "en": "Carbs stuffed inside carbs! An undying classic, popular in every day and age!{br}[Stamina ↑]",
+  "en": "Carbs stuffed inside carbs! A timeless classic, popular in every day and age!{br}[Stamina ↑]",
   "box": "dbuseitemlist"
  },
  {
@@ -3944,7 +3944,7 @@
  {
   "id": "b:7c6d1018.0.21",
   "jp": "エネルギーを補給しつつ{br}筋肉量アップ、{br}さらに燃焼系の身体に！{br}【体↑↑】",
-  "en": "Refuels your energy, builds muscle, and gives you a fat-burning body, too!{br}[Stamina ↑↑]",
+  "en": "Restores energy, builds muscle, and gives you a fat-burning body, too!{br}[Stamina ↑↑]",
   "box": "dbuseitemlist"
  },
  {
@@ -4184,7 +4184,7 @@
  {
   "id": "b:7c6d1018.0.62",
   "jp": "受験生のバイブル。{br}過去問１０年分収録！{br}【学↑↑】",
-  "en": "The exam student's bible. Contains 10 years' worth of past questions!{br}[Academics ↑↑]",
+  "en": "The test taker's bible. Contains 10 years' worth of past exam questions!{br}[Academics ↑↑]",
   "box": "dbuseitemlist"
  },
  {
@@ -4220,7 +4220,7 @@
  {
   "id": "b:7c6d1018.0.68",
   "jp": "あなたの語彙力とひらめきに{br}挑戦！　究極の難易度を誇る{br}問題の数々が君を待つ{br}【学↑、幸↑】",
-  "en": "Test your vocabulary and flashes of insight! Puzzle after puzzle of the utmost difficulty awaits!{br}[Academics ↑, Luck ↑]",
+  "en": "Put your vocabulary and quick wits to the test! Puzzle after puzzle of the utmost difficulty awaits!{br}[Academics ↑, Luck ↑]",
   "box": "dbuseitemlist"
  },
  {
@@ -4268,7 +4268,7 @@
  {
   "id": "b:7c6d1018.0.76",
   "jp": "おしゃれな外見だけではない{br}信頼に裏打ちされた高機能な{br}メモ帳{br}【学↑、魅↑】",
-  "en": "More than just stylish looks: a high-performance notepad backed by trust.{br}[Academics ↑, Charm ↑]",
+  "en": "More than just stylish looks: a feature-packed notepad you can count on.{br}[Academics ↑, Charm ↑]",
   "box": "dbuseitemlist"
  },
  {
@@ -4328,7 +4328,7 @@
  {
   "id": "b:7c6d1018.0.86",
   "jp": "大人気のカツサンド{br}勝負運もバッチリつくらしい{br}売り切れゴメン！{br}【幸↑↑、体↑、他↑】",
-  "en": "Hugely popular cutlet sandwich. They say it brings winning luck, too. Once it's gone, it's gone!{br}[Luck ↑↑, Stamina ↑, Other ↑]",
+  "en": "Hugely popular cutlet sandwich. They say it helps you win, too! Once it's gone, it's gone!{br}[Luck ↑↑, Stamina ↑, Other ↑]",
   "box": "dbuseitemlist"
  },
  {
@@ -4388,7 +4388,7 @@
  {
   "id": "b:7c6d1018.0.96",
   "jp": "前年度世界選手権優勝{br}プログラムに挑戦！{br}これに勝てれば世界最強？{br}【幸↑↑↑、学↑↑、他↑】",
-  "en": "Take on last year's world champion program! Beat it, and are you the world's strongest?{br}[Luck ↑↑↑, Academics ↑↑, Other ↑]",
+  "en": "Take on last year's world champion program! If you beat it, are you the best in the world?{br}[Luck ↑↑↑, Academics ↑↑, Other ↑]",
   "box": "dbuseitemlist"
  },
  {
@@ -4502,7 +4502,7 @@
  {
   "id": "b:7c6d1018.0.115",
   "jp": "お口スッキリ爽快ガム",
-  "en": "Fresh & Clean Mouth Gum",
+  "en": "Fresh & Cool Breath Gum",
   "box": "dbuseitemlist"
  },
  {
@@ -4556,7 +4556,7 @@
  {
   "id": "b:7c6d1018.0.124",
   "jp": "デッサンは表現力の基礎の{br}基礎！　発想を形にできる{br}センスを磨こう！{br}【魅↑、学↑】",
-  "en": "Sketching is the most basic of basics for expression! Hone the sense to give ideas form!{br}[Charm ↑, Academics ↑]",
+  "en": "Sketching is the very foundation of expression! Learn to give your ideas form!{br}[Charm ↑, Academics ↑]",
   "box": "dbuseitemlist"
  },
  {
@@ -4586,7 +4586,7 @@
  {
   "id": "b:7c6d1018.0.129",
   "jp": "正体不明の歌姫直筆の五線紙",
-  "en": "Mystery Songstress's Manuscript",
+  "en": "Mystery Songstress's Handwritten Score",
   "box": "dbuseitemlist"
  },
  {
@@ -4928,7 +4928,7 @@
  {
   "id": "b:7c6d1018.0.188",
   "jp": "子供達の人気者、サンタ{br}のコスプレスーツ。{br}特大サイズの袋つき{br}【魅↑↑↑↑】",
-  "en": "A cosplay suit of Santa, the children's favorite. Comes with an extra-large sack.{br}[Charm ↑↑↑↑]",
+  "en": "Dress up as Santa, every kid's favorite! Comes with an extra-large sack.{br}[Charm ↑↑↑↑]",
   "box": "dbuseitemlist"
  },
  {

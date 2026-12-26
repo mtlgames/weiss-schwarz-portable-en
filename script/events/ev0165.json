@@ -129,7 +129,7 @@
  {
   "id": "ev0165-43",
   "jp": "あっ、{kishi}！　どうしたんだよ？\\n突然、食堂に呼び出したりして。",
-  "en": "Ah, {kishi}! What's going on? Calling me out to the cafeteria all of a sudden.",
+  "en": "Ah, {kishi}! What's going on? Why'd you call me down to the cafeteria all of a sudden?",
   "box": "message"
  },
  {
@@ -392,7 +392,7 @@
  {
   "id": "ev0165-100",
   "jp": "ゲームセット！",
-  "en": "Game, set, and match!",
+  "en": "That's the match!",
   "box": "message",
   "speaker": "審判"
  },
@@ -478,7 +478,7 @@
  {
   "id": "ev0165-120",
   "jp": "しかも、今日限りだし。\\n（ううう‥‥その言葉、庶民殺しだよな‥‥。）",
-  "en": "And they're only good for today, too. (Urrrgh... Those words are lethal to us common folk...)",
+  "en": "And they're only good for today, too. (Urrrgh... Those words are murder on us common folk...)",
   "box": "message"
  },
  {
@@ -574,7 +574,7 @@
  {
   "id": "ev0165-141",
   "jp": "吐かねーよ。\\nそんな勿体ねーこと、庶民の胃袋は出来ないんだよ。",
-  "en": "I'm not gonna puke. A common man's stomach would never let good food go to waste like that.",
+  "en": "I'm not gonna puke. The stomachs of us common folk could never waste good food like that.",
   "box": "message"
  },
  {

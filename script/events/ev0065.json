@@ -2,7 +2,7 @@
  {
   "id": "ev0065-23",
   "jp": "（今日は白黒学園高等部の卒業式だ。）",
-  "en": "(Today is the graduation ceremony of Shirokuro Academy's high school division.)",
+  "en": "(Today is graduation day for Shirokuro Academy's high school division.)",
   "box": "message"
  },
  {
@@ -301,7 +301,7 @@
  {
   "id": "ev0065-103",
   "jp": "岸麻雄の名が未来永劫、英雄として語られる。\\nカエサル、チンギス・カン、ナポレオンらと並んで！",
-  "en": "The name of Asao Kishi will be told as that of a hero for all eternity. Beside Caesar, Genghis Khan, and Napoleon!",
+  "en": "For all eternity, the world shall remember Asao Kishi as a hero. Beside Caesar, Genghis Khan, and Napoleon!",
   "box": "message",
   "speaker": "岸"
  },
@@ -328,7 +328,7 @@
  {
   "id": "ev0065-110",
   "jp": "それに憑依されると、持ち主の心は消失し、\\n肉体は単なる容れ物と化すの。",
-  "en": "When it possesses someone, the owner's heart vanishes, and the body becomes nothing more than a container.",
+  "en": "When it possesses someone, the host's heart vanishes, and the body becomes nothing more than a container.",
   "box": "message",
   "speaker": "西田"
  },

@@ -2,7 +2,7 @@
  {
   "id": "ev0344-20",
   "jp": "（次の時間は音楽だから移動してきたけど、\\n　ちょっと早すぎたかな‥‥。まだ誰も来て‥‥）",
-  "en": "(We've got music next, so I came on over, but maybe I'm a bit too early... There's nobody here y...)",
+  "en": "(We've got music next, so I came on over, but maybe I'm a bit too early... There's nobody here ye...)",
   "box": "message"
  },
  {
@@ -98,7 +98,7 @@
  {
   "id": "ev0344-41",
   "jp": "僕も好きだよ。頭を休めたい時とかによく聴くし。",
-  "en": "I like it, too. I often listen to it when I want to rest my head.",
+  "en": "I like it, too. I often listen to it when I want to clear my head.",
   "box": "message"
  },
  {
@@ -390,7 +390,7 @@
  {
   "id": "ev0344-184",
   "jp": "それなりかな",
-  "en": "Well enough, I guess",
+  "en": "I like it well enough",
   "box": "choice"
  },
  {

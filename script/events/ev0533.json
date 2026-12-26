@@ -2,7 +2,7 @@
  {
   "id": "ev0533-18",
   "jp": "え、メール！？　誰からだろ？",
-  "en": "Huh, a text!? Who's it from?",
+  "en": "Huh, an e-mail!? Who's it from?",
   "box": "message"
  },
  {
@@ -114,7 +114,7 @@
  {
   "id": "ev0533-40",
   "jp": "え、またメール！？\\n知らないアドレスだけど、誰からだろ？",
-  "en": "Huh, another text!? I don't know this address. Who's it from?",
+  "en": "Huh, another e-mail!? I don't know this address. Who's it from?",
   "box": "message"
  },
  {
@@ -189,7 +189,7 @@
  {
   "id": "ev0533-52",
   "jp": "つーか、なぜ仕送りがあった直後の\\n絶妙なタイミングでこのメールが！？",
-  "en": "And why did this text come at the perfect moment, right after I got my allowance!?",
+  "en": "And why did this e-mail come at the perfect moment, right after I got my allowance!?",
   "box": "message"
  },
  {

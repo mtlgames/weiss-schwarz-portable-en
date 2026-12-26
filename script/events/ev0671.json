@@ -53,7 +53,7 @@
  {
   "id": "ev0671-32",
   "jp": "そうなのだ‥‥満天の星空を\\n{given}と一緒に見上げ‥‥",
-  "en": "It was... I was gazing up at a sky full of stars together with {given}...",
+  "en": "It was... I was gazing up at a sky full of stars together with you, {given}...",
   "box": "message",
   "speaker": "アリア"
  },
@@ -67,7 +67,7 @@
  {
   "id": "ev0671-34",
   "jp": "‥‥という感じの、\\nとても素晴らしい夢だったのだ。",
-  "en": "...That is the kind of most wonderful dream it was.",
+  "en": "...And such was my dream. A most wonderful one indeed.",
   "box": "message",
   "speaker": "アリア"
  },

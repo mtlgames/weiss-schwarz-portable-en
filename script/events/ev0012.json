@@ -161,7 +161,7 @@
  {
   "id": "ev0012-57",
   "jp": "ううん、住んでるところは引っ越し先のままだよ。\\nここに来ることになった僕だけ戻ってきたって訳。",
-  "en": "Nah, my family still lives where we moved to. I'm the only one who came back, since I got into this school.",
+  "en": "Nah, my family still lives where we moved to. I'm the only one who came back, since I'm going to school here now.",
   "box": "message"
  },
  {
@@ -270,7 +270,7 @@
  {
   "id": "ev0012-81",
   "jp": "あはは、そういう呑気なとこ、変わってないね。",
-  "en": "Ahaha, you're as happy-go-lucky as ever. That hasn't changed.",
+  "en": "Ahaha, you're as happy-go-lucky as ever.",
   "box": "message",
   "speaker": "涼花"
  },
@@ -457,7 +457,7 @@
  {
   "id": "ev0012-125",
   "jp": "（そういえばテストの中に『好きなゲーム・アニメ』\\n　というものもあった気が‥‥。）",
-  "en": "(Come to think of it, I'm pretty sure one of those tests was on \"favorite games and anime\"...)",
+  "en": "(Come to think of it, I'm pretty sure one of those tests was on 'favorite games and anime'...)",
   "box": "message"
  },
  {
@@ -514,14 +514,14 @@
  {
   "id": "ev0012-137",
   "jp": "うん、それそれ！　それが『初期デッキ』だよ！",
-  "en": "Yep, that's it! That's a \"Starter Deck\"!",
+  "en": "Yep, that's it! That's a 'Starter Deck'!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-139",
   "jp": "あのさ‥‥『デッキ』って何かな？",
-  "en": "So, uh... what's a \"deck\"?",
+  "en": "So, uh... what's a 'deck'?",
   "box": "message"
  },
  {
@@ -534,7 +534,7 @@
  {
   "id": "ev0012-142",
   "jp": "『デッキ』っていうのはね、\\nヴァイスシュヴァルツで使うカードの束の事だよ。",
-  "en": "A \"deck\" is the stack of cards you use to play Weiss Schwarz.",
+  "en": "A 'deck' is the stack of cards you use to play Weiss Schwarz.",
   "box": "message",
   "speaker": "涼花"
  },
@@ -548,21 +548,21 @@
  {
   "id": "ev0012-146",
   "jp": "ちなみに、自分の戦略に合ったデッキを作ることを\\n『デッキを構築する』というから覚えておいてね。",
-  "en": "By the way, making a deck that suits your strategy is called \"building a deck,\" so remember that, okay?",
+  "en": "By the way, making a deck that suits your strategy is called 'building a deck,' so remember that, okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-148",
   "jp": "とりあえず『初期デッキ』の中には必要なカードが\\nひと通り揃ってるから、それで対戦できるよ。",
-  "en": "For now, the \"Starter Deck\" has all the cards you need, so you can play matches with that.",
+  "en": "For now, the 'Starter Deck' has all the cards you need, so you can play matches with that.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0012-150",
   "jp": "『デッキ』についての説明は以上なんだけど、\\nわかったかな？",
-  "en": "And that's all there is to know about \"decks.\" Did you get all that?",
+  "en": "And that's it for my explanation of 'decks.' Did you get all that?",
   "box": "message",
   "speaker": "涼花"
  },
@@ -614,7 +614,7 @@
  {
   "id": "ev0012-162",
   "jp": "『カードを増やす』って？",
-  "en": "\"Add more cards\"?",
+  "en": "'Add more cards'?",
   "box": "message"
  },
  {
@@ -646,7 +646,7 @@
  {
   "id": "ev0012-169",
   "jp": "ここから真っ直ぐ前にある建物があるでしょ？\\nほら、あのミルクココア色の校舎。",
-  "en": "See the building straight ahead of us? Look, the school building that's the color of milk cocoa.",
+  "en": "See the building straight ahead of us? Look, the school building that's the color of hot chocolate.",
   "box": "message",
   "speaker": "涼花"
  },

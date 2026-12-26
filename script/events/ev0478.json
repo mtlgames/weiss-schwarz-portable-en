@@ -84,7 +84,7 @@
  {
   "id": "ev0478-40",
   "jp": "案外、持久力があるんだな。\\n見直したよ。",
-  "en": "You have more endurance than I expected. I think better of you now.",
+  "en": "You have more endurance than I expected. I am impressed.",
   "box": "message",
   "speaker": "美波"
  },
@@ -123,7 +123,7 @@
  {
   "id": "ev0478-48",
   "jp": "か、勘違いするなよ。\\nただ鍛錬として一緒に走るだけの会合だからな。",
-  "en": "D-Do not get the wrong idea. It is purely a meeting to run together as training.",
+  "en": "D-Do not get the wrong idea. We would be meeting only to run together, strictly as training.",
   "box": "message",
   "speaker": "美波"
  },

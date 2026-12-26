@@ -53,14 +53,14 @@
  {
   "id": "ev0369-33",
   "jp": "材料は一緒だから、\\n腸の中に入っちゃえばいっしょだよ！",
-  "en": "The ingredients are the same, so once it's in your guts, it's all the same!",
+  "en": "The ingredients are the same, so once it gets to your intestines, it's all the same!",
   "box": "message",
   "speaker": "史緒"
  },
  {
   "id": "ev0369-34",
   "jp": "（鼻とか、舌とか、喉越しはおろか、\\n　胃袋さえも無視するのか‥‥。）",
-  "en": "(Forget the nose, the tongue and the throat, she's even ignoring the stomach...)",
+  "en": "(Never mind the smell, the taste, or how it goes down... She's even skipping the stomach...)",
   "box": "message"
  },
  {
@@ -162,7 +162,7 @@
  {
   "id": "ev0369-52",
   "jp": "（食材が一緒なら毒ってことはないだろうし、\\n　僕には庶民の胃腸が備わってる！　行ける！）",
-  "en": "(If the ingredients are the same, it can't be poisonous, and I'm equipped with the stomach of a commoner! I can do this!)",
+  "en": "(If the ingredients are the same, it can't be poisonous, and I've got a commoner's iron stomach! I can do this!)",
   "box": "message"
  },
  {
@@ -187,7 +187,7 @@
  {
   "id": "ev0369-56",
   "jp": "もぐもぐ、ぐちゃぐちゃ、ねと～‥‥。\\n（ケ、ケーキの食感って、こんなだっけ！？）",
-  "en": "Munch, munch, squish, squish, gooey... (W-Was this what cake is supposed to feel like!?)",
+  "en": "Munch, munch, squish, squish, gooey... (W-Wait, is cake supposed to feel like this!?)",
   "box": "message"
  },
  {

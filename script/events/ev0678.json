@@ -78,7 +78,7 @@
  {
   "id": "ev0678-36",
   "jp": "そうであったか。そなたが楽しいのであれば\\nわたしもその話を楽しく感じるぞ。",
-  "en": "Is that so? If you are having fun, then I, too, find it fun to hear about.",
+  "en": "Is that so? If you enjoyed yourself, then hearing of it brings me joy as well.",
   "box": "message",
   "speaker": "アリア"
  },
@@ -98,7 +98,7 @@
  {
   "id": "ev0678-41",
   "jp": "{given}の雄姿も見られなかったし、\\n一緒に喜びも分かち合えなかったとは‥‥うーむ。",
-  "en": "To think that I missed {given}'s gallant figure, and could not even share in the joy... Hmmm.",
+  "en": "To think that I missed seeing you in all your glory, {given}, and could not even share in the joy... Hmmm.",
   "box": "message",
   "speaker": "アリア"
  },

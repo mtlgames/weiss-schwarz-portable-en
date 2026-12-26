@@ -40,7 +40,7 @@
  {
   "id": "ev0232-32",
   "jp": "{family}君がここへ来るきっかけを作ってくれた\\nおかげです。ありがとうございます。",
-  "en": "It is thanks to you for giving us a reason to come here, {family}-kun. Thank you very much.",
+  "en": "It was you who gave us a reason to come here, {family}-kun. Thank you very much.",
   "box": "message",
   "speaker": "菜々"
  },
@@ -254,7 +254,7 @@
  {
   "id": "ev0232-85",
   "jp": "‥‥つまり、日本で唯一花が咲く貴重な場所だから、\\nどかすにどかせない、と‥‥？",
-  "en": "...In other words, it's the one precious place in Japan where it blooms, so they can't just get rid of it...?",
+  "en": "...In other words, it's a precious spot, the only place in Japan where it blooms, so they can't just get rid of it...?",
   "box": "message"
  },
  {

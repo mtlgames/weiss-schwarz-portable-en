@@ -76,7 +76,7 @@
  {
   "id": "ev0191-43",
   "jp": "ここには、軍隊並みの装備をした警備員もいるし、\\nまあ、なんとかなるんじゃないの？",
-  "en": "We've got guards here with gear like an army's, so, weeell, I'm sure it'll work out somehow.",
+  "en": "We've got guards here with military-grade gear, so, weeell, I'm sure it'll work out somehow.",
   "box": "message",
   "speaker": "西田"
  },
@@ -122,7 +122,7 @@
  {
   "id": "ev0191-54",
   "jp": "（授業内容はマトモなのになあ‥‥。）",
-  "en": "(And her actual lessons are so decent, too...)",
+  "en": "(And when it comes to the actual lessons, she's such a decent teacher, too...)",
   "box": "message"
  },
  {
@@ -349,7 +349,7 @@
  {
   "id": "ev0191-111",
   "jp": "じゃあ、帰ろ？",
-  "en": "Shall we head back, then?",
+  "en": "Let's head back, okay?",
   "box": "message"
  },
  {

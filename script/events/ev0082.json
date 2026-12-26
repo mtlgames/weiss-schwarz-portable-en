@@ -2,7 +2,7 @@
  {
   "id": "ev0082-19",
   "jp": "（『ナイトたる者、話題は豊富たるべき』か‥‥。\\n　とりあえず、今日はこの辺りを読んでみるかな。）",
-  "en": "('A Knight must be rich in topics of conversation,' huh... I guess I'll try reading something around here today.)",
+  "en": "('A Knight must never want for topics of conversation,' huh... I guess I'll try reading something around here today.)",
   "box": "message"
  },
  {
@@ -86,7 +86,7 @@
  {
   "id": "ev0082-40",
   "jp": "ありがとうございます。しかし、そこの本は\\n既にすべて読んでしまっているもので‥‥。",
-  "en": "Thank you very much. But I am afraid I have already read every one of the books on it here...",
+  "en": "Thank you very much. But I am afraid I have already read every book they have on it here...",
   "box": "message",
   "speaker": "菜々"
  },

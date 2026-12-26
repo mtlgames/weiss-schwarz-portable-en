@@ -86,13 +86,13 @@
  {
   "id": "ev0519-45",
   "jp": "（ったく、誰だよ！屋上でバレーボールなんて‥‥。\\n　‥‥いやいや、怒るな、怒るな、自分！）",
-  "en": "(Damn it, who's playing volleyball on the roof!? ...No, no, don't get mad, don't get mad, me!)",
+  "en": "(Damn it, who's playing volleyball on the roof!? ...No, no, easy, easy. Don't get mad!)",
   "box": "message"
  },
  {
   "id": "ev0519-47",
   "jp": "すまない、{family}君！\\nスパイクの手元が狂ってしまって‥‥。",
-  "en": "I am sorry, {family}-kun! My hand slipped on a spike...",
+  "en": "I am sorry, {family}-kun! My aim was off when I spiked the ball...",
   "box": "message",
   "speaker": "美波"
  },

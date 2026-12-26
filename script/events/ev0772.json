@@ -106,7 +106,7 @@
  {
   "id": "ev0772-41",
   "jp": "{eg}の好きなものが‥‥\\nどういうものなのかって‥‥さ。",
-  "en": "You know... what the things you like... are like, {eg}...",
+  "en": "You know... what these things you love so much are all about, {eg}...",
   "box": "message"
  },
  {
@@ -176,7 +176,7 @@
  {
   "id": "ev0772-54",
   "jp": "（そうなったら、僕は{eg}に\\n　『引きずりこまれた』ってことになるのかな？）",
-  "en": "(If that happens, will it mean {eg} has \"dragged me in\"?)",
+  "en": "(If that happens, will it mean {eg} has 'dragged me in'?)",
   "box": "message"
  }
 ]

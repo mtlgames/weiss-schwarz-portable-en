@@ -84,7 +84,7 @@
  {
   "id": "ev0222-38",
   "jp": "おいおい、マジツッコミかよ？\\nんなモンは、お前んトコの委員長に任せとけっての。",
-  "en": "Whoa, whoa, a serious comeback? Leave that kind of thing to that class rep of yours.",
+  "en": "Whoa, whoa, you're seriously lecturing me? Leave that kind of thing to that class rep of yours.",
   "box": "message",
   "speaker": "岸"
  },
@@ -137,7 +137,7 @@
  {
   "id": "ev0222-51",
   "jp": "ああ、それは僕も思ったよ。\\n僕が絶対的に足りないモノを{kishi}は持ってるって。",
-  "en": "Yeah, I thought so too. You've got exactly what I'm completely missing, {kishi}.",
+  "en": "Yeah, I thought so too. You've got exactly what I lack most, {kishi}.",
   "box": "message"
  },
  {
@@ -162,7 +162,7 @@
  {
   "id": "ev0222-56",
   "jp": "（残された学園生活は１年もないけれど、\\n　悔いの残らないよう、全力で駆け抜けていこう。）",
-  "en": "(We've got less than a year of school life left, but let's run through it full tilt, with no regrets.)",
+  "en": "(We've got less than a year left at this academy, but let's race through it at full speed, with no regrets.)",
   "box": "message"
  },
  {
@@ -186,7 +186,7 @@
  {
   "id": "ev0222-60",
   "jp": "（これは、青春時代に巡り会えた、\\n　かけがえのない財産だ。）",
-  "en": "(He's an irreplaceable treasure I was lucky enough to find in my youth.)",
+  "en": "(Meeting him at this time in my life is a treasure nothing could ever replace.)",
   "box": "message"
  },
  {

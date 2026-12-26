@@ -159,7 +159,7 @@
  {
   "id": "ev0204-83",
   "jp": "へえ、そうだったんだ。\\n初めて知ったよ、僕のチカラ。",
-  "en": "Huh, is that right? First I've ever heard of it, this power of mine.",
+  "en": "Huh, is that right? That's news to me. So that's what my power is.",
   "box": "message"
  },
  {
@@ -268,14 +268,14 @@
  {
   "id": "ev0204-107",
   "jp": "ほんと、あなたって想定外なんだから‥‥。",
-  "en": "Honestly, you really do defy all my calculations...",
+  "en": "Honestly, you really do defy my calculations...",
   "box": "message",
   "speaker": "翠子"
  },
  {
   "id": "ev0204-109",
   "jp": "それじゃ、全身全霊で助太刀するわよっ！\\nはああっ！！！",
-  "en": "Then I'll be your backup, with all my body and soul! Haaah!!!",
+  "en": "Then I'll be your backup, with every ounce of strength I have! Haaah!!!",
   "box": "message",
   "speaker": "翠子"
  },
@@ -362,7 +362,7 @@
  {
   "id": "ev0204-132",
   "jp": "わ、私はぜんぜん大丈夫なんだから！\\n少なくとも、{family}君より１分は保つわよ！",
-  "en": "I-I'm perfectly fine, thank you! I'll last at least one minute longer than you will, {family}-kun!",
+  "en": "I-I'm perfectly fine! I'll last at least one minute longer than you will, {family}-kun!",
   "box": "message",
   "speaker": "翠子"
  },

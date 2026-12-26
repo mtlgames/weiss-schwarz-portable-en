@@ -208,7 +208,7 @@
  {
   "id": "ev0335-97",
   "jp": "だったらさ‥‥こっから先は‥‥\\n君が‥‥君が、切り開いていくしかない‥‥！",
-  "en": "In that case... from here on... you'll just... you'll just have to carve out the way yourself...!",
+  "en": "In that case... from here on... you'll just... you'll just have to carve out your own future...!",
   "box": "message"
  },
  {
@@ -221,7 +221,7 @@
  {
   "id": "ev0335-105",
   "jp": "（だめだ‥‥。意識が‥‥消えて‥‥いく‥‥。\\n　僕が‥‥消えて‥‥いく‥‥。）",
-  "en": "(It's no good... I'm... losing... consciousness... I'm... disappearing...)",
+  "en": "(It's no good... My mind's... fading... away... I'm... fading... away...)",
   "box": "message"
  },
  {
@@ -422,7 +422,7 @@
  {
   "id": "ev0335-168",
   "jp": "結果、貴様は{given}の魂を取り込み、一時的に\\n休眠させておるだけに過ぎぬことが判明した。",
-  "en": "It revealed that you have only taken in {given}'s soul and put it into a temporary dormancy.",
+  "en": "It revealed that you have merely absorbed {given}'s soul and rendered it temporarily dormant.",
   "box": "message",
   "speaker": "アリア"
  },
@@ -569,7 +569,7 @@
  {
   "id": "ev0335-212",
   "jp": "そして、こうして会話を引き延ばしておるうちに、\\n既にそのチカラは充填完了となった。",
-  "en": "And while I have been drawing out this conversation, the charging of that power has already been completed.",
+  "en": "And while I kept you talking like this, that power has been charged to the full!",
   "box": "message",
   "speaker": "アリア"
  },
@@ -858,7 +858,7 @@
  {
   "id": "ev0335-286",
   "jp": "貴様ァーーーッ！！　ゴフッ！？",
-  "en": "You bastaaard!! Gfoh!?",
+  "en": "Youuuuu!! Gfoh!?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },

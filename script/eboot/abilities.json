@@ -644,7 +644,7 @@
  {
   "id": "a:93",
   "jp": "{i:ea40} [① このカードを思い出にする] バトル中のこのカードが{i:ea47}した時、 あなたはコストを払ってよい。 そうしたら、あなたは相手の控え室のカードを1枚選び、山札の上に置く。",
-  "en": "{i:ea40} [(1) Put this card into your memory] When this card becomes {i:ea47} in battle, you may pay the cost. If you do, choose 1 card in your opponent's waiting room, and put it on the top of the deck.",
+  "en": "{i:ea40} [(1) Put this card into your memory] When this card becomes {i:ea47} in battle, you may pay the cost. If you do, choose 1 card in your opponent's waiting room, and put it on the top of their deck.",
   "box": "ability",
   "card": "NA/W12-066"
  },
@@ -665,14 +665,14 @@
  {
   "id": "a:96",
   "jp": "あなたは自分の控え室のカード名に「ヴィータ」を含むキャラを2枚まで選び、手札に戻し、自分の手札を1枚選び、控え室に置く。",
-  "en": "Choose up to 2 characters with \"Vita\" in the card name in your waiting room, return them to your hand, choose 1 card in your hand, and put it into your waiting room.",
+  "en": "Choose up to 2 characters in your waiting room with \"Vita\" in the card name, return them to your hand, choose 1 card in your hand, and put it into your waiting room.",
   "box": "ability",
   "card": "NA/W12-071"
  },
  {
   "id": "a:97",
   "jp": "あなたは相手のコスト1以下のキャラを1枚選び、山札の上に置く。このカードを思い出にする。",
-  "en": "Choose 1 of your opponent's cost 1 or lower characters, and put it on the top of the deck. Put this card into your memory.",
+  "en": "Choose 1 of your opponent's cost 1 or lower characters, and put it on the top of their deck. Put this card into your memory.",
   "box": "ability",
   "card": "NA/W12-072"
  },
@@ -1503,7 +1503,7 @@
  {
   "id": "a:217",
   "jp": "{i:ea40} [③] このカードがアタックした時、 クライマックス置場に「隣に…」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは相手の前列のレベル2以下のキャラを1枚選び、山札の下に置く。",
-  "en": "{i:ea40} [(3)] When this card attacks, if \"Beside You...\" is in the climax area, you may pay the cost. If you do, choose 1 of your opponent's level 2 or lower characters in the center stage, and put it on the bottom of the deck.",
+  "en": "{i:ea40} [(3)] When this card attacks, if \"Beside You...\" is in the climax area, you may pay the cost. If you do, choose 1 of your opponent's level 2 or lower characters in the center stage, and put it on the bottom of their deck.",
   "box": "ability",
   "card": "IM/S07-081"
  },
@@ -1538,7 +1538,7 @@
  {
   "id": "a:222",
   "jp": "{i:ea40} このカードがサイドアタックした時、 クライマックス置場に「目が逢う瞬間」があるなら、 次の相手のターンの終わりまで、このカードのパワーを＋3000し、あなたはこのカードの正面のキャラを1枚選び、次の相手のターンの終わりまで、次の能力を与える。『{i:ea41} このカードはサイドアタックできない。このカードは他の枠に動かせない。』",
-  "en": "{i:ea40} When this card side attacks, if \"The Moment Our Eyes Meet\" is in the climax area, this card gets +3000 power until the end of your opponent's next turn, choose 1 character facing this card, and that character gets the following ability until the end of your opponent's next turn. \"{i:ea41} This card cannot side attack. This card cannot be moved to another slot.\"",
+  "en": "{i:ea40} When this card side attacks, if \"The Moment Our Eyes Meet\" is in the climax area, this card gets +3000 power until the end of your opponent's next turn, and you choose 1 character facing this card. That character gets the following ability until the end of your opponent's next turn. \"{i:ea41} This card cannot side attack. This card cannot be moved to another slot.\"",
   "box": "ability",
   "card": "IM/S07-086"
  },
@@ -2135,7 +2135,7 @@
  {
   "id": "a:310",
   "jp": "集中 あなたは自分の山札の上から3枚をめくり、控え室に置く。あなたは自分の控え室のレベルＸ以下の《死》のキャラを1枚選び、手札に戻す。Ｘはそれらのカードの《死》のキャラの枚数に等しい。",
-  "en": "Brainstorm: Flip over the top 3 cards of your deck, and put them into your waiting room. Choose 1 level X or lower <<Death>> character in your waiting room, and return it to your hand. X is equal to the number of <<Death>> characters among those cards.",
+  "en": "Brainstorm: Flip over the top 3 cards of your deck, and put them into your waiting room. X is equal to the number of <<Death>> characters among those cards. Choose 1 level X or lower <<Death>> character in your waiting room, and return it to your hand.",
   "box": "ability",
   "card": "AB/W11-071"
  },
@@ -2240,7 +2240,7 @@
  {
   "id": "a:325",
   "jp": "あなたは相手のコスト1以下のキャラを1枚選び、山札の下に置く。このカードを思い出にする。",
-  "en": "Choose 1 of your opponent's cost 1 or lower characters, and put it on the bottom of the deck. Put this card into your memory.",
+  "en": "Choose 1 of your opponent's cost 1 or lower characters, and put it on the bottom of their deck. Put this card into your memory.",
   "box": "ability",
   "card": "KW/W11-095"
  },
@@ -2282,7 +2282,7 @@
  {
   "id": "a:331",
   "jp": "あなたは自分の{i:ea45}している《スポーツ》のキャラを1枚選び{i:ea46}する。そうしたら、あなたは相手の前列のレベル3以下のキャラを1枚選び、山札の下に置く。",
-  "en": "Choose 1 of your {i:ea45} <<Sports>> characters, and {i:ea46} it. If you do, choose 1 of your opponent's level 3 or lower characters in the center stage, and put it on the bottom of the deck.",
+  "en": "Choose 1 of your {i:ea45} <<Sports>> characters, and {i:ea46} it. If you do, choose 1 of your opponent's level 3 or lower characters in the center stage, and put it on the bottom of their deck.",
   "box": "ability",
   "card": "MK/S11-095"
  },
@@ -2323,7 +2323,7 @@
  {
   "id": "a:337",
   "jp": "{i:ea40} あなたのクライマックス置場に「助けに来ました！」が置かれた時、 あなたは自分のクロック置場のレベル2以下のカード名に「なのは」を含むキャラを1枚選び、舞台の好きな枠に置く。",
-  "en": "{i:ea40} When \"I've Come to Help!\" is placed in your climax area, choose 1 level 2 or lower character with \"Nanoha\" in the card name in your clock, and put it in any slot on the stage.",
+  "en": "{i:ea40} When \"I've Come to Help!\" is placed in your climax area, choose 1 level 2 or lower character in your clock with \"Nanoha\" in the card name, and put it in any slot on the stage.",
   "box": "ability",
   "card": "NS/W04-036R"
  },
@@ -2365,7 +2365,7 @@
  {
   "id": "a:343",
   "jp": "{i:ea40} このカードが手札から舞台に置かれた時、 あなたは自分のクロック置場のカード名に「スバル」を含むキャラを１枚選び、手札に戻してよい。そうしたら、あなたは自分の手札を1枚選び、クロック置場に置く。",
-  "en": "{i:ea40} When this card is placed on the stage from your hand, you may choose 1 character with \"Subaru\" in the card name in your clock, and return it to your hand. If you do, choose 1 card in your hand, and put it into your clock.",
+  "en": "{i:ea40} When this card is placed on the stage from your hand, you may choose 1 character in your clock with \"Subaru\" in the card name, and return it to your hand. If you do, choose 1 card in your hand, and put it into your clock.",
   "box": "ability",
   "card": "NS/W04-026S"
  },
@@ -2761,7 +2761,7 @@
  {
   "id": "a:401",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「ママと約束ね」があるなら、 あなたは相手の控え室のカードを1枚選び、山札の上に置いてよい。",
-  "en": "{i:ea40} When this card attacks, if \"A Promise with Mama\" is in the climax area, you may choose 1 card in your opponent's waiting room, and put it on the top of the deck.",
+  "en": "{i:ea40} When this card attacks, if \"A Promise with Mama\" is in the climax area, you may choose 1 card in your opponent's waiting room, and put it on the top of their deck.",
   "box": "ability",
   "card": "NS/W04-066"
  },
@@ -2926,7 +2926,7 @@
  {
   "id": "a:425",
   "jp": "{i:ea40} [①] このカードがアタックした時、 クライマックス置場に「すべてを打ち消す力」があるなら、あなたはコストを払ってよい。 そうしたら、次の相手のターンの終わりまで、相手は舞台にいるキャラの{i:ea42}を使えない。",
-  "en": "{i:ea40} [(1)] When this card attacks, if \"The Power to Negate Everything\" is in the climax area, you may pay the cost. If you do, your opponent cannot use the {i:ea42} of characters on the stage until the end of your opponent's next turn.",
+  "en": "{i:ea40} [(1)] When this card attacks, if \"The Power to Negate Everything\" is in the climax area, you may pay the cost. If you do, your opponent cannot use the {i:ea42} abilities of characters on the stage until the end of your opponent's next turn.",
   "box": "ability",
   "card": "ID/W10-006"
  },
@@ -3191,7 +3191,7 @@
  {
   "id": "a:463",
   "jp": "{i:ea40} [①] このカードがアタックした時、 クライマックス置場に「風紀委員の覚悟」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の山札を上から3枚まで見て、《風紀委員》かカード名に「佐天」を含むキャラを1枚まで選んで相手に見せ、手札に加える。残りのカードを控え室に置く。",
-  "en": "{i:ea40} [(1)] When this card attacks, if \"Judgment's Resolve\" is in the climax area, you may pay the cost. If you do, look at up to 3 cards from the top of your deck, choose up to 1 <<Judgment>> character or character with \"Saten\" in the card name among them, show it to your opponent, and put it into your hand. Put the rest of the cards into your waiting room.",
+  "en": "{i:ea40} [(1)] When this card attacks, if \"Judgment's Resolve\" is in the climax area, you may pay the cost. If you do, look at up to 3 cards from the top of your deck, choose up to 1 character among them that is <<Judgment>> or has \"Saten\" in the card name, show it to your opponent, and put it into your hand. Put the rest of the cards into your waiting room.",
   "box": "ability",
   "card": "RG/W10-026"
  },
@@ -3399,7 +3399,7 @@
  {
   "id": "a:493",
   "jp": "{i:ea40} [②] このカードがアタックした時、 クライマックス置場に「超電磁砲」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは相手のレベル2以下のキャラを1枚選び、山札の上に置く。",
-  "en": "{i:ea40} [(2)] When this card attacks, if \"Railgun\" is in the climax area, you may pay the cost. If you do, choose 1 of your opponent's level 2 or lower characters, and put it on the top of the deck.",
+  "en": "{i:ea40} [(2)] When this card attacks, if \"Railgun\" is in the climax area, you may pay the cost. If you do, choose 1 of your opponent's level 2 or lower characters, and put it on the top of their deck.",
   "box": "ability",
   "card": "RG/W10-062"
  },
@@ -3448,7 +3448,7 @@
  {
   "id": "a:500",
   "jp": "{i:ea41} このカードのバトル中、このカードとバトル中のキャラが《魔法》か《超能力》なら、 このカードのパワーを＋1500。",
-  "en": "{i:ea41} During this card's battle, if this card's battle opponent is <<Magic>> or <<Psychic>>, this card gets +1500 power.",
+  "en": "{i:ea41} During this card's battle, if this card's battle opponent is a <<Magic>> or <<Psychic>> character, this card gets +1500 power.",
   "box": "ability",
   "card": "RG/W10-069"
  },
@@ -3504,7 +3504,7 @@
  {
   "id": "a:508",
   "jp": "{i:ea40} [④ 手札の「聖ジョージの聖域」を1枚控え室に置く] 相手のターンのカウンターステップの始めに、 あなたはコストを払ってよい。 そうしたら、あなたはこのカードとバトル中のレベル1以上のキャラを１枚選び、山札の下に置く。",
-  "en": "{i:ea40} [(4) Put a \"Saint George's Sanctuary\" from your hand into the waiting room] At the beginning of the counter step of your opponent's turn, you may pay the cost. If you do, choose this card's level 1 or higher battle opponent, and put it on the bottom of the deck.",
+  "en": "{i:ea40} [(4) Put a \"Saint George's Sanctuary\" from your hand into the waiting room] At the beginning of the counter step of your opponent's turn, you may pay the cost. If you do, choose this card's level 1 or higher battle opponent, and put it on the bottom of their deck.",
   "box": "ability",
   "card": "ID/W10-086"
  },
@@ -3706,7 +3706,7 @@
  {
   "id": "a:537",
   "jp": "{i:ea41} このカードのパワーを＋Ｘ。Ｘは他のあなたのカード名に「愛」を含むキャラの中でレベルが1番高いキャラのレベル×500に等しい。",
-  "en": "{i:ea41} This card gets +X power. X is equal to the level of your highest-level other character with the word \"Ai\" in the card name (also \"Kud, Cute Girlfriend\", but not \"Ai-kun\") x500.",
+  "en": "{i:ea41} This card gets +X power. X is equal to the highest level among your other characters with the word \"Ai\" in the card name (also \"Kud, Cute Girlfriend\", but not \"Ai-kun\") x500.",
   "box": "ability",
   "card": "IM/SE04-18"
  },
@@ -3769,7 +3769,7 @@
  {
   "id": "a:546",
   "jp": "{i:ea42} [あなたのキャラを1枚{i:ea46}し、あなたの思い出置場の「明るい親子 愛＆舞」を1枚控え室に置く] あなたは相手の控え室のカードを1枚選び、山札の上に置く。",
-  "en": "{i:ea42} [{i:ea46} 1 of your characters, and put an \"Ai & Mai, Cheerful Mother & Daughter\" from your memory into the waiting room] Choose 1 card in your opponent's waiting room, and put it on the top of the deck.",
+  "en": "{i:ea42} [{i:ea46} 1 of your characters, and put an \"Ai & Mai, Cheerful Mother & Daughter\" from your memory into the waiting room] Choose 1 card in your opponent's waiting room, and put it on the top of their deck.",
   "box": "ability",
   "card": "IM/SE04-24"
  },
@@ -3880,7 +3880,7 @@
  {
   "id": "a:563",
   "jp": "{i:ea42} 集中 [③] あなたは自分の山札の上から3枚をめくり、控え室に置く。あなたは自分の控え室のレベルＸ以下の《団長》のキャラを1枚選び、舞台の好きな枠に置く。Ｘはそれらのカードの《団長》のキャラの枚数に等しい。",
-  "en": "{i:ea42} Brainstorm: [(3)] Flip over the top 3 cards of your deck, and put them into your waiting room. Choose 1 level X or lower <<Brigade Chief>> character in your waiting room, and put it in any slot on the stage. X is equal to the number of <<Brigade Chief>> characters among those cards.",
+  "en": "{i:ea42} Brainstorm: [(3)] Flip over the top 3 cards of your deck, and put them into your waiting room. X is equal to the number of <<Brigade Chief>> characters among those cards. Choose 1 level X or lower <<Brigade Chief>> character in your waiting room, and put it in any slot on the stage.",
   "box": "ability",
   "card": "SY/W08-066"
  },
@@ -4233,7 +4233,7 @@
  {
   "id": "a:614",
   "jp": "（{i:ea4d}：このカードがトリガーした時、そのバトル中、あなたのキャラが次に与えたダメージがキャンセルされた時、相手に1ダメージを与える。）",
-  "en": "({i:ea4d}: When this card triggers, during this battle, when the next damage dealt by your character is canceled, deal 1 damage to your opponent)",
+  "en": "({i:ea4d}: When this card triggers, if the next damage dealt by your character during this battle is canceled, deal 1 damage to your opponent)",
   "box": "ability"
  },
  {
@@ -4510,7 +4510,7 @@
  {
   "id": "a:654",
   "jp": "{i:ea42} 集中 [④] あなたは自分の山札の上から4枚をめくり、控え室に置く。それらのカードの《宇宙人》のキャラ1枚につき、あなたは自分の控え室のレベル0以下のキャラを1枚まで選び、舞台の別々の枠に置く。",
-  "en": "{i:ea42} Brainstorm: [(4)] Flip over the top 4 cards of your deck, and put them into your waiting room. For each <<Alien>> character revealed among those cards, choose up to 1 level 0 or lower character in your waiting room, and put them in separate slots on the stage.",
+  "en": "{i:ea42} Brainstorm: [(4)] Flip over the top 4 cards of your deck, and put them into your waiting room. For each <<Alien>> character revealed among those cards, choose up to 1 level 0 or lower character in your waiting room. Put the chosen characters in separate slots on the stage.",
   "box": "ability",
   "card": "SY/W08-081"
  },
@@ -4747,7 +4747,7 @@
  {
   "id": "a:689",
   "jp": "{i:ea40} [②] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、次の相手のターンの終わりまで、相手は舞台にいるキャラの{i:ea42}を使えない。",
-  "en": "{i:ea40} [(2)] When this card is placed on the stage from your hand, you may pay the cost. If you do, your opponent cannot use the {i:ea42} of characters on the stage until the end of your opponent's next turn.",
+  "en": "{i:ea40} [(2)] When this card is placed on the stage from your hand, you may pay the cost. If you do, your opponent cannot use the {i:ea42} abilities of characters on the stage until the end of your opponent's next turn.",
   "box": "ability",
   "card": "N1/WE06-17"
  },
@@ -4810,7 +4810,7 @@
  {
   "id": "a:698",
   "jp": "{i:ea40} [① 手札を1枚控え室に置き、このカードを控え室に置く] あなたのクライマックス置場に「ミミック遠坂」が置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室のコスト1以下のカード名に「凛」を含むキャラを1枚選び、このカードがいた枠に置く。",
-  "en": "{i:ea40} [(1) Discard a card from your hand to the waiting room, and put this card into the waiting room] When \"Mimic Tohsaka\" is placed in your climax area, you may pay the cost. If you do, choose 1 cost 1 or lower character with \"Rin\" in the card name in your waiting room, and put it in the slot this card was in.",
+  "en": "{i:ea40} [(1) Discard a card from your hand to the waiting room, and put this card into the waiting room] When \"Mimic Tohsaka\" is placed in your climax area, you may pay the cost. If you do, choose 1 cost 1 or lower character in your waiting room with \"Rin\" in the card name, and put it in the slot this card was in.",
   "box": "ability",
   "card": "FH/SE03-028"
  },
@@ -4824,7 +4824,7 @@
  {
   "id": "a:700",
   "jp": "{i:ea40} [②] あなたのクライマックス置場に「決戦！　デッドブリッジ」が置かれた時、 あなたはコストを払ってよい。 そうしたら、そのターン中、このカードは次の能力を得る。『{i:ea41} このカードがアタックする時、あなたはかわりに相手の後列のキャラを1枚選び、このカードはそのキャラを防御キャラとしてフロントアタックしてよい。』",
-  "en": "{i:ea40} [(2)] When \"Showdown! Dead Bridge\" is placed in your climax area, you may pay the cost. If you do, this card gets the following ability until end of turn. \"{i:ea41} When this card attacks, you may instead choose 1 of your opponent's characters in the back stage, and this card front attacks with that character as the defending character.\"",
+  "en": "{i:ea40} [(2)] When \"Showdown! Dead Bridge\" is placed in your climax area, you may pay the cost. If you do, this card gets the following ability until end of turn. \"{i:ea41} When this card attacks, you may instead choose 1 of your opponent's characters in the back stage, and have this card front attack with that character as the defending character.\"",
   "box": "ability",
   "card": "FH/SE03-001"
  },
@@ -4838,7 +4838,7 @@
  {
   "id": "a:702",
   "jp": "{i:ea41} このカードがアタックする時、 あなたはかわりに相手の後列のキャラを1枚選び、このカードはそのキャラを防御キャラとしてフロントアタックしてよい。",
-  "en": "{i:ea41} When this card attacks, you may instead choose 1 of your opponent's characters in the back stage, and this card front attacks with that character as the defending character.",
+  "en": "{i:ea41} When this card attacks, you may instead choose 1 of your opponent's characters in the back stage, and have this card front attack with that character as the defending character.",
   "box": "ability"
  },
  {
@@ -5038,7 +5038,7 @@
  {
   "id": "a:731",
   "jp": "{i:ea40} [① 手札を2枚控え室に置く] このカードが手札から舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室のカード名に「セイバー」を含むキャラを2枚まで選び、手札に戻す。",
-  "en": "{i:ea40} [(1) Discard 2 cards from your hand to the waiting room] When this card is placed on the stage from your hand, you may pay the cost. If you do, choose up to 2 characters with \"Saber\" in the card name in your waiting room, and return them to your hand.",
+  "en": "{i:ea40} [(1) Discard 2 cards from your hand to the waiting room] When this card is placed on the stage from your hand, you may pay the cost. If you do, choose up to 2 characters in your waiting room with \"Saber\" in the card name, and return them to your hand.",
   "box": "ability",
   "card": "FH/SE03-027"
  },
@@ -5115,7 +5115,7 @@
  {
   "id": "a:742",
   "jp": "{i:ea40} [②] このカードがアタックした時、 クライマックス置場に「魔女の鉄槌」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは相手の前列のコスト1以下のキャラを1枚選び、山札の下に置き、相手の前列のそのキャラと同じカード名のキャラを1枚まで選び、山札の下に置く。",
-  "en": "{i:ea40} [(2)] When this card attacks, if \"Hammer of the Witch\" is in the climax area, you may pay the cost. If you do, choose 1 of your opponent's cost 1 or lower characters in the center stage, put it on the bottom of the deck, choose up to 1 of your opponent's characters in the center stage with the same card name as that character, and put it on the bottom of the deck.",
+  "en": "{i:ea40} [(2)] When this card attacks, if \"Hammer of the Witch\" is in the climax area, you may pay the cost. If you do, choose 1 of your opponent's cost 1 or lower characters in the center stage, put it on the bottom of their deck, choose up to 1 of your opponent's characters in the center stage with the same card name as that character, and put it on the bottom of their deck.",
   "box": "ability",
   "card": "FH/SE03-037"
  },
@@ -5143,7 +5143,7 @@
  {
   "id": "a:746",
   "jp": "{i:ea41} このカードのバトル中、このカードとバトル中のキャラが《悪魔》なら、 このカードのパワーを＋Ｘ。Ｘはそのキャラのレベル×1500に等しい。",
-  "en": "{i:ea41} During this card's battle, if this card's battle opponent is <<Demon>>, this card gets +X power. X is equal to that character's level x1500.",
+  "en": "{i:ea41} During this card's battle, if this card's battle opponent is a <<Demon>> character, this card gets +X power. X is equal to that character's level x1500.",
   "box": "ability",
   "card": "FH/SE03-041"
  },
@@ -5177,7 +5177,7 @@
  {
   "id": "a:751",
   "jp": "{i:ea40} [①] このカードがアタックした時、 クライマックス置場に「ギター狙撃」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは相手の前列のレベル1以下のキャラを1枚選び、山札の下に置く。",
-  "en": "{i:ea40} [(1)] When this card attacks, if \"Guitar Sniping\" is in the climax area, you may pay the cost. If you do, choose 1 of your opponent's level 1 or lower characters in the center stage, and put it on the bottom of the deck.",
+  "en": "{i:ea40} [(1)] When this card attacks, if \"Guitar Sniping\" is in the climax area, you may pay the cost. If you do, choose 1 of your opponent's level 1 or lower characters in the center stage, and put it on the bottom of their deck.",
   "box": "ability",
   "card": "MF/S13-093"
  },
@@ -5421,7 +5421,7 @@
  {
   "id": "a:786",
   "jp": "{i:ea40} [このカードを手札に戻す] このカードのバトル相手が{i:ea47}した時、 あなたのクライマックス置場に「サヨナラノツバサ」があるなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の前列の{i:ea45}しているキャラすべてを、手札に戻す。1枚以上手札に戻したなら、あなたは自分の手札の「三角関係 アルト」を1枚まで選び、キャラのいない枠に置く。",
-  "en": "{i:ea40} [Return this card to your hand] When this card's battle opponent becomes {i:ea47}, if \"The Wings of Goodbye\" is in your climax area, you may pay the cost. If you do, return all your {i:ea45} characters in the center stage to your hand. If you return 1 or more cards to your hand, choose up to 1 \"Alto, Love Triangle\" in your hand, and put it in an empty slot on the stage.",
+  "en": "{i:ea40} [Return this card to your hand] When this card's battle opponent becomes {i:ea47}, if \"The Wings of Goodbye\" is in your climax area, you may pay the cost. If you do, return all your {i:ea45} characters in the center stage to your hand. If you return 1 or more characters this way, choose up to 1 \"Alto, Love Triangle\" in your hand, and put it in an empty slot on the stage.",
   "box": "ability",
   "card": "MF/S13-057r"
  },
@@ -5771,7 +5771,7 @@
  {
   "id": "a:836",
   "jp": "{i:ea42} [あなたの《マスター》のキャラを2枚{i:ea46}する] あなたは相手の控え室のカードを1枚選び、山札の上に置く。",
-  "en": "{i:ea42} [{i:ea46} 2 of your <<Master>> characters] Choose 1 card in your opponent's waiting room, and put it on the top of the deck.",
+  "en": "{i:ea42} [{i:ea46} 2 of your <<Master>> characters] Choose 1 card in your opponent's waiting room, and put it on the top of their deck.",
   "box": "ability",
   "card": "FS/S03-055R"
  },
@@ -5792,7 +5792,7 @@
  {
   "id": "a:839",
   "jp": "{i:ea40} [②] あなたのクライマックス置場に「騎英の手綱」が置かれた時、 あなたはコストを払ってよい。 そうしたら、そのターン中、このカードは次の能力を得る。『{i:ea41} このカードがアタックする時、あなたはかわりに相手の後列のキャラを1枚選び、このカードはそのキャラを防御キャラとしてフロントアタックしてよい。』",
-  "en": "{i:ea40} [(2)] When \"Bellerophon: Bridle of Chivalry\" is placed in your climax area, you may pay the cost. If you do, this card gets the following ability until end of turn. \"{i:ea41} When this card attacks, you may instead choose 1 of your opponent's characters in the back stage, and this card front attacks with that character as the defending character.\"",
+  "en": "{i:ea40} [(2)] When \"Bellerophon: Bridle of Chivalry\" is placed in your climax area, you may pay the cost. If you do, this card gets the following ability until end of turn. \"{i:ea41} When this card attacks, you may instead choose 1 of your opponent's characters in the back stage, and have this card front attack with that character as the defending character.\"",
   "box": "ability",
   "card": "FS/S03-029S"
  },
@@ -5945,7 +5945,7 @@
  {
   "id": "a:861",
   "jp": "{i:ea41} このカードのバトル中、このカードとバトルしているキャラが《魔法》なら、 このカードのパワーを＋2000。",
-  "en": "{i:ea41} During this card's battle, if this card's battle opponent is <<Magic>>, this card gets +2000 power.",
+  "en": "{i:ea41} During this card's battle, if this card's battle opponent is a <<Magic>> character, this card gets +2000 power.",
   "box": "ability",
   "card": "FS/S03-015"
  },
@@ -5980,7 +5980,7 @@
  {
   "id": "a:866",
   "jp": "あなたは自分の手札の自分のレベル＋1以下のレベルのカード名に「セイバー」を含むキャラを1枚まで選び、舞台の好きな枠に置く。",
-  "en": "Choose up to 1 character with \"Saber\" in the card name in your hand with a level equal to or lower than your level +1, and put it in any slot on the stage.",
+  "en": "Choose up to 1 character in your hand with \"Saber\" in the card name and a level equal to or lower than your level +1, and put it in any slot on the stage.",
   "box": "ability",
   "card": "FS/S03-020"
  },
@@ -6315,7 +6315,7 @@
  {
   "id": "a:914",
   "jp": "{i:ea42} [⑤ このカードを{i:ea46}する] あなたは相手の前列のレベル2以下のキャラを1枚選び、山札の下に置く。あなたは自分の山札を見てそのキャラと同じカード名のキャラを1枚まで選び、舞台の好きな枠に置く。その山札をシャッフルする。",
-  "en": "{i:ea42} [(5) {i:ea46} this card] Choose 1 of your opponent's level 2 or lower characters in the center stage, and put it on the bottom of the deck. Search your deck for up to 1 character with the same card name as that character, put it in any slot on the stage, and shuffle your deck.",
+  "en": "{i:ea42} [(5) {i:ea46} this card] Choose 1 of your opponent's level 2 or lower characters in the center stage, and put it on the bottom of their deck. Search your deck for up to 1 character with the same card name as that character, put it in any slot on the stage, and shuffle your deck.",
   "box": "ability",
   "card": "FS/S03-090"
  },
@@ -6688,7 +6688,7 @@
  {
   "id": "a:968",
   "jp": "{i:ea40} このカードがアタックした時、 クライマックス置場に「シャーロックの膝枕」があるなら、 あなたは相手の控え室のカードを1枚まで選び、山札の上に置き、そのターン中、このカードのパワーを＋3000。",
-  "en": "{i:ea40} When this card attacks, if \"Sherlock's Lap Pillow\" is in the climax area, choose up to 1 card in your opponent's waiting room, put it on the top of the deck, and this card gets +3000 power until end of turn.",
+  "en": "{i:ea40} When this card attacks, if \"Sherlock's Lap Pillow\" is in the climax area, choose up to 1 card in your opponent's waiting room, put it on the top of their deck, and this card gets +3000 power until end of turn.",
   "box": "ability",
   "card": "MK/S11-052"
  },
@@ -6764,7 +6764,7 @@
  {
   "id": "a:979",
   "jp": "{i:ea40} [①] このカードとバトル中のキャラが{i:ea47}した時、 あなたはコストを払ってよい。 そうしたら、あなたは相手の控え室のカードを1枚選び、山札の上に置く。",
-  "en": "{i:ea40} [(1)] When this card's battle opponent becomes {i:ea47}, you may pay the cost. If you do, choose 1 card in your opponent's waiting room, and put it on the top of the deck.",
+  "en": "{i:ea40} [(1)] When this card's battle opponent becomes {i:ea47}, you may pay the cost. If you do, choose 1 card in your opponent's waiting room, and put it on the top of their deck.",
   "box": "ability"
  },
  {
@@ -7042,7 +7042,7 @@
  {
   "id": "a:1019",
   "jp": "{i:ea40} [①] このカードのバトル相手が{i:ea47}した時、 あなたはコストを払ってよい。 そうしたら、あなたは相手の控え室のカードを1枚選び、山札の上に置く。",
-  "en": "{i:ea40} [(1)] When this card's battle opponent becomes {i:ea47}, you may pay the cost. If you do, choose 1 card in your opponent's waiting room, and put it on the top of the deck.",
+  "en": "{i:ea40} [(1)] When this card's battle opponent becomes {i:ea47}, you may pay the cost. If you do, choose 1 card in your opponent's waiting room, and put it on the top of their deck.",
   "box": "ability",
   "card": "MK/S11-056"
  },
@@ -7209,7 +7209,7 @@
  {
   "id": "a:1046",
   "jp": "{i:ea40} あなたのキャラがダイレクトアタックした時、 あなたは自分のキャラを1枚選び、そのターン中、パワーを＋500。",
-  "en": "{i:ea40} When your character direct attacks, choose 1 of your characters, and that character gets +500 power until end of turn.",
+  "en": "{i:ea40} When 1 of your characters makes a direct attack, choose 1 of your characters, and that character gets +500 power until end of turn.",
   "box": "ability",
   "card": "MF/S13-013"
  },
@@ -7452,7 +7452,7 @@
  {
   "id": "a:1083",
   "jp": "{i:ea40} [②] あなたのクライマックス置場に「ゴッドイーター」が置かれた時、 あなたはコストを払ってよい。 そうしたら、そのターン中、このカードは次の能力を得る。『{i:ea41} このカードがアタックする時、あなたはかわりに相手の後列のキャラを1枚選び、このカードはそのキャラを防御キャラとしてフロントアタックしてよい。』",
-  "en": "{i:ea40} [(2)] When \"God Eater\" is placed in your climax area, you may pay the cost. If you do, this card gets the following ability until end of turn. \"{i:ea41} When this card attacks, you may instead choose 1 of your opponent's characters in the back stage, and this card front attacks with that character as the defending character.\"",
+  "en": "{i:ea40} [(2)] When \"God Eater\" is placed in your climax area, you may pay the cost. If you do, this card gets the following ability until end of turn. \"{i:ea41} When this card attacks, you may instead choose 1 of your opponent's characters in the back stage, and have this card front attack with that character as the defending character.\"",
   "box": "ability",
   "card": "BN/WSP-019"
  },
@@ -7508,7 +7508,7 @@
  {
   "id": "a:1091",
   "jp": "{i:ea40} チェンジ [② 手札を1枚控え室に置き、このカードを思い出にする] あなたのクライマックスフェイズの始めに、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室のカード名に「ギル」を含むキャラを1枚選び、このカードがいた枠に置く。",
-  "en": "{i:ea40} Change [(2) Discard a card from your hand to the waiting room, and put this card into your memory] At the beginning of your climax phase, you may pay the cost. If you do, choose 1 character with \"Gil\" in the card name in your waiting room, and put it in the slot this card was in.",
+  "en": "{i:ea40} Change [(2) Discard a card from your hand to the waiting room, and put this card into your memory] At the beginning of your climax phase, you may pay the cost. If you do, choose 1 character in your waiting room with \"Gil\" in the card name, and put it in the slot this card was in.",
   "box": "ability",
   "card": "BN/WSP-046"
  },
@@ -7536,7 +7536,7 @@
  {
   "id": "a:1096",
   "jp": "あなたは自分の{i:ea45}している《魔法》のキャラを1枚選び{i:ea46}する。そうしたら、あなたは相手の前列のレベル3以下のキャラを1枚選び、山札の下に置く。",
-  "en": "Choose 1 of your {i:ea45} <<Magic>> characters, and {i:ea46} it. If you do, choose 1 of your opponent's level 3 or lower characters in the center stage, and put it on the bottom of the deck.",
+  "en": "Choose 1 of your {i:ea45} <<Magic>> characters, and {i:ea46} it. If you do, choose 1 of your opponent's level 3 or lower characters in the center stage, and put it on the bottom of their deck.",
   "box": "ability",
   "card": "BN/WSP-052"
  }

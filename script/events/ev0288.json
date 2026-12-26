@@ -136,7 +136,7 @@
  {
   "id": "ev0288-60",
   "jp": "ビーッ　ビーッ　カジデス！　カジデス！\\nビーッ　ビーッ　かじです！　かじです！",
-  "en": "BEEP! BEEP! THIS IS A FIRE! THIS IS A FIRE! Beep! Beep! This is a fire! This is a fire!",
+  "en": "BEEP! BEEP! FIRE! FIRE! Beep! Beep! Fire! Fire!",
   "box": "message",
   "speaker": "火災警報器音声"
  },
@@ -271,7 +271,7 @@
  {
   "id": "ev0288-90",
   "jp": "そのキャラなら知ってるよ。\\n{eg}、クオリティ高いね！",
-  "en": "I know that character. That's really high quality, {eg}!",
+  "en": "I know that character. You really nailed it, {eg}!",
   "box": "message"
  },
  {

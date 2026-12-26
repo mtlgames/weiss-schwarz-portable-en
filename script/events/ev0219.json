@@ -71,7 +71,7 @@
  {
   "id": "ev0219-37",
   "jp": "いや、いいって。\\nそれより、初詣行かないか？",
-  "en": "Nah, it's fine. More importantly, want to go on the first shrine visit of the year?",
+  "en": "Nah, it's fine. Anyway, want to go make our first shrine visit of the year?",
   "box": "message",
   "speaker": "岸"
  },
@@ -169,7 +169,7 @@
  {
   "id": "ev0219-61",
   "jp": "（こうして、僕たちは学園の北東に位置する、\\n　龍峯神社で参拝を済ませた。）",
-  "en": "(And so we paid our respects at Tatsumine Shrine, on the northeast side of the academy.)",
+  "en": "(And so we paid our respects at Tatsumine Shrine, which lies northeast of the academy.)",
   "box": "message"
  },
  {
@@ -345,7 +345,7 @@
  {
   "id": "ev0219-104",
   "jp": "（さて、帰ったら、昨日食べ損ねた\\n　そばでも食べるかな‥‥。）",
-  "en": "(Now then, maybe I'll go home and eat the New Year's Eve soba I missed out on yesterday...)",
+  "en": "(Now then, maybe I'll head back and eat the New Year's Eve soba I missed out on yesterday...)",
   "box": "message"
  },
  {

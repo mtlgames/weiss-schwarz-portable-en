@@ -51,7 +51,7 @@
  {
   "id": "ev0066-32",
   "jp": "で、どうする？\\n外出許可は３人分取っておいたけど、どこ行こっか？",
-  "en": "So, what's the plan? I got us permission to leave campus for three. Where do you want to go?",
+  "en": "So, what's the plan? I got permission for all three of us to leave campus. Where do you want to go?",
   "box": "message"
  },
  {
@@ -131,7 +131,7 @@
  {
   "id": "ev0066-54",
   "jp": "いや、双子でもけっこう違うんだなって思ってさ。",
-  "en": "Oh, I was just thinking you two are pretty different, even for twins.",
+  "en": "Oh, I was just thinking how different you two are, even though you're twins.",
   "box": "message"
  },
  {
@@ -164,7 +164,7 @@
  {
   "id": "ev0066-62",
   "jp": "え、えーと‥‥。\\n（なんつー進退窮まる質問すんだよ～！？）",
-  "en": "U-Umm... (What kind of no-way-out question is thaaat!?)",
+  "en": "U-Umm... (How am I supposed to answer thaaat!?)",
   "box": "message"
  },
  {
