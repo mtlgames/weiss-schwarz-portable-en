@@ -5,7 +5,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py [weiss|schwarz]` -> build/wsp_boost_weiss_en.iso, build/wsp_boost_schwarz_en.iso (checks the dumps against `rom.sha1` first)
 - Marker:   `python -X utf8 tools/build.py weiss --marker` -> build/marker_weiss.iso: every string is a tag (`work/marker.tsv`) filled to its box's full width; `tools/debug/boxshots.py` shoots every box on it
-- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this); `check.py inserted` also builds both ISOs and verifies them byte for byte (`tools/verify.py`; the build needs ffmpeg with libx264)
+- Pictures: `tools/gfx.py` (tables in `gfx/`), `tools/rects.py` (lettering left outside a label rect; `rects.py sheet OUT.png`), `tools/textures.py`, `tools/movies.py`
 - Reviews:  `tools/review.py` (batches, story, recheck, rulings, minors; by the review agent), `tools/findings.py` (ledger `docs/findings.tsv`: no Critical/Important finding may stay open), `check.py translated` proves the whole text side
 - Text fit: `python -X utf8 tools/fit.py` (width gate, budgets in `docs/boxes.tsv`; `fit.py show GROUP`), `tools/batches.py` (translation batches: split, check, merge, `fit "text" --id ID`)
 - Extract:  `python -X utf8 tools/extract.py` (game text -> script/*.json, keeps the English; `docs/re/text.md`)

@@ -2,20 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started (phases 1-6 done 2026-12-27). All 29,788 entries and 82 scene lines
-  (`script/scene_lines.json`) are in English, and every surveyed picture and card is drawn in English. Phase 6's outside
-  review failed twice; every Critical and Important point of both is fixed. The second one's: card effects now find the
-  same cards as in the original (D30), and the ledger and the check notice a changed speaker, scene line or chapter. None
-  of the 1,096 Critical and Important findings (`docs/findings.tsv`) is open. `python -X utf8 tools/check.py translated`
-  proves it.
-- **Next, in phase 7:**
-  1. Put the drawn pictures in (below).
-  2. Work through `docs/polish.md`: 1,600 Minor review notes, most with a ready wording. The reviews are older than some
-     fixes, so read the current line first. A text change makes the card pictures (`cards.py draw`), the chapter files
-     (`batches.py chapters`, then `qa_gate.py init`) and their verdicts stale: do all text first, then `review.py recheck`.
-     It can also open a finding again: `findings.py check`, `settle`, then `review.py rulings`.
-  3. Run the skill's `rectcover.py` on the redrawn pictures. The outside review counted 125 rows in 45 textures where old
-     lettering may stick out (such as `gfx/battle_10280.tsv:26`); none has been looked at.
+- **Phase:** 8. QA in the emulator: not started (phases 1-7 done 2026-12-27). Both ISOs build with all text, pictures,
+  cards, climax movies, save icons and disc pictures in English. `python -X utf8 tools/check.py inserted` proves it: a
+  fresh build verified against the originals byte for byte, no lettering outside a label rect (`gfx/rects_ok.tsv` lists
+  the looked-at art edges), `docs/polish.md` fully ticked, the story pass current, and none of the 1,142 Critical and
+  Important findings (`docs/findings.tsv`) open.
+- **Next, in phase 8:** smoke both, then routes with the debug tool, contact sheets and visual-QA verdicts. The new
+  pictures and movies have only been checked as files and by the smoke boot, never looked at in the game. After a text
+  change: `batches.py chapters`, `qa_gate.py init`, `review.py recheck`, and `review_changes.py <commit>` reads the edits.
 - **Review coverage:** 118 short strings (89 traits, 26 search keys, 3 names) were read only in the story pass and by the
   lint, not in a line-by-line batch review.
 - **Done:** recon, debug tool, byte-identical repack, extraction, engine work and marker build. Notes start at
@@ -23,14 +17,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Insert side:** `tools/build.py` puts `script/` into the Lua constants, BIN tables and EBOOT of both editions
   (`insert.py`, `ebootw.py`), with a narrower Latin font (`gamefont.py`), line breaks at spaces, whole ability texts and
   a fixed name slot. Proven with every string replaced: both marker ISOs boot, 33/33 scenes load, and
-  `tests/test_insert.py` follows every reference in both EBOOTs to its new string. It does not insert pictures yet. The
-  English build of both editions passes the smoke boot; four menus and five scenes were looked at on Weiss, not more.
-- **Pictures to insert:** `work/gfx/en/<key>.png`, made again by `gfx.py pngs`, `gfx.py draw <every group in gfx/>` and
-  `cards.py draw` (40 s). Each goes to every copy of its GIM (`work/gim/index.tsv`); large cards are RGB565 without a
-  palette, and `gim.py` can't encode 1,241 images of such formats yet. Keys `png_*` are the disc pictures and save icons
-  (offsets in the two packs are in the key). The 15 climax movies need the English card in their last second (D22;
-  method: `platform-psp.md`, Video).
-- **Font icons:** {i:ea40} 自, {i:ea41} 永, {i:ea42} 起 are Japanese letters: redraw them in `gamefont.py` as AUTO, CONT, ACT.
+  `tests/test_insert.py` follows every reference in both EBOOTs to its new string. `textures.py` encodes the drawn
+  pictures into every copy of their GIM, `movies.py` letters the 15 climax movies (ffmpeg with libx264; D22). The
+  ability icons of card text are pictures (`FONTPICT`, already English), not font glyphs. Text screens seen before the
+  pictures went in: four menus and five scenes on Weiss.
 - **Boxes:** 63 text groups measured, budgets in `docs/boxes.tsv`, a shot of each in `docs/boxes/`. One of them,
   `rival-label`, was never seen drawn: its limit comes from the memory slot it is copied to.
 - **Rules the check enforces:**

@@ -28,9 +28,11 @@ file index depends on that naming, so phase 4 must reproduce it exactly or re-ma
 | Save icons | 22 PNGs in two packs (`149c89eb`, `9d22277c`) | same logo |
 | Climax movies | 15 PSMF in VOICE (480x272, 6-20 s) | most end on a card image with its Japanese text |
 
-All of it is drawn in English or listed with a reason in `gfx/kept.tsv`, except the movies (D22 in `docs/decisions.md`):
+All of it is drawn in English or listed with a reason in `gfx/kept.tsv`:
 UI, signs, disc pictures and save icons from the tables in `gfx/` (`tools/gfx.py`), the cards from their strings
-(`tools/cards.py`: large and medium pictures and the climax animations; 32x32 stays, nothing on it is readable). Six
+(`tools/cards.py`: large and medium pictures and the climax animations; 32x32 stays, nothing on it is readable). The
+build encodes them back into every copy (`tools/textures.py`) and letters the card at the end of each climax movie
+(`tools/movies.py`, needs ffmpeg with libx264; D22). Six
 tutorial pictures show tilted cards (`ASKEW` in `cards.py`: which card lies where); every other texture of a card's size
 that belongs to no card is listed with a reason in `gfx/not_cards.tsv`, and `cards.py check` fails on one that is not.
 
