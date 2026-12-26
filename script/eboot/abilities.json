@@ -3727,7 +3727,7 @@
  {
   "id": "a:540",
   "jp": "{i:ea41} 他のあなたのカード名に「愛」か「舞」を含むキャラすべてに、パワーを＋500し、『{i:ea40} アンコール ［②］』を与える。",
-  "en": "{i:ea41} All your other characters with the word \"Ai\" or \"Mai\" in the card name (also \"Kud, Cute Girlfriend\", \"Cinque, Bomber of Dancing Blades\" and \"Sheryl, Alto's Sickbed Visit\", but not \"Ai-kun\") get +500 power and \"{i:ea40} Encore [(2)]\".",
+  "en": "{i:ea41} All your other characters with the word \"Ai\" or \"Mai\" in the card name (also \"Kud, Cute Girlfriend\", \"Cinque, Bomber of Dancing Blades\", \"Sheryl, Alto's Sickbed Visit\", \"Maika Tsuchimikado\" and \"Fujimaki & Oyama\", but not \"Ai-kun\") get +500 power and \"{i:ea40} Encore [(2)]\".",
   "box": "ability",
   "card": "IM/SE04-19"
  },

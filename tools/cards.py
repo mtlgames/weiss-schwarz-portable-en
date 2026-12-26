@@ -67,23 +67,31 @@ CARD_SIZES = {(128, 128), (128, 512), (256, 256), (256, 512), (512, 512)}
 
 @functools.cache
 def deck():
-    """{code: {name, flavor, type, traits, abilities, jp: the Japanese flavor and abilities}} in English."""
+    """{code: {name, flavor, type, traits, abilities, jp: the Japanese flavor and abilities, jp_name, jp_traits}} in
+    English."""
     elf = eboot.Elf(eboot.load())
     refs = elf.refs()
-    english = {}  # by the Japanese: a text that occurs twice has one entry, under the first place's id
+    # by the Japanese: a text that occurs twice has one entry, under the first place's id. What it is drawn as comes
+    # first: 愛 is the trait "Love" and the searched name "Ai", which no card face prints.
+    english, roles = {}, {}
     for path in (ROOT / "script").rglob("*.json"):
-        english.update((e["jp"], e["en"]) for e in json.loads(path.read_text(encoding="utf-8")))
+        for e in json.loads(path.read_text(encoding="utf-8")):
+            if e.get("box") != "key":
+                english[e["jp"]] = roles[e.get("box"), e["jp"]] = e["en"]
     rules = [textcodec.decode(raw) for raw, _ in eboot.abilities(elf, refs)]
     out = {}
     for at, fields in eboot.cards(elf, refs):
         _, code, name, _, kind, _, *traits, flavor = (textcodec.decode(elf.cstr(f)).strip("　") for f in fields)
         own = [rules[n - 1] for n in struct.unpack_from("<4h", elf.data, elf.offset(at) + 0x2C) if n > 0]
 
-        def text(jp):
-            return english.get(jp, jp)  # not in script/: already Latin
+        def text(jp, box):
+            return roles.get((box, jp)) or english.get(jp, jp)  # not in script/: already Latin
 
-        out[code] = {"name": text(name), "flavor": text(flavor), "traits": [text(t) for t in traits if t],
-                     "type": kind, "abilities": [text(r) for r in own], "jp": (flavor, own)}
+        traits = [t for t in traits if t]
+        out[code] = {"name": text(name, "card-name"), "flavor": text(flavor, "card-flavor"),
+                     "traits": [text(t, "card-trait") for t in traits], "type": kind,
+                     "abilities": [text(r, "ability") for r in own], "jp": (flavor, own), "jp_name": name,
+                     "jp_traits": traits}
     return out
 
 
@@ -249,6 +257,10 @@ def letter(im, code, k=1, left=0, bottom=None, quote=True):
     flavor, ability = heights(card["jp"], inside)
     if not quote:  # other parts of the animation lie right above
         ability = min(ability, 29)
+    elif ability:  # a long English text gets a taller panel, not smaller letters than 4.5 px
+        f = font("FiraSansExtraCondensed-Medium.ttf", round(4.5 * SS))
+        rows = sum(len(wrapped(plain(a), f, (inside - 4) * SS)) for a in card["abilities"])
+        ability = max(ability, int(rows * 4.5 * 0.98) + 3)
     plate(im, box(*name))
     one_line(im, box(*name), spelled(card["name"]), "Grenze-wght.ttf", 11 * k, (255, 255, 255), (40, 24, 40))
     for place, trait in zip([(86, 17, 37, 7), (128, 17, 37, 7)][2 - len(card["traits"]):], card["traits"]):
