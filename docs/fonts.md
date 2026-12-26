@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `fonts/FiraSansCondensed-Medium.ttf` | https://github.com/google/fonts/tree/main/ofl/firasanscondensed, 4.203 | OFL 1.1 (`fonts/FiraSansCondensed-OFL.txt`) | yes, as rendered glyphs | the ASCII letters of the game's five glyph fonts (`tools/gamefont.py`) | drawn at 13 px into 16-level bitmaps |

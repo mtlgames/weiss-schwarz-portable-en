@@ -4,7 +4,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py [weiss|schwarz]` -> build/wsp_boost_weiss_en.iso, build/wsp_boost_schwarz_en.iso (checks the dumps against `rom.sha1` first)
+- Marker:   `python -X utf8 tools/build.py weiss --marker` -> build/marker_weiss.iso: every string is a tag (`work/marker.tsv`) filled to its box's full width; `tools/debug/boxshots.py` shoots every box on it
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Text fit: `python -X utf8 tools/fit.py` (width gate, budgets in `docs/boxes.tsv`; `fit.py show GROUP`), `tools/batches.py` (translation batches: split, check, merge, `fit "text" --id ID`)
 - Extract:  `python -X utf8 tools/extract.py` (game text -> script/*.json, keeps the English; `docs/re/text.md`)
 - Smoke:    `python -X utf8 tools/smoke.py [weiss|schwarz]` (emu.py --smoke on each built ISO, side by side)
 - Emulator: `python -X utf8 tools/skill.py emu.py <iso> --out work/qa/<name> --route-str "2400 -;6 start;300 -" --sheet` (never pipe it: the exit code is the result)

@@ -1,0 +1,195 @@
+"""Phase 5: a build with every string replaced (the marker build) reads the new text wherever the game read the old one."""
+import re
+import struct
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import bin_format
+import brp
+import eboot
+import ebootw
+import extract
+import fit
+import fontboxes
+import gamefont
+import insert
+import luac
+import luatext
+import textcodec
+from editions import EDITIONS
+
+pytestmark = pytest.mark.skipif(not all(e["rom"].is_file() for e in EDITIONS.values()), reason="needs both dumps")
+
+
+@pytest.fixture(scope="module")
+def texts():
+    """{Japanese: marker text}; the same as insert.marker(), which also writes a file."""
+    table, out = fit.budgets(), {}
+    script = extract.existing()
+    for n, e in enumerate(e for name in sorted(script) for e in script[name]):
+        if e["box"] not in insert.KEEP_BOXES:
+            out[e["jp"]] = fit.ruler(e, insert.tag(n), table) or insert.marker_text(e, insert.tag(n))
+    return out
+
+
+def expected(texts, raw):
+    text = texts.get(textcodec.decode(raw))
+    return raw if text is None else textcodec.encode(insert.drawable(text))
+
+
+# ---- EBOOT
+
+@pytest.fixture(scope="module", params=sorted(EDITIONS))
+def patched(request, texts):
+    old = eboot.Elf(eboot.load(request.param))
+    writer = insert.executable(request.param, texts)
+    return old, old.refs(), eboot.Elf(writer.finish())
+
+
+def address(elf, ref):
+    """What a reference points at, from the words of the code themselves."""
+    if ref[0] == "32":
+        return elf.word(ref[1])
+    low = elf.word(ref[2]) & 0xFFFF
+    return ((elf.word(ref[1]) & 0xFFFF) << 16) + (low - 0x10000 if low & 0x8000 else low)
+
+
+def text_at(elf, vaddr):
+    """The string at an address, the blob behind .bss included (Elf.cstr knows the first segment only)."""
+    start = elf.offset(vaddr)
+    return elf.data[start:elf.data.index(0, start)]
+
+
+def test_every_reference_reads_the_new_string(patched, texts):
+    old, refs, new = patched
+    pieces, seen = eboot.pieces_of_abilities(refs), 0
+    for at, raw in eboot.strings(old, refs).items():
+        if at in pieces:
+            continue
+        for ref in refs[at]:
+            assert address(old, ref) == at
+            assert text_at(new, address(new, ref)) == expected(texts, raw), (hex(at), ref)
+            seen += 1
+    assert seen > 3000
+
+
+def test_a_string_reached_through_several_luis(patched, texts):
+    """The install dialogue: four branches load the high half, one instruction adds the low half."""
+    old, refs, new = patched
+    assert len({ref[1] for ref in refs[0x10C648]}) == 4 and len({ref[2] for ref in refs[0x10C648]}) == 1
+    assert {text_at(new, address(new, ref)) for ref in refs[0x10C648]} == {expected(texts, old.cstr(0x10C648))}
+
+
+def test_abilities_are_whole_texts(patched, texts):
+    old, refs, new = patched
+    for k, (raw, _) in enumerate(eboot.abilities(old, refs)):
+        assert text_at(new, new.word(ebootw.TABLE + 4 * k)) == expected(texts, raw)
+
+
+def test_keywords_stay(patched):
+    """Card searches compare them with the scripts' own copies."""
+    old, _, new = patched
+    for at in range(*eboot.KEYWORDS, 4):
+        assert text_at(new, new.word(at)) == old.cstr(old.word(at))
+    scripts = {e["jp"] for es in extract.existing().values() for e in es if e["box"] in insert.JAPANESE}
+    assert not scripts & set(insert.english(extract.existing()))
+
+
+def test_code_changes_only_where_meant(patched):
+    old, refs, new = patched
+    changed = {at for at in range(0, eboot.TEXT[0] & ~3, 4) if old.word(at) != new.word(at)}
+    meant = {at for at, _, _ in ebootw.WRAP} | {ebootw.NAME_SLOT[0]} | set(range(0x1BDE8, 0x1BE98, 4))
+    meant |= {at for found in refs.values() for ref in found for at in ref[1:]}
+    assert changed <= meant, sorted(map(hex, changed - meant))
+    assert all(new.word(at) == word for at, _, word in (*ebootw.WRAP, ebootw.NAME_SLOT))
+
+
+# ---- archive
+
+@pytest.fixture(scope="module")
+def archive(texts):
+    files, names = extract.load()
+    return files, names, insert.archive(texts)
+
+
+def test_tables_and_scripts_hold_the_new_strings(archive, texts):
+    files, _, changed = archive
+    replaced = 0
+    for h, (data, kind) in files.items():
+        new = changed.get(h, data)
+        if kind == "luac":
+            pairs = [(a["const"], b["const"]) for a, b in zip(luac.functions(luac.parse(data)),
+                                                              luac.functions(luac.parse(new)), strict=True)]
+            pairs = [([v for t, v in a if t == 4], [v for t, v in b if t == 4]) for a, b in pairs]
+        elif kind in ("bin", "gz.BIN"):
+            pairs = [(a, b) for (_, _, a), (_, _, b) in zip(bin_format.pools(data), bin_format.pools(new), strict=True)]
+        else:
+            continue
+        for old_strings, new_strings in pairs:
+            for a, b in zip(old_strings, new_strings, strict=True):
+                assert b == (expected(texts, a) if luatext.japanese(a) else a)
+                replaced += a != b
+    assert replaced > 30000
+
+
+def test_listings_give_the_new_lengths(archive):
+    """X/Y.BXI names each table with its unpacked length; the loader reads that many bytes."""
+    files, names, changed = archive
+    checked = 0
+    for h, new in changed.items():
+        parent = brp.name_hash(names.get(h, "").rsplit("/", 1)[0] + ".BXI")
+        if files[h][1] == "luac" or parent not in changed or parent == h:
+            continue
+        records = list(insert.LISTED.finditer(changed[parent]))
+        assert struct.unpack_from("<I", changed[parent], records[-1].end() - 4)[0] == len(new), names[h]
+        checked += 1
+    assert checked > 10
+
+
+# ---- font and boxes
+
+def test_fonts_only_change_the_latin_letters(archive):
+    files, _, changed = archive
+    for name in gamefont.FONTS:
+        h = brp.name_hash(name)
+        (height, old), (_, new) = gamefont.load(files[h][0]), gamefont.load(changed[h])
+        assert len(files[h][0]) == len(changed[h])
+        assert {c for c in old if old[c] != new[c]} <= {*map(ord, gamefont.ASCII), *gamefont.ALIASES}
+        assert all(len(pixels) == width * height for width, pixels in new.values())
+        assert set(map(ord, gamefont.ASCII)) <= set(new)
+
+
+def test_budgets_stay_inside_the_games_canvases(archive):
+    """The engine draws into a canvas per box and wraps or cuts there, so a budget is never wider."""
+    files, names, _ = archive
+    table, seen = fit.budgets(), set()
+    for box, records in fontboxes.boxes(files, names).items():
+        group = fit.named_group(box)
+        if group not in table or group in fit.PAGE_LIMITS:
+            continue
+        for screen, _, width, _, _ in records:
+            assert table[group][0] <= width, (group, screen, box)
+        seen.add(group)
+    assert len(seen) > 40
+    sizes = {b: min(r[2] for r in records) for b, records in fontboxes.boxes(files, names).items()}
+    assert fit.PAGE_LIMITS["profile-data"] == tuple(sizes[f"CARD_{n}TEXT"] for n in ("BIRTH", "BLOOD", "CLASS"))
+
+
+def test_names_kept_in_ram_fit_their_slot():
+    """FONT TEXTRAMSET copies a drawn name into 256 x 16 pixels without a check: a wider one overwrites the heap."""
+    table = fit.budgets()
+    assert all(table[g][0] <= 256 for g in ("deck-name", "trial-deck", "rival-label", "rival-name"))
+
+
+def test_layout_breaks_at_spaces():
+    assert fit.rows("aa bb", fit.width("aa bb")) == ["aa bb"]
+    assert fit.rows("aa bb", fit.width("aa bb") - 1) == ["aa", "bb"]
+    assert fit.rows("aa  bb", fit.width("aa")) == ["aa", "bb"]
+    table = {"dialogue": (100, 2)}
+    assert fit.faults("W" * 40, "dialogue", table) and not fit.faults("Hi there", "dialogue", table)
+    assert re.match("page 1 takes 3 rows", fit.faults("a{br}b{br}c", "dialogue", table)[0])
+    assert fit.faults("November 12{page}Type AB{page}Class 2-3", "profile-data", {"profile-data": (64, 1)}) == []

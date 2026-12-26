@@ -1,0 +1,250 @@
+"""Write English into the plain EBOOT ELF, patch its code, re-sign it (docs/re/text.md, EBOOT).
+
+Strings: every text string is reached only through its start, from pointer words or lui/addiu pairs. A replaced string
+gives its slot to a pool; new strings take the pool first, then a blob behind .bss (the data segment gets file bytes
+for .bss and the blob; sections and relocations move back in the file).
+
+Abilities: the game joins up to 11 numbered pieces per ability (function 0x1bde8). The patched function returns one
+whole string per ability record from TABLE, so an ability is written as one text. The keyword pieces stay: card
+searches compare them, and nothing draws them any more.
+
+Line breaks: the renderer keeps a run of digits on one line (0x134d4-0x134f4). The run is widened to every character
+from "!" to "~", so English breaks at spaces.
+
+The same code was worked out for the sequel (weiss-schwarz-portable-second-turn-en, tools/ebootw.py)."""
+import os
+import struct
+import sys
+import tempfile
+from pathlib import Path
+
+import eboot
+
+BLOB_MAX = 0x80000
+TABLE = eboot.KEYWORDS[1]  # the piece pointers behind the keywords: one relocated word per record fits
+WRAP = [  # address, old instruction, new instruction
+    (0x134C4, 0x52A00017, 0),  # beql s5, zero, 0x13524 -> nop: not only after a character of the no-line-start list
+    (0x134D4, 0x28A60030, 0x28A60021),  # slti a2, char, '0' -> '!'
+    (0x134DC, 0x28A5003A, 0x28A5007F),  # slti a1, char, '9' + 1 -> '~' + 1
+    (0x134EC, 0x28A60030, 0x28A60021),  # the same two for the character before
+    (0x134F4, 0x28A5003A, 0x28A5007F),
+    (0x1351C, 0x28A60030, 0x28A60021),  # and the first one again, in the loop's delay slot
+    # a space that doesn't fit stays at the end of its row instead of opening the next one; the code sits in the tail
+    # of 0x1BDE8, which _ability_code() replaces
+    (0x10E24, 0x16400012, 0x16402CC1),  # glyph does not fit: bnez s2, 0x10E70 -> 0x1C12C
+    (0x1C12C, 0x02201025, 0x96840000),  # lhu a0, 0(s4)
+    (0x1C130, 0x8FB00004, 0x34050020),  # ori a1, zero, ' '
+    (0x1C134, 0x8FB10008, 0x1485D34E),  # bne a0, a1, 0x10E70: end the row
+    (0x1C138, 0x8FB2000C, 0x34050008),  # ori a1, zero, 8
+    (0x1C13C, 0x8FBF0010, 0x1000D33B),  # b 0x10E2C: go on as if it fitted
+    (0x1C140, 0x03E00008, 0),
+]
+# FONT TEXTRAMSET keeps a drawn name for the fight: {count, width, 16 characters, 4,096 pixels}, sizes unchecked.
+# A longer deck name ran on into its picture, so copy 16 characters whatever the length (only the player's own name
+# is ever read back as text). The picture's 256 by 16 pixels stay a limit: fit.py's name boxes are all narrower.
+NAME_SLOT = (0x109C8, 0x02313021, 0x24060020)  # addu a2, s1, s1 -> li a2, 32
+
+
+class Writer:
+    def __init__(self, data):
+        self.elf = eboot.Elf(data)
+        self.orig = data
+        self.data = bytearray(data)
+        self.refs = self.elf.refs()
+        self.log = []  # (file offset, expected old bytes, new bytes, what)
+        self.free = []  # [start, end) vaddrs of the pool
+        self.known = {}  # bytes -> vaddr
+        self.blob = bytearray()
+        bss = self.elf.segments[1]
+        self.blob_at = (bss[2] + bss[5] + 15) // 16 * 16
+        self.uses = {}  # lui vaddr -> how many different targets it serves
+        for target, found in self.refs.items():
+            for ref in found:
+                if ref[0] == "hi":
+                    self.uses.setdefault(ref[1], set()).add(target)
+
+    def put(self, vaddr, new, what, old=None):
+        off = self.elf.offset(vaddr)
+        before = self.orig[off:off + len(new)]
+        if old is not None and before != old:
+            raise ValueError(f"{what}: {vaddr:#x} holds {before.hex()}, expected {old.hex()}")
+        self.log.append((off, before, bytes(new), what))
+        self.data[off:off + len(new)] = new
+
+    def word(self, vaddr, value, what, old=None):
+        self.put(vaddr, struct.pack("<I", value & 0xFFFFFFFF), what, None if old is None else struct.pack("<I", old))
+
+    # strings
+    def slot(self, vaddr):
+        """Bytes at a string's place, its terminator and the zeros up to the next word boundary included."""
+        end = self.elf.image.index(0, vaddr) + 1
+        while end % 4 and not self.elf.image[end]:
+            end += 1
+        return end - vaddr
+
+    def release(self, vaddrs):
+        """Give the strings' slots to the pool, cleared: no Japanese stays behind."""
+        spans = []
+        for start in sorted(vaddrs):
+            end = start + self.slot(start)
+            if spans and start <= spans[-1][1]:
+                spans[-1][1] = max(end, spans[-1][1])
+            else:
+                spans.append([start, end])
+        for start, end in spans:
+            self.put(start, bytes(end - start), "pool")
+        self.free = spans
+
+    def place(self, raw, window=None):
+        """The vaddr of the string `raw`, stored once; with a window, in the pool inside those [start, end) vaddrs."""
+        if raw not in self.known or window and not window[0] <= self.known[raw] < window[1]:
+            need = len(raw) + 1
+            start, end = window or (0, 1 << 32)
+            best = min((r for r in self.free if r[1] - r[0] >= need and start <= r[0] < end),
+                       key=lambda r: r[1] - r[0], default=None)
+            if best:
+                self.known[raw] = best[0]
+                self.put(best[0], raw + b"\0", "string")
+                best[0] += need
+            elif window:
+                raise ValueError(f"no room for {raw!r} in {start:#x}-{end:#x}")
+            else:
+                self.known[raw] = self.blob_at + len(self.blob)
+                self.blob += raw + b"\0"
+        return self.known[raw]
+
+    def point(self, old, new):
+        """Every reference to the string at `old` now reads the string at `new`."""
+        for ref in self.refs[old]:
+            if ref[0] == "32":
+                self.word(ref[1], new, "pointer", old)
+                continue
+            _, lui, low = ref
+            half = (new + 0x8000) >> 16
+            if self.elf.word(low) >> 26 != 9 or len(self.uses[lui]) != 1 and half != self.elf.word(lui) & 0xFFFF:
+                raise ValueError(f"string {old:#x}: the code at {lui:#x}/{low:#x} cannot be repointed")
+            for at, value in ((lui, half), (low, new & 0xFFFF)):
+                self.word(at, self.elf.word(at) & 0xFFFF0000 | value, "code reference")
+
+    def window(self, vaddr):
+        """None, or the vaddrs a string can move to: its lui serves other addresses too, so only the low half of the
+        reference can change."""
+        shared = {self.elf.word(ref[1]) & 0xFFFF for ref in self.refs[vaddr]
+                  if ref[0] == "hi" and len(self.uses[ref[1]]) != 1}
+        if len(shared) > 1:
+            raise ValueError(f"string {vaddr:#x} is reached through different shared luis")
+        return next(((h << 16) - 0x8000, (h << 16) + 0x8000) for h in shared) if shared else None
+
+    def replace(self, strings, drop=()):
+        """{vaddr: bytes}: replace the strings, moving each; `drop`: strings nothing reads after our patches."""
+        self.release(set(strings) | set(drop))
+        windows = {at: self.window(at) for at in strings}
+        for at in sorted(strings, key=lambda a: (windows[a] is None, -len(strings[a]), a)):
+            self.point(at, self.place(strings[at], windows[at]))
+
+    # abilities
+    def abilities(self, texts):
+        """texts[k]: the whole text of ability record k. Call after replace(), with the pieces dropped there."""
+        if len(texts) != eboot.RECORD_COUNT:
+            raise ValueError(f"{len(texts)} ability texts, expected {eboot.RECORD_COUNT}")
+        end = TABLE + 4 * eboot.RECORD_COUNT
+        for k, raw in enumerate(texts):
+            self.word(TABLE + 4 * k, self.place(raw), "ability pointer")
+        for at in range(end, eboot.ABILITIES[1], 4):  # pointers past the table go to cleared slots
+            self.word(at, self.place(b""), "unused pointer")
+        self._ability_code()
+
+    def _ability_code(self):
+        """0x1bde8(object): object[4] = record -> TABLE[(record - RECORDS) / 20]. The new code sits between the words
+        the loader relocates: two lui/addiu pairs are reused, no jal word is touched or run."""
+        zero, v0, a0, a1, a2, ra = 0, 2, 4, 5, 6, 31
+
+        def imm(op, rs, rt, value):
+            return op << 26 | rs << 21 | rt << 16 | value & 0xFFFF
+
+        def branch(at, to):
+            return imm(4, zero, zero, (to - at - 4) >> 2)
+
+        def pair(at, value):
+            return [(at, imm(0x0F, 0, a1, (value + 0x8000) >> 16)), (at + 4, imm(0x09, a1, a1, value))]
+
+        code = [
+            (0x1BDE8, branch(0x1BDE8, 0x1BE24)),
+            (0x1BDEC, imm(0x23, a0, a2, 4)),  # lw a2, 4(a0)
+            *pair(0x1BE24, eboot.RECORDS),
+            (0x1BE2C, branch(0x1BE2C, 0x1BE50)),
+            (0x1BE30, a2 << 21 | a1 << 16 | a2 << 11 | 0x23),  # subu a2, a2, a1
+            (0x1BE50, imm(0x0D, zero, a1, eboot.RECORD_SIZE)),  # ori a1, zero, 20
+            (0x1BE54, a2 << 21 | a1 << 16 | 0x1B),  # divu a2, a1
+            (0x1BE58, a2 << 11 | 0x12),  # mflo a2
+            (0x1BE5C, a2 << 16 | a2 << 11 | 2 << 6),  # sll a2, a2, 2
+            (0x1BE60, 0),
+            *pair(0x1BE64, TABLE),
+            (0x1BE6C, branch(0x1BE6C, 0x1BE90)),
+            (0x1BE70, a1 << 21 | a2 << 16 | a2 << 11 | 0x21),  # addu a2, a1, a2
+            (0x1BE90, ra << 21 | 0x08),  # jr ra
+            (0x1BE94, imm(0x23, a2, v0, 0)),  # lw v0, 0(a2)
+        ]
+        relocated = {v for found in self.refs.values() for ref in found for v in ref[1:]} | self.jumps()
+        for at, w in code:
+            if at in relocated and at not in (0x1BE24, 0x1BE28, 0x1BE64, 0x1BE68):
+                raise ValueError(f"{at:#x} is relocated")
+            self.word(at, w, "ability code")
+
+    def jumps(self):
+        """vaddrs of the relocated jal/j words."""
+        _, start, _, _, size, _, _, _ = self.elf.reloc
+        words = (struct.unpack_from("<II", self.orig, start + i) for i in range(0, size, 8))
+        return {off for off, info in words if info & 255 == 4 and info >> 8 & 255 == 0}
+
+    def word_wrap(self):
+        for at, old, new in WRAP:
+            self.word(at, new, "word wrap", old)
+
+    def name_slot(self):
+        at, old, new = NAME_SLOT
+        self.word(at, new, "name slot", old)
+
+    def finish(self):
+        if len(self.blob) > BLOB_MAX:
+            raise ValueError(f"{len(self.blob)} bytes of new strings, limit {BLOB_MAX}")
+        return grow(bytes(self.data), self.blob_at, bytes(self.blob)) if self.blob else bytes(self.data)
+
+
+def grow(data, blob_at, blob):
+    """The ELF with the data segment filled out in the file up to blob_at, and the blob behind it."""
+    out = bytearray(data)
+    phoff, shoff = struct.unpack_from("<II", data, 28)
+    phsize, phnum, shsize, shnum = struct.unpack_from("<4H", data, 42)
+    heads = [struct.unpack_from("<8I", data, phoff + i * phsize) for i in range(phnum)]
+    at = [i for i, h in enumerate(heads) if h[0] == 1][-1]
+    _, offset, address, _, filesz, _, _, _ = heads[at]
+    cut = offset + filesz
+    size = blob_at - address + len(blob)
+    move = (size - filesz + 63) // 64 * 64
+    for i, h in enumerate(heads):
+        if h[1] >= cut and i != at:
+            struct.pack_into("<I", out, phoff + i * phsize + 4, h[1] + move)
+    struct.pack_into("<2I", out, phoff + at * phsize + 16, size, size)
+    for i in range(shnum):
+        pos = shoff + i * shsize
+        kind, off = struct.unpack_from("<I", out, pos + 4)[0], struct.unpack_from("<I", out, pos + 16)[0]
+        if kind != 8 and off >= cut:  # .bss keeps its header: nothing reads its file offset
+            struct.pack_into("<I", out, pos + 16, off + move)
+    if shoff >= cut:
+        struct.pack_into("<I", out, 32, shoff + move)
+    middle = bytes(blob_at - address - filesz) + blob
+    return bytes(out[:cut]) + middle.ljust(move, b"\0") + bytes(out[cut:])
+
+
+def sign(elf):
+    """The ~PSP EBOOT.BIN of a plain ELF; checked to decrypt back to the same bytes."""
+    import pyeboot
+    with tempfile.TemporaryDirectory() as tmp:
+        src, dst, back = (Path(tmp) / n for n in ("eboot.elf", "EBOOT.BIN", "back.elf"))
+        src.write_bytes(elf)
+        pyeboot.sign(str(src), str(dst), "1")
+        pyeboot.decrypt(str(dst), str(back))
+        if back.read_bytes()[:len(elf)] != elf:
+            raise ValueError("the signed EBOOT does not decrypt to the patched ELF")
+        return dst.read_bytes()

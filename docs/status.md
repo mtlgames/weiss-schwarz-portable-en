@@ -2,33 +2,36 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build next (phases 1-4 done 2026-12-27). The builds are still byte-identical
-  to the dumps.
-- **Done:** repo wired; both editions build and cold-boot to the title menu. Recon in `docs/re/` (start at
-  `README.md`). No earlier fan patch found (web search). Debug tool (`docs/re/debug.md`): `tools/debug/warp.py`
-  reaches any screen or event from a cold boot (33 scenes in `scenes.tsv`), `viewer.py` shows any string in the
-  game's dialogue box, `regen.py` proves both. The archive's name hash is solved (`tools/brp.py names`).
-- **Identity build:** `tools/build.py` repacks the archive (`brp.pack`) and the signed install data (`pgd.rewrite`)
-  from `build.changes()`, `{name hash: new plain content}`, empty for now. Changed and moved files load
-  (`docs/re/archive.md`).
-- **Script:** `script/*.json`, 29,994 unique strings (`tools/extract.py`; format and tags in `docs/re/text.md`).
-- **Next (phase 5, engine spike and marker build):** write the insert side (a `[id] marker` for every entry into Lua
-  constants with `luac.dump`, BIN pools with `bin_format.build`, EBOOT strings repointed, data segment grown) behind
-  `build.changes()` and an EBOOT replacement in both editions; boot it, decide font and widths, measure every box
-  group and set the phase 5 check (`boxes.py` width gate). The marker build also proves that longer BIN strings and
-  moved EBOOT strings load. `tools/batches.py` (skill `assets/batches.py`) still needs copying and its ADAPTER
-  fitted: tags are `{...}` (`textcodec.TOKEN`), `{br}` and `{page}` are free layout codes, box `key` entries must be
-  substrings of English card names.
-- **Seen in the viewer:** the system font draws Latin text readably at about 8 px a character in the dialogue box
-  (one 63-character row was cut at the box edge): font and line widths are phase 5's decision.
-- **Scale (for planning):** 741,000 Japanese characters (23,350 dialogue boxes, 1,301 ability texts, 1,183 card
-  flavor lines, 1,135 card names), about 1,147 cards with text printed on three image sizes, and 518 UI textures.
-- **Check:** `tools/check.py` runs the test files side by side (under 30 s) and skips tests marked `slow` (the phase 3
-  disc rebuild: run `tests/test_identity.py` itself for it).
-- **For later phases:** extend `gim.py` for 1,241 unsupported images (before phase 7); font and line widths
-  (phase 5); boot the data install with a changed archive (phase 8).
-- **Headless font:** PPSSPP's substitute system font lacks some glyphs (ロ shows as a box in プロローグ on the
-  untouched disc); don't read that as a build bug.
+- **Phase:** 6. Translate next (phases 1-5 done 2026-12-27). `script/` holds no English yet beyond 88 automatic
+  punctuation lines, so the normal builds are the Japanese game with the English font and code patches.
+- **Done:** recon, debug tool, byte-identical repack, extraction, engine work and marker build. Notes start at
+  `docs/re/README.md`; the engine part is `docs/re/text.md` (fonts, boxes, name slots, glued texts).
+- **Insert side:** `tools/build.py` puts `script/` into the Lua constants, BIN tables and EBOOT of both editions
+  (`insert.py`, `ebootw.py`), with a narrower Latin font (`gamefont.py`), line breaks at spaces, whole ability texts and
+  a fixed name slot. Proven with every string replaced: both marker ISOs boot, 33/33 scenes load, and
+  `tests/test_insert.py` follows every reference in both EBOOTs to its new string.
+- **Boxes:** 63 text groups measured, budgets in `docs/boxes.tsv`, a shot of each in `docs/boxes/`. One of them,
+  `rival-label`, was never seen drawn: its limit comes from the memory slot it is copied to.
+- **Next (phase 6, translate):** fill `glossary.md` first (names, traits, keywords, card-name keys), write the briefs
+  from the skill, then `tools/batches.py split`. What the translators need to know:
+  - The build breaks rows at spaces. `{br}` only where the text needs a break; choices in deck popups (rows starting
+    with a full-width space) keep one row each.
+  - Entries with box `keyword` or `unused` stay Japanese (the tool leaves them out). Box `key` is a piece of a card
+    name that card effects search for: it must appear in the English of each such card's name. Every trait needs its own
+    English word. `batches.py check` tests all three.
+  - The install error: e:10c4d8, e:10c524, e:10c598 and e:10c5ec must end in "UMD"; the game adds "®" and e:10c648.
+  - Dialogue holds two rows of 384 px, about 70 letters each.
+- **Scale (for planning):** 767,000 Japanese characters (23,350 dialogue boxes, 1,085 ability texts, 1,183 card flavor
+  lines, 1,135 card names), about 1,147 cards with text printed on three image sizes, and 518 UI textures.
+- **Check:** `tools/check.py` runs the test files, the width gate and the batch lint side by side and skips tests marked
+  `slow` (the phase 3 disc rebuild: run `tests/test_identity.py` itself for it).
+- **For later phases:** extend `gim.py` for 1,241 unsupported images (before phase 7). The card search window
+  (titles, traits, colors) and the menus' titles are pictures. Phase 8: boot the data install with a changed archive;
+  save and load with a 16-letter-and-longer deck name; the console keyboard's prompt.
+- **Changed after phase 4 passed:** the extractor missed one battle choice (手札交換をしない: no zero byte before it) and
+  now has it, with a test; card abilities became whole texts, so the count went from 29,994 to 29,783.
+- **Headless font:** PPSSPP's substitute system font draws only the console's own dialogs (save list, message box,
+  keyboard) and lacks some glyphs; don't read that as a build bug.
 - **Boot route:** `tools/routes/boot.txt` (Start at frame 2400; cross does nothing on the title screen). Title menu:
   はじめから / つづきから / データインストール.
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`), since the run is unattended.

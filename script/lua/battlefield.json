@@ -36,24 +36,6 @@
   "box": "ability"
  },
  {
-  "id": "battlefield_tutorial_t3phase6step3counter-175",
-  "jp": "{i:ea42} {i:ea43} 助太刀2000 レベル1 [① 手札のこのカードを控え室に置く] （あなたは自分のフロントアタックされているキャラを1枚選び、そのターン中、パワーを＋2000）",
-  "en": "",
-  "box": "ability"
- },
- {
-  "id": "battlefield_tutorial_t3phase6step3counter-179",
-  "jp": "{i:ea42} {i:ea43} 助太刀1500 レベル1 [手札のこのカードを控え室に置く] （あなたは自分のフロントアタックされているキャラを1枚選び、そのターン中、パワーを＋1500）",
-  "en": "",
-  "box": "ability"
- },
- {
-  "id": "battlefield_tutorial_t4abilityselectplayer.0-16",
-  "jp": "{i:ea42} [あなたのキャラを1枚{i:ea46}する] そのターン中、このカードのパワーを＋1000。",
-  "en": "",
-  "box": "ability"
- },
- {
   "id": "battlefield_tutorial_tutorialwindow-56",
   "jp": "そうじゃないよ！",
   "en": "",

@@ -52,7 +52,8 @@ def script_path(target):
 
 
 def source(target, variables="-"):
-    """The Lua source that replaces LUA/NEWGAME.LUA (it has to fit in that chunk's 1421 bytes)."""
+    """The Lua source that replaces LUA/NEWGAME.LUA (it has to fit in that chunk's 1421 bytes). A target "lua:CODE"
+    runs CODE instead of a scene."""
     ram = {"G": "DBRAMNAMEGAME", "S": "DBRAMNAMESTAGE"}
     path = script_path(target)
     out = ['c=be.com', 'function y() c("LUA2","YIELD") end',
@@ -65,8 +66,12 @@ def source(target, variables="-"):
         key, _, value = kv.partition("=")
         out.append(f's({scope},"{key}",{int(value)})')
     out += ['c("FILELIST","LOAD",4,"FONT/FONTSTORY2.BXI","CARD/SSIZE.BXI","DATABASE/DAYDATA.BXI") w()',
-            'c("FILELIST","APPEND","STORY/SPOTCOMMON.BXI","COMPONENTS/MESSAGEWINDOW.BXI") w()']
-    if "/EVENT/" in path:  # as NEWGAME runs the prologue
+            'c("FILELIST","APPEND","STORY/SPOTCOMMON.BXI","COMPONENTS/MESSAGEWINDOW.BXI") w()',
+            # LUA/SPOTBOOT.LUA loads this one; without it an event waits forever for its first sound effect
+            'c("FILELIST","APPEND","SOUND/SE_BANK_STORY.BXI") w()']
+    if path.startswith("lua:"):  # our own code in place of a scene: c(...) calls the engine, w() waits for its files
+        out.append(path[4:])
+    elif "/EVENT/" in path:  # as NEWGAME runs the prologue
         out.append(f'p="{path}" c("LUA2","DOFILE",p) while c("LUA2","ISBUSY",p)==true do y() end')
     else:
         out.append('c("FILELIST","LOADINGFILE","NOWLOADINGDATA/NOWLOADING1.BXI")')
@@ -91,6 +96,7 @@ class Game(psp.Run):
         self.watchdog = threading.Timer(limit, self.p.kill)
         self.watchdog.daemon = True
         self.watchdog.start()
+        self.ws.s.settimeout(limit)  # one long run_to on a busy machine passes the default 30 s
         self.swaps = dict(swaps)
         self.loaded = []  # script names, in load order
         self.files = chunk_files()
@@ -135,6 +141,9 @@ class Game(psp.Run):
         with self.log_path.open("a", encoding="utf-8") as f:
             f.write(f"{self.frame()} LUAERROR {message}\n")
 
+    def other_stop(self, pc):
+        """A breakpoint that isn't the loader's: heapcheck.py sets some."""
+
     def run_to(self, f):
         """Like psp.Run.run_to, but serve the loader breakpoint on the way."""
         target = self.base + round(f * psp.FRAME_US)
@@ -145,6 +154,9 @@ class Game(psp.Run):
                 if hook:
                     self.seen = st["ticks"]
                     hook()
+                else:
+                    self.seen = st["ticks"]
+                    self.other_stop(st["pc"] - self.module)
             if st["us"] >= target - 100:
                 return
             if st["stepping"]:
@@ -164,6 +176,25 @@ class Game(psp.Run):
         return start + frames
 
 
+def title_state(iso):
+    """A save state of this very ISO on its title menu, cold-booted once per build: warps then skip 2,800 frames.
+    regen.py doesn't use it: its scenes are cold boots."""
+    stat = os.stat(iso)
+    state = ROOT / f"work/states/title/{Path(iso).stem}_{stat.st_size:x}_{stat.st_mtime_ns:x}.ppst"
+    if not state.is_file():
+        game = Game(iso, ROOT / "work/qa/warp/_title")
+        try:
+            game.play(TITLE_ROUTE)
+            part = state.with_suffix(f".{os.getpid()}")
+            game.save_state(str(part))
+            for old in state.parent.glob(f"{Path(iso).stem}_*.ppst"):  # states of earlier builds: useless now
+                old.unlink()
+            part.replace(state)
+        finally:
+            game.close()
+    return str(state)
+
+
 def warp(game, route, shot_every=0, start=0):
     """From the title menu (frame `start`): pick New Game, then play `route` in the warped-to scene."""
     frame = game.play(NEW_GAME, 0, start)
@@ -181,10 +212,9 @@ def main():
     a = ap.parse_args()
     target, variables, route = scenes().get(a.scene, (a.scene, "-", "900 -"))[:3]
     swaps = {} if target == "-" else {HOOK: source(target, a.vars or variables)}
-    game = Game(a.iso, a.out, swaps)
+    game = Game(a.iso, a.out, swaps, state=title_state(a.iso))
     try:
-        game.play(TITLE_ROUTE)
-        frame = warp(game, a.route_str or route, a.shot_every, sum(n for n, _ in psp.parse_route(TITLE_ROUTE)))
+        frame = warp(game, a.route_str or route, a.shot_every)
         game.shot("final.png")
     finally:
         game.close()

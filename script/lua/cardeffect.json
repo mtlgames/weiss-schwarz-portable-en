@@ -54,6 +54,12 @@
   "box": "key"
  },
  {
+  "id": "cardeffect_texteffect_texteffect0394-29",
+  "jp": "記憶",
+  "en": "",
+  "box": "keyword"
+ },
+ {
   "id": "cardeffect_texteffect_texteffect0439-28",
   "jp": "涼",
   "en": "",
@@ -112,5 +118,11 @@
   "jp": "オズマ",
   "en": "",
   "box": "key"
+ },
+ {
+  "id": "cardeffect_texteffect_texteffect0801-29",
+  "jp": "経験",
+  "en": "",
+  "box": "keyword"
  }
 ]

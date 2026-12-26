@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PY = [sys.executable, "-X", "utf8"]
 JOBS = {t.stem: PY + ["-m", "pytest", "-q", "-m", "not slow", str(t)] for t in sorted(ROOT.glob("tests/test_*.py"))}
+JOBS |= {"fit": PY + ["tools/fit.py"], "batches": PY + ["tools/batches.py", "check"]}
 
 
 def run(item):

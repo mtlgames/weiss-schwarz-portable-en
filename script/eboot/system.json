@@ -30,6 +30,12 @@
   "box": "system"
  },
  {
+  "id": "e:10c9b8",
+  "jp": "手札交換をしない",
+  "en": "",
+  "box": "choice"
+ },
+ {
   "id": "e:10c9cc",
   "jp": "１枚以上手札交換する",
   "en": "",
@@ -267,20 +273,19 @@
   "id": "e:140390",
   "jp": "{page}そのIDのメッセージはありません{page}",
   "en": "",
-  "box": "system"
+  "box": "unused"
  },
  {
   "id": "e:1403b8",
   "jp": "{page}ページが見つかりません{page}",
   "en": "",
-  "box": "system"
+  "box": "unused"
  },
  {
   "id": "e:140430",
   "jp": "＞ NOT FIND MATCHING...",
-  "en": "> NOT FIND MATCHING...",
-  "box": "system",
-  "status": "auto"
+  "en": "",
+  "box": "unused"
  },
  {
   "id": "e:14068c",
@@ -332,72 +337,72 @@
   "id": "e:140c88",
   "jp": "フェイト",
   "en": "",
-  "box": "system"
+  "box": "key"
  },
  {
   "id": "e:140cf4",
   "jp": "シェリル",
   "en": "",
-  "box": "system"
+  "box": "key"
  },
  {
   "id": "e:140d00",
   "jp": "ランカ",
   "en": "",
-  "box": "system"
+  "box": "key"
  },
  {
   "id": "e:141330",
   "jp": "なし",
   "en": "",
-  "box": "system"
+  "box": "ui"
  },
  {
   "id": "e:141338",
   "jp": "☆",
   "en": "",
-  "box": "system"
+  "box": "keyword"
  },
  {
   "id": "e:14133c",
   "jp": "☆☆",
   "en": "",
-  "box": "system"
+  "box": "keyword"
  },
  {
   "id": "e:141344",
   "jp": "☆射",
   "en": "",
-  "box": "system"
+  "box": "keyword"
  },
  {
   "id": "e:14134c",
   "jp": "☆戻",
   "en": "",
-  "box": "system"
+  "box": "keyword"
  },
  {
   "id": "e:141354",
   "jp": "溜",
   "en": "",
-  "box": "system"
+  "box": "keyword"
  },
  {
   "id": "e:141358",
   "jp": "拾",
   "en": "",
-  "box": "system"
+  "box": "keyword"
  },
  {
   "id": "e:14135c",
   "jp": "引",
   "en": "",
-  "box": "system"
+  "box": "keyword"
  },
  {
   "id": "e:141360",
   "jp": "宝",
   "en": "",
-  "box": "system"
+  "box": "keyword"
  }
 ]

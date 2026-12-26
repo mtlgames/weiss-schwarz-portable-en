@@ -1,8 +1,7 @@
 # Text
 
 Encoding everywhere: **Shift-JIS (cp932)**, NUL-terminated - verified (decoded strings read as Japanese in all
-three sources). The EBOOT imports `sceLibFont` (loads `disc0:/.../MODULE/LIBFONT.PRX`); no `.pgf` path in it, so the
-glyphs are **guessed** to come from the console's system font. Settle font, widths and line limits in the engine spike.
+three sources). Fonts, boxes and the build side are at the end of this file.
 
 ## Where the Japanese is - verified (`tools/extract.py`, `tests/test_extract.py`)
 | Source | What | `script/` |
@@ -12,7 +11,7 @@ glyphs are **guessed** to come from the console's system font. Settle font, widt
 | EBOOT strings (rodata 0x10c440-0x141400) | card names, traits, flavor and ability text, battle choices, system | `eboot/` |
 | Graphics | `docs/re/graphics.md` | |
 
-29,994 unique strings, 741,000 characters. Non-script files (images, models, packs) hold no Japanese strings
+29,783 unique strings, 767,000 characters (abilities count as whole texts). Non-script files (images, models, packs) hold no Japanese strings
 (scanned for NUL-terminated kana sentences).
 
 ## The script - verified
@@ -23,9 +22,11 @@ it and keeps the English. Tags (`tools/textcodec.py`): `\n`, `{br}` (§), `{page
 `{i:eaXX}` (glyph codes), `{given} {family} {p1} {p2} {eg} {kishi}` (name placeholders). A rerun carries `en`,
 `status`, `note`, `max`, `dup`.
 
-Box `key` (19 strings): card-name fragments the Lua card effects search for. Their English must be a substring of the
-English card names it selects. Trait and card-name strings the scripts search for in full share the EBOOT entry, so
-translating that entry translates both (phase 7 must feed the same table to Lua and EBOOT).
+Box `key` (22 strings): card-name fragments that card effects search for. Their English must be a substring of the
+English card names it selects (`batches.py check` tests it). Trait and card-name strings the scripts search for in full
+share the EBOOT entry, so translating that entry translates both (`insert.py` feeds one table to Lua, BIN and EBOOT).
+Box `keyword`: values a card search or effect compares with the EBOOT's copy and nothing draws (応援, trigger marks such
+as ☆ and 溜) stay Japanese; the search window itself is a picture. Box `unused`: debug and dead text.
 
 ## Lua 5.1 chunks - verified (`tools/luac.py`: `dump(parse(x)) == x` on all 2,040)
 Header `1b 4c 75 61 51 00 01 04 04 04 08 00` (little-endian, 32-bit size_t, double numbers). Debug info stripped.
@@ -42,14 +43,18 @@ Placeholders: `<主人公苗字>`, `<主人公名前>` (player's family and give
 pool start, NUL-terminated strings. A tree of values (markers `AA..`, `BB..`, `CC..`) follows each pool and refers
 to strings by index. Layout is regular in all tables: header, then pool, padding to 4, tree (ends `BBBBBBBB
 00000000`), next pool. `bin_format.build` rewrites pools and offsets; `build(data, {})` is byte-identical on every
-table (**verified**, test); that the game accepts longer strings is a **guess** until the marker build boots.
+table (**verified**, test). The game reads longer strings (**verified**, marker build), but `X/Y.BXI` lists each table
+`X/Y/Z.BXI` with its unpacked length, and a table longer than listed hangs the loader: `insert.listings` updates it.
 
 ## EBOOT - verified (program headers)
 Plain ELF, two PT_LOAD: text+rodata (file 0xc0, vaddr 0, 0x10bea4) and data (file 0x16b500, vaddr 0x16b428,
 .bss only, 0x3b80 file bytes 0 / memsz), relocations in a 0x700000A0 segment (0x69158 bytes). Every Japanese
-string is reached through relocated pointers to its start (3,749 `R_MIPS_32` words, 69 `lui`+low-half pairs; a low
-half takes the last `lui` of its base register, `eboot.Elf.refs`), none into its middle (test), so a longer string
-can be moved and repointed. No free space is needed up front: the data segment can be grown (platform notes).
+string is reached through relocated pointers to its start (`R_MIPS_32` words and `lui`+low-half pairs), none into its
+middle (test), so a longer string can be moved and repointed. Several `lui`s, one per branch and often in a delay slot,
+can share one low half: `eboot.Elf.refs` walks the code to pair them (0x10c648 has four). A string can also follow a
+number with no NUL between (0x10c9b8), so `eboot.strings` goes by references.
+New strings go to the old ones' places first, then behind .bss: the data segment gets file bytes up to there
+(`ebootw.grow`, **verified**: the marker build moves 330 KB there).
 The Schwarz ELF differs from Weiss in 66 bytes (two spots 0x23a48-0x23af8, one byte 0x17d560); its strings are the
 same (test).
 
@@ -57,13 +62,46 @@ Card table at 0x14c108: 60-byte records of nine string pointers (id, code, name,
 flavor) and six words of numbers. 0x163768-0x164bd4: array of ability keyword/text pointers. 0x14ae2c: battle
 choice labels. Below 0x141400 a few pieces that decode as text are data (`eboot.NOT_TEXT`).
 
-## Control codes - **guess** (seen in strings, not yet proven in-game)
+Abilities: function 0x1bde8 joins up to 11 numbered pieces per ability record. The build replaces it with a lookup in
+a table of whole strings, one per record (`ebootw.abilities`).
+
+## Control codes - verified in the marker build, the two highlight codes a **guess**
 | Code | cp932 | Seen as |
 |---|---|---|
 | `\n` | 0a | line break in Lua and some BIN text |
 | `§` | 81 98 | line break in card text and BIN help |
-| `＃` | 81 94 | page break in help/tutorial text |
+| `＃` | 81 94 | page break in help/tutorial text, not in dialogue; in profiles it parts birthday, blood type and class |
 | `麁…鹽` (ea65/ea64) | | highlighted term |
 | `鸞…鸛` (ea61/ea60) | | second highlight style |
-| `鵲 鶉 鵝 鵤` (ea46, ea47, ea40, ea42) | | card ability icons in card text |
-| `鶺 鷙 鷓 鷆` (ea54, ea58, ea59, ea55) | | button glyphs in menu hints |
+| ea40, ea42, ea46, ea47 and others from ea40 up | | card ability icons in card text |
+| ea50-ea53 directions, ea54 ○, ea55 ×, ea56 △, ea57 □, ea58/59 L/R, ea5a/5b START, ea5c/5d SELECT | | button glyphs in menu hints |
+
+## Fonts - verified (`tools/gamefont.py`; torture lines in `tools/debug/rulers.tsv`)
+Five proportional bitmap fonts, 16 px high, 16 grey levels: `FONT/*/*.PGF` and `SYSTEM/FONTDEFAULT` (not Sony's PGF
+format). The console's own font draws only the system's dialogs: message box, save list, keyboard. The build redraws
+the ASCII letters from Fira Sans Condensed (`docs/fonts.md`); all of 0x20-0x7E and double spaces draw correctly.
+The game reads `\` and `~` the JIS way and draws a star, so `insert.drawable` sends the full-width codes, whose glyphs
+get the ASCII shape. FONTDEFAULT and FONTSTORY1 have no backslash at all: the lint forbids it.
+
+## Boxes - verified (`docs/boxes.tsv`, a shot of each in `docs/boxes/`)
+Scripts draw with `be.com("FONT","SET",box,text)`; a box is a `FONTINFO` record of a BIN table: font, canvas width and
+height, alignment (`tools/fontboxes.py` lists boxes and follows each call to its text). `tools/fit.py` maps every
+string to its boxes and holds the budgets: `fit.py` alone is the width gate, `fit.py show GROUP` lists a group. Budgets
+are the canvas, or less where a frame or a neighbour hides part of it.
+- Renderer: rasteriser 0x10a20, wrap 0x13470, its line-start rule 0x133b4, fit check 0xf5f4. It broke lines between
+  any two letters; `ebootw.WRAP` makes it break at spaces and keeps the space at the row's end. A word wider than its
+  box is a fault the lint catches.
+- Dialogue cuts at 384 px and two rows; the build breaks every row itself.
+- Popup menus of the deck editor (rows starting with a full-width space) count rows for the cursor: one row a choice.
+
+## Name slots - verified (`tools/debug/heapcheck.py` found it)
+`FONT TEXTRAMSET` (0x106a0) keeps a drawn name for the fight as `{count, width, 16 characters, 256x16 pixels}` and
+checks no size. A longer deck name overwrote its own picture and then the heap (crash some minutes later). The build
+copies 16 characters whatever the length (0x109c8); the picture still limits these names to 256 px (test).
+
+## Texts the game glues together
+- Trial deck names: message 1091 in front of the deck's name (group `trial-deck`).
+- The fight's prize row: message 968, money, "CVP", CVP, a message (`prize-line`).
+- The fight's help bar: up to five key hints in 480 px (`help-key`, 90 px each).
+- Install error: e:10c4d8, e:10c524, e:10c598 or e:10c5ec, then "®", then e:10c648. The first ends with "UMD" in
+  Japanese, so the English must too, and e:10c648 must go on from there.

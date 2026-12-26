@@ -10,11 +10,15 @@ Shots land in --out as b<batch>_<n>_<id>.png. Strings are encoded cp932."""
 import argparse
 import struct
 import sys
+from pathlib import Path
+
+from PIL import Image
 
 import warp
 from editions import EDITIONS, ROOT
 
-import luac  # tools/ is on sys.path via warp
+import gamefont  # tools/ is on sys.path via warp
+import luac
 
 HOST = "LUA/EVENT/EVENT0109.LUA"
 SETTABLE = 9
@@ -43,7 +47,7 @@ def host_chunk(rows):
     while count:
         const = list(luac.parse(original)["const"])
         for slot, (ident, text) in zip(slots, rows[:count]):
-            const[slot] = (4, text.encode("cp932"))
+            const[slot] = (4, text.translate(str.maketrans(gamefont.WIDE)).encode("cp932"))
         for slot in slots[count:]:
             const[slot] = (4, b" ")
         data = luac.dump({**chunk, "const": const})
@@ -58,20 +62,37 @@ def _hash():
     return f"{brp.name_hash(HOST):08x}"
 
 
+def box_pixels(shot):
+    """The text rows' dark pixels (the backdrop moves, the page arrow bobs): changes when another line is up."""
+    with Image.open(shot) as image:
+        rows = image.convert("L").crop((40, 230, 440, 268))
+    return rows.point(lambda v: 255 * (v < 60)).tobytes()
+
+
 def show(rows, iso, out, step=150):
-    """Cold boot once per batch; -> list of screenshot paths."""
+    """One boot per batch from the title state; -> list of screenshot paths."""
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob("b*.png"):
         old.unlink()
     shots, batch = [], 0
     while rows:
         data, count = host_chunk(rows)
-        game = warp.Game(iso, out, {warp.HOOK: warp.source(HOST), HOST: data}, limit=120 + count * 10)
+        game = warp.Game(iso, out, {warp.HOOK: warp.source(HOST), HOST: data}, state=warp.title_state(iso),
+                         limit=120 + count * 10)
         try:
-            game.play(warp.TITLE_ROUTE)
-            frame = warp.warp(game, BOOT, 0, sum(n for n, _ in warp.psp.parse_route(warp.TITLE_ROUTE)))
+            frame = warp.warp(game, BOOT)
+            previous = None
             for n, (ident, _) in enumerate(rows[:count]):
-                shots.append(game.shot(f"b{batch:02d}_{n:03d}_{ident}.png"))
+                shot = game.shot(f"b{batch:02d}_{n:03d}_{ident}.png")
+                for _ in range(8):  # a character walks on or a sound plays before the next line: wait for a new one
+                    if (now := box_pixels(shot)) != previous:
+                        break
+                    frame = game.play(f"{step} -", 0, frame)
+                    shot = game.shot(Path(shot).name)
+                else:
+                    raise RuntimeError(f"viewer stuck before string {n} ({ident}): the box did not change")
+                previous = now
+                shots.append(shot)
                 frame = game.play(f"6 circle;{step} -", 0, frame)
             if game.errors or HOST not in game.loaded:
                 raise RuntimeError(f"viewer failed: {game.errors[:2]}, loaded {game.loaded[-3:]}")

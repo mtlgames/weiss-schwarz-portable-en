@@ -1,0 +1,195 @@
+"""script/*.json -> the changed game files, for build.py.
+
+The script holds one entry per Japanese string, so every table here is {Japanese: text}: whatever string of the game
+decodes to that Japanese takes the text, wherever it is. No English = the Japanese stays.
+
+marker(): the marker build. Every string becomes a short tag and filler; work/marker.tsv says which string a tag is.
+Command line: python -X utf8 tools/insert.py marker     writes work/marker.tsv only"""
+import re
+import struct
+import sys
+
+import bin_format
+import brp
+import eboot
+import ebootw
+import extract
+import fit
+import gamefont
+import luac
+import luatext
+import textcodec
+from editions import ROOT
+
+JAPANESE = ("keyword", "unused")  # stay Japanese in every build: compared with the EBOOT's own copy; never shown
+KEEP_BOXES = (*JAPANESE, "key")  # compared, not drawn: a marker there would break the card effects under test
+LAYOUT = re.compile(r"(\\n|\{br\}|\{page\})")
+# English characters a marker line gets per Japanese character: about what a translation needs
+FACTOR = 2.2
+# A record of a listing with two values: the file name (string number) and the file's unpacked length
+LISTED = re.compile(rb"\xcc{4}.{4}\x02\0\0\0\x01\0\0\0.{4}.{4}", re.S)
+
+
+def english(script):
+    """{Japanese: English} of everything translated."""
+    table = fit.budgets()
+    return {e["jp"]: fit.wrapped(e, table) for es in script.values() for e in es
+            if e.get("en") and e["box"] not in JAPANESE}
+
+
+def tag(n):
+    digits = "0123456789abcdefghijklmnopqrstuvwxyz"
+    out = ""
+    while n or not out:
+        n, r = divmod(n, 36)
+        out = digits[r] + out
+    return out
+
+
+def fill(n):
+    return (fit.FILLER * (n // len(fit.FILLER) + 1))[:n].strip()
+
+
+def marker_text(entry, name):
+    """The entry's tag and filler, with the same lines, pages, icons and placeholders as the Japanese."""
+    out, named = [], False
+    for part in LAYOUT.split(entry["jp"]):
+        if LAYOUT.fullmatch(part):
+            out.append(part)
+            continue
+        codes = "".join(textcodec.TOKEN.findall(part))
+        plain = textcodec.plain(part)
+        words = plain.strip(" 　")
+        if not words:
+            out.append(part)
+            continue
+        lead = plain[:len(plain) - len(plain.lstrip(" 　"))]
+        text = fill(max(3, round(len(words) * FACTOR)))
+        if not named:
+            text, named = f"{name} {text}", True
+        out.append(lead + codes + text)
+    return "".join(out)
+
+
+def marker(script):
+    """{Japanese: marker}, and writes work/marker.tsv: tag, id, box, Japanese."""
+    out, rows, table = {}, [], fit.budgets()
+    for n, e in enumerate(e for name in sorted(script) for e in script[name]):
+        if e["box"] in KEEP_BOXES:
+            continue
+        out[e["jp"]] = fit.ruler(e, tag(n), table) or marker_text(e, tag(n))
+        rows.append(f"{tag(n)}\t{e['id']}\t{e['box']}\t{e['jp']}\n")
+    (ROOT / "work/marker.tsv").write_text("".join(rows), encoding="utf-8", newline="\n")
+    return out
+
+
+def drawable(text):
+    """The text with the two ASCII characters the game can't draw as their full-width codes (gamefont.WIDE)."""
+    return "\\n".join(part.translate(str.maketrans(gamefont.WIDE)) for part in text.split("\\n"))
+
+
+class Lookup:
+    """{Japanese: text} asked with the game's bytes."""
+
+    def __init__(self, texts):
+        self.texts = texts
+        self.cache = {}
+
+    def __call__(self, raw):
+        """The new bytes for a string of the game, or None to leave it."""
+        if raw not in self.cache:
+            text = self.texts.get(textcodec.decode(raw))
+            new = None if text is None else textcodec.encode(drawable(text))
+            self.cache[raw] = None if new == raw else new
+        return self.cache[raw]
+
+
+def tables(files, find):
+    """{hash: new BIN table}, and their parent listings with the new lengths."""
+    out = {}
+    for h, (data, kind) in files.items():
+        if kind in ("bin", "gz.BIN"):
+            edits = {(p, i): new for p, (_, _, strings) in enumerate(bin_format.pools(data))
+                     for i, s in enumerate(strings) if luatext.japanese(s) and (new := find(s)) is not None}
+            if edits:
+                out[h] = bin_format.build(data, edits)
+    return out
+
+
+def listings(files, names, changed):
+    """{hash: listing} for changed tables whose length is listed: X/Y/Z.BXI is listed in X/Y.BXI with its unpacked
+    length, and the game reads that many bytes (a longer file hangs the loader without this)."""
+    out = {}
+    for h, new in changed.items():
+        old, name = files[h][0], names[h]
+        parent = brp.name_hash(name.rsplit("/", 1)[0] + ".BXI")
+        if parent in out or parent in changed:
+            raise ValueError(f"{name}: its listing is changed twice")
+        data = files[parent][0]
+        records = list(LISTED.finditer(data))
+        if data.count(name.encode("ascii") + b"\0") != 1 or not records:
+            raise ValueError(f"{name} is not listed as expected")
+        at = records[-1].end() - 4  # the last record is the table
+        listed = struct.unpack_from("<I", data, at)[0]
+        if listed == 0:  # no length given: the game reads the whole file
+            continue
+        if listed != len(old):
+            raise ValueError(f"{name} is listed with {listed} bytes, it has {len(old)}")
+        out[parent] = data[:at] + struct.pack("<I", len(new)) + data[at + 4:]
+    return out
+
+
+def scripts(files, find):
+    """{hash: new Lua chunk}"""
+    out = {}
+    for h, (data, kind) in files.items():
+        if kind != "luac":
+            continue
+        chunk, changed = luac.parse(data), False
+        for f in luac.functions(chunk):
+            for i, (t, value) in enumerate(f["const"]):
+                if t == 4 and luatext.japanese(value) and (new := find(value)) is not None:
+                    f["const"][i] = (t, new)
+                    changed = True
+        if changed:
+            out[h] = luac.dump(chunk)
+    return out
+
+
+def fonts(files):
+    return {h: gamefont.english(files[h][0]) for h in map(brp.name_hash, gamefont.FONTS)}
+
+
+def archive(texts):
+    """{name hash: new plain content} for the archive entries."""
+    files, names = extract.load()
+    find = Lookup(texts)
+    changed = tables(files, find)
+    return {**changed, **listings(files, names, changed), **scripts(files, find), **fonts(files)}
+
+
+def executable(edition, texts):
+    """The Writer holding an edition's plain EBOOT with the text and the code patches."""
+    find = Lookup(texts)
+    w = ebootw.Writer(eboot.load(edition))
+    pieces = eboot.pieces_of_abilities(w.refs)
+    keywords = {w.elf.word(at) for at in range(*eboot.KEYWORDS, 4)}
+    edits = {}
+    for at, raw in eboot.strings(w.elf, w.refs).items():
+        if at not in pieces and (new := find(raw)) is not None:
+            edits[at] = new
+    # the joined pieces' slots are free once abilities are whole strings; one that other code reads too stays
+    drop = {at for at in pieces - keywords if all(r[0] == "32" and eboot.ABILITIES[0] <= r[1] < eboot.ABILITIES[1]
+                                                  for r in w.refs[at])}
+    records = eboot.abilities(w.elf, w.refs)
+    w.replace(edits, drop)
+    w.abilities([raw if (new := find(raw)) is None else new for raw, _ in records])
+    w.word_wrap()
+    w.name_slot()
+    return w
+
+
+if __name__ == "__main__":
+    if sys.argv[1:] != ["marker"]:
+        sys.exit(__doc__)
+    print(len(marker(extract.existing())), "markers -> work/marker.tsv")

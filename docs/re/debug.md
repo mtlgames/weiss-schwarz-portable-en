@@ -28,6 +28,18 @@ Scene list: `tools/debug/scenes.tsv`. Each run writes `scripts.log` (every scrip
 shots; read it first when a scene is blank. A new scene that errors usually wants more RAM variables: list the
 script's `RAMGET`s with `tools/luadis.py`.
 
+More tools on the same warp, each with its usage in its docstring:
+- `warp.py "lua:CODE"` runs a line of Lua in place of the new game script.
+- `explore.py ISO OUT "NAME=SCENE:KEYS"`: a shot after every key, to find a route.
+- `boxshots.py [ROUTE ...]`: replays the routes of `boxshots.tsv` on the marker build and writes `docs/boxes/*.png`,
+  one per text group; fails when a group of `docs/boxes.tsv` has no route.
+- `regen.py --tour FOLDER --iso ISO`: shots every 150 frames of every scene, no states.
+- `heapcheck.py ISO SCENE`: finds the code that overruns a buffer.
+- `viewer.py --tsv tools/debug/rulers.tsv`: the font test lines.
+
+A partner's request in a fight needs `G:SHINRAI01` (trust level); without it the original game stops with a Lua error
+too.
+
 Not covered by a direct warp (reach them by playing on from these): the shop's buy/sell lists (`shop`, then
 inputs), tutorial lessons 2 onwards (`tutorial-list`, move down, confirm), network battles (need a second PSP).
 `LUA/TUTORIALSHORT.LUA` entered directly never leaves the loading screen: it isn't a way in.

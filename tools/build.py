@@ -1,12 +1,16 @@
-"""Build the English ISOs: python -X utf8 tools/build.py [weiss|schwarz ...]   (default: both, side by side)
+"""Build the English ISOs: python -X utf8 tools/build.py [weiss|schwarz ...] [--marker]   (default: both, side by side)
 
-Checks the dumps against rom.sha1, repacks the archive and the install data, and writes
-build/wsp_boost_<edition>_en.iso."""
+Checks the dumps against rom.sha1, puts script/ into the archive, the install data and the EBOOTs, and writes
+build/wsp_boost_<edition>_en.iso. --marker writes build/marker_<edition>.iso instead: every string is a tag and filler
+(work/marker.tsv lists the tags)."""
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
 import brp
 import check_rom
+import ebootw
+import extract
+import insert
 import iso9660
 import pgd
 from editions import EDITIONS
@@ -14,11 +18,7 @@ from editions import EDITIONS
 BRP = brp.FILES + "__FINAL.BRP"
 BRH = brp.FILES + "_FINAL.BRH"
 INSTALL = "/PSP_GAME/INSDIR/INSTALL.BIN"
-
-
-def changes():
-    """{name hash: new plain content} for the archive entries. Empty until the text pipeline exists."""
-    return {}
+EBOOT = "/PSP_GAME/SYSDIR/EBOOT.BIN"
 
 
 def replacements(changed):
@@ -31,21 +31,29 @@ def replacements(changed):
     return {BRP: new_data, BRH: new_header, INSTALL: install}
 
 
-def build(edition, files):
+def build(edition, files, out=None):
     e = EDITIONS[edition]
-    e["out"].parent.mkdir(exist_ok=True)
-    iso9660.patch(str(e["rom"]), str(e["out"]), files)
-    return e["out"]
+    out = out or e["out"]
+    out.parent.mkdir(exist_ok=True)
+    iso9660.patch(str(e["rom"]), str(out), files)
+    return out
 
 
-def main(names):
+def main(argv):
+    names = [a for a in argv if a != "--marker"] or list(EDITIONS)
     bad = [n for n in names if n not in EDITIONS]
     if bad:
         sys.exit(f"unknown edition {bad}: use {list(EDITIONS)}")
-    check_rom.check()
-    files = replacements(changes())
-    with ThreadPoolExecutor(2) as ex:
-        for out in ex.map(build, names or EDITIONS, [files] * len(names or EDITIONS)):
+    marked = "--marker" in argv
+    script = extract.existing()
+    texts = insert.marker(script) if marked else insert.english(script)
+    with ThreadPoolExecutor(4) as ex:
+        dumps = ex.submit(check_rom.check)
+        eboots = {n: ebootw.sign(insert.executable(n, texts).finish()) for n in names}  # pyeboot is not thread-safe
+        files = replacements(insert.archive(texts))
+        dumps.result()
+        outs = [EDITIONS[n]["out"].with_name(f"marker_{n}.iso") if marked else EDITIONS[n]["out"] for n in names]
+        for out in ex.map(build, names, [{**files, EBOOT: eboots[n]} for n in names], outs):
             print("built", out, out.stat().st_size)
 
 

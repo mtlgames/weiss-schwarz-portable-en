@@ -1,0 +1,65 @@
+# Text boxes and their budgets: tools/fit.py (the lint, the build's wrapping and the marker build read this).
+# group	wrap (px: fit.py owns the width)	pixels a row	shot (tools/debug/boxshots.py)	rows; note
+ability-list	px	512	docs/boxes/ability-list.png	5 rows; CARDABILITYCARDTEXT, the engine wraps
+battle-choice	px	384	docs/boxes/battle-choice.png	1 row; MESSAGECHOICE
+battle-question	px	384	docs/boxes/battle-question.png	2 rows; MESSAGEQUESTION
+battle-request	px	392	docs/boxes/battle-request.png	1 row; ONEGAITEXT, canvas 512: the partner's portrait covers the row from 402 on
+box-name	px	168	docs/boxes/box-name.png	1 row; BOXNAME, canvas 256: the L and R marks cover its ends
+caption	px	416	docs/boxes/caption.png	3 rows; CAPTIONTEXT, 416 in the reliquary and 464 elsewhere
+card-ability	px	384	docs/boxes/card-ability.png	11 rows; CARDINFOTEXT 480 by 9 rows, CARDINFOTEXTCX 384 by 11; the engine wraps
+card-flavor	px	416	docs/boxes/card-flavor.png	3 rows; CARDINFOFLAVOR 496, CARDINFOFLAVORCX 416
+card-name	px	240	docs/boxes/card-name.png	1 row; CARDINFONAME and lists 320, SUBCARDNAME 256, COMBO_NAMETEXT 240
+card-place	px	128	docs/boxes/card-place.png	1 row; CARDABILITYCARDPLACE
+card-trait	px	112	docs/boxes/card-trait.png	1 row; CARDINFOFEATURE, SUBFEATURE, canvas 128: 118 show on the card page, only the middle 64 on the small panel
+character-name	px	90	docs/boxes/character-name.png	1 row; CHARALIATTEXT, 2P_BESTOFPARTNER
+choice	px	384	docs/boxes/choice.png	1 row; CHOICEMESS, canvas 512
+coffin-box	px	144	docs/boxes/coffin-box.png	1 row; COFFINBOXTEXT
+coffin-title	px	192	docs/boxes/coffin-title.png	2 rows; INFOTEXT of the reliquary
+confirm	px	200	docs/boxes/confirm.png	2 rows; DECISIONTEXT 272, FBATTLE_ and NET_DECISIONTEXT01 256: the frame is 204 wide
+confirm-choice	px	272	docs/boxes/confirm-choice.png	1 row; CHOICETEXT
+credits	px	300	docs/boxes/credits.png	4 rows; NAME1TEXT to NAME4TEXT, canvas 512: the black strip beside the picture is 320 wide
+deck-message	px	304	docs/boxes/deck-message.png	5 rows; INFOMATIONTEXT, canvas 320: scripts put a full-width space in front; never wraps, a long row leaves a blank one
+deck-name	px	160	docs/boxes/deck-name.png	1 row; EDITDECKNAME, SELECTDECKNAME and others
+deck-prefix	px	32	docs/boxes/deck-prefix.png	1 row; message 1091, in front of a trial deck's name in one 160 px box
+deck-rule	px	128	docs/boxes/deck-rule.png	1 row; EDITDECKRULE, SELECTDECKRULE
+dialogue	px	384	docs/boxes/dialogue.png	2 rows; MAINMESS, canvas 512: cut at 384 px, a third row is never drawn
+gallery-caption	px	432	docs/boxes/gallery-caption.png	2 rows; SUBTEXT, NET_ADHOC_SUBTEXT, SUBWINDOWTEXT of the gallery
+help-bar	px	448	docs/boxes/help-bar.png	1 row; HELPTEXT and others, canvas 480, right-aligned
+help-key	px	90	docs/boxes/help-key.png	1 row; BATTLEFIELDHELP hints: up to five share the 480 px help bar
+item-name	px	200	docs/boxes/item-name.png	1 row; LISTNAME, canvas 256: the price starts at 208
+item-text	px	192	docs/boxes/item-text.png	4 rows; INFOTEXT, canvas 256: the frame ends at 197
+keyboard	px	256	docs/boxes/keyboard.png	1 row; prompt of the console's own keyboard
+list-choice	px	128	docs/boxes/list-choice.png	1 row; LISTCHOICE
+list-choice-wide	px	256	docs/boxes/list-choice-wide.png	1 row; LIST2CHOICE
+list-question	px	256	docs/boxes/list-question.png	2 rows; LISTTEXT
+list-tab	px	32	docs/boxes/list-tab.png	1 row; CARDLISTTABBOARD: the percent sign after a number, the tab is 68 wide
+match-format	px	148	docs/boxes/match-format.png	1 row; FORMTEXT boxes of the match list, canvas 240: the button is 150 wide
+match-rank	px	80	docs/boxes/match-rank.png	1 row; ONETEXT, the column right of the rival's name
+movie-name	px	128	docs/boxes/movie-name.png	1 row; MOVIETEXT
+name-plate	px	176	docs/boxes/name-plate.png	1 row; CHARANAME, canvas 224: the plate is 178 wide
+partner-name	px	48	docs/boxes/partner-name.png	1 row; ONEGAI_NAMETEXT
+pause-label	px	192	docs/boxes/pause-label.png	1 row; PAUSEPHASE and others
+pause-turn	px	96	docs/boxes/pause-turn.png	1 row; PAUSETURNNUM 128, after a number
+prize-line	px	150	docs/boxes/prize-line.png	1 row; PRIZE_TEXT, canvas 448: one row holds two of these, two amounts and "CVP"
+profile-data	px	64	docs/boxes/profile-data.png	1 row; three pages, each its own box: birthday 160, blood type 48, class 64 (fit.py PAGE_LIMITS)
+profile-text	px	320	docs/boxes/profile-text.png	2 rows; CARD_CHARATEXT
+request-answer	px	232	docs/boxes/request-answer.png	1 row; ANSWERTEXT, canvas 256: a star covers the end on the result screen
+request-goal	px	240	docs/boxes/request-goal.png	1 row; ONEGAIEXT, canvas 320: a star covers the end on the result screen
+request-line	px	320	docs/boxes/request-line.png	1 row; ONEGAI_CONTENTTEXT
+result-card	px	384	docs/boxes/result-card.png	1 row; MVCCARDTEXT, FINISHCARDTEXT
+result-line	px	448	docs/boxes/result-line.png	1 row; SUBWINDOWTEXT
+rival-label	px	128	docs/boxes/rival-label.png	1 row; USERFIRSTNAME, the free battle's opponent: kept in a name slot for the fight and not seen drawn; over 256 px the game crashes
+rival-name	px	48	docs/boxes/rival-name.png	1 row; ONETEXT, after the rival's title: 135 px for both
+rival-title	px	84	docs/boxes/rival-title.png	1 row; ONETEXT, before the rival's name
+rule-line	px	336	docs/boxes/rule-line.png	1 row; FBATTLE_CPURULE 336, NET_RULETEXT 480
+rule-note	px	224	docs/boxes/rule-note.png	3 rows; FBATTLE_SUBTEXT, NET_RULE_SUBTEXT
+save-data	px	280	docs/boxes/save-data.png	4 rows; the console's save list, in its own font: a row joins several strings and numbers
+search-label	px	116	docs/boxes/search-label.png	1 row; SEARCHTEXT, canvas 160: the label is 124 wide
+system-dialog	px	320	docs/boxes/system-dialog.png	5 rows; the console's message box, in its own font: the game joins e:10c4d8-10c5ec, a registered mark and e:10c648
+title-limit	px	256	docs/boxes/title-limit.png	1 row; FBATTLE_LIMITTITLETEXT, NET_LIMITTITLETEXT
+trade-line	px	232	docs/boxes/trade-line.png	1 row; TRADEEXTEXT, canvas 256, drawn narrower: the frame ends at 240
+trial-deck	px	128	docs/boxes/trial-deck.png	1 row; the eight trial decks: message 1091 may stand in front
+tutorial	px	340	docs/boxes/tutorial.png	3 rows; MESSAGETALKTEXT, canvas 384: the page arrow stands at 345 on the third row
+wish-day	px	64	docs/boxes/wish-day.png	1 row; INPUTDAY, UPDATEDAY
+wish-line	px	232	docs/boxes/wish-line.png	1 row; INPUTWISHTITLE, INPUTWISHLIMIT, canvas 256 as for trade-line
+yes-no	px	32	docs/boxes/yes-no.png	1 row; FBATTLE_ and NET_DECISIONTEXT02 32, 03 48

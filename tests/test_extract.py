@@ -36,7 +36,10 @@ def script():
 
 
 def raw_strings(game):
-    """Every non-ASCII string of the game, read straight from the containers, not through extract.sources()."""
+    """Every non-ASCII string of the game, read straight from the containers, not through extract.sources().
+
+    The pieces card abilities are joined from are left out: test_abilities_cover_their_pieces has them."""
+    pieces = eboot.pieces_of_abilities(game["refs"])
     for data, kind in game["files"].values():
         if kind == "luac":
             for f in luac.functions(luac.parse(data)):
@@ -44,7 +47,20 @@ def raw_strings(game):
         elif kind in ("bin", "gz.BIN"):
             for _, _, strings in bin_format.pools(data):
                 yield from (s for s in strings if luatext.japanese(s))
-    yield from eboot.strings(game["elf"], game["refs"]).values()
+    yield from (s for at, s in eboot.strings(game["elf"], game["refs"]).items() if at not in pieces)
+
+
+def test_abilities_cover_their_pieces(game, script):
+    """Every ability is in the script as the whole text the game joins; only pieces no ability uses are left out."""
+    elf, refs = game["elf"], game["refs"]
+    records = eboot.abilities(elf, refs)
+    have = {e["jp"] for es in script.values() for e in es}
+    assert all(textcodec.decode(text) in have for text, _ in records)
+    for text, used in records:
+        assert all(elf.cstr(at) in text for at in used)
+        assert textcodec.encode(textcodec.decode(text)) == text
+    unused = eboot.pieces_of_abilities(refs) - set().union(*(used for _, used in records))
+    assert len(unused) == eboot.UNUSED_PIECES, [elf.cstr(at).decode("cp932") for at in unused]
 
 
 def test_encode_decode_gives_the_original_bytes(game):
@@ -80,6 +96,12 @@ def test_eboot_text_outside_the_region_is_not_missed(game):
             assert len(KANA.findall(text)) < 2, f"unreferenced text at {at:#x}"
         elif not eboot.TEXT[0] <= at < eboot.TEXT[1]:
             assert len(extract.LETTERS.findall(text)) < 2, f"text outside the region at {at:#x}"
+
+
+def test_a_string_right_after_a_number_is_found(game, script):
+    """No NUL parts it from the double before it, so looking between NULs missed this battle choice."""
+    assert game["eboot"][game["elf"].offset(0x10C9B8) - 1] != 0
+    assert any(e["jp"] == "手札交換をしない" for es in script.values() for e in es)
 
 
 def test_no_pointer_lands_inside_a_string(game):

@@ -1,0 +1,27 @@
+# Routes for tools/debug/boxshots.py. vars as in scenes.tsv; "=" keeps the scene's own.
+# name	scene	vars	words
+dialogue	event-109	=	@dialogue
+speaker	event:14	-	circle 200 circle 200 circle 200 @name-plate
+choice	event:30	-	circle*8 @choice
+credits	staffroll	=	300 @credits
+tutorial	tutorial	=	@tutorial
+room	myroom	=	left left circle 300 circle 300 circle 400 cross 300 cross 300 circle 300 @save-data
+install	options	=	up 30 left 200 cross 300 @system-dialog
+newgame	newgame	=	200 circle 300 @keyboard
+gallery	gallery	G:PARTNERENCOUNT=8191,G:PARTNERCLEARED=8191,G:EVENTGALLERY1=8191,G:PLAYCOUNT=3,G:SHINRAI01=5	@gallery-caption circle 200 @character-name circle 200 @profile-text circle 100 rtrigger 100 @profile-data
+movies	gallery	G:PARTNERENCOUNT=8191,G:PARTNERCLEARED=8191,G:EVENTGALLERY1=8191,G:PLAYCOUNT=3,G:SHINRAI01=5	right right circle 120 @movie-name
+coffin	LUA/SPOTCOFFINROOM.LUA	G:DATEID=20,G:MONEY=99999,G:CVP=999,G:FIRSTDECKID=1,G:CHARAPARAMINTELLECT=50,G:CHARAPARAMLUCK=50,G:CHARAPARAMPHYSICAL=50,G:CHARAPARAMCHARM=50	@caption circle 200 circle 200 @coffin-box @coffin-title
+collection	cardcollection	=	@list-tab
+deck	deckedit	=	@help-bar @box-name @deck-name @deck-rule circle 200 @deck-message
+shop	LUA/SPOTSHOP.LUA	G:DATEID=20,G:MONEY=99999,G:CVP=999,G:FIRSTDECKID=1	circle 200 @item-name @item-text right 60 circle 200 @list-question @list-choice circle 1200 cross 200 cross 200 down down circle 300 circle 200 circle 200 start 300 @trade-line circle 200 circle 200 @list-choice-wide down circle 200 circle 200 circle 200 @wish-line @wish-day
+search	LUA/SPOTSHOP.LUA	G:DATEID=20,G:MONEY=99999,G:CVP=999,G:FIRSTDECKID=1	circle 200 right 60 circle 200 circle 1200 cross 200 cross 200 down down circle 300 circle 200 select 200 circle 100 select 300 @search-label
+free	freebattle	=	@rule-note @title-limit circle 200 circle 200 @yes-no @confirm
+match	battlemodestart	G:DATEID=20,G:FIRSTDECKID=1,G:SELECTDECKID=1,G:PARTNERID=1,G:SHINRAI01=3,S:BATTLERULEMODE=1,S:BATTLERULEDECK=0	@match-format @match-rank @rival-title @rival-name circle 100 circle 100 @confirm-choice circle 600 circle 200 @deck-prefix @trial-deck down down circle 600 @request-line @request-goal @request-answer @partner-name circle 1500 square 300 square 300 circle 200 square 1000 ltrigger 200 @battle-request
+fight	freefight	=	square 400 square 300 @card-name @help-key triangle 200 @card-trait @card-ability @card-flavor
+pause	freefight	=	square 400 square 300 cross 60 start 200 @pause-label @pause-turn
+round	freefight	=	square 300 200 circle 200 square 300 circle 200 square 300 @battle-question @battle-choice
+ability	tutorial-list	=	down down down circle 200 circle 1500 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 circle 150 up 60 up 60 up 60 right 60 right 60 circle 200 circle 200 circle 200 circle 200 circle 200 circle 200 circle 200 circle 200 circle 200 circle 200 circle 200 circle 200 rtrigger 200 circle 200 rtrigger 200 circle 200 @ability-list @card-place
+result	battleresult	G:DATEID=20,G:FIRSTDECKID=1,S:BATTLERULEMODE=6,S:CHALLENGESTEP=8,S:BATTLERESULT=1,S:LIMITEDBATTLECHARA=1	200 @result-card circle 200 @prize-line
+reward	onegai-result	=	@result-line
+rule	freebattle	=	down down down down 60 circle 300 circle 200 @rule-line
+rival	freefight	=	square 400 @rival-label

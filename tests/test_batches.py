@@ -1,0 +1,76 @@
+"""tools/batches.py with this game's text: what the translators' output is checked for."""
+import json
+import re
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import batches
+from editions import EDITIONS
+
+pytestmark = pytest.mark.skipif(not EDITIONS["weiss"]["rom"].is_file(), reason="needs the Weiss dump")
+
+
+@pytest.fixture
+def repo(tmp_path, monkeypatch):
+    """A tiny script beside an empty work folder."""
+    entries = [
+        {"id": "e:1", "jp": "桜", "en": "", "box": "key"},
+        {"id": "e:2", "jp": "間桐 桜", "en": "", "box": "card-name"},
+        {"id": "e:3", "jp": "桜並木のシャロ", "en": "", "box": "card-name"},
+        {"id": "ev-1", "jp": "{given}、おはよう。", "en": "", "box": "message", "speaker": "涼花"},
+        {"id": "e:4", "jp": "応援", "en": "", "box": "keyword"},
+    ]
+    (tmp_path / "script").mkdir()
+    (tmp_path / "script/s.json").write_text(json.dumps(entries), encoding="utf-8")
+    for name, value in {"ROOT": tmp_path, "TL": tmp_path / "work/tl", "SCRIPT": tmp_path / "script",
+                        "GLOSSARY": tmp_path / "glossary.md"}.items():
+        monkeypatch.setattr(batches, name, value)
+    caches = batches.name_keys, batches.traits  # a test may replace the names
+    for cached in caches:
+        cached.cache_clear()
+    yield tmp_path
+    for cached in caches:
+        cached.cache_clear()
+
+
+def problems(eid, en):
+    return batches.problems(batches.index()[eid], en, [])
+
+
+def test_split_check_merge(repo):
+    batches.main(["split"])
+    rows = batches.read_tsv(batches.TL / "b001.tsv")
+    assert [r[0] for r in rows] == ["e:1", "e:2", "e:3", "ev-1"]  # a keyword stays Japanese
+    assert rows[3][3] == "384x2 dialogue"
+    out = batches.TL / "b001.out.tsv"
+    out.write_text("e:1\tSakura\ne:2\tSakura Matou\ne:3\tSharo Among Cherry Trees\nev-1\tMorning.\n", encoding="utf-8")
+    assert batches.main(["merge", "b001"]) == 1  # {given} is lost
+    out.write_text("e:1\tSakura\ne:2\tSakura Matou\ne:3\tSharo Among Cherry Trees\nev-1\tMorning, {given}.\n", encoding="utf-8")
+    assert batches.main(["merge", "b001"]) == 0
+    assert batches.index()["ev-1"]["en"] == "Morning, {given}."
+    assert batches.main(["lint"]) == 0
+
+
+def test_card_names_keep_the_names_effects_search_for(repo):
+    batches.merge({"e:1": "Sakura"}, False)
+    assert problems("e:2", "Matou Sakura") == []
+    assert problems("e:2", "Miss Matou") == ["card effects look for 'Sakura' in this name"]
+    assert problems("e:3", "Sharo Among Cherry Trees") == []
+
+
+def test_traits_stay_apart(repo, monkeypatch):
+    """The card search compares whole traits, so two with one English word would find each other's cards."""
+    monkeypatch.setattr(batches, "traits", lambda: {"魔法": "Magic"})
+    assert batches.game_problems({"jp": "魔術", "box": "card-trait"}, "Magic") == ["the trait 魔法 has the same English"]
+    assert batches.game_problems({"jp": "魔法", "box": "card-trait"}, "Magic") == []
+
+
+def test_dialogue_fits_two_rows(repo):
+    assert problems("ev-1", "Good morning, {given}. " + "I walked here with everyone today. " * 2) == []
+    assert re.match("dialogue: page 1 takes 3 rows", problems("ev-1", "{given}! " + "I walked here with everyone. " * 5)[0])
+    assert problems("ev-1", "{given}, caf\u00e9") == ["unencodable characters ['\u00e9']"]
+    assert "a backslash" in problems("ev-1", "{given} \\ me")[0]

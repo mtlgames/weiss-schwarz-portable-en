@@ -78,6 +78,8 @@ def bin_sources(files, names):
         for p, (_, _, strings) in enumerate(bin_format.pools(files[h][0])):
             head = strings[:2]
             box = head[1] if head and head[0] == b"DATABASEINFO" else head[0] if head else b"?"
+            if head == [b"CARDLAYERINFO", b"CHECKTEXTSTRING"]:  # card names for a layout test no code or script names
+                box = b"unused"
             for i, data in enumerate(strings):
                 if luatext.japanese(data):
                     yield out, {"id": f"b:{h:08x}.{p}.{i}", "data": data, "box": box.decode("cp932").lower()}
@@ -97,15 +99,19 @@ def eboot_sources(data):
     def pointed(start, end):
         return {t for t, found in refs.items() for r in found if r[0] == "32" and start <= r[1] < end}
 
-    abilities, choices = pointed(*eboot.ABILITIES), pointed(*eboot.CHOICES)
+    pieces, choices = eboot.pieces_of_abilities(refs), pointed(*eboot.CHOICES)
+    owner = eboot.ability_cards(elf, refs)
+    for n, (s, _) in enumerate(eboot.abilities(elf, refs)):  # whole abilities: the build stops the game joining pieces
+        yield "eboot/abilities", {"id": f"a:{n + 1}", "data": s, "box": "ability", **({"card": owner[n]} if n in owner else {})}
     for at, s in strings.items():
-        if at in abilities:
-            yield "eboot/abilities", {"id": f"e:{at:x}", "data": s, "box": "ability"}
-    for at, s in strings.items():
-        if at in eboot.PLACEHOLDER_VALUES or eboot.PLACEHOLDER_VALUES[0] <= at < eboot.PLACEHOLDER_VALUES[1]:
+        if at in pieces:
+            continue
+        if eboot.PLACEHOLDER_VALUES[0] <= at < eboot.PLACEHOLDER_VALUES[1]:
             yield "names", {"id": f"e:{at:x}", "data": s, "box": "name"}
         else:
-            yield "eboot/system", {"id": f"e:{at:x}", "data": s, "box": "choice" if at in choices else "system"}
+            box = ("choice" if at in choices else "key" if at in eboot.NAME_PARTS else "unused" if at in eboot.DEBUG
+                   else "keyword" if at in eboot.TRIGGER_MARKS else "ui" if at == eboot.TRIGGER_NONE else "system")
+            yield "eboot/system", {"id": f"e:{at:x}", "data": s, "box": box}
 
 
 def sources(files=None, names=None, elf=None):
@@ -123,7 +129,12 @@ def sources(files=None, names=None, elf=None):
             speakers.setdefault(s["data"], s["id"])
     for data, ident in speakers.items():
         yield "names", {"id": "n:" + ident, "data": data, "box": "name"}
-    cards_first = list(eboot_sources(elf or eboot.load()))
+    data = elf or eboot.load()
+    keywords = eboot.keywords(eboot.Elf(data))
+    for _, s, _ in lua:
+        if s["box"] == "key" and s["data"] in keywords:
+            s["box"] = "keyword"  # compared with the EBOOT's own copy, never drawn: both stay Japanese
+    cards_first = list(eboot_sources(data))
     for out in ("eboot/cards", "eboot/abilities", "names", "eboot/system"):
         yield from (x for x in cards_first if x[0] == out)
     yield from bin_sources(files, names)
@@ -170,7 +181,7 @@ def entries(found=None):
                 entry["speaker"] = speaker
         if "card" in s:
             entry["card"] = s["card"]
-        if s["box"] not in ("key", "credits") and (en := auto_english(jp)):
+        if s["box"] not in ("key", "credits", "unused") and (en := auto_english(jp)):
             entry.update(en=en, status="auto")
         out.setdefault(name, []).append(entry)
     return out

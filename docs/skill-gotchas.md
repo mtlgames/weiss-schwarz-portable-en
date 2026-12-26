@@ -12,6 +12,16 @@
 - platform-psp.md: `pyeboot.decrypt(infile, outfile)` works on files only and prints a line to stdout.
 - pipeline.md: a CJK compatibility ideograph typed into a source file can be saved as its normalised twin (U+F900
   became U+8C48, so a character class swallowed the private-use glyphs); write such ranges as `\uf900` escapes.
+- platform-psp.md: the other way round too: several HI16 (one per branch, in delay slots) can share one LO16. Pairing
+  only the last one half-moves a string's address and shows another string on the other paths; follow the branches
+  (weiss-schwarz-portable `eboot.Elf.uses_of`).
+- platform-psp.md: a string can follow a floating-point constant with no NUL between; list strings by their
+  references, not by splitting at NULs (one battle choice was missed that way).
+- platform-psp.md: to find what smashes the heap, walk the game allocator's block list each few frames, then put a
+  write breakpoint on the block that breaks (weiss-schwarz-portable `tools/debug/heapcheck.py`).
+- pipeline.md: English longer than the Japanese can overrun fixed copies of *drawn* text kept in RAM (name plates), not
+  just string buffers: the marker build must use every row's full width to show it.
+- emulator-qa.md: `sheet.py --div` takes whole numbers only.
 - emulator-qa.md: `scene_states.py` doesn't cover PSP; the project needs its own regen runner.
 - platform-psp.md: a rewritten PGD (`INSTALL.BIN`) needs its per-block MAC table, table MAC and header MACs again;
   PPSSPP doesn't check the block table, so prove the writer by recomputing the original's table byte for byte
