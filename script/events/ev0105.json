@@ -2,298 +2,298 @@
  {
   "id": "ev0105-22",
   "jp": "（今日は涼花の誕生日か‥‥。）",
-  "en": "",
+  "en": "(Today's Suzuka's birthday, huh...)",
   "box": "message"
  },
  {
   "id": "ev0105-25",
   "jp": "（特にプレゼントは用意してないけど、\\n　おめでとうくらいは言ってあげたいなあ。）",
-  "en": "",
+  "en": "(I don't really have a present for her, but I'd at least like to wish her a happy birthday.)",
   "box": "message"
  },
  {
   "id": "ev0105-30",
   "jp": "ああ、涼花。今日は涼花の‥‥。",
-  "en": "",
+  "en": "Oh, Suzuka. Today's your...",
   "box": "message"
  },
  {
   "id": "ev0105-32",
   "jp": "あのね‥‥放課後、聖櫃の間に来てくれないかな？\\n話があるんだけど。",
-  "en": "",
+  "en": "Listen... could you come to the Ark Chamber after school? There's something I want to talk to you about.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0105-34",
   "jp": "話？　あ、うん‥‥べつにいいけど。",
-  "en": "",
+  "en": "Talk? Oh, okay... Sure, I don't mind.",
   "box": "message"
  },
  {
   "id": "ev0105-35",
   "jp": "それじゃあ、待ってるから。",
-  "en": "",
+  "en": "I'll be waiting for you, then.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0105-37",
   "jp": "（祝いの言葉、言い損ねちゃったな‥‥。\\n　まあ、放課後言えばいっかな。）",
-  "en": "",
+  "en": "(I missed my chance to wish her a happy birthday... Well, I guess I can just do it after school.)",
   "box": "message"
  },
  {
   "id": "ev0105-38",
   "jp": "（‥‥でも、聖櫃の間に呼び出してまでする話って、\\n　いったいなんだろ‥‥？）",
-  "en": "",
+  "en": "(...But what could she want to talk about that she'd call me all the way out to the Ark Chamber...?)",
   "box": "message"
  },
  {
   "id": "ev0105-39",
   "jp": "ごめん、涼花、待ったか？\\nホームルームが延びちゃってさあ‥‥。",
-  "en": "",
+  "en": "Sorry, Suzuka, did I keep you waiting? Homeroom ran late, and...",
   "box": "message"
  },
  {
   "id": "ev0105-40",
   "jp": "おーい、涼花ぁ‥‥？",
-  "en": "",
+  "en": "Heeey, Suzukaaa...?",
   "box": "message"
  },
  {
   "id": "ev0105-41",
   "jp": "ここだよ、{given}くん‥‥。",
-  "en": "",
+  "en": "I'm over here, {given}-kun...",
   "box": "message",
   "speaker": "涼花の声"
  },
  {
   "id": "ev0105-43",
   "jp": "なんだ、そこにいたのか。\\n‥‥で、僕に話ってなにかな？",
-  "en": "",
+  "en": "Oh, there you are. ...So, what did you want to talk to me about?",
   "box": "message"
  },
  {
   "id": "ev0105-44",
   "jp": "この学校に転校してきた日、私に聞いたよね、\\n『クイーン』について。",
-  "en": "",
+  "en": "The day you transferred to this school, you asked me something, remember? About the 'Queen'.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0105-46",
   "jp": "うん‥‥聞いたけど。\\nあらゆる部門の将来の指導者だって‥‥。",
-  "en": "",
+  "en": "Yeah... I did. You said they're like the future leaders of every field there is...",
   "box": "message"
  },
  {
   "id": "ev0105-47",
   "jp": "あの日はそのくらいしか教えられなかった‥‥。\\nでも、今の君になら真実を教えてあげられる。",
-  "en": "",
+  "en": "That was all I could tell you that day... But I can tell the you of today the truth.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0105-49",
   "jp": "え‥‥真実‥‥？\\n（いつになくマジモードだな‥‥。）",
-  "en": "",
+  "en": "Huh...? The truth...? (She's in serious mode. That's not like her...)",
   "box": "message"
  },
  {
   "id": "ev0105-50",
   "jp": "聞いたら後へは退けなくなるけど‥‥いいかな？",
-  "en": "",
+  "en": "Once you hear it, there's no turning back... Is that okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0105-52",
   "jp": "（退けなくなるってどういう意味だ‥‥？\\n　どんだけ恐ろしいこと聞かされるんだよ、自分。）",
-  "en": "",
+  "en": "(What does she mean, no turning back...? Just how terrifying is this thing I'm about to hear?)",
   "box": "message"
  },
  {
   "id": "ev0105-53",
   "jp": "（でも、涼花は僕に助けを求めてきてるんだ！\\n　‥‥‥‥たぶん。）",
-  "en": "",
+  "en": "(But Suzuka's asking for my help! ......Probably.)",
   "box": "message"
  },
  {
   "id": "ev0105-54",
   "jp": "（たとえ、これが僕の思い込みだったとしても、\\n　逃げるわけにはいかないよな‥‥。）",
-  "en": "",
+  "en": "(Even if I'm just imagining it, I can't run away here...)",
   "box": "message"
  },
  {
   "id": "ev0105-55",
   "jp": "‥‥ああ、教えてくれ、涼花。",
-  "en": "",
+  "en": "...Yeah. Tell me, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0105-59",
   "jp": "クイーンはね‥‥『キング』と呼ばれる強大な力を\\n制御するためだけの存在なんだ‥‥。",
-  "en": "",
+  "en": "You see, the Queen... She only exists to control a mighty power, one known as the 'King'...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0105-61",
   "jp": "キング？　強大な力？　‥‥なんだそれ？",
-  "en": "",
+  "en": "The King? A mighty power? ...What's that?",
   "box": "message"
  },
  {
   "id": "ev0105-62",
   "jp": "数百年にひとり出るか出ないかの歴史上の英雄‥‥\\n彼らは皆、その力を手に入れたとされてる‥‥。",
-  "en": "",
+  "en": "The heroes of history, who appear only once every few hundred years... They say all of them gained that power...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0105-64",
   "jp": "でも、それは人が扱うには巨大すぎる。多くの場合、\\n多大な戦禍を及ぼした上で非業の最期を遂げてる。",
-  "en": "",
+  "en": "But it's too enormous for people to handle. Most of them brought terrible wars, and then met a tragic end.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0105-66",
   "jp": "だけど、もしそれを制御して、思い通り動かすことが\\nできたなら世界の覇権を掌握することも夢じゃない。",
-  "en": "",
+  "en": "But if you could control it and make it do as you please, then even ruling the world wouldn't be just a dream.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0105-68",
   "jp": "まさか、それがクイーンの本来の役割‥‥？",
-  "en": "",
+  "en": "You can't mean that's the Queen's real role...?",
   "box": "message"
  },
  {
   "id": "ev0105-71",
   "jp": "でも、いつ現れるかわからない激レアなもんのために\\nこんな学園を建てるなんて資金のムダとしか‥‥。",
-  "en": "",
+  "en": "But it's a super rare thing, and nobody knows when it'll show up. Building a whole academy for that is just a waste of mo...",
   "box": "message"
  },
  {
   "id": "ev0105-72",
   "jp": "それに見合う見返りがあるのがわかってるから、\\n政府をはじめ、様々な出資者がいるの！",
-  "en": "",
+  "en": "They know they'll get something back that's worth it. That's why it has all sorts of backers, starting with the government!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0105-74",
   "jp": "‥‥巨大な力はね、もう既に確保してあるんだよ。",
-  "en": "",
+  "en": "...You see, they already have the enormous power in their hands.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0105-76",
   "jp": "えっ？　‥‥どこに？",
-  "en": "",
+  "en": "Huh? ...Where?",
   "box": "message"
  },
  {
   "id": "ev0105-77",
   "jp": "それはわからない。‥‥けど、この近くのどこかに、\\n現クイーンと一緒に‥‥。",
-  "en": "",
+  "en": "I don't know. ...But it's somewhere near here, together with the current Queen...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0105-79",
   "jp": "（現クイーン‥‥？）",
-  "en": "",
+  "en": "(The current Queen...?)",
   "box": "message"
  },
  {
   "id": "ev0105-80",
   "jp": "‥‥ねえ、涼花。そのこと、みんなは知ってるの？",
-  "en": "",
+  "en": "...Hey, Suzuka. Does everyone know about this?",
   "box": "message"
  },
  {
   "id": "ev0105-81",
   "jp": "知らないと思う。公表されてないことだから‥‥。\\n知ってるとしても、ごく一部の人だけだと‥‥。",
-  "en": "",
+  "en": "I don't think so. It hasn't been made public... Even if somebody does know, it'd only be a tiny handful of people...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0105-83",
   "jp": "じゃあ、なんで涼花が知ってるんだよ？",
-  "en": "",
+  "en": "Then why do you know about it, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0105-88",
   "jp": "‥‥まっ、いいや。",
-  "en": "",
+  "en": "...Well, never mind.",
   "box": "message"
  },
  {
   "id": "ev0105-91",
   "jp": "つらいんだよね‥‥涼花のそんな顔、見てんのは。\\nだから、これ以上は詮索しない。",
-  "en": "",
+  "en": "It hurts, you know... Seeing you with a face like that, Suzuka. So I won't pry any further.",
   "box": "message"
  },
  {
   "id": "ev0105-94",
   "jp": "あっ、そうだ‥‥。\\n僕の方からも話したいことあるんだけど。",
-  "en": "",
+  "en": "Oh, that's right... There's something I wanted to tell you, too.",
   "box": "message"
  },
  {
   "id": "ev0105-95",
   "jp": "なに、かな‥‥？",
-  "en": "",
+  "en": "What... is it...?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0105-97",
   "jp": "あのさ‥‥誕生日、おめでとう。",
-  "en": "",
+  "en": "Well... Happy birthday.",
   "box": "message"
  },
  {
   "id": "ev0105-98",
   "jp": "（今日聞いたことは胸のうちにしまっておこう。\\n　この学園の最重要機密事項だと思うし‥‥。）",
-  "en": "",
+  "en": "(I'll keep what I heard today to myself. It's probably this academy's biggest secret...)",
   "box": "message"
  },
  {
   "id": "ev0105-99",
   "jp": "（なにより、うかつに喋ってしまって\\n　涼花に迷惑がかかるのだけは避けたい‥‥。）",
-  "en": "",
+  "en": "(More than anything, I don't want to let something slip and make trouble for Suzuka...)",
   "box": "message"
  },
  {
   "id": "ev0105-100",
   "jp": "（涼花、辛かったんだろうな‥‥。\\n　こんな途方もない秘密を知ってたんだから。）",
-  "en": "",
+  "en": "(It must've been hard on Suzuka... knowing such an outrageous secret all this time.)",
   "box": "message"
  },
  {
   "id": "ev0105-101",
   "jp": "（僕に話す事で、少しでも\\n　気が楽になってくれてればいいけど。）",
-  "en": "",
+  "en": "(I hope that telling me about it took at least a little of the weight off her shoulders.)",
   "box": "message"
  },
  {
   "id": "ev0105-102",
   "jp": "（‥‥それにしても、\\n　『巨大な力は既に確保してある』か‥‥。）",
-  "en": "",
+  "en": "(...Still, 'they already have the enormous power in their hands', huh...)",
   "box": "message"
  },
  {
   "id": "ev0105-103",
   "jp": "（この学園はスケールが壮大なだけじゃなくて、\\n　底知れない部分がまだまだあるみたいだな‥‥。）",
-  "en": "",
+  "en": "(This academy isn't just built on a grand scale. It seems there are still plenty of depths I haven't seen the bottom of...)",
   "box": "message"
  }
 ]

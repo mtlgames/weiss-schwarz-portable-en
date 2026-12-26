@@ -2,160 +2,160 @@
  {
   "id": "ev0236-20",
   "jp": "（はあ、食った食った‥‥。\\n　本当、ここの焼きそばパンは飽きがこないよな。）",
-  "en": "",
+  "en": "(Phew, I'm stuffed... Man, I never get tired of the yakisoba bread here.)",
   "box": "message"
  },
  {
   "id": "ev0236-23",
   "jp": "（‥‥さて、まだ昼休みは残ってるし、\\n　中庭でもプラプラ歩いてくるかな。）",
-  "en": "",
+  "en": "(...Well, there's still some lunch break left, so maybe I'll take a stroll around the courtyard.)",
   "box": "message"
  },
  {
   "id": "ev0236-24",
   "jp": "（うう‥‥。教室でぬくぬくしてりゃよかった。\\n　日差しがあるのに、なんだ、この寒さは‥‥。）",
-  "en": "",
+  "en": "(Ugh... I should've stayed in the nice warm classroom. The sun's out, so why is it this cold...?)",
   "box": "message"
  },
  {
   "id": "ev0236-25",
   "jp": "（‥‥あれ？　あそこにいるのって‥‥。）",
-  "en": "",
+  "en": "(...Huh? Is that...?)",
   "box": "message"
  },
  {
   "id": "ev0236-26",
   "jp": "やあ、{eg}。さっきから、なに見てるの？",
-  "en": "",
+  "en": "Hey, {eg}. What have you been looking at all this time?",
   "box": "message"
  },
  {
   "id": "ev0236-28",
   "jp": "ジャノメエリカっすよ。\\n日本じゃ、冬でも庭に花が咲くナリねえ。",
-  "en": "",
+  "en": "It's black-eyed heather. Verily, in Japan the gardens bloom even in winter!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0236-30",
   "jp": "ロシアでは冬に花を咲かせる木とかないの？\\n山茶花とか、椿とかみたいな。",
-  "en": "",
+  "en": "Don't you have any trees that flower in winter in Russia? Like sasanquas or camellias?",
   "box": "message"
  },
  {
   "id": "ev0236-31",
   "jp": "南の方ならともかく、\\n私のいた所、冬はいつも氷点下っすからねえ。",
-  "en": "",
+  "en": "Down south, maybe, but where I was, it's always below freezin' in winter, ya know.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0236-34",
   "jp": "冬に咲く花なんて、当たり前に見てきたから\\nなんとも思わなかったけど、{eg}は羨ましいの？",
-  "en": "",
+  "en": "I've always taken winter flowers for granted, so I never thought much of them. Are you envious, {eg}?",
   "box": "message"
  },
  {
   "id": "ev0236-35",
   "jp": "あったり前じゃん♪\\n四季折々の花が咲き乱れるなんて最高じゃないか！",
-  "en": "",
+  "en": "Well, duh♪ Flowers burstin' into bloom in every season of the year? What could be better!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0236-37",
   "jp": "そりゃまあ、花がなくたって死にはしないっすけど、\\nないよりはあった方が絶対にいいぜよ。",
-  "en": "",
+  "en": "I mean, sure, ya won't die without flowers, but havin' 'em sure beats not havin' 'em, I reckon.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0236-39",
   "jp": "その点で言えば、ゲームやアニメもおんなじだがや♪",
-  "en": "",
+  "en": "And on that point, games and anime are the very same, by golly♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0236-41",
   "jp": "なるほどね。\\n（確かに、あった方がいいよな。）",
-  "en": "",
+  "en": "That makes sense. (She's right, it is better to have them.)",
   "box": "message"
  },
  {
   "id": "ev0236-42",
   "jp": "言っておくけど、地球温暖化の影響じゃないからね？",
-  "en": "",
+  "en": "Just so you know, it's not because of global warming, okay?",
   "box": "message"
  },
  {
   "id": "ev0236-43",
   "jp": "そんなこと、言われなくたってわかってるっすよ！",
-  "en": "",
+  "en": "I know that much without bein' told, ya know!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0236-45",
   "jp": "ははは‥‥そ、そうだよね。\\n（素で返されちゃったよ。）",
-  "en": "",
+  "en": "Hahaha... R-Right, of course you do. (She took me seriously...)",
   "box": "message"
  },
  {
   "id": "ev0236-46",
   "jp": "ああ、そうだ。\\n私は昼休み中に購買行かなきゃいけなかったんすよ。",
-  "en": "",
+  "en": "Oh, that's right. I gotta get to the school store before lunch break's over.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0236-48",
   "jp": "もしヒマだったら、\\n買い物に付き合ってもらいたいにゃあ♪　なんちて。",
-  "en": "",
+  "en": "If you're not busy, I'd just love some company while I shop, meow♪ Kiddin', kiddin'.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0236-50",
   "jp": "ああ、べつにいいよ。\\nもう、食事は終わってるしね。",
-  "en": "",
+  "en": "Sure, I don't mind. I'm already done eating anyway.",
   "box": "message"
  },
  {
   "id": "ev0236-51",
   "jp": "よおっし、そんじゃま、レッツラゴ～♪",
-  "en": "",
+  "en": "All riiight, then let's go-go-gooo♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0236-53",
   "jp": "（こうして、この日の昼休みは、\\n　{eg}に付き合って終わった。）",
-  "en": "",
+  "en": "(And so I spent the rest of that day's lunch break keeping {eg} company.)",
   "box": "message"
  },
  {
   "id": "ev0236-54",
   "jp": "（付き合ったお礼にアイスをおごられたのは、\\n　ありがた迷惑だったけど‥‥。）",
-  "en": "",
+  "en": "(She treated me to ice cream as thanks for coming along. It was a nice thought, but in this cold...)",
   "box": "message"
  },
  {
   "id": "ev0236-149",
   "jp": "ロシアでは咲かないの？",
-  "en": "",
+  "en": "Don't they bloom in Russia?",
   "box": "choice"
  },
  {
   "id": "ev0236-150",
   "jp": "当たり前と思ってたよ",
-  "en": "",
+  "en": "I took them for granted",
   "box": "choice"
  },
  {
   "id": "ev0236-151",
   "jp": "温暖化の影響じゃないよ？",
-  "en": "",
+  "en": "It's not global warming, okay?",
   "box": "choice"
  }
 ]

@@ -2,517 +2,517 @@
  {
   "id": "ev0268-20",
   "jp": "（聖櫃の間に１６時か‥‥。\\n　‥‥よし、ジャストだな。）",
-  "en": "",
+  "en": "(Ark Chamber at 4 PM, huh...? ...All right, right on time.)",
   "box": "message"
  },
  {
   "id": "ev0268-23",
   "jp": "‥‥{eg}、来たよ。‥‥どこにいるの？",
-  "en": "",
+  "en": "...{eg}, I'm here. ...Where are you?",
   "box": "message"
  },
  {
   "id": "ev0268-25",
   "jp": "‥‥ここっすよ。",
-  "en": "",
+  "en": "...Over here.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-27",
   "jp": "ああ、そこか。‥‥それで、今日はなんの用？\\n机の中に伝言が入ってたから驚いたよ。",
-  "en": "",
+  "en": "Oh, there you are. ...So, what did you want today? I was surprised to find a message in my desk.",
   "box": "message"
  },
  {
   "id": "ev0268-28",
   "jp": "いっやあ、厳重警戒人物のレッテル貼られて、\\n監視されてるもんすから、こうするしかなくて‥‥。",
-  "en": "",
+  "en": "Weeell, I've been labeled a high-alert individual, and they've got me under watch, so this was the only way...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-30",
   "jp": "それで、僕になんの用なの？",
-  "en": "",
+  "en": "So, what did you want me for?",
   "box": "message"
  },
  {
   "id": "ev0268-31",
   "jp": "‥‥今日は私のこと、いろいろ語っちゃおっかなって\\n思ったりなんざしたわけで‥‥",
-  "en": "",
+  "en": "...I was kinda sorta thinkin' that maybe today I'd tell ya all kinds of stuff about me...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-33",
   "jp": "{eg}のこと？\\nなんでまた急に‥‥？",
-  "en": "",
+  "en": "About you, {eg}? Why all of a sudden...?",
   "box": "message"
  },
  {
   "id": "ev0268-34",
   "jp": "あ、ほら‥‥今までの経緯的に隠してきたことも\\nたくさんあるワケで‥‥。",
-  "en": "",
+  "en": "Oh, ya know... The way things have gone, there's a whole lot I've been hidin'...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-36",
   "jp": "パートナーである{given}さんには、\\nホントの私を知ってほしいなあ‥‥なーんちゃって♪",
-  "en": "",
+  "en": "You're my partner, {given}-san, so I want you to know the real me... Just kiddin'♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-38",
   "jp": "本当の{eg}‥‥？",
-  "en": "",
+  "en": "The real you, {eg}...?",
   "box": "message"
  },
  {
   "id": "ev0268-39",
   "jp": "ああ、今回は拒否権用意してるから、\\n聞きたくなかったらブッチして帰ってもいいっすよ。",
-  "en": "",
+  "en": "Oh, this time you're allowed to say no, so if ya don't wanna hear it, you can just ditch me and go home.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-41",
   "jp": "（‥‥今回は？）",
-  "en": "",
+  "en": "(...This time?)",
   "box": "message"
  },
  {
   "id": "ev0268-42",
   "jp": "もちろん拒否権はあるんで、\\n聞きたくなかったらブッチして帰ってもいいっすよ。",
-  "en": "",
+  "en": "You're allowed to say no, of course, so if ya don't wanna hear it, you can just ditch me and go home.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-44",
   "jp": "‥‥中にはドン引きしちゃうかもしれない話も\\nあったりするんで、よーく考えてくださいな。",
-  "en": "",
+  "en": "...Some of it might really put ya off me, too, so think it over good and hard, 'kay?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-46",
   "jp": "じゃあ、ぜんぶ聞かせてもらおうかな。",
-  "en": "",
+  "en": "Then I guess I'll hear all of it.",
   "box": "message"
  },
  {
   "id": "ev0268-47",
   "jp": "のあっ、即答っすか！？　{given}さん、\\nせっかくだからって、赤い扉開けるタイプっすね？",
-  "en": "",
+  "en": "Whoa, no hesitation!? {given}-san, you're the type who'd open the red door just 'cause it's there, aren't ya?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-49",
   "jp": "‥‥なにそれ？",
-  "en": "",
+  "en": "...What's that supposed to mean?",
   "box": "message"
  },
  {
   "id": "ev0268-50",
   "jp": "ああ、じゃあ、入るなって言われてる井戸に入って、\\n緑色のタコに襲われるタイプとか‥‥？",
-  "en": "",
+  "en": "Oh, then maybe the type who goes down the well he's been told not to, and gets attacked by a green octopus...?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-52",
   "jp": "ますますもって、わからん。\\nつーか、とっとと話してよ。",
-  "en": "",
+  "en": "Now I get it even less. Just hurry up and tell me already.",
   "box": "message"
  },
  {
   "id": "ev0268-53",
   "jp": "にゃはは、了解です、はい。",
-  "en": "",
+  "en": "Nyahaha, roger that, yessir.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-55",
   "jp": "‥‥私がロシアにあるこの学園の姉妹校から来た\\nスパイだってことは間違いない真実っす。",
-  "en": "",
+  "en": "...It's the honest truth that I'm a spy sent from this academy's sister school in Russia.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-57",
   "jp": "ですが、私のプロフィール、\\nほぼすべてが嘘っぱちなんすよ‥‥。",
-  "en": "",
+  "en": "But my profile? Pretty much all of it's a big fat lie...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-59",
   "jp": "まず名前っすけど、\\n私には本名なんてモノはないんですワ‥‥。",
-  "en": "",
+  "en": "First off, there's my name. Truth is, I don't have anything like a real name...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-61",
   "jp": "遂行するミッションによって名前を変えるんすよ。\\nだから、その場限りの使い捨て。",
-  "en": "",
+  "en": "I change names dependin' on the mission. So they're all disposable, good for one job only.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-63",
   "jp": "じゃあ、お父さんが日本人っていうのも‥‥？",
-  "en": "",
+  "en": "Then your dad being Japanese is also...?",
   "box": "message"
  },
  {
   "id": "ev0268-64",
   "jp": "ええ、嘘っこっす。\\n私に日本人の血なんて入ってないっす。‥‥たぶん。",
-  "en": "",
+  "en": "Yep, a fib. There's not one drop of Japanese blood in me. ...Probably.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-66",
   "jp": "たぶん‥‥？",
-  "en": "",
+  "en": "Probably...?",
   "box": "message"
  },
  {
   "id": "ev0268-67",
   "jp": "いや、なにせ、学園に拾われた孤児でして‥‥。\\n家系なんて遡れないわけで‥‥にゃはは‥‥。",
-  "en": "",
+  "en": "Well, ya see, I'm an orphan the academy took in... So there's no family tree for me to trace... Nyahaha...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-70",
   "jp": "まあ、そんな子は私だけじゃないっすけどね‥‥。\\nンなもんだから、最初は番号で呼ばれてたっすよ。",
-  "en": "",
+  "en": "Not that I was the only kid like that, mind ya... So at first, they just called us by numbers.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-72",
   "jp": "‥‥そのうちにゾラトァ・シュトルンっていう\\n学園で使うコードネームを与えられましたけどね。",
-  "en": "",
+  "en": "...After a while, they gave me a code name to use at the academy. Zolotoy Shtorm.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-74",
   "jp": "ゾラ‥‥？\\nごめん、馴染みがない言葉だもんで‥‥。",
-  "en": "",
+  "en": "Zolo...? Sorry, I'm not used to words like that...",
   "box": "message"
  },
  {
   "id": "ev0268-75",
   "jp": "ああ、べつに覚えなくていいっすよ。\\n‥‥ちなみに、金色の疾風って意味っす。",
-  "en": "",
+  "en": "Oh, no need to remember it or anythin'. ...It means golden gale, by the way.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-77",
   "jp": "金色の疾風‥‥。\\n（イメージまんまだな‥‥。）",
-  "en": "",
+  "en": "Golden gale... (That fits her image to a T...)",
   "box": "message"
  },
  {
   "id": "ev0268-78",
   "jp": "ロシアの学園にゃ、アンダーグラウンドなクラスが\\nありまして、私はそこで競争してきました。",
-  "en": "",
+  "en": "The academy in Russia has an underground class, and that's where I spent my time competin'.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-80",
   "jp": "中等部へ上がるテストとして、\\n仲間の命を奪ったこともあるっす‥‥。",
-  "en": "",
+  "en": "As a test to move up to the middle school division, I even had to take the lives of my own friends...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-82",
   "jp": "‥‥奪ったって‥‥。",
-  "en": "",
+  "en": "...Take their lives...?",
   "box": "message"
  },
  {
   "id": "ev0268-83",
   "jp": "ああ、あまり過激なこと言っちゃうと、\\n倫理審査のおにーさんがうるさいんで‥‥。",
-  "en": "",
+  "en": "Oh, if I say anythin' too extreme, the nice man from the ratings board's gonna get on my case, so...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-86",
   "jp": "でも、べつにツラくはなかったんすよね‥‥。\\n教官の命令には絶対服従を教えられてきたんで。",
-  "en": "",
+  "en": "But, ya know, it wasn't really painful for me... I'd been taught to obey the instructors' orders, no matter what.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-88",
   "jp": "‥‥つらくないハズないだろ！？",
-  "en": "",
+  "en": "...There's no way that wasn't painful!",
   "box": "message"
  },
  {
   "id": "ev0268-89",
   "jp": "‥‥私に感情というモノはないんすよ。",
-  "en": "",
+  "en": "...I don't have what you'd call emotions.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-91",
   "jp": "そのようなモノは持つなと教育されてきたもんで、\\n幼少期のどっかで放棄しちゃったんでしょうなあ。",
-  "en": "",
+  "en": "I was raised not to have things like that, so I guess I tossed 'em out somewhere back when I was little.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-93",
   "jp": "だから今、私の出してる感情、人格、言葉遣い‥‥\\nこれらもぜんぶ後付の作り物っす。",
-  "en": "",
+  "en": "So the emotions I'm showin' now, my personality, the way I talk... They're all fakes that got added on later.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-95",
   "jp": "本物の自分をなにひとつ持ち合わせていないのが、\\n江賀アレクセーブナ瀬利奈なんすよ。",
-  "en": "",
+  "en": "Somebody who doesn't have one single piece of a real self. That's who Serina Alekseevna Ega is.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-97",
   "jp": "‥‥じゃあ、特撮やアニメやゲームが好きなのも、\\n君の後付設定なのか？",
-  "en": "",
+  "en": "...So when you say you love superhero shows and anime and games, is that just part of an added-on profile too?",
   "box": "message"
  },
  {
   "id": "ev0268-100",
   "jp": "ブログを書くのは楽しくなかったのか？\\nコスプレするのは楽しくなかったのか？",
-  "en": "",
+  "en": "Wasn't it fun writing your blog? Wasn't it fun dressing up in cosplay?",
   "box": "message"
  },
  {
   "id": "ev0268-102",
   "jp": "‥‥魂を消されるからって、条件を呑もうとした僕を\\n止めたのも、本当の君じゃないのか？",
-  "en": "",
+  "en": "...I was about to accept those terms, and you stopped me because my soul would be erased. Wasn't that the real you?",
   "box": "message"
  },
  {
   "id": "ev0268-103",
   "jp": "‥‥自分でも‥‥わからないんだよ‥‥。",
-  "en": "",
+  "en": "...I don't... know myself...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-105",
   "jp": "‥‥どこまでがホントの自分なんだか、\\nわからないんだよ！",
-  "en": "",
+  "en": "...I don't know how much of this is the real me!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-107",
   "jp": "‥‥自分ってモンがわからないのは僕も同じだよ。\\nたぶん‥‥みんなそうなんじゃないかな？",
-  "en": "",
+  "en": "...I don't know what my real self is either. I think... maybe it's like that for everybody.",
   "box": "message"
  },
  {
   "id": "ev0268-108",
   "jp": "だから、好きなモノを好きでいられる自分を\\n好きでいよう。",
-  "en": "",
+  "en": "So let's like the selves that can go on liking the things we like.",
   "box": "message"
  },
  {
   "id": "ev0268-109",
   "jp": "‥‥好きなモノ‥‥。",
-  "en": "",
+  "en": "...The things I like...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-111",
   "jp": "{eg}。‥‥特撮は好き？",
-  "en": "",
+  "en": "{eg}... Do you like superhero shows?",
   "box": "message"
  },
  {
   "id": "ev0268-112",
   "jp": "‥‥大好き。",
-  "en": "",
+  "en": "...I love 'em.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-114",
   "jp": "‥‥アニメは？",
-  "en": "",
+  "en": "...What about anime?",
   "box": "message"
  },
  {
   "id": "ev0268-115",
   "jp": "‥‥大好き！",
-  "en": "",
+  "en": "...I love it!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-117",
   "jp": "‥‥ゲームは？",
-  "en": "",
+  "en": "...What about games?",
   "box": "message"
  },
  {
   "id": "ev0268-118",
   "jp": "‥‥大好き！！",
-  "en": "",
+  "en": "...I love 'em!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-120",
   "jp": "ヴァイスシュヴァルツは？",
-  "en": "",
+  "en": "What about Weiss Schwarz?",
   "box": "message"
  },
  {
   "id": "ev0268-121",
   "jp": "大好き！！！",
-  "en": "",
+  "en": "I love it!!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-123",
   "jp": "ははっ、ちゃんとあるじゃないか。",
-  "en": "",
+  "en": "Haha, see? You do have something real.",
   "box": "message"
  },
  {
   "id": "ev0268-124",
   "jp": "にゃはは‥‥そうっすね。",
-  "en": "",
+  "en": "Nyahaha... Guess I do.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-126",
   "jp": "僕のことは？",
-  "en": "",
+  "en": "What about me?",
   "box": "message"
  },
  {
   "id": "ev0268-127",
   "jp": "大好きーっ！！！",
-  "en": "",
+  "en": "I love youuu!!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-129",
   "jp": "って、ドサクサに紛れてなにを言わせるんすかっ！？",
-  "en": "",
+  "en": "Hey, what're ya makin' me say in all the confusion!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-131",
   "jp": "ああ、ごめんごめん。",
-  "en": "",
+  "en": "Oh, sorry, sorry.",
   "box": "message"
  },
  {
   "id": "ev0268-132",
   "jp": "でも、ちゃんとあるじゃないか。",
-  "en": "",
+  "en": "But see? You do have something real.",
   "box": "message"
  },
  {
   "id": "ev0268-133",
   "jp": "にゃはは‥‥そ、そうっすねえ‥‥。",
-  "en": "",
+  "en": "Nyahaha... Y-Yeah, guess I do...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-135",
   "jp": "{given}さん、今日はありがとっす‥‥。\\n洗いざらい喋ったおかげでマジスッキリっすよ♪",
-  "en": "",
+  "en": "{given}-san, thanks for today... I spilled everythin', and now I feel light as a feather, for real♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-137",
   "jp": "僕も{eg}のことが知れて嬉しかったよ。",
-  "en": "",
+  "en": "I was happy I got to know you better too, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0268-138",
   "jp": "キング決定戦‥‥\\n私、一生懸命サポートするからね！",
-  "en": "",
+  "en": "The battle that'll decide the King... I'm gonna support ya with everything I've got!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-140",
   "jp": "ああ、頼むよ、我がパートナー！\\nははっ、なーんか、燃えてきたなあ！！",
-  "en": "",
+  "en": "Yeah, I'm counting on you, partner! Haha, man, now I'm getting fired up!!",
   "box": "message"
  },
  {
   "id": "ev0268-141",
   "jp": "俺たちの戦いはこれからってカンジっすね！",
-  "en": "",
+  "en": "It's like, 'Our battle has only just begun!' Right?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0268-143",
   "jp": "えーと‥‥それはちょっと‥‥。",
-  "en": "",
+  "en": "Um... I'm not so sure about that one...",
   "box": "message"
  },
  {
   "id": "ev0268-144",
   "jp": "（{eg}‥‥変なフラグ立てるの禁止！）",
-  "en": "",
+  "en": "({eg}... no raising ominous flags!)",
   "box": "message"
  },
  {
   "id": "ev0268-145",
   "jp": "（なにはともあれ、\\n　{eg}、吹っ切れたみたいでよかったな。）",
-  "en": "",
+  "en": "(Anyway, I'm glad {eg} seems to have shaken it all off.)",
   "box": "message"
  },
  {
   "id": "ev0268-146",
   "jp": "（どんな過去があっても、{eg}には\\n　いつも元気に笑っててほしいから‥‥！）",
-  "en": "",
+  "en": "(No matter what kind of past she has, I want {eg} to always be smiling and full of life...!)",
   "box": "message"
  },
  {
   "id": "ev0268-147",
   "jp": "（そのためにも！\\n　まずは目前のカップ戦をふたりで乗り越えるぞ！）",
-  "en": "",
+  "en": "(And for that to happen, first the two of us are going to get through the Cup Tournament that's right in front of us!)",
   "box": "message"
  },
  {
   "id": "ev0268-294",
   "jp": "ヴァイスは？",
-  "en": "",
+  "en": "What about Weiss?",
   "box": "choice"
  }
 ]

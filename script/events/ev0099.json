@@ -2,208 +2,208 @@
  {
   "id": "ev0099-19",
   "jp": "ねえ、{given}くん。ちょっといいかな？",
-  "en": "",
+  "en": "Hey, {given}-kun. Do you have a minute?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0099-23",
   "jp": "ああ、なんだい、涼花。",
-  "en": "",
+  "en": "Yeah, what is it, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0099-25",
   "jp": "今日のお昼ってさ、もうなにか用意しちゃってる？",
-  "en": "",
+  "en": "So, about lunch today. Do you already have something ready?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0099-27",
   "jp": "いーや、まだなんも。\\nパンにするかランチにするかも決めてないよ。",
-  "en": "",
+  "en": "Nope, nothing yet. I haven't even decided if I'm getting bread or the lunch special.",
   "box": "message"
  },
  {
   "id": "ev0099-28",
   "jp": "なら、よかった！　実は{given}くんに\\n味見をお願いしたいものがあるんだよね。",
-  "en": "",
+  "en": "Oh, good! There's actually something I'd like you to taste for me, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0099-30",
   "jp": "ジャーン！　お弁当だよ！",
-  "en": "",
+  "en": "Ta-daaa! It's a boxed lunch!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0099-32",
   "jp": "それ、涼花の手作り？　僕でいいの？",
-  "en": "",
+  "en": "Did you make that yourself, Suzuka? And you're okay with me?",
   "box": "message"
  },
  {
   "id": "ev0099-33",
   "jp": "『で』じゃなくて、{given}くんがいいの！",
-  "en": "",
+  "en": "It's not that I'm 'okay' with you, {given}-kun. I want it to be you!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0099-36",
   "jp": "あ‥‥ほら、意外と舌が肥えてるし。はは‥‥。",
-  "en": "",
+  "en": "Oh... I mean, your sense of taste is surprisingly good, so... Haha...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0099-38",
   "jp": "はいはい、意外と、ね。\\nんじゃ、中庭にでも行きますか。",
-  "en": "",
+  "en": "Sure, sure, 'surprisingly'. Well then, shall we head for the courtyard or something?",
   "box": "message"
  },
  {
   "id": "ev0099-41",
   "jp": "（あー、一瞬心臓が止まるかと思ったよ。\\n　まったく、右脳型の天然さんは‥‥。）",
-  "en": "",
+  "en": "(Man, for a second there I thought my heart was going to stop. Honestly, these right-brained airheads...)",
   "box": "message"
  },
  {
   "id": "ev0099-42",
   "jp": "おおっ、うまそーっ！\\nそれじゃ、さっそくいただきまーす！　ぱくっ。",
-  "en": "",
+  "en": "Ooh, that looks so gooood! Well then, let's dig right in! *Chomp*.",
   "box": "message"
  },
  {
   "id": "ev0099-43",
   "jp": "どうかな、お味の方は？",
-  "en": "",
+  "en": "So, how does it taste?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0099-45",
   "jp": "うん！　この唐揚げ、すっごく美味しいよ！\\nふっくらジューシーでやわらかって感じでさ！",
-  "en": "",
+  "en": "Mm! This fried chicken is super delicious! It's all plump and juicy and tender!",
   "box": "message"
  },
  {
   "id": "ev0099-46",
   "jp": "それはカレー粉を入れてるのがポイントなんだよ！\\nそれと、じっくり下味を漬け込んでるのもね！",
-  "en": "",
+  "en": "The secret is that I put curry powder in it! That, and letting it soak in the marinade nice and slow!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0099-48",
   "jp": "おっ、きんぴらゴボウもシャキッシャキのピリ辛で、\\n食欲が掻き立てられるよ！　むしゃむしゃ‥‥。",
-  "en": "",
+  "en": "Ooh, the braised burdock root's got a great crunch and a spicy kick, too. It really works up an appetite! *Munch, munch*...",
   "box": "message"
  },
  {
   "id": "ev0099-49",
   "jp": "えへへ‥‥そこまで喜んでもらえると、\\n作った甲斐があったってもんだよ。うれしいなあ。",
-  "en": "",
+  "en": "Ehehe... If you like it that much, it was worth making. I'm so happy.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0099-51",
   "jp": "おばさんも料理得意だったし、遺伝？\\nはむはむはむ‥‥。",
-  "en": "",
+  "en": "Your mom was a great cook, too, so is it genetic? *Nom, nom, nom*...",
   "box": "message"
  },
  {
   "id": "ev0099-52",
   "jp": "あはは、料理は遺伝しないって！",
-  "en": "",
+  "en": "Ahaha, cooking isn't genetic!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0099-54",
   "jp": "この玉子焼き、練りウニが入ってんのか！！\\n激ウマーー！！　むしゃむしゃパクパク‥‥。",
-  "en": "",
+  "en": "Whoa, there's sea urchin paste in this rolled omelet!! It's insanely gooood!! *Munch, munch, chomp, chomp*...",
   "box": "message"
  },
  {
   "id": "ev0099-55",
   "jp": "そんなに慌てて食べなくても、\\nお弁当は逃げないってば。",
-  "en": "",
+  "en": "You don't have to eat in such a rush. The lunch isn't going to run away.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0099-57",
   "jp": "だって、すっごく美味しくてさ‥‥むしゃむしゃ‥‥\\n‥‥‥‥んがっふっふ‥‥！！",
-  "en": "",
+  "en": "But it's just so delicious... *Munch, munch*... ...Mmgh-gah-guh...!!",
   "box": "message"
  },
  {
   "id": "ev0099-58",
   "jp": "ちょ、どうしたの！？　ノドに詰まっちゃった！？",
-  "en": "",
+  "en": "Wai-- What's wrong!? Is it stuck in your throat!?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0099-60",
   "jp": "‥‥ん～～っ‥‥！！　ん～～っ‥‥！！",
-  "en": "",
+  "en": "...Mmmgh...!! Mmmgh...!!",
   "box": "message"
  },
  {
   "id": "ev0099-61",
   "jp": "待ってて、今、ウーロン茶をあげるから！\\nえーと‥‥あっ、はい！！",
-  "en": "",
+  "en": "Hang on, I'll give you some oolong tea! Umm... Ah, here!!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0099-63",
   "jp": "ごくっごくっ‥‥",
-  "en": "",
+  "en": "*Gulp*, *gulp*...",
   "box": "message"
  },
  {
   "id": "ev0099-64",
   "jp": "くはあーーーっ、助かったあ～。\\nありがとう、涼花。",
-  "en": "",
+  "en": "Pwaaah, you saved me... Thanks, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0099-65",
   "jp": "もう、あわてん坊さんなんだから。",
-  "en": "",
+  "en": "Honestly, you're always in such a hurry.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0099-67",
   "jp": "‥‥あのさ、僕のじゃないよね、このペットボトル。",
-  "en": "",
+  "en": "...Hey, this bottle isn't mine, is it?",
   "box": "message"
  },
  {
   "id": "ev0099-70",
   "jp": "‥‥あ‥‥。",
-  "en": "",
+  "en": "...Ah...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0099-72",
   "jp": "‥‥‥‥えーと‥‥。",
-  "en": "",
+  "en": "...Umm...",
   "box": "message"
  },
  {
   "id": "ev0099-73",
   "jp": "（ノドの詰まりは収まったものの、天然さんの\\n　ドジっぷりは、ふたりの言葉を詰まらせた。）",
-  "en": "",
+  "en": "(My throat was clear again, but thanks to that airhead's slip-up, now it was our words that got stuck.)",
   "box": "message"
  }
 ]

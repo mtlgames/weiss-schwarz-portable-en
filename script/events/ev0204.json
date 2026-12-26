@@ -197,7 +197,7 @@
  {
   "id": "ev0204-91",
   "jp": "できねーよ。\\nお前、ここだと、ぜんぜんヨワヨワじゃん。",
-  "en": "No, you can't. In here, you're a total weakling.",
+  "en": "Like hell you can! You're a total pushover in here.",
   "box": "message"
  },
  {
@@ -282,7 +282,7 @@
  {
   "id": "ev0204-111",
   "jp": "グアーーッ！！　どこに‥‥どこにそんなチカラが\\n残っていたと言うのだっ！？",
-  "en": "Gwaaah!! Where... Where was such power still hidden!?",
+  "en": "Gwaaah!! How... How could you possibly have that much power left!?",
   "box": "message",
   "speaker": "ヘルト・ゼーレン"
  },
@@ -310,7 +310,7 @@
  {
   "id": "ev0204-119",
   "jp": "失せやがれ、ヘルト・ゼーレン！！！",
-  "en": "Get lost, Held Seelen!!!",
+  "en": "Get the hell out, Held Seelen!!!",
   "box": "message"
  },
  {
@@ -381,7 +381,7 @@
  {
   "id": "ev0204-138",
   "jp": "これから先も、{family}君より先に\\n眠ってやるもんですか。",
-  "en": "From now on, too, I'll never let myself fall asleep before you do, {family}-kun.",
+  "en": "I refuse to fall asleep before you do, {family}-kun. Now or ever.",
   "box": "message",
   "speaker": "翠子"
  },

@@ -73,7 +73,7 @@
  {
   "id": "ev0220-50",
   "jp": "えっ、私と？",
-  "en": "Huh? With you?",
+  "en": "Huh? You want to go with me?",
   "box": "message",
   "speaker": "翠子"
  },
@@ -177,7 +177,7 @@
  {
   "id": "ev0220-78",
   "jp": "（そっか、天珀さんは理屈から入らないと\\n　ダメなんだな‥‥。）",
-  "en": "(Oh, right. Ameku-san's no good at anything unless she starts from the logic...)",
+  "en": "(Oh, right. Ameku-san needs to understand the logic behind things before she can get started...)",
   "box": "message"
  },
  {
@@ -339,7 +339,7 @@
  {
   "id": "ev0220-117",
   "jp": "な、な、な、なに誤解してんのよ！？\\nま、待ちなさい！！　要停止！！",
-  "en": "Wh-Wh-Wh-What are you misunderstanding!? W-Wait right there!! Cease at once!!",
+  "en": "Y-Y-Y-You've got the wrong idea! W-Wait right there!! Cease at once!!",
   "box": "message",
   "speaker": "翠子"
  },

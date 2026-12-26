@@ -2,130 +2,130 @@
  {
   "id": "ev0272-32",
   "jp": "そうっすね‥‥。\\nちびっとだけ緊張してきたっすよ‥‥。",
-  "en": "",
+  "en": "Yeah... I'm startin' to get just a teensy bit nervous...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0272-34",
   "jp": "ははっ、{eg}でも緊張するんだね。",
-  "en": "",
+  "en": "Haha, so even you get nervous, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0272-35",
   "jp": "どーゆー意味っすか、それ？",
-  "en": "",
+  "en": "And just what's that supposed to mean?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0272-37",
   "jp": "僕とおんなじ人間だってこと。",
-  "en": "",
+  "en": "That you're human, same as me.",
   "box": "message"
  },
  {
   "id": "ev0272-38",
   "jp": "そーゆーことなら、ぜんぜんＯＫっすよ。",
-  "en": "",
+  "en": "Well, if that's what ya mean, then it's totally A-OK.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0272-40",
   "jp": "‥‥んじゃ、いっちょ人間の底力、\\n見せちゃりますかあ！",
-  "en": "",
+  "en": "...All righty, what say we show 'em what humans are made of!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0272-42",
   "jp": "あ‥‥{kishi}も人間だけどね。",
-  "en": "",
+  "en": "Oh... {kishi}'s human too, though.",
   "box": "message"
  },
  {
   "id": "ev0272-43",
   "jp": "おおっ、忘れとったとですたい！",
-  "en": "",
+  "en": "Whoopsie, that plumb slipped my mind!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0272-45",
   "jp": "ははははは。\\nでもま、僕らにとっちゃ悪の一味には違いないか。",
-  "en": "",
+  "en": "Hahahahaha. Well, as far as we're concerned, he's in with the bad guys all right.",
   "box": "message"
  },
  {
   "id": "ev0272-46",
   "jp": "戦いに勝って、真のヒーローになりますかね！",
-  "en": "",
+  "en": "Let's win this fight and become true heroes!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0272-48",
   "jp": "よーし、じゃあ、行くぞっ！",
-  "en": "",
+  "en": "All right, then, let's go!",
   "box": "message"
  },
  {
   "id": "ev0272-49",
   "jp": "おおーっでガンス！",
-  "en": "",
+  "en": "Yeaaah, by gum!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0272-54",
   "jp": "私たちの逃走は地球の絶望を意味する！\\nならば如何なる茨の道でも前進あるのみ！！",
-  "en": "",
+  "en": "If we flee, it means despair for the Earth! So be the path ever so thorny, onward we march!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0272-56",
   "jp": "{kishi}。今、目を覚ましてやる！",
-  "en": "",
+  "en": "{kishi}. I'm going to snap you out of it right now!",
   "box": "message"
  },
  {
   "id": "ev0272-57",
   "jp": "私たち、『ダイナミック・カオス』が相手だ！",
-  "en": "",
+  "en": "You're up against us, 'Dynamic Chaos'!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0272-59",
   "jp": "えっ！？\\n（そんなチーム名だったの！？）",
-  "en": "",
+  "en": "Huh!? (That was our team name!?)",
   "box": "message"
  },
  {
   "id": "ev0272-60",
   "jp": "（あ‥‥いや、そんなことより‥‥）",
-  "en": "",
+  "en": "(Uh... No, never mind that...)",
   "box": "message"
  },
  {
   "id": "ev0272-61",
   "jp": "お前にはクイーンはいないのか？\\nキングを制御すんのに必要なんだろ、確か。",
-  "en": "",
+  "en": "Don't you have a Queen? You need one to control a King, right?",
   "box": "message"
  },
  {
   "id": "ev0272-62",
   "jp": "‥‥って、卒業式をぶち壊したお前につく奴なんか\\nいるわきゃないか。",
-  "en": "",
+  "en": "...Well, you wrecked the graduation ceremony. No way anyone would side with you.",
   "box": "message"
  },
  {
   "id": "ev0272-63",
   "jp": "言っとくが、この会場に誰ひとり観客は来ないぜ！\\n僕らが全校生徒に根回ししておいたからな！",
-  "en": "",
+  "en": "Just so you know, not one spectator's coming to this arena! We talked to every last student ahead of time!",
   "box": "message"
  }
 ]

@@ -2,368 +2,368 @@
  {
   "id": "ev0063-22",
   "jp": "（つーか、この学園、\\n　やることがいちいちド派手だよ、ほんと。）",
-  "en": "",
+  "en": "(Man, this academy really goes over the top with every single thing it does.)",
   "box": "message"
  },
  {
   "id": "ev0063-23",
   "jp": "（飾り付けされたモミの木は元より、\\n　テーブルの上の料理も尋常じゃない。）",
-  "en": "",
+  "en": "(It's not just the decorated fir tree. The food on the tables is out of this world, too.)",
   "box": "message"
  },
  {
   "id": "ev0063-24",
   "jp": "（一体どれ程の七面鳥の亡骸が並んでることやら。\\n　‥‥ちゃんと食いきれるんだろうな、おい。）",
-  "en": "",
+  "en": "(Just how many dead turkeys are lined up here, anyway? ...Are we seriously going to be able to eat all this?)",
   "box": "message"
  },
  {
   "id": "ev0063-25",
   "jp": "はあ‥‥。\\n（それにしても‥‥。）",
-  "en": "",
+  "en": "Haah... (Still, though...)",
   "box": "message"
  },
  {
   "id": "ev0063-26",
   "jp": "（ある所にはあるっていうか、住む世界が違うって\\n　いうか、庶民としては溜め息しか出ねーよ。）",
-  "en": "",
+  "en": "(I guess some people just have it all, or they live in a different world. A commoner like me can only sigh.)",
   "box": "message"
  },
  {
   "id": "ev0063-27",
   "jp": "はあ～～。",
-  "en": "",
+  "en": "Haaaah.",
   "box": "message"
  },
  {
   "id": "ev0063-29",
   "jp": "くすっ、さっきからなに溜め息ついてるのかな？",
-  "en": "",
+  "en": "*Giggle*. What have you been sighing about all this time?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0063-33",
   "jp": "メリークリスマ～ス、{given}くん。",
-  "en": "",
+  "en": "Merry Christmaaas, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-35",
   "jp": "メリークリスマス、涼花。",
-  "en": "",
+  "en": "Merry Christmas, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0063-36",
   "jp": "あ、これ、ぼくからのプレゼント。",
-  "en": "",
+  "en": "Oh, here, this is a present from me.",
   "box": "message"
  },
  {
   "id": "ev0063-37",
   "jp": "うわあ、ありがとう！　ちょうどほしかったんだあ。\\n色も私が好きな桜色だし。",
-  "en": "",
+  "en": "Wow, thank you! I was just wishing I had one. And it's cherry-blossom pink, my favorite color.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-39",
   "jp": "ははは、喜んでもらえてよかったよ。\\n（奮発した甲斐があったな。）",
-  "en": "",
+  "en": "Hahaha, I'm glad you like it. (It was worth splurging.)",
   "box": "message"
  },
  {
   "id": "ev0063-40",
   "jp": "ああ‥‥で、さっきの質問に戻るんだけど、\\nなんで溜め息なんかついてたの？",
-  "en": "",
+  "en": "Oh... So, back to what I was asking before. Why were you sighing like that?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-42",
   "jp": "うん‥‥浮世離れした会場に圧倒されてたんだよ。",
-  "en": "",
+  "en": "Yeah... I was just overwhelmed. This place feels like it's in another world.",
   "box": "message"
  },
  {
   "id": "ev0063-43",
   "jp": "こっちはセーター渡すのも青息吐息だってのに、\\nこのゴージャスな空間はどうよ？",
-  "en": "",
+  "en": "Here I am, barely scraping by enough to give you a sweater, and then there's this gorgeous place. I mean, come on.",
   "box": "message"
  },
  {
   "id": "ev0063-44",
   "jp": "ありがとう！　アメジストは私の誕生石なんだよ。\\nもしかして覚えててくれたの？",
-  "en": "",
+  "en": "Thank you! Amethyst is my birthstone. Don't tell me you remembered?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-46",
   "jp": "そりゃあ‥‥ね。\\n（昔、あれだけ催促されてりゃあね‥‥。）",
-  "en": "",
+  "en": "Well... yeah. (Back then, she dropped enough hints that I could hardly forget...)",
   "box": "message"
  },
  {
   "id": "ev0063-47",
   "jp": "でも、高かったでしょう？",
-  "en": "",
+  "en": "But wasn't it expensive?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-49",
   "jp": "んー、まあ、そこそこ痛いけど、\\nこの日のために少しずつ貯めてたからね、はは‥‥。",
-  "en": "",
+  "en": "Hmm, well, it did sting a fair bit, but I've been saving up for this day little by little, haha...",
   "box": "message"
  },
  {
   "id": "ev0063-50",
   "jp": "その代わり誕生日プレゼントは期待しないでくれよ？\\n兼用前提のプレゼントなんだから。",
-  "en": "",
+  "en": "In exchange, don't expect anything for your birthday, okay? This present's meant to cover both.",
   "box": "message"
  },
  {
   "id": "ev0063-51",
   "jp": "あはは、了解了解。\\nでも、来年はこんなにムリしなくていいからね。",
-  "en": "",
+  "en": "Ahaha, got it, got it. But you don't have to push yourself this hard next year, okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-53",
   "jp": "あ‥‥うん。\\n（何気に来年の催促されたような‥‥。）",
-  "en": "",
+  "en": "Oh... sure. (Did she just casually put in a request for next year...?)",
   "box": "message"
  },
  {
   "id": "ev0063-54",
   "jp": "ああ‥‥で、さっきの質問に戻るんだけど、 \\nなんで溜め息なんかついてたの？",
-  "en": "",
+  "en": "Oh... So, back to what I was asking before. Why were you sighing like that?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-55",
   "jp": "必死な思いで用意した小さなプレゼントを、\\nより小さく感じさせるこのゴージャスな空間にさ。",
-  "en": "",
+  "en": "Because of this gorgeous place. It makes the small present I worked so desperately to get feel even smaller.",
   "box": "message"
  },
  {
   "id": "ev0063-56",
   "jp": "えーと‥‥なに、これ？",
-  "en": "",
+  "en": "Um... What's this?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-58",
   "jp": "焼き肉の食べ放題チケットなんだけど‥‥。",
-  "en": "",
+  "en": "It's a ticket for all-you-can-eat Korean barbecue...",
   "box": "message"
  },
  {
   "id": "ev0063-59",
   "jp": "それは見ればわかるってば！\\n私って、そんなにドカ食いするイメージなのかな？",
-  "en": "",
+  "en": "I can see that! Do I really come across as that much of a glutton?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-61",
   "jp": "あ‥‥えーと、ごめん。",
-  "en": "",
+  "en": "Ah... Um, sorry.",
   "box": "message"
  },
  {
   "id": "ev0063-62",
   "jp": "‥‥んー、まあ、素直に謝ったから、\\n水に流してあげるけど‥‥。",
-  "en": "",
+  "en": "...Hmm, well, you were honest enough to apologize, so I'll let it go, but...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-64",
   "jp": "たしかに女の子相手のプレゼントにしちゃあ、\\n気が利かなかったよ。それは岸にでもやるから‥‥。",
-  "en": "",
+  "en": "It's true, that wasn't a very thoughtful present for a girl. I'll just give it to Kishi or someone, so...",
   "box": "message"
  },
  {
   "id": "ev0063-65",
   "jp": "で、でも、せっかくくれたんだし、ムゲにするのは\\n失礼だよね？　だから受け取ってあげるよ。",
-  "en": "",
+  "en": "B-But you went to the trouble of getting it for me, and it'd be rude to waste it, right? So I'll accept it.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-67",
   "jp": "あ‥‥うん。\\n（なんだかんだで気に入ってくれてる？）",
-  "en": "",
+  "en": "Oh... okay. (So she actually does like it, after all?)",
   "box": "message"
  },
  {
   "id": "ev0063-68",
   "jp": "今まで最高のごちそうだと思っていた\\n焼き肉食べ放題‥‥。",
-  "en": "",
+  "en": "All-you-can-eat Korean barbecue... Until now, I thought it was the greatest feast there was.",
   "box": "message"
  },
  {
   "id": "ev0063-69",
   "jp": "その地位を地の底まで失墜させた、\\nこの食べ切れんばかりのゴージャスな料理はどうよ？",
-  "en": "",
+  "en": "And then this gorgeous spread, more than anyone could ever eat, knocks it clean off its throne. I mean, come on.",
   "box": "message"
  },
  {
   "id": "ev0063-70",
   "jp": "あ‥‥えーと‥‥。",
-  "en": "",
+  "en": "Oh... Um...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-72",
   "jp": "『選ばれし者』の世界には、\\nまだ当分とけ込めそうもないなあ。はあ‥‥。",
-  "en": "",
+  "en": "I don't think I'll be fitting into the world of the 'chosen ones' anytime soon. Haah...",
   "box": "message"
  },
  {
   "id": "ev0063-73",
   "jp": "溜め息なんか吐いてると幸せ逃げちゃうよ？",
-  "en": "",
+  "en": "If you keep sighing like that, your happiness will run away, you know?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-75",
   "jp": "幸せねえ‥‥。けど庶民臭が染みついた身としては、\\nこの学園が提示する幸福がでかすぎるんだよね。",
-  "en": "",
+  "en": "Happiness, huh... But I reek of commoner, and the kind of bliss this academy serves up is just too big for me.",
   "box": "message"
  },
  {
   "id": "ev0063-78",
   "jp": "少し表に出てみる？\\n人いきれで参っちゃったのかもよ。",
-  "en": "",
+  "en": "Want to go outside for a bit? Maybe all these people are just wearing you out.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-80",
   "jp": "‥‥うん、そうかもね。",
-  "en": "",
+  "en": "...Yeah, maybe so.",
   "box": "message"
  },
  {
   "id": "ev0063-81",
   "jp": "ふう、ちょっと冷たいけど気持ちいい。",
-  "en": "",
+  "en": "Phew. It's a little cold, but it feels good.",
   "box": "message"
  },
  {
   "id": "ev0063-82",
   "jp": "それに星も綺麗だねえ。",
-  "en": "",
+  "en": "And the stars are so pretty, too.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-84",
   "jp": "うん、よく見えるね。特に今日は。",
-  "en": "",
+  "en": "Yeah, you can see them really well. Especially tonight.",
   "box": "message"
  },
  {
   "id": "ev0063-85",
   "jp": "『冬銀河』っていうらしいよ。\\nこういう冬の冴え渡った空の銀河のこと。",
-  "en": "",
+  "en": "I hear they call it the 'winter galaxy'. The Milky Way on a crisp, clear winter night like this.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-88",
   "jp": "そういえばクリスマスの夜、星空見上げて\\nサンタのソリをふたりで探したこと、あったよね。",
-  "en": "",
+  "en": "Come to think of it, one Christmas night, the two of us looked up at the stars and searched for Santa's sleigh.",
   "box": "message"
  },
  {
   "id": "ev0063-89",
   "jp": "うん。あれは{given}くんが引っ越す前の\\n最後のクリスマスイブだったね。",
-  "en": "",
+  "en": "Yep. That was the last Christmas Eve before you moved away, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-91",
   "jp": "ああ、そうだったそうだった。\\nたしか、あの時は涼花、風邪ひいててさ‥‥。",
-  "en": "",
+  "en": "Oh, right, right. If I remember right, you had a cold back then, Suzuka...",
   "box": "message"
  },
  {
   "id": "ev0063-92",
   "jp": "‥‥あれ？\\n風邪ひいてたのに、なんで夜空見てたんだろ？",
-  "en": "",
+  "en": "...Huh? If you had a cold, why were we out looking at the night sky?",
   "box": "message"
  },
  {
   "id": "ev0063-95",
   "jp": "（その日、僕は風邪をひいた涼花の家に\\n　こっそり忍び込んだんだっけ‥‥。）",
-  "en": "",
+  "en": "(That day, I snuck into Suzuka's house while she was sick with a cold...)",
   "box": "message"
  },
  {
   "id": "ev0063-96",
   "jp": "（なんでそんなことをしたのか、\\n　今となっては思い出せないけど‥‥。）",
-  "en": "",
+  "en": "(I can't remember anymore why I did something like that...)",
   "box": "message"
  },
  {
   "id": "ev0063-97",
   "jp": "（たぶん、純粋に会いたかったんだと思う。）",
-  "en": "",
+  "en": "(I think I probably just wanted to see her.)",
   "box": "message"
  },
  {
   "id": "ev0063-98",
   "jp": "（えーと‥‥おへやはこっちだったっけ？）",
-  "en": "",
+  "en": "(Umm... Was her room this way?)",
   "box": "message"
  },
  {
   "id": "ev0063-99",
   "jp": "（あれ‥‥おかしいな。こんなロウカしらないよ。\\n　まよっちゃったかなあ‥‥？）",
-  "en": "",
+  "en": "(Huh...? That's funny. I don't know this hallway. Did I get lost...?)",
   "box": "message"
  },
  {
   "id": "ev0063-100",
   "jp": "（くらいし、オバケがでそうだよ‥‥。）",
-  "en": "",
+  "en": "(It's dark, and it looks like a ghost's gonna come out...)",
   "box": "message"
  },
  {
   "id": "ev0063-101",
   "jp": "ううう‥‥。ぐすっ‥‥。",
-  "en": "",
+  "en": "Uuuh... *Sniffle*...",
   "box": "message"
  },
  {
   "id": "ev0063-103",
   "jp": "こんなところで、なにしてるの？",
-  "en": "",
+  "en": "What are you doing here?",
   "box": "message",
   "speaker": "女の子の声"
  },
  {
   "id": "ev0063-105",
   "jp": "‥‥ほえ‥‥？",
-  "en": "",
+  "en": "...Fweh...?",
   "box": "message"
  },
  {
   "id": "ev0063-106",
   "jp": "あっ、すず‥‥か‥‥？",
-  "en": "",
+  "en": "Ah, Suzu... ka...?",
   "box": "message"
  },
  {
@@ -377,210 +377,210 @@
  {
   "id": "ev0063-109",
   "jp": "しんぱいだったから、ぼく、きちゃったんだよ。\\n‥‥でも、かぜをひいて、ねてたんじゃないの？",
-  "en": "",
+  "en": "I was worried, so I came to see you. ...But didn't you have a cold? Weren't you in bed?",
   "box": "message"
  },
  {
   "id": "ev0063-110",
   "jp": "{given}‥‥くん？",
-  "en": "",
+  "en": "{given}... -kun?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-112",
   "jp": "うん、どうしたのすずか？",
-  "en": "",
+  "en": "Yeah. What's wrong, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0063-113",
   "jp": "おかぜはね、もうなおっちゃったの。",
-  "en": "",
+  "en": "My cold's all better now.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-115",
   "jp": "そうなんだ。よかったあ。",
-  "en": "",
+  "en": "Really? Yay, I'm glad.",
   "box": "message"
  },
  {
   "id": "ev0063-116",
   "jp": "だから、もうおそとであそんでも、へいきだよ。",
-  "en": "",
+  "en": "So it's okay if we go play outside.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-118",
   "jp": "え‥‥でも、もうすぐくらくなっちゃうよ？",
-  "en": "",
+  "en": "Huh...? But it's gonna get dark soon, you know?",
   "box": "message"
  },
  {
   "id": "ev0063-119",
   "jp": "だいじょうぶだよ、とおくにいかなければ。",
-  "en": "",
+  "en": "It's okay, as long as we don't go far.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-121",
   "jp": "うん‥‥そうだね。",
-  "en": "",
+  "en": "Yeah... Okay.",
   "box": "message"
  },
  {
   "id": "ev0063-122",
   "jp": "ゴホッ、ゴホッ‥‥。",
-  "en": "",
+  "en": "*Cough*, *cough*...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0063-124",
   "jp": "あれ‥‥？　いまのこえ‥‥？",
-  "en": "",
+  "en": "Huh...? Whose voice was that...?",
   "box": "message"
  },
  {
   "id": "ev0063-125",
   "jp": "‥‥いまのはおかーさんだよ。\\nわたしのカンビョウしてて、うつっちゃったの。",
-  "en": "",
+  "en": "...That was my mommy. She took care of me, and then she caught it, too.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-127",
   "jp": "そうなんだ‥‥。",
-  "en": "",
+  "en": "Oh...",
   "box": "message"
  },
  {
   "id": "ev0063-128",
   "jp": "ここにいたら、おかぜうつっちゃうよ？\\nはやくおそとへいこ？",
-  "en": "",
+  "en": "If you stay here, you'll catch the cold, too, okay? Let's hurry up and go outside!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-131",
   "jp": "そうだ。それで暗くなるまで外にいたんだ。",
-  "en": "",
+  "en": "That's right. And then we stayed outside until it got dark.",
   "box": "message"
  },
  {
   "id": "ev0063-132",
   "jp": "よく思い出したね。えらいえらい。",
-  "en": "",
+  "en": "You remembered, well done. Good boy, good boy.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-134",
   "jp": "って、涼花は覚えてたのか？\\nもしかして忘れてたんじゃないの、ん？",
-  "en": "",
+  "en": "Wait, did you remember it, Suzuka? You sure you hadn't forgotten, hmm?",
   "box": "message"
  },
  {
   "id": "ev0063-135",
   "jp": "ふふっ、忘れるわけないじゃない。\\n‥‥あの日のことは覚えてるよ。鮮明にね。",
-  "en": "",
+  "en": "Hehe, how could I ever forget? ...I remember that day. Vividly.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-137",
   "jp": "そっか。\\nんー‥‥じゃ、そういうことにしとくよ。",
-  "en": "",
+  "en": "I see. Hmm... Well, we'll leave it at that, then.",
   "box": "message"
  },
  {
   "id": "ev0063-138",
   "jp": "はいはい、そういうことにしてくださいな。",
-  "en": "",
+  "en": "Sure, sure. Please do leave it at that.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-140",
   "jp": "ははは‥‥。",
-  "en": "",
+  "en": "Hahaha...",
   "box": "message"
  },
  {
   "id": "ev0063-141",
   "jp": "‥‥ふぇ‥‥ふぇっくしゅん！\\nううっ、さすがに寒くなってきたな‥‥。",
-  "en": "",
+  "en": "...Ah... Ah-choo! Brr, it's finally starting to get cold...",
   "box": "message"
  },
  {
   "id": "ev0063-142",
   "jp": "じゃあ、中に入ろ？",
-  "en": "",
+  "en": "Then let's go back inside, okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0063-145",
   "jp": "（涼花との１０年ぶりのクリスマスイブは、\\n　こんな感じに楽しく過ぎていった。）",
-  "en": "",
+  "en": "(And that's how my first Christmas Eve with Suzuka in ten years went by, just as fun as this.)",
   "box": "message"
  },
  {
   "id": "ev0063-146",
   "jp": "（これがサンタからのプレゼントだとしたら、\\n　今までで最高の贈り物だよ。）",
-  "en": "",
+  "en": "(If this was a present from Santa, it's the best one he's ever given me.)",
   "box": "message"
  },
  {
   "id": "ev0063-148",
   "jp": "セーターの購入費用\\n￥４０００を出費した",
-  "en": "",
+  "en": "You spent 4000 yen to buy a sweater",
   "box": "message"
  },
  {
   "id": "ev0063-150",
   "jp": "ペンダントヘッドの購入費用\\n￥１２０００を出費した",
-  "en": "",
+  "en": "You spent 12000 yen to buy a pendant charm",
   "box": "message"
  },
  {
   "id": "ev0063-151",
   "jp": "涼花の{given}への興味が最高になった",
-  "en": "",
+  "en": "Suzuka's interest in {given} reached its peak",
   "box": "message"
  },
  {
   "id": "ev0063-152",
   "jp": "焼き肉食べ放題チケットの購入費用\\n￥６０００を出費した",
-  "en": "",
+  "en": "You spent 6000 yen to buy an all-you-can-eat Korean barbecue ticket",
   "box": "message"
  },
  {
   "id": "ev0063-154",
   "jp": "日頃の魅力向上の努力を認められ、\\n学園からＣＶＰがプレゼントされた。",
-  "en": "",
+  "en": "In recognition of your daily efforts to raise your Charm, the academy presented you with CVP.",
   "box": "message"
  },
  {
   "id": "ev0063-242",
   "jp": "セーター　（￥４０００）",
-  "en": "",
+  "en": "Sweater (4000 yen)",
   "box": "choice"
  },
  {
   "id": "ev0063-243",
   "jp": "ペンダントヘッド　（￥１２０００）",
-  "en": "",
+  "en": "Pendant charm (12000 yen)",
   "box": "choice"
  },
  {
   "id": "ev0063-244",
   "jp": "焼き肉食べ放題チケット　（￥６０００）",
-  "en": "",
+  "en": "All-you-can-eat Korean barbecue ticket (6000 yen)",
   "box": "choice"
  }
 ]

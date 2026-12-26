@@ -2,347 +2,347 @@
  {
   "id": "ev0065-23",
   "jp": "（今日は白黒学園高等部の卒業式だ。）",
-  "en": "",
+  "en": "(Today is the graduation ceremony of Shirokuro Academy's high school division.)",
   "box": "message"
  },
  {
   "id": "ev0065-26",
   "jp": "（呉尾先輩や襟沢先輩と会えるのも今日までか‥‥。\\n　もっと話、しておけばよかった。）",
-  "en": "",
+  "en": "(So today's the last time I'll get to see Kureo-senpai and Erizawa-senpai... I should've talked with them more.)",
   "box": "message"
  },
  {
   "id": "ev0065-28",
   "jp": "送辞。在校生代表、２年２組、岸麻雄！",
-  "en": "",
+  "en": "The farewell speech. Representing the student body, from Class 2-2, Asao Kishi!",
   "box": "message",
   "speaker": "教頭"
  },
  {
   "id": "ev0065-32",
   "jp": "（えっ、{kishi}が送辞？\\n　あいつ、ひとっ言も‥‥。）",
-  "en": "",
+  "en": "(Huh, {kishi}'s giving the farewell speech? He never said a single word...)",
   "box": "message"
  },
  {
   "id": "ev0065-33",
   "jp": "（てっきり、天珀さんがやるもんだと思ってたけど、\\n　まさか{kishi}とは‥‥。大丈夫かな、あいつ。）",
-  "en": "",
+  "en": "(I was sure Ameku-san would be doing it, but {kishi}, of all people...? Is he going to be okay?)",
   "box": "message"
  },
  {
   "id": "ev0065-35",
   "jp": "３年生の諸先輩方、ご卒業おめでとうございます。",
-  "en": "",
+  "en": "To all our third-year senpai, congratulations on your graduation.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0065-37",
   "jp": "先輩方の晴れ晴れしいお顔を見て、\\n私どもの心も晴れやかです。",
-  "en": "",
+  "en": "Seeing the bright and cheerful looks on your faces fills our own hearts with cheer.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0065-39",
   "jp": "しかし、お世話になった先輩との別れは\\nやはり寂しいものです。",
-  "en": "",
+  "en": "And yet it is sad, after all, to part with the senpai who have done so much for us.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0065-41",
   "jp": "（堂々としていて、なかなか立派なもんじゃないか。\\n　なんだ、心配して損した。）",
-  "en": "",
+  "en": "(He's got real poise. He's actually pretty impressive up there. Man, I got worried for nothing.)",
   "box": "message"
  },
  {
   "id": "ev0065-42",
   "jp": "クイーン候補、キング候補を誰ひとり輩出せずに\\n学園を去る。さぞ無念な思いでしょう。",
-  "en": "",
+  "en": "You leave this academy without having produced a single Queen candidate or King candidate. How bitter that must be.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0065-44",
   "jp": "（なっ‥‥あいつ今、『キング』って‥‥！？）",
-  "en": "",
+  "en": "(What...!? Did he just say... 'King'...!?)",
   "box": "message"
  },
  {
   "id": "ev0065-45",
   "jp": "先輩方は、諸先生方の優れた教育をはじめ、\\n他では体験できないチャンスさえも無にしてきた。",
-  "en": "",
+  "en": "You were given our teachers' superb instruction, and chances found nowhere else. You let it all go to waste.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0065-47",
   "jp": "その体たらくぶり‥‥\\n無能以外の形容が私には思いつきません。",
-  "en": "",
+  "en": "Such a disgraceful showing... I can think of no word for it but incompetence.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0065-50",
   "jp": "なに言ってんだ、あいつ‥‥。",
-  "en": "",
+  "en": "What's that guy talking about...?",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0065-52",
   "jp": "失礼にも程があるわ！",
-  "en": "",
+  "en": "How rude can you get!?",
   "box": "message",
   "speaker": "女子生徒Ａ"
  },
  {
   "id": "ev0065-54",
   "jp": "今すぐ引きずり降ろせ！",
-  "en": "",
+  "en": "Drag him down from there right now!",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0065-55",
   "jp": "（みんなの言う通りだ。\\n　なんで先生たちは、こんなに静観してんだよ？）",
-  "en": "",
+  "en": "(Everybody's right. Why are the teachers just sitting there watching this?)",
   "box": "message"
  },
  {
   "id": "ev0065-56",
   "jp": "静粛に！",
-  "en": "",
+  "en": "Silence!",
   "box": "message",
   "speaker": "教頭"
  },
  {
   "id": "ev0065-57",
   "jp": "これは神聖なる卒業の儀だぞ、無駄口を慎むように！\\n‥‥オホン、岸君、続けなさい。",
-  "en": "",
+  "en": "This is a sacred graduation ceremony. Refrain from idle chatter! ...Ahem. Kishi-kun, please continue.",
   "box": "message",
   "speaker": "教頭"
  },
  {
   "id": "ev0065-60",
   "jp": "（なんで、こっちが注意されたんだよ！？\\n　意味わかんねえ！）",
-  "en": "",
+  "en": "(Why are we the ones getting scolded!? This makes no sense!)",
   "box": "message"
  },
  {
   "id": "ev0065-61",
   "jp": "しかし、先輩方が去った後のことはご安心ください。\\n届くことのなかったキングの座‥‥",
-  "en": "",
+  "en": "However, you may rest easy about what comes after you are gone. The throne of the King, which you never reached...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0065-63",
   "jp": "候補生のひとりとして、この岸麻雄、\\n必ずやその地位に辿り着いてご覧に入れます。",
-  "en": "",
+  "en": "As one of its candidates, I, Asao Kishi, will show you all that I can and will attain it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0065-65",
   "jp": "３月の学園長賜杯争奪最強騎士決定戦にて、\\nもうひとりのキング候補である‥‥",
-  "en": "",
+  "en": "In March, at the Headmaster's Cup Strongest Knight Championship, I will take the other King candidate...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0065-67",
   "jp": "{family}{given}を\\n完膚無きまでに叩き潰して！！",
-  "en": "",
+  "en": "{given} {family}, and crush him so utterly that nothing remains!!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0065-69",
   "jp": "なっ‥‥！？　ぼ、僕が‥‥キング候補‥‥！？",
-  "en": "",
+  "en": "Wha...!? M-Me... a King candidate...!?",
   "box": "message"
  },
  {
   "id": "ev0065-70",
   "jp": "なんなんだよ、そのキングってのは！？",
-  "en": "",
+  "en": "What the heck is this 'King' thing!?",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0065-71",
   "jp": "俺たちが目指してたのは、ナイトじゃないのか！？",
-  "en": "",
+  "en": "Wasn't it Knights we were all trying to become!?",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0065-73",
   "jp": "それに関しては私から説明してあげるわ。",
-  "en": "",
+  "en": "I'll be the one to explain thaaat.",
   "box": "message",
   "speaker": "西田の声"
  },
  {
   "id": "ev0065-75",
   "jp": "（西田、先生‥‥？）",
-  "en": "",
+  "en": "(Nishida... -sensei...?)",
   "box": "message"
  },
  {
   "id": "ev0065-77",
   "jp": "キングというのは、とあるエネルギー体を\\n取り込んだ男性のことよ。",
-  "en": "",
+  "en": "A King is a man who has taken a certain energy being into himself.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0065-79",
   "jp": "我々はそのエネルギー体のことを、\\n英雄の魂‥‥『ヘルト・ゼーレン』と呼んでるわ。",
-  "en": "",
+  "en": "The name we've given that energy being means 'the souls of heroes'... 'Held Seelen'.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0065-81",
   "jp": "でもね、ヘルト・ゼーレンは\\n英雄としてふさわしい器でないと取り込めないの。",
-  "en": "",
+  "en": "But you see, only a vessel worthy of a hero can take in Held Seelen.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0065-83",
   "jp": "この学園の男子はいずれも、多少なりとも\\nその器となり得る子ばかりなんだけど‥‥",
-  "en": "",
+  "en": "Every boy at this academy has it in him to be that vessel, at least to some degree, but...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0065-85",
   "jp": "でもそれはヘルト・ゼーレンが決めること。\\n私たち教師はその素材を鍛える以外できないわ。",
-  "en": "",
+  "en": "That's for Held Seelen to decide. All we teachers can do is temper the raw material.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0065-87",
   "jp": "で、それが僕と{kishi}ってわけか。",
-  "en": "",
+  "en": "And that turned out to be me and {kishi}, huh?",
   "box": "message"
  },
  {
   "id": "ev0065-88",
   "jp": "ご明察。同世代にふたりも現れてくれるなんて‥‥\\nふふっ、ほんと、教師冥利に尽きるわぁ{i:ea4f}",
-  "en": "",
+  "en": "Clever boy. To think two of you would turn up in the same generation... Hehe, it's a teacher's dream come truuue{i:ea4f}",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0065-90",
   "jp": "でも、残念な面もあるの。ヘルト・ゼーレンは、\\n英雄の肉体が滅ぶのと同時に眠りに入っちゃうのよ。",
-  "en": "",
+  "en": "But there's a sad side to it, too. Held Seelen falls asleep the moment the hero's body perishes.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0065-92",
   "jp": "どちらかが少しズレて生まれてきてくれてたら\\nよかったんだけどねェ。",
-  "en": "",
+  "en": "If only one of you had been born just a liiittle bit later. That would have been so nice.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0065-94",
   "jp": "勝手なことを‥‥！　なにが英雄だよ、\\n僕は世界を戦禍に包む手助けなんかに協力しない！",
-  "en": "",
+  "en": "You and your selfish...! Hero, my foot! I'm not going to help you plunge the world into the ravages of war!",
   "box": "message"
  },
  {
   "id": "ev0065-95",
   "jp": "あら、驚いた。あなた、それをどこから？",
-  "en": "",
+  "en": "My, what a surprise. And just where did you hear about that?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0065-97",
   "jp": "ぐっ‥‥！\\n（しまった！　涼花のことがバレたらマズい！）",
-  "en": "",
+  "en": "Urk...! (Crap! If they find out about Suzuka, we're in trouble!)",
   "box": "message"
  },
  {
   "id": "ev0065-98",
   "jp": "そ、そんなこと、どうだっていいだろ！\\nそれよりも‥‥",
-  "en": "",
+  "en": "Th-That doesn't matter! More importantly...",
   "box": "message"
  },
  {
   "id": "ev0065-99",
   "jp": "おい、{kishi}、目を覚ませ！\\nその力を取り込んだら、お前も非業の最期を！",
-  "en": "",
+  "en": "Hey, {kishi}, wake up! If you take in that power, you'll meet a horrible end, too!",
   "box": "message"
  },
  {
   "id": "ev0065-100",
   "jp": "それがどうした？",
-  "en": "",
+  "en": "What of it?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0065-102",
   "jp": "どうしたって‥‥お前‥‥。",
-  "en": "",
+  "en": "'What of it'...? You...",
   "box": "message"
  },
  {
   "id": "ev0065-103",
   "jp": "岸麻雄の名が未来永劫、英雄として語られる。\\nカエサル、チンギス・カン、ナポレオンらと並んで！",
-  "en": "",
+  "en": "The name of Asao Kishi will be told as that of a hero for all eternity. Beside Caesar, Genghis Khan, and Napoleon!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0065-105",
   "jp": "実に素晴らしいことじゃないか。この肉体と魂が\\nヘルト・ゼーレンに奪われようと悔いはない！",
-  "en": "",
+  "en": "Is that not truly splendid? Even if Held Seelen takes this body and soul from me, I will have no regrets!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0065-107",
   "jp": "肉体と魂が‥‥奪われる‥‥？\\nなんだよ、それっ！？",
-  "en": "",
+  "en": "Takes your body... and soul...? What the hell does that mean!?",
   "box": "message"
  },
  {
   "id": "ev0065-108",
   "jp": "ふふぅん、そこまでは知らなかったようね。\\nいい機会だから教えてあげるわ。",
-  "en": "",
+  "en": "Hehe, sooo you didn't know that much. Well, this is a good chance, so I'll tell you.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0065-110",
   "jp": "それに憑依されると、持ち主の心は消失し、\\n肉体は単なる容れ物と化すの。",
-  "en": "",
+  "en": "When it possesses someone, the owner's heart vanishes, and the body becomes nothing more than a container.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0065-112",
   "jp": "つまり、外見と名前以外、\\nまったくの別物になるということだ。",
-  "en": "",
+  "en": "In other words, but for the face and the name, one becomes something else entirely.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0065-115",
   "jp": "試合放棄という道も、まだあなたには残ってるわ。\\nどうするかはカップ戦までに決めなさい。",
-  "en": "",
+  "en": "You still have the option of forfeiting the match. Make up your mind by the Cup Tournament.",
   "box": "message",
   "speaker": "西田"
  },
@@ -356,59 +356,59 @@
  {
   "id": "ev0065-119",
   "jp": "{given}くん‥‥。",
-  "en": "",
+  "en": "{given}-kun...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0065-121",
   "jp": "涼花か‥‥。\\n僕はどうしたらいいんだろう‥‥？",
-  "en": "",
+  "en": "Suzuka... What am I supposed to do...?",
   "box": "message"
  },
  {
   "id": "ev0065-124",
   "jp": "君から話を聞いた時は、\\nどこか他人事のような感じだったんだ‥‥。",
-  "en": "",
+  "en": "When you told me about all this, it felt like it was somebody else's problem...",
   "box": "message"
  },
  {
   "id": "ev0065-125",
   "jp": "まさか自分がキングの候補になるなんて\\n思わなかったから。‥‥でも、状況が変わった。",
-  "en": "",
+  "en": "I never thought I'd end up a candidate to be the King myself. ...But things are different now.",
   "box": "message"
  },
  {
   "id": "ev0065-126",
   "jp": "しっかりしてよ、{given}くん！",
-  "en": "",
+  "en": "Get a hold of yourself, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0065-128",
   "jp": "{given}くんが逃げたり、負けたりすれば、\\n世界は学園側の思う通りになっちゃうんだよ？",
-  "en": "",
+  "en": "If you run away or lose, {given}-kun, the world will end up just the way the academy wants it, you know?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0065-130",
   "jp": "僕が勝っても同じだよ！　心が消えるんだから！",
-  "en": "",
+  "en": "It'll be the same even if I win! My heart's going to vanish!",
   "box": "message"
  },
  {
   "id": "ev0065-131",
   "jp": "{given}くんなら大丈夫！\\n巨大な力なんかに屈したりしない！",
-  "en": "",
+  "en": "You'll be fine, {given}-kun! You'd never give in to some enormous power!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0065-133",
   "jp": "うるさい！！　涼花にこの恐怖はわからないよ！！\\n自分が自分じゃなくなるんだぞ！？",
-  "en": "",
+  "en": "Shut up!! You could never understand how scary this is, Suzuka!! I won't be myself anymore!!",
   "box": "message"
  },
  {
@@ -422,38 +422,38 @@
  {
   "id": "ev0065-136",
   "jp": "‥‥自分が自分じゃない‥‥。",
-  "en": "",
+  "en": "...Not being yourself...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0065-138",
   "jp": "‥‥ごめん、涼花。当たっちゃって。\\nパニくってたから、つい‥‥。",
-  "en": "",
+  "en": "...I'm sorry, Suzuka. I took it out on you. I was panicking, and it just came out...",
   "box": "message"
  },
  {
   "id": "ev0065-139",
   "jp": "はは‥‥少し頭、冷やさなくちゃな‥‥。\\n‥‥悪いけどさ、ひとりにしてくれないかな？",
-  "en": "",
+  "en": "Haha... I need to cool my head a little... ...Sorry, but could you leave me alone for a while?",
   "box": "message"
  },
  {
   "id": "ev0065-142",
   "jp": "（この日、誰もいなくなった体育館で\\n　僕は出ることのない答えをずっと探していた。）",
-  "en": "",
+  "en": "(That day, in the gym after everyone had gone, I kept on searching for an answer that would never come.)",
   "box": "message"
  },
  {
   "id": "ev0065-143",
   "jp": "（出ないのではなく、答えそのものがないことに\\n　とっくに気付いていたというのに‥‥。）",
-  "en": "",
+  "en": "(It wasn't that it wouldn't come. There was no answer to begin with. And I'd known that for a long time...)",
   "box": "message"
  },
  {
   "id": "ev0065-147",
   "jp": "日頃の魅力向上の努力を認められ、\\n学園からＣＶＰを授与された。",
-  "en": "",
+  "en": "In recognition of your daily efforts to raise your Charm, the academy awarded you CVP.",
   "box": "message"
  }
 ]

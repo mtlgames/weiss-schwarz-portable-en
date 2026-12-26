@@ -104,27 +104,27 @@
  {
   "id": "ev0343-49",
   "jp": "そうだな‥‥。\\nいろいろあるが、１番は甘‥‥",
-  "en": "Let me see... There are many, but what I like best is de...",
+  "en": "Let me see... I like many things, but my absolute favorite is swee...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0343-50",
   "jp": "甘‥‥？",
-  "en": "De...?",
+  "en": "Swee...?",
   "box": "message"
  },
  {
   "id": "ev0343-51",
   "jp": "あ、天草下島産のアオサ汁だ。\\n‥‥カボチャの煮っ転がしとかも好きだな‥‥。",
-  "en": "D-Delicious aosa seaweed soup, from Shimoshima Island in Amakusa. ...I also like simmered pumpkin and such...",
+  "en": "S-Sweet, delicate aosa seaweed soup! With aosa from Shimoshima Island in Amakusa. ...I also like simmered pumpkin...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0343-52",
   "jp": "天草下島？　他のアオサと違うの？",
-  "en": "Shimoshima Island? Is it any different from other aosa?",
+  "en": "Shimoshima Island in Amakusa? Is the aosa from there any different?",
   "box": "message"
  },
  {
@@ -195,7 +195,7 @@
  {
   "id": "ev0343-171",
   "jp": "天草下島？",
-  "en": "Shimoshima Island?",
+  "en": "Shimoshima Island in Amakusa?",
   "box": "choice"
  },
  {

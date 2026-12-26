@@ -2,379 +2,379 @@
  {
   "id": "ev0191-22",
   "jp": "だからこの公式は、とっても大事なわけ。\\nはい、ここテスト出るからちゃんと覚えておくこと。",
-  "en": "",
+  "en": "And that's why this formula is suuuper important. Okay, this'll be on the test, so make sure you remember it.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0191-26",
   "jp": "（西田先生の授業って、わかりやすいよな。\\n　普段のテキトー発言とは雲泥の差だよ。）",
-  "en": "",
+  "en": "(Nishida-sensei's lessons are really easy to follow. A world apart from the random stuff she usually says.)",
   "box": "message"
  },
  {
   "id": "ev0191-28",
   "jp": "で、ここまででわからないことがあったら、\\n手を上げて、３秒以内に。３、２、１、はい、終了。",
-  "en": "",
+  "en": "Sooo, if there's anything you don't get so far, raise your hand within 3 seconds. 3, 2, 1, aaand time's up.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0191-30",
   "jp": "（でも、時々今みたいにテキトーなことしてくるから\\n　気が抜けないよな‥‥。）",
-  "en": "",
+  "en": "(But then she'll go and do something half-baked like that, so I can never let my guard down...)",
   "box": "message"
  },
  {
   "id": "ev0191-31",
   "jp": "んじゃ、次に進むわよ。",
-  "en": "",
+  "en": "Okaaay, moving on.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0191-34",
   "jp": "緊急事態が発生！　校内に不審人物が侵入！\\n繰り返す、校内に不審人物が侵入！",
-  "en": "",
+  "en": "Emergency! A suspicious person has entered the campus! I repeat, a suspicious person has entered the campus!",
   "box": "message",
   "speaker": "校内放送"
  },
  {
   "id": "ev0191-35",
   "jp": "指示があるまで、全校生徒並びに一般職員は\\n教員、警備員の指示に従って行動するように！",
-  "en": "",
+  "en": "Until instructed otherwise, all students and general staff are to follow the directions of the teachers and guards!",
   "box": "message",
   "speaker": "校内放送"
  },
  {
   "id": "ev0191-37",
   "jp": "な、なんだよ、不審人物って！？",
-  "en": "",
+  "en": "Wh-What do they mean, a suspicious person!?",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0191-39",
   "jp": "‥‥もしかして、テロリストかぁ！？",
-  "en": "",
+  "en": "...You don't think it's a terrorist, do you!?",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0191-40",
   "jp": "はいはい、慌てないの。入ってきたもんは、\\nジタバタしたって、どーにもならないっしょ。",
-  "en": "",
+  "en": "Now, now, no panicking. They're already in, so flailing around won't do a thing about it, will iiit?",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0191-42",
   "jp": "（どーにもならないって‥‥。\\n　そりゃそうなんだけどさ‥‥。）",
-  "en": "",
+  "en": "(Won't do a thing about it... I mean, she's right, but still...)",
   "box": "message"
  },
  {
   "id": "ev0191-43",
   "jp": "ここには、軍隊並みの装備をした警備員もいるし、\\nまあ、なんとかなるんじゃないの？",
-  "en": "",
+  "en": "We've got guards here with gear like an army's, so, weeell, I'm sure it'll work out somehow.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0191-47",
   "jp": "（この人のセリフは、大船なんだか泥舟なんだか\\n　わからない怖さがあるよな‥‥。）",
-  "en": "",
+  "en": "(The scary thing about her is, I can never tell if I'm in safe hands or on a sinking ship...)",
   "box": "message"
  },
  {
   "id": "ev0191-48",
   "jp": "（あれからどうなったんだろ‥‥気になる。\\n　ん？　あ、校内放送だ。）",
-  "en": "",
+  "en": "(I wonder what's happened since then... It's bugging me. Hm? Oh, it's the PA system.)",
   "box": "message"
  },
  {
   "id": "ev0191-49",
   "jp": "（噂をすれば‥‥ってヤツだな。\\n　なにか進展あったのか？）",
-  "en": "",
+  "en": "(Speak of the devil... Has there been some kind of development?)",
   "box": "message"
  },
  {
   "id": "ev0191-50",
   "jp": "校内に侵入した不審人物は先程、\\n警備員の手により捕縛されました。",
-  "en": "",
+  "en": "The suspicious person who entered the campus was apprehended by our guards a short while ago.",
   "box": "message",
   "speaker": "校内放送"
  },
  {
   "id": "ev0191-51",
   "jp": "現時刻を以て、行動制限を解除します。",
-  "en": "",
+  "en": "As of this moment, the restrictions on movement are lifted.",
   "box": "message",
   "speaker": "校内放送"
  },
  {
   "id": "ev0191-52",
   "jp": "だそうよ。じゃあ、今日の授業はここまで。\\nああ、起立礼はなくていいから。んじゃ。",
-  "en": "",
+  "en": "So there you have it. That's all for today's class, then. Oh, you can skip the stand and bow. See yaaa.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0191-54",
   "jp": "（授業内容はマトモなのになあ‥‥。）",
-  "en": "",
+  "en": "(And her actual lessons are so decent, too...)",
   "box": "message"
  },
  {
   "id": "ev0191-55",
   "jp": "（なんか、あの騒ぎがあったせいで、\\n　１日がやたら長く感じられたな‥‥。）",
-  "en": "",
+  "en": "(Maybe it's because of all that commotion, but today felt like a really long day...)",
   "box": "message"
  },
  {
   "id": "ev0191-56",
   "jp": "（緊張したせいかな、少し肩がこっちゃったよ。\\n　帰ったらまず風呂に入ろうかな。‥‥って‥‥。）",
-  "en": "",
+  "en": "(My shoulders are kind of stiff. Must be from all the tension. Maybe I'll take a bath first thing when I get back... Huh?)",
   "box": "message"
  },
  {
   "id": "ev0191-59",
   "jp": "{eg}‥‥。\\n元気ないみたいだけど、どうしたの？",
-  "en": "",
+  "en": "{eg}... You don't look so good. What's wrong?",
   "box": "message"
  },
  {
   "id": "ev0191-60",
   "jp": "‥‥ああ、{given}さん。\\nこりゃ気付かなくてすまなかったっす‥‥。",
-  "en": "",
+  "en": "...Oh, {given}-san. Aw, sorry, didn't even notice ya there...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0191-62",
   "jp": "‥‥実は、不法侵入者がロシア人だったんで、\\n取り調べの専門家が来るまで通訳を頼まれてて‥‥。",
-  "en": "",
+  "en": "...Truth is, the intruder was Russian, so they asked me to interpret till the interrogation expert got here...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0191-64",
   "jp": "（それで、そんなにヘロヘロになってたのか‥‥。）",
-  "en": "",
+  "en": "(So that's why she's so wiped out...)",
   "box": "message"
  },
  {
   "id": "ev0191-65",
   "jp": "そいつは大変だったね。お疲れ様。",
-  "en": "",
+  "en": "That must've been rough. Good work today.",
   "box": "message"
  },
  {
   "id": "ev0191-66",
   "jp": "‥‥にしても、ひどい話だよな。いくらロシア語が\\n話せるからって、そんな危険な役割をさせるなんて。",
-  "en": "",
+  "en": "...Still, that's just awful. So what if you can speak Russian? They shouldn't make you do something that dangerous.",
   "box": "message"
  },
  {
   "id": "ev0191-67",
   "jp": "‥‥いやいや、これくらいこなせないと、\\nクイーンになんて、とてもとても‥‥。",
-  "en": "",
+  "en": "...Nah, nah, if I can't even handle this much, there's no way, no how I'm ever gonna be Queen...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0191-69",
   "jp": "そっか‥‥。{eg}は立派だね。\\n僕にはとてもそんな考え方はできないよ。",
-  "en": "",
+  "en": "I see... That's really admirable, {eg}. I could never think like that.",
   "box": "message"
  },
  {
   "id": "ev0191-70",
   "jp": "にゃはは‥‥そこまで言われると、\\n照れちゃったりなんかして‥‥。",
-  "en": "",
+  "en": "Nyahaha... Lay it on that thick and a gal might just start blushin', ya know...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0191-72",
   "jp": "そうかもしれないけどさ‥‥。\\nあまりムリはしないでほしいな。",
-  "en": "",
+  "en": "Maybe so, but still... I wish you wouldn't push yourself too hard.",
   "box": "message"
  },
  {
   "id": "ev0191-73",
   "jp": "‥‥まあ、そうなんすけど、１留学生の身としては、\\n活躍しとくにはいい機会だったわけでして‥‥。",
-  "en": "",
+  "en": "...Well, yeah, but for a lil' ol' exchange student like me, it was a good chance to show what I can do...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0191-75",
   "jp": "なるほどね‥‥。",
-  "en": "",
+  "en": "That makes sense...",
   "box": "message"
  },
  {
   "id": "ev0191-76",
   "jp": "怖くなかった？\\n相手はヤバい人間かもしれなかったわけだし。",
-  "en": "",
+  "en": "Weren't you scared? I mean, they could've been someone really dangerous.",
   "box": "message"
  },
  {
   "id": "ev0191-77",
   "jp": "え‥‥？　ええ、まあ、それは‥‥。",
-  "en": "",
+  "en": "Huh...? Y-Yeah, well, I guess I was...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0191-79",
   "jp": "ああ‥‥怖くないわけないよね。\\nイヤなこと思い出させちゃってゴメンね。",
-  "en": "",
+  "en": "Oh... Of course you were scared. Sorry for making you think about it again.",
   "box": "message"
  },
  {
   "id": "ev0191-80",
   "jp": "ああ、いえ‥‥お気遣いはべつにいいっすよ。",
-  "en": "",
+  "en": "Oh, no... No need to fret over me, really.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0191-82",
   "jp": "‥‥でも、なんで警察に突き出さないで、\\n校内で尋問したんだろ‥‥？",
-  "en": "",
+  "en": "...But why would they question the intruder here at school instead of handing them over to the police...?",
   "box": "message"
  },
  {
   "id": "ev0191-83",
   "jp": "‥‥治外法権みたいなモノが認められてるって\\n聞いたことがあるけど、関係があるのかな‥‥？",
-  "en": "",
+  "en": "...I've heard the academy's been granted something like extraterritorial rights. Does that have to do with it...?",
   "box": "message"
  },
  {
   "id": "ev0191-85",
   "jp": "この学園内で起こった犯罪は学園内の規則に則って\\n処罰する事が可能なのよ。",
-  "en": "",
+  "en": "Any crime that happens inside this academy can be punished according to the academy's own rules, you seeee.",
   "box": "message",
   "speaker": "西田の声"
  },
  {
   "id": "ev0191-87",
   "jp": "あっ‥‥西田先生！？",
-  "en": "",
+  "en": "Ah... Nishida-sensei!?",
   "box": "message"
  },
  {
   "id": "ev0191-88",
   "jp": "今日はご苦労様、江賀さん。",
-  "en": "",
+  "en": "Good work today, Ega-san.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0191-90",
   "jp": "あ‥‥いえ、お役に立ててなによりデス‥‥。",
-  "en": "",
+  "en": "Ah... No, I am... most glad to have been of the use...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0191-92",
   "jp": "（‥‥語尾が丁寧語になると、\\n　日本語がぎこちなくなるのか‥‥。）",
-  "en": "",
+  "en": "(...So when she tries to talk politely, her Japanese gets all awkward...)",
   "box": "message"
  },
  {
   "id": "ev0191-93",
   "jp": "協力してもらった手前、\\nあなたにも知る権利があるから伝えるけど‥‥",
-  "en": "",
+  "en": "Since you helped us out, you've got a right to know too, so I'll tell you...",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0191-95",
   "jp": "ついさっき、彼はクイーン育成について調べに来た\\nロシア国籍のスパイであることを自白したわ。",
-  "en": "",
+  "en": "Just a little while ago, he confessed to being a spy, a Russian national sent to look into how we raise our Queens.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0191-97",
   "jp": "自白！？",
-  "en": "",
+  "en": "He confessed!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0191-99",
   "jp": "先生。‥‥これは映画とか小説で得た知識ですけど、\\nスパイって、そんなに簡単に口を割らないんじゃ？",
-  "en": "",
+  "en": "Sensei... I only know this from movies and novels, but do spies really talk that easily?",
   "box": "message"
  },
  {
   "id": "ev0191-100",
   "jp": "んー、それが割っちゃったのよ。\\n‥‥なんでかは知らないけどねェ。",
-  "en": "",
+  "en": "Mmm, well, this one diiid. ...Not that I know why.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0191-103",
   "jp": "で、このお話は、ここでおしまい。",
-  "en": "",
+  "en": "And that's the end of this little story.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0191-105",
   "jp": "顛末を聞かせといて言うのもなんだけど、\\nふたりとも今日あったことは早く忘れなさいね。",
-  "en": "",
+  "en": "I know I'm the one who told you how it turned out, but both of you should hurry up and forget what happened today.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0191-108",
   "jp": "{eg}、先生の言う通り、忘れた方がいいよ。",
-  "en": "",
+  "en": "{eg}, it's like Sensei said. You're better off forgetting about it.",
   "box": "message"
  },
  {
   "id": "ev0191-109",
   "jp": "‥‥そっすね‥‥。",
-  "en": "",
+  "en": "...Yeah, guess so...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0191-111",
   "jp": "じゃあ、帰ろ？",
-  "en": "",
+  "en": "Shall we head back, then?",
   "box": "message"
  },
  {
   "id": "ev0191-112",
   "jp": "‥‥うん‥‥。",
-  "en": "",
+  "en": "...Okay...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0191-114",
   "jp": "（{eg}‥‥。\\n　さっき以上につらそうに見えるけど‥‥。）",
-  "en": "",
+  "en": "({eg}... She looks like she's hurting even more than before...)",
   "box": "message"
  },
  {
   "id": "ev0191-115",
   "jp": "（ロシア人スパイか‥‥。クイーンについて調べて、\\n　どうするつもりだったんだろ‥‥？）",
-  "en": "",
+  "en": "(A Russian spy, huh...? What was he planning to do once he found out about the Queen...?)",
   "box": "message"
  },
  {
   "id": "ev0191-116",
   "jp": "（ま、僕が気に病んだところで、\\n　どうにもならないんだけどさ‥‥。）",
-  "en": "",
+  "en": "(Well, it's not like me worrying about it is going to change anything...)",
   "box": "message"
  },
  {
@@ -395,37 +395,37 @@
  {
   "id": "ev0191-123",
   "jp": "（その後、\\n　あのスパイがどうなったか誰も知らない‥‥。）",
-  "en": "",
+  "en": "(Nobody knows what became of that spy after that...)",
   "box": "message"
  },
  {
   "id": "ev0191-124",
   "jp": "（そのことを語ること自体、なんとなくタブーという\\n　空気があり、話にのぼることさえなかった‥‥。）",
-  "en": "",
+  "en": "(There was this feeling that just talking about it was somehow taboo, and it never even came up in conversation...)",
   "box": "message"
  },
  {
   "id": "ev0191-126",
   "jp": "瀬利奈の{given}への興味が下がった",
-  "en": "",
+  "en": "Serina's interest in {given} dropped",
   "box": "message"
  },
  {
   "id": "ev0191-232",
   "jp": "立派だね",
-  "en": "",
+  "en": "That's really admirable",
   "box": "choice"
  },
  {
   "id": "ev0191-233",
   "jp": "ムリしないで",
-  "en": "",
+  "en": "Don't push yourself",
   "box": "choice"
  },
  {
   "id": "ev0191-234",
   "jp": "怖くなかった？",
-  "en": "",
+  "en": "Weren't you scared?",
   "box": "choice"
  }
 ]

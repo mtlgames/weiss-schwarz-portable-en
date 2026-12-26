@@ -2,111 +2,111 @@
  {
   "id": "ev0055-19",
   "jp": "（ふわあ～‥‥。\\n　睡魔に負けそうだ‥‥いかんいかん。）",
-  "en": "",
+  "en": "(*Yawn*... I'm about to lose the battle against sleep... No, no, stay awake.)",
   "box": "message"
  },
  {
   "id": "ev0055-23",
   "jp": "フンフフンフン‥‥♪",
-  "en": "",
+  "en": "Hm-hm, hm-hm-hmm... ♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0055-25",
   "jp": "あっ、涼花。ずいぶんご機嫌じゃないか。",
-  "en": "",
+  "en": "Oh, Suzuka. You're in an awfully good mood.",
   "box": "message"
  },
  {
   "id": "ev0055-26",
   "jp": "あっ、わかる？\\nずっと狙ってたレアカードがついに出たんだよね！",
-  "en": "",
+  "en": "Oh, can you tell? I finally got the rare card I've been after all this time!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0055-28",
   "jp": "そんなに強いの？",
-  "en": "",
+  "en": "Is it that strong?",
   "box": "message"
  },
  {
   "id": "ev0055-29",
   "jp": "そりゃあもうってくらい！\\n‥‥もっとも、戦略ミスるとダメなんだけどね。",
-  "en": "",
+  "en": "It's crazy strong! ...Although it's no good if you mess up your strategy.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0055-31",
   "jp": "べつにレアカードがなくても充分戦えるんだし、\\nわざわざお金使うことはないよね？",
-  "en": "",
+  "en": "You can put up a good fight without rare cards, though, so there's no need to go spending money, right?",
   "box": "message"
  },
  {
   "id": "ev0055-32",
   "jp": "チッチッチッ、甘いよ、{given}くん。\\nこのカードを見たまえ。",
-  "en": "",
+  "en": "Tsk, tsk, tsk. You're too soft, {given}-kun. Behold this card.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0055-34",
   "jp": "どれどれ‥‥‥‥げっ、ＬＶ２でパワー９０００！？\\nコストは掛かるけど、ＬＶ３相手でも一方的に‥‥。",
-  "en": "",
+  "en": "Let's see... Whoa, Level 2 with 9000 power!? It costs a bit, but even against a Level 3, it'd be one-sided...",
   "box": "message"
  },
  {
   "id": "ev0055-35",
   "jp": "デッキの中にこんな切り札があれば、\\nどんなに心強いか想像は容易いよね？",
-  "en": "",
+  "en": "If you had a trump card like this in your deck, you can easily imagine how reassuring it'd be, right?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0055-36",
   "jp": "ほ、欲しい‥‥。",
-  "en": "",
+  "en": "I-I want one...",
   "box": "message"
  },
  {
   "id": "ev0055-37",
   "jp": "でしょう？　だったら、まずはカードを買うこと！\\n強くなるためには、それなりの投資が必要だよ？",
-  "en": "",
+  "en": "Don't you? Then the first step is to buy cards! If you want to get stronger, you have to invest in it, you know?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0055-39",
   "jp": "それはわかるけど、資金面が脆弱っていうか、\\nちょっとアレなもんで‥‥。",
-  "en": "",
+  "en": "I get that, but my finances are kind of fragile, or, well, you know how it is...",
   "box": "message"
  },
  {
   "id": "ev0055-40",
   "jp": "そういう時はアルバイトをするといいかもよ。\\nいろんな場所で募集してるから、気が向いたら、ね？",
-  "en": "",
+  "en": "At times like that, a part-time job might be good. They're hiring all over, so if you feel like it, okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0055-42",
   "jp": "バイトかあ‥‥。そうだね、考えとくよ。\\nいいアドバイス、ありがとう、涼花。",
-  "en": "",
+  "en": "A part-time job, huh... You're right, I'll think about it. Thanks for the good advice, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0055-43",
   "jp": "どういたしまして！",
-  "en": "",
+  "en": "You're very welcome!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0055-45",
   "jp": "（学園の中でのバイトかあ‥‥。カードゲットの\\n　資金稼ぎに、積極的にやるのはアリだよな。）",
-  "en": "",
+  "en": "(A part-time job at the academy, huh... I could really throw myself into it to raise money for cards.)",
   "box": "message"
  }
 ]

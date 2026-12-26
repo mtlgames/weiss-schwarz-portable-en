@@ -2,91 +2,91 @@
  {
   "id": "ev0239-24",
   "jp": "（じゃあ、\\n　さっそく{eg}に渡してこようっと。）",
-  "en": "",
+  "en": "(Okay, I'll go give this to {eg} right away.)",
   "box": "message"
  },
  {
   "id": "ev0239-26",
   "jp": "やあ、{eg}、探したよ。",
-  "en": "",
+  "en": "Hey, {eg}, I was looking for you.",
   "box": "message"
  },
  {
   "id": "ev0239-28",
   "jp": "ああ、{given}さん。\\nどうしたんすか？",
-  "en": "",
+  "en": "Oh, {given}-san. What's up?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0239-30",
   "jp": "今日、ホワイトデーだからさ。\\n‥‥って、知ってる？",
-  "en": "",
+  "en": "It's White Day today, so... Uh, do you know about that?",
   "box": "message"
  },
  {
   "id": "ev0239-31",
   "jp": "その辺についての情報は収集済みっすよ♪",
-  "en": "",
+  "en": "All intel on that subject has already been gathered, ya know♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0239-33",
   "jp": "そうなんだ。\\n‥‥てなわけで、はい、これ。",
-  "en": "",
+  "en": "I see. ...So, with that said, here you go.",
   "box": "message"
  },
  {
   "id": "ev0239-34",
   "jp": "おおっ、私にっすか？\\nホントにもらっちゃっても、いいんすか？",
-  "en": "",
+  "en": "Whoa, for me? Can I really, truly have it?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0239-37",
   "jp": "ども、ありがとです、{given}さん！",
-  "en": "",
+  "en": "Thank ya kindly, {given}-san!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0239-39",
   "jp": "喜んでもらえたみたいで、なによりだよ。",
-  "en": "",
+  "en": "I'm just glad you like it.",
   "box": "message"
  },
  {
   "id": "ev0239-40",
   "jp": "それにしても、こーゆーリアルイベント系は\\n照れるでガンスねえ♪　にゃはは‥‥。",
-  "en": "",
+  "en": "Still, these real-life event scenes sure do make a gal bashful, by gum♪ Nyahaha...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0239-42",
   "jp": "渡す側もかなりのモノだけどね‥‥。ははは‥‥。",
-  "en": "",
+  "en": "It's pretty embarrassing for the one giving it, too... Hahaha...",
   "box": "message"
  },
  {
   "id": "ev0239-43",
   "jp": "あ、ではでは、私はこの辺で失礼するっすね♪",
-  "en": "",
+  "en": "Well then, I'll be on my merry way now♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0239-45",
   "jp": "うん。またね。",
-  "en": "",
+  "en": "Okay. See you.",
   "box": "message"
  },
  {
   "id": "ev0239-46",
   "jp": "ういっす♪",
-  "en": "",
+  "en": "Aye-aye♪",
   "box": "message",
   "speaker": "瀬利奈"
  }

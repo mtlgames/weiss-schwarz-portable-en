@@ -2,419 +2,419 @@
  {
   "id": "ev0243-22",
   "jp": "‥‥でさ、スゲーかわいいんだよ。こそこそ‥‥。",
-  "en": "",
+  "en": "...So, get this, she's crazy cute. Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0243-26",
   "jp": "‥‥ブロンドで目の色が‥‥。こそこそ‥‥。",
-  "en": "",
+  "en": "...Blonde, and her eyes are... Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0243-28",
   "jp": "‥‥スタイル抜群で‥‥。こそこそ‥‥。",
-  "en": "",
+  "en": "...Looks just like a model... Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ｃ"
  },
  {
   "id": "ev0243-30",
   "jp": "なあ、{kishi}。\\nなんか今日って妙にザワついてないか？",
-  "en": "",
+  "en": "Hey, {kishi}. Isn't everyone weirdly restless today?",
   "box": "message"
  },
  {
   "id": "ev0243-32",
   "jp": "ああ、１年に来た留学生の話だろ。",
-  "en": "",
+  "en": "Yeah, they're talking about the exchange student who joined the first-years.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0243-34",
   "jp": "留学生？",
-  "en": "",
+  "en": "Exchange student?",
   "box": "message"
  },
  {
   "id": "ev0243-35",
   "jp": "なんだお前、知らなかったのか？\\nとびきりの美少女が来たって情報。",
-  "en": "",
+  "en": "What, you hadn't heard? A top-class beauty just showed up, man.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0243-37",
   "jp": "うん。ぜんぜん知らなかったよ。",
-  "en": "",
+  "en": "Nope. I had no idea.",
   "box": "message"
  },
  {
   "id": "ev0243-38",
   "jp": "なんでも、ナイスバディの金髪の子らしい。\\n他のクラスでも、この話題で持ちきりみたいだぜ。",
-  "en": "",
+  "en": "Word is she's a blonde who looks like a model. Sounds like the other classes can't talk about anything else, either.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0243-41",
   "jp": "へえーって、反応薄いなあ。\\n{p2}、もしかして貧乳好きなのか？",
-  "en": "",
+  "en": "\"Huh,\" he says. That's a weak reaction. {p2}, don't tell me blondes aren't your thing?",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0243-43",
   "jp": "いや、そういうわけじゃないけど‥‥。",
-  "en": "",
+  "en": "No, it's not that...",
   "box": "message"
  },
  {
   "id": "ev0243-44",
   "jp": "‥‥にしても、もうすぐ５月っていうこの時期に、\\n留学生が来るって珍しいんじゃないか？",
-  "en": "",
+  "en": "...Still, it's almost May. Isn't that a strange time for an exchange student to come?",
   "box": "message"
  },
  {
   "id": "ev0243-45",
   "jp": "まあな。\\nその件に関しては男子の８割強が嘆いてるな。",
-  "en": "",
+  "en": "Sure is. And a good 80 percent of the guys are in mourning over it.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0243-47",
   "jp": "‥‥なんで？",
-  "en": "",
+  "en": "...Why?",
   "box": "message"
  },
  {
   "id": "ev0243-48",
   "jp": "決まってるだろう？　４月の頭から来てくれてれば、\\n身体測定で３サイズが判明したんだから！",
-  "en": "",
+  "en": "Isn't it obvious? If she'd come at the start of April, we could've found out how tall she is at the physical exams!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0243-50",
   "jp": "ははは‥‥なるほどね。\\n（どうやって情報を獲得する気だったんだろ‥‥？）",
-  "en": "",
+  "en": "Hahaha... I see. (How exactly were they planning to get hold of that information...?)",
   "box": "message"
  },
  {
   "id": "ev0243-51",
   "jp": "（ふうー、食った食った。\\n　それにしても、今日のランチ、美味しかったな。）",
-  "en": "",
+  "en": "(Phew, I'm stuffed. Man, today's lunch was really good.)",
   "box": "message"
  },
  {
   "id": "ev0243-52",
   "jp": "（‥‥ん？）",
-  "en": "",
+  "en": "(...Hm?)",
   "box": "message"
  },
  {
   "id": "ev0243-54",
   "jp": "サッサッサッサッサッ‥‥",
-  "en": "",
+  "en": "Sneak, sneak, sneak, sneak, sneak...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0243-57",
   "jp": "（‥‥怪しい。）",
-  "en": "",
+  "en": "(...Suspicious.)",
   "box": "message"
  },
  {
   "id": "ev0243-58",
   "jp": "サササッ‥‥",
-  "en": "",
+  "en": "Sneak-sneak-sneak...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0243-60",
   "jp": "んー‥‥。",
-  "en": "",
+  "en": "Hmmm...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0243-62",
   "jp": "‥‥ねえ、君？",
-  "en": "",
+  "en": "...Um, excuse me?",
   "box": "message"
  },
  {
   "id": "ev0243-63",
   "jp": "のわああっ！？",
-  "en": "",
+  "en": "Gwaaah!?",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0243-65",
   "jp": "ああ、ごめん！\\n脅かすつもりはなかったんだけど‥‥。",
-  "en": "",
+  "en": "Oh, sorry! I didn't mean to scare you...",
   "box": "message"
  },
  {
   "id": "ev0243-66",
   "jp": "あーいやいや、こっちこそ、\\n挙動不審な姿をお見せして、お恥ずかしい次第で。",
-  "en": "",
+  "en": "Oh, no, no, I'm the one who oughta be embarrassed, lettin' ya see me act all shifty like that.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0243-68",
   "jp": "それで、さっきは何してたの？",
-  "en": "",
+  "en": "So, what were you doing just now?",
   "box": "message"
  },
  {
   "id": "ev0243-69",
   "jp": "実は、職員室を探してる最中に迷っちゃったんすよ。\\n何分、今日ここに来たばかりの留学生なもんで‥‥。",
-  "en": "",
+  "en": "Truth is, I got lost lookin' for the faculty room. I'm an exchange student, ya see, and I only just got here today...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0243-71",
   "jp": "ああ、君が‥‥。",
-  "en": "",
+  "en": "Oh, so you're the one...",
   "box": "message"
  },
  {
   "id": "ev0243-72",
   "jp": "（うん。確かにナイスバディだ‥‥。）",
-  "en": "",
+  "en": "(Yeah. She really does look like a model...)",
   "box": "message"
  },
  {
   "id": "ev0243-74",
   "jp": "私は、１年１組、江賀アレクセーブナ瀬利奈。\\nこれ以後、お見知りおきをっす。",
-  "en": "",
+  "en": "I'm Serina Alekseevna Ega, Class 1-1. Pleased to make your acquaintance henceforth, ya know.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0243-76",
   "jp": "あ、こちらこそ‥‥。\\n（丁寧なのかフランクなのか、微妙な日本語だな。）",
-  "en": "",
+  "en": "Oh, likewise... (I can't quite tell if her Japanese is polite or casual.)",
   "box": "message"
  },
  {
   "id": "ev0243-77",
   "jp": "それでですねぇ、\\nすこーし、お願いしたいことがあるんだけど‥‥。",
-  "en": "",
+  "en": "So, weeell, there's just a teensy li'l favor I'd like to ask ya...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0243-79",
   "jp": "職員室だろ？\\nよかったら案内しよっか？",
-  "en": "",
+  "en": "The faculty room, right? I can take you there, if you want.",
   "box": "message"
  },
  {
   "id": "ev0243-80",
   "jp": "おお、そいつは助かるにゃん！",
-  "en": "",
+  "en": "Oh, that'd be a big help, meow!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0243-82",
   "jp": "（にゃん？）",
-  "en": "",
+  "en": "(Meow?)",
   "box": "message"
  },
  {
   "id": "ev0243-83",
   "jp": "職員室だろ？　地図を書いてあげるよ。",
-  "en": "",
+  "en": "The faculty room, right? I'll draw you a map.",
   "box": "message"
  },
  {
   "id": "ev0243-84",
   "jp": "えー、地図っすかー。\\n私ぃ、地図って苦手なんすよねー。",
-  "en": "",
+  "en": "Aww, a map? Maps and me, we don't really get alooong.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0243-86",
   "jp": "そ、そうなんだ‥‥。\\nじゃあ、案内してあげるよ。",
-  "en": "",
+  "en": "I-I see... Then I'll take you there.",
   "box": "message"
  },
  {
   "id": "ev0243-87",
   "jp": "やっぱ、出会いイベントはそうこなくっちゃね！",
-  "en": "",
+  "en": "Now that's how a first-encounter event oughta go!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0243-89",
   "jp": "（で、出会いイベント？）",
-  "en": "",
+  "en": "(F-First-encounter event?)",
   "box": "message"
  },
  {
   "id": "ev0243-90",
   "jp": "職員室なら、この廊下の突き当たりを左に曲がって、\\nそこから少し行った階段を‥‥",
-  "en": "",
+  "en": "For the faculty room, go to the end of this hallway and turn left, then a little further on there's a staircase...",
   "box": "message"
  },
  {
   "id": "ev0243-91",
   "jp": "ふむふむ‥‥日本男児は意外と冷たいっと‥‥。\\nブログにアップしておかなきゃ‥‥。",
-  "en": "",
+  "en": "Hmm, hmm... \"Japanese men are surprisingly cold\"... Gotta put that up on my blog...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0243-93",
   "jp": "ああ、待って待って！\\n今、案内するからさ‥‥。",
-  "en": "",
+  "en": "Ah, wait, wait! I'll take you there right now...",
   "box": "message"
  },
  {
   "id": "ev0243-94",
   "jp": "おうっ、そいつはありがてい！",
-  "en": "",
+  "en": "Cor, much obliged to ya, guv'nor!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0243-96",
   "jp": "（なぜに江戸っ子？）",
-  "en": "",
+  "en": "(Why the old-timey city slang?)",
   "box": "message"
  },
  {
   "id": "ev0243-97",
   "jp": "へえ、ロシアにある姉妹校から来たんだ。\\n日本語上手だけど、そこで習ったの？",
-  "en": "",
+  "en": "Wow, so you came from our sister school in Russia. Your Japanese is good. Did you learn it there?",
   "box": "message"
  },
  {
   "id": "ev0243-98",
   "jp": "ううん、それはパーパとビデオから。\\n私のパーパは日本人だからねぇ～。",
-  "en": "",
+  "en": "Nuh-uh, I got it from Papa and from videos. My papa's Japanese, ya seeee.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0243-100",
   "jp": "へえ、江賀さんはハーフなんだ。",
-  "en": "",
+  "en": "Oh, so you're half Japanese, Ega-san.",
   "box": "message"
  },
  {
   "id": "ev0243-101",
   "jp": "瀬利奈でいいっすよ。\\n苗字で呼ばれんのって、あんま慣れてないから。",
-  "en": "",
+  "en": "Just Serina's fine. I'm not real used to bein' called by my last name.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0243-103",
   "jp": "う～ん‥‥\\nでも、名前呼びは僕が慣れてないんだけど‥‥。",
-  "en": "",
+  "en": "Hmmm... But I'm not used to calling girls by their first names...",
   "box": "message"
  },
  {
   "id": "ev0243-104",
   "jp": "じゃあ、も少し仲良くなったらってことで♪\\n‥‥あ、まだ、あなたの名前、聞いてなかったっけ。",
-  "en": "",
+  "en": "Then let's save it for when we're a li'l better friends♪ ...Oh, I haven't gotten your name yet, have I?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0243-106",
   "jp": "ああ、僕は２年２組の{family}{given}。\\n実はこないだ、ここに転校してきたばかりなんだ。",
-  "en": "",
+  "en": "Oh, I'm {given} {family}, from Class 2-2. I actually just transferred here the other day myself.",
   "box": "message"
  },
  {
   "id": "ev0243-107",
   "jp": "おおっ、じゃあ、{given}さんは\\n私とほぼ同種ってことっすね♪",
-  "en": "",
+  "en": "Whoa, then that makes you and me practically the same species, {given}-san♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0243-109",
   "jp": "ほぼ同種？　ん～‥‥まあ、そういうこと、かな。",
-  "en": "",
+  "en": "Practically the same species? Hmm... Well, I guess you could say that.",
   "box": "message"
  },
  {
   "id": "ev0243-110",
   "jp": "‥‥あ、それより着いたよ。\\nほら、あそこが職員室。わかる？",
-  "en": "",
+  "en": "...Oh, anyway, we're here. Look, that's the faculty room over there. See it?",
   "box": "message"
  },
  {
   "id": "ev0243-111",
   "jp": "ありがとう！\\nこの親切丁寧な対応はブログにちゃんと書くからね！",
-  "en": "",
+  "en": "Thank you! I'll make sure to write about this kind and courteous service on my blog!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0243-113",
   "jp": "え‥‥あ、そう‥‥？\\n（書くなとは言えないしな‥‥。）",
-  "en": "",
+  "en": "Huh...? Oh, okay...? (I can't exactly tell her not to...)",
   "box": "message"
  },
  {
   "id": "ev0243-114",
   "jp": "ではではー♪",
-  "en": "",
+  "en": "Toodle-oo♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0243-116",
   "jp": "（{eg}か‥‥。\\n　明るくて親しみやすい子だったな。）",
-  "en": "",
+  "en": "({eg}, huh...? She was cheerful and easy to talk to.)",
   "box": "message"
  },
  {
   "id": "ev0243-117",
   "jp": "（足につけてた小物が\\n　ちょっと変わってたけど‥‥。）",
-  "en": "",
+  "en": "(Though that little gadget on her leg was kind of unusual...)",
   "box": "message"
  },
  {
   "id": "ev0243-119",
   "jp": "江賀　瀬利奈　をカードファイトの\\nパートナーに選択できるようになった。",
-  "en": "",
+  "en": "You can now choose Serina Ega as your Card Fight partner.",
   "box": "message"
  },
  {
   "id": "ev0243-228",
   "jp": "職員室、案内しよっか？",
-  "en": "",
+  "en": "Want me to take you to the faculty room?",
   "box": "choice"
  },
  {
   "id": "ev0243-229",
   "jp": "地図書いてあげるよ",
-  "en": "",
+  "en": "I'll draw you a map",
   "box": "choice"
  },
  {
   "id": "ev0243-230",
   "jp": "この廊下の突き当たりを‥‥",
-  "en": "",
+  "en": "Go to the end of this hallway...",
   "box": "choice"
  }
 ]

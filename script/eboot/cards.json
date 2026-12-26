@@ -6651,7 +6651,7 @@
  {
   "id": "e:1177a8",
   "jp": "学園都市最強の敵",
-  "en": "Enemy of Academy City's Strongest",
+  "en": "Academy City's Strongest Enemy",
   "box": "card-name",
   "card": "ID/W10-025"
  },
@@ -6945,7 +6945,7 @@
  {
   "id": "e:117d9c",
   "jp": "私だって・・・風紀委員なんだから・・・{br}みんなを・・・佐天さんを！",
-  "en": "Even I'm... a member of Judgment... I'll save everyone... I'll save Saten-san!",
+  "en": "I'm... a member of Judgment, too...{br}I'll save everyone... I'll save Saten-san!",
   "box": "card-flavor",
   "card": "RG/W10-048"
  },
@@ -7204,14 +7204,14 @@
  {
   "id": "e:11841c",
   "jp": "スキンシップ 美琴＆黒子",
-  "en": "Skinship, Mikoto & Kuroko",
+  "en": "Mikoto & Kuroko, A Show of Affection",
   "box": "card-name",
   "card": "RG/W10-068"
  },
  {
   "id": "e:118434",
   "jp": "黒子「ただのスキンシップですのに～」",
-  "en": "Kuroko: \"But it's only a little skinshiiip!\"",
+  "en": "Kuroko: \"But I was only being affectiooonate!\"",
   "box": "card-flavor",
   "card": "RG/W10-068"
  },
@@ -8233,7 +8233,7 @@
  {
   "id": "e:11a16c",
   "jp": "時が流れて　光りだす{br}思い出一杯　作るのよ",
-  "en": "Time flows by, and starts to shine{br}We'll make a whole lot of memories",
+  "en": "Let's make lots of memories{br}That start to shine as time goes by",
   "box": "card-flavor",
   "card": "IM/SE04-14"
  },
@@ -8310,7 +8310,7 @@
  {
   "id": "e:11a390",
   "jp": "ハルヒ「ちょっとみくるちゃん、{br}また大きくなったんじゃないの？」",
-  "en": "Haruhi: \"Hey, Mikuru-chan, did these get even bigger?\"",
+  "en": "Haruhi: \"Hey, Mikuru-chan,{br}did you hit another growth spurt?\"",
   "box": "card-flavor",
   "card": "SY/W08-T03"
  },
@@ -8331,7 +8331,7 @@
  {
   "id": "e:11a420",
   "jp": "Xmasパーティ 長門",
-  "en": "Nagato at the Xmas Party",
+  "en": "Nagato at the Christmas Party",
   "box": "card-name",
   "card": "SY/W08-T11"
  },
@@ -8492,7 +8492,7 @@
  {
   "id": "e:11a794",
   "jp": "Xmasパーティ キョンの妹",
-  "en": "Kyon's Sister at the Xmas Party",
+  "en": "Kyon's Sister at the Christmas Party",
   "box": "card-name",
   "card": "SY/W08-003S"
  },
@@ -8555,7 +8555,7 @@
  {
   "id": "e:11a88c",
   "jp": "ハルヒ「あー本当におっきいなー」",
-  "en": "Haruhi: \"Wooow, they really are big.\"",
+  "en": "Haruhi: \"Wooow, you really have grown!\"",
   "box": "card-flavor",
   "card": "SY/W08-032S"
  },
@@ -8597,7 +8597,7 @@
  {
   "id": "e:11a9b0",
   "jp": "眼鏡属性ってなに？",
-  "en": "What is a glasses fetish?",
+  "en": "What does it mean to have a thing for glasses?",
   "box": "card-flavor",
   "card": "SY/W08-079S"
  },
@@ -8975,7 +8975,7 @@
  {
   "id": "e:11b258",
   "jp": "わたしがお嫁にいけなくなったら、{br}もらってくれますか？",
-  "en": "If I can't get married anymore, will you take me?",
+  "en": "If no one else will marry me,{br}will you?",
   "box": "card-flavor",
   "card": "SY/W08-033"
  },
@@ -9150,7 +9150,7 @@
  {
   "id": "e:11b688",
   "jp": "任意同行？",
-  "en": "Voluntary Questioning?",
+  "en": "Coming Along Voluntarily?",
   "box": "card-name",
   "card": "SY/W08-046"
  },
@@ -9213,7 +9213,7 @@
  {
   "id": "e:11b7f4",
   "jp": "Xmasパーティ ハルヒ＆キョン",
-  "en": "Haruhi & Kyon at the Xmas Party",
+  "en": "Haruhi & Kyon at the Christmas Party",
   "box": "card-name",
   "card": "SY/W08-051"
  },
@@ -9325,7 +9325,7 @@
  {
   "id": "e:11ba70",
   "jp": "みくる「…どどこ触ってるんですかぁ!?」",
-  "en": "Mikuru: \"...Wh-Where are you touching meee!?\"",
+  "en": "Mikuru: \"...H-Hey, hands oooff!\"",
   "box": "card-flavor",
   "card": "SY/W08-061"
  },
@@ -10026,7 +10026,7 @@
  {
   "id": "e:11c990",
   "jp": "―――自慢じゃないが。{br}人間が相手なら、オレは世界最強だ",
-  "en": "--Not to brag, but... when it comes to fighting humans, I'm the strongest in the world.",
+  "en": "--Not to brag, but...{br}when it comes to fighting humans, I'm the strongest in the world.",
   "box": "card-flavor",
   "card": "FH/SE03-003"
  },
@@ -10110,7 +10110,7 @@
  {
   "id": "e:11cb90",
   "jp": "アーチャー「先に行くぞセイバー。{br}せいぜい、このオレに騙されていろ」",
-  "en": "Archer: \"I'm going on ahead, Saber. You just go on being fooled by me.\"",
+  "en": "Archer: \"I'm going on ahead, Saber.{br}You just keep falling for my tricks.\"",
   "box": "card-flavor",
   "card": "FH/SE03-009"
  },
@@ -10145,7 +10145,7 @@
  {
   "id": "e:11cc70",
   "jp": "いいこと？　キレイなものがこの上なく無様に踊る……{br}これが本当の美しさというものよ",
-  "en": "Listen well. A beautiful thing, dancing in the most unsightly way possible... That is what true beauty is.",
+  "en": "Listen well. A beautiful thing dancing as disgracefully as possible...{br}That is what true beauty is.",
   "box": "card-flavor",
   "card": "FH/SE03-012"
  },
@@ -10159,7 +10159,7 @@
  {
   "id": "e:11ccf8",
   "jp": "桜「ライダーは塀の守りに専念して。{br}中に入ってきたのはわたしが追い返すから……！」",
-  "en": "Sakura: \"Rider, focus on guarding the wall. I'll drive back anyone who gets inside...!\"",
+  "en": "Sakura: \"Rider, focus on guarding the wall.{br}I'll drive back anyone who gets inside...!\"",
   "box": "card-flavor",
   "card": "FH/SE03-013"
  },
@@ -10180,7 +10180,7 @@
  {
   "id": "e:11cdc0",
   "jp": "コノートには最強の戦士がいる{br}オレがこの世でただ一人、戦いたくなかった男だ",
-  "en": "In Connacht, there's a warrior mightier than any other. The one man in this world I never wanted to fight.",
+  "en": "In Connacht, there's a warrior mightier than any other.{br}The one man in this world I never wanted to fight.",
   "box": "card-flavor",
   "card": "FH/SE03-015"
  },
@@ -10201,7 +10201,7 @@
  {
   "id": "e:11ce8c",
   "jp": "ちょっと大胆かなーと思ったんですけど、{br}わたしも勇気を出してみました！",
-  "en": "I thought it might be a little daring, but I worked up my courage and gave it a try!",
+  "en": "I thought it might be a little daring,{br}but I worked up my courage and gave it a try!",
   "box": "card-flavor",
   "card": "FH/SE03-017"
  },
@@ -10229,7 +10229,7 @@
  {
   "id": "e:11cf60",
   "jp": "―――敵の実力を計ります。{br}貴方はサーヴァントの相手を",
-  "en": "--I will gauge the enemy's strength. You deal with the Servant.",
+  "en": "--I will gauge the enemy's strength.{br}You deal with the Servant.",
   "box": "card-flavor",
   "card": "FH/SE03-021"
  },
@@ -10369,7 +10369,7 @@
  {
   "id": "e:11d2d4",
   "jp": "消え去りなさい罪人{br}貴方には、もう何処にも居場所はない",
-  "en": "Begone, sinner. There is no longer any place for you, anywhere.",
+  "en": "Begone, sinner.{br}There is no longer any place for you, anywhere.",
   "box": "card-flavor",
   "card": "FH/SE03-035"
  },
@@ -10390,7 +10390,7 @@
  {
   "id": "e:11d368",
   "jp": "宗一郎様は、何を作っても食べてくれるのよ",
-  "en": "Lord Souichirou eats anything that I make for him.",
+  "en": "Souichirou-sama eats anything I make for him.",
   "box": "card-flavor",
   "card": "FH/SE03-037"
  },
@@ -10453,7 +10453,7 @@
  {
   "id": "e:11d510",
   "jp": "さようならアンリマユ。{br}貴方を祓うのは、特別に見逃してさしあげます",
-  "en": "Farewell, Angra Mainyu. As a special favor, I will overlook you and not exorcise you.",
+  "en": "Farewell, Angra Mainyu.{br}As a special favor, I shall spare you the exorcism.",
   "box": "card-flavor",
   "card": "FH/SE03-044"
  },
@@ -10467,7 +10467,7 @@
  {
   "id": "e:11d57c",
   "jp": "できるならもっと続けたかった、{br}私の八つ当たりと知りなさい―――！",
-  "en": "Know that this is just me venting, because I would have liked to go on longer--!",
+  "en": "I wanted to keep going if I could!{br}So know that I'm taking my frustration out on you--!",
   "box": "card-flavor",
   "card": "FH/SE03-045"
  },
@@ -10551,7 +10551,7 @@
  {
   "id": "e:11d7ac",
   "jp": "ぜ～んぶ、生まれたままよ。{br}それもウリの１つだもの",
-  "en": "It's aaall just the way I was born. That's one of my selling points, too.",
+  "en": "It's aaall natural.{br}That's one of my selling points, too.",
   "box": "card-flavor",
   "card": "MF/S13-006S"
  },
@@ -10572,7 +10572,7 @@
  {
   "id": "e:11d858",
   "jp": "最初は生きるために歌ってた。{br}でも今は、歌うために生きてる",
-  "en": "At first, I sang in order to live. But now, I live in order to sing.",
+  "en": "At first, I sang to live.{br}But now, I live to sing.",
   "box": "card-flavor",
   "card": "MF/S13-007S"
  },
@@ -10586,7 +10586,7 @@
  {
   "id": "e:11d8c0",
   "jp": "フ、やはり来たわね、あの娘達の{br}フォールドソングに導かれて",
-  "en": "Heh, so you've come after all, drawn by those girls' fold songs.",
+  "en": "Heh, so you've come after all,{br}drawn by those girls' fold songs.",
   "box": "card-flavor",
   "card": "MF/S13-008"
  },
@@ -10600,7 +10600,7 @@
  {
   "id": "e:11d934",
   "jp": "シェリル「捕まえられるもんなら、{br}捕まえてごらんなさい」",
-  "en": "Sheryl: \"Catch me if you can!\"",
+  "en": "Sheryl: \"If you think you can catch me,{br}go ahead and try!\"",
   "box": "card-flavor",
   "card": "MF/S13-009"
  },
@@ -10642,7 +10642,7 @@
  {
   "id": "e:11da38",
   "jp": "歌いたいの…いま、遠いところで、{br}命をかけている人達のために…",
-  "en": "I want to sing... for the people who are risking their lives, right now, somewhere far away...",
+  "en": "I want to sing... for the people out there,{br}far away, risking their lives right now...",
   "box": "card-flavor",
   "card": "MF/S13-012"
  },
@@ -10656,7 +10656,7 @@
  {
   "id": "e:11dab8",
   "jp": "VEGAのブラックカードよ。足りなきゃ、{br}次のアルバムの印税をつぎ込んだっていいわ！",
-  "en": "This is a VEGA black card. If that's not enough, I'll even throw in the royalties from my next album!",
+  "en": "This is a VEGA black card. If that's not enough,{br}I'll even throw in the royalties from my next album!",
   "box": "card-flavor",
   "card": "MF/S13-013"
  },
@@ -10705,7 +10705,7 @@
  {
   "id": "e:11dbcc",
   "jp": "だってあたしも初めてよ…{br}この広い銀河の中で『アイモ』を歌える娘",
-  "en": "It's a first for me, too... In this whole wide galaxy, a girl who can sing 'Aimo'...",
+  "en": "It's a first for me, too...{br}Meeting a girl in this whole wide galaxy who can sing 'Aimo'...",
   "box": "card-flavor",
   "card": "MF/S13-016"
  },
@@ -10754,7 +10754,7 @@
  {
   "id": "e:11dd14",
   "jp": "ランカの実兄 ブレラ",
-  "en": "Brera, Ranka's Brother",
+  "en": "Brera, Ranka's Older Brother by Blood",
   "box": "card-name",
   "card": "MF/S13-020"
  },
@@ -10789,7 +10789,7 @@
  {
   "id": "e:11dde8",
   "jp": "たとえ私が死んでも…{br}歌は死なない！",
-  "en": "Even if I die... songs never die!",
+  "en": "Even if I die...{br}songs never die!",
   "box": "card-flavor",
   "card": "MF/S13-024"
  },
@@ -10831,7 +10831,7 @@
  {
   "id": "e:11decc",
   "jp": "リラメルララメルランルララン",
-  "en": "Lilamel lalamel lan-lulan-lalan",
+  "en": "Lilamel lalamel lan-lu-la-lan",
   "box": "card-flavor",
   "card": "MF/S13-027"
  },
@@ -10873,7 +10873,7 @@
  {
   "id": "e:11dfe4",
   "jp": "ランカ「アルト君も必ず、{br}…必ず帰って来るって約束して！」",
-  "en": "Ranka: \"Promise me you... you'll come back too, Alto-kun, no matter what!\"",
+  "en": "Ranka: \"Alto-kun, promise me you'll come back, too...{br}Promise me, no matter what!\"",
   "box": "card-flavor",
   "card": "MF/S13-030"
  },
@@ -10915,7 +10915,7 @@
  {
   "id": "e:11e0e4",
   "jp": "じゃあ笑いましょう。みんな、{br}ランカさんの笑顔を待ってるんですから",
-  "en": "Then let's smile. Everyone is waiting to see your smile, Ranka-san.",
+  "en": "Then let's smile.{br}Everyone's waiting to see your smile, Ranka-san.",
   "box": "card-flavor",
   "card": "MF/S13-033"
  },
@@ -10964,7 +10964,7 @@
  {
   "id": "e:11e208",
   "jp": "こないだなんかはじめて{br}ブルドーザーを運転しちゃったよ…",
-  "en": "Why, just the other day I got to drive a bulldozer for the first time...",
+  "en": "Just the other day, I got to drive{br}a bulldozer for the first time...",
   "box": "card-flavor",
   "card": "MF/S13-037"
  },
@@ -11006,7 +11006,7 @@
  {
   "id": "e:11e310",
   "jp": "あたしはベクタープロのエルモさんが{br}お兄ちゃんを説得してくれて、念願かなって歌手デビュー！",
-  "en": "Elmo-san from Vector Pro talked my big brother into it, and my dream finally came true: my debut as a singer!",
+  "en": "Elmo-san from Vector Pro talked my big brother into it,{br}and my dream of debuting as a singer finally came true!",
   "box": "card-flavor",
   "card": "MF/S13-041"
  },
@@ -11020,7 +11020,7 @@
  {
   "id": "e:11e398",
   "jp": "みんな抱き締めて！{br}銀河の果てまでぇぇぇ～☆",
-  "en": "Everybody, let me hug you! All the way to the ends of the galaxyyy! ☆",
+  "en": "Everybody, hold me tight!{br}All the way to the ends of the galaxyyy!☆",
   "box": "card-flavor",
   "card": "MF/S13-042"
  },
@@ -11062,7 +11062,7 @@
  {
   "id": "e:11e4a0",
   "jp": "ブレラ「ターゲット、アイランド１よりアイランド３へ移動。{br}ゼントラモールへ向かう模様」",
-  "en": "Brera: \"Target is moving from Island 1 to Island 3. Appears to be heading for the Zentra Mall.\"",
+  "en": "Brera: \"Target moving from Island 1 to Island 3.{br}Appears to be heading for the Zentra Mall.\"",
   "box": "card-flavor",
   "card": "MF/S13-045"
  },
@@ -11104,7 +11104,7 @@
  {
   "id": "e:11e5b0",
   "jp": "私の…とっても大切な人への想いを込めて{br}書いた詞なんだ",
-  "en": "I wrote these lyrics... and put in all my feelings for someone very dear to me.",
+  "en": "I poured my feelings for someone very dear to me...{br}into these lyrics.",
   "box": "card-flavor",
   "card": "MF/S13-048"
  },
@@ -11125,14 +11125,14 @@
  {
   "id": "e:11e644",
   "jp": "俺はいつか大気のある星に行って、{br}本物の空を飛ぶんだ",
-  "en": "Someday I'm going to go to a planet with an atmosphere, and fly in a real sky.",
+  "en": "Someday I'll go to a planet with an atmosphere{br}and fly in a real sky.",
   "box": "card-flavor",
   "card": "MF/S13-051"
  },
  {
   "id": "e:11e694",
   "jp": "シェリル「あなたの舞台が本物の空だとしたら、{br}もう一度舞って見せて、早乙女アルトの真実の舞いを！」",
-  "en": "Sheryl: \"If your stage is the real sky, then dance for me once more. Show me the true dance of Alto Saotome!\"",
+  "en": "Sheryl: \"If your stage is the real sky,{br}dance for me once more! Show me the true dance of Alto Saotome!\"",
   "box": "card-flavor",
   "card": "MF/S13-051R"
  },
@@ -11146,7 +11146,7 @@
  {
   "id": "e:11e728",
   "jp": "もっと…もっと近くへ行って…{br}歌を届けないと…",
-  "en": "Closer... I have to get even closer... and deliver her song...",
+  "en": "Closer... I have to get even closer...{br}and deliver her song...",
   "box": "card-flavor",
   "card": "MF/S13-052"
  },
@@ -11209,7 +11209,7 @@
  {
   "id": "e:11e8ac",
   "jp": "アルト「オレは、命にかえても{br}お前をバジュラから守る」",
-  "en": "Alto: \"I'll protect you from the Vajra, even if it costs me my life.\"",
+  "en": "Alto: \"Even if it costs me my life,{br}I'll protect you from the Vajra.\"",
   "box": "card-flavor",
   "card": "MF/S13-057r"
  },
@@ -11223,7 +11223,7 @@
  {
   "id": "e:11e948",
   "jp": "ゴスロリ女装 アルト",
-  "en": "Alto, Gothic Lolita Disguise",
+  "en": "Alto in a Gothic Lolita Dress",
   "box": "card-name",
   "card": "MF/S13-058"
  },
@@ -11244,7 +11244,7 @@
  {
   "id": "e:11e9c0",
   "jp": "我々S.M.Sの戦法は、軍と違って少々ワイルドだ。{br}覚悟はいいかね",
-  "en": "Unlike the military, we at S.M.S have a slightly wilder way of fighting. Are you prepared for that?",
+  "en": "Our tactics at S.M.S are a little wilder than the military's.{br}Are you ready for that?",
   "box": "card-flavor",
   "card": "MF/S13-060"
  },
@@ -11265,7 +11265,7 @@
  {
   "id": "e:11ea78",
   "jp": "何かを選ぶということは…{br}何かを失うということ。それでもオレは…",
-  "en": "To choose something... is to lose something. Even so, I...",
+  "en": "To choose something...{br}is to lose something. Even so, I...",
   "box": "card-flavor",
   "card": "MF/S13-062"
  },
@@ -11279,7 +11279,7 @@
  {
   "id": "e:11eae4",
   "jp": "ミシェル「ハハハ…本当、パイロットに{br}しとくには惜しいね」",
-  "en": "Michel: \"Hahaha... You really are wasted as a pilot.\"",
+  "en": "Michel: \"Hahaha... You really are{br}wasted as a pilot.\"",
   "box": "card-flavor",
   "card": "MF/S13-063"
  },
@@ -11293,7 +11293,7 @@
  {
   "id": "e:11eb4c",
   "jp": "何か気になる事があるから{br}呼び出したんじゃないのか？",
-  "en": "Didn't you call me out here because something's on your mind?",
+  "en": "Didn't you call me out here{br}because something's on your mind?",
   "box": "card-flavor",
   "card": "MF/S13-064"
  },
@@ -11335,7 +11335,7 @@
  {
   "id": "e:11ec6c",
   "jp": "幼い女形 アルト",
-  "en": "Alto, Young Kabuki Actress",
+  "en": "Alto, Young Kabuki Actor in Female Roles",
   "box": "card-name",
   "card": "MF/S13-068"
  },
@@ -11573,7 +11573,7 @@
  {
   "id": "e:11f18c",
   "jp": "ここで食い止めないと、{br}次はまたフロンティア船団が…",
-  "en": "If we don't stop them here, the Frontier fleet will be next again...",
+  "en": "If we don't stop them here,{br}they'll go after the Frontier fleet again...",
   "box": "card-flavor",
   "card": "MF/S13-087"
  },
@@ -11601,7 +11601,7 @@
  {
   "id": "e:11f22c",
   "jp": "現時刻をもって、{br}貴様をS.M.S隊員として歓迎する",
-  "en": "As of this moment, I welcome you as a member of S.M.S.",
+  "en": "As of this moment,{br}I welcome you as a member of S.M.S.",
   "box": "card-flavor",
   "card": "MF/S13-089"
  },
@@ -11629,7 +11629,7 @@
  {
   "id": "e:11f2d4",
   "jp": "うわー、マゼランナルトだ",
-  "en": "Wow, Magellan naruto!",
+  "en": "Wow, a Magellan fish cake!",
   "box": "card-flavor",
   "card": "MF/S13-091"
  },
@@ -11699,7 +11699,7 @@
  {
   "id": "e:11f460",
   "jp": "ルカ「話が違います！　{br}シェリルさんを死刑にするなんて!!」",
-  "en": "Luca: \"This isn't what you told me! You never said Sheryl-san would be put to death!!\"",
+  "en": "Luca: \"This isn't what you told me!{br}You never said Sheryl-san would be put to death!!\"",
   "box": "card-flavor",
   "card": "MF/S13-097"
  },
@@ -11727,14 +11727,14 @@
  {
   "id": "e:11f514",
   "jp": "アルカトラズ慰問ライブ",
-  "en": "Alcatraz Charity Concert",
+  "en": "Concert for the Alcatraz Inmates",
   "box": "card-name",
   "card": "MF/S13-100"
  },
  {
   "id": "e:11f52c",
   "jp": "おらっ！　やれっ！{br}ゼントランの血を沸き立たせろ！",
-  "en": "Come on! Go for it! Get that Zentran blood boiling!",
+  "en": "Come on! Go for it!{br}Get that Zentran blood boiling!",
   "box": "card-flavor",
   "card": "MF/S13-100"
  },
@@ -11748,7 +11748,7 @@
  {
   "id": "e:11f58c",
   "jp": "ヴィータ「守らなきゃならねえもんがある{br}……だから戦うんだ！」",
-  "en": "Vita: \"I've got something I have to protect... That's why I fight!\"",
+  "en": "Vita: \"I've got something I've gotta protect...{br}That's why I fight!\"",
   "box": "card-flavor",
   "card": "NS/W04-103"
  },
@@ -11790,7 +11790,7 @@
  {
   "id": "e:11f69c",
   "jp": "ヴィータ「足を引っ張らなければ、あたしがちゃんと守ってやるぞ」",
-  "en": "Vita: \"As long as you don't drag me down, I'll protect you, all right?\"",
+  "en": "Vita: \"Just don't slow me down, and I'll make sure you're safe!\"",
   "box": "card-flavor",
   "card": "NA/W12-108"
  },
@@ -11909,7 +11909,7 @@
  {
   "id": "e:11f9a4",
   "jp": "戦線のリーダーゆり",
-  "en": "Yuri, Leader of the Battlefront",
+  "en": "Yuri, Leader of the Afterlife Battlefront",
   "box": "card-name",
   "card": "AB/W11-106"
  },
@@ -12042,7 +12042,7 @@
  {
   "id": "e:11fcc0",
   "jp": "――――はい",
-  "en": "---",
+  "en": "----Yes.",
   "box": "card-flavor",
   "card": "FS/S03-048SP"
  },
@@ -12056,7 +12056,7 @@
  {
   "id": "e:11fd04",
   "jp": "あら、突然だんまり？{br}わたし、答えを聞いてないんだけどな",
-  "en": "Oh my, gone quiet all of a sudden? I haven't heard your answer yet, you know.",
+  "en": "Oh my, gone quiet all of a sudden?{br}I haven't heard your answer yet, you know.",
   "box": "card-flavor",
   "card": "FS/S03-075SP"
  },
@@ -12070,7 +12070,7 @@
  {
   "id": "e:11fd74",
   "jp": "だって、私の望みは{br}―――さっきまで、叶っていたんですから",
-  "en": "After all, my wish -- until just a moment ago, it had come true.",
+  "en": "After all, my wish...{br}had come true, right up until a moment ago.",
   "box": "card-flavor",
   "card": "FS/S03-098SP"
  },
@@ -12189,7 +12189,7 @@
  {
   "id": "e:120014",
   "jp": "この一年間、ずっと強くなれた気がします",
-  "en": "This past year, I feel like I've been getting stronger all along.",
+  "en": "I feel like I've grown much stronger over the past year.",
   "box": "card-flavor",
   "card": "FS/S03-031S"
  },
@@ -12245,7 +12245,7 @@
  {
   "id": "e:120110",
   "jp": "一人でいれば簡単に捕まえられるって思ったけど、{br}こんなに簡単にいくなんてかわいいなあ",
-  "en": "I figured you'd be easy to catch if you were alone, but I didn't think it'd be this easy. How cute.",
+  "en": "I figured you'd be easy to catch if you were alone,{br}but I didn't think it'd be this easy. How cute.",
   "box": "card-flavor",
   "card": "FS/S03-080S"
  },
@@ -12273,14 +12273,14 @@
  {
   "id": "e:1201d4",
   "jp": "いいから来てくれ。{br}みんなにセイバーを紹介するから",
-  "en": "Just come with me. I want to introduce Saber to everyone.",
+  "en": "Just come with me.{br}I want to introduce Saber to everyone.",
   "box": "card-flavor",
   "card": "FS/S03-001"
  },
  {
   "id": "e:120220",
   "jp": "違う夢ではなく、目を瞑れば、{br}また同じものが現れると……？",
-  "en": "You mean that when you close your eyes, you see not a different dream, but the same one again...?",
+  "en": "You mean when you close your eyes,{br}you see the same dream again instead of a different one...?",
   "box": "card-flavor",
   "card": "FS/S03-002"
  },
@@ -12329,7 +12329,7 @@
  {
   "id": "e:120344",
   "jp": "あん？　今アンタ、{br}よからぬ感想をもらさなかったかもし？",
-  "en": "Hm? Did you just let slip some kind of rude remark, by any chance?",
+  "en": "Huh? Did I just hear you{br}make a rather unkind remark, perchance?",
   "box": "card-flavor",
   "card": "FS/S03-007"
  },
@@ -12399,7 +12399,7 @@
  {
   "id": "e:1204cc",
   "jp": " 今夜は冷えますから、{br}お湯が体に沁み入りますよ",
-  "en": " It is chilly tonight, so the hot water really sinks in.",
+  "en": " It is chilly tonight,{br}so the hot water warms me to the bone.",
   "box": "card-flavor",
   "card": "FS/S03-012"
  },
@@ -12427,7 +12427,7 @@
  {
   "id": "e:120564",
   "jp": "当然だ。生徒会長を任された以上、{br}全校生徒の情報は把握している",
-  "en": "Naturally. As I have been entrusted with the post of student council president, I know the details of every student in the school.",
+  "en": "Naturally. As student council president,{br}I make it my business to know about every student in the school.",
   "box": "card-flavor",
   "card": "FS/S03-014"
  },
@@ -12441,7 +12441,7 @@
  {
   "id": "e:1205d0",
   "jp": "セイバーの名に懸け誓いを受ける……！{br}貴方を我が主として認めよう、凛―――！",
-  "en": "On the name of Saber, I accept your oath...! I acknowledge you as my master, Rin--!",
+  "en": "Upon my name as Saber, I accept your oath...!{br}I recognize you as my Master, Rin--!",
   "box": "card-flavor",
   "card": "FS/S03-015"
  },
@@ -12455,7 +12455,7 @@
  {
   "id": "e:120648",
   "jp": "わたしはお姉ちゃんだもん。{br}なら、弟を守らなくちゃ",
-  "en": "I'm the big sister, after all. So I have to protect my little brother.",
+  "en": "I'm the big sister, after all.{br}So I have to protect my little brother.",
   "box": "card-flavor",
   "card": "FS/S03-016"
  },
@@ -12469,7 +12469,7 @@
  {
   "id": "e:1206a0",
   "jp": "マーヴェラス！　ベラボー！　おおベラボー！",
-  "en": "Marvelous! Fabulous! Oh, fabulous!",
+  "en": "Marvelous! Bravabulous! Oh, bravabulous!",
   "box": "card-flavor",
   "card": "FS/S03-017"
  },
@@ -12539,7 +12539,7 @@
  {
   "id": "e:12083c",
   "jp": "逃が――――{br}すかってんだ、このヤロウ――――！",
-  "en": "Like hell-- I'd let you get away, you bastard--!",
+  "en": "Like hell--{br}I'd let you get away, you bastard--!",
   "box": "card-flavor",
   "card": "FS/S03-022"
  },
@@ -12616,7 +12616,7 @@
  {
   "id": "e:120a2c",
   "jp": "イリヤ「――――誓うわ。{br}今日は、一人も逃がさない」",
-  "en": "Illya: \"--I swear it. Today, I won't let a single one of you escape.\"",
+  "en": "Illya: \"--I swear it.{br}Today, I won't let a single one of you escape.\"",
   "box": "card-flavor",
   "card": "FS/S03-030"
  },
@@ -12728,7 +12728,7 @@
  {
   "id": "e:120ce0",
   "jp": "イリヤスフィール様が見あたりませんが、{br}心当たりはありますか？",
-  "en": "Lady Illyasviel is nowhere to be found. Do you have any idea where she might be?",
+  "en": "Illyasviel-sama is nowhere to be found.{br}Do you have any idea where she might be?",
   "box": "card-flavor",
   "card": "FS/S03-039"
  },
@@ -12770,7 +12770,7 @@
  {
   "id": "e:120dec",
   "jp": "少しばかり手助けしてやろう、{br}とでしゃばりにきたワケだ",
-  "en": "Thought I'd stick my nose in and lend you a little hand, see.",
+  "en": "Thought I'd lend you a little hand,{br}so here I am, sticking my nose in.",
   "box": "card-flavor",
   "card": "FS/S03-042"
  },
@@ -12784,7 +12784,7 @@
  {
   "id": "e:120e54",
   "jp": "足の切れたカエルですね。{br}もう逃げ場はありませんよ。",
-  "en": "You are like a frog with its legs cut off. There is nowhere left to run.",
+  "en": "You are like a frog with its legs cut off.{br}There is nowhere left to run.",
   "box": "card-flavor",
   "card": "FS/S03-043"
  },
@@ -12798,7 +12798,7 @@
  {
   "id": "e:120eb0",
   "jp": "ありがと。そのリボン、{br}ずっと着けていてくれて、嬉しかった",
-  "en": "Thanks. It made me happy that you kept wearing that ribbon all this time.",
+  "en": "Thanks. That ribbon...{br}It made me happy that you kept wearing it all this time.",
   "box": "card-flavor",
   "card": "FS/S03-044"
  },
@@ -12840,7 +12840,7 @@
  {
   "id": "e:120fa8",
   "jp": "―――行くぞ。{br}この一撃、手向けとして受け取るがいい……！",
-  "en": "--Here I come. Accept this blow as my parting gift...!",
+  "en": "--Here I come.{br}Accept this blow as my parting gift...!",
   "box": "card-flavor",
   "card": "FS/S03-047"
  },
@@ -12861,7 +12861,7 @@
  {
   "id": "e:121060",
   "jp": "さあ。{br}それじゃあ今年も、約束の花を見に行こう――――",
-  "en": "Come on. Let's go and see the flowers we promised to see, this year too--",
+  "en": "Come on.{br}Let's go see those flowers again this year, just like we promised--",
   "box": "card-flavor",
   "card": "FS/S03-050"
  },
@@ -12882,7 +12882,7 @@
  {
   "id": "e:1210fc",
   "jp": "――――黒い光が流出する。{br}風を巻いて、セイバーの剣が灼熱する",
-  "en": "--Black light pours forth. Wrapped in wind, Saber's sword turns white-hot.",
+  "en": "--Black light pours forth.{br}Wrapped in wind, Saber's sword turns white-hot.",
   "box": "card-flavor",
   "card": "FS/S03-052"
  },
@@ -13001,7 +13001,7 @@
  {
   "id": "e:1213c0",
   "jp": "眼鏡なんて一人でいる時しかかけないから、{br}よく分らないけど……おかしくない？",
-  "en": "I only wear glasses when I'm alone, so I can't really tell... Don't they look strange?",
+  "en": "I only wear glasses when I'm alone,{br}so I can't really tell... Don't they look strange?",
   "box": "card-flavor",
   "card": "FS/S03-062"
  },
@@ -13015,7 +13015,7 @@
  {
   "id": "e:121430",
   "jp": "それは高い塔の上。{br}月を背に下界を見下ろす、魔法使いのようだった",
-  "en": "It was atop a tall tower. Gazing down on the world with the moon at her back, she looked just like a sorceress.",
+  "en": "It was atop a tall tower.{br}Gazing down on the world with the moon at her back, she looked just like a sorceress.",
   "box": "card-flavor",
   "card": "FS/S03-063"
  },
@@ -13029,7 +13029,7 @@
  {
   "id": "e:1214a0",
   "jp": "―――そうか。{br}ならば、偽りの主共々ここで消えろ",
-  "en": "--I see. Then vanish here, along with your false master.",
+  "en": "--I see.{br}Then vanish here, along with your false master.",
   "box": "card-flavor",
   "card": "FS/S03-064"
  },
@@ -13057,7 +13057,7 @@
  {
   "id": "e:121538",
   "jp": "……彼女には。{br}以前あれほど感じられた気高ささえ、皆無だった――",
-  "en": "...In her, not even the nobility I had once felt so strongly remained--",
+  "en": "...There was nothing left in her...{br}not even the nobility I had once felt so strongly--",
   "box": "card-flavor",
   "card": "FS/S03-066"
  },
@@ -13085,7 +13085,7 @@
  {
   "id": "e:1215ec",
   "jp": "姉さんにあげるものは、後悔と絶望だけ。{br}それを――――ゆっくりと教えてあげます",
-  "en": "All I have for you is regret and despair, Nee-san. And I'll teach you them-- nice and slowly.",
+  "en": "All I have for you is regret and despair, Nee-san.{br}I'll show you what that means-- nice and slowly.",
   "box": "card-flavor",
   "card": "FS/S03-068"
  },
@@ -13099,7 +13099,7 @@
  {
   "id": "e:121668",
   "jp": "七枚の花弁はアーチャーを守護し、{br}主を撃ち抜こうとする魔弾に対抗する――――！",
-  "en": "The seven petals guard Archer, and stand against the magic bullet that seeks to shoot down their master--!",
+  "en": "The seven petals guard Archer,{br}standing against the magic bullet that seeks to pierce their master--!",
   "box": "card-flavor",
   "card": "FS/S03-069"
  },
@@ -13113,7 +13113,7 @@
  {
   "id": "e:1216dc",
   "jp": "……信じがたいが、{br}君は本当に私のマスターらしいな",
-  "en": "...Hard as it is to believe, you really do seem to be my Master.",
+  "en": "...Hard as it is to believe,{br}you really do seem to be my Master.",
   "box": "card-flavor",
   "card": "FS/S03-070"
  },
@@ -13617,7 +13617,7 @@
  {
   "id": "e:122278",
   "jp": "みくる(大)「チュウくらいならしちゃってもいいよ。{br}ただし、寝てる間にね」",
-  "en": "Mikuru (Adult): \"You can give me a little kiss if you like. But only while I'm asleep, okay?\"",
+  "en": "Mikuru (Adult): \"You can give the younger me a little kiss if you like.{br}But only while she's asleep, okay?\"",
   "box": "card-flavor",
   "card": "SY/WE09-06"
  },
@@ -13869,7 +13869,7 @@
  {
   "id": "e:1228c8",
   "jp": "魔法使い長門＆シャミセン",
-  "en": "Nagato & Shamisen, Magicians",
+  "en": "Nagato the Magician & Shamisen",
   "box": "card-name",
   "card": "SY/WE09-23"
  },
@@ -14177,7 +14177,7 @@
  {
   "id": "e:122f00",
   "jp": "怪盗は、きっと、ボクのように{br}マーベラスにビューティフル！",
-  "en": "A phantom thief must surely be marvelous and beautiful, just like me!",
+  "en": "A phantom thief must surely be{br}marvelously beautiful, just like me!",
   "box": "card-flavor",
   "card": "MK/S11-010"
  },
@@ -14555,7 +14555,7 @@
  {
   "id": "e:1237c0",
   "jp": "そう言っていただけると…",
-  "en": "If you say so...",
+  "en": "It means a great deal to hear you say that...",
   "box": "card-flavor",
   "card": "MK/S11-037"
  },
@@ -14646,14 +14646,14 @@
  {
   "id": "e:1239a0",
   "jp": "情報収集担当 咲",
-  "en": "Saku, Intel Specialist",
+  "en": "Saku, Information Gathering Specialist",
   "box": "card-name",
   "card": "MK/S11-044"
  },
  {
   "id": "e:1239b0",
   "jp": "情報収集担当って感じ～？",
-  "en": "Like, I'm the intel specialist, kindaaa?",
+  "en": "Like, I guess I'm in charge of gathering informationnn?",
   "box": "card-flavor",
   "card": "MK/S11-044"
  },
@@ -15353,7 +15353,7 @@
  {
   "id": "e:1249ec",
   "jp": "痴漢！！！変態！！！犯・罪・者ぁぁぁ～！！！",
-  "en": "Molester!!! Pervert!!! CRI-MI-NAAAL!!!",
+  "en": "Creep!!! Weirdo!!! CRIM-I-NAAAL!!!",
   "box": "card-flavor",
   "card": "MK/S11-095"
  },
@@ -15409,7 +15409,7 @@
  {
   "id": "e:124b30",
   "jp": "私…！教官の…！いえ！{br}あ、あなたの…あなたの…ことが…",
-  "en": "I...! Instructor, I...! No! I... I... you...",
+  "en": "I...! Instructor, I...! No!{br}Y-You... You're the one I...",
   "box": "card-flavor",
   "card": "MK/S11-099"
  },
@@ -15738,7 +15738,7 @@
  {
   "id": "e:1253a8",
   "jp": "フェレット形態ユーノ",
-  "en": "Yuno, Ferret Form",
+  "en": "Yuuno, Ferret Form",
   "box": "card-name",
   "card": "N1/WE06-23"
  },
@@ -15766,7 +15766,7 @@
  {
   "id": "e:125460",
   "jp": "結界魔導師ユーノ",
-  "en": "Yuno, Barrier Mage",
+  "en": "Yuuno, Barrier Mage",
   "box": "card-name",
   "card": "N1/WE06-25"
  },
@@ -16018,7 +16018,7 @@
  {
   "id": "e:125a98",
   "jp": "どうして狼さんと一緒なんですか？",
-  "en": "Why am I with a wolf?",
+  "en": "Why am I with Wolf-san?",
   "box": "card-flavor",
   "card": "MF/S13-107"
  },
@@ -16053,7 +16053,7 @@
  {
   "id": "e:125b54",
   "jp": "カードゲーム、しよ？",
-  "en": "Wanna play a card game?",
+  "en": "Let's play a card game?",
   "box": "card-flavor",
   "card": "SI/WPR-001"
  },
@@ -16102,7 +16102,7 @@
  {
   "id": "e:125c30",
   "jp": "ガイ様 華麗に参上！！",
-  "en": "The magnificent Guy has arrived!!",
+  "en": "The magnificent Guy-sama has arrived!!",
   "box": "card-flavor",
   "card": "BN/WSP-001"
  },
@@ -16186,7 +16186,7 @@
  {
   "id": "e:125e14",
   "jp": "俺をケチな盗賊野郎と一緒にするんじゃねぇ",
-  "en": "Don't lump me in with some cheap thief.",
+  "en": "Don't lump me in with some two-bit thief!",
   "box": "card-flavor",
   "card": "BN/WSP-006"
  },
@@ -16214,7 +16214,7 @@
  {
   "id": "e:125ebc",
   "jp": "ありがとうございます！　ルーク殿は優しい方なんですね！",
-  "en": "Thank you very much! You are a kind person, Luke!",
+  "en": "Thank you very much! You are a kind person, Luke-dono!",
   "box": "card-flavor",
   "card": "BN/WSP-008"
  },
@@ -16235,7 +16235,7 @@
  {
   "id": "e:125f4c",
   "jp": "ジェイド「フォミクリーを生物に{br}転用することは禁じられた筈ですよ」",
-  "en": "Jade: \"Applying fomicry to living things should have been forbidden.\"",
+  "en": "Jade: \"I believe the use of fomicry on living things{br}was expressly forbidden.\"",
   "box": "card-flavor",
   "card": "BN/WSP-010"
  },
@@ -16333,7 +16333,7 @@
  {
   "id": "e:126138",
   "jp": "イタダキマス！",
-  "en": "Time to eat!",
+  "en": "TIME TO EAT!",
   "box": "card-flavor",
   "card": "BN/WSP-016"
  },
@@ -16698,7 +16698,7 @@
  {
   "id": "e:12693c",
   "jp": "とびっきり熱～い　プロ野球ゲームだぜっ！！",
-  "en": "The hottest, hottest pro baseball game around!!",
+  "en": "You're lookin' at the hooottest pro baseball game around!!",
   "box": "card-flavor",
   "card": "BN/WSP-042"
  },

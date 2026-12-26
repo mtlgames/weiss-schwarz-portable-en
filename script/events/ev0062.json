@@ -2,448 +2,448 @@
  {
   "id": "ev0062-24",
   "jp": "（それはそうと、ひとりで回るのもなんだし、\\n　涼花でも誘ってみようかな。）",
-  "en": "",
+  "en": "(Anyway, it'd be kinda sad to go around all by myself. Maybe I'll ask Suzuka to come along.)",
   "box": "message"
  },
  {
   "id": "ev0062-27",
   "jp": "あっ、{given}くん、おはよう。",
-  "en": "",
+  "en": "Oh, {given}-kun, good morning.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-29",
   "jp": "ひとりかな？",
-  "en": "",
+  "en": "Are you by yourself?",
   "box": "message"
  },
  {
   "id": "ev0062-30",
   "jp": "うん。{given}くんも？",
-  "en": "",
+  "en": "Yep. You too, {given}-kun?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-32",
   "jp": "うん、見ての通りね。\\nよかったら一緒に見て回らない？",
-  "en": "",
+  "en": "Yeah, as you can see. If you want, why don't we go around together?",
   "box": "message"
  },
  {
   "id": "ev0062-33",
   "jp": "そうだね。じゃあ、行こっか。",
-  "en": "",
+  "en": "Sure. Let's go, then.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-35",
   "jp": "（食べ物屋、射的、ヨーヨーすくいにお化け屋敷‥‥\\n　僕と涼花はひと通り文化祭を回った。）",
-  "en": "",
+  "en": "(Food stalls, a shooting gallery, yo-yo fishing, a haunted house... Suzuka and I did the whole culture festival.)",
   "box": "message"
  },
  {
   "id": "ev0062-36",
   "jp": "だいぶ回ったねえ。戦利品もたっぷり稼いだし。",
-  "en": "",
+  "en": "We've seen an awful lot, huh? And we won plenty of loot, too.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-38",
   "jp": "昔はお情けでもらう金魚が関の山だったけどね。",
-  "en": "",
+  "en": "Back in the day, the best we could do was the goldfish they gave us out of pity.",
   "box": "message"
  },
  {
   "id": "ev0062-39",
   "jp": "ああ、その時のみかん色の金魚なら、\\nまだウチにいるよ。",
-  "en": "",
+  "en": "Oh, if you mean the goldfish from back then, the one the color of a mandarin orange, we still have it at home.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-41",
   "jp": "えっ、まだ生きてんの！？\\nウチのは即日成仏しちゃったのに‥‥。",
-  "en": "",
+  "en": "What, it's still alive!? Ours went to goldfish heaven the very same day...",
   "box": "message"
  },
  {
   "id": "ev0062-42",
   "jp": "まあ、１度は死にかけたんだけど、\\nなんとか持ち直してくれて‥‥それ以来ずっとね。",
-  "en": "",
+  "en": "Well, it did almost die once, but it managed to pull through... It's been with us ever since.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-44",
   "jp": "へえー。",
-  "en": "",
+  "en": "Wow.",
   "box": "message"
  },
  {
   "id": "ev0062-46",
   "jp": "あっ、いたいた！　雪乃さーん！！",
-  "en": "",
+  "en": "Ah, there you are! Yukino-saaan!!",
   "box": "message",
   "speaker": "女子生徒の声"
  },
  {
   "id": "ev0062-47",
   "jp": "（ん‥‥なんだ？）",
-  "en": "",
+  "en": "(Hm...? What's this?)",
   "box": "message"
  },
  {
   "id": "ev0062-49",
   "jp": "こんなところにいらしたのね。\\nずいぶん探しましたわよ、もう。",
-  "en": "",
+  "en": "So this is where you were. I have been looking all over for you, honestly.",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0062-50",
   "jp": "えっ？　私になにか用？",
-  "en": "",
+  "en": "Huh? Do you need me for something?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-52",
   "jp": "用というか、お願いなんですけど‥‥\\n『ミス白黒学園』に出ていただけません？",
-  "en": "",
+  "en": "It is more of a favor, really... Would you be so kind as to enter the 'Miss Shirokuro Academy' pageant?",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0062-53",
   "jp": "ええーっ！？　私がぁ！？",
-  "en": "",
+  "en": "Whaaat!? Meee!?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-55",
   "jp": "出場者が足りないのですよ。このままじゃイベントが\\n盛り上がらないし、実行委員としてのメンツも‥‥。",
-  "en": "",
+  "en": "We are short on contestants, you see. At this rate the event will fall flat, and my honor as a committee member...",
   "box": "message",
   "speaker": "女子生徒"
  },
  {
   "id": "ev0062-57",
   "jp": "クラスメイトの私を助けると思って！\\n志木部出海、一生のお願い！　この通りですわ！",
-  "en": "",
+  "en": "Please, come to the rescue of your own classmate! It is Izumi Shikibe's once-in-a-lifetime request! I beg of you!",
   "box": "message",
   "speaker": "志木部"
  },
  {
   "id": "ev0062-58",
   "jp": "助けてあげたいのは山々なんだけどね‥‥。\\nそういうのって人前に水着姿で出るんでしょ？",
-  "en": "",
+  "en": "I'd love to help you out, really, but... Don't you have to go up in front of people in a swimsuit for those?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-60",
   "jp": "元々はその予定だったのですけど、女子の実行委員が\\n結束して潰しましたから、その点は大丈夫ですわ！",
-  "en": "",
+  "en": "That was the original plan, but the girls on the committee banded together and crushed it, so you need not worry!",
   "box": "message",
   "speaker": "志木部"
  },
  {
   "id": "ev0062-61",
   "jp": "えっ、水着なし？",
-  "en": "",
+  "en": "Huh? No swimsuits?",
   "box": "message"
  },
  {
   "id": "ev0062-62",
   "jp": "清廉潔白な文化祭がモットーですけど、なにか？",
-  "en": "",
+  "en": "A pure and upright culture festival is our motto. Is there a problem?",
   "box": "message",
   "speaker": "志木部"
  },
  {
   "id": "ev0062-63",
   "jp": "いや、べつに‥‥。",
-  "en": "",
+  "en": "No, not really...",
   "box": "message"
  },
  {
   "id": "ev0062-64",
   "jp": "でも、ミスコンのステージに立つのって\\nやっぱり恥ずかしいよ‥‥。",
-  "en": "",
+  "en": "But it's still embarrassing to get up on stage for a beauty pageant...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-66",
   "jp": "クイーン候補生のあなたが、なにを今さら‥‥。\\nあっ、コレを忘れていましたわ、ピラピラピラ～。",
-  "en": "",
+  "en": "You are a Queen candidate, so why fret now...? Oh, I nearly forgot about this. Flutter, flutter, flutter...",
   "box": "message",
   "speaker": "志木部"
  },
  {
   "id": "ev0062-67",
   "jp": "あっ、それは‥‥！？",
-  "en": "",
+  "en": "Ah, is that...!?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-69",
   "jp": "参加者にはもれなく高級ケーキ食べ放題のチケットを\\nプレゼントしているのですが‥‥。",
-  "en": "",
+  "en": "Every contestant receives a ticket for all-you-can-eat luxury cakes as a present, but...",
   "box": "message",
   "speaker": "志木部"
  },
  {
   "id": "ev0062-70",
   "jp": "実はこれがラス１ですの。",
-  "en": "",
+  "en": "As it happens, this is the very last one.",
   "box": "message",
   "speaker": "志木部"
  },
  {
   "id": "ev0062-73",
   "jp": "‥‥し、しょうがないなあ。\\n他ならぬ志木部さんの頼みだし‥‥。",
-  "en": "",
+  "en": "...W-Well, I guess I have no choice. Since it's you asking, Shikibe-san...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-75",
   "jp": "おや、出場してくださる。助かりますわあ。\\nさささ、ではではこちらへ～。",
-  "en": "",
+  "en": "Oh my, you will enter? What a tremendous help. Now, now, now, right this waaay.",
   "box": "message",
   "speaker": "志木部"
  },
  {
   "id": "ev0062-76",
   "jp": "ちょ、ちょーっと行ってくるね。",
-  "en": "",
+  "en": "I-I'll be back in juuust a bit, okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-78",
   "jp": "うん、頑張ってね。",
-  "en": "",
+  "en": "Yeah, good luck.",
   "box": "message"
  },
  {
   "id": "ev0062-79",
   "jp": "（見事なまでに釣られたな‥‥。）",
-  "en": "",
+  "en": "(Hook, line, and sinker...)",
   "box": "message"
  },
  {
   "id": "ev0062-80",
   "jp": "（てなわけで、ケーキでかき集められた出場者による\\n　水着なしのゆるーいミスコンは始まった。）",
-  "en": "",
+  "en": "(And so, with contestants lured in by cake, a swimsuit-free, veeery laid-back beauty pageant began.)",
   "box": "message"
  },
  {
   "id": "ev0062-81",
   "jp": "（盛り上がる要素をストイックなまでに排除した\\n　このイベントはつつがなく進行したものの‥‥）",
-  "en": "",
+  "en": "(With anything remotely exciting stoically stripped away, the event went off without a hitch, but...)",
   "box": "message"
  },
  {
   "id": "ev0062-82",
   "jp": "（あまりにも厳かすぎて、『ミス白黒学園』という\\n　イベント名を何度も忘れかけた。）",
-  "en": "",
+  "en": "(It was so solemn that I kept forgetting the event was even called 'Miss Shirokuro Academy'.)",
   "box": "message"
  },
  {
   "id": "ev0062-83",
   "jp": "（どう見ても伝統芸能のノリだろ、これ。）",
-  "en": "",
+  "en": "(No matter how you look at it, this feels like a traditional performing art.)",
   "box": "message"
  },
  {
   "id": "ev0062-84",
   "jp": "（それでもまあ、涼花と柴さんが出た時だけは\\n　大いに盛り上がったけど。）",
-  "en": "",
+  "en": "(Even so, the crowd did go wild when Suzuka and Shiba-san came out, and only then.)",
   "box": "message"
  },
  {
   "id": "ev0062-85",
   "jp": "（結局、優勝は女性票を一手に集めた柴さんの手に、\\n　涼花は準優勝に輝いた。）",
-  "en": "",
+  "en": "(In the end, Shiba-san swept up all the girls' votes and took first place, and Suzuka was the proud runner-up.)",
   "box": "message"
  },
  {
   "id": "ev0062-86",
   "jp": "（しっかし、もしこのふたりが断ってたら、\\n　どんだけ悲惨なイベントになってたんだろ。）",
-  "en": "",
+  "en": "(Man, if those two had said no, just how much of a disaster would this event have been?)",
   "box": "message"
  },
  {
   "id": "ev0062-87",
   "jp": "お疲れさん。",
-  "en": "",
+  "en": "Nice work out there.",
   "box": "message"
  },
  {
   "id": "ev0062-88",
   "jp": "見て見て、準優勝の記念品、もらっちゃったよ。",
-  "en": "",
+  "en": "Look, look, they gave me a runner-up prize.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-90",
   "jp": "惜しかったね、もう少しで優勝だったのに。",
-  "en": "",
+  "en": "So close. You were just a little short of winning.",
   "box": "message"
  },
  {
   "id": "ev0062-91",
   "jp": "べつに優勝しようと思って出たわけじゃないし、\\nくやしいとか、そういうのはないかな。",
-  "en": "",
+  "en": "I didn't enter because I wanted to win, so I'm not really frustrated or anything.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-93",
   "jp": "なるほど、ケーキさえ食べられればＯＫって？",
-  "en": "",
+  "en": "I see. As long as you get to eat cake, it's all good?",
   "box": "message"
  },
  {
   "id": "ev0062-94",
   "jp": "否定はしないよ。\\nでも、もう少しオブラートに包んでくれないかな。",
-  "en": "",
+  "en": "I won't deny it. But couldn't you sugarcoat it a little more?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-96",
   "jp": "あ、ごめん。",
-  "en": "",
+  "en": "Oh, sorry.",
   "box": "message"
  },
  {
   "id": "ev0062-97",
   "jp": "わかればよろしい。",
-  "en": "",
+  "en": "As long as you understand.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-99",
   "jp": "記念品ねえ。やたらとでかいけど中身はなに？",
-  "en": "",
+  "en": "A prize, huh? It's ridiculously big. What's inside?",
   "box": "message"
  },
  {
   "id": "ev0062-100",
   "jp": "『スペシャルドーナツセット、シャンパーニュ・ロゼ\\n付き』だって！　少し分けてあげるね！",
-  "en": "",
+  "en": "It says it's a 'Special Donut Set with Champagne Rose'! I'll share some with you!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-102",
   "jp": "そりゃどうも。",
-  "en": "",
+  "en": "Why, thank you.",
   "box": "message"
  },
  {
   "id": "ev0062-103",
   "jp": "ほんと、よく頑張ったね。",
-  "en": "",
+  "en": "You really did great.",
   "box": "message"
  },
  {
   "id": "ev0062-104",
   "jp": "こうゆーのって緊張するね。\\nやっぱり私には合わないや。",
-  "en": "",
+  "en": "That kind of thing makes me so nervous. I'm just not cut out for it after all.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-106",
   "jp": "そんなことはないと思うよ。\\n現に涼花の時には会場、盛り上がってたしさ。",
-  "en": "",
+  "en": "I don't think that's true. I mean, the crowd went wild when it was your turn, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0062-107",
   "jp": "男女両方から大きな声援を送られてたし、\\nもし柴さんが出てなかったら優勝してたって。",
-  "en": "",
+  "en": "You had both guys and girls cheering like crazy. If Shiba-san hadn't been in it, you would've won.",
   "box": "message"
  },
  {
   "id": "ev0062-108",
   "jp": "ははは、まっさかあ。",
-  "en": "",
+  "en": "Ahaha, no waaay.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-110",
   "jp": "まだ少し時間あるし、他のところも回ろ？",
-  "en": "",
+  "en": "We still have a little time, so let's go see the rest, okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-112",
   "jp": "うん。‥‥あ、記念品、持つよ。",
-  "en": "",
+  "en": "Yeah. ...Oh, I'll carry your prize.",
   "box": "message"
  },
  {
   "id": "ev0062-113",
   "jp": "ありがとう。",
-  "en": "",
+  "en": "Thank you.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0062-115",
   "jp": "（こうして文化祭は終わっていった。）",
-  "en": "",
+  "en": "(And so the culture festival came to an end.)",
   "box": "message"
  },
  {
   "id": "ev0062-116",
   "jp": "（売店の閉店間際の値下げ品を両手に抱えた涼花、\\n　すごく楽しそうだったよな‥‥ははは。）",
-  "en": "",
+  "en": "(Suzuka had her arms full of marked-down goodies from stalls about to close. She sure looked like she was having fun... Hahaha.)",
   "box": "message"
  },
  {
   "id": "ev0062-117",
   "jp": "（それにしても『ミス白黒学園』準優勝か‥‥。\\n　涼花の可愛さと人柄のなせる業ってところかな。）",
-  "en": "",
+  "en": "(Still, runner-up for 'Miss Shirokuro Academy', huh... I guess that's what Suzuka's cuteness and personality can do.)",
   "box": "message"
  },
  {
   "id": "ev0062-119",
   "jp": "日頃の学力向上の努力を認められ、\\n学園からＣＶＰを授与された。",
-  "en": "",
+  "en": "In recognition of your daily efforts to raise your Academics, the academy awarded you CVP.",
   "box": "message"
  },
  {
   "id": "ev0062-246",
   "jp": "惜しかったね",
-  "en": "",
+  "en": "So close",
   "box": "choice"
  },
  {
   "id": "ev0062-247",
   "jp": "中身はなにかな？",
-  "en": "",
+  "en": "What's inside?",
   "box": "choice"
  },
  {
   "id": "ev0062-248",
   "jp": "頑張ったね",
-  "en": "",
+  "en": "You did great",
   "box": "choice"
  }
 ]

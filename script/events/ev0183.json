@@ -28,7 +28,7 @@
  {
   "id": "ev0183-30",
   "jp": "もし、今日、特に予定がないんだったら、\\n一緒に海に行かないかなと思ってさ。",
-  "en": "If you don't have any plans today, I was wondering if you'd like to go to the beach with me.",
+  "en": "If you don't have any plans today, I was wondering if you'd like to go to the beach.",
   "box": "message"
  },
  {
@@ -189,7 +189,7 @@
  {
   "id": "ev0183-77",
   "jp": "セクシーなのじゃないんだね‥‥。",
-  "en": "So it's not a sexy one, huh...",
+  "en": "So you didn't go for anything flashy, huh...",
   "box": "message"
  },
  {
@@ -428,7 +428,7 @@
  {
   "id": "ev0183-138",
   "jp": "こんな所で私の‥‥私の‥‥\\n私の大切な何かを‥‥‥‥",
-  "en": "In a place like this, my... my... my precious something will be......",
+  "en": "Here of all places, you would steal my... my... my precious... whatever it is......",
   "box": "message",
   "speaker": "美波"
  },
@@ -524,7 +524,7 @@
  {
   "id": "ev0183-276",
   "jp": "セクシーなのじゃないのか‥‥",
-  "en": "So it's not a sexy one...",
+  "en": "Nothing flashy, huh...",
   "box": "choice"
  },
  {

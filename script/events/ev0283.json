@@ -47,7 +47,7 @@
  {
   "id": "ev0283-38",
   "jp": "‥‥断りきれなかったんだ。",
-  "en": "...I could not refuse them to the end.",
+  "en": "...In the end, I could not bring myself to turn them down.",
   "box": "message",
   "speaker": "美波"
  },
@@ -74,7 +74,7 @@
  {
   "id": "ev0283-45",
   "jp": "結局、出ずに済むかもしれない、\\n勝ち抜き戦の大将という条件で折れたというわけだ。",
-  "en": "In the end I gave in, on the condition that I be the captain in a winner-stays-on match, as I might not have to fight at all.",
+  "en": "I finally agreed on condition that I fight last in a winner-stays-on match. That way, I might not have to fight at all.",
   "box": "message",
   "speaker": "美波"
  },
@@ -107,14 +107,14 @@
  {
   "id": "ev0283-53",
   "jp": "はっ！　まさか、いやらしい写真を撮り、\\n如何わしい雑誌に投稿する気ではないだろうな！？",
-  "en": "Hah! Surely you do not mean to take indecent photographs and submit them to some disreputable magazine!?",
+  "en": "Wait! Surely you do not intend to take embarrassing photographs of me and send them to some gossip magazine!?",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0283-55",
   "jp": "いやらしい写真って、ひどいなあ‥‥。\\nそんなやましい気持ち、ぜんぜんないって。",
-  "en": "Indecent photographs? That's harsh... I don't have any dirty thoughts like that, honest.",
+  "en": "Embarrassing photographs? That's harsh... I swear I'm not plotting anything like that.",
   "box": "message"
  },
  {

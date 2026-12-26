@@ -2,77 +2,77 @@
  {
   "id": "ev0119-19",
   "jp": "（やけに廊下が騒がしいと思ったら、\\n　体育祭の写真が貼られてたのか。どれどれ‥‥。）",
-  "en": "",
+  "en": "(I was wondering why the hallway was so noisy. They've put up the photos from the sports festival. Let's have a look...)",
   "box": "message"
  },
  {
   "id": "ev0119-22",
   "jp": "（へえ、どれもよく撮れてるなあ。\\n　フォトコンテスト上位独占の写真部は違うね～。）",
-  "en": "",
+  "en": "(Wow, these are all really good. That's the Photography Club for you. They sweep the top spots at photo contests.)",
   "box": "message"
  },
  {
   "id": "ev0119-24",
   "jp": "あっ、{given}くん。",
-  "en": "",
+  "en": "Oh, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0119-26",
   "jp": "やあ。‥‥欲しい写真とかあった？",
-  "en": "",
+  "en": "Hey. ...See any photos you want?",
   "box": "message"
  },
  {
   "id": "ev0119-27",
   "jp": "今チェック中なんだけどね‥‥\\nとりあえず４５番はゲットかな。",
-  "en": "",
+  "en": "I'm still checking them right now, but... For starters, I'm definitely getting number 45.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0119-29",
   "jp": "４５番？\\n（えーっと‥‥あった。）",
-  "en": "",
+  "en": "Number 45? (Let's see... There it is.)",
   "box": "message"
  },
  {
   "id": "ev0119-30",
   "jp": "ああ、大活躍した騎馬戦のヤツかあ。",
-  "en": "",
+  "en": "Oh, the one from the cavalry battle, where we did so great.",
   "box": "message"
  },
  {
   "id": "ev0119-31",
   "jp": "ふたりが映ってる写真は初めてだね～。",
-  "en": "",
+  "en": "It's the first photo ever with the two of us in it, huh?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0119-33",
   "jp": "えっ？\\n（家に帰れば子どもの頃の写真があるんじゃ？）",
-  "en": "",
+  "en": "Huh? (Shouldn't there be photos from when we were kids, back at her house?)",
   "box": "message"
  },
  {
   "id": "ev0119-34",
   "jp": "（‥‥って、突っ込めない。\\n　なんだろう、この妙な胸騒ぎは‥‥？）",
-  "en": "",
+  "en": "(...I can't bring myself to point that out. What is this strange, uneasy feeling...?)",
   "box": "message"
  },
  {
   "id": "ev0119-35",
   "jp": "どうかした？",
-  "en": "",
+  "en": "Is something wrong?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0119-37",
   "jp": "ううん、なんでもないよ。\\n‥‥ああ、僕も４５番は押さえとこっと。",
-  "en": "",
+  "en": "No, it's nothing. ...Oh, I'd better get number 45 for myself, too.",
   "box": "message"
  },
  {

@@ -2,91 +2,91 @@
  {
   "id": "ev0114-21",
   "jp": "（あれ‥‥あそこにいるの、涼花だよな？）",
-  "en": "",
+  "en": "(Huh...? That's Suzuka over there, isn't it?)",
   "box": "message"
  },
  {
   "id": "ev0114-27",
   "jp": "（‥‥なんだか、いつもと少し雰囲気が違うけど、\\n　どうしたんだ？）",
-  "en": "",
+  "en": "(...She seems a little different from usual. What's wrong?)",
   "box": "message"
  },
  {
   "id": "ev0114-30",
   "jp": "（‥‥なんか話しかけにくいんだけど、\\n　このまま放っておくわけにもいかないよな。）",
-  "en": "",
+  "en": "(...It's kind of hard to talk to her, but I can't just leave her like this, either.)",
   "box": "message"
  },
  {
   "id": "ev0114-31",
   "jp": "‥‥す、涼花。どうかしたの？",
-  "en": "",
+  "en": "...S-Suzuka. Is something wrong?",
   "box": "message"
  },
  {
   "id": "ev0114-32",
   "jp": "‥‥あっ‥‥{given}くん‥‥。",
-  "en": "",
+  "en": "...Oh... {given}-kun...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0114-34",
   "jp": "ううん、べつになんでもないよ。",
-  "en": "",
+  "en": "No, it's nothing, really.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0114-36",
   "jp": "そう？　なんだか落ち込んでたように見えたけど。",
-  "en": "",
+  "en": "You sure? You looked kind of down to me.",
   "box": "message"
  },
  {
   "id": "ev0114-37",
   "jp": "私があ？　あはは、そんなわけないじゃん。",
-  "en": "",
+  "en": "Meee? Ahaha, of course not.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0114-39",
   "jp": "ただ、ちょっとだけ疲れちゃって‥‥。",
-  "en": "",
+  "en": "I just got a teeny bit tired, that's all...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0114-41",
   "jp": "そっか。あんま、ムリすんなよ？",
-  "en": "",
+  "en": "I see. Don't push yourself too hard, okay?",
   "box": "message"
  },
  {
   "id": "ev0114-42",
   "jp": "うん、ありがと。",
-  "en": "",
+  "en": "Okay, thanks.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0114-44",
   "jp": "‥‥じゃあ、私、行くね。",
-  "en": "",
+  "en": "...Well, I'm going to get going.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0114-46",
   "jp": "（涼花は頑張り屋さんだからなあ。\\n　ま、こんな日もあるか。）",
-  "en": "",
+  "en": "(Suzuka always works so hard, after all. Well, I guess she has days like this, too.)",
   "box": "message"
  },
  {
   "id": "ev0114-48",
   "jp": "幸運が少し上がった\\n魅力が少し上がった",
-  "en": "",
+  "en": "Luck rose a little{br}Charm rose a little",
   "box": "message"
  }
 ]

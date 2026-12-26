@@ -2,19 +2,19 @@
  {
   "id": "ev0274-33",
   "jp": "僕はみんなを守りたかった。\\n{eg}も、この学園の人たちも‥‥",
-  "en": "",
+  "en": "I wanted to protect everyone. You, {eg}, and all the people at this academy...",
   "box": "message"
  },
  {
   "id": "ev0274-50",
   "jp": "‥‥生け贄‥‥だと‥‥？",
-  "en": "",
+  "en": "...Sacrifices... you said...?",
   "box": "message"
  },
  {
   "id": "ev0274-53",
   "jp": "気をつけるっすよ、{given}さん！\\nいよいよラスボスのご登場っす！！",
-  "en": "",
+  "en": "Watch out, {given}-san! The last boss is finally makin' his entrance!!",
   "box": "message",
   "speaker": "瀬利奈"
  }

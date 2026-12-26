@@ -2,229 +2,229 @@
  {
   "id": "ev0238-19",
   "jp": "（うわ‥‥今日は、なんでこんなに混んでんだ？\\n　食券買う前に気付きゃよかった‥‥。）",
-  "en": "",
+  "en": "(Whoa... Why's it so crowded today? I should've noticed before I bought my meal ticket...)",
   "box": "message"
  },
  {
   "id": "ev0238-22",
   "jp": "（ってボヤいてても、ラーメンはのびる一方だし、\\n　目を皿にして空いてる席を探さないと‥‥。）",
-  "en": "",
+  "en": "(Well, grumbling won't stop my ramen from getting soggy. I'd better keep my eyes peeled for an open seat...)",
   "box": "message"
  },
  {
   "id": "ev0238-23",
   "jp": "（おっ、あそこの一角が丸ごと空いてる！\\n　ラッキー♪）",
-  "en": "",
+  "en": "(Oh, that whole corner over there is empty! Lucky♪)",
   "box": "message"
  },
  {
   "id": "ev0238-24",
   "jp": "ここ、いいかな？",
-  "en": "",
+  "en": "Mind if I sit here?",
   "box": "message"
  },
  {
   "id": "ev0238-26",
   "jp": "あ‥‥{given}さん。\\n見ての通り空いてますから、どうぞ。",
-  "en": "",
+  "en": "Oh... {given}-san. It's empty, as you can see, so go ahead.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0238-28",
   "jp": "それじゃ。",
-  "en": "",
+  "en": "Thanks.",
   "box": "message"
  },
  {
   "id": "ev0238-30",
   "jp": "おい見ろよ、{family}の奴、\\n工作員と相席してるぜ。こそこそ‥‥。",
-  "en": "",
+  "en": "Hey, look, {family}'s sitting with the secret agent. Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ａ"
  },
  {
   "id": "ev0238-32",
   "jp": "なに考えてんだよ、まったく。\\nあんなことしたら、ハブにされんぞ。こそこそ‥‥。",
-  "en": "",
+  "en": "What the heck is he thinking? He'll get himself shut out too if he does that. Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ｂ"
  },
  {
   "id": "ev0238-33",
   "jp": "（なるほど、それでこの辺りだけ\\n　スペースが出来てたのか‥‥。）",
-  "en": "",
+  "en": "(I see. So that's why there was so much space around here...)",
   "box": "message"
  },
  {
   "id": "ev0238-35",
   "jp": "にしても、図々しいよな、あのロシア女。\\n普通、学園に戻ってこれねーよな？　こそこそ‥‥。",
-  "en": "",
+  "en": "Still, that Russian girl's got some nerve. Who'd normally come back to the academy after that? Whisper, whisper...",
   "box": "message",
   "speaker": "男子生徒Ｃ"
  },
  {
   "id": "ev0238-36",
   "jp": "‥‥食べ終わったら、すぐにどくんで‥‥。",
-  "en": "",
+  "en": "...I'll clear out as soon as I'm done eatin'...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0238-38",
   "jp": "べつにいいよ。\\nあんなのに耳を貸すことないって。",
-  "en": "",
+  "en": "You don't have to do that. Don't listen to those guys.",
   "box": "message"
  },
  {
   "id": "ev0238-39",
   "jp": "私なら大丈夫っす‥‥。\\nでも、{given}さんまで巻き込むのは‥‥。",
-  "en": "",
+  "en": "I'll be okay... But I don't wanna drag you into this too, {given}-san...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0238-41",
   "jp": "アイツらがしてることって、\\nただの陰湿なイジメじゃないか。",
-  "en": "",
+  "en": "What those guys are doing is just plain nasty bullying.",
   "box": "message"
  },
  {
   "id": "ev0238-42",
   "jp": "よし、僕があいつらにガツンと言ってくるよ！",
-  "en": "",
+  "en": "All right, I'm going to go give them a piece of my mind!",
   "box": "message"
  },
  {
   "id": "ev0238-43",
   "jp": "そんなことしたら、ふたりとも孤立するっすよ！\\n今は耐えて、風が収まるのを待つしかないっす。",
-  "en": "",
+  "en": "Do that and we'll both end up all alone! Right now, all we can do is hang in there and wait for things to blow over.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0238-45",
   "jp": "そうかあ‥‥うーん‥‥。\\n確かに、{eg}の言う通りかもしれないな‥‥。",
-  "en": "",
+  "en": "You think...? Hmm... Yeah, maybe you're right, {eg}...",
   "box": "message"
  },
  {
   "id": "ev0238-46",
   "jp": "‥‥とにかく、今は辛抱あるのみっすよ。",
-  "en": "",
+  "en": "...Anyway, for now, patience is all we've got.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0238-49",
   "jp": "大丈夫なわけないだろ！\\nこんなの、反撃することが許されないリンチだよ！",
-  "en": "",
+  "en": "Of course you're not okay! This is a lynching, and you're not even allowed to fight back!",
   "box": "message"
  },
  {
   "id": "ev0238-50",
   "jp": "確かに、君のした行為は許せないことかもしれない。\\n‥‥でも、だからって、このやり方は卑劣だ！",
-  "en": "",
+  "en": "Sure, maybe what you did can't be forgiven. ...But even so, doing it this way is just low!",
   "box": "message"
  },
  {
   "id": "ev0238-51",
   "jp": "‥‥学園のすべてを敵に回してもいい。\\n僕は君と一緒に最後まで戦うから！",
-  "en": "",
+  "en": "...I don't care if I make an enemy of the whole academy. I'll fight by your side to the very end!",
   "box": "message"
  },
  {
   "id": "ev0238-52",
   "jp": "ありがとです、{given}さん‥‥。\\n幾千の味方がいるより、頼もしいっすよ‥‥。",
-  "en": "",
+  "en": "Thank you, {given}-san... That's more reassurin' than havin' thousands of allies...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0238-54",
   "jp": "頑張ろう、{eg}！",
-  "en": "",
+  "en": "Let's do our best, {eg}!",
   "box": "message"
  },
  {
   "id": "ev0238-55",
   "jp": "ういっす！",
-  "en": "",
+  "en": "Aye-aye!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0238-57",
   "jp": "僕のことなら気にしないでいいよ。\\nどんなことになっても、君の味方でいたいんだ。",
-  "en": "",
+  "en": "Don't worry about me. No matter what happens, I want to be on your side.",
   "box": "message"
  },
  {
   "id": "ev0238-58",
   "jp": "はううっぐっ‥‥その言葉でおなかいっぱいっす。",
-  "en": "",
+  "en": "Hngh, sniff... Those words alone are enough to fill me right up.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0238-60",
   "jp": "ダメだよ、しっかり食べなきゃ。\\n空腹になると、心まで参っちゃうからね。",
-  "en": "",
+  "en": "No, you need to eat properly. If you go hungry, your spirits will give out too.",
   "box": "message"
  },
  {
   "id": "ev0238-61",
   "jp": "わかったっす。残さず食べるっす、全力で！",
-  "en": "",
+  "en": "Gotcha. I'll eat every last bite, full power!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0238-63",
   "jp": "うん。その調子その調子。",
-  "en": "",
+  "en": "Yeah. That's the spirit.",
   "box": "message"
  },
  {
   "id": "ev0238-64",
   "jp": "（風当たりがあることは予想していたけど、\\n　実際に直面すると、かなり来るモノがある‥‥。）",
-  "en": "",
+  "en": "(I expected people to be hard on her, but actually seeing it up close really gets to me...)",
   "box": "message"
  },
  {
   "id": "ev0238-65",
   "jp": "（きっと僕の知らないところで、{eg}は\\n　さっき以上のことを味わわされてるんだろう。）",
-  "en": "",
+  "en": "(When I'm not around, I bet {eg} gets put through even worse than what I just saw.)",
   "box": "message"
  },
  {
   "id": "ev0238-66",
   "jp": "（とにかく、数少ない味方として、\\n　支えてあげないとな‥‥。）",
-  "en": "",
+  "en": "(Anyway, she only has a few people on her side, and I'm one of them. I've got to be there for her...)",
   "box": "message"
  },
  {
   "id": "ev0238-69",
   "jp": "体力が上がった\\n魅力がすごく上がった",
-  "en": "",
+  "en": "Stamina rose{br}Charm rose a lot",
   "box": "message"
  },
  {
   "id": "ev0238-164",
   "jp": "ガツンと言ってくるよ",
-  "en": "",
+  "en": "I'll give them a piece of my mind",
   "box": "choice"
  },
  {
   "id": "ev0238-165",
   "jp": "一緒に戦おう！",
-  "en": "",
+  "en": "Let's fight together!",
   "box": "choice"
  },
  {
   "id": "ev0238-166",
   "jp": "僕のことは気にしないで",
-  "en": "",
+  "en": "Don't worry about me",
   "box": "choice"
  }
 ]

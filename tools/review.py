@@ -3,8 +3,8 @@
   review.py batches b001-b003 b046-b048 ...   one review per argument, 3 at a time:
       work/review/<name>.txt (pairs), <name>.md (report), fix_<name>.tsv (its Critical and Important fixes)
   review.py story [CHAPTER...]                the story pass, for chapters without a current verdict
+  review.py apply NAME...                     writes the fixes that pass batches.py, prints the others
   review.py minors                            files the Minor notes in docs/polish.md
-Then: batches.py fix work/review/fix_<name>.tsv --dry, read the rejected and doubtful ones, fix without --dry.
 """
 import re
 import subprocess
@@ -94,7 +94,29 @@ def minors():
     return 0
 
 
+def apply(specs):
+    """Writes the fixes that pass batches.py, prints the others and the lines edited since the review."""
+    import batches
+    entries, terms = batches.index(), batches.glossary()
+    good = {}
+    for spec in specs:
+        story = not re.match(r"b\d", spec)
+        path = (STORY / "reports" if story else REVIEW) / f"fix_{spec}.tsv"
+        rows = [(r[0], "\t".join(r[1:])) for r in batches.read_tsv(path)]
+        if not story:
+            old, rows = batches.stale(rows, f"work/review/{spec}.txt")
+            print(*(f"{spec} {i}: edited since the review" for i, _ in old), sep="\n", end="\n" * bool(old))
+        for i, en in rows:
+            bad = batches.problems(entries[i], en, terms) if i in entries else ["unknown id"]
+            print(*(f"{spec} {i}: {p}: {en!r}" for p in bad), sep="\n", end="\n" * bool(bad))
+            good.update({} if bad else {i: en})
+    batches.merge(good, True)
+    return 0
+
+
 def main(argv):
+    if argv[0] == "apply":
+        return apply(argv[1:])
     if argv[0] == "minors":
         return minors()
     job = {"batches": batch_review, "story": story_review}[argv[0]]

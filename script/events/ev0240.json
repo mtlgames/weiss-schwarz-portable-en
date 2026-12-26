@@ -2,73 +2,73 @@
  {
   "id": "ev0240-25",
   "jp": "やっほー、{given}さん。",
-  "en": "",
+  "en": "Yoo-hoo, {given}-san.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0240-27",
   "jp": "えっ？　なにかな、{eg}。",
-  "en": "",
+  "en": "Huh? What is it, {eg}?",
   "box": "message"
  },
  {
   "id": "ev0240-28",
   "jp": "今日はバレンタインデーという、洋風だけど、\\n日本独自の発展を遂げたイベント日なのじゃよ。",
-  "en": "",
+  "en": "Today, young'un, is Valentine's Day: an event of Western origin that hath evolved in a manner all Japan's own.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0240-30",
   "jp": "そうらしいね。\\nロシアではどんなの？",
-  "en": "",
+  "en": "So I hear. What's it like in Russia?",
   "box": "message"
  },
  {
   "id": "ev0240-31",
   "jp": "ヴァレンティーンカっていうカードを添えて、\\n男性も女性もお互いに贈り物をするんすよ。",
-  "en": "",
+  "en": "Guys and girls both give each other presents, along with a card called a valentinka.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0240-34",
   "jp": "とりあえず、チョコと一緒にヴァレンティーンカを\\n添えてみたりなんかしてあるから見たってつかさい。",
-  "en": "",
+  "en": "So, I went and stuck a valentinka in with some chocolate. Take yourself a gander, pardner.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0240-36",
   "jp": "あ、ありがとう、{eg}。\\n（カードになにが書かれてるんだろ？　ドキドキ。）",
-  "en": "",
+  "en": "Th-Thank you, {eg}. (I wonder what's written on the card. My heart's pounding.)",
   "box": "message"
  },
  {
   "id": "ev0240-37",
   "jp": "じゃあ、私はこれで！\\n‥‥と言って去ってゆく、セリなんであったとさ！",
-  "en": "",
+  "en": "Well, that's all from me! ...And with those words, Serinan rode off into the sunset!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0240-39",
   "jp": "じゃあ、私はこれで！\\n‥‥と言って去ってゆく、瀬利奈であったとさ！",
-  "en": "",
+  "en": "Well, that's all from me! ...And with those words, Serina rode off into the sunset!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0240-41",
   "jp": "（‥‥もしかして、本命かな？）",
-  "en": "",
+  "en": "(...Could this mean she really likes me?)",
   "box": "message"
  },
  {
   "id": "ev0240-45",
   "jp": "体力がすごく上がった\\n幸運が少し上がった",
-  "en": "",
+  "en": "Stamina rose a lot{br}Luck rose a little",
   "box": "message"
  }
 ]

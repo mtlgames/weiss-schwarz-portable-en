@@ -2,186 +2,186 @@
  {
   "id": "ev0110-22",
   "jp": "（そして運命の日が訪れた。）",
-  "en": "",
+  "en": "(And then the day of destiny arrived.)",
   "box": "message"
  },
  {
   "id": "ev0110-25",
   "jp": "（今日、勝った方がキングになる‥‥。）",
-  "en": "",
+  "en": "(Whoever wins today becomes the King...)",
   "box": "message"
  },
  {
   "id": "ev0110-26",
   "jp": "（無意識を決め込んだはずなのに、\\n　気を許すとすぐこの言葉が脳裏をよぎる。）",
-  "en": "",
+  "en": "(I made up my mind not to think about it, but the moment I let my guard down, those words flash through my head.)",
   "box": "message"
  },
  {
   "id": "ev0110-27",
   "jp": "（こんなんで勝てんのか、僕は？）",
-  "en": "",
+  "en": "(Can I even win like this?)",
   "box": "message"
  },
  {
   "id": "ev0110-28",
   "jp": "（いや、勝つんだ！　それしか道がないんだから。\\n　だから絶対に勝つしかない！！）",
-  "en": "",
+  "en": "(No, I'm going to win! It's the only way forward. So I absolutely have to win!!)",
   "box": "message"
  },
  {
   "id": "ev0110-29",
   "jp": "ついに来たね‥‥この日が。",
-  "en": "",
+  "en": "It's finally here... The big day.",
   "box": "message"
  },
  {
   "id": "ev0110-31",
   "jp": "うん。‥‥今日のために頑張ってきたんだもん、\\nなんとしても勝たなくちゃ‥‥！",
-  "en": "",
+  "en": "Yeah. ...We've worked so hard for today. We have to win, no matter what...!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0110-33",
   "jp": "ははっ、肩に力、入りすぎだよ。\\nリラックスリラックス。",
-  "en": "",
+  "en": "Haha, you're way too tense. Relax, relax.",
   "box": "message"
  },
  {
   "id": "ev0110-34",
   "jp": "{given}くんだって引きつった笑いだよ。",
-  "en": "",
+  "en": "Look who's talking, {given}-kun. Your smile's all stiff.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0110-36",
   "jp": "そういう指摘は、しないが花ってヤツだよ。\\n戻らないほっぺたの自覚はあるんだからさ‥‥。",
-  "en": "",
+  "en": "Some things are better left unsaid, you know. I'm well aware that my cheeks are stuck like this...",
   "box": "message"
  },
  {
   "id": "ev0110-39",
   "jp": "（でもま、今ので緊張はほぐれたかな。）",
-  "en": "",
+  "en": "(Oh well, I guess that helped us loosen up.)",
   "box": "message"
  },
  {
   "id": "ev0110-40",
   "jp": "さて‥‥そろそろ時間だし、会場へ向かおうか。",
-  "en": "",
+  "en": "Well... it's just about time. Let's head for the arena.",
   "box": "message"
  },
  {
   "id": "ev0110-41",
   "jp": "うん。‥‥頑張ろうね！",
-  "en": "",
+  "en": "Yeah. ...Let's do our best!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0110-45",
   "jp": "時間通りか。\\nまずは逃げずに来たことを褒めてやろう。",
-  "en": "",
+  "en": "Right on time. First, allow me to commend you for not running away.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0110-47",
   "jp": "おいおい、ラスボス気取りかよ？\\n上等だ、{kishi}。今、目を覚ましてやる！",
-  "en": "",
+  "en": "Hey now, are you playing the final boss or something? Bring it on, {kishi}. I'm gonna wake you up right now!",
   "box": "message"
  },
  {
   "id": "ev0110-48",
   "jp": "挑発に乗っちゃダメだよ、{given}くん！",
-  "en": "",
+  "en": "Don't let him provoke you, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0110-50",
   "jp": "えっ？　あ、うん‥‥そうだね。\\n（ここはクレバーにいかないとな‥‥。）",
-  "en": "",
+  "en": "Huh? Oh, yeah... You're right. (I've got to play this smart...)",
   "box": "message"
  },
  {
   "id": "ev0110-51",
   "jp": "ほう、お前を制御するクイーンは雪乃涼花か。\\nなるほど‥‥。",
-  "en": "",
+  "en": "Oh? So the Queen who controls you is Suzuka Yukino. I see...",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0110-53",
   "jp": "そういうお前にはクイーンはいないのか？",
-  "en": "",
+  "en": "What about you? Don't you have a Queen?",
   "box": "message"
  },
  {
   "id": "ev0110-54",
   "jp": "ハッ、そりゃそうだよな。卒業式をぶち壊した\\nお前につく生徒、いるわきゃないか。",
-  "en": "",
+  "en": "Hah, well, of course you don't. You wrecked the graduation ceremony. No way any student would side with you.",
   "box": "message"
  },
  {
   "id": "ev0110-56",
   "jp": "クイーンになれるのは生徒だけじゃないこと、\\nあなたは知らなかったようね。",
-  "en": "",
+  "en": "Students aren't the only ones who can become a Queen. It seems you didn't know that.",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0110-60",
   "jp": "彼のパートナーは、この私が務めるわ。",
-  "en": "",
+  "en": "I'll be the one serving as his partner.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0110-62",
   "jp": "西田先生が‥‥クイーン‥‥！？",
-  "en": "",
+  "en": "Nishida-sensei is... a Queen...!?",
   "box": "message"
  },
  {
   "id": "ev0110-63",
   "jp": "そういうことだ。\\n不戦勝にならなくて残念だったな、{p2}。",
-  "en": "",
+  "en": "So you see. A shame for you that it won't be a win by default, {p2}.",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0110-65",
   "jp": "残念？　逆だよ、{kishi}。",
-  "en": "",
+  "en": "A shame? It's the opposite, {kishi}.",
   "box": "message"
  },
  {
   "id": "ev0110-66",
   "jp": "だって不戦勝じゃ、お前の腐った性根‥‥\\n叩き直してやれねーしな！",
-  "en": "",
+  "en": "'Cause if I won by default, I couldn't beat that rotten attitude of yours back into shape!",
   "box": "message"
  },
  {
   "id": "ev0110-67",
   "jp": "この期に及んで、まだそんな口が利けるとは、\\nさすがもうひとりのキング候補といったところねェ。",
-  "en": "",
+  "en": "Still talking like thaaat, even at this point? I'd expect no less from the other King candidate.",
   "box": "message",
   "speaker": "西田"
  },
  {
   "id": "ev0110-69",
   "jp": "だが、この世界にキングはふたりいらない。\\n決着をつけるぞ、ヴァイスシュヴァルツで！！",
-  "en": "",
+  "en": "But this world does not need two Kings. Let us settle this, with Weiss Schwarz!!",
   "box": "message",
   "speaker": "岸"
  },
  {
   "id": "ev0110-71",
   "jp": "望むところだ！！",
-  "en": "",
+  "en": "That's just what I want!!",
   "box": "message"
  }
 ]

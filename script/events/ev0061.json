@@ -2,80 +2,80 @@
  {
   "id": "ev0061-22",
   "jp": "（文武両道のエリートが集まっているだけに、\\n　各競技のレベルの高さはハンパじゃない。）",
-  "en": "",
+  "en": "(With so many elites who shine in both studies and sports, the level in every event is out of this world.)",
   "box": "message"
  },
  {
   "id": "ev0061-23",
   "jp": "（インターハイと偽って動画配信しても、誰も\\n　疑問を抱かないんじゃないか‥‥と僕は思う。）",
-  "en": "",
+  "en": "(You could stream this and pass it off as the Inter-High, and I don't think anyone would suspect a thing.)",
   "box": "message"
  },
  {
   "id": "ev0061-24",
   "jp": "ええい、くそっ！",
-  "en": "",
+  "en": "Aargh, dammit!",
   "box": "message"
  },
  {
   "id": "ev0061-25",
   "jp": "（名誉のために言っておくが、そんな連中を相手に\\n　勝てなくてイラついてるわけじゃない。）",
-  "en": "",
+  "en": "(For the sake of my honor, let me say this: I'm not irritated because I can't beat these guys.)",
   "box": "message"
  },
  {
   "id": "ev0061-26",
   "jp": "（朝から姿を見せていない涼花が原因だ。\\n　うまく言えないけど最近の彼女は明らかに変だ。）",
-  "en": "",
+  "en": "(It's because I haven't seen Suzuka all morning. I can't put it into words, but she's clearly been acting strange lately.)",
   "box": "message"
  },
  {
   "id": "ev0061-27",
   "jp": "（気になって気になって、\\n　とても競技に集中できたもんじゃない。）",
-  "en": "",
+  "en": "(It's bugging me so much that there's no way I can focus on the events.)",
   "box": "message"
  },
  {
   "id": "ev0061-28",
   "jp": "（よし、こうなったら‥‥！）",
-  "en": "",
+  "en": "(All right, in that case...!)",
   "box": "message"
  },
  {
   "id": "ev0061-29",
   "jp": "（ここにはいないか‥‥。）",
-  "en": "",
+  "en": "(She's not here...)",
   "box": "message"
  },
  {
   "id": "ev0061-30",
   "jp": "（ここにもいない‥‥。）",
-  "en": "",
+  "en": "(Not here, either...)",
   "box": "message"
  },
  {
   "id": "ev0061-32",
   "jp": "（いったいどこに‥‥？）",
-  "en": "",
+  "en": "(Where on earth is she...?)",
   "box": "message"
  },
  {
   "id": "ev0061-33",
   "jp": "（いた‥‥！！）",
-  "en": "",
+  "en": "(There she is...!!)",
   "box": "message"
  },
  {
   "id": "ev0061-35",
   "jp": "あ‥‥！？",
-  "en": "",
+  "en": "Ah...!?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-37",
   "jp": "なにしてんだよ、こんなとこで？",
-  "en": "",
+  "en": "What are you doing in a place like this?",
   "box": "message"
  },
  {
@@ -89,346 +89,346 @@
  {
   "id": "ev0061-40",
   "jp": "あっ、待てよ、涼花！\\n僕がなにか傷つけるようなこと‥‥した？",
-  "en": "",
+  "en": "Hey, wait, Suzuka! Did I... do something to hurt you?",
   "box": "message"
  },
  {
   "id": "ev0061-43",
   "jp": "もしそうなら謝る。土下座でもなんでもする。\\nだから、せめて理由を言ってくれないか？",
-  "en": "",
+  "en": "If I did, I'm sorry. I'll get down on my hands and knees, I'll do anything. So please, at least tell me why.",
   "box": "message"
  },
  {
   "id": "ev0061-44",
   "jp": "‥‥悪くないよ。\\n{given}くんは、ぜんぜん悪くない‥‥。",
-  "en": "",
+  "en": "...It's not your fault. You didn't do anything wrong at all, {given}-kun...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-46",
   "jp": "えっ？　‥‥なら、どうして僕を避けるんだよ？\\n現に今だって逃げだそうとしたじゃないか！？",
-  "en": "",
+  "en": "Huh? ...Then why are you avoiding me? You were about to run away just now, too!",
   "box": "message"
  },
  {
   "id": "ev0061-47",
   "jp": "それは‥‥。",
-  "en": "",
+  "en": "That's...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-50",
   "jp": "‥‥言えない？",
-  "en": "",
+  "en": "...You can't tell me?",
   "box": "message"
  },
  {
   "id": "ev0061-51",
   "jp": "‥‥ごめん。",
-  "en": "",
+  "en": "...I'm sorry.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-53",
   "jp": "でも、さっき言ったことは本当だよ。\\n時期が来たら必ず言うから‥‥。",
-  "en": "",
+  "en": "But what I said just now is true. When the time comes, I promise I'll tell you...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-55",
   "jp": "わかったよ。だったら、これ以上追及しない。\\n約束する。",
-  "en": "",
+  "en": "Okay. In that case, I won't push you any further. I promise.",
   "box": "message"
  },
  {
   "id": "ev0061-57",
   "jp": "‥‥あのさ、着替えて体育祭に出てくれないかな？\\n紅組が今、ピンチなんだよね‥‥。",
-  "en": "",
+  "en": "...Hey, do you think you could get changed and join the sports festival? The Red Team's in a real pinch right now...",
   "box": "message"
  },
  {
   "id": "ev0061-60",
   "jp": "１組から４組まで紅組だろ？　もうすぐ騎馬戦だし、\\nほら、馬の身としては主がいないと困るわけだ。",
-  "en": "",
+  "en": "Classes 1 to 4 are the Red Team, right? It's almost time for the cavalry battle, and a horse is lost without its rider.",
   "box": "message"
  },
  {
   "id": "ev0061-62",
   "jp": "‥‥うん、わかった。",
-  "en": "",
+  "en": "...Yeah, okay.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-64",
   "jp": "（かくして騎馬戦の幕は切って落とされた。）",
-  "en": "",
+  "en": "(And so the curtain rose on the cavalry battle.)",
   "box": "message"
  },
  {
   "id": "ev0061-65",
   "jp": "いっけー！　突撃ーーっ！！",
-  "en": "",
+  "en": "Gooo! Chaaarge!!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-67",
   "jp": "まかせとけ！！\\nぬおおおおーーーーーっ！！",
-  "en": "",
+  "en": "Leave it to me!! Nwooooooooh!!",
   "box": "message"
  },
  {
   "id": "ev0061-68",
   "jp": "よーしっ、取ったあ！！",
-  "en": "",
+  "en": "All riiight, got one!!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-70",
   "jp": "んっ！？\\n気をつけろ、後ろから２騎来るぞっ！！",
-  "en": "",
+  "en": "Hm!? Look out, two riders coming up behind us!!",
   "box": "message"
  },
  {
   "id": "ev0061-71",
   "jp": "なんの、これしきっ！",
-  "en": "",
+  "en": "Ha, this is nothing!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-74",
   "jp": "ううっ、やられた‥‥！",
-  "en": "",
+  "en": "Uuh, they got me...!",
   "box": "message",
   "speaker": "白組女子生徒Ａ"
  },
  {
   "id": "ev0061-76",
   "jp": "なんなの、あの子たち‥‥！？\\n１週間みっちり練った作戦をこうもあっさり‥‥。",
-  "en": "",
+  "en": "What's with those two...!? We spent a whole week perfecting our strategy, and they just swept it aside...",
   "box": "message",
   "speaker": "白組女子生徒Ｂ"
  },
  {
   "id": "ev0061-77",
   "jp": "たかだか１週間の付き合いじゃないんだよ、\\nこっちはね！",
-  "en": "",
+  "en": "The two of us go back a whole lot further than one measly week!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-79",
   "jp": "（僕と涼花に作戦なんかなかった。\\n　強いて言えば阿吽の呼吸ということになる。）",
-  "en": "",
+  "en": "(Suzuka and I didn't have a strategy. If I had to call it something, it'd be that we were perfectly in sync.)",
   "box": "message"
  },
  {
   "id": "ev0061-80",
   "jp": "（それは、ほんとに１０年の隙間があったのが\\n　嘘のようにさえ感じられた。）",
-  "en": "",
+  "en": "(So much so that it felt like the ten-year gap between us had never really been there.)",
   "box": "message"
  },
  {
   "id": "ev0061-81",
   "jp": "（そんな人馬一体の『前脚』に、\\n　『後ろ脚』がついてきてくれたのも大きい。）",
-  "en": "",
+  "en": "(Horse and rider were one, but it also helped a lot that our 'hind legs' kept up with their 'front legs'.)",
   "box": "message"
  },
  {
   "id": "ev0061-82",
   "jp": "（ま、その辺り、さすが文武両道の精鋭だよな。）",
-  "en": "",
+  "en": "(Well, that's what you'd expect from the best of the best in both studies and sports.)",
   "box": "message"
  },
  {
   "id": "ev0061-83",
   "jp": "（てなわけで、涼花の一騎当千の活躍によって\\n　騎馬戦は見事、紅組の圧勝に終わった。）",
-  "en": "",
+  "en": "(And so, with Suzuka fighting like a one-woman army, the cavalry battle ended in a landslide for the Red Team.)",
   "box": "message"
  },
  {
   "id": "ev0061-84",
   "jp": "最後の最後、紅組が逆転してよかったね。",
-  "en": "",
+  "en": "I'm glad the Red Team turned it around at the very end.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-86",
   "jp": "うん。騎馬戦がターニングポイントになったね。\\nそう考えると涼花が勝利の立役者ってことかな。",
-  "en": "",
+  "en": "Yeah. The cavalry battle was the turning point. When you think of it that way, you're the one who won it for us, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0061-87",
   "jp": "ふふっ、『私たち』でしょ？",
-  "en": "",
+  "en": "Hehe, you mean 'we' are, right?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-89",
   "jp": "ははっ、そうだね。\\n後ろ足のふたりも含めてね。",
-  "en": "",
+  "en": "Haha, true. And that includes the two hind legs.",
   "box": "message"
  },
  {
   "id": "ev0061-90",
   "jp": "‥‥でも、ほっとした。",
-  "en": "",
+  "en": "...Still, I'm relieved.",
   "box": "message"
  },
  {
   "id": "ev0061-91",
   "jp": "え‥‥？　なにが？",
-  "en": "",
+  "en": "Huh...? About what?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-93",
   "jp": "ううん‥‥なんでもない。\\n（笑顔が見られて、なんて言えるわけないよな。）",
-  "en": "",
+  "en": "Oh... it's nothing. (As if I could tell her it's because I got to see her smile.)",
   "box": "message"
  },
  {
   "id": "ev0061-94",
   "jp": "なあに、隠し事ー？\\n‥‥あ、またエッチなこと考えたんでしょ？",
-  "en": "",
+  "en": "What's this, keeping secrets? ...Oh, you were thinking something pervy again, weren't you?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-96",
   "jp": "ち、違うって！\\nつーか、『また』ってなんだよ、『また』って！？",
-  "en": "",
+  "en": "N-No, I wasn't! And what do you mean, 'again'!? 'Again'!?",
   "box": "message"
  },
  {
   "id": "ev0061-97",
   "jp": "ふふっ、冗談冗談。",
-  "en": "",
+  "en": "Hehe, just kidding, just kidding.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-99",
   "jp": "ったく、もう。",
-  "en": "",
+  "en": "Oh, for crying out loud.",
   "box": "message"
  },
  {
   "id": "ev0061-100",
   "jp": "涼花の笑顔が見られて‥‥かな。",
-  "en": "",
+  "en": "That I got to see you smile, Suzuka... I guess.",
   "box": "message"
  },
  {
   "id": "ev0061-101",
   "jp": "そんなに私、暗かった‥‥？",
-  "en": "",
+  "en": "Was I really that gloomy...?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-103",
   "jp": "そりゃあまあ、タテ線入った背景が見えたくらい。",
-  "en": "",
+  "en": "Well, yeah. I could practically see those gloomy vertical lines behind you, like in a manga.",
   "box": "message"
  },
  {
   "id": "ev0061-104",
   "jp": "それほどに！？",
-  "en": "",
+  "en": "That bad!?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-106",
   "jp": "まあ、今は戻ったけどね。",
-  "en": "",
+  "en": "Well, you're back to normal now, though.",
   "box": "message"
  },
  {
   "id": "ev0061-107",
   "jp": "さて、なんでしょう？\\n（笑顔が見られて、なんて言えるわけないよな。）",
-  "en": "",
+  "en": "Well now, what could it be? (As if I could tell her it's because I got to see her smile.)",
   "box": "message"
  },
  {
   "id": "ev0061-108",
   "jp": "う～ん‥‥。\\nあ、騎馬戦で活躍できたことでしょ？",
-  "en": "",
+  "en": "Hmm... Oh, is it because you did so well in the cavalry battle?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-110",
   "jp": "この学園の子、みんな運動神経いいからねえ。\\n他の競技じゃ勝てなかったんだね、わかるわかる。",
-  "en": "",
+  "en": "Everyone at this academy is so athletic, after all. You couldn't win any of the other events, huh? I get it, I get it.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-112",
   "jp": "‥‥‥‥。\\n（鋭い。つーか、鋭すぎて少しムカつく。）",
-  "en": "",
+  "en": "... (She's sharp. Actually, she's so sharp it's a little annoying.)",
   "box": "message"
  },
  {
   "id": "ev0061-113",
   "jp": "さて、いつまでも余韻に浸ってたってしょうがない。\\nそろそろ寮に戻ろっか。",
-  "en": "",
+  "en": "Well, we can't just sit here basking in the afterglow forever. Shall we head back to the dorms?",
   "box": "message"
  },
  {
   "id": "ev0061-114",
   "jp": "うん。カラスも鳴いてるしね。",
-  "en": "",
+  "en": "Yeah. The crows are cawing, too. Time to go home.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0061-116",
   "jp": "（こうして体育祭は終わっていった。）",
-  "en": "",
+  "en": "(And so the sports festival came to an end.)",
   "box": "message"
  },
  {
   "id": "ev0061-117",
   "jp": "（なにはともあれ、久々に涼花の笑顔が見られて\\n　ほんとによかった。）",
-  "en": "",
+  "en": "(In any case, I'm really glad I got to see Suzuka smile again after all this time.)",
   "box": "message"
  },
  {
   "id": "ev0061-119",
   "jp": "日頃の体力向上の努力を認められ、\\n学園からＣＶＰを授与された。",
-  "en": "",
+  "en": "In recognition of your daily efforts to raise your Stamina, the academy awarded you CVP.",
   "box": "message"
  },
  {
   "id": "ev0061-262",
   "jp": "なんでもない",
-  "en": "",
+  "en": "It's nothing",
   "box": "choice"
  },
  {
   "id": "ev0061-263",
   "jp": "涼花の笑顔が見られて",
-  "en": "",
+  "en": "I got to see you smile, Suzuka",
   "box": "choice"
  },
  {
   "id": "ev0061-264",
   "jp": "さて、なんでしょう？",
-  "en": "",
+  "en": "What could it be?",
   "box": "choice"
  }
 ]

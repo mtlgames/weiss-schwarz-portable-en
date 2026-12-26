@@ -147,3 +147,10 @@ shop_macsub	FiraSansCondensed-ExtraBoldItalic.ttf	-	15	#101010	#ffffff	2	c
 shop_macsubred	FiraSansCondensed-ExtraBoldItalic.ttf	-	15	#e00818	#ffffff	2	c
 battle_a_cgreen	Grenze-Italic-wght.ttf	900	32	#f4fff0>#80d880	#102010/#60a060	1.5/0.8	c
 battle_a_ccyan	Grenze-Italic-wght.ttf	900	32	#d0ffff>#40c0c8	#101818/#a0b8c0	1.5/0.8	c
+shop_macf	FiraSansCondensed-ExtraBoldItalic.ttf	-	80	#f00818>#901820	#ffffff	2	c
+battle_a_n10469	Grenze-Italic-wght.ttf	800	28	#ff1860>#700020	#200006	2	c
+battle_a_n11057	Grenze-Italic-wght.ttf	800	28	#ff8a10>#ff4810	#ffffff/#ffb020/#fff0d0	1.2/1.2/0.8	c
+battle_a_n11057s	Grenze-Italic-wght.ttf	800	28	#ffa810>#ff7800	#ffffff/#ffb820/#fff4d0	1.2/1.2/0.8	c
+battle_a_n11259	Grenze-Italic-wght.ttf	800	28	#ff1810>#e80800	#ffffff/#000000	0.8/2.2	c
+battle_a_n3440	Grenze-Italic-wght.ttf	800	28	#ffffff>#90a8e0	#101420	2	c
+battle_a_n3644	Grenze-Italic-wght.ttf	800	28	#ffffff>#c8c8c8	#181818/#909090	1.5/0.8	c

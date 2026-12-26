@@ -417,19 +417,217 @@
 5916_96F6C	0,6,16,52	90	shop_side	Deck	alpha
 997_79214	0,0,16,64	90	shop_side	Binder	alpha
 # series logos: Lyrical Nanoha (A's and StrikerS stay)
-997_2E0680	68,42,64,30	0	shop_logostar		like:#e60028,#ffffff,#a85058,#d8a0a0
-997_2E0680	26,40,44,29	0	shop_logostar		#00000000
+997_2E0680	24,37,108,32	0	shop_logostar		#00000000
+997_2E0680	132,37,6,14	0	shop_logostar		#00000000
+997_2E0680	87,37,51,1	0	shop_logostar		#f39a1c
+997_2E0680	89,37,47,1	0	shop_logostar		#fff4e0
+997_2E0680	91,37,43,1	0	shop_logostar		#f39a1c
+997_2E0680	94,37,37,1	0	shop_logostar		#ffd23c
+997_2E0680	84,38,53,1	0	shop_logostar		#f39a1c
+997_2E0680	86,38,49,1	0	shop_logostar		#fff4e0
+997_2E0680	88,38,45,1	0	shop_logostar		#f39a1c
+997_2E0680	91,38,39,1	0	shop_logostar		#ffd23c
+997_2E0680	80,39,57,1	0	shop_logostar		#f39a1c
+997_2E0680	82,39,53,1	0	shop_logostar		#fff4e0
+997_2E0680	84,39,49,1	0	shop_logostar		#f39a1c
+997_2E0680	87,39,43,1	0	shop_logostar		#ffd23c
+997_2E0680	77,40,59,1	0	shop_logostar		#f39a1c
+997_2E0680	79,40,55,1	0	shop_logostar		#fff4e0
+997_2E0680	81,40,51,1	0	shop_logostar		#f39a1c
+997_2E0680	84,40,45,1	0	shop_logostar		#ffd23c
+997_2E0680	74,41,61,1	0	shop_logostar		#f39a1c
+997_2E0680	76,41,57,1	0	shop_logostar		#fff4e0
+997_2E0680	78,41,53,1	0	shop_logostar		#f39a1c
+997_2E0680	81,41,47,1	0	shop_logostar		#ffd23c
+997_2E0680	70,42,64,1	0	shop_logostar		#f39a1c
+997_2E0680	72,42,60,1	0	shop_logostar		#fff4e0
+997_2E0680	74,42,56,1	0	shop_logostar		#f39a1c
+997_2E0680	77,42,50,1	0	shop_logostar		#ffd23c
+997_2E0680	67,43,67,1	0	shop_logostar		#f39a1c
+997_2E0680	69,43,63,1	0	shop_logostar		#fff4e0
+997_2E0680	71,43,59,1	0	shop_logostar		#f39a1c
+997_2E0680	74,43,53,1	0	shop_logostar		#ffd23c
+997_2E0680	65,44,68,1	0	shop_logostar		#f39a1c
+997_2E0680	67,44,64,1	0	shop_logostar		#fff4e0
+997_2E0680	69,44,60,1	0	shop_logostar		#f39a1c
+997_2E0680	72,44,54,1	0	shop_logostar		#ffd23c
+997_2E0680	66,45,66,1	0	shop_logostar		#f39a1c
+997_2E0680	68,45,62,1	0	shop_logostar		#fff4e0
+997_2E0680	70,45,58,1	0	shop_logostar		#f39a1c
+997_2E0680	73,45,52,1	0	shop_logostar		#ffd23c
+997_2E0680	67,46,65,1	0	shop_logostar		#f39a1c
+997_2E0680	69,46,61,1	0	shop_logostar		#fff4e0
+997_2E0680	71,46,57,1	0	shop_logostar		#f39a1c
+997_2E0680	74,46,51,1	0	shop_logostar		#ffd23c
+997_2E0680	68,47,63,1	0	shop_logostar		#f39a1c
+997_2E0680	70,47,59,1	0	shop_logostar		#fff4e0
+997_2E0680	72,47,55,1	0	shop_logostar		#f39a1c
+997_2E0680	75,47,49,1	0	shop_logostar		#ffd23c
+997_2E0680	69,48,61,1	0	shop_logostar		#f39a1c
+997_2E0680	71,48,57,1	0	shop_logostar		#fff4e0
+997_2E0680	73,48,53,1	0	shop_logostar		#f39a1c
+997_2E0680	76,48,47,1	0	shop_logostar		#ffd23c
+997_2E0680	70,49,60,1	0	shop_logostar		#f39a1c
+997_2E0680	72,49,56,1	0	shop_logostar		#fff4e0
+997_2E0680	74,49,52,1	0	shop_logostar		#f39a1c
+997_2E0680	77,49,46,1	0	shop_logostar		#ffd23c
+997_2E0680	71,50,58,1	0	shop_logostar		#f39a1c
+997_2E0680	73,50,54,1	0	shop_logostar		#fff4e0
+997_2E0680	75,50,50,1	0	shop_logostar		#f39a1c
+997_2E0680	78,50,44,1	0	shop_logostar		#ffd23c
+997_2E0680	72,51,56,1	0	shop_logostar		#f39a1c
+997_2E0680	74,51,52,1	0	shop_logostar		#fff4e0
+997_2E0680	76,51,48,1	0	shop_logostar		#f39a1c
+997_2E0680	79,51,42,1	0	shop_logostar		#ffd23c
+997_2E0680	72,52,56,1	0	shop_logostar		#f39a1c
+997_2E0680	74,52,52,1	0	shop_logostar		#fff4e0
+997_2E0680	76,52,48,1	0	shop_logostar		#f39a1c
+997_2E0680	79,52,42,1	0	shop_logostar		#ffd23c
+997_2E0680	73,53,56,1	0	shop_logostar		#f39a1c
+997_2E0680	75,53,52,1	0	shop_logostar		#fff4e0
+997_2E0680	77,53,48,1	0	shop_logostar		#f39a1c
+997_2E0680	80,53,42,1	0	shop_logostar		#ffd23c
+997_2E0680	74,54,55,1	0	shop_logostar		#f39a1c
+997_2E0680	76,54,51,1	0	shop_logostar		#fff4e0
+997_2E0680	78,54,47,1	0	shop_logostar		#f39a1c
+997_2E0680	81,54,41,1	0	shop_logostar		#ffd23c
+997_2E0680	75,55,54,1	0	shop_logostar		#f39a1c
+997_2E0680	77,55,50,1	0	shop_logostar		#fff4e0
+997_2E0680	79,55,46,1	0	shop_logostar		#f39a1c
+997_2E0680	82,55,40,1	0	shop_logostar		#ffd23c
+997_2E0680	76,56,54,1	0	shop_logostar		#f39a1c
+997_2E0680	78,56,50,1	0	shop_logostar		#fff4e0
+997_2E0680	80,56,46,1	0	shop_logostar		#f39a1c
+997_2E0680	83,56,40,1	0	shop_logostar		#ffd23c
+997_2E0680	77,57,53,1	0	shop_logostar		#f39a1c
+997_2E0680	79,57,49,1	0	shop_logostar		#fff4e0
+997_2E0680	81,57,45,1	0	shop_logostar		#f39a1c
+997_2E0680	84,57,39,1	0	shop_logostar		#ffd23c
+997_2E0680	78,58,52,1	0	shop_logostar		#f39a1c
+997_2E0680	80,58,48,1	0	shop_logostar		#fff4e0
+997_2E0680	82,58,44,1	0	shop_logostar		#f39a1c
+997_2E0680	85,58,38,1	0	shop_logostar		#ffd23c
+997_2E0680	79,59,52,1	0	shop_logostar		#f39a1c
+997_2E0680	81,59,48,1	0	shop_logostar		#fff4e0
+997_2E0680	83,59,44,1	0	shop_logostar		#f39a1c
+997_2E0680	86,59,38,1	0	shop_logostar		#ffd23c
+997_2E0680	79,60,52,1	0	shop_logostar		#f39a1c
+997_2E0680	81,60,48,1	0	shop_logostar		#fff4e0
+997_2E0680	83,60,44,1	0	shop_logostar		#f39a1c
+997_2E0680	86,60,38,1	0	shop_logostar		#ffd23c
+997_2E0680	80,61,51,1	0	shop_logostar		#f39a1c
+997_2E0680	82,61,47,1	0	shop_logostar		#fff4e0
+997_2E0680	84,61,43,1	0	shop_logostar		#f39a1c
+997_2E0680	87,61,37,1	0	shop_logostar		#ffd23c
+997_2E0680	81,62,51,1	0	shop_logostar		#f39a1c
+997_2E0680	83,62,47,1	0	shop_logostar		#fff4e0
+997_2E0680	85,62,43,1	0	shop_logostar		#f39a1c
+997_2E0680	88,62,37,1	0	shop_logostar		#ffd23c
+997_2E0680	82,63,50,1	0	shop_logostar		#f39a1c
+997_2E0680	84,63,46,1	0	shop_logostar		#fff4e0
+997_2E0680	86,63,42,1	0	shop_logostar		#f39a1c
+997_2E0680	89,63,36,1	0	shop_logostar		#ffd23c
+997_2E0680	83,64,49,1	0	shop_logostar		#f39a1c
+997_2E0680	85,64,45,1	0	shop_logostar		#fff4e0
+997_2E0680	87,64,41,1	0	shop_logostar		#f39a1c
+997_2E0680	90,64,35,1	0	shop_logostar		#ffd23c
+997_2E0680	84,65,49,1	0	shop_logostar		#f39a1c
+997_2E0680	86,65,45,1	0	shop_logostar		#fff4e0
+997_2E0680	88,65,41,1	0	shop_logostar		#f39a1c
+997_2E0680	91,65,35,1	0	shop_logostar		#ffd23c
+997_2E0680	85,66,48,1	0	shop_logostar		#f39a1c
+997_2E0680	87,66,44,1	0	shop_logostar		#fff4e0
+997_2E0680	89,66,40,1	0	shop_logostar		#f39a1c
+997_2E0680	92,66,34,1	0	shop_logostar		#ffd23c
+997_2E0680	86,67,47,1	0	shop_logostar		#f39a1c
+997_2E0680	88,67,43,1	0	shop_logostar		#fff4e0
+997_2E0680	90,67,39,1	0	shop_logostar		#f39a1c
+997_2E0680	93,67,33,1	0	shop_logostar		#ffd23c
+997_2E0680	86,68,48,1	0	shop_logostar		#f39a1c
+997_2E0680	88,68,44,1	0	shop_logostar		#fff4e0
+997_2E0680	90,68,40,1	0	shop_logostar		#f39a1c
+997_2E0680	93,68,34,1	0	shop_logostar		#ffd23c
 997_2E0680	26,41,46,14	0	shop_logoblue	Magical Girl	none
 997_2E0680	26,55,46,14	0	shop_logogold	Lyrical	none
-997_2E0680	68,42,66,30	0	shop_logored	Nanoha	none
-997_2E0680	114,94,54,18	0	shop_logostar		like:#f02840,#ffffff,#c07078,#e0b0b0
-997_2E0680	84,93,30,19	0	shop_logostar		#00000000
+997_2E0680	68,40,66,30	0	shop_logored	Nanoha	none
+997_2E0680	74,92,96,18	0	shop_logostar		#00000000
+997_2E0680	114,92,13,1	0	shop_logostar		#f39a1c
+997_2E0680	116,92,9,1	0	shop_logostar		#fff4e0
+997_2E0680	118,92,5,1	0	shop_logostar		#f39a1c
+997_2E0680	112,93,17,1	0	shop_logostar		#f39a1c
+997_2E0680	114,93,13,1	0	shop_logostar		#fff4e0
+997_2E0680	116,93,9,1	0	shop_logostar		#f39a1c
+997_2E0680	119,93,3,1	0	shop_logostar		#ffd23c
+997_2E0680	108,94,25,1	0	shop_logostar		#f39a1c
+997_2E0680	110,94,21,1	0	shop_logostar		#fff4e0
+997_2E0680	112,94,17,1	0	shop_logostar		#f39a1c
+997_2E0680	115,94,11,1	0	shop_logostar		#ffd23c
+997_2E0680	105,95,31,1	0	shop_logostar		#f39a1c
+997_2E0680	107,95,27,1	0	shop_logostar		#fff4e0
+997_2E0680	109,95,23,1	0	shop_logostar		#f39a1c
+997_2E0680	112,95,17,1	0	shop_logostar		#ffd23c
+997_2E0680	101,96,39,1	0	shop_logostar		#f39a1c
+997_2E0680	103,96,35,1	0	shop_logostar		#fff4e0
+997_2E0680	105,96,31,1	0	shop_logostar		#f39a1c
+997_2E0680	108,96,25,1	0	shop_logostar		#ffd23c
+997_2E0680	100,97,42,1	0	shop_logostar		#f39a1c
+997_2E0680	102,97,38,1	0	shop_logostar		#fff4e0
+997_2E0680	104,97,34,1	0	shop_logostar		#f39a1c
+997_2E0680	107,97,28,1	0	shop_logostar		#ffd23c
+997_2E0680	101,98,39,1	0	shop_logostar		#f39a1c
+997_2E0680	103,98,35,1	0	shop_logostar		#fff4e0
+997_2E0680	105,98,31,1	0	shop_logostar		#f39a1c
+997_2E0680	108,98,25,1	0	shop_logostar		#ffd23c
+997_2E0680	102,99,38,1	0	shop_logostar		#f39a1c
+997_2E0680	104,99,34,1	0	shop_logostar		#fff4e0
+997_2E0680	106,99,30,1	0	shop_logostar		#f39a1c
+997_2E0680	109,99,24,1	0	shop_logostar		#ffd23c
+997_2E0680	104,100,34,1	0	shop_logostar		#f39a1c
+997_2E0680	106,100,30,1	0	shop_logostar		#fff4e0
+997_2E0680	108,100,26,1	0	shop_logostar		#f39a1c
+997_2E0680	111,100,20,1	0	shop_logostar		#ffd23c
+997_2E0680	105,101,33,1	0	shop_logostar		#f39a1c
+997_2E0680	107,101,29,1	0	shop_logostar		#fff4e0
+997_2E0680	109,101,25,1	0	shop_logostar		#f39a1c
+997_2E0680	112,101,19,1	0	shop_logostar		#ffd23c
+997_2E0680	106,102,30,1	0	shop_logostar		#f39a1c
+997_2E0680	108,102,26,1	0	shop_logostar		#fff4e0
+997_2E0680	110,102,22,1	0	shop_logostar		#f39a1c
+997_2E0680	113,102,16,1	0	shop_logostar		#ffd23c
+997_2E0680	108,103,28,1	0	shop_logostar		#f39a1c
+997_2E0680	110,103,24,1	0	shop_logostar		#fff4e0
+997_2E0680	112,103,20,1	0	shop_logostar		#f39a1c
+997_2E0680	115,103,14,1	0	shop_logostar		#ffd23c
+997_2E0680	109,104,25,1	0	shop_logostar		#f39a1c
+997_2E0680	111,104,21,1	0	shop_logostar		#fff4e0
+997_2E0680	113,104,17,1	0	shop_logostar		#f39a1c
+997_2E0680	116,104,11,1	0	shop_logostar		#ffd23c
+997_2E0680	110,105,24,1	0	shop_logostar		#f39a1c
+997_2E0680	112,105,20,1	0	shop_logostar		#fff4e0
+997_2E0680	114,105,16,1	0	shop_logostar		#f39a1c
+997_2E0680	117,105,10,1	0	shop_logostar		#ffd23c
+997_2E0680	111,106,24,1	0	shop_logostar		#f39a1c
+997_2E0680	113,106,20,1	0	shop_logostar		#fff4e0
+997_2E0680	115,106,16,1	0	shop_logostar		#f39a1c
+997_2E0680	118,106,10,1	0	shop_logostar		#ffd23c
+997_2E0680	110,107,25,1	0	shop_logostar		#f39a1c
+997_2E0680	112,107,21,1	0	shop_logostar		#fff4e0
+997_2E0680	114,107,17,1	0	shop_logostar		#f39a1c
+997_2E0680	117,107,11,1	0	shop_logostar		#ffd23c
+997_2E0680	110,108,25,1	0	shop_logostar		#f39a1c
+997_2E0680	112,108,21,1	0	shop_logostar		#fff4e0
+997_2E0680	114,108,17,1	0	shop_logostar		#f39a1c
+997_2E0680	117,108,11,1	0	shop_logostar		#ffd23c
+997_2E0680	110,109,26,1	0	shop_logostar		#f39a1c
+997_2E0680	112,109,22,1	0	shop_logostar		#fff4e0
+997_2E0680	114,109,18,1	0	shop_logostar		#f39a1c
+997_2E0680	117,109,12,1	0	shop_logostar		#ffd23c
 997_2E0680	70,92,44,10	0	shop_logoblue	Magical Girl	none
-997_2E0680	70,102,44,10	0	shop_logogold	Lyrical	none
-997_2E0680	112,93,58,19	0	shop_logored	Nanoha	none
+997_2E0680	70,101,44,10	0	shop_logogold	Lyrical	none
+997_2E0680	112,92,58,18	0	shop_logored	Nanoha	none
 # Haruhi
 997_2F0BD0	92,0,60,214	0	shop_logostar		alpha
-997_2F0BD0	99,2,46,208	90	shop_haruhi	The Melancholy of|Haruhi Suzumiya	none
+997_2F0BD0	95,2,56,208	90	shop_haruhi	The Melancholy of|Haruhi Suzumiya	none
 997_2F0BD0	92,216,60,40	0	shop_logostar		alpha
 # Index and Railgun
 997_301120	0,0,256,256	0	shop_logostar		#00000000
@@ -438,27 +636,116 @@
 997_301120	8,116,240,40	0	shop_railgun	A Certain Scientific	none
 997_301120	8,156,240,46	0	shop_railgunbig	Railgun	none
 # Angel Beats! and Kud Wafter: only the kana
-997_311670	164,80,47,8	0	shop_logostar		like:#ffffff,#f0b0b8
-997_311670	40,146,148,42	0	shop_logostar		like:#f0a860,#f8c0a0,#a0c860,#80b8e0,#e898b8,#ffffff
+997_311670	160,80,49,7	0	shop_logostar		#c01018
+997_311670	80,146,96,49	0	shop_logostar		#00000000
+997_311670	53,152,14,1	0	shop_logostar		#e0b08c
+997_311670	50,153,20,1	0	shop_logostar		#e0b08c
+997_311670	48,154,24,1	0	shop_logostar		#e0b08c
+997_311670	47,155,26,1	0	shop_logostar		#e0b08c
+997_311670	45,156,30,1	0	shop_logostar		#e0b08c
+997_311670	44,157,32,1	0	shop_logostar		#e0b08c
+997_311670	43,158,34,1	0	shop_logostar		#e0b08c
+997_311670	43,159,34,1	0	shop_logostar		#e0b08c
+997_311670	42,160,36,1	0	shop_logostar		#e0b08c
+997_311670	42,161,36,1	0	shop_logostar		#e0b08c
+997_311670	41,162,38,1	0	shop_logostar		#e0b08c
+997_311670	41,163,38,1	0	shop_logostar		#e0b08c
+997_311670	41,164,38,1	0	shop_logostar		#e0b08c
+997_311670	41,165,38,1	0	shop_logostar		#e0b08c
+997_311670	41,166,38,1	0	shop_logostar		#e0b08c
+997_311670	41,167,38,1	0	shop_logostar		#e0b08c
+997_311670	42,168,36,1	0	shop_logostar		#e0b08c
+997_311670	42,169,36,1	0	shop_logostar		#e0b08c
+997_311670	43,170,34,1	0	shop_logostar		#e0b08c
+997_311670	43,171,34,1	0	shop_logostar		#e0b08c
+997_311670	44,172,32,1	0	shop_logostar		#e0b08c
+997_311670	45,173,30,1	0	shop_logostar		#e0b08c
+997_311670	47,174,26,1	0	shop_logostar		#e0b08c
+997_311670	48,175,24,1	0	shop_logostar		#e0b08c
+997_311670	50,176,20,1	0	shop_logostar		#e0b08c
+997_311670	53,177,14,1	0	shop_logostar		#e0b08c
+997_311670	176,151,30,30	0	shop_logostar		#00000000
+997_311670	176,181,12,14	0	shop_logostar		#00000000
 997_311670	0,214,256,42	0	shop_logostar		#00000000
-# Fate: only the kana
-997_321BC0	66,95,54,10	0	shop_logostar		like:#c02838,#c86068
-997_321BC0	84,183,82,11	0	shop_logostar		like:#c02838,#c86068
-# THE IDOLM@STER and Dearly Stars: only the kana
+# Fate: only the kana and its reflection
+997_321BC0	123,182,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	66,94,56,12	0	shop_logostar		#00000000
+997_321BC0	66,94,56,1	0	shop_logostar		#e4e6ead7
+997_321BC0	66,95,56,1	0	shop_logostar		#e4e6eab8
+997_321BC0	66,96,56,1	0	shop_logostar		#e4e6ea9a
+997_321BC0	67,97,54,1	0	shop_logostar		#e4e6ea7e
+997_321BC0	68,98,52,1	0	shop_logostar		#e4e6ea64
+997_321BC0	70,99,48,1	0	shop_logostar		#e4e6ea4c
+997_321BC0	72,100,44,1	0	shop_logostar		#e4e6ea36
+997_321BC0	74,101,40,1	0	shop_logostar		#e4e6ea23
+997_321BC0	76,102,36,1	0	shop_logostar		#e4e6ea13
+997_321BC0	79,103,30,1	0	shop_logostar		#e4e6ea07
+997_321BC0	84,182,84,12	0	shop_logostar		#00000000
+997_321BC0	84,182,84,1	0	shop_logostar		#e4e6ead7
+997_321BC0	84,183,84,1	0	shop_logostar		#e4e6eab8
+997_321BC0	84,184,84,1	0	shop_logostar		#e4e6ea9a
+997_321BC0	85,185,82,1	0	shop_logostar		#e4e6ea7e
+997_321BC0	86,186,80,1	0	shop_logostar		#e4e6ea64
+997_321BC0	88,187,76,1	0	shop_logostar		#e4e6ea4c
+997_321BC0	90,188,72,1	0	shop_logostar		#e4e6ea36
+997_321BC0	92,189,68,1	0	shop_logostar		#e4e6ea23
+997_321BC0	94,190,64,1	0	shop_logostar		#e4e6ea13
+997_321BC0	97,191,58,1	0	shop_logostar		#e4e6ea07
+997_321BC0	124,182,11,1	0	shop_logostar		#98000a
+997_321BC0	135,182,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	122,183,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	123,183,11,1	0	shop_logostar		#92000a
+997_321BC0	134,183,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	121,184,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	122,184,11,1	0	shop_logostar		#8c000a
+997_321BC0	133,184,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	120,185,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	121,185,11,1	0	shop_logostar		#86000a
+997_321BC0	132,185,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	119,186,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	120,186,11,1	0	shop_logostar		#80000a
+997_321BC0	131,186,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	119,187,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	120,187,11,1	0	shop_logostar		#7a000a
+997_321BC0	131,187,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	118,188,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	119,188,11,1	0	shop_logostar		#74000a
+997_321BC0	130,188,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	117,189,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	118,189,11,1	0	shop_logostar		#6e000a
+997_321BC0	129,189,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	116,190,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	117,190,11,1	0	shop_logostar		#68000a
+997_321BC0	128,190,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	115,191,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	116,191,11,1	0	shop_logostar		#62000a
+997_321BC0	127,191,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	115,192,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	116,192,11,1	0	shop_logostar		#5c000a
+997_321BC0	127,192,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	114,193,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	115,193,11,1	0	shop_logostar		#56000a
+997_321BC0	126,193,1,1	0	shop_logostar		#b0a0a8
+997_321BC0	82,231,90,11	0	shop_logostar		rows
+# THE IDOLM@STER and Dearly Stars: only the kana and its reflection
 997_332110	54,72,45,11	0	shop_logostar		copy:176,72
 997_332110	99,72,45,11	0	shop_logostar		copy:176,72
 997_332110	92,114,34,8	0	shop_logostar		copy:172,114
 997_332110	126,114,30,8	0	shop_logostar		copy:172,114
-997_332110	127,143,104,12	0	shop_logostar		like:#ffe850,#ffb830,#fff0a0,#ff8820
+997_332110	128,143,101,11	0	shop_logostar		#101010
+997_332110	130,147,97,3	0	shop_logostar		#ffa820
+997_332110	0,243,256,13	0	shop_logostar		#00000000
 # Milky Holmes
 997_342660	0,0,256,256	0	shop_logostar		#00000000
 997_342660	22,64,212,30	0	shop_milky	Detective Opera	none
 997_342660	14,96,228,52	0	shop_milkybig	Milky Holmes	none
 # Macross Frontier the Movie, both films
 997_352BB0	0,0,256,256	0	shop_logostar		#00000000
+997_352BB0	80,40,90,66	0	shop_macf	F	none
 997_352BB0	20,38,110,20	0	shop_macmovie	The Movie	none
 997_352BB0	11,58,202,34	0	shop_macross	Macross Frontier	none
 997_352BB0	60,93,152,18	0	shop_macsub	~The False Songstress~	none
+997_352BB0	107,121,90,66	0	shop_macf	F	none
 997_352BB0	47,119,110,20	0	shop_macmovie	The Movie	none
 997_352BB0	38,139,202,34	0	shop_macross	Macross Frontier	none
 997_352BB0	87,174,152,18	0	shop_macsubred	~The Wings of Goodbye~	none

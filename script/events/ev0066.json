@@ -2,281 +2,281 @@
  {
   "id": "ev0066-22",
   "jp": "（僕や焔花たちは元より、{kishi}たちも\\n　今ではすっかり体調も元通りに回復していた。）",
-  "en": "",
+  "en": "(Honoka and the rest of us had made a full recovery, of course, and by now so had {kishi} and the others.)",
   "box": "message"
  },
  {
   "id": "ev0066-23",
   "jp": "（涼花の入学は認められ、今まで涼花を名乗っていた\\n　焔花は本来の自分として過ごせるようになった。）",
-  "en": "",
+  "en": "(Suzuka was admitted to the school, and Honoka, who'd gone by Suzuka's name until now, got to live as her true self.)",
   "box": "message"
  },
  {
   "id": "ev0066-24",
   "jp": "（最初はかなり混乱してたけど、\\n　まあ、それもだいぶ落ち着いてきた。）",
-  "en": "",
+  "en": "(It was pretty confusing at first, but well, things have mostly settled down by now.)",
   "box": "message"
  },
  {
   "id": "ev0066-25",
   "jp": "（しかし、いいことばかりじゃなかった‥‥。）",
-  "en": "",
+  "en": "(But it wasn't all good news...)",
   "box": "message"
  },
  {
   "id": "ev0066-26",
   "jp": "（あの戦いで使い果たしたのか、涼花と焔花の\\n　異能のチカラは、そのほとんどが失われた。）",
-  "en": "",
+  "en": "(Maybe they used it all up in that battle, but Suzuka and Honoka lost nearly all the power of their Gifts.)",
   "box": "message"
  },
  {
   "id": "ev0066-27",
   "jp": "（学園専属のドクターによれば、一時的な消失で、\\n　時間の経過と共に戻るだろうって話だ。）",
-  "en": "",
+  "en": "(According to the academy's own doctor, the loss is temporary, and it should come back as time goes by.)",
   "box": "message"
  },
  {
   "id": "ev0066-28",
   "jp": "（でも、そんなチカラを必要としない平和な世界を\\n　ふたりには歩いてもらいたいな‥‥。）",
-  "en": "",
+  "en": "(But I'd like the two of them to walk through a peaceful world, one where they don't need that kind of power...)",
   "box": "message"
  },
  {
   "id": "ev0066-30",
   "jp": "お待たせー♪",
-  "en": "",
+  "en": "Sorry for the wait! ♪",
   "box": "message",
   "speaker": "ふたり"
  },
  {
   "id": "ev0066-32",
   "jp": "で、どうする？\\n外出許可は３人分取っておいたけど、どこ行こっか？",
-  "en": "",
+  "en": "So, what's the plan? I got us permission to leave campus for three. Where do you want to go?",
   "box": "message"
  },
  {
   "id": "ev0066-34",
   "jp": "うーん、そうだねえ。\\n小さい頃、カピバラを見た動物園は？",
-  "en": "",
+  "en": "Hmm, let me think. How about the zoo where we saw the capybara when we were little?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0066-37",
   "jp": "私は遊園地がいいなあ。\\nまだ{given}くんと行ったことないし。",
-  "en": "",
+  "en": "I'd rather go to an amusement park. I haven't been to one with you yet, {given}-kun.",
   "box": "message",
   "speaker": "焔花"
  },
  {
   "id": "ev0066-39",
   "jp": "遊園地かあ‥‥。\\nうん、そうだね。みんなで遊園地ってのもいいね。",
-  "en": "",
+  "en": "An amusement park, huh... Yeah, you're right. All of us at an amusement park sounds nice, too.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0066-41",
   "jp": "{given}くんもそれでいいかなあ？",
-  "en": "",
+  "en": "Is that okay with you too, {given}-kun?",
   "box": "message",
   "speaker": "焔花"
  },
  {
   "id": "ev0066-43",
   "jp": "うん、いいよ。動物園は去年行ったしね。",
-  "en": "",
+  "en": "Yeah, sounds good. I already went to the zoo last year, anyway.",
   "box": "message"
  },
  {
   "id": "ev0066-44",
   "jp": "えっ、誰と行ったの？",
-  "en": "",
+  "en": "Huh? Who did you go with?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0066-46",
   "jp": "えーと、焔花だけど。",
-  "en": "",
+  "en": "Umm, with Honoka.",
   "box": "message"
  },
  {
   "id": "ev0066-47",
   "jp": "ちょっと焔花。そんな話、私にしなかったよね？",
-  "en": "",
+  "en": "Hold on, Honoka. You never told me about that, did you?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0066-49",
   "jp": "そ、そうだったっけ？　あは、あはは‥‥。",
-  "en": "",
+  "en": "D-Didn't I? Aha, ahaha...",
   "box": "message",
   "speaker": "焔花"
  },
  {
   "id": "ev0066-51",
   "jp": "ぷくく‥‥。",
-  "en": "",
+  "en": "Pfft... Heheh...",
   "box": "message"
  },
  {
   "id": "ev0066-52",
   "jp": "なに笑ってるの、{given}くん？",
-  "en": "",
+  "en": "What are you laughing at, {given}-kun?",
   "box": "message",
   "speaker": "ふたり"
  },
  {
   "id": "ev0066-54",
   "jp": "いや、双子でもけっこう違うんだなって思ってさ。",
-  "en": "",
+  "en": "Oh, I was just thinking you two are pretty different, even for twins.",
   "box": "message"
  },
  {
   "id": "ev0066-55",
   "jp": "そ、そうかなあ？",
-  "en": "",
+  "en": "Y-You think so?",
   "box": "message",
   "speaker": "ふたり"
  },
  {
   "id": "ev0066-57",
   "jp": "じゃあさ、私とお姉ちゃん、どっちがタイプ？",
-  "en": "",
+  "en": "Okay, then which one of us is your type? Me, or my big sister?",
   "box": "message",
   "speaker": "焔花"
  },
  {
   "id": "ev0066-59",
   "jp": "ええっ！？",
-  "en": "",
+  "en": "Whaaat!?",
   "box": "message"
  },
  {
   "id": "ev0066-60",
   "jp": "もしもふたりからプロポーズとかされたら、\\nどっちを選ぶのかなあ？",
-  "en": "",
+  "en": "If we both proposed to you, I wonder which one of us you'd choose?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0066-62",
   "jp": "え、えーと‥‥。\\n（なんつー進退窮まる質問すんだよ～！？）",
-  "en": "",
+  "en": "U-Umm... (What kind of no-way-out question is thaaat!?)",
   "box": "message"
  },
  {
   "id": "ev0066-63",
   "jp": "あははっ、困ってる困ってる！",
-  "en": "",
+  "en": "Ahaha, he's squirming, he's squirming!",
   "box": "message",
   "speaker": "焔花"
  },
  {
   "id": "ev0066-65",
   "jp": "うふふっ、そういう困った顔、昔のまんまだねえ。",
-  "en": "",
+  "en": "Hehehe, that troubled look of yours hasn't changed one bit since back then.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0066-67",
   "jp": "な、なんだよ、もう！　僕をからかったな？",
-  "en": "",
+  "en": "C-Come on, you two! You were teasing me, weren't you?",
   "box": "message"
  },
  {
   "id": "ev0066-68",
   "jp": "半分はね。",
-  "en": "",
+  "en": "That was half of it.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0066-70",
   "jp": "もう半分は宿題ってことで！",
-  "en": "",
+  "en": "And the other half is your homework!",
   "box": "message",
   "speaker": "焔花"
  },
  {
   "id": "ev0066-72",
   "jp": "宿題って‥‥。",
-  "en": "",
+  "en": "My homework...?",
   "box": "message"
  },
  {
   "id": "ev0066-73",
   "jp": "ねえ、そんなことより、早く行こっ！",
-  "en": "",
+  "en": "Hey, never mind that, let's hurry up and go!",
   "box": "message",
   "speaker": "焔花"
  },
  {
   "id": "ev0066-75",
   "jp": "ふふっ、{given}くんとの時間、\\n少しでも多く取り戻したいしね！",
-  "en": "",
+  "en": "Hehe, I want to make up for as much lost time with you as I can, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0066-77",
   "jp": "わ、わかったから、そんなに引っ張んなって！！\\n腕が抜けちゃうじゃないか！",
-  "en": "",
+  "en": "O-Okay, I get it, so quit pulling so hard!! You're going to yank my arms off!",
   "box": "message"
  },
  {
   "id": "ev0066-78",
   "jp": "あははは。\\nこのくらいで腕が抜けるほどヤワじゃないでしょ？",
-  "en": "",
+  "en": "Ahahaha. You're not so fragile that this would pull your arms off, are you?",
   "box": "message",
   "speaker": "焔花"
  },
  {
   "id": "ev0066-80",
   "jp": "ヘルト・ゼーレンをやっつけちゃうくらいだものね。",
-  "en": "",
+  "en": "You did beat Held Seelen, after all.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0066-82",
   "jp": "よーし、このまま遊園地まで行っちゃおっか？",
-  "en": "",
+  "en": "All right, why don't we just run all the way to the amusement park like this?",
   "box": "message",
   "speaker": "焔花"
  },
  {
   "id": "ev0066-84",
   "jp": "ふふっ、それもいいかもね。",
-  "en": "",
+  "en": "Hehe, that might be nice, too.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0066-86",
   "jp": "ちょ、ちょっと待ってよ、ふたりとも～～！！",
-  "en": "",
+  "en": "H-Hey, wait a second, you twooo!!",
   "box": "message"
  },
  {
   "id": "ev0066-87",
   "jp": "（こうして、僕たちは\\n　かけがえのない平和な学園生活を手に入れた。）",
-  "en": "",
+  "en": "(And so we won ourselves a peaceful school life, one that nothing could ever replace.)",
   "box": "message"
  },
  {
   "id": "ev0066-88",
   "jp": "（３人の関係は、きっとこのまま、\\n　まったり穏やかに続いていくことだろう。）",
-  "en": "",
+  "en": "(I'm sure things between the three of us will go on just like this, nice and easy.)",
   "box": "message"
  },
  {
   "id": "ev0066-89",
   "jp": "（‥‥宿題提出の日までは。）",
-  "en": "",
+  "en": "(...Until the day my homework's due, that is.)",
   "box": "message"
  }
 ]

@@ -156,13 +156,13 @@
  {
   "id": "ev0219-58",
   "jp": "でも、陽が陰ると途端に寒くなるだろうし、\\nそろそろ行こうか、初詣。",
-  "en": "It'll probably get cold the second the sun goes in, though, so let's get going on that shrine visit.",
+  "en": "It'll get cold the second the sun goes down, so let's get going on our first shrine visit of the year.",
   "box": "message"
  },
  {
   "id": "ev0219-59",
   "jp": "だな。『１年の計は元旦にあり』って言うし、\\nなんとか午前中に済ませようぜ。",
-  "en": "Right. They do say 'New Year's Day is the key to the year,' so let's try to get it done before noon.",
+  "en": "Yeah. They say 'Plan your year on New Year's morning,' so let's try to get it done before noon!",
   "box": "message",
   "speaker": "岸"
  },

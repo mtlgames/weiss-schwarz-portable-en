@@ -2,303 +2,303 @@
  {
   "id": "ev0276-22",
   "jp": "（よし、{eg}を誘ってみよう。）",
-  "en": "",
+  "en": "(All right, I'll try inviting {eg}.)",
   "box": "message"
  },
  {
   "id": "ev0276-26",
   "jp": "おはよう、{eg}。",
-  "en": "",
+  "en": "Good morning, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0276-28",
   "jp": "あっ、はよーっ、{given}さん！\\nねえ、これ見てよ！",
-  "en": "",
+  "en": "Oh, mornin', {given}-san! Hey, look at this!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-30",
   "jp": "これって‥‥ああ、鎧飾りじゃん。\\nへえ、こんなの飾るんだ、この学園って。",
-  "en": "",
+  "en": "Is this...? Oh, it's display armor. Huh, so this academy puts up things like this.",
   "box": "message"
  },
  {
   "id": "ev0276-31",
   "jp": "かっこいいよね、鎧兜って！\\nまさに、日本のナイトって感じ！",
-  "en": "",
+  "en": "Aren't suits of armor cool!? They're like, the Knights of Japan!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-33",
   "jp": "‥‥でも、前に来た時には飾ってなかったような。",
-  "en": "",
+  "en": "...But I don't think it was here the last time I came by.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-35",
   "jp": "端午の節句が近づいた時に飾ったんじゃない？",
-  "en": "",
+  "en": "They probably put it up because Tango no Sekku was getting close.",
   "box": "message"
  },
  {
   "id": "ev0276-36",
   "jp": "タンゴ？　みんなで踊るの？",
-  "en": "",
+  "en": "Tango? Does everybody dance?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-38",
   "jp": "違うよ。子どもに災いが降りかからず、無事に逞しく\\n成長するようにって鎧兜なんかを飾る日だよ。",
-  "en": "",
+  "en": "No. It's Boys' Day, when people display armor and such so children will be kept from harm and grow up strong.",
   "box": "message"
  },
  {
   "id": "ev0276-39",
   "jp": "ちなみに今日がその日。もしかしたら、\\n公園とかでなにかイベントやってるかもね。",
-  "en": "",
+  "en": "And that day happens to be today. There might be some kind of event going on at a park or something.",
   "box": "message"
  },
  {
   "id": "ev0276-40",
   "jp": "なんと、イベントっすか！？\\n行ってみたいナリよ！",
-  "en": "",
+  "en": "Zounds, an event!? Verily, I wish to go!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-42",
   "jp": "じゃ、ちょっと待ってて。\\n今、携帯で調べてみるから。",
-  "en": "",
+  "en": "Okay, hold on a second. I'll look it up on my phone.",
   "box": "message"
  },
  {
   "id": "ev0276-43",
   "jp": "わくわく、わくわく‥‥。",
-  "en": "",
+  "en": "So excited, so excited...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-45",
   "jp": "この近くにある城跡公園で\\n鎧まつりをやってるみたいだよ。",
-  "en": "",
+  "en": "Looks like they're holding an Armor Festival at Castle Ruins Park, near here.",
   "box": "message"
  },
  {
   "id": "ev0276-46",
   "jp": "城跡公園？",
-  "en": "",
+  "en": "Castle Ruins Park?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-48",
   "jp": "あ、そっか。{eg}は土地勘がないんだっけ‥‥。\\nだったら、一緒に行かない？",
-  "en": "",
+  "en": "Oh, right. You don't know your way around here, do you, {eg}...? Then do you want to go together?",
   "box": "message"
  },
  {
   "id": "ev0276-49",
   "jp": "おーっ、行く行く！\\nさっそく準備してくるっす！",
-  "en": "",
+  "en": "Yeaaah, I'm in, I'm in! I'll go get ready right away!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-51",
   "jp": "うん。\\nじゃあ、僕はふたり分の外出届を出してくるよ。",
-  "en": "",
+  "en": "Okay. I'll go hand in requests to leave campus for both of us, then.",
   "box": "message"
  },
  {
   "id": "ev0276-52",
   "jp": "では、１０分後に校門で落ち合いましょうぞ！",
-  "en": "",
+  "en": "Then let us rendezvous at the school gate in 10 minutes' time!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-54",
   "jp": "（あんなに喜んでくれるとは思ってなかったなあ。）",
-  "en": "",
+  "en": "(I didn't expect her to be that happy about it.)",
   "box": "message"
  },
  {
   "id": "ev0276-55",
   "jp": "（公園に来たのはいいけど、\\n　{eg}、トイレからなかなか戻ってこないな。）",
-  "en": "",
+  "en": "(We made it to the park, but {eg} sure is taking a while to come back from the restroom.)",
   "box": "message"
  },
  {
   "id": "ev0276-56",
   "jp": "（‥‥かれこれ１５分か。‥‥まさか‥‥。）",
-  "en": "",
+  "en": "(...It's been about 15 minutes now. ...Don't tell me...)",
   "box": "message"
  },
  {
   "id": "ev0276-57",
   "jp": "（迷子になってるんじゃ‥‥。\\n　職員室探しで迷子になった前科もあるし‥‥。）",
-  "en": "",
+  "en": "(Maybe she got lost... She does have a record of getting lost looking for the faculty room...)",
   "box": "message"
  },
  {
   "id": "ev0276-58",
   "jp": "（ナンパされて、困ってるんじゃ‥‥。\\n　可愛いし、ナイスバディだし‥‥。）",
-  "en": "",
+  "en": "(Maybe some guy's hitting on her and she can't get away... She's cute, and she looks like a model...)",
   "box": "message"
  },
  {
   "id": "ev0276-59",
   "jp": "（紙が切れてて出るに出られない状態とか‥‥？\\n　結構ドジっ子っぽいし、あり得るかも‥‥。）",
-  "en": "",
+  "en": "(Or maybe there's no toilet paper and she can't come out...? She seems pretty clumsy, so it's possible...)",
   "box": "message"
  },
  {
   "id": "ev0276-60",
   "jp": "（こうしちゃいられない。助けに行かないと！）",
-  "en": "",
+  "en": "(I can't just stand around here. I've got to go help her!)",
   "box": "message"
  },
  {
   "id": "ev0276-62",
   "jp": "お待たせーっ！",
-  "en": "",
+  "en": "Thanks for waitiiin'!",
   "box": "message",
   "speaker": "瀬利奈の声"
  },
  {
   "id": "ev0276-64",
   "jp": "あ、{eg}！\\n遅いから心配して‥‥って、ええっ！？",
-  "en": "",
+  "en": "Oh, {eg}! You were taking so long, I got worr... Wait, whaaat!?",
   "box": "message"
  },
  {
   "id": "ev0276-65",
   "jp": "な、なに？　どうしたの、その恰好？",
-  "en": "",
+  "en": "Wh-What's this? What's with that outfit?",
   "box": "message"
  },
  {
   "id": "ev0276-66",
   "jp": "こんなこともあろうかと、\\n故国ロシアからコスプレ用の衣装を持ってきたのサ♪",
-  "en": "",
+  "en": "I thought somethin' like this might happen, so I brought my cosplay costumes from the ol' motherland, Russia♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-68",
   "jp": "コスプレ？\\n‥‥あの大荷物、それが入ってたんだ。",
-  "en": "",
+  "en": "Cosplay? ...So that's what was in all that luggage.",
   "box": "message"
  },
  {
   "id": "ev0276-69",
   "jp": "へえ、細かい所までよくできてるね。",
-  "en": "",
+  "en": "Wow, it's really well made, right down to the little details.",
   "box": "message"
  },
  {
   "id": "ev0276-70",
   "jp": "それは、ゲームの設定に忠実に作ったからね！\\nおかげで何日徹夜したことか‥‥。",
-  "en": "",
+  "en": "That's 'cause I made it faithful to the game's official design! Can't tell ya how many all-nighters I pulled...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-72",
   "jp": "えっ！？　それ、{eg}が作ったの！？",
-  "en": "",
+  "en": "What!? You made that yourself, {eg}!?",
   "box": "message"
  },
  {
   "id": "ev0276-73",
   "jp": "にゃははは、こだわり抜きまくった唯一無二の\\nスペシャル・ハンドメイドってヤツっすよ～。",
-  "en": "",
+  "en": "Nyahahaha, it's what they call a one-and-only handmade special, with not a single detail spaaared.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-75",
   "jp": "うん！　よく似合ってるよ。\\nサイズも{eg}にピッタリだし。",
-  "en": "",
+  "en": "Yeah! It looks great on you. And it's just your size, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0276-76",
   "jp": "当然っすよ。自分に合うように作ったんすから。\\nおかげで何日徹夜したことか‥‥。",
-  "en": "",
+  "en": "'Course it is. I made it to fit me, ya know. Can't tell ya how many all-nighters I pulled...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-79",
   "jp": "その刀、一見、本物っぽいけど‥‥\\nニセモノなんだよね‥‥？",
-  "en": "",
+  "en": "That sword looks like the real thing at first glance... It's a fake, right...?",
   "box": "message"
  },
  {
   "id": "ev0276-80",
   "jp": "もう、決まってるじゃないっすかー。\\n銃刀法違反なんかで捕まるわけにはいかないっすよ♪",
-  "en": "",
+  "en": "Aw, obviouslyyy. I can't be gettin' my own self arrested for no sword-and-gun law-breakin's♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-82",
   "jp": "まあ、そうだよね‥‥。\\n（微妙に日本語が変だったけど、まあいいか。）",
-  "en": "",
+  "en": "Well, I guess not... (Her Japanese was a little off there, but oh well.)",
   "box": "message"
  },
  {
   "id": "ev0276-84",
   "jp": "あっ、その衣装、\\n激レア隠しキャラの成田氏長だよね！？",
-  "en": "",
+  "en": "Oh, that costume! You're Ujinaga Narita, the super-rare secret character, aren't you!?",
   "box": "message",
   "speaker": "歴史好きの女性"
  },
  {
   "id": "ev0276-85",
   "jp": "おおーっ、よくわかりましたな！\\nその通りでござるよ！",
-  "en": "",
+  "en": "Ooh, thou hast a keen eye! 'Tis precisely so!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-87",
   "jp": "写真、１枚いいかな？",
-  "en": "",
+  "en": "Do you mind if I take a picture?",
   "box": "message",
   "speaker": "歴史好きの女性"
  },
  {
   "id": "ev0276-88",
   "jp": "どーぞどーぞ！",
-  "en": "",
+  "en": "Go right ahead!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0276-90",
   "jp": "ありがとう！",
-  "en": "",
+  "en": "Thank you!",
   "box": "message",
   "speaker": "歴史好きの女性"
  },
  {
   "id": "ev0276-91",
   "jp": "‥‥よく見ると、あちこちに鎧姿の人がいるね。",
-  "en": "",
+  "en": "...Now that I look closely, there are people in armor all over the place.",
   "box": "message"
  },
  {
   "id": "ev0276-92",
   "jp": "同志がこんなにいるとは！\\nやはり、日本はいい国でおじゃるなあ。",
-  "en": "",
+  "en": "To think I've so many comrades here! Forsooth, Japan is a most splendid land.",
   "box": "message",
   "speaker": "瀬利奈"
  },

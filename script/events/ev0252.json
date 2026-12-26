@@ -2,202 +2,202 @@
  {
   "id": "ev0252-22",
   "jp": "うっはあ、またダメかあ‥‥。",
-  "en": "",
+  "en": "Aw, maaan, no luck again...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0252-26",
   "jp": "どうしたの、{eg}？",
-  "en": "",
+  "en": "What's wrong, {eg}?",
   "box": "message"
  },
  {
   "id": "ev0252-28",
   "jp": "いやはや、欲しいカードというのは、\\nなかなか出てくれないものですなあ‥‥。",
-  "en": "",
+  "en": "Alas and alack, the card one desires is ever so slow to show its face...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0252-30",
   "jp": "まあ、すぐには出ないよね。\\nこればっかりは、根気よく続けるしかないよ。",
-  "en": "",
+  "en": "Well, you're not going to pull it right away. All you can do is keep at it and be patient.",
   "box": "message"
  },
  {
   "id": "ev0252-31",
   "jp": "それはそうかもしれないけど、\\nこのままでは我が国は破産ですバイ。",
-  "en": "",
+  "en": "That may be so, but at this rate our great nation's goin' bankrupt, I tell ya what.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0252-33",
   "jp": "ンな大げさな‥‥。",
-  "en": "",
+  "en": "Oh, come on, don't exaggerate...",
   "box": "message"
  },
  {
   "id": "ev0252-34",
   "jp": "でも‥‥だからこそ面白いんじゃないかな？",
-  "en": "",
+  "en": "But... isn't that exactly what makes it fun?",
   "box": "message"
  },
  {
   "id": "ev0252-35",
   "jp": "‥‥こういうものは、出るか出ないかわからない、\\nそういう楽しさもあるんだと思うよ？",
-  "en": "",
+  "en": "...You never know if you'll get what you want or not. I think that's part of the fun with these things, you know?",
   "box": "message"
  },
  {
   "id": "ev0252-36",
   "jp": "なかなか出ないからこそ、\\n出た時の喜びも大きくなるしね。",
-  "en": "",
+  "en": "And because it's so hard to pull, you're that much happier when you finally do.",
   "box": "message"
  },
  {
   "id": "ev0252-37",
   "jp": "おおっ、なるほど！\\nさすが、わびさびの国っすねえ。",
-  "en": "",
+  "en": "Ooh, I get it! That's the land of wabi-sabi for ya.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0252-39",
   "jp": "（‥‥なんか違うけど、まあいっか。）",
-  "en": "",
+  "en": "(...That's not quite it, but oh well.)",
   "box": "message"
  },
  {
   "id": "ev0252-40",
   "jp": "だからあんまり落ち込まないでね、{eg}。",
-  "en": "",
+  "en": "So don't let it get you down too much, okay, {eg}?",
   "box": "message"
  },
  {
   "id": "ev0252-41",
   "jp": "ありがとう、{given}さん！\\nこのことはブログにも書かせてもらうよん♪",
-  "en": "",
+  "en": "Thank you, {given}-san! I'm gonna put this on my blog too, yessiree♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0252-44",
   "jp": "（{eg}が元気になってくれてよかったな。）",
-  "en": "",
+  "en": "(I'm glad {eg} cheered up.)",
   "box": "message"
  },
  {
   "id": "ev0252-45",
   "jp": "（ん？\\n　‥‥なんだろう‥‥？）",
-  "en": "",
+  "en": "(Hm? ...What's that...?)",
   "box": "message"
  },
  {
   "id": "ev0252-46",
   "jp": "（{eg}の足のあたりから光が‥‥。\\n　足につけてる小物が、チカチカ点滅してる？）",
-  "en": "",
+  "en": "(There's a light down by {eg}'s leg... Is that gadget she wears on it blinking?)",
   "box": "message"
  },
  {
   "id": "ev0252-47",
   "jp": "（あれって動くんだ‥‥‥‥。\\n　でも、どうして今光ってるんだろ？）",
-  "en": "",
+  "en": "(So that thing actually works...... But why is it lit up now?)",
   "box": "message"
  },
  {
   "id": "ev0252-48",
   "jp": "あれ‥‥今日は磁場が弱いのかな‥‥？",
-  "en": "",
+  "en": "Huh... Is the magnetic field weak today...?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0252-50",
   "jp": "磁場？",
-  "en": "",
+  "en": "Magnetic field?",
   "box": "message"
  },
  {
   "id": "ev0252-51",
   "jp": "あっ‥‥いや、なんでもないっすよ‥‥。\\nにゃはは‥‥。",
-  "en": "",
+  "en": "Ah... N-No, it's nothin'... Nyahaha...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0252-53",
   "jp": "ああ、それから、ちょいとヤボ用、思い出したんで、\\nすいませんが、私はこれにてドロンってことで‥‥。",
-  "en": "",
+  "en": "Oh, and I just remembered a li'l errand, so if you'll excuse me, I shall now vanish in a puff of smoke...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0252-55",
   "jp": "うん、わかった。\\nじゃあ、またね、{eg}。",
-  "en": "",
+  "en": "Okay, got it. See you later, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0252-56",
   "jp": "ういーっす！",
-  "en": "",
+  "en": "Aye-ayeee!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0252-58",
   "jp": "（{eg}の足のアイテム、一体なんなんだろう？\\n　とりあえず動いてることはわかったけど‥‥。）",
-  "en": "",
+  "en": "(What is that thing on {eg}'s leg, anyway? At least now I know that it's working...)",
   "box": "message"
  },
  {
   "id": "ev0252-59",
   "jp": "（とにかく元気を出してもらおう！\\n　そうだな、ヴァイスがらみの事だから‥‥。）",
-  "en": "",
+  "en": "(Anyway, I've got to cheer her up! Let's see, this is about Weiss, so...)",
   "box": "message"
  },
  {
   "id": "ev0252-60",
   "jp": "この機会にさ、今あるカードを\\n見直してみるってのも悪くないと思うよ。",
-  "en": "",
+  "en": "You know, I think this could be a good chance to take another look at the cards you have now.",
   "box": "message"
  },
  {
   "id": "ev0252-61",
   "jp": "そうすれば、欲しいカードが手に入った時に\\nどういう風に組み込むかイメージが明確になるしね。",
-  "en": "",
+  "en": "That way, you'll have a clear image of how to work in the card you want once you get it.",
   "box": "message"
  },
  {
   "id": "ev0252-62",
   "jp": "‥‥というわけで、僕とヴァイスシュヴァルツで\\nこれからファイトしてみない？",
-  "en": "",
+  "en": "...So with that in mind, why don't you and I have a Weiss Schwarz fight right now?",
   "box": "message"
  },
  {
   "id": "ev0252-63",
   "jp": "{eg}の気の済むまでつきあってあげるから\\n‥‥ね？",
-  "en": "",
+  "en": "I'll keep playing for as long as you want, {eg}... Okay?",
   "box": "message"
  },
  {
   "id": "ev0252-66",
   "jp": "（{eg}、少しは元気取り戻してくれたかな？）",
-  "en": "",
+  "en": "(I wonder if that cheered {eg} up a little.)",
   "box": "message"
  },
  {
   "id": "ev0252-156",
   "jp": "だから面白いんじゃないか",
-  "en": "",
+  "en": "Isn't that what makes it fun?",
   "box": "choice"
  },
  {
   "id": "ev0252-157",
   "jp": "元気を出してもらおう",
-  "en": "",
+  "en": "Cheer her up",
   "box": "choice"
  }
 ]

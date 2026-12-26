@@ -2,76 +2,76 @@
  {
   "id": "ev0052-20",
   "jp": "（あれ、あそこにいるの涼花だよな。\\n　それと、一緒にいるのは‥‥柴さん？）",
-  "en": "",
+  "en": "(Huh, that's Suzuka over there, isn't it? And the person with her is... Shiba-san?)",
   "box": "message"
  },
  {
   "id": "ev0052-24",
   "jp": "助かったよ、雪乃さん。\\n自分ではこんな複雑な刺繍は直せないからね。",
-  "en": "",
+  "en": "You have been a great help, Yukino-san. I could never mend embroidery this intricate on my own.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0052-27",
   "jp": "えへへ、お安いご用だよ、美波ちゃん。",
-  "en": "",
+  "en": "Ehehe, it was no trouble at all, Minami-chan.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0052-29",
   "jp": "この恩はいずれ必ず。",
-  "en": "",
+  "en": "I shall repay this kindness one day, without fail.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0052-30",
   "jp": "べつにいいって、これくらい。",
-  "en": "",
+  "en": "You really don't have to, not for a little thing like this.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0052-31",
   "jp": "いや、そういうわけには‥‥。",
-  "en": "",
+  "en": "No, I could not possibly leave it at that...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0052-33",
   "jp": "じゃあ、このあんドーナツでどうかな？\\n‥‥頂き物なんだけど‥‥。",
-  "en": "",
+  "en": "Then, would you accept this red bean donut? ...Although it was a gift to me...",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0052-35",
   "jp": "えへへ、それじゃあ遠慮なくもらっちゃうよ？",
-  "en": "",
+  "en": "Ehehe, in that case, I won't hold back! I'll take it, okay?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0052-37",
   "jp": "ああ。\\n‥‥それでは、また明日。",
-  "en": "",
+  "en": "Please do. ...Well then, until tomorrow.",
   "box": "message",
   "speaker": "美波"
  },
  {
   "id": "ev0052-39",
   "jp": "うん、また明日。",
-  "en": "",
+  "en": "Yep, see you tomorrow.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0052-41",
   "jp": "今日のおやつ、ゲットなりー♪\\nってね！",
-  "en": "",
+  "en": "Today's snack, acquired! ♪ Just like that!",
   "box": "message",
   "speaker": "涼花"
  },
@@ -86,147 +86,147 @@
  {
   "id": "ev0052-46",
   "jp": "あわわわっ、{given}くん！？\\nびっくりしたあ‥‥。",
-  "en": "",
+  "en": "Wawawah, {given}-kun!? You startled me...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0052-48",
   "jp": "ちょーっと嬉しかったもんだから、\\n気づけなかったよ。失敗失敗。",
-  "en": "",
+  "en": "I was juuust a little bit happy, so I didn't notice you there. Whoops, my bad.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0052-49",
   "jp": "（そんなに嬉しかったんだ、そのあんドーナツ。）",
-  "en": "",
+  "en": "(That donut made her that happy, huh?)",
   "box": "message"
  },
  {
   "id": "ev0052-50",
   "jp": "さっき話してたの柴さんだろ。仲いいんだ。",
-  "en": "",
+  "en": "That was Shiba-san you were talking to, right? So you two are friends.",
   "box": "message"
  },
  {
   "id": "ev0052-51",
   "jp": "うん、仲良し！\\nかっこいいよね！　同性の私でも憧れちゃうよ。",
-  "en": "",
+  "en": "Yep, good friends! She's so cool, isn't she? I'm a girl too, and even I look up to her.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0052-53",
   "jp": "男子の目から見てどうなのかな、美波ちゃんって？",
-  "en": "",
+  "en": "How does she look from a boy's point of view, I wonder? Minami-chan, I mean.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0052-55",
   "jp": "どうだろ‥‥？\\nあまり異性としては惹かれないかなあ。",
-  "en": "",
+  "en": "Hmm, I don't know... I guess I'm not all that drawn to her as a girl.",
   "box": "message"
  },
  {
   "id": "ev0052-56",
   "jp": "見る目ないなあ！\\nもっと本質を見る目を養いなよ！",
-  "en": "",
+  "en": "You've got no eye for people! You should train yourself to see what's really inside them!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0052-58",
   "jp": "あ‥‥うん‥‥。\\n（はあ‥‥すっかり怒らせちゃったな‥‥。）",
-  "en": "",
+  "en": "Uh... yeah... (Sigh... Now I've gone and made her mad...)",
   "box": "message"
  },
  {
   "id": "ev0052-59",
   "jp": "男の目から見ても、やっぱりかっこいいよ。\\n古武士然とした感じとかさ。",
-  "en": "",
+  "en": "She's really cool from a guy's point of view, too. Like how she has that air of an old-time samurai.",
   "box": "message"
  },
  {
   "id": "ev0052-60",
   "jp": "そうだよね！\\nえへへ、美波ちゃんに言ったら喜ぶだろうなあ。",
-  "en": "",
+  "en": "I know, right!? Ehehe, I bet Minami-chan would be so happy if I told her.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0052-62",
   "jp": "（‥‥それは勘弁しといてくれ‥‥。\\n　ヘタしたら僕の身に危険が‥‥！）",
-  "en": "",
+  "en": "(...Please, anything but that... One wrong move, and my life could be in danger...!)",
   "box": "message"
  },
  {
   "id": "ev0052-63",
   "jp": "かっこいいとは思うけど、男としては、\\n負けてられないって、つい思っちゃうんだよね。",
-  "en": "",
+  "en": "I do think she's cool, but as a guy, I can't help thinking I'd better not lose to her.",
   "box": "message"
  },
  {
   "id": "ev0052-64",
   "jp": "ああ、なるほどねえ。言われて納得だよ。",
-  "en": "",
+  "en": "Ohh, I see. Now that you say it, that makes sense.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0052-66",
   "jp": "さて、いつまでも立ち話してもしょうがないし、\\nそろそろ帰らない？　一緒に帰ろうよ。",
-  "en": "",
+  "en": "Well, we can't stand around talking forever. Shouldn't we get going? Let's walk home together.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0052-68",
   "jp": "うん、帰ろ帰ろ。",
-  "en": "",
+  "en": "Yeah, let's go, let's go.",
   "box": "message"
  },
  {
   "id": "ev0052-69",
   "jp": "（というわけで、今日は涼花と一緒に帰った。）",
-  "en": "",
+  "en": "(And so, today, I walked home with Suzuka.)",
   "box": "message"
  },
  {
   "id": "ev0052-70",
   "jp": "（途中で柴さんに貰ったあんドーナツをわけてもらい\\n　ふたりで買い食い気分を満喫したりもした。）",
-  "en": "",
+  "en": "(On the way, she shared the donut she got from Shiba-san, and we got to enjoy the feeling of snacking on the go.)",
   "box": "message"
  },
  {
   "id": "ev0052-71",
   "jp": "（‥‥にしても、涼花と柴さんか‥‥。）",
-  "en": "",
+  "en": "(...Still, Suzuka and Shiba-san, huh...)",
   "box": "message"
  },
  {
   "id": "ev0052-72",
   "jp": "（とりとめもない会話が\\n　延々続きそうな気がするのは僕だけかな‥‥？）",
-  "en": "",
+  "en": "(Is it just me, or could those two keep up a rambling conversation forever and ever...?)",
   "box": "message"
  },
  {
   "id": "ev0052-173",
   "jp": "あまり異性としては‥‥",
-  "en": "",
+  "en": "Not all that drawn to her...",
   "box": "choice"
  },
  {
   "id": "ev0052-174",
   "jp": "やっぱりかっこいいよ",
-  "en": "",
+  "en": "She's really cool",
   "box": "choice"
  },
  {
   "id": "ev0052-175",
   "jp": "負けてられない！",
-  "en": "",
+  "en": "I'd better not lose to her!",
   "box": "choice"
  }
 ]

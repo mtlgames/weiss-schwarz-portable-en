@@ -2,381 +2,381 @@
  {
   "id": "ev0064-19",
   "jp": "わびしい‥‥わびしすぎる。",
-  "en": "",
+  "en": "Miserable... This is just too miserable.",
   "box": "message"
  },
  {
   "id": "ev0064-22",
   "jp": "（新年早々、思わずネガティブな独り言を\\n　呟いてしまったのにはわけがある。）",
-  "en": "",
+  "en": "(There's a reason I'm muttering such negative things to myself right at the start of the new year.)",
   "box": "message"
  },
  {
   "id": "ev0064-23",
   "jp": "（正月休みは唯一家に帰れる期間なんだけど、\\n　その帰郷を家族により拒否されてしまったのだ。）",
-  "en": "",
+  "en": "(New Year's is the only time we get to go home, but my own family refused to let me come back.)",
   "box": "message"
  },
  {
   "id": "ev0064-24",
   "jp": "（理由が僕をハブにした旅行というんだから驚きだ。\\n　除夜の鐘が諸行無常の響きに聞こえたよ。）",
-  "en": "",
+  "en": "(They're off on a trip without me. Unbelievable. The New Year's Eve bells sounded like a dirge for this fleeting world.)",
   "box": "message"
  },
  {
   "id": "ev0064-25",
   "jp": "テレビも同じ芸人ばかりだし、もう寝ちゃうか。\\nまだお昼だけど、ほとんど寝てないし。ふわあ～。",
-  "en": "",
+  "en": "It's all the same comedians on TV, too. Maybe I'll just go to bed. It's only noon, but I barely slept. *Yawn*...",
   "box": "message"
  },
  {
   "id": "ev0064-26",
   "jp": "あ、はーい！　今、出ます！\\n（年賀状かな‥‥？）",
-  "en": "",
+  "en": "Oh, coming! I'll be right there! (New Year's cards, maybe...?)",
   "box": "message"
  },
  {
   "id": "ev0064-28",
   "jp": "あけましておめでとう、{given}くん！",
-  "en": "",
+  "en": "Happy New Year, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-30",
   "jp": "えっ、あっ、あけましておめでとう‥‥。\\nどうしたの、正月早々。",
-  "en": "",
+  "en": "Huh? Oh, H-Happy New Year... What brings you here on New Year's Day?",
   "box": "message"
  },
  {
   "id": "ev0064-31",
   "jp": "おせち料理の差し入れだよ、ほら。",
-  "en": "",
+  "en": "I brought you some osechi, the New Year's feast! See?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-33",
   "jp": "あ、ありがとう涼花！\\n‥‥あ、散らかってるけど、入る？",
-  "en": "",
+  "en": "Oh, th-thank you, Suzuka! ...Um, it's a mess, but do you want to come in?",
   "box": "message"
  },
  {
   "id": "ev0064-34",
   "jp": "じゃあ、少しだけ。",
-  "en": "",
+  "en": "Just for a little while, then.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-36",
   "jp": "へえ、思ったより片付いてるじゃない。",
-  "en": "",
+  "en": "Huh, it's tidier than I expected.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-38",
   "jp": "まあ、あまり荷物ないからね。\\n‥‥ああ、その辺に座って。今、お茶淹れるから。",
-  "en": "",
+  "en": "Well, I don't have much stuff. ...Oh, sit down anywhere you like. I'll make some tea.",
   "box": "message"
  },
  {
   "id": "ev0064-41",
   "jp": "あっ、僕の大好きだった、\\nおばさん手作りの伊達巻も入ってんじゃん！",
-  "en": "",
+  "en": "Oh hey, your mom's homemade sweet rolled omelet's in here, too! I used to love this!",
   "box": "message"
  },
  {
   "id": "ev0064-42",
   "jp": "もちろん端っこ入りだよ♪",
-  "en": "",
+  "en": "With the end pieces, of course! ♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-44",
   "jp": "さっすが、わかってるねえ。\\n今でも両端の茶色が多いとこが大好きなんだよ！",
-  "en": "",
+  "en": "Now that's what I'm talking about! You know me so well. I still love the ends the most, where it's all browned!",
   "box": "message"
  },
  {
   "id": "ev0064-45",
   "jp": "はい、お茶いれたよ。お待たせ。",
-  "en": "",
+  "en": "Here, the tea's ready. Sorry for the wait.",
   "box": "message"
  },
  {
   "id": "ev0064-46",
   "jp": "それにしても災難だったね。\\nメール見た時、驚いちゃったよ。",
-  "en": "",
+  "en": "Still, that was some bad luck, huh? I was surprised when I read your text.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-48",
   "jp": "まったくだよ、旅行だなんてさ。\\nあ、いただきまーす。‥‥はむっ。",
-  "en": "",
+  "en": "Tell me about it. A family trip, of all things. Oh, let's dig in. ...*Munch*.",
   "box": "message"
  },
  {
   "id": "ev0064-49",
   "jp": "おおっ、これこれ、この味だよ、懐かしい！\\nこれぞまさに『おふくろの味』ってヤツだよ。",
-  "en": "",
+  "en": "Ooh, this is it, this is the taste! It takes me back! Now that's what I call 'mom's home cooking'.",
   "box": "message"
  },
  {
   "id": "ev0064-50",
   "jp": "あははっ、ウチのお母さんだよ？",
-  "en": "",
+  "en": "Ahaha, she's my mom, you know?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-52",
   "jp": "そりゃあ、わかってるけどさ。\\nでもほんと、兄と妹みたいだったよな、僕たち。",
-  "en": "",
+  "en": "I know that, of course. But really, we were just like a big brother and little sister, weren't we?",
   "box": "message"
  },
  {
   "id": "ev0064-53",
   "jp": "姉・弟の間違いじゃない？　よく泣いてたし。",
-  "en": "",
+  "en": "Don't you mean a big sister and little brother? You used to cry all the time.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-55",
   "jp": "そ、それはお互い様だろ？",
-  "en": "",
+  "en": "Th-That goes for both of us, doesn't it?",
   "box": "message"
  },
  {
   "id": "ev0064-56",
   "jp": "そうだっけ？",
-  "en": "",
+  "en": "Does it?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-59",
   "jp": "ふふっ、じゃあ、そういうことで。",
-  "en": "",
+  "en": "Hehe, okay, we'll leave it at that, then.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-61",
   "jp": "だね。",
-  "en": "",
+  "en": "Yeah.",
   "box": "message"
  },
  {
   "id": "ev0064-62",
   "jp": "‥‥なあ涼花。\\nあの約束‥‥まだ覚えてる？",
-  "en": "",
+  "en": "...Hey, Suzuka. That promise... Do you still remember it?",
   "box": "message"
  },
  {
   "id": "ev0064-65",
   "jp": "ほら、涼花の家にあったライラックの木の下でした、\\nふたりだけの秘密の約束だよ。",
-  "en": "",
+  "en": "You know, the secret promise, just between the two of us. We made it under the lilac tree at your house, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0064-66",
   "jp": "‥‥あ、うん‥‥。",
-  "en": "",
+  "en": "...Oh, yeah...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-68",
   "jp": "ん？　なぁんか今、妙な間があったぞ？\\nははーん、さては忘れちゃったな？",
-  "en": "",
+  "en": "Hm? Now that was a weird little pause, wasn't it? Ahaaa, you forgot, didn't you?",
   "box": "message"
  },
  {
   "id": "ev0064-69",
   "jp": "わ、忘れてなんかないもん！\\nちゃーんと覚えてるってば！",
-  "en": "",
+  "en": "I-I did not forget! I remember it just fine!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-71",
   "jp": "なら、言えるはずだろ。ほら、言ってごらんよ。",
-  "en": "",
+  "en": "Then you should be able to tell me. Come on, let's hear it.",
   "box": "message"
  },
  {
   "id": "ev0064-72",
   "jp": "そ、そんなの今さらいいじゃない。",
-  "en": "",
+  "en": "D-Do we really have to bring that up now?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-74",
   "jp": "まあ、そう言ったらそれまでなんだけど‥‥。",
-  "en": "",
+  "en": "Well, if you put it like that, I guess not...",
   "box": "message"
  },
  {
   "id": "ev0064-75",
   "jp": "ま、覚えてるならいいけど。",
-  "en": "",
+  "en": "Well, as long as you remember, it's fine.",
   "box": "message"
  },
  {
   "id": "ev0064-78",
   "jp": "（涼花‥‥？）",
-  "en": "",
+  "en": "(Suzuka...?)",
   "box": "message"
  },
  {
   "id": "ev0064-79",
   "jp": "‥‥あ、それよりさ、今年のおせちなんだけど。\\n実は私も手伝ったんだよ。",
-  "en": "",
+  "en": "...Oh, but anyway, about this year's osechi. The truth is, I helped make it, too.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-81",
   "jp": "へえ、どの辺りかな？",
-  "en": "",
+  "en": "Oh yeah? Which parts?",
   "box": "message"
  },
  {
   "id": "ev0064-82",
   "jp": "栗きんとんと黒豆‥‥それにエビの鬼殻焼きだよ。\\n中でも黒豆は自信作なんだよねえ。",
-  "en": "",
+  "en": "The sweet chestnut mash, the black beans... and the shell-grilled shrimp. I'm especially proud of the black beans.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-84",
   "jp": "すごいな、それは。\\nありがたく三が日の食料にさせてもらうよ。",
-  "en": "",
+  "en": "Wow, that's impressive. I'll gratefully live on this for the first three days of the year.",
   "box": "message"
  },
  {
   "id": "ev0064-85",
   "jp": "じゃあ、お皿に取り分けたげるよ。\\nお重、持ち帰らないといけないしね。",
-  "en": "",
+  "en": "Then I'll put it on some plates for you. I have to take the boxes back home with me.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-88",
   "jp": "すっかり長居しちゃったね。",
-  "en": "",
+  "en": "I ended up staying way too long, huh?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-90",
   "jp": "べつにこっちはかまわないけど。\\nていうか、楽しかったし。",
-  "en": "",
+  "en": "I really don't mind at all. I mean, I had fun.",
   "box": "message"
  },
  {
   "id": "ev0064-91",
   "jp": "そう？　なら、よかった。\\nでも、そろそろ帰るね。",
-  "en": "",
+  "en": "Yeah? Then I'm glad. But I should get going.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-93",
   "jp": "うん。‥‥ああ、おばさんにお礼言っといてよ。",
-  "en": "",
+  "en": "Okay. ...Oh, tell your mom I said thanks.",
   "box": "message"
  },
  {
   "id": "ev0064-96",
   "jp": "‥‥涼花さあ‥‥。",
-  "en": "",
+  "en": "...Hey, Suzuka...",
   "box": "message"
  },
  {
   "id": "ev0064-99",
   "jp": "なんか変わったよな。",
-  "en": "",
+  "en": "You've changed somehow.",
   "box": "message"
  },
  {
   "id": "ev0064-102",
   "jp": "うまく言えないんだけどさ‥‥雰囲気とか‥‥。",
-  "en": "",
+  "en": "I can't really put it into words, but... it's like the way you come across, or something...",
   "box": "message"
  },
  {
   "id": "ev0064-104",
   "jp": "ははっ、そりゃあ１０年経てばそれなりに、ね？",
-  "en": "",
+  "en": "Haha, well, of course I'd change a little in ten years, right?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-106",
   "jp": "それもそっか。\\nははは、なに言ってんだろうな。",
-  "en": "",
+  "en": "I guess you're right. Hahaha, what am I even saying?",
   "box": "message"
  },
  {
   "id": "ev0064-107",
   "jp": "‥‥じゃあ行くね、{given}くん。",
-  "en": "",
+  "en": "...I'll get going, then, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0064-109",
   "jp": "うん、また新学期にね。",
-  "en": "",
+  "en": "Yeah, see you when the new term starts.",
   "box": "message"
  },
  {
   "id": "ev0064-110",
   "jp": "（こうして、まったりのんびりした元日は\\n　暮れていった。）",
-  "en": "",
+  "en": "(And so a lazy, laid-back New Year's Day drew to a close.)",
   "box": "message"
  },
  {
   "id": "ev0064-111",
   "jp": "（涼花が来てくれたおかげで、\\n　最悪の正月にはならずに済んだかな。）",
-  "en": "",
+  "en": "(Thanks to Suzuka coming over, it didn't turn out to be the worst New Year's ever.)",
   "box": "message"
  },
  {
   "id": "ev0064-112",
   "jp": "ふあ～～～～～～っ‥‥。",
-  "en": "",
+  "en": "*Yaaaaaaawn*...",
   "box": "message"
  },
  {
   "id": "ev0064-113",
   "jp": "（よく考えたらロクに寝てないんだった‥‥。\\n　夕食早めに終わらせて寝るか。）",
-  "en": "",
+  "en": "(Come to think of it, I hardly got any sleep... I'll have an early dinner and hit the sack.)",
   "box": "message"
  },
  {
   "id": "ev0064-114",
   "jp": "（今夜は大長編の初夢が見られそうだ‥‥。）",
-  "en": "",
+  "en": "(Looks like my first dream of the year is going to be a feature-length epic...)",
   "box": "message"
  },
  {
   "id": "ev0064-229",
   "jp": "なら、言ってごらんよ",
-  "en": "",
+  "en": "Come on, let's hear it",
   "box": "choice"
  },
  {
   "id": "ev0064-230",
   "jp": "覚えてるならいいけど",
-  "en": "",
+  "en": "As long as you remember",
   "box": "choice"
  }
 ]

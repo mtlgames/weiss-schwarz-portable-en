@@ -2,261 +2,261 @@
  {
   "id": "ev0053-21",
   "jp": "（さてと‥‥今日はもう帰りますか。）",
-  "en": "",
+  "en": "(Now then... guess I'll head home for the day.)",
   "box": "message"
  },
  {
   "id": "ev0053-25",
   "jp": "あっ、{given}くんも帰り？",
-  "en": "",
+  "en": "Oh, {given}-kun, are you heading home, too?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-27",
   "jp": "そうだけど？",
-  "en": "",
+  "en": "Yeah, why?",
   "box": "message"
  },
  {
   "id": "ev0053-28",
   "jp": "よかったら一緒に帰らない？",
-  "en": "",
+  "en": "If you'd like, do you want to walk home together?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-31",
   "jp": "こうして一緒に夕方歩いてると、\\n子どもの頃を思い出すねえ。",
-  "en": "",
+  "en": "Walking together in the evening like this takes me back to when we were kids.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-32",
   "jp": "うん。いろんな話をしながら歩いたよね。",
-  "en": "",
+  "en": "Yeah. We used to talk about all sorts of things while we walked.",
   "box": "message"
  },
  {
   "id": "ev0053-33",
   "jp": "ふふっ、じゃあ、あの頃に戻って、\\nいろんな話しよっか。",
-  "en": "",
+  "en": "Hehe, then let's go back to those days and talk about all sorts of things.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-35",
   "jp": "それもいいね。\\n‥‥じゃあ、涼花の好きなものってなに？",
-  "en": "",
+  "en": "Sounds good to me. ...Okay, what do you like, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0053-36",
   "jp": "好きなもの？　漠然とした質問だねえ‥‥。\\nう～ん‥‥いっぱいありすぎて挙げきれないよ。",
-  "en": "",
+  "en": "What do I like? That's a pretty vague question... Hmm... There's so much, I could never list it all.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-38",
   "jp": "そっか‥‥。あ、なら、食べ物限定じゃ？",
-  "en": "",
+  "en": "I see... Oh, then how about just food?",
   "box": "message"
  },
  {
   "id": "ev0053-39",
   "jp": "そのジャンルに絞っても、ありすぎなんだけど‥‥\\n強いて挙げるならハンバーガーとポテトかな。",
-  "en": "",
+  "en": "There's still way too much, even if you narrow it down to that... If I had to pick, I'd say burgers and fries.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-41",
   "jp": "へっ、そうなの？\\n涼花なら、もっとグルメなの挙げると思ってた。",
-  "en": "",
+  "en": "Huh, really? I figured you'd name something more gourmet, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0053-42",
   "jp": "もちろんグルメなものも大好きだよ。\\nでも、そうじゃないのも別腹的な魅力があるわけよ。",
-  "en": "",
+  "en": "Of course I love gourmet food, too. But the other kind has its own charm. It goes in a separate stomach, see?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-43",
   "jp": "ジャンクフードってさあ、時々無性に\\n食べたくなるよね～。今、まさにそんな感じ。",
-  "en": "",
+  "en": "You know how sometimes you just get this crazy craving for junk food? That's exactly how I feel right now.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-45",
   "jp": "まあ要するに、おなかが減ってるから、\\n早くあったかいものを食べたいと‥‥。",
-  "en": "",
+  "en": "So in other words, you're hungry, and you want to eat something hot as soon as possible...",
   "box": "message"
  },
  {
   "id": "ev0053-46",
   "jp": "{given}くん、要約しすぎ！",
-  "en": "",
+  "en": "That's summarizing it too much, {given}-kun!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-48",
   "jp": "ねえ、覚えてる？",
-  "en": "",
+  "en": "Hey, do you remember?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-49",
   "jp": "ん、なにを？",
-  "en": "",
+  "en": "Hm? Remember what?",
   "box": "message"
  },
  {
   "id": "ev0053-50",
   "jp": "ほら、カラスに私の髪飾り取られそうになった時、\\n{given}くんが追っ払おうとして‥‥さ。",
-  "en": "",
+  "en": "You know, that time a crow almost took my hair ornament, and you tried to chase it off, {given}-kun...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-52",
   "jp": "ああ、あれかあ。でも結局カラスを怒らせちゃって\\n僕が追い回されて散々な目にあったっけ‥‥。",
-  "en": "",
+  "en": "Ohh, that. But in the end I just made the crow mad, and it chased me all over the place. It was awful...",
   "box": "message"
  },
  {
   "id": "ev0053-53",
   "jp": "あれは思い出してほしくなかったかも‥‥。\\nちょっとカッコ悪いし。",
-  "en": "",
+  "en": "I kind of wish you hadn't remembered that one... It's not exactly my coolest moment.",
   "box": "message"
  },
  {
   "id": "ev0053-54",
   "jp": "ううん。そんなことないよ。",
-  "en": "",
+  "en": "No, that's not true.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-56",
   "jp": "あの時‥‥。",
-  "en": "",
+  "en": "Back then...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-57",
   "jp": "一生懸命、私を守ってくれたんだよね。\\nうれしかったなあ‥‥。",
-  "en": "",
+  "en": "You did everything you could to protect me. That made me so happy...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-59",
   "jp": "あの頃から、{given}くんは\\n私のナイト様みたいだったなー‥‥なんて。",
-  "en": "",
+  "en": "Ever since then, it's like you've been my very own Knight-sama, {given}-kun... Or something.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-60",
   "jp": "あんな風に、私を守ってくれて\\nすごいなーって‥‥えへへ。",
-  "en": "",
+  "en": "I thought it was so amazing, the way you protected me... Ehehe.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-61",
   "jp": "涼花‥‥。",
-  "en": "",
+  "en": "Suzuka...",
   "box": "message"
  },
  {
   "id": "ev0053-62",
   "jp": "‥‥だからさ。もしよければ、今も私のナイトに\\nなってくれたら嬉しいかな、って‥‥。",
-  "en": "",
+  "en": "...So, you know, if it's okay with you, I'd be happy if you'd be my Knight now, too...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-64",
   "jp": "えっ‥‥ええっ！？\\nす、涼花‥‥それって‥‥まさか‥‥！",
-  "en": "",
+  "en": "Huh...? Whaaat!? S-Suzuka... Is that... You don't mean...!",
   "box": "message"
  },
  {
   "id": "ev0053-65",
   "jp": "‥‥‥‥‥‥あ。",
-  "en": "",
+  "en": "......Ah.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-66",
   "jp": "あ‥‥うん、そう！　学練の時にパートナーとして\\n指名してくれたら、私がんばっちゃうよ♪",
-  "en": "",
+  "en": "Ah... Y-Yeah, that's right! If you pick me as your partner for the Practice Meet, I'll give it my all! ♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-68",
   "jp": "あ、ああ。そうだね、そうだよなあ‥‥。\\n（な、なんだよ～。僕はてっきり‥‥。）",
-  "en": "",
+  "en": "O-Oh. Right, of course, that's what you meant... (M-Man, and here I was so sure...)",
   "box": "message"
  },
  {
   "id": "ev0053-69",
   "jp": "えへへ♪　あはははは♪",
-  "en": "",
+  "en": "Ehehe! ♪ Ahahahaha! ♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0053-71",
   "jp": "あはははははは！",
-  "en": "",
+  "en": "Ahahahahaha!",
   "box": "message"
  },
  {
   "id": "ev0053-72",
   "jp": "（ふたりの笑い声が、重なり合って\\n　夕空に響き渡った。）",
-  "en": "",
+  "en": "(Our laughter mingled together and rang out across the evening sky.)",
   "box": "message"
  },
  {
   "id": "ev0053-73",
   "jp": "（涼花の顔、夕日に照らされて\\n　いつにも増して真っ赤だったな‥‥。）",
-  "en": "",
+  "en": "(Suzuka's face was even redder than usual in the light of the setting sun...)",
   "box": "message"
  },
  {
   "id": "ev0053-74",
   "jp": "（ナイトの話もあってか、\\n　勘違いしてすげードキドキしちゃったよ。）",
-  "en": "",
+  "en": "(Maybe it was all that talk about Knights, but I got the wrong idea, and my heart was pounding like crazy.)",
   "box": "message"
  },
  {
   "id": "ev0053-75",
   "jp": "（それにしても‥‥グラウンドに伸びる、\\n　ふたりの並んだ長い影を見てたら‥‥）",
-  "en": "",
+  "en": "(Still... when I saw our two long shadows stretching side by side across the sports field...)",
   "box": "message"
  },
  {
   "id": "ev0053-76",
   "jp": "（子どもの頃、日が落ちるまで一緒に遊んでたのを\\n　思い出しちゃったなあ‥‥。）",
-  "en": "",
+  "en": "(It brought back memories of when we were kids, playing together until the sun went down...)",
   "box": "message"
  },
  {
   "id": "ev0053-78",
   "jp": "幸運が上がった\\n魅力が上がった",
-  "en": "",
+  "en": "Luck rose{br}Charm rose",
   "box": "message"
  }
 ]

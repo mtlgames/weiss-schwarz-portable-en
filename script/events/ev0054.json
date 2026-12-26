@@ -2,144 +2,144 @@
  {
   "id": "ev0054-19",
   "jp": "やあ、涼花。今日はいい天気になったね。",
-  "en": "",
+  "en": "Hey, Suzuka. The weather sure turned out nice today.",
   "box": "message"
  },
  {
   "id": "ev0054-23",
   "jp": "うん！　私、晴れの日って大好き！",
-  "en": "",
+  "en": "Yep! I love sunny days!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0054-25",
   "jp": "僕も好きだよ、晴れの日。",
-  "en": "",
+  "en": "I like them too, sunny days.",
   "box": "message"
  },
  {
   "id": "ev0054-26",
   "jp": "だよねえ！",
-  "en": "",
+  "en": "I know, right!?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0054-28",
   "jp": "お天気同様、人間もじめっとしてたらダメだよねえ。\\n心が腐っちゃうもん。",
-  "en": "",
+  "en": "It's the same for people as it is for the weather. You can't be all damp and gloomy, or your heart will go bad.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0054-29",
   "jp": "悪いカビが生えちゃったら\\nたとえ元がどんないいものでも、台無しだからね。",
-  "en": "",
+  "en": "Once the bad mold starts growing, it's ruined, no matter how good it was to begin with.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0054-30",
   "jp": "ははは、じゃあなに、\\n涼花の好みのタイプって、太陽のように明るい人？",
-  "en": "",
+  "en": "Hahaha, so what, is your type someone as bright as the sun, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0054-31",
   "jp": "う～ん‥‥ちょっと違うかなあ。",
-  "en": "",
+  "en": "Hmm... Not quite, I guess.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0054-33",
   "jp": "私の好みのタイプはね、ラッキーな人だよ。\\n一緒にいると自分までラッキーになりそうでしょ？",
-  "en": "",
+  "en": "My type is someone lucky. Just being with them feels like it'd make you lucky too, don't you think?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0054-34",
   "jp": "ああ、なんとなくわかるよ。ツイてる人に触ると、\\nご利益があるって聞いたことあるしね。",
-  "en": "",
+  "en": "Yeah, I kind of get that. I've heard that if you touch a lucky person, some of it rubs off on you.",
   "box": "message"
  },
  {
   "id": "ev0054-35",
   "jp": "まあ、明るさも幸運を呼ぶっていうから、\\n中らずといえども遠からずってとこなんだけどね。",
-  "en": "",
+  "en": "Well, they do say a sunny personality brings good luck, so you weren't too far off the mark.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0054-37",
   "jp": "あ、幸運っていえば、\\n{given}くんって、晴れ男だったよねえ。",
-  "en": "",
+  "en": "Oh, speaking of luck, you always did bring the sunshine with you, didn't you, {given}-kun?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0054-38",
   "jp": "えっ？　うーん‥‥言われてみると、\\n涼花と出掛けた時に降られたことなかったよなあ。",
-  "en": "",
+  "en": "Huh? Hmm... Now that you mention it, it never did rain on us when I went out with you, Suzuka.",
   "box": "message"
  },
  {
   "id": "ev0054-39",
   "jp": "遠足や修学旅行も傘さした記憶ないし‥‥。\\nもしかしたら、そうかもね。",
-  "en": "",
+  "en": "I don't remember ever using an umbrella on field trips or school trips, either... Maybe you're right.",
   "box": "message"
  },
  {
   "id": "ev0054-40",
   "jp": "きっとそうだよ！",
-  "en": "",
+  "en": "I'm sure I am!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0054-41",
   "jp": "それじゃあ‥‥\\nえい♪　えいっ♪　それっ♪",
-  "en": "",
+  "en": "In that case... Hyah! ♪ Hyah! ♪ And there! ♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0054-43",
   "jp": "あ、え？　な、なに‥‥？\\n急にどうしたの？　僕の事ペタペタ触ってきて‥‥",
-  "en": "",
+  "en": "Ah, huh? Wh-What...? What's this all of a sudden? Why are you patting me all over...?",
   "box": "message"
  },
  {
   "id": "ev0054-44",
   "jp": "ほら、ご利益だよご利益。\\n晴れ男さんに幸運をわけてもらおうと思って♪",
-  "en": "",
+  "en": "For the good luck, of course! I'm getting Mr. Sunshine to share some of his luck with me! ♪",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0054-46",
   "jp": "なんだよそれ、もう。\\n（涼花がこんな近くに‥‥これは嬉しいかも。）",
-  "en": "",
+  "en": "Come on, what's that supposed to mean? (Suzuka's this close to me... I could get used to this.)",
   "box": "message"
  },
  {
   "id": "ev0054-47",
   "jp": "（自分が晴れ男とは、今まで気付かなかったなあ。）",
-  "en": "",
+  "en": "(I never realized until now that I bring the sunshine with me.)",
   "box": "message"
  },
  {
   "id": "ev0054-48",
   "jp": "（晴れるのが当たり前だと思ってたけど、\\n　これって、すごくラッキーなことだったのかも。）",
-  "en": "",
+  "en": "(I always took it for granted that it'd be sunny, but maybe that was actually really lucky.)",
   "box": "message"
  },
  {
   "id": "ev0054-49",
   "jp": "（‥‥ってことは、僕が涼花の‥‥？\\n　いやいやいや、まさかな‥‥。）",
-  "en": "",
+  "en": "(...Wait, does that mean I'm Suzuka's...? No, no, no, it couldn't be...)",
   "box": "message"
  }
 ]

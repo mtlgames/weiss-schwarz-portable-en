@@ -20,7 +20,7 @@
  {
   "id": "ev0263-29",
   "jp": "‥‥なにを呆けておるのだ？",
-  "en": "...What are you gaping at nothing for?",
+  "en": "...What has you staring off into space?",
   "box": "message",
   "speaker": "？？？"
  },
@@ -34,7 +34,7 @@
  {
   "id": "ev0263-35",
   "jp": "‥‥べつに呆けてなんかいないよ。\\nただ、なんか、やる気が抜けたっていうか‥‥。",
-  "en": "...I'm not gaping at anything. I've just kind of lost all my motivation...",
+  "en": "...I'm not staring off into space. I've just kind of lost all my motivation...",
   "box": "message"
  },
  {
@@ -53,7 +53,7 @@
  {
   "id": "ev0263-39",
   "jp": "‥‥{given}が、あのロシア女のことを\\nうだうだ考えてると天の啓示があったのでな‥‥。",
-  "en": "...The heavens revealed to me that you were moping over that Russian woman, {given}...",
+  "en": "...I had a revelation from heaven that you were brooding over that Russian woman, {given}...",
   "box": "message",
   "speaker": "アリア"
  },
@@ -316,7 +316,7 @@
  {
   "id": "ev0263-101",
   "jp": "（‥‥ホントに見えてないのか不安だけど、\\n　今はアリアのとんでもグッズだけが頼りだ。）",
-  "en": "(...I'm worried whether I'm really invisible, but right now, Aria's crazy gadget is all I've got to rely on.)",
+  "en": "(...I'm not sure I'm really invisible, but right now, Aria's Preposterous Gadget is all I've got.)",
   "box": "message"
  },
  {
@@ -778,7 +778,7 @@
  {
   "id": "ev0263-200",
   "jp": "（こうして{eg}さんは、\\n　特例という形で学園に復帰することになった。）",
-  "en": "(And so {eg} was allowed to return to the academy as a special exception.)",
+  "en": "(And so {eg}-san was allowed to return to the academy as a special exception.)",
   "box": "message"
  },
  {

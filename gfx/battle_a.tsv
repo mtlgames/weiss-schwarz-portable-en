@@ -379,8 +379,10 @@
 10469_166080	96,300,32,175	90	banner	Cancel!!	alpha
 11057_137D00,3440_13B300,3644_140940	95,72,33,112	90	banner	Damage	alpha
 11057_137D00,3440_13B300,3644_140940	95,300,33,174	90	banner	Cancel!!	alpha
-11259_18C100	4,2,120,31	0	battle_a_pgold	Damage	#00000000
-11259_18C100	2,35,178,32	0	battle_a_pgold	Cancel!!	#00000000
+11259_18C100	0,0,132,36	0	battle_a_pgold		#00000000
+11259_18C100	0,36,186,38	0	battle_a_pgold		#00000000
+11259_18C100	4,2,120,31	0	battle_a_pgold	Damage	none
+11259_18C100	2,35,178,32	0	battle_a_pgold	Cancel!!	none
 # refresh, victory, defeat, level up
 10469_299B0	99,28,28,138	90	battle_10280_call	Refresh!!	alpha
 10469_299B0	82,196,34,118	90	battle_10280_call	Victory!!	alpha
@@ -398,11 +400,89 @@
 3644_28F58	82,180,40,140	90	battle_10280_call	Victory!!	alpha
 3644_28F58	16,188,42,132	90	battle_10280_call	Defeat...	alpha
 3644_28F58	96,336,32,162	90	battle_a_ccyan	Level Up!!	alpha
-11259_473D4	3,3,177,56	0	battle_a_pwin	Victory!!	#00000000
-11259_473D4	2,63,166,48	0	battle_a_pblue	Defeat...	#00000000
-11259_473D4	181,3,270,35	0	battle_a_pcyan	Refresh!	#00000000
-11259_473D4	181,44,321,33	0	battle_a_pwhite	Level Up!	#00000000
+11259_473D4	0,0,512,128	0	battle_a_pwin		#00000000
+11259_473D4	3,3,177,56	0	battle_a_pwin	Victory!!	none
+11259_473D4	2,63,166,48	0	battle_a_pblue	Defeat...	none
+11259_473D4	181,3,270,35	0	battle_a_pcyan	Refresh!	none
+11259_473D4	181,44,321,33	0	battle_a_pwhite	Level Up!	none
 # turn
-11259_1DDB68	4,0,104,32	0	battle_a_pturn	Turn	alpha
-3440_18E2F0	33,160,31,89	90	battle_10280_turn	Turn	copy:33,246
+11259_1DDB68	0,0,132,64	0	battle_a_pturn		#00000000
+11259_1DDB68	4,0,104,32	0	battle_a_pturn	Turn	none
+3440_18E2F0	33,162,31,89	90	battle_10280_turn	Turn	rows
 10469_1B9074,11057_18AD80,3644_193934	33,160,31,95	90	battle_10280_turn	Turn	alpha
+# phase and step names: whole names
+11057_45F40	224,80,32,352	90	battle_a_n11057	Stand Phase	#00000000
+11057_45F40	192,80,32,352	90	battle_a_n11057	Draw Phase	#00000000
+11057_45F40	160,80,32,352	90	battle_a_n11057	Clock Phase	#00000000
+11057_45F40	128,80,32,352	90	battle_a_n11057	Main Phase	#00000000
+11057_45F40	96,80,32,352	90	battle_a_n11057	Climax Phase	#00000000
+11057_45F40	64,80,32,352	90	battle_a_n11057	Attack Phase	#00000000
+11057_45F40	32,80,32,352	90	battle_a_n11057	End Phase	#00000000
+3440_513A4	224,80,32,352	90	battle_a_n3440	Stand Phase	#00000000
+3440_513A4	192,80,32,352	90	battle_a_n3440	Draw Phase	#00000000
+3440_513A4	160,80,32,352	90	battle_a_n3440	Clock Phase	#00000000
+3440_513A4	128,80,32,352	90	battle_a_n3440	Main Phase	#00000000
+3440_513A4	96,80,32,352	90	battle_a_n3440	Climax Phase	#00000000
+3440_513A4	64,80,32,352	90	battle_a_n3440	Attack Phase	#00000000
+3440_513A4	32,80,32,352	90	battle_a_n3440	End Phase	#00000000
+3644_51BC8	224,80,32,352	90	battle_a_n3644	Stand Phase	#00000000
+3644_51BC8	192,80,32,352	90	battle_a_n3644	Draw Phase	#00000000
+3644_51BC8	160,80,32,352	90	battle_a_n3644	Clock Phase	#00000000
+3644_51BC8	128,80,32,352	90	battle_a_n3644	Main Phase	#00000000
+3644_51BC8	96,80,32,352	90	battle_a_n3644	Climax Phase	#00000000
+3644_51BC8	64,80,32,352	90	battle_a_n3644	Attack Phase	#00000000
+3644_51BC8	32,80,32,352	90	battle_a_n3644	End Phase	#00000000
+11057_71388	224,90,32,332	90	battle_a_n11057s	Declare Attack Step	#00000000
+11057_71388	192,90,32,332	90	battle_a_n11057s	Trigger Step	#00000000
+11057_71388	160,90,32,332	90	battle_a_n11057s	Counter Step	#00000000
+11057_71388	128,90,32,332	90	battle_a_n11057s	Damage Step	#00000000
+11057_71388	96,90,32,332	90	battle_a_n11057s	Battle Step	#00000000
+11057_71388	64,90,32,332	90	battle_a_n11057s	Encore Step	#00000000
+3440_76FE8	224,90,32,332	90	battle_a_n3440	Declare Attack Step	#00000000
+3440_76FE8	192,90,32,332	90	battle_a_n3440	Trigger Step	#00000000
+3440_76FE8	160,90,32,332	90	battle_a_n3440	Counter Step	#00000000
+3440_76FE8	128,90,32,332	90	battle_a_n3440	Damage Step	#00000000
+3440_76FE8	96,90,32,332	90	battle_a_n3440	Battle Step	#00000000
+3440_76FE8	64,90,32,332	90	battle_a_n3440	Encore Step	#00000000
+3644_764A0	224,90,32,332	90	battle_a_n3644	Declare Attack Step	#00000000
+3644_764A0	192,90,32,332	90	battle_a_n3644	Trigger Step	#00000000
+3644_764A0	160,90,32,332	90	battle_a_n3644	Counter Step	#00000000
+3644_764A0	128,90,32,332	90	battle_a_n3644	Damage Step	#00000000
+3644_764A0	96,90,32,332	90	battle_a_n3644	Battle Step	#00000000
+3644_764A0	64,90,32,332	90	battle_a_n3644	Encore Step	#00000000
+# 10469 and 11259 compose the name with one shared Phase / Step piece
+10469_703D8	0,50,256,380	0	battle_a_n10469		#00000000
+10469_703D8	224,108,32,130	90	battle_a_n10469	Stand	none
+10469_703D8	192,134,32,100	90	battle_a_n10469	Draw	none
+10469_703D8	160,118,32,130	90	battle_a_n10469	Clock	none
+10469_703D8	128,130,32,105	90	battle_a_n10469	Main	none
+10469_703D8	96,64,32,238	90	battle_a_n10469	Climax	none
+10469_703D8	64,116,32,135	90	battle_a_n10469	Attack	none
+10469_703D8	32,132,32,104	90	battle_a_n10469	End	none
+10469_703D8	224,270,32,142	90	battle_a_n10469	Phase	none
+10469_39F04	32,56,224,240	0	battle_a_n10469		#00000000
+10469_39F04	190,296,66,174	0	battle_a_n10469		#00000000
+10469_39F04	224,66,32,212	90	battle_a_n10469	Declare Attack	none
+10469_39F04	192,112,32,134	90	battle_a_n10469	Trigger	none
+10469_39F04	160,93,32,176	90	battle_a_n10469	Counter	none
+10469_39F04	128,110,32,142	90	battle_a_n10469	Damage	none
+10469_39F04	96,112,32,124	90	battle_a_n10469	Battle	none
+10469_39F04	64,92,32,182	90	battle_a_n10469	Encore	none
+10469_39F04	224,308,32,148	90	battle_a_n10469	Step	none
+11259_1E928	0,0,256,300	0	battle_a_n11259		#00000000
+11259_1E928	218,0,37,141	90	battle_a_n11259	Stand	none
+11259_1E928	182,0,36,106	90	battle_a_n11259	Draw	none
+11259_1E928	145,0,37,138	90	battle_a_n11259	Clock	none
+11259_1E928	109,0,36,136	90	battle_a_n11259	Main	none
+11259_1E928	72,0,37,242	90	battle_a_n11259	Climax	none
+11259_1E928	36,0,36,138	90	battle_a_n11259	Attack	none
+11259_1E928	1,0,35,109	90	battle_a_n11259	End	none
+11259_1E928	218,145,37,143	90	battle_a_n11259	Phase	none
+11259_BDFAC	0,0,256,400	0	battle_a_n11259		#00000000
+11259_BDFAC	216,0,39,232	90	battle_a_n11259	Declare Attack	none
+11259_BDFAC	178,0,38,156	90	battle_a_n11259	Trigger	none
+11259_BDFAC	141,0,37,197	90	battle_a_n11259	Counter	none
+11259_BDFAC	103,0,38,156	90	battle_a_n11259	Damage	none
+11259_BDFAC	66,0,37,120	90	battle_a_n11259	Battle	none
+11259_BDFAC	32,0,34,198	90	battle_a_n11259	Encore	none
+11259_BDFAC	216,234,39,160	90	battle_a_n11259	Step	none

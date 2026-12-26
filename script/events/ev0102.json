@@ -2,350 +2,350 @@
  {
   "id": "ev0102-18",
   "jp": "（あれ？　中庭で誰か倒れてる！\\n　助けなきゃ！）",
-  "en": "",
+  "en": "(Huh? Someone's collapsed in the courtyard! I've got to help!)",
   "box": "message"
  },
  {
   "id": "ev0102-21",
   "jp": "‥‥って、涼花じゃん！？\\n大丈夫か？　しっかりしろって！",
-  "en": "",
+  "en": "...Wait, it's Suzuka!? Are you okay? Hang in there!",
   "box": "message"
  },
  {
   "id": "ev0102-23",
   "jp": "あれ‥‥{given}くん？　どうしたの？",
-  "en": "",
+  "en": "Huh...? {given}-kun? What's wrong?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-25",
   "jp": "それはこっちのセリフだよ。",
-  "en": "",
+  "en": "That's what I want to know.",
   "box": "message"
  },
  {
   "id": "ev0102-26",
   "jp": "あはは、芝生の上があまりにもポカポカでね、\\nついウトウトーって。",
-  "en": "",
+  "en": "Ahaha, it was just so nice and toasty here on the grass, I couldn't help dozing off.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-28",
   "jp": "なんとなくホットケーキの上のバターの気持ちが\\nわかった気がしたよ。",
-  "en": "",
+  "en": "I feel like I kind of understand how the butter on top of a hot pancake feels.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-30",
   "jp": "まあ、小春日和だし、\\n気持ちいいのはたしかだけどさ‥‥。",
-  "en": "",
+  "en": "Well, it's a nice mild autumn day, so I'm sure it does feel good, but still...",
   "box": "message"
  },
  {
   "id": "ev0102-31",
   "jp": "だからって、こんなとこで昼寝したらダメだろ。",
-  "en": "",
+  "en": "That doesn't mean you should take a nap in a place like this.",
   "box": "message"
  },
  {
   "id": "ev0102-32",
   "jp": "うん、そうだよね。",
-  "en": "",
+  "en": "Yeah, you're right.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-34",
   "jp": "ああ、なんとなくわかるよ。\\nたしかにトローリトロトロって感じだよね。",
-  "en": "",
+  "en": "Yeah, I kind of get that. It sure does feel all melty and gooey, doesn't it?",
   "box": "message"
  },
  {
   "id": "ev0102-35",
   "jp": "そうそう、トローリトロトロ！",
-  "en": "",
+  "en": "Exactly, exactly! Melty and gooey!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-37",
   "jp": "それってどんな気持ちだよ？",
-  "en": "",
+  "en": "What kind of feeling is that supposed to be?",
   "box": "message"
  },
  {
   "id": "ev0102-38",
   "jp": "えーっ、わかんないの？\\nなんていうか、こう、トローリトロトロなんだよ。",
-  "en": "",
+  "en": "Aww, you don't get it? It's like, you know, all melty and gooey.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-40",
   "jp": "えーと‥‥。\\n（説明聞いてもわかんないけど‥‥まっ、いいか。）",
-  "en": "",
+  "en": "Umm... (I still don't get it, even after that explanation... but oh well.)",
   "box": "message"
  },
  {
   "id": "ev0102-42",
   "jp": "ツィピーツィピーツィピー。\\nツィピーツィピーツィピー。",
-  "en": "",
+  "en": "Tsee-pee, tsee-pee, tsee-pee. Tsee-pee, tsee-pee, tsee-pee.",
   "box": "message",
   "speaker": "シジュウカラの鳴き声"
  },
  {
   "id": "ev0102-43",
   "jp": "あっ、見て見て。シジュウカラが飛んできたよ。\\n気持ちいい場所って人間も鳥も一緒なんだねえ。",
-  "en": "",
+  "en": "Oh, look, look. A titmouse flew over here. I guess people and birds like the same cozy spots, huh?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-45",
   "jp": "ははは、そうみたいだね。",
-  "en": "",
+  "en": "Hahaha, sure looks that way.",
   "box": "message"
  },
  {
   "id": "ev0102-46",
   "jp": "ここって学園の中で私が一番好きな場所なんだよね。\\n‥‥まあ、中庭ファンは私だけじゃないけどさ。",
-  "en": "",
+  "en": "You know, this is my favorite place in the whole academy. ...Well, I'm not the courtyard's only fan, though.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-48",
   "jp": "初等部からずっとこの学園にいるからかなあ‥‥\\nなんか自分ちの庭みたいな感じがしてるんだよ。",
-  "en": "",
+  "en": "Maybe it's because I've been at this academy since elementary school... It feels kind of like my own backyard.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-50",
   "jp": "愛着があるんだ？",
-  "en": "",
+  "en": "So you're attached to it?",
   "box": "message"
  },
  {
   "id": "ev0102-51",
   "jp": "うん。中庭に限らず、学園自体そうなんだけど。\\n‥‥でもその反面、外の学校にも興味あるの。",
-  "en": "",
+  "en": "Yeah. Not just the courtyard, but the whole academy. ...But then again, I'm curious about other schools, too.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-53",
   "jp": "ねえ、{given}くんが通ってた学校って、\\nどんな感じだった？",
-  "en": "",
+  "en": "Hey, what was the school you used to go to like, {given}-kun?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-55",
   "jp": "どんなって‥‥普通としか言いようがないよ。\\nここがあまりにも特殊すぎてるから。",
-  "en": "",
+  "en": "What was it like...? All I can say is that it was normal. This place is just way too unusual.",
   "box": "message"
  },
  {
   "id": "ev0102-56",
   "jp": "じゃあ、普通って？",
-  "en": "",
+  "en": "Then what's normal?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-58",
   "jp": "うーん、授業や部活があって、テストがあって、\\n学期末に通知票もらって‥‥って、あれ？",
-  "en": "",
+  "en": "Hmm, we had classes and clubs, and tests, and at the end of term we'd get our report cards... Wait, huh?",
   "box": "message"
  },
  {
   "id": "ev0102-59",
   "jp": "ふふっ、白黒学園とおんなじじゃない。",
-  "en": "",
+  "en": "Hehe, that's exactly the same as Shirokuro Academy.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-61",
   "jp": "文字ヅラにするとそうなんだけど‥‥違うんだって！\\n授業とかでヴァイスシュヴァルツ、使わないし。",
-  "en": "",
+  "en": "It is if you put it into words... but it's different, I swear! We didn't use Weiss Schwarz in class, for one thing.",
   "box": "message"
  },
  {
   "id": "ev0102-62",
   "jp": "うん。たしかに、それはここだけだよね。\\n‥‥じゃあ、次の質問ね。",
-  "en": "",
+  "en": "True, you'll only find that here. ...Okay, next question.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-64",
   "jp": "‥‥好きな子とかいた？",
-  "en": "",
+  "en": "...Was there a girl you liked?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-66",
   "jp": "ええっ、プライベート系の質問にチェンジ！？",
-  "en": "",
+  "en": "Whaaat, a sudden change to personal questions!?",
   "box": "message"
  },
  {
   "id": "ev0102-67",
   "jp": "告白したこととかある？　されたことは？\\n手をつないだことは？　相合い傘書かれたことは？",
-  "en": "",
+  "en": "Did you ever tell a girl you liked her? Did one ever tell you? Hold hands? Get teased about being a couple?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-69",
   "jp": "待て待て待て！　僕に振られっぱなしはズルいよ。\\nこ、今度は涼花が答える番だからね！",
-  "en": "",
+  "en": "Wait, wait, wait! It's not fair if all the questions go to me. N-Now it's your turn to answer, Suzuka!",
   "box": "message"
  },
  {
   "id": "ev0102-70",
   "jp": "えっ？　うん、べつにいいけど。",
-  "en": "",
+  "en": "Huh? Sure, I don't mind.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-72",
   "jp": "じゃあ聞くけどさ‥‥涼花には好きな子はいたの？",
-  "en": "",
+  "en": "Then let me ask you... Was there a boy you liked, Suzuka?",
   "box": "message"
  },
  {
   "id": "ev0102-73",
   "jp": "女子にも男子にも友達はいっぱいいたよ。\\nみんな大好きだよ、もちろん今でもね。",
-  "en": "",
+  "en": "I had lots of friends, both girls and boys. I love them all, and I still do now, of course.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-75",
   "jp": "‥‥だけど、それは恋愛感情とか、\\nそういうのとはちょっと違うかな‥‥。",
-  "en": "",
+  "en": "...But I guess that's a little different from being in love, or anything like that...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-77",
   "jp": "つまり、いなかった‥‥ってこと？",
-  "en": "",
+  "en": "So in other words... there wasn't anyone?",
   "box": "message"
  },
  {
   "id": "ev0102-78",
   "jp": "‥‥うーん‥‥なんて言ったらいいのかなあ。",
-  "en": "",
+  "en": "...Hmm... How should I put it?",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-80",
   "jp": "私ね、自分の中でイメージを膨らませてた王子様の\\n面影を、ずっと追い続けてる部分があるんだよね。",
-  "en": "",
+  "en": "You see, there's this image of a prince that's been growing inside me. Part of me has always been chasing after him.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-82",
   "jp": "恋に恋する乙女っていうヤツ？　みたいな‥‥。",
-  "en": "",
+  "en": "A girl in love with being in love, is that what they call it? Something like that...",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-84",
   "jp": "そうなんだ‥‥。\\nで、どんなイメージなんだ、その王子様ってのは？",
-  "en": "",
+  "en": "I see... So, what kind of image is it, this prince of yours?",
   "box": "message"
  },
  {
   "id": "ev0102-85",
   "jp": "はい、質問はそこまで！　次は私のターンだよ。\\nふっふっふ、覚悟してね、{given}くん。",
-  "en": "",
+  "en": "Okay, that's enough questions! Now it's my turn. Heh heh heh, prepare yourself, {given}-kun.",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-87",
   "jp": "え、えーと‥‥。",
-  "en": "",
+  "en": "U-Umm...",
   "box": "message"
  },
  {
   "id": "ev0102-88",
   "jp": "あっ、ほら、授業が僕たちを呼んでるよ？\\nさあ、戻ろう！",
-  "en": "",
+  "en": "Oh, listen, I think class is calling us, isn't it? Come on, let's go back!",
   "box": "message"
  },
  {
   "id": "ev0102-89",
   "jp": "あっ、ずるーい！　次のターンで\\nクライマックスカード出す予定だったのに！",
-  "en": "",
+  "en": "Hey, no faaair! I was going to play my Climax Card next turn!",
   "box": "message",
   "speaker": "涼花"
  },
  {
   "id": "ev0102-91",
   "jp": "どんな質問だよ、それ！？",
-  "en": "",
+  "en": "What kind of question would that be!?",
   "box": "message"
  },
  {
   "id": "ev0102-92",
   "jp": "（王子様を追い続けてる、か‥‥。\\n　涼花の乙女チックな一面を垣間見たな。）",
-  "en": "",
+  "en": "(Always chasing after a prince, huh... I got a glimpse of Suzuka's girly side.)",
   "box": "message"
  },
  {
   "id": "ev0102-93",
   "jp": "（‥‥ん？　もしかして現在進行形？）",
-  "en": "",
+  "en": "(...Hm? Wait, does that mean she's still chasing him right now?)",
   "box": "message"
  },
  {
   "id": "ev0102-94",
   "jp": "（う～～ん、その王子様のイメージってヤツ、\\n　なんか妙に気になり始めてきたんだけど‥‥。）",
-  "en": "",
+  "en": "(Hmmm, that image of a prince of hers... For some reason, it's really starting to bug me...)",
   "box": "message"
  },
  {
   "id": "ev0102-95",
   "jp": "（一応‥‥勝手にライバルだと思っておく！）",
-  "en": "",
+  "en": "(For now... I'll just go ahead and consider him my rival!)",
   "box": "message"
  },
  {
   "id": "ev0102-96",
   "jp": "（パワー１００００クラスの強敵な気が\\n　するけど‥‥ま、負けないぞ！）",
-  "en": "",
+  "en": "(I get the feeling he's a tough one, in the 10000-power class... but I-I won't lose!)",
   "box": "message"
  },
  {
   "id": "ev0102-186",
   "jp": "まあ小春日和だしね",
-  "en": "",
+  "en": "Well, it is a mild day",
   "box": "choice"
  },
  {
   "id": "ev0102-187",
   "jp": "なんとなくわかるよ",
-  "en": "",
+  "en": "I kind of get that",
   "box": "choice"
  },
  {
   "id": "ev0102-188",
   "jp": "どんな気持ちだよ",
-  "en": "",
+  "en": "What kind of feeling is that?",
   "box": "choice"
  }
 ]

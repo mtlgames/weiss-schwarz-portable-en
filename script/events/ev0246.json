@@ -2,7 +2,7 @@
  {
   "id": "ev0246-19",
   "jp": "んっん～～。\\n（梅雨の晴れ間は気持ちがいいなあ。）",
-  "en": "",
+  "en": "Mmmm. (Clear skies in the middle of the rainy season feel so good.)",
   "box": "message"
  },
  {
@@ -16,7 +16,7 @@
  {
   "id": "ev0246-25",
   "jp": "（あれ、この声‥‥？）",
-  "en": "",
+  "en": "(Huh? That voice...?)",
   "box": "message"
  },
  {
@@ -30,213 +30,213 @@
  {
   "id": "ev0246-29",
   "jp": "ふう～～‥‥。",
-  "en": "",
+  "en": "Pheeew...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0246-31",
   "jp": "やっぱり、{eg}だったんだ。",
-  "en": "",
+  "en": "So it was you after all, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0246-32",
   "jp": "をわああっ！？\\n{given}さん、いつからそこに！？",
-  "en": "",
+  "en": "Gwaaah!? {given}-san, how long have you been there!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0246-34",
   "jp": "いや、つい今さっきだけど‥‥。",
-  "en": "",
+  "en": "Oh, I just got here this second...",
   "box": "message"
  },
  {
   "id": "ev0246-35",
   "jp": "そ、そうっすか‥‥。ほっ‥‥。",
-  "en": "",
+  "en": "O-Oh, yeah...? Phew...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0246-37",
   "jp": "{eg}って、英語もペラペラなんだね。",
-  "en": "",
+  "en": "So you're fluent in English too, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0246-38",
   "jp": "英語は初等部の頃にマスターしたっすよ。\\nちなみに英語の先生はインドの人だったっす。",
-  "en": "",
+  "en": "I mastered English way back in the elementary school division. My English teacher was from India, by the way.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0246-41",
   "jp": "あの厳しくて優しい眼差しが懐かしいっす‥‥。",
-  "en": "",
+  "en": "Aah, those stern but kindly eyes. Takes me back...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0246-43",
   "jp": "って、インド人の話は右に置いとくとして。",
-  "en": "",
+  "en": "But let's set the Indian teacher aside on the right.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0246-45",
   "jp": "（なぜ右？）",
-  "en": "",
+  "en": "(Why the right?)",
   "box": "message"
  },
  {
   "id": "ev0246-46",
   "jp": "誰と話してたの？\\nずいぶん深刻そうな感じだったけど‥‥。",
-  "en": "",
+  "en": "Who were you talking to? It sounded pretty serious...",
   "box": "message"
  },
  {
   "id": "ev0246-47",
   "jp": "い゛！？　‥‥えーと‥‥そのぉ‥‥。\\n実家の‥‥。",
-  "en": "",
+  "en": "Urk!? ...Um... well, ya see... My family's...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0246-49",
   "jp": "実家ってロシアじゃないの？",
-  "en": "",
+  "en": "Isn't your family in Russia?",
   "box": "message"
  },
  {
   "id": "ev0246-50",
   "jp": "え‥‥だから、実家の隣に住んでた人の\\n又従兄弟がアメリカ人と結婚して‥‥。",
-  "en": "",
+  "en": "Uh... So, there's this person who lived next door to my family, and their second cousin married an American...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0246-52",
   "jp": "そうなんだ‥‥。\\n（そんな人が携帯に掛けてくるか、フツー？）",
-  "en": "",
+  "en": "I see... (Would someone like that normally call her cell phone?)",
   "box": "message"
  },
  {
   "id": "ev0246-53",
   "jp": "でも、いつもと余りにも雰囲気が違ってたから、\\n誰が喋ってるのかと思っちゃったよ。",
-  "en": "",
+  "en": "But you sounded so different from usual, I wondered who was talking.",
   "box": "message"
  },
  {
   "id": "ev0246-54",
   "jp": "わ、私だって、マジモードくらいあるっすよ！",
-  "en": "",
+  "en": "E-Even I've got a serious mode, ya know!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0246-56",
   "jp": "ああ、ごめんよ。",
-  "en": "",
+  "en": "Oh, sorry about that.",
   "box": "message"
  },
  {
   "id": "ev0246-57",
   "jp": "まあ、今回は初犯ってこともあるから、\\n許してあげるけど‥‥。",
-  "en": "",
+  "en": "Well, seein' as it's your first offense, I'll let ya off this time...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0246-59",
   "jp": "（初犯って‥‥。）",
-  "en": "",
+  "en": "(First offense...?)",
   "box": "message"
  },
  {
   "id": "ev0246-60",
   "jp": "それで、私になにか用事でも？",
-  "en": "",
+  "en": "So, did ya need me for somethin'?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0246-62",
   "jp": "べつに用って程のモノはないんだけど‥‥。\\nただ、深刻そうな感じだったから心配になってね。",
-  "en": "",
+  "en": "I don't really need anything... It's just that you sounded so serious, I got worried.",
   "box": "message"
  },
  {
   "id": "ev0246-63",
   "jp": "そ、そうだったんすか‥‥。\\nこれは、とんだご迷惑をば‥‥。",
-  "en": "",
+  "en": "O-Oh, is that so...? My humblest apologies for causin' ya such trouble...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0246-65",
   "jp": "いや、迷惑じゃないけど。",
-  "en": "",
+  "en": "No, it's no trouble at all.",
   "box": "message"
  },
  {
   "id": "ev0246-66",
   "jp": "いやホント、あの電話はたいした用事じゃないんで、\\n心配ご無用、峰打ちでござるってヤツっすよ！",
-  "en": "",
+  "en": "Nah, really, that call was no big deal. Fear not, good sir, 'twas but the back of my blade! That kinda thing!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0246-68",
   "jp": "ならいいけどさ‥‥。",
-  "en": "",
+  "en": "Well, if you say so...",
   "box": "message"
  },
  {
   "id": "ev0246-69",
   "jp": "おおっと、予鈴が！\\n次は体育なんで、お先っすーっ！！",
-  "en": "",
+  "en": "Uh-oh, there's the warning bell! I've got P.E. next, so I'm off, ya knooow!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0246-71",
   "jp": "速っ！！",
-  "en": "",
+  "en": "She's fast!!",
   "box": "message"
  },
  {
   "id": "ev0246-72",
   "jp": "（{eg}って、あんなに足が速かったんだ。\\n　語学だけじゃなく、運動神経もすごいんだな。）",
-  "en": "",
+  "en": "(I had no idea {eg} could run like that. So it's not just languages, she's amazing at sports too.)",
   "box": "message"
  },
  {
   "id": "ev0246-73",
   "jp": "（‥‥って、感心してる場合じゃなかった。\\n　僕も急がなきゃ‥‥！）",
-  "en": "",
+  "en": "(...Wait, this is no time to be impressed. I've got to hurry too...!)",
   "box": "message"
  },
  {
   "id": "ev0246-167",
   "jp": "英語も喋れるんだね",
-  "en": "",
+  "en": "So you speak English too",
   "box": "choice"
  },
  {
   "id": "ev0246-168",
   "jp": "誰と話してたの？",
-  "en": "",
+  "en": "Who were you talking to?",
   "box": "choice"
  },
  {
   "id": "ev0246-169",
   "jp": "いつもと別人かと‥‥",
-  "en": "",
+  "en": "You sounded so different...",
   "box": "choice"
  }
 ]

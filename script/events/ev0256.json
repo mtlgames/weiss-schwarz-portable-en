@@ -2,238 +2,238 @@
  {
   "id": "ev0256-19",
   "jp": "今日は日差しも暖かくて、\\n絶好の手作り弁当日和どすなあ♪",
-  "en": "",
+  "en": "The sun's so nice and warm, 'tis a perfect day for a homemade lunch, I do declare♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0256-23",
   "jp": "ははは、なんだよ、手作り弁当日和って？\\nしかも『どす』って‥‥。",
-  "en": "",
+  "en": "Hahaha, what do you mean, a perfect day for a homemade lunch? And \"I do declare\"...?",
   "box": "message"
  },
  {
   "id": "ev0256-25",
   "jp": "では、そろそろ本日のメインイベント、\\nセリなん特製弁当の登場っす！　‥‥拍手拍手。",
-  "en": "",
+  "en": "And now, it's time for today's main event! Presentin' Serinan's special lunch box! ...Clap, clap.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0256-27",
   "jp": "では、そろそろ本日のメインイベント、\\n瀬利奈特製弁当の登場っす！　‥‥拍手拍手。",
-  "en": "",
+  "en": "And now, it's time for today's main event! Presentin' Serina's special lunch box! ...Clap, clap.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0256-29",
   "jp": "おおー、パチパチパチパチ。\\n（‥‥冷静になったら負けな気がする。）",
-  "en": "",
+  "en": "Ooh, clap, clap, clap, clap. (...I feel like I lose if I stop to think about this.)",
   "box": "message"
  },
  {
   "id": "ev0256-30",
   "jp": "ワンダバダバダバダン♪\\nはい、どうぞーっ！",
-  "en": "",
+  "en": "Wan-daba-daba-da-dan♪ Here ya gooo!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0256-32",
   "jp": "うおっ‥‥！？\\nな、なにこれ‥‥。弁当が人の顔に‥‥。",
-  "en": "",
+  "en": "Whoa...!? Wh-What is this...? The lunch box has a face...",
   "box": "message"
  },
  {
   "id": "ev0256-33",
   "jp": "なにって、キャラ弁っすよ。\\nキャラクター弁当、略してキャラ弁。",
-  "en": "",
+  "en": "What is it? It's a chara-ben, ya know. A character bento, chara-ben for short.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0256-35",
   "jp": "へ、へえ‥‥。",
-  "en": "",
+  "en": "O-Oh, wow...",
   "box": "message"
  },
  {
   "id": "ev0256-36",
   "jp": "ちなみに、このキャラクターは深夜の号泣アニメ、\\n『ラスト・スマイル３』の真鶴シンっすよ♪",
-  "en": "",
+  "en": "By the way, this character's Shin Manazuru, from the late-night tearjerker anime 'Last Smile 3'♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0256-38",
   "jp": "はあ‥‥。\\n（ラストのスマイルなのに３？）",
-  "en": "",
+  "en": "Uh-huh... (It's the last smile, but there are 3 of them?)",
   "box": "message"
  },
  {
   "id": "ev0256-39",
   "jp": "さあ、遠慮なさらず、お食べくだされ。",
-  "en": "",
+  "en": "Come, stand not on ceremony. Partake, good sir!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0256-41",
   "jp": "（芸術性は認めるけど‥‥このキャラの髪の、\\n　真っ青な着色料が食欲を減退させるんだよな。）",
-  "en": "",
+  "en": "(I'll admit it's a work of art... but the bright blue food coloring in his hair is killing my appetite.)",
   "box": "message"
  },
  {
   "id": "ev0256-42",
   "jp": "もしかして、{given}さん‥‥\\nどこか具合が悪くて、食欲がないとか？",
-  "en": "",
+  "en": "{given}-san, could it be... you're not feelin' well, and you've got no appetite?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0256-44",
   "jp": "い、いや、そんなことはないよ‥‥。\\nただ、食べてしまうのはもったいないなって‥‥。",
-  "en": "",
+  "en": "N-No, it's not that... I was just thinking it'd be a waste to eat it...",
   "box": "message"
  },
  {
   "id": "ev0256-45",
   "jp": "いやいや、食されてこそ本望でござるよ。",
-  "en": "",
+  "en": "Nay, nay, to be eaten is its dearest wish, good sir.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0256-47",
   "jp": "そ、そうだね‥‥。\\n（ええい、ままよっ！！）",
-  "en": "",
+  "en": "Y-Yeah, I guess so... (Argh, here goes nothing!!)",
   "box": "message"
  },
  {
   "id": "ev0256-48",
   "jp": "（‥‥減退している食欲に喝を入れ、\\n　どうにかこうにか『真鶴シン』を完食した。）",
-  "en": "",
+  "en": "(...I whipped my fading appetite into shape and somehow or other managed to finish off every bite of 'Shin Manazuru'.)",
   "box": "message"
  },
  {
   "id": "ev0256-49",
   "jp": "（だが、その食べっぷりが誤解を招き、\\n　第２弾の構想を明かされてしまった‥‥。）",
-  "en": "",
+  "en": "(But she got the wrong idea from the way I wolfed it down, and revealed her plans for a second one...)",
   "box": "message"
  },
  {
   "id": "ev0256-50",
   "jp": "（願わくば、\\n　黒髪か金髪にしてもらいたいものだが‥‥。）",
-  "en": "",
+  "en": "(If I get a wish, I'd like the next one to have black or blond hair...)",
   "box": "message"
  },
  {
   "id": "ev0256-51",
   "jp": "う、うん‥‥。\\n実は朝から、ちょっとね‥‥。",
-  "en": "",
+  "en": "Y-Yeah... Actually, I haven't been feeling so great since this morning...",
   "box": "message"
  },
  {
   "id": "ev0256-52",
   "jp": "なんですとーっ！？\\nでは、保健室へ行かねば！！",
-  "en": "",
+  "en": "Say whaaat!? Then to the nurse's office we must go!!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0256-54",
   "jp": "ああ、それぐらいは、ひとりで大丈夫だから‥‥。",
-  "en": "",
+  "en": "Oh, I can manage that much on my own, so...",
   "box": "message"
  },
  {
   "id": "ev0256-55",
   "jp": "そうっすか‥‥。\\nでは、キャラ弁はまた改めて。",
-  "en": "",
+  "en": "Ya sure...? Then we'll save the chara-ben for another time.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0256-57",
   "jp": "うん、そうだね‥‥。\\n今度は黒髪か金髪のキャラがいいかな‥‥。",
-  "en": "",
+  "en": "Yeah, let's do that... Next time, maybe a character with black or blond hair would be good...",
   "box": "message"
  },
  {
   "id": "ev0256-58",
   "jp": "なるほど、了解したであります！",
-  "en": "",
+  "en": "I see! Message received, sir, yes, sir!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0256-60",
   "jp": "（{eg}、ごめんよ‥‥。）",
-  "en": "",
+  "en": "(I'm sorry, {eg}...)",
   "box": "message"
  },
  {
   "id": "ev0256-61",
   "jp": "（はあ‥‥アメリカ人が羨ましい‥‥。）",
-  "en": "",
+  "en": "(Haah... I envy Americans...)",
   "box": "message"
  },
  {
   "id": "ev0256-62",
   "jp": "いや、具合は悪くないよ。\\nただ、髪の色が気になってさ‥‥。何で青くしたの？",
-  "en": "",
+  "en": "No, I feel fine. It's just, I was wondering about the hair color... Why did you make it blue?",
   "box": "message"
  },
  {
   "id": "ev0256-63",
   "jp": "ああ、それはキャラ性だそうっす。原作者によると、\\n静けさと誠実さ、そして献身を表してるんだとか。",
-  "en": "",
+  "en": "Oh, that's part of his character. Accordin' to the author, it stands for serenity, sincerity, and devotion.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0256-65",
   "jp": "え‥‥いや、そうじゃな‥‥。",
-  "en": "",
+  "en": "Huh...? No, that's not what I...",
   "box": "message"
  },
  {
   "id": "ev0256-66",
   "jp": "ああっ、ヒロインに対する誠実さ‥‥\\n思い出す度、涙がちょちょぎれるでありんすよ‥‥。",
-  "en": "",
+  "en": "Aah, his sincerity toward the heroine... Every time I think of it, me poor eyes spring a leak, they do...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0256-68",
   "jp": "ささ、私に構わず、先に召し上がってつかーさい。",
-  "en": "",
+  "en": "Go on, now, don't you mind me none. Dig right in, pardner.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0256-70",
   "jp": "う‥‥うん‥‥。\\n（ああっ、もう、こうなりゃヤケだ！！）",
-  "en": "",
+  "en": "O... Okay... (Aaah, what the heck, I'm doing this!!)",
   "box": "message"
  },
  {
   "id": "ev0256-164",
   "jp": "そんなことはないよ",
-  "en": "",
+  "en": "No, it's not that",
   "box": "choice"
  },
  {
   "id": "ev0256-165",
   "jp": "実は朝から‥‥",
-  "en": "",
+  "en": "Actually, since this morning...",
   "box": "choice"
  },
  {
   "id": "ev0256-166",
   "jp": "髪の色が‥‥",
-  "en": "",
+  "en": "It's the hair color...",
   "box": "choice"
  }
 ]

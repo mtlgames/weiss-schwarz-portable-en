@@ -2,194 +2,194 @@
  {
   "id": "ev0255-20",
   "jp": "（さてと、今日のお昼はなにを食べよっかなあ。）",
-  "en": "",
+  "en": "(Now then, what should I have for lunch today?)",
   "box": "message"
  },
  {
   "id": "ev0255-24",
   "jp": "んちゃっす、{given}さん！",
-  "en": "",
+  "en": "Howdy-do, {given}-san!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0255-26",
   "jp": "ああ、{eg}。\\nどうしたの、わざわざこんな所まで。",
-  "en": "",
+  "en": "Oh, {eg}. What brings you all the way over here?",
   "box": "message"
  },
  {
   "id": "ev0255-27",
   "jp": "えーと、聞きたいことがあるんすけど、\\n今日のお昼、パンとか買っちゃったりしてる？",
-  "en": "",
+  "en": "Well, there's somethin' I wanna ask ya. Have you gone and bought bread or anythin' for lunch today?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0255-29",
   "jp": "いーや、まだなにを食べるかも決めてない状態だよ。\\n‥‥それが？",
-  "en": "",
+  "en": "Nope, I haven't even decided what to eat yet. ...Why?",
   "box": "message"
  },
  {
   "id": "ev0255-30",
   "jp": "実は、こんなものを用意してたりなんざして！",
-  "en": "",
+  "en": "As a matter of fact, I just so happen to have prepared this here!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0255-32",
   "jp": "え‥‥それって、もしかして‥‥手作り弁当！？",
-  "en": "",
+  "en": "Huh...? Is that... by any chance... a homemade lunch!?",
   "box": "message"
  },
  {
   "id": "ev0255-34",
   "jp": "おおーーっ！？",
-  "en": "",
+  "en": "Whoooa!?",
   "box": "message",
   "speaker": "男子生徒一同"
  },
  {
   "id": "ev0255-35",
   "jp": "よかったら、一緒にどうっすか？",
-  "en": "",
+  "en": "If ya like, wanna eat it with me?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0255-37",
   "jp": "うん、もちろんＯＫだよ。\\nありがとう、{eg}。",
-  "en": "",
+  "en": "Yeah, of course I do. Thank you, {eg}.",
   "box": "message"
  },
  {
   "id": "ev0255-38",
   "jp": "にゃははっ！　ではでは、中庭まで行きましょうぞ。",
-  "en": "",
+  "en": "Nyahaha! Well then, let us make haste to the courtyard!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0255-40",
   "jp": "味の方は大丈夫なの‥‥？",
-  "en": "",
+  "en": "Does it taste okay...?",
   "box": "message"
  },
  {
   "id": "ev0255-41",
   "jp": "もちろん、大丈夫っすよ！\\n私ワールドの中では７２点っす！",
-  "en": "",
+  "en": "Of course it does! In my own personal world, it scores a 72!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0255-43",
   "jp": "ビミョーな点数だね‥‥。",
-  "en": "",
+  "en": "That's a pretty iffy score...",
   "box": "message"
  },
  {
   "id": "ev0255-44",
   "jp": "‥‥で、『食べる』『食べます』のどっちっすか？",
-  "en": "",
+  "en": "...So, which'll it be, 'I'll eat it' or 'I shall eat it'?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0255-46",
   "jp": "ええっ、拒否権ゼロ！？\\n‥‥じゃあ、『食べます』ってことで。",
-  "en": "",
+  "en": "What, I can't even say no!? ...Then I'll go with 'I shall eat it.'",
   "box": "message"
  },
  {
   "id": "ev0255-47",
   "jp": "おおっ、そちらを選びましたか！\\nではでは、中庭コースへご案内～♪",
-  "en": "",
+  "en": "Ooh, so that's your choice! Then right this way for the courtyard route♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0255-49",
   "jp": "（『食べる』を選んだら、\\n　どこへ連れてかれたんだろう‥‥？）",
-  "en": "",
+  "en": "(Where would she have taken me if I'd picked 'I'll eat it'...?)",
   "box": "message"
  },
  {
   "id": "ev0255-50",
   "jp": "え‥‥ああ、気持ちはありがたいけど、\\n恥ずかしいからいいよ。",
-  "en": "",
+  "en": "Huh...? Oh, I appreciate the thought, but it's embarrassing, so I'll pass.",
   "box": "message"
  },
  {
   "id": "ev0255-51",
   "jp": "そ、そうっすか‥‥。わかったっす‥‥。",
-  "en": "",
+  "en": "O-Oh, yeah...? Gotcha...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0255-53",
   "jp": "ごめんね、{eg}。せっかく作ってきたのに。",
-  "en": "",
+  "en": "Sorry, {eg}. You went to all the trouble of making it, too.",
   "box": "message"
  },
  {
   "id": "ev0255-54",
   "jp": "いえいえ、日本の男性はシャイで、対外的なメンツに\\nこだわる種族だってことを忘れてた私が悪いぜよ。",
-  "en": "",
+  "en": "Nah, it's my bad, I reckon. I forgot that Japanese men are a shy species, all hung up on savin' face in public.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0255-56",
   "jp": "ああ、ちょっと説明がましかったっすね、今のは。\\nカンタンに言うと‥‥えーと‥‥",
-  "en": "",
+  "en": "Oh, that was kinda preachy just now, wasn't it? To put it simply... umm...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0255-58",
   "jp": "草食ってヤツ？",
-  "en": "",
+  "en": "What they call a herbivore?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0255-60",
   "jp": "（違うと思います。）",
-  "en": "",
+  "en": "(I don't think that's it.)",
   "box": "message"
  },
  {
   "id": "ev0255-61",
   "jp": "（クラスの奴らの目を気にして、\\n　{eg}の弁当を断るなんて、情けない‥‥。）",
-  "en": "",
+  "en": "(I turned down {eg}'s lunch because I cared what the guys in class would think. How pathetic...)",
   "box": "message"
  },
  {
   "id": "ev0255-62",
   "jp": "（‥‥これじゃ、\\n　草食って言われてもしょうがないかもな‥‥。）",
-  "en": "",
+  "en": "(...At this rate, maybe I can't complain about being called a herbivore...)",
   "box": "message"
  },
  {
   "id": "ev0255-149",
   "jp": "うん、いいよ！",
-  "en": "",
+  "en": "Yeah, sure!",
   "box": "choice"
  },
  {
   "id": "ev0255-150",
   "jp": "味は大丈夫なの？",
-  "en": "",
+  "en": "Does it taste okay?",
   "box": "choice"
  },
  {
   "id": "ev0255-151",
   "jp": "恥ずかしいからいいよ‥‥",
-  "en": "",
+  "en": "It's embarrassing, so I'll pass...",
   "box": "choice"
  }
 ]

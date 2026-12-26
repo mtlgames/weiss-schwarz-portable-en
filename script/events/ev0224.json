@@ -597,19 +597,19 @@
  {
   "id": "ev0224-174",
   "jp": "毛糸のマフラーの購入費用\\n￥３０００を出費した",
-  "en": "Spent 3000 yen on a woolen scarf",
+  "en": "You spent 3000 yen to buy a woolen scarf",
   "box": "message"
  },
  {
   "id": "ev0224-176",
   "jp": "ぬいぐるみの購入費用\\n￥８０００を出費した",
-  "en": "Spent 8000 yen on a stuffed animal",
+  "en": "You spent 8000 yen to buy a plushie",
   "box": "message"
  },
  {
   "id": "ev0224-178",
   "jp": "手作りの絵本の制作費用\\n￥１５００を出費した",
-  "en": "Spent 1500 yen on making a picture book",
+  "en": "You spent 1500 yen to make a picture book by hand",
   "box": "message"
  },
  {
@@ -627,7 +627,7 @@
  {
   "id": "ev0224-267",
   "jp": "ぬいぐるみ　（￥８０００）",
-  "en": "Stuffed animal (8000 yen)",
+  "en": "Plushie (8000 yen)",
   "box": "choice"
  },
  {

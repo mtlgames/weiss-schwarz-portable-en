@@ -2,185 +2,185 @@
  {
   "id": "ev0233-20",
   "jp": "やあ、{eg}。なに読んでるの？",
-  "en": "",
+  "en": "Hey, {eg}. What are you reading?",
   "box": "message"
  },
  {
   "id": "ev0233-24",
   "jp": "ああ、夏のコミ祭のカタログっすよ。\\nどんなサークルが出るかチェックしておかないとね♪",
-  "en": "",
+  "en": "Oh, it's the catalog for the summer ComiFest. Gotta check which circles are gonna be there, ya know♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0233-26",
   "jp": "それにしても熱心だね。\\nピンクの蛍光ペンだらけじゃん。",
-  "en": "",
+  "en": "You're really into it, huh? It's covered in pink highlighter.",
   "box": "message"
  },
  {
   "id": "ev0233-27",
   "jp": "そりゃあもう、ロシアにいた頃から憧れてたからね！\\nああ～、待ち遠しいにゃん♪",
-  "en": "",
+  "en": "Well, duh, I've been dreamin' about it ever since I was in Russia! Aaah, I can't hardly wait, meow♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0233-29",
   "jp": "{eg}は、どんなジャンルが好きなの？",
-  "en": "",
+  "en": "What genres do you like, {eg}?",
   "box": "message"
  },
  {
   "id": "ev0233-30",
   "jp": "１番は特撮かな。続いて順不同でアニメとゲーム♪\\nちなみに創作系はパス。",
-  "en": "",
+  "en": "Superhero shows are number one, I'd say. After that, in no particular order, anime and games♪ I pass on original works, FYI.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0233-32",
   "jp": "へえ、そうなんだ‥‥。\\n（‥‥創作系って、どんなジャンル？）",
-  "en": "",
+  "en": "Huh, I see... (...What kind of genre is \"original works\"?)",
   "box": "message"
  },
  {
   "id": "ev0233-33",
   "jp": "{eg}は、どこで知ったの？\\nもしかして、ロシアでも有名とか？",
-  "en": "",
+  "en": "Where did you find out about it, {eg}? Don't tell me it's famous in Russia, too?",
   "box": "message"
  },
  {
   "id": "ev0233-34",
   "jp": "知ったのはネットっすよ。",
-  "en": "",
+  "en": "Found out about it on the net.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0233-36",
   "jp": "ロシアでの知名度まではわからないけど、日本製の\\nアニメ同様、知る人は知ってるみたいなカンジかと。",
-  "en": "",
+  "en": "Can't say how famous it is back in Russia, but I figure it's like Japanese anime. Those who know, know.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0233-39",
   "jp": "{eg}は誰と行くの？　もしかして、ひとり？",
-  "en": "",
+  "en": "Who are you going with, {eg}? By yourself, maybe?",
   "box": "message"
  },
  {
   "id": "ev0233-40",
   "jp": "行くまではひとりっすけど、\\n会場でネットで知り合った友達と合流する予定ナリ♪",
-  "en": "",
+  "en": "I'll be solo on the way there, but at the venue I shall rendezvous with friends I met on the net, forsooth♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0233-42",
   "jp": "‥‥でも、学園の門限が早くて、\\nあまり長居ができないのが、つらかですたい。",
-  "en": "",
+  "en": "...But the academy's curfew is so early, I can't stick around too long. It's a cryin' shame, I tell ya what.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0233-44",
   "jp": "厳しいからね、ここの校則。\\nまさに拘束って感じ？",
-  "en": "",
+  "en": "Yeah, the rules here are strict. You could even say they're cruel rules, right?",
   "box": "message"
  },
  {
   "id": "ev0233-45",
   "jp": "‥‥滑ったっすね。",
-  "en": "",
+  "en": "...That one bombed, ya know.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0233-47",
   "jp": "‥‥ごめん。\\n（うう、ロシア人にダメ出しされたよ‥‥。）",
-  "en": "",
+  "en": "...Sorry. (Ugh, a Russian just panned my Japanese pun...)",
   "box": "message"
  },
  {
   "id": "ev0233-48",
   "jp": "よっし、初日はまあ、こんなもんかな。\\n続いて２日目いってみよー！　おーっ！",
-  "en": "",
+  "en": "All righty, that oughta do it for day one. Next up, let's hit day twooo! Yeaaah!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0233-50",
   "jp": "じゃあ、僕は先に帰るね。",
-  "en": "",
+  "en": "Okay, I'm going to head back first.",
   "box": "message"
  },
  {
   "id": "ev0233-51",
   "jp": "このサークルとこのサークル、\\nどっちを先にしたら効率が‥‥うーむ‥‥。",
-  "en": "",
+  "en": "This circle and this circle... Which one first would be more efficient...? Hmmm...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0233-53",
   "jp": "（ははっ、聞こえてないか‥‥。）",
-  "en": "",
+  "en": "(Haha, she can't even hear me...)",
   "box": "message"
  },
  {
   "id": "ev0233-54",
   "jp": "（コミ祭かあ。僕は行ったことないけど、\\n　１回行ったらハマるのかな‥‥。）",
-  "en": "",
+  "en": "(ComiFest, huh? I've never been, but I wonder if I'd get hooked if I went once...)",
   "box": "message"
  },
  {
   "id": "ev0233-56",
   "jp": "瀬利奈の{given}への興味が上がった",
-  "en": "",
+  "en": "Serina's interest in {given} rose",
   "box": "message"
  },
  {
   "id": "ev0233-58",
   "jp": "学力が少し上がった\\n幸運が上がった",
-  "en": "",
+  "en": "Academics rose a little{br}Luck rose",
   "box": "message"
  },
  {
   "id": "ev0233-59",
   "jp": "瀬利奈の信頼度が少し上がった",
-  "en": "",
+  "en": "Serina's Trust rose a little",
   "box": "message"
  },
  {
   "id": "ev0233-60",
   "jp": "瀬利奈の信頼度が上がった",
-  "en": "",
+  "en": "Serina's Trust rose",
   "box": "message"
  },
  {
   "id": "ev0233-61",
   "jp": "瀬利奈の信頼度がすごく上がった",
-  "en": "",
+  "en": "Serina's Trust rose a lot",
   "box": "message"
  },
  {
   "id": "ev0233-150",
   "jp": "どんなジャンルが好き？",
-  "en": "",
+  "en": "What genres do you like?",
   "box": "choice"
  },
  {
   "id": "ev0233-151",
   "jp": "どこで知ったの？",
-  "en": "",
+  "en": "Where did you find out about it?",
   "box": "choice"
  },
  {
   "id": "ev0233-152",
   "jp": "誰と行くの？",
-  "en": "",
+  "en": "Who are you going with?",
   "box": "choice"
  }
 ]

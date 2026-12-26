@@ -2,291 +2,291 @@
  {
   "id": "ev0248-22",
   "jp": "（なんとなく聖櫃の間まで来ちゃったけど、\\n　今は特に用事ないんだよなあ‥‥。）",
-  "en": "",
+  "en": "(I just sort of wandered over to the Ark Chamber, but it's not like I have any business here right now...)",
   "box": "message"
  },
  {
   "id": "ev0248-25",
   "jp": "（さて、昼休みも残り少ないし、\\n　そろそろ引き返すかな‥‥。）",
-  "en": "",
+  "en": "(Well, there isn't much left of lunch break. I guess I should start heading back...)",
   "box": "message"
  },
  {
   "id": "ev0248-27",
   "jp": "ふむふむ‥‥なるほど‥‥。",
-  "en": "",
+  "en": "Hmm, hmm... I see...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0248-29",
   "jp": "（あれ？　誰かいるみたいだけど‥‥。）",
-  "en": "",
+  "en": "(Huh? Sounds like someone's here...)",
   "box": "message"
  },
  {
   "id": "ev0248-30",
   "jp": "ほほう‥‥ふむふむ‥‥。\\nこれはいい物だ‥‥。とっておかねば‥‥。",
-  "en": "",
+  "en": "Oho... Hmm, hmm... Now this is a fine piece... I've gotta take this one...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0248-32",
   "jp": "（とっておく‥‥？\\n　‥‥って、まさか泥棒！？）",
-  "en": "",
+  "en": "(Take it...? ...Wait, is that a thief!?)",
   "box": "message"
  },
  {
   "id": "ev0248-33",
   "jp": "（この学園のセキュリティを突破してくるとは、\\n　なんて奴だ‥‥。）",
-  "en": "",
+  "en": "(Someone who can break through this academy's security... This guy must be something else...)",
   "box": "message"
  },
  {
   "id": "ev0248-34",
   "jp": "（‥‥だけど、出遭っちまった以上、\\n　見過ごすわけにはいかないよな‥‥！）",
-  "en": "",
+  "en": "(...But now that I've run into him, I can't just look the other way...!)",
   "box": "message"
  },
  {
   "id": "ev0248-35",
   "jp": "むふふぅ、これだけ集めれば、\\nひとまずは大収穫ってところかな‥‥。",
-  "en": "",
+  "en": "Mwehehe, with a haul like this, I'd say that's a mighty fine catch for now...",
   "box": "message",
   "speaker": "？？？"
  },
  {
   "id": "ev0248-37",
   "jp": "やい、泥棒！　観念しろ！！",
-  "en": "",
+  "en": "Hey, thief! Give yourself up!!",
   "box": "message"
  },
  {
   "id": "ev0248-39",
   "jp": "のわわわああっ！？",
-  "en": "",
+  "en": "Gwawawaaah!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-41",
   "jp": "‥‥って、{eg}！？\\nまさか、君が泥棒だったなんて！",
-  "en": "",
+  "en": "...Wait, {eg}!? I can't believe you were the thief!",
   "box": "message"
  },
  {
   "id": "ev0248-42",
   "jp": "ご、誤解っすよ！\\nなんで私が泥棒なんだわさ！？",
-  "en": "",
+  "en": "Y-You've got it all wrong! How in tarnation am I a thief!?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-44",
   "jp": "え？　だって、『いい物だから取っておく』って、\\n外から聞こえたんだけど‥‥。",
-  "en": "",
+  "en": "Huh? But from outside I heard you say, 'This is a fine piece, I've gotta take this one'...",
   "box": "message"
  },
  {
   "id": "ev0248-45",
   "jp": "写真っすよ、写真！\\n濡れ衣もいいとこっすよ、まったく！",
-  "en": "",
+  "en": "Take a picture! A picture! Talk about a false accusation, sheesh!",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-47",
   "jp": "え‥‥写真？　なんだ、そっかあ‥‥。\\n早とちりして、ほんと悪かったね。",
-  "en": "",
+  "en": "Huh...? A picture? Oh, so that's all it was... I jumped to conclusions. I'm really sorry.",
   "box": "message"
  },
  {
   "id": "ev0248-48",
   "jp": "まあ、過ちは誰にでもあるし、許してやるぜえ。",
-  "en": "",
+  "en": "Well, everybody makes mistakes. I'll let ya off the hook, pardner.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-50",
   "jp": "ははーっ、寛大な処置、ありがとうございます。\\n（‥‥って、なにやってんだ、僕は？）",
-  "en": "",
+  "en": "Ohh, thank you for your most generous judgment. (...Wait, what am I doing?)",
   "box": "message"
  },
  {
   "id": "ev0248-51",
   "jp": "‥‥ところで、なんで写真なんか撮ってたの？",
-  "en": "",
+  "en": "...By the way, why were you taking pictures?",
   "box": "message"
  },
  {
   "id": "ev0248-52",
   "jp": "えっ？　あ‥‥えーと‥‥ブログっすよ、ブログ！\\n外国の友達に大好評なもんで‥‥にゃはは‥‥。",
-  "en": "",
+  "en": "Huh? Uh... Umm... For my blog, my blog! It's a big hit with my friends overseas, ya see... Nyahaha...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-54",
   "jp": "へえ、そうなんだ。\\n僕はそういうの、やらないけど、楽しいのかな？",
-  "en": "",
+  "en": "Huh, I see. I don't do that kind of thing myself. Is it fun?",
   "box": "message"
  },
  {
   "id": "ev0248-55",
   "jp": "そりゃあもう！　いろんな反応があると、\\n明日への活力が湧きまくりってなカンジで♪",
-  "en": "",
+  "en": "You bet it is! When all kinds of reactions come in, I'm just burstin' with energy for tomorrow♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-57",
   "jp": "‥‥まあ、中には『スペシャル・ウィルス』\\nぶちこんだろか的なのもあったりしやすがね‥‥。",
-  "en": "",
+  "en": "...'Course, some of 'em make me wanna slip the sender a 'Special Virus', if ya catch my drift...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-60",
   "jp": "じゃあ、ハンドルネームとかあるの？",
-  "en": "",
+  "en": "So do you have a screen name or something?",
   "box": "message"
  },
  {
   "id": "ev0248-61",
   "jp": "ローマ字表記で『ＳＥＲＩＮＡＮ』っす。\\nああ、これ、私の愛称だったりするんで。",
-  "en": "",
+  "en": "It's 'SERINAN', in Roman letters. Oh, that's kinda my nickname, ya see.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-64",
   "jp": "外国の友達って‥‥ブログは何語で書いてるの？",
-  "en": "",
+  "en": "You said friends overseas... What language do you write your blog in?",
   "box": "message"
  },
  {
   "id": "ev0248-65",
   "jp": "８カ国語で書いてるっすよ。",
-  "en": "",
+  "en": "I write it in 8 languages.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-67",
   "jp": "ええっ、そんなに！？",
-  "en": "",
+  "en": "What, that many!?",
   "box": "message"
  },
  {
   "id": "ev0248-68",
   "jp": "ロシア語、英語、日本語、フランス語、ドイツ語、\\nイタリア語、中国語、そして韓国語っす。",
-  "en": "",
+  "en": "Russian, English, Japanese, French, German, Italian, Chinese, and last but not least, Korean.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-70",
   "jp": "ベラルーシ語とか、話せる言語はもっとあるんすけど\\n全て対応しとったらアニメ見る時間がなかとですよ。",
-  "en": "",
+  "en": "I can speak more, like Belarusian, but if I covered 'em all, I'd have no dadgum time left for watchin' anime.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-73",
   "jp": "ああ、それはそうと‥‥\\nこの建物って、なにがあるのか知ってたりします？",
-  "en": "",
+  "en": "Oh, by the way... would ya happen to know what's in this building?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-75",
   "jp": "なにがあるのかって‥‥\\n見ての通り、祭壇とか、教会みたいなものとか‥‥。",
-  "en": "",
+  "en": "What's in it...? As you can see, there's an altar, and some church kind of stuff...",
   "box": "message"
  },
  {
   "id": "ev0248-76",
   "jp": "じゃなくって！\\n秘密のなんとかとか、旅の扉とか‥‥。",
-  "en": "",
+  "en": "Not that! I mean like a secret somethin'-or-other, or a warp portal...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-78",
   "jp": "ああ、ごめん‥‥。\\n僕もそこら辺のこと、よく知らないんだ。",
-  "en": "",
+  "en": "Oh, sorry... I don't really know much about that sort of thing either.",
   "box": "message"
  },
  {
   "id": "ev0248-79",
   "jp": "ちっ‥‥。",
-  "en": "",
+  "en": "Tch...",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-81",
   "jp": "はい？\\n（{eg}の方から舌打ちが聞こえた気が‥‥。）",
-  "en": "",
+  "en": "Pardon? (I could swear I heard a tongue click from {eg}'s direction...)",
   "box": "message"
  },
  {
   "id": "ev0248-82",
   "jp": "ううん、なんでもないっす。",
-  "en": "",
+  "en": "Nope, it's nothin'.",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-84",
   "jp": "おおっと、そろそろ戻らないと、\\n午後の授業に遅刻しちゃうかもな時間だったり？",
-  "en": "",
+  "en": "Uh-oh, could it be about time we headed back, or else we just might be late for afternoon class?",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-86",
   "jp": "ああ、そうだね。じゃあ、戻ろっか。",
-  "en": "",
+  "en": "Oh, you're right. Let's go back, then.",
   "box": "message"
  },
  {
   "id": "ev0248-87",
   "jp": "ラジャっす♪",
-  "en": "",
+  "en": "Roger that♪",
   "box": "message",
   "speaker": "瀬利奈"
  },
  {
   "id": "ev0248-89",
   "jp": "（午後の授業には滑り込みセーフ。あのタイミングで\\n　{eg}が言ってくれて、ほんと助かったよ。）",
-  "en": "",
+  "en": "(I made it to afternoon class by the skin of my teeth. Good thing {eg} said something when she did.)",
   "box": "message"
  },
  {
   "id": "ev0248-90",
   "jp": "（それはそうと‥‥昼休みに\\n　聖櫃の間が解放されてるのって珍しいよな‥‥。）",
-  "en": "",
+  "en": "(Come to think of it... it's unusual for the Ark Chamber to be open during lunch break...)",
   "box": "message"
  },
  {
   "id": "ev0248-188",
   "jp": "そうなんだ",
-  "en": "",
+  "en": "Huh, I see",
   "box": "choice"
  },
  {
   "id": "ev0248-189",
   "jp": "ハンドルネームは？",
-  "en": "",
+  "en": "Do you have a screen name?",
   "box": "choice"
  },
  {
   "id": "ev0248-190",
   "jp": "何語で書いてるの？",
-  "en": "",
+  "en": "What language is it in?",
   "box": "choice"
  }
 ]
