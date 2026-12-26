@@ -51,7 +51,8 @@ TOKEN = textcodec.TOKEN  # control codes and placeholders; must survive translat
 FREE = {"{br}"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
 VARIABLE = r"\{(?:given|family|p1|p2)\}"  # a name the game draws
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
-HONORIFICS = {}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
+HONORIFICS = {"ちゃん": "-chan", "くん": "-kun", "君": "-kun", "さん": "-san", "先輩": "-senpai", "先生": "-sensei",
+              "様": "-sama"}  # after a glossary name; game_problems asks the same after {given} and {family}
 NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 LISTS = set()  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
@@ -171,6 +172,18 @@ def traits():
     return {e["jp"]: e["en"] for _, _, es in docs() for e in es if e.get("box") == "card-trait" and e.get("en")}
 
 
+@functools.cache
+def card_names():
+    return {e["jp"]: e["en"] for _, _, es in docs() for e in es if e.get("box") == "card-name" and e.get("en")}
+
+
+def ability_problems(jp, en):
+    """An ability quotes cards, card-name pieces and traits: each as that card, piece or trait is translated."""
+    quoted = [(j, {**name_keys(), **card_names()}.get(j), '"{}"') for j in re.findall("「([^」]+)」", jp)]
+    quoted += [(j, traits().get(j), "<<{}>>") for j in re.findall("《([^》]+)》", jp)]
+    return [f"{j} is {mark.format(e)}" for j, e, mark in dict.fromkeys(quoted) if e and mark.format(e) not in en]
+
+
 def names_key(jp, key):
     """The card name `jp` names the character `key`: 間桐 桜 does, 桜並木 (cherry trees) and 舞い降りる (descend) don't."""
     if any(kind(c) != "kanji" for c in key):
@@ -182,10 +195,23 @@ def game_problems(entry, en):
     """This game's own rules: card effects find cards by a piece of their name, the card search by the whole trait."""
     if entry.get("box") == "card-trait":
         return [f"the trait {j} has the same English" for j, e in traits().items() if e == en and j != entry["jp"]]
+    if entry.get("box") == "ability":
+        return ability_problems(entry["jp"], en)
     if entry.get("box") != "card-name":
-        return []
+        called = re.findall(r"(\{(?:given|family)\})(" + "|".join(HONORIFICS) + ")", entry["jp"])
+        return [f"{name}{jp} needs {name}{HONORIFICS[jp]}" for name, jp in dict.fromkeys(called)
+                if name + HONORIFICS[jp] not in en]
     return [f"card effects look for {e!r} in this name" for j, e in name_keys().items()
             if names_key(entry["jp"], j) and e not in en]
+
+
+def in_story_order():
+    """[(chapter, entries)] for split: the synopsis' chapters, so a batch holds one heroine's scenes, then the rest."""
+    synopsis, seen, out = ROOT / "docs/synopsis.md", set(), []
+    for name, entries in story(synopsis) if synopsis.exists() else []:
+        seen |= {e["id"] for e in entries}
+        out.append((name, entries))
+    return out + [(path.stem, [e for e in entries if e["id"] not in seen]) for path, _, entries in docs()]
 
 
 def story(synopsis):
@@ -356,21 +382,22 @@ def split(size):
     (ROOT / "build").mkdir(exist_ok=True)
     taken = {r[0] for p in existing() for r in read_tsv(p)}
     n = max((int(p.stem[1:]) for p in existing()), default=0)
-    groups = {}
-    for _, _, entries in docs():
+    batches = []
+    for _, entries in in_story_order():  # a chapter starts a new batch
+        groups = {}
         for e in entries:
             if needs_english(e) and entry_key(e) not in taken:
                 groups.setdefault(group_of(e), []).append(e)
-    batches, cur, chars = [], [], 0
-    for group in groups.values():
-        c = sum(len(TOKEN.sub("", e["jp"])) for e in group)
-        if cur and (chars + c > size or len(cur) + len(group) > MAX_ENTRIES):
+        cur, chars = [], 0
+        for group in groups.values():
+            c = sum(len(TOKEN.sub("", e["jp"])) for e in group)
+            if cur and (chars + c > size or len(cur) + len(group) > MAX_ENTRIES):
+                batches.append(cur)
+                cur, chars = [], 0
+            cur += group
+            chars += c
+        if cur:
             batches.append(cur)
-            cur, chars = [], 0
-        cur += group
-        chars += c
-    if cur:
-        batches.append(cur)
     terms = glossary()
     for batch in batches:
         n += 1

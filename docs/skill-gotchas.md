@@ -26,3 +26,4 @@
 - platform-psp.md: a rewritten PGD (`INSTALL.BIN`) needs its per-block MAC table, table MAC and header MACs again;
   PPSSPP doesn't check the block table, so prove the writer by recomputing the original's table byte for byte
   (weiss-schwarz-portable `tools/pgd.py`).
+- translation.md: names with no furigana can be heard: extract the voice line, run whisper with a hiragana `initial_prompt` ("ぜんぶ ひらがなで かきます ..."); it settled 焔花 = Honoka, 龍峯 = Tatsumine, 河遠 = Kawato.

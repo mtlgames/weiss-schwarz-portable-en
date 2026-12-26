@@ -29,7 +29,7 @@ def repo(tmp_path, monkeypatch):
     for name, value in {"ROOT": tmp_path, "TL": tmp_path / "work/tl", "SCRIPT": tmp_path / "script",
                         "GLOSSARY": tmp_path / "glossary.md"}.items():
         monkeypatch.setattr(batches, name, value)
-    caches = batches.name_keys, batches.traits  # a test may replace the names
+    caches = batches.name_keys, batches.traits, batches.card_names  # a test may replace the names
     for cached in caches:
         cached.cache_clear()
     yield tmp_path
@@ -67,6 +67,32 @@ def test_traits_stay_apart(repo, monkeypatch):
     monkeypatch.setattr(batches, "traits", lambda: {"魔法": "Magic"})
     assert batches.game_problems({"jp": "魔術", "box": "card-trait"}, "Magic") == ["the trait 魔法 has the same English"]
     assert batches.game_problems({"jp": "魔法", "box": "card-trait"}, "Magic") == []
+
+
+def test_abilities_quote_cards_as_translated(repo, monkeypatch):
+    batches.merge({"e:1": "Sakura", "e:2": "Sakura Matou"}, False)
+    monkeypatch.setattr(batches, "traits", lambda: {"魔法": "Magic"})
+    ability = {"jp": "あなたの「間桐 桜」と《魔法》のキャラすべてに、パワーを＋500。", "box": "ability"}
+    assert batches.game_problems(ability, 'All your "Sakura Matou" and <<Magic>> characters get +500 power.') == []
+    assert batches.game_problems(ability, 'All your "Matou Sakura" and Magic characters get +500 power.') == [
+        '間桐 桜 is "Sakura Matou"', "魔法 is <<Magic>>"]
+
+
+def test_honorifics_after_the_hero_stay(repo):
+    line = {"jp": "ねえ、{given}くん。", "box": "message"}
+    assert batches.game_problems(line, "Hey, {given}-kun.") == []
+    assert batches.game_problems(line, "Hey, {given}.") == ["{given}くん needs {given}-kun"]
+
+
+def test_batches_follow_the_chapters(repo):
+    """A batch holds one chapter's scenes in the synopsis' order; files in no chapter come after."""
+    for name in ("a", "b"):
+        (repo / f"script/{name}.json").write_text(json.dumps([{"id": name, "jp": "はい", "en": "", "box": "message"}]),
+                                                  encoding="utf-8")
+    (repo / "docs").mkdir()
+    (repo / "docs/synopsis.md").write_text("## One\nscripts: b.json\n\n## Two\nscripts: a.json\n", encoding="utf-8")
+    batches.main(["split"])
+    assert [[r[0] for r in batches.read_tsv(p)][:1] for p in batches.existing()] == [["b"], ["a"], ["e:1"]]
 
 
 def test_dialogue_fits_two_rows(repo):

@@ -2,8 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate next (phases 1-5 done 2026-12-27). `script/` holds no English yet beyond 88 automatic
-  punctuation lines, so the normal builds are the Japanese game with the English font and code patches.
+- **Phase:** 6. Translation in progress (phases 1-5 done 2026-12-27). Glossary, `docs/synopsis.md` (plot, reveals, chapters
+  with their script files), `docs/style-reference.md`, `docs/card-text.md` and the briefs are written; 249 batches are
+  split in chapter order (`work/tl/bNNN.tsv`). `python -X utf8 tools/batches.py check` counts what is merged; batches with a
+  passing `work/tl/bNNN.out.tsv` only need `merge`. Order: cards (b211-b226) before abilities (b227-b249), because an ability
+  must quote card names as translated. After the text: reviews with codex, story pass, graphics redraws.
 - **Done:** recon, debug tool, byte-identical repack, extraction, engine work and marker build. Notes start at
   `docs/re/README.md`; the engine part is `docs/re/text.md` (fonts, boxes, name slots, glued texts).
 - **Insert side:** `tools/build.py` puts `script/` into the Lua constants, BIN tables and EBOOT of both editions
@@ -12,8 +15,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `tests/test_insert.py` follows every reference in both EBOOTs to its new string.
 - **Boxes:** 63 text groups measured, budgets in `docs/boxes.tsv`, a shot of each in `docs/boxes/`. One of them,
   `rival-label`, was never seen drawn: its limit comes from the memory slot it is copied to.
-- **Next (phase 6, translate):** fill `glossary.md` first (names, traits, keywords, card-name keys), write the briefs
-  from the skill, then `tools/batches.py split`. What the translators need to know:
+- **Rules the check enforces (phase 6):**
   - The build breaks rows at spaces. `{br}` only where the text needs a break; choices in deck popups (rows starting
     with a full-width space) keep one row each.
   - Entries with box `keyword` or `unused` stay Japanese (the tool leaves them out). Box `key` is a piece of a card
@@ -25,7 +27,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   lines, 1,135 card names), about 1,147 cards with text printed on three image sizes, and 518 UI textures.
 - **Check:** `tools/check.py` runs the test files, the width gate and the batch lint side by side and skips tests marked
   `slow` (the phase 3 disc rebuild: run `tests/test_identity.py` itself for it).
-- **For later phases:** extend `gim.py` for 1,241 unsupported images (before phase 7). The card search window
+- **For later phases:** the ability icons in the font ({i:ea40} 自, {i:ea41} 永, {i:ea42} 起) are Japanese letters: redraw them in
+  `gamefont.py` as AUTO, CONT, ACT. Extend `gim.py` for 1,241 unsupported images (before phase 7). The card search window
   (titles, traits, colors) and the menus' titles are pictures. Phase 8: boot the data install with a changed archive;
   save and load with a 16-letter-and-longer deck name; the console keyboard's prompt.
 - **Changed after phase 4 passed:** the extractor missed one battle choice (手札交換をしない: no zero byte before it) and

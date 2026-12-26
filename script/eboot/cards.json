@@ -9,14 +9,14 @@
  {
   "id": "e:10d1e4",
   "jp": "魔法",
-  "en": "",
+  "en": "Magic",
   "box": "card-trait",
   "card": "NA/W12-101"
  },
  {
   "id": "e:10d1ec",
   "jp": "クローン",
-  "en": "",
+  "en": "Clone",
   "box": "card-trait",
   "card": "NA/W12-101"
  },
@@ -37,14 +37,14 @@
  {
   "id": "e:10d268",
   "jp": "本",
-  "en": "",
+  "en": "Book",
   "box": "card-trait",
   "card": "NA/W12-102"
  },
  {
   "id": "e:10d26c",
   "jp": "武器",
-  "en": "",
+  "en": "Weapon",
   "box": "card-trait",
   "card": "NA/W12-102"
  },
@@ -191,14 +191,14 @@
  {
   "id": "e:10d5f8",
   "jp": "使い魔",
-  "en": "",
+  "en": "Familiar",
   "box": "card-trait",
   "card": "NA/W12-004"
  },
  {
   "id": "e:10d600",
   "jp": "動物",
-  "en": "",
+  "en": "Animal",
   "box": "card-trait",
   "card": "NA/W12-004"
  },
@@ -325,7 +325,7 @@
  {
   "id": "e:10d8d0",
   "jp": "双子",
-  "en": "",
+  "en": "Twins",
   "box": "card-trait",
   "card": "NA/W12-013"
  },
@@ -633,7 +633,7 @@
  {
   "id": "e:10e028",
   "jp": "メガネ",
-  "en": "",
+  "en": "Glasses",
   "box": "card-trait",
   "card": "NA/W12-035"
  },
@@ -724,7 +724,7 @@
  {
   "id": "e:10e248",
   "jp": "お弁当",
-  "en": "",
+  "en": "Bento",
   "box": "card-trait",
   "card": "NA/W12-041"
  },
@@ -759,7 +759,7 @@
  {
   "id": "e:10e2dc",
   "jp": "お茶",
-  "en": "",
+  "en": "Tea",
   "box": "card-trait",
   "card": "NA/W12-043"
  },
@@ -871,7 +871,7 @@
  {
   "id": "e:10e51c",
   "jp": "人形",
-  "en": "",
+  "en": "Doll",
   "box": "card-trait",
   "card": "NA/W12-051"
  },
@@ -1475,7 +1475,7 @@
  {
   "id": "e:10f498",
   "jp": "仮面",
-  "en": "",
+  "en": "Mask",
   "box": "card-trait",
   "card": "NA/W12-094"
  },
@@ -1629,7 +1629,7 @@
  {
   "id": "e:10f854",
   "jp": "音楽",
-  "en": "",
+  "en": "Music",
   "box": "card-trait",
   "card": "IM/S07-001"
  },
@@ -2021,7 +2021,7 @@
  {
   "id": "e:11035c",
   "jp": "王族",
-  "en": "",
+  "en": "Royalty",
   "box": "card-trait",
   "card": "IM/S07-030"
  },
@@ -2168,7 +2168,7 @@
  {
   "id": "e:11074c",
   "jp": "影",
-  "en": "",
+  "en": "Shadow",
   "box": "card-trait",
   "card": "IM/S07-040"
  },
@@ -2315,7 +2315,7 @@
  {
   "id": "e:110bf8",
   "jp": "お菓子",
-  "en": "",
+  "en": "Sweets",
   "box": "card-trait",
   "card": "IM/S07-051"
  },
@@ -2336,7 +2336,7 @@
  {
   "id": "e:110c6c",
   "jp": "カエル",
-  "en": "",
+  "en": "Frog",
   "box": "card-trait",
   "card": "IM/S07-052"
  },
@@ -2371,7 +2371,7 @@
  {
   "id": "e:110d58",
   "jp": "スポーツ",
-  "en": "",
+  "en": "Sports",
   "box": "card-trait",
   "card": "IM/S07-054"
  },
@@ -2707,7 +2707,7 @@
  {
   "id": "e:1116e8",
   "jp": "愛",
-  "en": "",
+  "en": "Love",
   "box": "card-trait",
   "card": "IM/S07-078"
  },
@@ -3057,7 +3057,7 @@
  {
   "id": "e:112208",
   "jp": "死",
-  "en": "",
+  "en": "Death",
   "box": "card-trait",
   "card": "AB/W11-006R"
  },
@@ -3078,7 +3078,7 @@
  {
   "id": "e:112268",
   "jp": "科学",
-  "en": "",
+  "en": "Science",
   "box": "card-trait",
   "card": "KW/W11-027R"
  },
@@ -3127,7 +3127,7 @@
  {
   "id": "e:112380",
   "jp": "生徒会",
-  "en": "",
+  "en": "Student Council",
   "box": "card-trait",
   "card": "AB/W11-002S"
  },
@@ -3708,7 +3708,7 @@
  {
   "id": "e:1130a0",
   "jp": "ウェイトレス",
-  "en": "",
+  "en": "Waitress",
   "box": "card-trait",
   "card": "KW/W11-039"
  },
@@ -4724,7 +4724,7 @@
  {
   "id": "e:1149d0",
   "jp": "メカ",
-  "en": "",
+  "en": "Mecha",
   "box": "card-trait",
   "card": "NS/W04-036R"
  },
@@ -4773,7 +4773,7 @@
  {
   "id": "e:114b14",
   "jp": "竜",
-  "en": "",
+  "en": "Dragon",
   "box": "card-trait",
   "card": "NS/W04-001S"
  },
@@ -4822,7 +4822,7 @@
  {
   "id": "e:114c20",
   "jp": "オッドアイ",
-  "en": "",
+  "en": "Heterochromia",
   "box": "card-trait",
   "card": "NS/W04-051S"
  },
@@ -4857,7 +4857,7 @@
  {
   "id": "e:114cac",
   "jp": "ユニゾン",
-  "en": "",
+  "en": "Unison",
   "box": "card-trait",
   "card": "NS/W04-076S"
  },
@@ -5235,7 +5235,7 @@
  {
   "id": "e:115538",
   "jp": "秘書",
-  "en": "",
+  "en": "Secretary",
   "box": "card-trait",
   "card": "NS/W04-030"
  },
@@ -5284,7 +5284,7 @@
  {
   "id": "e:115630",
   "jp": "眼帯",
-  "en": "",
+  "en": "Eyepatch",
   "box": "card-trait",
   "card": "NS/W04-033"
  },
@@ -5424,7 +5424,7 @@
  {
   "id": "e:115984",
   "jp": "盾",
-  "en": "",
+  "en": "Shield",
   "box": "card-trait",
   "card": "NS/W04-043"
  },
@@ -5845,7 +5845,7 @@
  {
   "id": "e:116384",
   "jp": "神",
-  "en": "",
+  "en": "God",
   "box": "card-trait",
   "card": "NS/W04-079"
  },
@@ -6174,7 +6174,7 @@
  {
   "id": "e:116b68",
   "jp": "超能力",
-  "en": "",
+  "en": "Psychic",
   "box": "card-trait",
   "card": "ID/W10-002R"
  },
@@ -6195,7 +6195,7 @@
  {
   "id": "e:116bb4",
   "jp": "風紀委員",
-  "en": "",
+  "en": "Judgment",
   "box": "card-trait",
   "card": "RG/W10-028R"
  },
@@ -6378,7 +6378,7 @@
  {
   "id": "e:117020",
   "jp": "先生",
-  "en": "",
+  "en": "Teacher",
   "box": "card-trait",
   "card": "ID/W10-005"
  },
@@ -6511,7 +6511,7 @@
  {
   "id": "e:117388",
   "jp": "メイド",
-  "en": "",
+  "en": "Maid",
   "box": "card-trait",
   "card": "ID/W10-015"
  },
@@ -6826,7 +6826,7 @@
  {
   "id": "e:117b3c",
   "jp": "まゆげ",
-  "en": "",
+  "en": "Eyebrows",
   "box": "card-trait",
   "card": "RG/W10-040"
  },
@@ -7148,7 +7148,7 @@
  {
   "id": "e:118280",
   "jp": "扇子",
-  "en": "",
+  "en": "Fan",
   "box": "card-trait",
   "card": "RG/W10-064"
  },
@@ -7337,7 +7337,7 @@
  {
   "id": "e:118714",
   "jp": "巫女",
-  "en": "",
+  "en": "Shrine Maiden",
   "box": "card-trait",
   "card": "ID/W10-078"
  },
@@ -7379,7 +7379,7 @@
  {
   "id": "e:11880c",
   "jp": "タバコ",
-  "en": "",
+  "en": "Cigarette",
   "box": "card-trait",
   "card": "ID/W10-081"
  },
@@ -7491,7 +7491,7 @@
  {
   "id": "e:118abc",
   "jp": "天使",
-  "en": "",
+  "en": "Angel",
   "box": "card-trait",
   "card": "ID/W10-089"
  },
@@ -7582,7 +7582,7 @@
  {
   "id": "e:118ce8",
   "jp": "錬金術",
-  "en": "",
+  "en": "Alchemy",
   "box": "card-trait",
   "card": "ID/W10-095"
  },
@@ -7820,7 +7820,7 @@
  {
   "id": "e:11935c",
   "jp": "女装",
-  "en": "",
+  "en": "Female Attire",
   "box": "card-trait",
   "card": "IM/SE04-04"
  },
@@ -7995,7 +7995,7 @@
  {
   "id": "e:119954",
   "jp": "マネージャー",
-  "en": "",
+  "en": "Manager",
   "box": "card-trait",
   "card": "IM/SE04-19"
  },
@@ -8100,7 +8100,7 @@
  {
   "id": "e:119cec",
   "jp": "ネット",
-  "en": "",
+  "en": "Internet",
   "box": "card-trait",
   "card": "IM/SE04-27"
  },
@@ -8191,7 +8191,7 @@
  {
   "id": "e:119ff8",
   "jp": "オタク",
-  "en": "",
+  "en": "Otaku",
   "box": "card-trait",
   "card": "IM/SE04-34"
  },
@@ -8296,14 +8296,14 @@
  {
   "id": "e:11a380",
   "jp": "和服",
-  "en": "",
+  "en": "Japanese Clothes",
   "box": "card-trait",
   "card": "SY/W08-T03"
  },
  {
   "id": "e:11a388",
   "jp": "SOS団",
-  "en": "",
+  "en": "SOS Brigade",
   "box": "card-trait",
   "card": "SY/W08-T03"
  },
@@ -8338,7 +8338,7 @@
  {
   "id": "e:11a434",
   "jp": "宇宙人",
-  "en": "",
+  "en": "Alien",
   "box": "card-trait",
   "card": "SY/W08-T11"
  },
@@ -8373,14 +8373,14 @@
  {
   "id": "e:11a4fc",
   "jp": "団長",
-  "en": "",
+  "en": "Brigade Chief",
   "box": "card-trait",
   "card": "SY/W08-101"
  },
  {
   "id": "e:11a504",
   "jp": "時間",
-  "en": "",
+  "en": "Time",
   "box": "card-trait",
   "card": "SY/W08-101"
  },
@@ -8527,14 +8527,14 @@
  {
   "id": "e:11a830",
   "jp": "オデコ",
-  "en": "",
+  "en": "Forehead",
   "box": "card-trait",
   "card": "SY/W08-028S"
  },
  {
   "id": "e:11a838",
   "jp": "八重歯",
-  "en": "",
+  "en": "Snaggletooth",
   "box": "card-trait",
   "card": "SY/W08-028S"
  },
@@ -8611,7 +8611,7 @@
  {
   "id": "e:11a9f4",
   "jp": "ドレス",
-  "en": "",
+  "en": "Dress",
   "box": "card-trait",
   "card": "SY/W08-082S"
  },
@@ -8688,7 +8688,7 @@
  {
   "id": "e:11aba8",
   "jp": "水着",
-  "en": "",
+  "en": "Swimsuit",
   "box": "card-trait",
   "card": "SY/W08-009"
  },
@@ -8821,7 +8821,7 @@
  {
   "id": "e:11af00",
   "jp": "執事",
-  "en": "",
+  "en": "Butler",
   "box": "card-trait",
   "card": "SY/W08-018"
  },
@@ -9648,7 +9648,7 @@
  {
   "id": "e:11c1a4",
   "jp": "スイカ",
-  "en": "",
+  "en": "Watermelon",
   "box": "card-trait",
   "card": "SY/W08-091"
  },
@@ -9774,7 +9774,7 @@
  {
   "id": "e:11c46c",
   "jp": "サーヴァント",
-  "en": "",
+  "en": "Servant",
   "box": "card-trait",
   "card": "FH/SE03-001"
  },
@@ -9851,7 +9851,7 @@
  {
   "id": "e:11c5ec",
   "jp": "マスター",
-  "en": "",
+  "en": "Master",
   "box": "card-trait",
   "card": "FH/SE03-017"
  },
@@ -9956,7 +9956,7 @@
  {
   "id": "e:11c840",
   "jp": "ホムンクルス",
-  "en": "",
+  "en": "Homunculus",
   "box": "card-trait",
   "card": "FH/SE03-036"
  },
@@ -10019,7 +10019,7 @@
  {
   "id": "e:11c988",
   "jp": "虚無",
-  "en": "",
+  "en": "Void",
   "box": "card-trait",
   "card": "FH/SE03-003"
  },
@@ -10054,7 +10054,7 @@
  {
   "id": "e:11ca44",
   "jp": "酒",
-  "en": "",
+  "en": "Alcohol",
   "box": "card-trait",
   "card": "FH/SE03-005"
  },
@@ -10124,7 +10124,7 @@
  {
   "id": "e:11cc10",
   "jp": "男装",
-  "en": "",
+  "en": "Male Attire",
   "box": "card-trait",
   "card": "FH/SE03-011"
  },
@@ -10614,7 +10614,7 @@
  {
   "id": "e:11d9a4",
   "jp": "パイロット",
-  "en": "",
+  "en": "Pilot",
   "box": "card-trait",
   "card": "MF/S13-010"
  },
@@ -10684,7 +10684,7 @@
  {
   "id": "e:11db90",
   "jp": "改造",
-  "en": "",
+  "en": "Cyborg",
   "box": "card-trait",
   "card": "MF/S13-015"
  },
@@ -10929,7 +10929,7 @@
  {
   "id": "e:11e150",
   "jp": "バジュラ",
-  "en": "",
+  "en": "Vajra",
   "box": "card-trait",
   "card": "MF/S13-034"
  },
@@ -11356,7 +11356,7 @@
  {
   "id": "e:11ecd4",
   "jp": "オカマ",
-  "en": "",
+  "en": "Okama",
   "box": "card-trait",
   "card": "MF/S13-069"
  },
@@ -11538,7 +11538,7 @@
  {
   "id": "e:11f0e0",
   "jp": "ラーメン",
-  "en": "",
+  "en": "Ramen",
   "box": "card-trait",
   "card": "MF/S13-084"
  },
@@ -11881,7 +11881,7 @@
  {
   "id": "e:11f8ec",
   "jp": "テレビ",
-  "en": "",
+  "en": "Television",
   "box": "card-trait",
   "card": "IM/S14-107"
  },
@@ -12112,7 +12112,7 @@
  {
   "id": "e:11fe6c",
   "jp": "宝石",
-  "en": "",
+  "en": "Jewel",
   "box": "card-trait",
   "card": "FS/S03-055R"
  },
@@ -12203,7 +12203,7 @@
  {
   "id": "e:120060",
   "jp": "虫",
-  "en": "",
+  "en": "Insect",
   "box": "card-trait",
   "card": "FS/S03-051S"
  },
@@ -12224,7 +12224,7 @@
  {
   "id": "e:1200bc",
   "jp": "パジャマ",
-  "en": "",
+  "en": "Pajamas",
   "box": "card-trait",
   "card": "FS/S03-053S"
  },
@@ -13939,14 +13939,14 @@
  {
   "id": "e:122a10",
   "jp": "探偵",
-  "en": "",
+  "en": "Detective",
   "box": "card-trait",
   "card": "MK/S11-T07"
  },
  {
   "id": "e:122a18",
   "jp": "カメラ",
-  "en": "",
+  "en": "Camera",
   "box": "card-trait",
   "card": "MK/S11-T07"
  },
@@ -14121,14 +14121,14 @@
  {
   "id": "e:122e38",
   "jp": "怪盗",
-  "en": "",
+  "en": "Phantom Thief",
   "box": "card-trait",
   "card": "MK/S11-008"
  },
  {
   "id": "e:122e40",
   "jp": "コック",
-  "en": "",
+  "en": "Cook",
   "box": "card-trait",
   "card": "MK/S11-008"
  },
@@ -14149,7 +14149,7 @@
  {
   "id": "e:122e90",
   "jp": "炎",
-  "en": "",
+  "en": "Flame",
   "box": "card-trait",
   "card": "MK/S11-009"
  },
@@ -14170,7 +14170,7 @@
  {
   "id": "e:122ef4",
   "jp": "ナルシスト",
-  "en": "",
+  "en": "Narcissist",
   "box": "card-trait",
   "card": "MK/S11-010"
  },
@@ -14450,7 +14450,7 @@
  {
   "id": "e:1235c8",
   "jp": "警察",
-  "en": "",
+  "en": "Police",
   "box": "card-trait",
   "card": "MK/S11-030"
  },
@@ -14527,7 +14527,7 @@
  {
   "id": "e:12373c",
   "jp": "ヘッドフォン",
-  "en": "",
+  "en": "Headphones",
   "box": "card-trait",
   "card": "MK/S11-035"
  },
@@ -14968,7 +14968,7 @@
  {
   "id": "e:1240c4",
   "jp": "傘",
-  "en": "",
+  "en": "Umbrella",
   "box": "card-trait",
   "card": "MK/S11-067"
  },
@@ -15479,7 +15479,7 @@
  {
   "id": "e:124d1c",
   "jp": "病気",
-  "en": "",
+  "en": "Illness",
   "box": "card-trait",
   "card": "N1/WE06-04"
  },
@@ -16046,7 +16046,7 @@
  {
   "id": "e:125b44",
   "jp": "カードゲーム",
-  "en": "",
+  "en": "Card Game",
   "box": "card-trait",
   "card": "SI/WPR-001"
  },
@@ -16067,7 +16067,7 @@
  {
   "id": "e:125b90",
   "jp": "鉢巻",
-  "en": "",
+  "en": "Headband",
   "box": "card-trait",
   "card": "SI/WPR-002"
  },
@@ -16116,7 +16116,7 @@
  {
   "id": "e:125c74",
   "jp": "譜術",
-  "en": "",
+  "en": "Fonic Artes",
   "box": "card-trait",
   "card": "BN/WSP-002"
  },
@@ -16179,7 +16179,7 @@
  {
   "id": "e:125e04",
   "jp": "フォミクリー",
-  "en": "",
+  "en": "Fomicry",
   "box": "card-trait",
   "card": "BN/WSP-006"
  },
@@ -16305,7 +16305,7 @@
  {
   "id": "e:1260c8",
   "jp": "神機",
-  "en": "",
+  "en": "God Arc",
   "box": "card-trait",
   "card": "BN/WSP-015"
  },
@@ -16326,7 +16326,7 @@
  {
   "id": "e:12612c",
   "jp": "アラガミ",
-  "en": "",
+  "en": "Aragami",
   "box": "card-trait",
   "card": "BN/WSP-016"
  },
@@ -16522,7 +16522,7 @@
  {
   "id": "e:1265e8",
   "jp": "ドリル",
-  "en": "",
+  "en": "Drill",
   "box": "card-trait",
   "card": "BN/WSP-030"
  },
@@ -16798,7 +16798,7 @@
  {
   "id": "e:126b6c",
   "jp": "悪魔",
-  "en": "",
+  "en": "Demon",
   "box": "card-trait",
   "card": "BN/WSP-050"
  },
