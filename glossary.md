@@ -418,7 +418,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 報道部 | Press Club | |  | |
 | 要戦列復帰！ | Return to the front line! | |  | |
 | 要ダッシュ！ | On the double! | |  | |
-| 美術室 | Art Room | |  | |
+| 美術室 | Art Room (with its number) / art room | |  | |
 | おねがい | Request | |  | |
 | おねがい達成 | Requests Met | |  | |
 | ごほうび | Rewards | |  | |

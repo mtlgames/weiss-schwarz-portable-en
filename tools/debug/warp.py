@@ -26,6 +26,8 @@ import psp  # noqa: E402
 
 LOADBUFFER = 0x79768  # luaL_loadbuffer(L, buf, size, name): every script the game loads passes here
 RUNERROR = 0x7FCD4  # luaG_runerror(L, fmt, ...): a script error, otherwise silent on screen
+DRAW = 0xF4A8  # draws a text box, a1 = the box; its text is the cp932 string at box + 0x28
+SPARE = 0x08400000  # 4 MB the PSP lends to games on request (sceKernelVolatileMem); this game never asks
 TITLE_ROUTE ="2400 -;6 start;394 -"  # cold boot to the title menu, cursor on New Game
 NEW_GAME = "6 circle"
 HOOK = "LUA/NEWGAME.LUA"
@@ -80,6 +82,11 @@ def source(target, variables="-"):
     return "\n".join(out).encode("cp932")
 
 
+def shown(text):
+    """Drawn bytes as one line of a draws log."""
+    return text.decode("cp932", "backslashreplace").replace("\n", "\\n")
+
+
 class Game(psp.Run):
     """psp.Run with the loader hooked: `swaps` is {script name: bytes to load instead}, each used once."""
 
@@ -107,10 +114,34 @@ class Game(psp.Run):
         for address in (LOADBUFFER, RUNERROR):
             self.ws.call("cpu.breakpoint.add", address=self.module + address)
         self.errors = []
+        self.draws = []
+        self.halt = False
         self.seen = None
 
-    def close(self):
+    def restart(self, out, swaps, state, limit=300):
+        """Go back to `state` (title_state()) in the same emulator for another run, so it keeps its emulator slot."""
         self.watchdog.cancel()
+        self.watchdog = threading.Timer(limit, self.p.kill)
+        self.watchdog.daemon = True
+        self.watchdog.start()
+        if not self.ws.call("cpu.status")["stepping"]:
+            self.ws.call("cpu.stepping")
+        self.press({})
+        shutil.rmtree(Path(self.ms) / "PSP/SAVEDATA", ignore_errors=True)  # what the last run saved
+        self.ws.call("game.state.load", path=os.path.abspath(state), wait=True)
+        self.base = self.ws.call("cpu.status")["us"]
+        self.out = str(out)
+        os.makedirs(self.out, exist_ok=True)
+        self.log_path = Path(out) / "scripts.log"
+        self.log_path.write_text("", encoding="utf-8")
+        self.swaps, self.loaded, self.errors, self.draws = dict(swaps), [], [], []
+        self.halt, self.seen = False, None
+
+    watchdog = None
+
+    def close(self):
+        if self.watchdog:  # none yet when the emulator didn't start: psp.Game closes itself then
+            self.watchdog.cancel()
         super().close()
 
     def reg(self, name):
@@ -127,8 +158,9 @@ class Game(psp.Run):
             f.write(f"{self.frame()} {name} {size} {self.files.get(hashlib.md5(chunk).hexdigest(), '?')}\n")
         new = self.swaps.pop(name, None)
         if new is not None:
-            if len(new) > size:
-                raise ValueError(f"{name}: replacement is {len(new)} bytes, its chunk only {size}")
+            if len(new) > size:  # no room over the chunk: hand the loader a buffer in memory the game never uses
+                buf = SPARE
+                self.ws.call("cpu.setReg", name="a1", value=buf)
             self.ws.call("memory.write", address=buf, base64=base64.b64encode(new).decode())
             self.ws.call("cpu.setReg", name="a2", value=len(new))
 
@@ -142,7 +174,34 @@ class Game(psp.Run):
             f.write(f"{self.frame()} LUAERROR {message}\n")
 
     def other_stop(self, pc):
-        """A breakpoint that isn't the loader's: heapcheck.py sets some."""
+        """A breakpoint that isn't the loader's: heapcheck.py sets some, log_draws() one."""
+        if pc == DRAW:
+            text = self.string(self.word(self.reg("a1") + 0x28))
+            self.draws.append((self.frame(), text))
+            self.drew(text)
+
+    def drew(self, text):
+        """The game is about to draw `text` (bytes) into a text box; playevents.py reacts to it."""
+
+    def log_draws(self):
+        """Keep every text the game draws from now on in self.draws, as (frame, bytes)."""
+        self.ws.call("cpu.breakpoint.add", address=self.module + DRAW)
+
+    def write_draws(self, path):
+        """One line a text: frame, TAB, the text as shown() writes it. tools/textcov.py reads these logs."""
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            for frame, text in self.draws:
+                f.write(f"{frame}\t{text if isinstance(text, int) else shown(text)}\n")
+
+    def word(self, address):
+        return int.from_bytes(self.ws.mem(address, 4), "little")
+
+    def string(self, address):
+        """The NUL-terminated bytes at an address."""
+        out = b""
+        while b"\0" not in out:
+            out += self.ws.mem(address + len(out), 512)
+        return out[:out.index(b"\0")]
 
     def run_to(self, f):
         """Like psp.Run.run_to, but serve the loader breakpoint on the way."""
@@ -157,6 +216,9 @@ class Game(psp.Run):
                 else:
                     self.seen = st["ticks"]
                     self.other_stop(st["pc"] - self.module)
+                    if self.halt:  # a hook wants the caller to act now: stop short of the target
+                        self.halt = False
+                        return
             if st["us"] >= target - 100:
                 return
             if st["stepping"]:

@@ -154,8 +154,13 @@
 10280_15F670	38,226,55,20	0m	battle_10280_zone	Level	none
 10280_2F47C	48,2,78,161	90	battle_10280_start	Game Start!	alpha
 10280_379D4	96,28,32,138	90	battle_10280_call	Refresh!!	alpha
-10280_379D4	8,193,48,118	90	battle_10280_call	Victory!	alpha
-10280_379D4	72,190,48,133	90	battle_10280_call	Defeat...	alpha
+# one word per tile: the chocolate pieces fly apart (D34)
+10280_379D4	8,194,48,44	90	battle_10280_call	You	alpha
+10280_379D4	8,240,48,44	90	battle_10280_call	Win	alpha
+10280_379D4	8,290,48,26	90	battle_10280_call	!	alpha
+10280_379D4	72,188,48,44	90	battle_10280_call	You	alpha
+10280_379D4	72,234,48,44	90	battle_10280_call	Lose	alpha
+10280_379D4	72,283,48,42	90	battle_10280_call	...	alpha
 10280_379D4	97,340,31,154	90	battle_10280_call	Level Up!!	alpha
 10280_1882C8	33,162,31,93	90	battle_10280_turn	Turn	alpha
 10280_2824	31,44,66,1	0	coinred		#8c1430

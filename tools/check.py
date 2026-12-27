@@ -6,6 +6,9 @@ Critical or Important review finding is open.
 `check.py inserted` (phase 7): all of the above, then a fresh build of both images, verified against the originals byte
 for byte (tools/verify.py) and scanned for Japanese left in their text (tools/leftover.py), no lettering sticking out of
 a redrawn label (tools/rects.py) and docs/polish.md ticked.
+
+`check.py played` (phase 8): both images boot, every sheet of the tours in work/qa/screens has a passing verdict that
+belongs to the image in build/, and the game was seen to draw every string that docs/text_unshown.tsv doesn't explain.
 """
 import subprocess
 import sys
@@ -37,6 +40,9 @@ INSERTED = {"rects": PY + ["tools/rects.py"],
 # one after the other, after the rest: the build and the reading of the images each take most of the memory
 IMAGES = (("build", PY + ["tools/build.py"]), ("verify", PY + ["tools/verify.py"]),
           ("leftover", PY + ["tools/leftover.py"]))  # Japanese left in the built program, scripts and tables
+PLAYED = {"smoke": PY + ["tools/smoke.py"], "coverage": PY + ["tools/textcov.py"],
+          "sheets": PY + ["tools/skill.py", "qa_gate.py", "check", "work/qa/manifest.tsv", "work/qa/verdicts"]}
+MODES = {"translated": TRANSLATED, "inserted": JOBS | TRANSLATED | INSERTED, "played": PLAYED}
 
 
 def report(name, code, out):
@@ -46,7 +52,9 @@ def report(name, code, out):
 
 if __name__ == "__main__":
     what = sys.argv[1:]
-    jobs = TRANSLATED if what == ["translated"] else JOBS | TRANSLATED | INSERTED if what == ["inserted"] else JOBS
+    if len(what) > 1 or what and what[0] not in MODES:
+        sys.exit(f"modes: {', '.join(MODES)}")
+    jobs = MODES[what[0]] if what else JOBS
     failed = False
     order = sorted((job for job in jobs.items() if job[0] not in ALONE), key=lambda job: job[0] not in LONG)
     with ThreadPoolExecutor(5) as ex:  # more at once ran out of memory beside another project's emulators

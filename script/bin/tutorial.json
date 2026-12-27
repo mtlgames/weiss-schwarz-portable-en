@@ -1010,7 +1010,7 @@
  {
   "id": "b:951f0fe3.2.35",
   "jp": "まずは、起動能力からプレイして、みよっ{page}{i:ea66}Ｒボタン{/hl}で{hl}起動能力を選ぶ{/hl}を選んで{br}{i:ea66}○ボタン{/hl}で決定{page}そのあと、能力をプレイするためのコストとして{br}レストさせるキャラを舞台から選んで{br}{i:ea66}○ボタン{/hl}でチェックをつけて、{i:ea66}□ボタン{/hl}を押してね",
-  "en": "Let's try the activated ability first!{page}Use {i:ea66}R{/hl} to pick {hl}Choose Activated Ability{/hl}.{br}Press {i:ea66}○{/hl}.{page}For the cost,{br}pick a character on stage to rest.{br}Mark it with {i:ea66}○{/hl}, then press {i:ea66}□{/hl}!",
+  "en": "Let's try the activated ability first!{page}Press {i:ea66}R{/hl} to pick {hl}Use ACT Ability{/hl},{br}then press {i:ea66}○{/hl}.{page}For the cost,{br}pick a character on stage to rest.{br}Mark it with {i:ea66}○{/hl}, then press {i:ea66}□{/hl}!",
   "box": "tutorial4message"
  },
  {

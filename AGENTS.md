@@ -6,13 +6,14 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py [weiss|schwarz]` -> build/wsp_boost_weiss_en.iso, build/wsp_boost_schwarz_en.iso (checks the dumps against `rom.sha1` first)
 - Marker:   `python -X utf8 tools/build.py weiss --marker` -> build/marker_weiss.iso: every string is a tag (`work/marker.tsv`) filled to its box's full width; `tools/debug/boxshots.py` shoots every box on it
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this); `check.py inserted` also builds both ISOs and verifies them byte for byte (`tools/verify.py`; the build needs ffmpeg with libx264)
-- Pictures: `tools/gfx.py` (tables in `gfx/`), `tools/rects.py` (lettering left outside a label rect; `rects.py sheet OUT.png`), `tools/textures.py`, `tools/movies.py`
+- Pictures: `tools/gfx.py` (tables in `gfx/`), `tools/rects.py` (lettering left outside a label rect; `rects.py sheet OUT.png`), `tools/tiles_of.py` (tiles the 3D models cut lettering into), `tools/textures.py`, `tools/movies.py`
 - Reviews:  `tools/review.py` (batches, story, recheck, rulings, minors; by the review agent), `tools/findings.py` (ledger `docs/findings.tsv`: no Critical/Important finding may stay open), `check.py translated` proves the whole text side
 - Text fit: `python -X utf8 tools/fit.py` (width gate, budgets in `docs/boxes.tsv`; `fit.py show GROUP`), `tools/batches.py` (translation batches: split, check, merge, `fit "text" --id ID`)
 - Extract:  `python -X utf8 tools/extract.py` (game text -> script/*.json, keeps the English; `docs/re/text.md`)
 - Smoke:    `python -X utf8 tools/smoke.py [weiss|schwarz]` (emu.py --smoke on each built ISO, side by side)
 - Emulator: `python -X utf8 tools/skill.py emu.py <iso> --out work/qa/<name> --route-str "2400 -;6 start;300 -" --sheet` (never pipe it: the exit code is the result)
 - Debug:    `python -X utf8 tools/debug/warp.py <scene|event:N>`, `tools/debug/viewer.py --text ...`, `tools/debug/regen.py` (all scenes; `docs/re/debug.md`): use these, never ask the user for saves
+- QA tours: `tools/debug/playevents.py` (every story line in the game), `tools/debug/tour.py` (menus, fights; routes in `tour.tsv`), `tools/debug/calls.py` (win, lose, level up of every skin), `tools/debug/linesheets.py`, `tools/textcov.py` (strings never drawn); order and gate in `docs/re/debug.md`
 - Release:  `python -X utf8 tools/release.py` (phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`

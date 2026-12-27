@@ -98,19 +98,19 @@
  {
   "id": "e:10cb34",
   "jp": "前列中央にキャラを置いてフェイズ終了",
-  "en": "End the phase with a character in the middle slot of the center stage",
+  "en": "End the phase with a character in the middle center stage slot",
   "box": "choice"
  },
  {
   "id": "e:10cb5c",
   "jp": "前列左にキャラを置いてフェイズ終了",
-  "en": "End the phase with a character in the left slot of the center stage",
+  "en": "End the phase with a character in the left center stage slot",
   "box": "choice"
  },
  {
   "id": "e:10cb80",
   "jp": "前列右にキャラを置いてフェイズ終了",
-  "en": "End the phase with a character in the right slot of the center stage",
+  "en": "End the phase with a character in the right center stage slot",
   "box": "choice"
  },
  {
@@ -224,7 +224,7 @@
  {
   "id": "e:10ce60",
   "jp": "このアタックフェイズでダメージキャンセルされない",
-  "en": "Don't let your opponent get a Damage Cancel in this Attack Phase",
+  "en": "Don't let your opponent Damage Cancel in this Attack Phase",
   "box": "choice"
  },
  {

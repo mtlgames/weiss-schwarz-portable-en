@@ -115,12 +115,12 @@ def test_code_changes_only_where_meant(patched):
     old, refs, new = patched
     changed = {at for at in range(0, eboot.TEXT[0] & ~3, 4) if old.word(at) != new.word(at)}
     meant = {at for at, _, _ in ebootw.WRAP} | {ebootw.NAME_SLOT[0]} | set(range(0x1BDE8, 0x1BE98, 4))
-    meant |= {at for at, _, _ in (*ebootw.NAME_CODE, *ebootw.NAME_CALLS, *ebootw.KEYBOARD_CODE)}
+    meant |= {at for at, _, _ in (*ebootw.NAME_CODE, *ebootw.NAME_CALLS, *ebootw.KEYBOARD_CODE, *ebootw.OWNER_NAME)}
     relocated = {at for found in refs.values() for ref in found for at in ref[1:]}
-    assert not relocated & {at for at, _, _ in ebootw.NAME_CODE}
+    assert not relocated & {at for at, _, _ in (*ebootw.NAME_CODE, *ebootw.OWNER_NAME)}
     meant |= relocated
     assert changed <= meant, sorted(map(hex, changed - meant))
-    assert all(new.word(at) == word for at, _, word in (*ebootw.WRAP, ebootw.NAME_SLOT))
+    assert all(new.word(at) == word for at, _, word in (*ebootw.WRAP, *ebootw.OWNER_NAME, ebootw.NAME_SLOT))
 
 
 # ---- archive
@@ -144,6 +144,8 @@ def test_tables_and_scripts_hold_the_new_strings(archive, texts):
                 pairs.append([[v for i, (t, v) in enumerate(f["const"]) if t == 4 and i not in searched] for f in (a, b)])
         elif kind in ("bin", "gz.BIN"):
             pairs = [(a, b) for (_, _, a), (_, _, b) in zip(bin_format.pools(data), bin_format.pools(new), strict=True)]
+            if h in insert.RIVALS[0]:  # its own test below
+                del pairs[insert.RIVALS[0][h]]
         else:
             continue
         for old_strings, new_strings in pairs:
@@ -151,6 +153,27 @@ def test_tables_and_scripts_hold_the_new_strings(archive, texts):
                 assert b == (expected(texts, a) if luatext.japanese(a) else a)
                 replaced += a != b
     assert replaced > 30000
+
+
+def test_opponents_are_named_in_western_order():
+    """The scripts join strings 33-42 and 63-72, 43-52 and 73-82 (title and name), 53-62 and 83-92, 93 and 94."""
+    files, _ = extract.load()
+    family = "小林".encode("cp932")
+    assert {h: p for h, (data, kind) in files.items() if kind in ("bin", "gz.BIN")
+            for p, (_, _, strings) in enumerate(bin_format.pools(data)) if family in strings} == insert.RIVALS[0]
+    texts = insert.english(extract.existing())
+
+    def find(raw):
+        text = texts.get(raw.decode("cp932"))
+        return None if text is None else text.encode("cp932")
+
+    for h, pool in insert.RIVALS[0].items():
+        names = bin_format.pools(insert.tables({h: files[h]}, find)[h])[pool][2]
+        assert (names[33], names[63]) == (b"Ai", b"Sato")
+        assert (names[40], names[66]) == (b"Naoto", b"Tanaka")
+        assert (names[48], names[77]) == (b"Mysterious", b"Hayate")
+        assert (names[60], names[90]) == (b"Shogo", b"Tokudaiji")
+        assert (names[93], names[94]) == (b"Asao", b"Kishi")
 
 
 def test_card_effects_select_the_same_cards():
@@ -243,6 +266,16 @@ def test_fonts_only_change_the_latin_letters(archive):
         assert {c for c in old if c in new and old[c] != new[c]} <= {*map(ord, gamefont.ASCII), *gamefont.ALIASES}
         assert all(len(pixels) == width * height for width, pixels in new.values())
         assert set(map(ord, gamefont.ASCII)) <= set(new)
+
+
+def test_no_font_loses_a_glyph_the_english_draws(archive):
+    """The hearts, the copyright sign and the bear lie in the places of kanji; a missing glyph shows a star."""
+    files, _, changed = archive
+    drawn = {c for es in extract.existing().values() for e in es if e["en"] and e["box"] not in ("keyword", "unused")
+             for c in map(ord, textcodec.encode(insert.drawable(e["en"])).decode("cp932"))}
+    assert {ord(bytes.fromhex(code).decode("cp932")) for code in ("ea4f", "ea5e", "ea5f", "ea68")} <= drawn
+    for h in map(brp.name_hash, gamefont.FONTS):
+        assert not drawn & (set(gamefont.load(files[h][0])[1]) - set(gamefont.load(changed[h])[1]))
 
 
 def test_budgets_stay_inside_the_games_canvases(archive):

@@ -184,7 +184,7 @@ setup_half	FiraSansCondensed-Bold.ttf	-	12	#102838	#ffffff	0.8	c
 setup_list	FiraSansCondensed-Bold.ttf	-	15	#000000	-	0	l
 setup_only	FiraSansExtraCondensed-Bold.ttf	-	12	#ffffff	#202028	1	l
 setup_onlyc	FiraSansExtraCondensed-Bold.ttf	-	12	#ffffff	#202028	1	c
-setup_menul	FiraSansCondensed-Bold.ttf	-	15	#ffffff	#202028	1.2	l
+setup_menul	FiraSansCondensed-Bold.ttf	-	15	#ffffff	#202028	0.4	c
 setup_pill	FiraSansExtraCondensed-Bold.ttf	-	11	#101010	-	0	c
 setup_button	FiraSansExtraCondensed-Bold.ttf	-	11	#ffffff	#282828	0.7	c
 setup_nodeck	FiraSansCondensed-ExtraBoldItalic.ttf	-	14	#f80808	-	0	c
@@ -335,3 +335,14 @@ disc_faintw	FiraSansCondensed-ExtraBoldItalic.ttf	-	13	#38485c	-	0	c
 disc_faints	FiraSansCondensed-ExtraBoldItalic.ttf	-	13	#201c38	-	0	c
 disc_icon	FiraSansCondensed-ExtraBoldItalic.ttf	-	7	#101018	#ffffff	0.7	c
 disc_install	FiraSansCondensed-ExtraBoldItalic.ttf	-	19	#ffffff	#4060b0	1.2	c
+battle_a_lilac	Grenze-Italic-wght.ttf	900	32	#e0b0ff>#d090f0	#ffffff	2	c
+battle_a_refreshl	FiraSansCondensed-Bold.ttf	-	31	#60fff0>#38e8d8	#ffffff/#000000	0.6/2	l
+battle_a_refreshr	FiraSansCondensed-Bold.ttf	-	31	#60fff0>#38e8d8	#ffffff/#000000	0.6/2	r
+battle_a_levell	FiraSansCondensed-Bold.ttf	-	34	#ffffff	#000000	2.2	l
+battle_a_levelr	FiraSansCondensed-Bold.ttf	-	34	#ffffff	#000000	2.2	r
+battle_b_n5743l	Grenze-Italic-wght.ttf	800	28	#ff1800>#ff6800	#ffffff	2	l
+battle_b_n5743r	Grenze-Italic-wght.ttf	800	28	#ff1800>#ff6800	#ffffff	2	r
+battle_b_n664l	Grenze-Italic-wght.ttf	800	28	#0848b8>#38a8ff	#ffffff	2	l
+battle_b_n664r	Grenze-Italic-wght.ttf	800	28	#0848b8>#38a8ff	#ffffff	2	r
+battle_b_silverl	Grenze-Italic-wght.ttf	800	28	#787878>#b0b0b0	#ffffff	2	l
+battle_b_silverr	Grenze-Italic-wght.ttf	800	28	#787878>#b0b0b0	#ffffff	2	r

@@ -40,9 +40,12 @@ ICONS = {"{i:ea40}": "AUTO", "{i:ea41}": "CONT", "{i:ea42}": "ACT", "{i:ea43}": 
 SYMBOLS = {"{i:ea4f}": "♡", "{i:ea5e}": "♥", "{i:ea68}": "♥"}  # as the Japanese cards print them
 SUFFIXES = ("V1", "SP", "SR", "R", "S")  # picture files of the same card under a longer name
 SIGNS = "☆★♪→◇≦≧♡♥"  # not in the Latin fonts
-# climax animations: scale, left edge and bottom edge of the card in the texture
-WHOLE, STRIP = (2, 0, 368), (2, 14, 116)
-OTHER = dict.fromkeys(("IM_S07_074", "IM_S07_074SP", "ID_W10_099"), (1.925, 1.5, 517))  # no flavor line in these
+# climax animations: scale, left edge and bottom edge of the card in the texture, left edge and width of the name field
+# (between the ornaments, which the longest Japanese names touch; the plate of a strip is shorter)
+WHOLE, STRIP = (2, 0, 368, 155, 82.5), (2, 14, 116, 146, 78)
+# These have no flavor line. The last number: the highest ability panel, with other parts of the animation right above
+OTHER = {"IM_S07_074": (1.925, 1.5, 517, 151, 80.5, 34), "IM_S07_074SP": (1.925, 1.5, 517, 151, 80.5, 34),
+         "ID_W10_099": (1.925, 1.5, 517, 151, 80.5, 29), "SY_W08_075": (2.035, -4, 134, 146, 78, 34)}
 BY_HAND = {"KW_W11_048"}
 # Pictures with cards lying askew in them (tutorial 1 and 610), the top card first: picture name and where the corners
 # (0, 0), (182, 0) and (0, 256) of its large picture lie. Found by matching features, then by least difference.
@@ -201,14 +204,15 @@ def plate(im, box, percent=50):
     im.paste(Image.fromarray(a, "RGBA"))
 
 
+def cells(text):
+    """Width of a Japanese text in full-width letters."""
+    text = re.sub(r"\{i:[^}]*\}", "■", text.replace("{br}", ""))
+    return sum(0.55 if ord(c) < 128 else 1 for c in text)
+
+
 def heights(jp, width):
     """(flavor, ability) height in pixels of the Japanese text on the large card, estimated from its letters."""
     flavor, abilities = jp
-
-    def cells(text):
-        text = re.sub(r"\{i:[^}]*\}", "■", text.replace("{br}", ""))
-        return sum(0.55 if ord(c) < 128 else 1 for c in text)
-
     rows = sum(int(-(-cells(a) // (width / 5.25))) for a in abilities)
     return (8 * (flavor.count("{br}") + 1) + 2 if flavor else 0), (round(6.1 * rows) + 5 if rows else 0)
 
@@ -241,8 +245,16 @@ def paragraph(im, box, blocks, fontname, limit, centred=False):
     return size
 
 
-def letter(im, code, k=1, left=0, bottom=None, quote=True):
-    """Draws the English texts on an upright picture of the card: k its scale to the large one; -> [notes]"""
+def small_print(im, box, k):
+    """Whether the name has a reading in small letters above it: ink in the top row of its field, else one colour."""
+    x, y, w, _ = box
+    rows = np.asarray(im.crop((x, y, x + w, y + round(k))).convert("RGB"), np.int16).min(axis=2)
+    return (np.abs(rows - np.median(rows, axis=1)[:, None]) > 40).sum(axis=1).max() > 4 * k
+
+
+def letter(im, code, k=1, left=0, bottom=None, start=155, wide=82, room=None, strip=False):
+    """Draws the English texts on an upright picture of the card, k its scale to the large one, start and wide a climax
+    card's name field, room the height for its abilities where it has no quote; -> [notes]"""
     card = deck()[code]
     bottom = bottom or im.height
 
@@ -251,36 +263,47 @@ def letter(im, code, k=1, left=0, bottom=None, quote=True):
         return round(left + k * x), round(bottom - k * up), round(k * w), round(k * h)
 
     kind = card["type"]
-    name, inside, x, foot = {"CX": ((150, 23, 82, 10), 87, 6, 8), "EV": ((70, 24, 78, 12), W - 18, 9, 30),
-                             "CH": ((60, 30, 88, 10), W - 18, 9, 32)}[kind]
+    name, inside, x, foot = {"CX": ((start, 23, wide, 10), 87, 6, 8), "EV": ((63, 24, 82, 12), W - 18, 9, 30),
+                             "CH": ((63, 30, 82, 10), W - 18, 9, 32)}[kind]
     notes = []
     flavor, ability = heights(card["jp"], inside)
-    if not quote:  # other parts of the animation lie right above
-        ability = min(ability, 29)
+    if room:
+        ability = min(ability, room)
     elif ability:  # a long English text gets a taller panel, not smaller letters than 4.5 px
         f = font("FiraSansExtraCondensed-Medium.ttf", round(4.5 * SS))
         rows = sum(len(wrapped(plain(a), f, (inside - 4) * SS)) for a in card["abilities"])
         ability = max(ability, int(rows * 4.5 * 0.98) + 3)
-    plate(im, box(*name))
-    one_line(im, box(*name), spelled(card["name"]), "Grenze-wght.ttf", 11 * k, (255, 255, 255), (40, 24, 40))
+    rules, field = box(x, foot + ability, inside, ability), box(*name)
+    above = max(1, round(3 * k) - 2) if small_print(im, field, k) else 0
+    below = 1 if kind == "CH" else 2 * (k > 1.2)  # the last rows of the letters and of their shadow
+    plate(im, (field[0], field[1] - above, field[2], field[3] + above + below), 38)
+    one_line(im, field, spelled(card["name"]), "Grenze-wght.ttf", 11 * k, (255, 255, 255), (40, 24, 40))
     for place, trait in zip([(86, 17, 37, 7), (128, 17, 37, 7)][2 - len(card["traits"]):], card["traits"]):
         plate(im, box(*place), 80)
         one_line(im, box(*place), spelled(trait),"FiraSansCondensed-Bold.ttf", 7 * k, (24, 16, 0))
-    if ability:
-        place = box(x, foot + ability, inside, ability)
-        panel(im, place, 0.86)
-        size = paragraph(im, place, [plain(a) for a in card["abilities"]], "FiraSansExtraCondensed-Medium.ttf", 7 * k)
-        if size < 4.5 * k:
-            notes.append(f"{code}: ability at {size / k:.2f} px")
-    if quote and flavor and card["flavor"]:
+    if not room and flavor and card["flavor"]:
         text, look = spelled(card["flavor"]),"FiraSansCondensed-Medium.ttf"
-        x, inside, foot = (100, 148, 25) if kind == "CX" else (x, inside, foot + ability + (1 if ability else 0))
+        long = max(cells(row) for row in card["jp"][0].split("{br}")) >= 22  # stands out of the usual panel on both sides
+        if kind != "CX":
+            foot += ability + (1 if ability else 0)
+            ground = x, inside
+        elif strip:  # the screen ends where the name plate does, so the text does too
+            x, inside, foot = 94, 138, 25
+            ground = (88, 160) if long else (94, 154)
+        else:
+            x, inside, foot = (97, 157, 25) if long else (100, 148, 25)
+            ground = x, inside
         flavor = max(flavor, round(6.5 * len(wrapped(text, font(look, round(6.5 * SS)), (inside - 4) * SS))) + 2)
         place = box(x, foot + flavor, inside, flavor)
-        panel(im, place, 0.6)
+        panel(im, box(ground[0], foot + flavor, ground[1], flavor), 0.6)
         size = paragraph(im, place, [text], look, 8 * k, True)
         if size < 5 * k:
             notes.append(f"{code}: flavor at {size / k:.2f} px")
+    if ability:  # after the quote, whose panel can reach under this one
+        panel(im, rules, 0.86)
+        size = paragraph(im, rules, [plain(a) for a in card["abilities"]], "FiraSansExtraCondensed-Medium.ttf", 7 * k)
+        if size < 4.5 * k:
+            notes.append(f"{code}: ability at {size / k:.2f} px")
     return notes
 
 
@@ -312,8 +335,8 @@ def animation(base):
     if not key:
         return {}
     im = texture(key).rotate(90, expand=True) if strip else texture(key).copy()
-    scale, left, bottom = STRIP if strip else OTHER.get(base, WHOLE)
-    letter(im, pictures()[base], scale, left, bottom - 2 * base.startswith("BN"), base not in OTHER)
+    scale, left, bottom, *rest = OTHER.get(base, STRIP if strip else WHOLE)
+    letter(im, pictures()[base], scale, left, bottom - 2 * base.startswith("BN"), *rest, strip=strip)
     return {key: im.rotate(-90, expand=True) if strip else im}
 
 

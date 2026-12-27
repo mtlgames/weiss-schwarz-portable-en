@@ -239,12 +239,18 @@ def _pixels(text):
 
 
 @functools.cache
+def game_names():
+    """{name tag: the English names the game picks from}, for the two that aren't the player's own."""
+    english = {e["jp"]: e["en"] or e["jp"] for es in extract.existing().values() for e in es if e["box"] == "name"}
+    return {tag: [english[jp] for jp in names] for tag, names in GAME_NAMES.items()}
+
+
+@functools.cache
 def values():
     """{name tag: its widest value in the game's font}."""
     out = dict.fromkeys(PLAYER_NAMES, max(NAME_CHARS, key=_pixels) * NAME_LENGTH)
-    english = {e["jp"]: e["en"] or e["jp"] for es in extract.existing().values() for e in es if e["box"] == "name"}
-    for tag, names in GAME_NAMES.items():
-        out[tag] = max((english[jp] for jp in names), key=_pixels)
+    for tag, names in game_names().items():
+        out[tag] = max(names, key=_pixels)
     return out
 
 
@@ -276,6 +282,24 @@ def rows(line, limit):
         else:
             row += word
     return out + [row.rstrip(" ")]
+
+
+def settled(out, limit):
+    """Rows with no lone word at the end: when the last row is one word or under a quarter of the box, words move down
+    to it from the row before, up to the first break after a comma or full stop within reach. Never more rows."""
+    if len(out) < 2 or (" " in out[-1] and width(out[-1]) >= limit / 4):
+        return out
+    words, best = re.split(r"(?<= )", out[-2]), None
+    for n in range(len(words) - 1, 0, -1):
+        above, below = "".join(words[:n]).rstrip(" "), "".join(words[n:]) + " " + out[-1]
+        if width(below) > limit * 0.75 or (best and width(above) < limit * 0.4):
+            break
+        if width(below) >= limit / 4:
+            if re.search(r"[.,!?;:)\"]$", above):
+                best = above, below
+                break
+            best = best or (above, below)
+    return [*out[:-2], *best] if best else out
 
 
 # Pages drawn in boxes of their own, a limit for each: birthday, blood type, class
@@ -322,6 +346,12 @@ def faults(text, group, table, menu=None):
         elif len(page) > most:
             out.append(f"page {n} takes {len(page)} rows, the box has {most}")
         out += [f"{width(r)} px of {limit}: {r}" for r in page if width(r) > limit]
+    if group == "credits":  # the roll starts 16 px left of the screen, and a name broken in two reads as two names
+        for row in re.split(r"\{(?:br|page)\}", text):
+            if width(row) > table[group][0]:
+                out.append(f"{width(row)} px, breaks: {row}")
+            if row.strip() and not row.startswith("\u3000\u3000"):
+                out.append(f"starts left of the screen: {row}")
     return out
 
 
@@ -363,7 +393,9 @@ def wrapped(entry, table):
     if not here or set(here) & {*ENGINE_WRAPS, "deck-prefix"} or not all(g in table for g in here):  # it ends in a space
         return entry["en"]
     text, newline = drawn(entry, entry["en"], table), _newline(entry)
-    return "{page}".join(newline.join(page) for page in layout(text, page_limits(here, table, text.count("{page}") + 1)))
+    limits = page_limits(here, table, text.count("{page}") + 1)
+    return "{page}".join(newline.join(r for line in re.split(r"\{br\}|\\n", page) for r in settled(rows(line, limit), limit))
+                         for page, limit in zip(text.split("{page}"), limits, strict=True))
 
 
 def filled(start, limit):

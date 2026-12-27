@@ -2,6 +2,7 @@
 import sys
 from pathlib import Path
 
+import numpy as np
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,6 +34,19 @@ def test_tilted_cards_change_only_inside_the_cards():
     assert old.getchannel("A").tobytes() == new.getchannel("A").tobytes()
     assert old.crop((0, 0, 256, 160)).tobytes() == new.crop((0, 0, 256, 160)).tobytes()  # the art above the texts
     assert old.tobytes() != new.tobytes()
+
+
+@pytest.mark.skipif(not (ROOT / "work/gim/index.tsv").is_file(), reason="needs the unpacked textures")
+@pytest.mark.parametrize("base", ["SY_W08_075", "MK_S11_049", "NS_W04_100", "RG_W10_048", "ID_W10_100"])
+def test_no_japanese_is_left_around_a_climax_name(base):
+    """The rows of the plate above the letters have one colour each: the strip that lies lower, small print over a name."""
+    key, strip = cards.climax(base)
+    scale, left, bottom, start, wide, *_ = cards.OTHER.get(base, cards.STRIP if strip else cards.WHOLE)
+    im = cards.animation(base)[key].convert("RGB")
+    im = im.rotate(90, expand=True) if strip else im
+    x, right, y = round(left + scale * start), round(left + scale * (start + wide)), round(bottom - scale * 23)
+    rows = np.asarray(im.crop((x, y - 3, right, y)), np.int16).max(axis=2)
+    assert np.abs(rows - np.median(rows, axis=1)[:, None]).max() < 60
 
 
 def test_rows_break_at_spaces_inside_the_width():

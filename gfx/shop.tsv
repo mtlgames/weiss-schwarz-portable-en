@@ -1,7 +1,8 @@
 # Shop, card collection, room menu, deck labels, fight pause menu, series logos
 # screen headings
 10486_22E330	2,0,92,32	0	shop_head	School Store	alpha
-8447_FDC14	0,0,92,68	0	shop_head	Dorm|My Room	#00000000
+8447_FDC14	0,0,92,33	0	shop_head	Dorm	#00000000
+8447_FDC14	0,33,92,35	0	shop_head	My Room	#00000000
 997_375D74	0,0,128,32	0	shop_head	Ark Chamber	alpha
 # Ark Chamber title, one glyph per texture in Japanese: the English is cut in four
 997_23FEAC	0,0,64,64	0	shop_chrome		alpha
@@ -34,10 +35,13 @@
 8234_9DC40	90,208,12,44	90	shop_pink	Wks Ago	rows
 8234_9DC40	54,10,32,36	90	shop_pink	Listed|Card	rows
 8234_9DC40	20,10,31,36	90	shop_pink	Bid|Terms	rows
-8234_AEB40	50,50,26,30	90	shop_navy	Bid|Status	copy:76,50
+8234_AEB40	50,50,26,27	90	shop_navy	Bid|Status	copy:76,50
 10486_246350	41,12,12,66	90	shop_navy	Bid Terms	copy:25,110
-10486_246350	25,12,12,66	90	shop_navy	Trade Terms 1	copy:25,110
-10486_246350	9,12,12,66	90	shop_navy	Trade Terms 2	copy:9,110
+# the value starts right behind the original's number, at 72
+10486_246350	25,12,12,66	90	shop_navy		copy:25,110
+10486_246350	25,10,12,58	90	shop_navy	Trade Terms 1	none
+10486_246350	9,12,12,66	90	shop_navy		copy:9,110
+10486_246350	9,10,12,58	90	shop_navy	Trade Terms 2	none
 8234_A6140	10,9,32,37	90	shop_dim	Listed|Card	rows
 8234_A6140	44,89,11,79	90	shop_red	Can Be Listed	rows
 8234_AA640	13,51,32,26	90	shop_side	Bid|Status	rows
@@ -50,10 +54,12 @@
 8234_B7040	6,112,18,16	90	shop_side		alpha
 10486_252590	35,9,13,79	90	shop_navy	Owned	rows
 # vertical column heads over a red rule
-10486_2050A4	2,24,12,118	90	shop_side	Card Pack	rows
-10486_2050A4	2,156,12,34	90	shop_side	Price	rows
+10486_2050A4	2,24,12,118	90	shop_side		rows
+10486_2050A4	3,24,13,118	90	shop_side	Card Pack	rows
+10486_2050A4	2,156,12,34	90	shop_side		rows
+10486_2050A4	3,156,13,34	90	shop_side	Price	rows
 10486_2050A4	2,192,12,52	90	shop_side	Quantity	rows
-5916_2BCED4,8447_DD74C	2,24,12,132	90	shop_side	Item Name	rows
+5916_2BCED4,8447_DD74C	3,24,13,132	90	shop_side	Item Name	rows
 # item kinds
 10486_1FEBB4	49,20,14,90	90	shop_side	Consumables	alpha
 10486_1FEBB4	33,20,14,90	90	shop_side	Sleeves	alpha
@@ -126,15 +132,16 @@
 8447_E2040	220,220,23,17	0	shop_button		copy:143,28
 8447_E2040	142,220,100,17	0	shop_button	Card Collection	none
 # series and sort list
-10486_234A34	2,49,254,16	0	shop_list	Magical Girl Lyrical Nanoha	alpha
-10486_234A34	2,65,254,16	0	shop_list	The Melancholy of Haruhi Suzumiya	alpha
-10486_234A34	2,81,254,16	0	shop_list	A Certain Magical Index / A Certain Scientific Railgun	alpha
-10486_234A34	2,97,254,16	0	shop_list	Angel Beats! / Kud Wafter	alpha
-10486_234A34	2,145,254,16	0	shop_list	Detective Opera Milky Holmes	alpha
-10486_234A34	2,161,254,16	0	shop_list	Macross Frontier the Movie	alpha
-10486_234A34	2,177,254,16	0	shop_list	Bandai Namco	alpha
-10486_234A34	2,193,254,16	0	shop_list	Quantity First	alpha
-10486_234A34	2,209,254,16	0	shop_list	Quality First	alpha
+# each name lies on its button by the width of the Japanese: a longer one runs off the button's right end
+10486_234A34	2,49,129,16	0	shop_list	Magical Girl Lyrical Nanoha	alpha
+10486_234A34	2,65,101,16	0	shop_list	Haruhi Suzumiya	alpha
+10486_234A34	2,81,247,16	0	shop_list	A Certain Magical Index / A Certain Scientific Railgun	alpha
+10486_234A34	2,97,169,16	0	shop_list	Angel Beats! / Kud Wafter	alpha
+10486_234A34	2,145,166,16	0	shop_list	Detective Opera Milky Holmes	alpha
+10486_234A34	2,161,93,16	0	shop_list	Macross Frontier	alpha
+10486_234A34	2,177,83,16	0	shop_list	Bandai Namco	alpha
+10486_234A34	2,193,55,16	0	shop_list	Quantity First	alpha
+10486_234A34	2,209,55,16	0	shop_list	Quality First	alpha
 # fight pause menu
 5957_138540	20,1,96,22	0	shop_pause	Pause	#00000000
 5957_138540	16,24,100,23	0	shop_pause	Settings	#00000000
@@ -177,6 +184,7 @@
 5957_138540	177,273,30,15	0	shop_opt	OFF	none
 5957_138540	188,417,68,15	0	shop_tabr	Match Info	rows
 5957_138540	238,434,18,13	0	shop_tabr		rows
+5957_138540	238,434,18,13	0	shop_tabplain	vs.	none
 5957_138540	162,449,62,14	0	shop_tabl	Game Info	rows
 5957_138540	162,466,46,13	0	shop_tabplain	Turn	rows
 5957_138540	162,490,46,13	0	shop_tabplain	Phase	rows

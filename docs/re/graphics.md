@@ -35,6 +35,12 @@ build encodes them back into every copy (`tools/textures.py`) and letters the ca
 (`tools/movies.py`, needs ffmpeg with libx264; D22). Six
 tutorial pictures show tilted cards (`ASKEW` in `cards.py`: which card lies where); every other texture of a card's size
 that belongs to no card is listed with a reason in `gfx/not_cards.tsv`, and `cards.py check` fails on one that is not.
+The gold copyright line under a card stays as printed (D41). The names go between the two ornaments of the plate (columns
+in `cards.py`, measured on all cards); small print over a name and quotes wider than their panel are cleared too.
+
+Lettering of the fights lies on 3D models, cut into tiles that move by themselves, one per kana. `tools/tiles_of.py KEY`
+prints the tiles of a texture for every model that uses it (a texture has copies, and a copy's model can show other parts
+of it). A text "Stand@128-160 160-192 ..." in the tables deals its letters out to those tiles (`gfx.dealt`).
 
 Possible placeholders (check in-game before redrawing): the kana grids `3644_1782F8`, `664_1B4BFC`, `671_15EAAC`,
 the card back `5956_8800` with a 仮データ overprint.

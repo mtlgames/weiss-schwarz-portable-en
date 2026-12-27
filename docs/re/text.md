@@ -113,7 +113,8 @@ string to its boxes and holds the budgets: `fit.py` alone is the width gate, `fi
 are the canvas, or less where a frame or a neighbour hides part of it.
 - Renderer: rasteriser 0x10a20, wrap 0x13470, its line-start rule 0x133b4, fit check 0xf5f4. It broke lines between
   any two letters; `ebootw.WRAP` makes it break at spaces and keeps the space at the row's end. A word wider than its
-  box is a fault the lint catches.
+  box is a fault the lint catches. A word that moves to the next row is wiped from the old one; the wipe (0x135b8)
+  missed its last column, which left a sliver, so the build wipes one more.
 - Dialogue cuts at 384 px and two rows; the build breaks every row itself.
 - Popup menus of the deck editor (rows starting with a full-width space) count rows for the cursor: one row a choice.
 
@@ -121,6 +122,9 @@ are the canvas, or less where a frame or a neighbour hides part of it.
 `FONT TEXTRAMSET` (0x106a0) keeps a drawn name for the fight as `{count, width, 16 characters, 256x16 pixels}` and
 checks no size. A longer deck name overwrote its own picture and then the heap (crash some minutes later). The build
 copies 16 characters whatever the length (0x109c8); the picture still limits these names to 256 px (test).
+A deck of the player's own is stored with 24 bytes of name; a longer one is cut there without harm (route `deck-saved`
+of `tour.tsv` saves and loads one). So the starter decks' names have at most 24 letters (test, D39).
+The deck's owner is stored as two names, family name first; 0x6d604 joins them (`ebootw.OWNER_NAME`, D40).
 
 ## Player names and the other placeholders - verified (0x2d510-0x2d7a8, viewer, name entry in PPSSPP)
 The message command replaces the six placeholders: `{given}`/`{family}` with the player's names (麩/麥), `{p1}`/`{p2}`

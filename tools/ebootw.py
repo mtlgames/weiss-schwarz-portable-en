@@ -38,11 +38,26 @@ WRAP = [  # address, old instruction, new instruction
     (0x1C138, 0x8FB2000C, 0x34050008),  # ori a1, zero, 8
     (0x1C13C, 0x8FBF0010, 0x1000D33B),  # b 0x10E2C: go on as if it fitted
     (0x1C140, 0x03E00008, 0),
+    # the letters of a word that moves to the next row are wiped from x - width - 1, but only `width` columns of them: the
+    # last one of the letter that didn't fit stayed at the row's end, as a sliver
+    (0x135B8, 0x02603025, 0x26660001),  # memset's length: move a2, s3 -> addiu a2, s3, 1
 ]
 # FONT TEXTRAMSET keeps a drawn name for the fight: {count, width, 16 characters, 4,096 pixels}, sizes unchecked.
 # A longer deck name ran on into its picture, so copy 16 characters whatever the length (only the player's own name
 # is ever read back as text). The picture's 256 by 16 pixels stay a limit: fit.py's name boxes are all narrower.
 NAME_SLOT = (0x109C8, 0x02313021, 0x24060020)  # addu a2, s1, s1 -> li a2, 32
+# A deck's owner: WSDECK GETDECKINFOMATION joined the family name and the given name in the shared text buffer. Now it is
+# the given name, a space, the family name. 0x1cc30(buffer) empties it, 0x1cc3c(buffer, n) fills n bytes with zeros,
+# 0x1cc64(buffer, text) appends and leaves a2 at the end of the text; none of them reads its first argument.
+OWNER_NAME = [  # address, old instruction, new instruction
+    (0x6D604, 0x27B0000C, 0x34100020),  # ori s0, zero, ' '
+    (0x6D608, 0x0C00730C, 0x0C00730F),  # jal 0x1cc3c
+    (0x6D60C, 0x02002025, 0x34050020),  # ori a1, zero, 32: two names of six kanji and the space fit
+    (0x6D610, 0x8E450010, 0),
+    (0x6D618, 0x02002025, 0x8E450014),  # jal 0x1cc64; lw a1, 20(s2): the given name
+    (0x6D61C, 0x8E450014, 0xA0D00000),  # sb s0, 0(a2)
+    (0x6D624, 0x02002025, 0x8E450010),  # jal 0x1cc64; lw a1, 16(s2): the family name
+]
 # The console keyboard's input types (0x4374c turns a script's HIRAGANA, KATAKANA, ALPHABET, NUMBER, KANJI into flags;
 # 0x4502c is the default): Latin letters for every Japanese type, Latin digits for NUMBER. A name is then six of
 # fit.NAME_CHARS, at most 72 px (six "@", D31); six kanji would be 96, and dialogue was never wrapped for that.
@@ -247,6 +262,10 @@ class Writer:
     def name_slot(self):
         at, old, new = NAME_SLOT
         self.word(at, new, "name slot", old)
+
+    def owner_name(self):
+        for at, old, new in OWNER_NAME:
+            self.word(at, new, "owner name", old)
 
     def keyboard(self):
         for at, old, new in KEYBOARD_CODE:

@@ -31,6 +31,10 @@ ALIASES = {0x301C: "~", 0xFF5E: "~", 0xFF3C: "\\"}  # which code the game looks 
 NARROW_TTF, NARROW_SCALE = ROOT / "fonts/FiraSansExtraCondensed-Medium.ttf", 0.78
 NARROW = {c: chr(0xFF61 + n) for n, c in enumerate("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&")}
 
+# The kanji of the game's own signs, cp932 EA40-EA6F, the tags {i:ea40} to {i:ea6f}: the fonts have a heart, a black heart,
+# the copyright sign and a bear in the places of EA4F, EA5E, EA5F and EA68. A code without a glyph shows a star.
+SIGNS = {ord(bytes((0xEA, low)).decode("cp932")) for low in range(0x40, 0x70)}
+
 
 def narrow(text):
     """The text in the narrow alphabet; tags, line breaks, spaces and other signs stay."""
@@ -104,8 +108,8 @@ def narrow_latin():
 
 def spare(glyphs):
     """The kanji of a font that give way to the narrow alphabet: first those no Japanese text of the game uses (the
-    small FONTBATTLE1 has few), then the last ones. The English build draws no kanji."""
-    kanji = [code for code in sorted(glyphs) if 0x4E00 <= code <= 0x9FFF]
+    small FONTBATTLE1 has few), then the last ones. The English build draws no kanji but those of SIGNS."""
+    kanji = [code for code in sorted(glyphs) if 0x4E00 <= code <= 0x9FFF and code not in SIGNS]
     return sorted(kanji, key=lambda code: (code in used_kanji(), -code))[:len(NARROW)]
 
 

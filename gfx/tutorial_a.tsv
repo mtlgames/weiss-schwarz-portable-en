@@ -151,9 +151,10 @@
 507_2F70	104,299,48,19	0	shop_pausesmall		rows
 507_2F70	60,301,136,17	0	shop_pausesmall	Voice	none
 # info tabs
-507_2F70	200,417,54,16	0	shop_tabr	Match Info	rows
+507_2F70	188,417,68,15	0	shop_tabr	Match Info	rows
 507_2F70	238,434,18,14	0	shop_tabr		rows
-507_2F70	196,449,58,15	0	shop_tabr	Game Info	rows
+507_2F70	238,434,18,14	0	shop_tabplain	vs.	none
+507_2F70	188,449,68,15	0	shop_tabr	Game Info	rows
 507_2F70	214,466,40,15	0	shop_tabr	Turn	rows
 507_2F70	206,490,48,15	0	shop_tabr	Phase	rows
 507_2F70	3,490,70,15	0	shop_tabplain	Request Info	rows

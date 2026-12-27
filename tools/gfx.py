@@ -5,7 +5,8 @@ gfx/<group>.tsv, one label a row:  key  rect  rot  style  text  clear
   rect   x,y,w,h in the texture: the area cleared and drawn in
   rot    how the label lies in the texture: 0, 90 (reads downwards), 180, 270 (reads upwards); add m if mirrored
   style  a row of gfx/styles.tsv
-  text   | breaks a line; empty = only clear
+  text   | breaks a line; empty = only clear; "Stand@128-160 160-192" deals the letters out to the tiles a 3D model cuts
+         the label into (tools/tiles_of.py: start-end in the texture, along the label; rot 0 or 90)
   clear  alpha (transparent), rows / cols (blend each row / column between the rect's edges), inpaint (thin letters on
          artwork), like:#rrggbb,... (letters of these colours), copy:x,y (the same-sized clean area at x,y of the
          original texture), #rrggbb[aa], none
@@ -160,8 +161,35 @@ def sampled(area):
     return sum(padded[i:i + len(rows)] for i in range(5)) / 5, outline
 
 
-def lettering(text, size, style, area):
-    """(image of `size` with the text in it, horizontal scale used)."""
+def dealt(text, tiles, length, rim):
+    """[(letter, x)]: the text dealt out to the tiles (start, end) of a 3D model so that every letter lies whole in one,
+    as evenly spaced as that allows; None if it doesn't fit. `length`: width of a string, `rim`: of the outline."""
+    letters = text.replace(" ", "")
+    spaces = [length(before) for before in re.findall(r"( *)[^ ]", text)]  # in front of each letter
+    places = np.arange(tiles[0][0], tiles[-1][1], SS)
+    free = [np.logical_or.reduce([(places >= a + rim) & (places + length(c) <= b - rim) for a, b in tiles]) for c in letters]
+    best = None
+    for tracking in range(0, 10 * SS, SS):  # the gap wanted between two letters
+        cost = np.where(free[0], 0.0, np.inf)
+        came = []
+        for i in range(1, len(letters)):
+            gap = places[None, :] - places[:, None] - length(letters[i - 1]) - spaces[i]  # from place to place
+            step = cost[:, None] + np.where(gap >= 0, (gap - tracking) ** 2, np.inf)
+            came.append(step.argmin(axis=0))
+            cost = np.where(free[i], step.min(axis=0), np.inf)
+        for last in np.flatnonzero(np.isfinite(cost)):
+            at = [last]
+            for back in reversed(came):
+                at.insert(0, back[at[0]])
+            off = (places[at[0]] + places[last] + length(letters[-1]) - tiles[0][0] - tiles[-1][1]) / 2
+            total = cost[last] + off ** 2 / 4 + tracking ** 2 * len(letters) / 4
+            if best is None or total < best[0]:
+                best = total, [(c, float(places[n])) for c, n in zip(letters, at)]
+    return best and best[1]
+
+
+def lettering(text, size, style, area, tiles=()):
+    """(image of `size` with the text in it, horizontal scale used); `tiles`: (start, end) of the model's, for dealt()."""
     w, h = size
     lines = [line.replace(" ", "  " if "Grenze" in style["font"] else " ") for line in text.split("|")]
     widths = [float(n) for n in style["width"].split("/")]
@@ -170,27 +198,39 @@ def lettering(text, size, style, area):
     while True:
         f = font(style["font"], style["weight"], px * SS)
         ascent = -f.getbbox("H", anchor="ls")[1]
-        drop = max(0, *(f.getbbox(line or "x", anchor="ls")[3] for line in lines))
+        # words that share tiles stand on one line, with or without a p in them
+        drop = max(0, *(f.getbbox(line or "x", anchor="ls")[3] for line in (["p"] if tiles else lines)))
         step = round((ascent + drop) * 1.08)
         tall = ascent + drop + step * (len(lines) - 1) + 2 * width * SS
         wide = max(f.getlength(line) for line in lines) + 2 * width * SS
+        if tiles:
+            wide = w * SS
+            pieces = dealt(lines[0], [(a * SS, b * SS) for a, b in tiles], f.getlength, width * SS)
+            if not pieces and px <= 6:
+                raise ValueError("doesn't fit its tiles")
         scale = min(1.0, w * SS / wide)
+        if tiles and not pieces:
+            px -= 1
+            continue
         if (tall <= h * SS and scale >= 0.8) or px <= 6:
             break
         if tall <= h * SS and px <= max(7, int(style["size"]) * 0.7):
             break
         px -= 1
-    full = Image.new("L", (int(wide) + 2 * SS, h * SS), 0)
+    full = Image.new("L", (int(wide) + 2 * SS * (not tiles), h * SS), 0)
     top = (h * SS - tall) / 2 + width * SS + ascent
     drawn = max(1, round(full.width / SS * scale))
+    if tiles:
+        placed = [(piece, x, top) for piece, x in pieces]
+    else:
+        placed = [(line, {"l": width * SS, "c": (wide - f.getlength(line)) / 2,
+                          "r": wide - width * SS - f.getlength(line)}[style["align"]], top + i * step)
+                  for i, line in enumerate(lines)]
     masks = []  # the letters, then the letters with each outline
     for grow in [sum(widths[:i]) for i in range(len(widths) + bool(width))]:
         mask = full.copy()
-        for i, line in enumerate(lines):
-            x = {"l": width * SS, "c": (wide - f.getlength(line)) / 2,
-                 "r": wide - width * SS - f.getlength(line)}[style["align"]]
-            ImageDraw.Draw(mask).text((x, top + i * step), line, fill=255, font=f, anchor="ls",
-                                      stroke_width=round(grow * SS))
+        for line, x, y in placed:
+            ImageDraw.Draw(mask).text((x, y), line, fill=255, font=f, anchor="ls", stroke_width=round(grow * SS))
         masks.append(np.asarray(mask.resize((drawn, h), Image.LANCZOS)).astype(float)[..., None] / 255)
     outlines = style["outline"].split("/") if width else []
     seen = sampled(area) if "auto" in [style["fill"], *outlines] else None
@@ -272,7 +312,10 @@ def draw(group):
             area = cleared(area, clear)
         if text:
             try:
-                label, scale = lettering(text, area.size, styles()[style], original)
+                words, tiles = re.fullmatch(r"(.*?)(?:@([\d -]+))?", text).groups(default="")
+                first = x if rot == "0" else y
+                tiles = [tuple(int(n) - first for n in tile.split("-")) for tile in tiles.split()]
+                label, scale = lettering(words, area.size, styles()[style], original, tiles)
             except (KeyError, ValueError) as error:
                 bad.append(f"{key} {text!r}: {error}")
                 continue

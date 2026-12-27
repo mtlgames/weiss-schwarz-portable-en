@@ -41,15 +41,17 @@
 # tournament titles (the faded after-images beside them are cleared)
 129_1570A0	0,0,96,198	0	setup_title		#00000000
 129_1570A0	96,0,32,167	0	setup_title		#00000000
-129_1570A0	95,5,30,144	90	setup_vorange	Academy Practice Meet	none
-129_1570A0	56,4,34,192	90	setup_vorange	Tournament!!	none
+129_1570A0	95,5,30,136	90	setup_vorange	Academy Practice Meet	none
+129_1570A0	56,4,34,154	90	setup_vorange	Tournament	none
+129_1570A0	60,166,29,29	90	setup_vorange	Mini	none
 129_FEC24	42,40,86,216	0	setup_title		#00000000
 129_FEC24	79,65,38,169	90	setup_vblue	Academy Practice Meet	none
 # calendar legend
 1803_22934	68,125,21,64	90	setup_open		alpha
 1803_22934	78,126,11,40	90	setup_open	Open	none
 1803_22934	67,126,11,62	90	setup_open	Neo-Standard	none
-1803_22934	54,172,12,36	90	setup_cupa	Practice	#00000000
+1803_22934	54,172,12,36	90	setup_cupa		#00000000
+1803_22934	54,173,12,26	90	setup_cupa	Meet	none
 1803_22934	54,208,12,44	90	setup_cupb	Cup	#00000000
 1803_22934	41,177,13,72	90	setup_cupc	Tournament	alpha
 # months
@@ -226,24 +228,24 @@
 637_4E80	3,5,10,88	90	setup_pill	Schwarz Side	rows
 637_5B80	3,5,10,71	90	setup_pill	Weiss Side	rows
 637_6880	6,4,9,50	90	setup_pill	Title Only	rows
-1803_46C0	2,2,12,70	90	setup_only	Neo-Standard	alpha
-1803_5C0	1,0,14,48	90	setup_only	Open	alpha
+1803_46C0	3,2,11,70	90	setup_open	Neo-Standard	alpha
+1803_5C0	3,0,11,48	90	setup_open	Open	alpha
 4234_27DAC0	6,0,22,200	90	setup_list	Standard	alpha
 4234_2893C0	6,2,22,200	90	setup_list	Neo-Standard	alpha
 4234_28B8C0	6,2,22,200	90	setup_list	Schwarz Side Only	alpha
 4234_28DDC0	6,2,22,200	90	setup_list	Weiss Side Only	alpha
-# title-restriction labels (read downwards)
-1803_12C0	1,0,14,128	90	setup_only	Fate Only	alpha
-1803_1FC0	1,0,14,128	90	setup_only	Milky Holmes Only	alpha
-1803_2CC0	1,0,14,128	90	setup_only	Macross Frontier Only	alpha
-1803_39C0	1,0,14,128	90	setup_only	Bandai Namco Only	alpha
-1803_53C0	1,0,14,128	90	setup_only	Weiss Side Only	alpha
-1803_60C0	1,0,14,128	90	setup_only	Schwarz Side Only	alpha
-1803_6DC0	1,0,14,128	90	setup_only	Nanoha Only	alpha
-1803_7AC0	1,0,14,128	90	setup_only	Haruhi Suzumiya Only	alpha
-1803_87C0	1,0,14,128	90	setup_only	Index & Railgun Only	alpha
-1803_94C0	1,0,14,128	90	setup_only	Angel Beats! & Kud Wafter Only	alpha
-1803_A1C0	1,0,14,128	90	setup_only	THE IDOLM@STER Only	alpha
+# title-restriction labels (read downwards): rows A and B of the calendar's cards, 11 pixels apart
+1803_12C0	3,0,11,128	90	setup_open	Fate Only	alpha
+1803_1FC0	3,0,11,128	90	setup_open	Milky Holmes Only	alpha
+1803_2CC0	3,0,11,128	90	setup_open	Macross Frontier Only	alpha
+1803_39C0	3,0,11,128	90	setup_open	Bandai Namco Only	alpha
+1803_53C0	3,0,11,128	90	setup_open	Weiss Side Only	alpha
+1803_60C0	3,0,11,128	90	setup_open	Schwarz Side Only	alpha
+1803_6DC0	3,0,11,128	90	setup_open	Nanoha Only	alpha
+1803_7AC0	3,0,11,128	90	setup_open	Haruhi Suzumiya Only	alpha
+1803_87C0	3,0,11,128	90	setup_open	Index & Railgun Only	alpha
+1803_94C0	2,0,12,128	90	setup_open	Angel Beats! & Kud Wafter Only	alpha
+1803_A1C0	3,0,11,128	90	setup_open	THE IDOLM@STER Only	alpha
 # series name lists
 4234_A56EC	6,2,22,250	90	setup_list	Magical Girl Lyrical Nanoha	alpha
 4234_A7C30	6,2,22,250	90	setup_list	The Melancholy of Haruhi Suzumiya	alpha
@@ -274,16 +276,28 @@
 129_13801C	158,51,60,115	0	setup_silverbig		#00000000
 129_13801C	161,52,52,55	0	setup_silverbig	Semi	none
 129_13801C	158,111,56,52	0	setup_silverbig	Grand	none
-4303_C6574	0,0,128,64	0	setup_result	Victory	alpha
+# drawn as two halves with a gap between them, like "You" / "Lose"
+4303_C6574	0,0,64,64	0	setup_result	You	alpha
+4303_C6574	64,0,64,64	0	setup_result	Win!	alpha
 4303_821C	0,0,64,66	0	setup_lose	You	alpha
 4303_821C	0,66,64,66	0	setup_lose	Lose	alpha
 4303_105B60	0,0,256,126	0	setup_result		#00000000
 4303_105B60	200,66,56,60	0	setup_result		copy:200,66
-4303_105B60	2,2,124,62	0	setup_result	Victory	none
-4303_105B60	128,2,126,62	0	setup_result	Champion	none
-4303_105B60	2,64,196,62	0	setup_runner	Runner-Up	none
-4303_108E4	2,2,132,62	0	setup_result	Champion	alpha
-4303_108E4	2,64,196,64	0	setup_runner	Runner-Up	alpha
+# every kanji of 優勝 and 準優勝 is a tile of its own, drawn with gaps: a word for each
+4303_105B60	2,2,60,62	0	setup_result	You	none
+4303_105B60	66,2,60,62	0	setup_result	Win!	none
+4303_105B60	130,2,60,62	0	setup_result	1st	none
+4303_105B60	194,2,60,62	0	setup_result	Place	none
+4303_105B60	3,64,60,62	0	setup_runner	In	none
+4303_105B60	69,64,60,62	0	setup_runner	2nd	none
+4303_105B60	136,64,60,62	0	setup_runner	Place	none
+4303_108E4	2,2,132,62	0	setup_result		alpha
+4303_108E4	3,2,60,62	0	setup_result	1st	none
+4303_108E4	71,2,60,62	0	setup_result	Place	none
+4303_108E4	2,64,196,64	0	setup_runner		alpha
+4303_108E4	3,64,60,64	0	setup_runner	In	none
+4303_108E4	69,64,60,64	0	setup_runner	2nd	none
+4303_108E4	136,64,60,64	0	setup_runner	Place	none
 # Namco logos: only the katakana goes, the katakana-only logo is written in its colours
 4234_FABBC	116,49,6,37	0	setup_momo		alpha
 4234_FABBC	13,53,6,43	0	setup_momo		alpha

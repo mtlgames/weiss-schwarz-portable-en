@@ -47,7 +47,8 @@
 8472_E8F30	48,162,15,92	90	profile_small	Best So Far	alpha
 # Card list filter and counters
 6051_1A0548	15,0,17,230	90	profile_white16	Choose the titles to limit to.	alpha
-6051_1A6F40	8,12,20,76	90	profile_tab	Total Items	rows
+6051_1A6F40	8,12,20,76	90	profile_tab		rows
+6051_1A6F40	8,12,20,70	90	profile_tab	Total Items	none
 6051_1A6F40	40,12,20,76	90	profile_tab	Total Cards	rows
 6051_1A6F40	41,160,21,38	90	profile_tab	Cards	rows
 # Profile screens
@@ -140,7 +141,8 @@
 6051_423A4	0,64,64,32	0	profile_namer	Minami	alpha
 6051_423A4	64,64,64,32	0	profile_name	Shiba	alpha
 6051_423A4	0,96,56,32	0	profile_namer	Serina	alpha
-6051_423A4	56,96,72,32	0	profile_name	Ega	alpha
+6051_423A4	56,96,72,32	0	profile_name		alpha
+6051_423A4	56,101,72,27	0	profile_name	Ega	none
 6051_423A4	0,128,64,32	0	profile_namer	Aria	alpha
 6051_423A4	64,128,64,32	0	profile_name	Yozuki	alpha
 6051_423A4	0,160,64,32	0	profile_namer	Nana	alpha
@@ -153,16 +155,17 @@
 6051_423A4	190,0,66,32	0	profile_name	Kishi	alpha
 6051_423A4	128,32,62,32	0	profile_namer	Iko	alpha
 6051_423A4	190,32,66,32	0	profile_name	Nishida	alpha
-6051_423A4	128,64,64,32	0	profile_va	Aoi Yuki	alpha
-6051_423A4	192,64,64,32	0	profile_va	Minami Tsuda	alpha
-6051_423A4	128,96,64,32	0	profile_va	Sayuri Yahagi	alpha
-6051_423A4	192,96,64,32	0	profile_va	Suzuko Mimori	alpha
-6051_423A4	128,128,64,32	0	profile_va	Miyuki|Sawashiro	alpha
-6051_423A4	192,128,64,32	0	profile_va	Shuta|Morishima	alpha
-6051_423A4	128,160,64,32	0	profile_va	Yoshino Nanjo	alpha
-6051_423A4	192,160,64,32	0	profile_va	Natsumi|Takamori	alpha
-6051_423A4	128,192,64,32	0	profile_va	Hisako Kanemoto	alpha
-6051_423A4	128,224,64,32	0	profile_va	Saori Hayami	alpha
+# The game draws the actors' names from the upper 16 rows of these cells only
+6051_423A4	128,64,64,16	0	profile_va	Aoi Yuki	alpha
+6051_423A4	192,64,64,16	0	profile_va	Minami Tsuda	alpha
+6051_423A4	128,96,64,16	0	profile_va	Sayuri Yahagi	alpha
+6051_423A4	192,96,64,16	0	profile_va	Suzuko Mimori	alpha
+6051_423A4	128,128,64,16	0	profile_va	Miyuki Sawashiro	alpha
+6051_423A4	192,128,64,16	0	profile_va	Shuta Morishima	alpha
+6051_423A4	128,160,64,16	0	profile_va	Yoshino Nanjo	alpha
+6051_423A4	192,160,64,16	0	profile_va	Natsumi Takamori	alpha
+6051_423A4	128,192,64,16	0	profile_va	Hisako Kanemoto	alpha
+6051_423A4	128,224,64,16	0	profile_va	Saori Hayami	alpha
 # Series list
 6051_18E180	0,5,240,22	0	profile_list	Magical Girl Lyrical Nanoha	#00000000
 6051_18E180	0,37,240,22	0	profile_list	The Melancholy of Haruhi Suzumiya	#00000000
@@ -177,13 +180,13 @@
 6051_1E5C	123,92,60,18	0	profile_id	Birthday	inpaint
 6051_1E5C	123,112,60,18	0	profile_id	Blood Type	inpaint
 6051_1E5C	123,132,60,18	0	profile_id	Class	inpaint
-6051_1E5C	20,156,60,19	0	profile_id	Personality	inpaint
+6051_1E5C	20,156,60,19	0	profile_id	About	inpaint
 6051_1E5C	138,270,186,26	0	profile_idhead	Shirokuro Academy Faculty ID	inpaint
 6051_1E5C	123,327,60,17	0	profile_id	Name	inpaint
 6051_1E5C	123,348,60,18	0	profile_id	Birthday	inpaint
 6051_1E5C	123,368,60,18	0	profile_id	Blood Type	inpaint
 6051_1E5C	123,388,66,18	0	profile_id	Subject	inpaint
-6051_1E5C	20,412,60,19	0	profile_id	Personality	inpaint
+6051_1E5C	20,412,60,19	0	profile_id	About	inpaint
 # Series logos, sheet 1
 6051_14DC38	33,10,191,52	0	profile_nanohasub		#00000000
 6051_14DC38	33,62,191,44	0	profile_nanohasub		#00000000

@@ -3,7 +3,7 @@
 ability-list	px	512	docs/boxes/ability-list.png	5 rows; CARDABILITYCARDTEXT, the engine wraps
 battle-choice	px	384	docs/boxes/battle-choice.png	1 row; MESSAGECHOICE
 battle-question	px	384	docs/boxes/battle-question.png	2 rows; MESSAGEQUESTION
-battle-request	px	392	docs/boxes/battle-request.png	1 row; ONEGAITEXT, canvas 512: the partner's portrait covers the row from 402 on
+battle-request	px	354	docs/boxes/battle-request.png	1 row; ONEGAITEXT, canvas 512, from x=4: the partners' portraits cover the row, the widest from 360 on
 box-name	px	168	docs/boxes/box-name.png	1 row; BOXNAME, canvas 256: the L and R marks cover its ends
 caption	px	416	docs/boxes/caption.png	3 rows; CAPTIONTEXT, 416 in the reliquary and 464 elsewhere
 card-ability	px	384	docs/boxes/card-ability.png	11 rows; CARDINFOTEXT 480 by 9 rows, CARDINFOTEXTCX 384 by 11; the engine wraps

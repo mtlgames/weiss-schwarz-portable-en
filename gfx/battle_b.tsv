@@ -363,9 +363,9 @@
 7265_E1D4	0,176,128,16	0	battle_a_menubold	Swap Cards	copy:0,192
 # game start
 3905_26E10	68,102,22,152	90	battle_b_s3905	Game Start!	alpha
-5743_20CB0	64,2,62,252	90	battle_b_s5743	Battle Start!	alpha
+5743_20CB0	64,2,62,252	90	battle_b_s5743	Battle Start!@2-66 66-118 118-169 169-223 223-254	alpha
 5743_20CB0	48,140,16,106	90	battle_b_s5743s	Game Start!	alpha
-664_42F58	64,2,62,252	90	battle_b_s664	Battle Start!	alpha
+664_42F58	64,2,62,252	90	battle_b_s664	Battle Start!@2-66 66-118 118-169 169-223 223-254	alpha
 664_42F58	48,140,16,106	90	battle_b_s664s	Game Start!	alpha
 7265_24750	62,16,66,193	0	battle_b_s7265a		#00000000
 7265_24750	62,209,66,6	0	battle_b_s7265a		#00000000
@@ -388,13 +388,32 @@
 7749_140D80	96,300,32,175	90	banner	Cancel!!	alpha
 # refresh, victory, defeat, level up
 5743_29208	96,4,32,186	90	battle_b_n5743	Refresh!	alpha
-5743_29208	37,30,58,144	90	battle_b_win5743	Victory!	alpha
-5743_29208	37,342,58,144	90	battle_b_lose	Defeat...	alpha
-5743_29208	96,302,32,206	90	battle_b_n5743	Level Up!	alpha
+5743_29208	37,30,58,68	90	battle_b_win5743	You	alpha
+5743_29208	37,99,58,49	90	battle_b_win5743	Win	alpha
+5743_29208	37,149,58,25	90	battle_b_win5743	!	alpha
+5743_29208	37,342,58,66	90	battle_b_lose	You	alpha
+5743_29208	37,409,58,48	90	battle_b_lose	Lose	alpha
+5743_29208	37,458,58,28	90	battle_b_lose	.	alpha
+# レベルアップ！ is cut into seven tiles, each with its own height on the screen
+5743_29208	96,300,32,210	90	battle_b_n5743		alpha
+5743_29208	96,333,32,32	90	battle_b_n5743r	Le	none
+5743_29208	96,366,32,35	90	battle_b_n5743	ve	none
+5743_29208	96,402,32,32	90	battle_b_n5743l	l	none
+5743_29208	96,435,32,22	90	battle_b_n5743r	U	none
+5743_29208	96,458,32,34	90	battle_b_n5743l	p!	none
 664_4B4B0	96,4,32,186	90	battle_b_n664	Refresh!	alpha
-664_4B4B0	37,30,58,144	90	battle_b_win664	Victory!	alpha
-664_4B4B0	37,342,58,144	90	battle_b_lose	Defeat...	alpha
-664_4B4B0	96,302,32,206	90	battle_b_silver	Level Up!	alpha
+664_4B4B0	37,30,58,68	90	battle_b_win664	You	alpha
+664_4B4B0	37,99,58,49	90	battle_b_win664	Win	alpha
+664_4B4B0	37,149,58,25	90	battle_b_win664	!	alpha
+664_4B4B0	37,342,58,66	90	battle_b_lose	You	alpha
+664_4B4B0	37,409,58,48	90	battle_b_lose	Lose	alpha
+664_4B4B0	37,458,58,28	90	battle_b_lose	.	alpha
+664_4B4B0	96,300,32,210	90	battle_b_silver		alpha
+664_4B4B0	96,333,32,32	90	battle_b_silverr	Le	none
+664_4B4B0	96,366,32,35	90	battle_b_silver	ve	none
+664_4B4B0	96,402,32,32	90	battle_b_silverl	l	none
+664_4B4B0	96,435,32,22	90	battle_b_silverr	U	none
+664_4B4B0	96,458,32,34	90	battle_b_silverl	p!	none
 7265_2CCA8	100,2,28,160	90	battle_10280_call	Refresh!!	#00000000
 7265_2CCA8	66,2,30,160	90	battle_10280_call	Level Up!!	#00000000
 7265_2CCA8	70,194,54,156	90	battle_b_call	Victory!!	#00000000
@@ -407,18 +426,21 @@
 3905_2F368	98,336,30,156	90	battle_10280_call	Level Up!!	alpha
 # turn
 3905_190F18	33,160,31,96	90	battle_10280_turn	Turn	alpha
-5743_18E7EC	33,140,31,104	90	battle_b_n5743	Turn	alpha
-664_1D046C	33,140,31,104	90	battle_b_n664	Turn	alpha
+5743_18E7EC	33,140,31,104	90	battle_b_n5743	Turn@144-176 178-210 210-242	alpha
+664_1D046C	33,140,31,104	90	battle_b_n664	Turn@144-176 178-210 210-242	alpha
 7265_17CFD0	32,0,32,96	90	battle_10280_turn	Turn	alpha
+7749_193DB4	33,162,31,90	90	battle_10280_turn	Turn	alpha
 # phase names
 5743_47B88	20,60,236,400	0	battle_b_n671		#00000000
-5743_47B88	224,80,32,352	90	battle_b_n5743	Stand Phase	none
-5743_47B88	192,80,32,352	90	battle_b_n5743	Draw Phase	none
-5743_47B88	160,80,32,352	90	battle_b_n5743	Clock Phase	none
-5743_47B88	128,80,32,352	90	battle_b_n5743	Main Phase	none
-5743_47B88	96,80,32,352	90	battle_b_n5743	Climax Phase	none
-5743_47B88	64,80,32,352	90	battle_b_n5743	Attack Phase	none
-5743_47B88	32,80,32,352	90	battle_b_n5743	End Phase	none
+5743_47B88	224,80,32,352	90	battle_b_n5743	Stand@128-160 160-192 194-226 226-256	none
+5743_47B88	224,80,32,352	90	battle_b_n5743	Phase@258-288 288-317 317-349 349-386	none
+5743_47B88	192,80,32,352	90	battle_b_n5743	Draw@148-177 180-209 209-241	none
+5743_47B88	160,80,32,352	90	battle_b_n5743	Clock@128-160 161-192 193-224 224-256	none
+5743_47B88	160,80,32,352	90	battle_b_n5743	Phase@258-288 288-317 317-349 349-386	none
+5743_47B88	128,80,32,352	90	battle_b_n5743	Main@143-175 175-207 210-242	none
+5743_47B88	96,80,32,352	90	battle_b_n5743	Climax@81-113 113-143 145-175 178-209 210-238 241-270 270-302	none
+5743_47B88	64,80,32,352	90	battle_b_n5743	Attack@130-161 162-192 193-223 224-255	none
+5743_47B88	32,80,32,352	90	battle_b_n5743	End@145-177 179-211 211-243	none
 3905_4A198	28,0,228,260	0	battle_b_n671		#00000000
 3905_4A198	224,2,32,126	90	battle_b_n3905	Stand	none
 3905_4A198	192,34,32,92	90	battle_b_n3905	Draw	none
@@ -429,14 +451,14 @@
 3905_4A198	32,32,32,94	90	battle_b_n3905	End	none
 3905_4A198	224,130,32,126	90	battle_b_n3905	Phase	none
 664_22A04	20,0,236,320	0	battle_b_n671		#00000000
-664_22A04	224,48,32,131	90	battle_b_n664	Stand	none
-664_22A04	192,72,32,92	90	battle_b_n664	Draw	none
-664_22A04	160,50,32,128	90	battle_b_n664	Clock	none
-664_22A04	128,66,32,98	90	battle_b_n664	Main	none
-664_22A04	96,4,32,220	90	battle_b_n664	Climax	none
-664_22A04	64,52,32,124	90	battle_b_n664	Attack	none
-664_22A04	32,64,32,100	90	battle_b_n664	End	none
-664_22A04	224,180,32,128	90	battle_b_n664	Phase	none
+664_22A04	224,0,32,320	90	battle_b_n664	Stand@50-82 82-114 116-148 148-178	none
+664_22A04	192,0,32,320	90	battle_b_n664	Draw@70-99 102-131 131-163	none
+664_22A04	160,0,32,320	90	battle_b_n664	Clock@50-82 83-114 115-146 146-178	none
+664_22A04	128,0,32,320	90	battle_b_n664	Main@65-97 97-129 132-164	none
+664_22A04	96,0,32,320	90	battle_b_n664	Climax@3-35 35-65 67-97 100-131 132-160 163-192 193-225	none
+664_22A04	64,0,32,320	90	battle_b_n664	Attack@52-83 84-114 115-145 146-177	none
+664_22A04	32,0,32,320	90	battle_b_n664	End@67-99 101-133 133-165	none
+664_22A04	224,0,32,320	90	battle_b_n664	Phase@180-210 210-239 239-270 271-308	none
 7265_43380	28,36,228,190	0	battle_b_n671		#00000000
 7265_43380	0,0,28,112	0	battle_b_n671		#00000000
 7265_43380	224,118,32,102	90	battle_b_n7265	Stand	none
@@ -481,12 +503,13 @@
 7749_44DD8	224,441,32,34	90	battle_b_n7749	e	#00000000
 # step names
 5743_7564C	20,76,236,360	0	battle_b_n671		#00000000
-5743_7564C	224,90,32,332	90	battle_b_n5743	Declare Attack Step	none
-5743_7564C	192,90,32,332	90	battle_b_n5743	Trigger Step	none
-5743_7564C	160,90,32,332	90	battle_b_n5743	Counter Step	none
-5743_7564C	128,90,32,332	90	battle_b_n5743	Damage Step	none
-5743_7564C	96,90,32,332	90	battle_b_n5743	Battle Step	none
-5743_7564C	64,90,32,332	90	battle_b_n5743	Encore Step	none
+5743_7564C	224,90,32,332	90	battle_b_n5743	Declare Attack@102-132 133-162 164-191 194-221 222-254 256-288	none
+5743_7564C	224,90,32,332	90	battle_b_n5743	Step@288-319 320-348 351-379 380-411	none
+5743_7564C	192,90,32,332	90	battle_b_n5743	Trigger@136-165 168-196 197-228 228-257	none
+5743_7564C	160,90,32,332	90	battle_b_n5743	Counter@119-150 151-180 182-212 212-240 242-272	none
+5743_7564C	128,90,32,332	90	battle_b_n5743	Damage@136-168 168-196 196-227 228-257	none
+5743_7564C	96,90,32,332	90	battle_b_n5743	Battle@150-181 182-210 211-242	none
+5743_7564C	64,90,32,332	90	battle_b_n5743	Encore@121-152 153-182 184-210 211-241 241-272	none
 3905_7458C	56,0,200,322	0	battle_b_n671		#00000000
 3905_7458C	224,0,32,192	90	battle_b_n3905	Declare Attack	none
 3905_7458C	192,34,32,126	90	battle_b_n3905	Trigger	none
@@ -496,13 +519,13 @@
 3905_7458C	64,34,32,156	90	battle_b_n3905	Encore	none
 3905_7458C	224,194,32,124	90	battle_b_n3905	Step	none
 664_BE050	20,0,236,320	0	battle_b_n671		#00000000
-664_BE050	224,4,32,184	90	battle_b_n664	Declare Attack	none
-664_BE050	192,42,32,116	90	battle_b_n664	Trigger	none
-664_BE050	160,20,32,154	90	battle_b_n664	Counter	none
-664_BE050	128,36,32,122	90	battle_b_n664	Damage	none
-664_BE050	96,50,32,120	90	battle_b_n664	Battle	none
-664_BE050	64,22,32,152	90	battle_b_n664	Encore	none
-664_BE050	224,190,32,122	90	battle_b_n664	Step	none
+664_BE050	224,0,32,320	90	battle_b_n664	Declare Attack@2-32 33-62 64-91 94-121 122-154 156-188	none
+664_BE050	192,0,32,320	90	battle_b_n664	Trigger@36-65 68-96 97-128 128-157	none
+664_BE050	160,0,32,320	90	battle_b_n664	Counter@19-50 51-80 82-112 112-140 142-172	none
+664_BE050	128,0,32,320	90	battle_b_n664	Damage@36-68 68-96 96-127 128-157	none
+664_BE050	96,0,32,320	90	battle_b_n664	Battle@50-81 82-110 111-142	none
+664_BE050	64,0,32,320	90	battle_b_n664	Encore@21-52 53-82 84-110 111-141 141-172	none
+664_BE050	224,0,32,320	90	battle_b_n664	Step@188-219 220-248 251-279 280-311	none
 7265_674D0	60,56,196,170	0	battle_b_n671		#00000000
 7265_674D0	28,0,32,112	0	battle_b_n671		#00000000
 7265_674D0	224,66,32,156	90	battle_b_n7265s	Declare Attack	none

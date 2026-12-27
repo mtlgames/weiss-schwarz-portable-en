@@ -104,7 +104,7 @@
  {
   "id": "b:2381fee1.25.21",
   "jp": "この大会の決勝に参加します{br}よろしいですか？",
-  "en": "You will enter the tournament final.{br}Is that OK?",
+  "en": "You will enter the final.{br}Is that OK?",
   "box": "messdatainfo"
  },
  {
@@ -2676,7 +2676,7 @@
  {
   "id": "b:fa813827.38.19",
   "jp": "を獲得！",
-  "en": " acquired!",
+  "en": "acquired!",
   "box": "messdatainfo"
  },
  {
@@ -2694,7 +2694,7 @@
  {
   "id": "b:c52c7b45.17.7",
   "jp": "を獲得した！！",
-  "en": " acquired!!",
+  "en": "acquired!!",
   "box": "messdatainfo"
  },
  {

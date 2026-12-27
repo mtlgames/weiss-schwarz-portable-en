@@ -30,6 +30,10 @@ LAYOUT = re.compile(r"(\\n|\{br\}|\{page\})")
 FACTOR = 2.2
 # A record of a listing with two values: the file name (string number) and the file's unpacked length
 LISTED = re.compile(rb"\xcc{4}.{4}\x02\0\0\0\x01\0\0\0.{4}.{4}", re.S)
+# The tournament opponents' names, on the screens before and after a match: {table: pool}, then (first family name, first
+# given name, how many)
+RIVALS = {0x40102674: 77, 0x2381FEE1: 25}, ((33, 63, 10), (53, 83, 10), (93, 94, 1))
+AI = "愛".encode("cp932"), b"Ai"  # one of the given names, and the trait "Love" everywhere else
 
 
 def english(script):
@@ -106,13 +110,33 @@ class Lookup:
         return self.cache[raw]
 
 
+def rival_name(h, p, i, strings):
+    """The string whose English goes into string i of a table's pool p: the string itself, but for the opponents of the
+    tournaments. The scripts put their names together as first half, space, second half, each picked at random out of ten;
+    trading the halves of real names gives the Western order. The titles ("Mysterious Hayate") keep theirs."""
+    if RIVALS[0].get(h) == p:
+        for family, given, count in RIVALS[1]:
+            for a, b in ((family, given), (given, family)):
+                if a <= i < a + count:
+                    return strings[b + i - a]
+    return strings[i]
+
+
 def tables(files, find):
     """{hash: new BIN table}, and their parent listings with the new lengths."""
     out = {}
     for h, (data, kind) in files.items():
         if kind in ("bin", "gz.BIN"):
-            edits = {(p, i): new for p, (_, _, strings) in enumerate(bin_format.pools(data))
-                     for i, s in enumerate(strings) if luatext.japanese(s) and (new := find(s)) is not None}
+            edits = {}
+            for p, (_, _, strings) in enumerate(bin_format.pools(data)):
+                for i, s in enumerate(strings):
+                    if luatext.japanese(s):
+                        source = rival_name(h, p, i, strings)
+                        new = find(source)
+                        if source is not s and source == AI[0] and new is not None:
+                            new = AI[1]
+                        if new is not None:
+                            edits[p, i] = new
             if edits:
                 out[h] = bin_format.build(data, edits)
     return out
@@ -230,6 +254,7 @@ def executable(edition, texts):
     w.abilities([raw if (new := find(raw)) is None else new for raw, _ in records])
     w.word_wrap()
     w.name_slot()
+    w.owner_name()
     w.keyboard()
     w.hidden_names()
     return w

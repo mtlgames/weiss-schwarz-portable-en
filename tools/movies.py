@@ -178,7 +178,7 @@ def encode(frames, crf):
 
 
 # name and trait plates, rules box, flavour line: in one movie the last two come after the rest of the card
-PARTS = [(slice(227, 262), slice(196, 414)), (slice(150, 262), slice(64, 196)), (slice(150, 227), slice(196, 414))]
+PARTS = [(slice(229, 262), slice(196, 414)), (slice(150, 262), slice(64, 196)), (slice(150, 229), slice(196, 414))]
 
 
 def shown(frames, card):
@@ -207,7 +207,7 @@ def shown(frames, card):
 def lettered(frame, base):
     """The frame with the English texts on its card."""
     card = Image.fromarray(frame[CARD]).convert("RGBA")
-    cards.letter(card, cards.pictures()[base], card.width / 256)
+    cards.letter(card, cards.pictures()[base], card.width / 256, bottom=card.height + 2)  # its plates lie 2 lower
     out = frame.copy()
     out[CARD] = np.asarray(card.convert("RGB"))
     return out

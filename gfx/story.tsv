@@ -8,7 +8,8 @@
 # Calendar
 155_7D38,8381_53000	10,1,52,30	0	story_month	Apr	alpha
 155_7D38,8381_53000	64,1,62,30	0	story_month	Oct	alpha
-155_7D38,8381_53000	10,33,52,30	0	story_month	May	alpha
+155_7D38,8381_53000	10,33,52,30	0	story_month		alpha
+155_7D38,8381_53000	10,33,45,30	0	story_month	May	none
 155_7D38,8381_53000	64,33,62,30	0	story_month	Nov	alpha
 155_7D38,8381_53000	10,65,52,30	0	story_month	Jun	alpha
 155_7D38,8381_53000	64,65,62,30	0	story_month	Dec	alpha
@@ -25,7 +26,8 @@
 155_7D38,8381_53000	4,223,52,29	0	story_week	Early	alpha
 155_7D38,8381_53000	66,223,52,29	0	story_week	Late	alpha
 # Place names
-6920_1153B4	0,0,128,16	0	story_place	My Room	#00000000
+# (three stand at the edge of the map: off the middle of their cells, so that all of the English is on the screen)
+6920_1153B4	22,0,106,16	0	story_place	My Room	#00000000
 6920_1153B4	0,16,128,16	0	story_place	School Store	#00000000
 6920_1153B4	0,32,128,16	0	story_place	Ark Chamber	#00000000
 6920_1153B4	0,48,128,16	0	story_place	Sports Field	#00000000
@@ -38,9 +40,9 @@
 6920_1153B4	0,160,128,16	0	story_place	Concert Hall	#00000000
 6920_1153B4	0,176,128,16	0	story_place	Art Room	#00000000
 6920_1153B4	0,192,128,16	0	story_place	Cafeteria	#00000000
-6920_2C5D4	0,0,256,32	0	story_placeg	My Room	#00000000
+6920_2C5D4	83,0,166,32	0	story_placeg	My Room	#00000000
 6920_2C5D4	0,32,256,32	0	story_placeg	School Store	#00000000
-6920_2C5D4	0,64,256,32	0	story_placeg	Ark Chamber	#00000000
+6920_2C5D4	0,64,196,32	0	story_placeg	Ark Chamber	#00000000
 6920_2C5D4	0,96,256,32	0	story_placebl	Sports Field	#00000000
 6920_2C5D4	0,128,256,32	0	story_placebl	Courtyard	#00000000
 6920_2C5D4	0,160,256,32	0	story_placebl	Gym	#00000000
@@ -49,7 +51,7 @@
 6920_2C5D4	0,256,256,32	0	story_placebl	Library	#00000000
 6920_2C5D4	0,288,256,32	0	story_placebl	Research Building	#00000000
 6920_2C5D4	0,320,256,32	0	story_placebl	Concert Hall	#00000000
-6920_2C5D4	0,352,256,32	0	story_placebl	Art Room	#00000000
+6920_2C5D4	0,352,214,32	0	story_placebl	Art Room	#00000000
 6920_2C5D4	0,384,256,32	0	story_placebl	Cafeteria	#00000000
 6920_2C5D4	0,416,256,2	0	story_placebl		#00000000
 # Calendar events
@@ -186,19 +188,23 @@
 10161_C0F60	10,40,16,76	90	story_confirm	Confirm	rows
 # Install screens
 10834_428F0	2,30,28,206	90	story_msgc	Installing data.|Do not remove the storage media.	alpha
-10834_9031C	239,2,16,204	90	story_msg	Data install canceled.	alpha
-10834_9031C	239,220,16,212	90	story_msg	Data install complete.	alpha
-10834_9031C	219,2,16,410	90	story_msg	Checking the storage media. Do not remove it.	alpha
-10834_9031C	197,2,16,418	90	story_msg	Installed data was found. Overwrite it?	alpha
-10834_9031C	175,2,16,434	90	story_msg	Saving install data to the storage media speeds up loading.	alpha
-10834_9031C	154,2,16,352	90	story_msg	Data install needs about 700 MB or more of free space.	alpha
-10834_9031C	133,2,16,196	90	story_msg	Perform a data install?	alpha
-10834_9031C	133,206,16,232	90	story_msg	The data install setting is now ON.	alpha
+# The game cuts three of these rows in two where the Japanese has a gap, and puts the halves under each other, centred
+10834_9031C	239,2,16,204	90	story_msgc	Data install canceled.	alpha
+10834_9031C	239,220,16,212	90	story_msgc	Data install complete.	alpha
+10834_9031C	219,2,16,198	90	story_msgc	Checking the storage media.	alpha
+10834_9031C	219,202,16,210	90	story_msgc	Do not remove it.	alpha
+10834_9031C	197,2,16,254	90	story_msgc	Installed data was found.	alpha
+10834_9031C	197,258,16,162	90	story_msgc	Overwrite it?	alpha
+10834_9031C	175,2,16,284	90	story_msgc	Saving install data to the storage media	alpha
+10834_9031C	175,288,16,146	90	story_msgc	speeds up loading.	alpha
+10834_9031C	154,2,16,352	90	story_msgc	Data install needs about 700 MB or more of free space.	alpha
+10834_9031C	133,2,16,190	90	story_msgc	Perform a data install?	alpha
+10834_9031C	133,206,16,232	90	story_msgc	The data install setting is now ON.	alpha
 10834_9031C	107,2,16,320	90	story_msgc	Data install takes some time.	alpha
 10834_9031C	90,2,16,320	90	story_msgc	The battery may run out partway through,	alpha
 10834_9031C	74,2,16,320	90	story_msgc	so running it on the AC adapter is recommended.	alpha
-10834_9031C	47,2,16,330	90	story_msg	An error occurred, so installation was interrupted.	alpha
-10834_9031C	24,2,16,374	90	story_msg	Sleep mode was entered, so installation was interrupted.	alpha
+10834_9031C	47,2,16,330	90	story_msgc	An error occurred, so installation was interrupted.	alpha
+10834_9031C	24,2,16,374	90	story_msgc	Sleep mode was entered, so installation was interrupted.	alpha
 10834_9031C	4,2,16,34	90	story_msg	Yes	alpha
 10834_9031C	4,52,16,48	90	story_msg	No	alpha
 10834_9031C	4,114,16,30	90	story_msg	OK	alpha
