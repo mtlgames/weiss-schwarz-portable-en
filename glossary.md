@@ -194,7 +194,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Terms settled while translating (`batches.py check` tests every row)
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| ２年３組 | Class 2-3 | |  | |
+| ２年３組 | Class 2-3 | | on the gallery's profile card, under its "Class" label: "2-3" alone | |
 | 天啓 | revelation from heaven / revelations from heaven | | what Aria hears | |
 | 外出届 | request to leave campus / requests to leave campus | |  | |
 | 浴衣の | in a Yukata / in Yukatas | | card names | |

@@ -17,3 +17,8 @@ e:11bb34	card effects look for 'Ryo'	found through 涼宮; the abilities say: "R
 e:11f75c	card effects look for 'Ryo'	found through 涼宮; the abilities say: "Ryo" or "Suzumiya"
 e:126030	card effects look for 'Ryo'	found through 涼花 (Suzuka); the abilities name this card
 e:12402c	card effects look for 'Sakura'	found through 桜並木 (a line of cherry trees); the abilities name this card
+b:cb1c14a1.140.4	glossary: ２年３組	the profile card prints a Class label beside the value, so the value stands alone
+b:cb1c14a1.140.6	glossary: ２年２組	the profile card prints a Class label beside the value, so the value stands alone
+b:cb1c14a1.140.8	glossary: ２年２組	the profile card prints a Class label beside the value, so the value stands alone
+b:cb1c14a1.140.18	glossary: ２年３組	the profile card prints a Class label beside the value, so the value stands alone
+b:cb1c14a1.140.20	glossary: ２年２組	the profile card prints a Class label beside the value, so the value stands alone

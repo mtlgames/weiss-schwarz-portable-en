@@ -27,6 +27,9 @@ Playtester reports on the release candidate; every line is fixed or ruled. Playe
   Fixed: narrower letters.
 - [x] shop step 0013 - wording - the tab says "Playmats", the items "Play Mat". Fixed: "Play Mats".
 
+- [x] gallery step 0003 - wording - the profile card read "Birthday: Born November 26", "Class: Class 2-2". Fixed: the
+  values alone.
+
 ## Agent playtest 2026-12-28: fight and tutorial
 
 - [x] fight step 0024 - text - "Nanoha & Fate, Irreplaceable Friendship" cut off in the card panel. Fixed: names wider
@@ -39,3 +42,11 @@ Playtester reports on the release candidate; every line is fixed or ruled. Playe
 
 - [x] ev98 step 0002 - text - on the name plate "E" and "i" of "Ei" nearly touch. Ruled: the two are the font's own
   letters a pixel apart, the plate's shadow fills the gap, and the name reads; a font change for it would move every line.
+- [x] ev63 step 0004 - wording - "right" three times in two sentences (ev0063-91). Fixed: "Oh, that's right. As I
+  recall ...".
+- [x] ev63 step 0007 - wording - the question turned back on Suzuka read as a repeat (ev0063-134). Fixed: "What about
+  you, Suzuka? ...".
+- [x] ev74 step 0001 - wording - "Put your back into it, and somehow you can make it" (ev0074-23). Fixed: "Try hard
+  enough, and you can manage just about anything..."
+- [x] ev191, first answer - no "Serina's interest dropped" after the last line. Ruled: the script shows it only after
+  the second answer.
