@@ -122,6 +122,18 @@ are the canvas, or less where a frame or a neighbour hides part of it.
 checks no size. A longer deck name overwrote its own picture and then the heap (crash some minutes later). The build
 copies 16 characters whatever the length (0x109c8); the picture still limits these names to 256 px (test).
 
+## Player names and the other placeholders - verified (0x2d510-0x2d7a8, viewer, name entry in PPSSPP)
+The message command replaces the six placeholders: `{given}`/`{family}` with the player's names (麩/麥), `{p1}`/`{p2}`
+with one of the two, `{eg}` with 江賀さん, 瀬利奈 or セリなん and `{kishi}` with 岸 or 麻雄, by the player's choices. `fit.py`
+measures each at its widest and rejects a tag it doesn't know. Names are six characters typed on the console keyboard;
+its input types come from the script's HIRAGANA/KATAKANA/ALPHABET/NUMBER/KANJI (0x4374c), which the build turns into
+Latin ones (D31). A save made with the Japanese game keeps its kana or kanji name, up to 96 px: such a row can be cut.
+
+## What checks the built images
+`tools/verify.py`: each image is the original with exactly the build's writes (`build.contents`), and the directory
+selects them. `tools/leftover.py`: no Japanese in the program or the archive's scripts and tables but what is meant,
+by use in the code (D13, D30) or by a row of `script/leftover_ok.tsv`.
+
 ## Texts the game glues together
 - Trial deck names: message 1091 in front of the deck's name (group `trial-deck`).
 - The fight's prize row: message 968, money, "CVP", CVP, a message (`prize-line`).

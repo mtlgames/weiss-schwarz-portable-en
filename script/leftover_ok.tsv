@@ -1,0 +1,42 @@
+# Japanese that stays in the built game, one row a place and string (tools/leftover.py): place, string, why.
+lua LUA/CARDCOLLECTION.LUA	☆射	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/CARDCOLLECTION.LUA	☆戻	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/CARDCOLLECTION.LUA	引	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/CARDCOLLECTION.LUA	拾	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/CARDCOLLECTION.LUA	宝	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/CARDCOLLECTION.LUA	溜	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/DECKEDIT.LUA	☆射	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/DECKEDIT.LUA	☆戻	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/DECKEDIT.LUA	引	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/DECKEDIT.LUA	拾	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/DECKEDIT.LUA	宝	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/DECKEDIT.LUA	溜	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/NETWORKTRADE.LUA	☆射	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/NETWORKTRADE.LUA	☆戻	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/NETWORKTRADE.LUA	引	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/NETWORKTRADE.LUA	拾	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/NETWORKTRADE.LUA	宝	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/NETWORKTRADE.LUA	溜	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua 7f0ab041	☆射	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua 7f0ab041	☆戻	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua 7f0ab041	引	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua 7f0ab041	拾	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua 7f0ab041	宝	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua 7f0ab041	溜	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua d973d26a	☆射	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua d973d26a	☆戻	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua d973d26a	引	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua d973d26a	拾	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua d973d26a	宝	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua d973d26a	溜	D13: a trigger mark the card search window (a picture) sends; compared with the EBOOT's copy, never drawn
+lua LUA/CARDEFFECT/PAYCOST/PAYCOST0015.LUA	応援	D13: the keyword a card effect searches for, compared with the EBOOT's
+lua LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0394.LUA	記憶	D13: the keyword a card effect searches for, compared with the EBOOT's
+lua LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0396.LUA	記憶	D13: the keyword a card effect searches for, compared with the EBOOT's
+lua LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0801.LUA	経験	D13: the keyword a card effect searches for, compared with the EBOOT's
+bin BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.BXI CARDLAYERINFO	応援	D30: a CHECKTEXTSTRING the card layer table compares with names or keywords, never drawn
+bin BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.BXI CARDLAYERINFO	フェイト	D30: a CHECKTEXTSTRING the card layer table compares with names or keywords, never drawn
+bin BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.BXI CARDLAYERINFO	凛	D30: a CHECKTEXTSTRING the card layer table compares with names or keywords, never drawn
+bin BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.BXI CARDLAYERINFO	士郎	D30: a CHECKTEXTSTRING the card layer table compares with names or keywords, never drawn
+bin BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.BXI CARDLAYERINFO	なのは	D30: a CHECKTEXTSTRING the card layer table compares with names or keywords, never drawn
+bin BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.BXI CARDLAYERINFO	当麻	D30: a CHECKTEXTSTRING the card layer table compares with names or keywords, never drawn
+eboot 0x13fe50	囮劔劔ｹ?be	binary data: a floating-point constant before the "be" name

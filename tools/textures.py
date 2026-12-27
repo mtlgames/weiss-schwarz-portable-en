@@ -8,6 +8,7 @@ pictures that are files of the image or lie in the save icon pack (keys png_*)."
 import functools
 import hashlib
 import io
+import json
 import re
 import sys
 from concurrent.futures import ProcessPoolExecutor
@@ -38,14 +39,41 @@ def sources():
     return total.hexdigest()
 
 
+@functools.cache
+def inventory():
+    """Every picture key that is drawn, from the label tables and the card mappings, never from what the cache holds."""
+    labels = {key for group in gfx.groups() for key, *_ in gfx.labels(group)}
+    return frozenset(labels | cards.expected())
+
+
+def digest(path):
+    return hashlib.sha1(path.read_bytes()).hexdigest()
+
+
+def stale(stamp, now):
+    """Why the drawn pictures can't be used as they are, or None."""
+    try:
+        was = json.loads(stamp.read_text())
+        if was["sources"] != now:
+            return "a source changed"
+        if set(was["files"]) != inventory():
+            return "another set of pictures was drawn"
+        bad = [key for key, sha in was["files"].items()
+               if not (path := stamp.parent / f"{key}.png").is_file() or digest(path) != sha]
+    except (OSError, ValueError, KeyError, TypeError):
+        return "no usable stamp"
+    return f"missing or changed: {sorted(bad)[:8]}" if bad else None
+
+
 def render():
-    """work/gfx/en/<key>.png of every label table and card, drawn again when a source changed."""
+    """work/gfx/en/<key>.png of every label table and card, drawn again when a source changed or a picture is missing
+    or not the one that was drawn."""
     stamp, now = EN / ".stamp", sources()
-    if stamp.is_file() and stamp.read_text() == now:
+    if not stale(stamp, now):
         return
     EN.mkdir(parents=True, exist_ok=True)
-    for old in EN.glob("*.png"):
-        old.unlink()
+    for old in [stamp, *EN.glob("*.png")]:
+        old.unlink(missing_ok=True)
     if not (ROOT / "work/gfx/png").is_dir():
         gfx.pngs()
     for group in gfx.groups():
@@ -56,13 +84,17 @@ def render():
             im.save(EN / f"{key}.png")
     if cards.main(["draw"]):
         sys.exit("cards.py draw failed")
-    stamp.write_text(now)
+    drawn = {p.stem for p in EN.glob("*.png")}
+    if drawn != inventory():
+        sys.exit(f"drawn pictures differ from the tables: missing {sorted(inventory() - drawn)[:8]}, "
+                 f"extra {sorted(drawn - inventory())[:8]}")
+    stamp.write_text(json.dumps({"sources": now, "files": {key: digest(EN / f"{key}.png") for key in sorted(drawn)}}))
 
 
 @functools.cache
 def copies():
     """[(texture key, entry hash, offset, size, md5)] of every copy of every drawn texture."""
-    drawn = {p.stem for p in EN.glob("*.png")}
+    drawn = inventory()
     out = []
     for line in INDEX.read_text(encoding="utf-8").splitlines()[1:]:
         _, source, offset, size, md5, key = line.split("\t")
@@ -205,15 +237,15 @@ def encode_one(key):
     png = (EN / f"{key}.png").read_bytes()
     want = hashlib.sha1(png + data + (ROOT / "tools/textures.py").read_bytes()).hexdigest()
     path, stamp = GIM / f"{key}.gim", GIM / f"{key}.sha1"
-    if not (path.is_file() and stamp.is_file() and stamp.read_text() == want):
+    if not (path.is_file() and stamp.is_file() and stamp.read_text().split() == [want, digest(path)]):
         path.write_bytes(encoded(data, Image.open(io.BytesIO(png))))
-        stamp.write_text(want)
+        stamp.write_text(f"{want} {digest(path)}")
     return key
 
 
 def keys():
     """The drawn textures that live in the archive."""
-    return sorted(p.stem for p in EN.glob("*.png") if not p.stem.startswith("png_"))
+    return sorted(key for key in inventory() if not key.startswith("png_"))
 
 
 def encode(wanted=None):
@@ -258,23 +290,30 @@ def fitted(path, room):
 def save_pack(edition, data):
     """The save icon pack of an edition with its pictures in English, each in the old one's room."""
     out = bytearray(data)
-    for path in sorted(EN.glob(f"png_{edition}_save_*.png")):
-        at = int(path.stem.rsplit("_", 1)[1], 16)
+    for at, key in save_icons(edition):
         room = data.index(b"IEND", at) + 8 - at
-        out[at:at + room] = fitted(path, room).ljust(room, b"\0")
+        out[at:at + room] = fitted(EN / f"{key}.png", room).ljust(room, b"\0")
     return bytes(out)
+
+
+def save_icons(edition):
+    """[(offset in the save icon pack, picture key)] of an edition."""
+    prefix = f"png_{edition}_save_"
+    return sorted((int(key.removeprefix(prefix), 16), key) for key in inventory() if key.startswith(prefix))
+
+
+def disc_pictures(edition):
+    """{path in the image: picture key} of the pictures that are files of their own."""
+    found = {f"/PSP_GAME/{name}.PNG": f"png_{edition}_{name}" for name in ("ICON0", "PIC0", "PIC1")}
+    found["/PSP_GAME/INSDIR/ICON0.PNG"] = "png_install"
+    return {path: key for path, key in found.items() if key in inventory()}
 
 
 def disc(edition):
     """{path in the image: new bytes} of the pictures that are files of their own."""
-    out = {}
-    for name in ("ICON0", "PIC0", "PIC1"):
-        path = EN / f"png_{edition}_{name}.png"
-        if path.is_file():
-            out[f"/PSP_GAME/{name}.PNG"] = path.read_bytes()
-    if (path := EN / "png_install.png").is_file():
-        room = len(brp.read_disc("weiss", "/PSP_GAME/INSDIR/ICON0.PNG"))
-        out["/PSP_GAME/INSDIR/ICON0.PNG"] = fitted(path, room)
+    out = {path: (EN / f"{key}.png").read_bytes() for path, key in disc_pictures(edition).items()}
+    if (path := "/PSP_GAME/INSDIR/ICON0.PNG") in out:
+        out[path] = fitted(EN / "png_install.png", len(brp.read_disc("weiss", path)))
     return out
 
 

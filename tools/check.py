@@ -4,7 +4,8 @@
 Critical or Important review finding is open.
 
 `check.py inserted` (phase 7): all of the above, then a fresh build of both images, verified against the originals byte
-for byte (tools/verify.py), no lettering sticking out of a redrawn label (tools/rects.py) and docs/polish.md ticked.
+for byte (tools/verify.py) and scanned for Japanese left in their text (tools/leftover.py), no lettering sticking out of
+a redrawn label (tools/rects.py) and docs/polish.md ticked.
 """
 import subprocess
 import sys
@@ -34,7 +35,8 @@ def run(item):
 INSERTED = {"rects": PY + ["tools/rects.py"],
             "polish": PY + ["-c", "import sys; sys.exit('- [ ] ' in open('docs/polish.md', encoding='utf-8').read())"]}
 # one after the other, after the rest: the build and the reading of the images each take most of the memory
-IMAGES = (("build", PY + ["tools/build.py"]), ("verify", PY + ["tools/verify.py"]))
+IMAGES = (("build", PY + ["tools/build.py"]), ("verify", PY + ["tools/verify.py"]),
+          ("leftover", PY + ["tools/leftover.py"]))  # Japanese left in the built program, scripts and tables
 
 
 def report(name, code, out):

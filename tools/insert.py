@@ -230,6 +230,7 @@ def executable(edition, texts):
     w.abilities([raw if (new := find(raw)) is None else new for raw, _ in records])
     w.word_wrap()
     w.name_slot()
+    w.keyboard()
     w.hidden_names()
     return w
 

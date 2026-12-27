@@ -10,6 +10,7 @@ A row breaks at spaces by itself (tools/ebootw.py word_wrap); {br} and \\n break
 import collections
 import functools
 import re
+import string
 import subprocess
 import sys
 
@@ -218,26 +219,51 @@ def groups(entry):
 
 # ---- layout
 
-VALUES = {"{given}": "M" * 6, "{family}": "M" * 6, "{p1}": "M" * 6, "{p2}": "M" * 6}  # the name entry's length, widest
+# What the name entry accepts in the English build (ebootw.py KEYBOARD_CODE): at most NAME_LENGTH of these. It asks
+# for Latin letters and digits; PPSSPP's keyboard offers the ASCII signs all the same, so they are measured too.
+NAME_CHARS, NAME_LENGTH = string.ascii_letters + string.digits + string.punctuation, 6
+# What the game puts in a name's place (0x2d510-0x2d7a8): the player's own names, or one of the EBOOT's strings
+# (their Japanese here), by the player's choices. {p1} and {p2} stand for the given or the family name.
+PLAYER_NAMES = ("{given}", "{family}", "{p1}", "{p2}")
+GAME_NAMES = {"{eg}": ("江賀さん", "瀬利奈", "セリなん"), "{kishi}": ("岸", "麻雄")}
+SILENT = ("{br}", "{page}", "{hl}", "{/hl}", "{hl2}", "{/hl2}")
 
 
 def glyphs():
     return gamefont.widths(FONT)
 
 
-def _expand(text):
+def _pixels(text):
+    table = glyphs()
+    return sum(table.get(ord(c), 16) for c in text)
+
+
+@functools.cache
+def values():
+    """{name tag: its widest value in the game's font}."""
+    out = dict.fromkeys(PLAYER_NAMES, max(NAME_CHARS, key=_pixels) * NAME_LENGTH)
+    english = {e["jp"]: e["en"] or e["jp"] for es in extract.existing().values() for e in es if e["box"] == "name"}
+    for tag, names in GAME_NAMES.items():
+        out[tag] = max((english[jp] for jp in names), key=_pixels)
+    return out
+
+
+def expand(text):
     """Tags as what they draw: icons become their glyph, colour codes nothing, names their widest value."""
     def one(m):
         tag = m[0]
         if tag.startswith(("{i:", "{x:")):
             return bytes.fromhex(tag[3:-1]).decode("cp932")
-        return VALUES.get(tag, "")
+        if tag in SILENT:
+            return ""
+        if tag not in values():
+            raise ValueError(f"unknown tag {tag} in {text!r}")
+        return values()[tag]
     return textcodec.TOKEN.sub(one, text)
 
 
 def width(text):
-    table = glyphs()
-    return sum(table.get(ord(c), 16) for c in _expand(text))
+    return _pixels(expand(text))
 
 
 def rows(line, limit):
@@ -392,7 +418,8 @@ def export(path):
         for e, group in strings():
             seen[e["id"]] += 1
             ident = e["id"] if seen[e["id"]] == 1 else f"{e['id']}#{seen[e['id']]}"
-            f.write("\t".join((ident, group, *(textcodec.TOKEN.sub(" ", e.get(k) or "") for k in ("jp", "en")))) + "\n")
+            texts = (textcodec.TOKEN.sub(lambda m: values().get(m[0], " "), e.get(k) or "") for k in ("jp", "en"))
+            f.write("\t".join((ident, group, *texts)) + "\n")
 
 
 def check():
@@ -424,8 +451,8 @@ def main(argv):
     for group, es in sorted(by_group.items()):
         lines = [r for e in es for r in re.split(r"\{br\}|\\n|\{page\}", e["jp"])]
         most = max(len(re.split(r"\{br\}|\\n", page)) for e in es for page in e["jp"].split("{page}"))
-        wide = max(lines, key=lambda r: 16 * len(_expand(r)))
-        print(f"{group}\t{len(es)}\tbudget {table.get(group)}\tJapanese {16 * len(_expand(wide))} px, {most} rows\t{wide[:40]}")
+        wide = max(lines, key=lambda r: 16 * len(expand(r)))
+        print(f"{group}\t{len(es)}\tbudget {table.get(group)}\tJapanese {16 * len(expand(wide))} px, {most} rows\t{wide[:40]}")
 
 
 if __name__ == "__main__":

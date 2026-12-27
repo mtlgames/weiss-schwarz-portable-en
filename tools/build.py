@@ -59,28 +59,35 @@ def pictures(changed):
     return changed
 
 
+def contents(names, marked=False):
+    """({edition: {path in the image: new bytes}}, the movie patches): all a build writes. tools/verify.py asks for it
+    again, to compare the built images with."""
+    script = extract.existing()
+    texts = insert.marker(script) if marked else insert.english(script)
+    eboots = {n: ebootw.sign(insert.executable(n, texts).finish()) for n in names}  # pyeboot is not thread-safe
+    changed = insert.archive(texts, [] if marked else extract.scene_lines())
+    films, own = [], {n: {EBOOT: eboots[n]} for n in names}
+    if not marked:  # the marker build shows text boxes: the pictures stay Japanese
+        changed = pictures(changed)
+        films = movies.patches()
+        for n in names:
+            own[n].update(textures.disc(n))
+    files = replacements(changed)
+    return {n: {**files, **own[n]} for n in names}, films
+
+
 def main(argv):
     names = [a for a in argv if a != "--marker"] or list(EDITIONS)
     bad = [n for n in names if n not in EDITIONS]
     if bad:
         sys.exit(f"unknown edition {bad}: use {list(EDITIONS)}")
     marked = "--marker" in argv
-    script = extract.existing()
-    texts = insert.marker(script) if marked else insert.english(script)
     with ThreadPoolExecutor(4) as ex:
         dumps = ex.submit(check_rom.check)
-        eboots = {n: ebootw.sign(insert.executable(n, texts).finish()) for n in names}  # pyeboot is not thread-safe
-        changed = insert.archive(texts, [] if marked else extract.scene_lines())
-        films, own = [], {n: {EBOOT: eboots[n]} for n in names}
-        if not marked:  # the marker build shows text boxes: the pictures stay Japanese
-            changed = pictures(changed)
-            films = movies.patches()
-            for n in names:
-                own[n].update(textures.disc(n))
-        files = replacements(changed)
+        files, films = contents(names, marked)
         dumps.result()
         outs = [EDITIONS[n]["out"].with_name(f"marker_{n}.iso") if marked else EDITIONS[n]["out"] for n in names]
-        for out in ex.map(build, names, [{**files, **own[n]} for n in names], outs, [films] * len(names)):
+        for out in ex.map(build, names, [files[n] for n in names], outs, [films] * len(names)):
             print("built", out, out.stat().st_size)
 
 

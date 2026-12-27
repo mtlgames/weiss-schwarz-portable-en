@@ -115,7 +115,7 @@ def test_code_changes_only_where_meant(patched):
     old, refs, new = patched
     changed = {at for at in range(0, eboot.TEXT[0] & ~3, 4) if old.word(at) != new.word(at)}
     meant = {at for at, _, _ in ebootw.WRAP} | {ebootw.NAME_SLOT[0]} | set(range(0x1BDE8, 0x1BE98, 4))
-    meant |= {at for at, _, _ in (*ebootw.NAME_CODE, *ebootw.NAME_CALLS)}
+    meant |= {at for at, _, _ in (*ebootw.NAME_CODE, *ebootw.NAME_CALLS, *ebootw.KEYBOARD_CODE)}
     relocated = {at for found in refs.values() for ref in found for at in ref[1:]}
     assert not relocated & {at for at, _, _ in ebootw.NAME_CODE}
     meant |= relocated

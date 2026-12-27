@@ -4,9 +4,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator: not started (phases 1-7 done 2026-12-27). Both ISOs build with all text, pictures,
   cards, climax movies, save icons and disc pictures in English. `python -X utf8 tools/check.py inserted` proves it: a
-  fresh build verified against the originals byte for byte, no lettering outside a label rect (`gfx/rects_ok.tsv` lists
-  the looked-at art edges), `docs/polish.md` fully ticked, the story pass current, and none of the 1,142 Critical and
-  Important findings (`docs/findings.tsv`) open.
+  fresh build verified against the originals byte for byte, no Japanese left in it unexplained (`tools/leftover.py`),
+  no lettering outside a label rect (`gfx/rects_ok.tsv` lists the looked-at art edges), `docs/polish.md` fully ticked,
+  the story pass current, and none of the 1,142 Critical and Important findings (`docs/findings.tsv`) open.
+- **Phase 7 review (2026-12-27):** its four Important findings are fixed: names measured at their widest and the name
+  entry Latin only (D31); the image compared byte for byte with the build's own writes; the picture list comes from the
+  tables, not the cache; the built files are scanned for Japanese.
 - **Next, in phase 8:** smoke both, then routes with the debug tool, contact sheets and visual-QA verdicts. The new
   pictures and movies have only been checked as files and by the smoke boot, never looked at in the game. After a text
   change: `batches.py chapters`, `qa_gate.py init`, `review.py recheck`, and `review_changes.py <commit>` reads the edits.
@@ -42,8 +45,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     cells "Ark", "Cha", "mb", "er"; the Haruhi logo in two pieces.
   - The staff roll's layout; the climax animations (the text panel is taller than the Japanese one); the tutorial boards
     (captions on cream plates).
-  - The data install with a changed archive; saving and loading with a deck name of 16 letters and more; the console
-    keyboard's prompt.
+  - The data install with a changed archive; saving and loading with a deck name of 16 letters and more.
+  - Deck names on the Latin keyboard (D31); only the name entry was opened.
   - Deck and item names in narrow letters (D20) are stored as half-width katakana codes. In the menus they look right; the
     console's own keyboard and save list may show katakana for a copied trial deck's name.
 - **Text left for later:** ガビーン is "Shoooock!" in ev0226 and "Gaaah!" elsewhere. Four name plates that are wrong in the

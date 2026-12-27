@@ -2,15 +2,19 @@
 
   verify.py [weiss|schwarz ...]     the images in build/, as tools/build.py left them
 
-- Nothing of the image outside the files the build replaces (and their directory records) differs from the original.
+- What the build writes is worked out again (build.contents), laid over the original the way tools/iso9660.py places it,
+  and the built image must be exactly that: the files at their extents, their directory fields, the volume size and the
+  movies. Nothing else differs, no two files share a sector, and the program the directory selects is the patched one.
 - In the archive only the text tables and their listings, scripts, fonts, save icon packs and the entries with drawn
-  textures differ; every copy of every drawn texture holds the encoded English picture.
+  textures differ; every copy of every texture the label tables and card mappings name holds the English picture.
 - The install data holds the same archive.
-- In the voice archive only the 15 climax movies differ, and each keeps its layout and decodes."""
+- The 15 climax movies keep their layout and decode."""
 import hashlib
+import struct
 import sys
 
 import brp
+import build
 import gfx
 import iso9660
 import movies
@@ -19,13 +23,12 @@ import textures
 from editions import EDITIONS, ROOT
 
 FILES = brp.FILES
-ARCHIVE, INDEX = FILES + "__FINAL.BRP", FILES + "_FINAL.BRH"
+ARCHIVE, INDEX = build.BRP, build.BRH
 VOICE = movies.VOICE
-INSTALL = "/PSP_GAME/INSDIR/INSTALL.BIN"
-REPLACED = [ARCHIVE, INDEX, INSTALL, "/PSP_GAME/SYSDIR/EBOOT.BIN", VOICE]
-PICTURES = ["/PSP_GAME/ICON0.PNG", "/PSP_GAME/PIC0.PNG", "/PSP_GAME/PIC1.PNG", "/PSP_GAME/INSDIR/ICON0.PNG"]
+EBOOT = build.EBOOT
 TEXT_KINDS = ("bin", "gz.BIN", "luac")
 SECTOR = 2048
+CHUNK = 1 << 20
 
 
 def listing(path):
@@ -40,22 +43,80 @@ def read(path, files, name):
         return f.read(size)
 
 
-def stray_writes(old, new, files):
-    """The sectors of the original image that differ and belong to nothing the build may write."""
-    allowed = {16}  # the volume descriptor holds the size
-    for name, (lba, size, record) in files.items():
-        allowed.add(record // SECTOR)
-        if name in REPLACED or name in PICTURES:
-            allowed.update(range(lba, lba + -(-size // SECTOR)))
-    stray, at, step = [], 0, 512
+def sectors(size):
+    return (size + SECTOR - 1) // SECTOR
+
+
+def both(value):
+    return struct.pack("<I", value) + struct.pack(">I", value)
+
+
+def planned(old, files, replaced, films):
+    """-> (writes [(offset, bytes, what)], extents {path: (lba, size)}, length) of the image built from `old`.
+
+    A replacement that needs no more sectors than the original stays; a larger one goes to the end of the image."""
+    with open(old, "rb") as f:
+        end = f.seek(0, 2)
+    writes, extents = [], {name: (lba, size) for name, (lba, size, _) in files.items()}
+    for name, data in replaced.items():
+        lba, size, record = files[name]
+        if sectors(len(data)) <= sectors(size):
+            raw = data if len(data) >= sectors(size) * SECTOR else data.ljust(sectors(size) * SECTOR, b"\0")
+        else:
+            lba, raw = end // SECTOR, data.ljust(sectors(len(data)) * SECTOR, b"\0")
+            end += len(raw)
+        extents[name] = lba, len(data)
+        writes += [(lba * SECTOR, raw, name), (record + 2, both(lba), f"{name}: its record's place"),
+                   (record + 10, both(len(data)), f"{name}: its record's size")]
+    writes.append((16 * SECTOR + 80, both(end // SECTOR), "the volume size"))
+    writes += [(extents[VOICE][0] * SECTOR + off, data, f"the movie at {off:#x}") for off, data in films]
+    return sorted(writes, key=lambda w: w[0]), extents, end
+
+
+def overlaps(writes, extents):
+    """Writes that touch one another, and files that share a sector."""
+    bad = [f"the writes of {a[2]} and {b[2]} overlap" for a, b in zip(writes, writes[1:]) if a[0] + len(a[1]) > b[0]]
+    spans = sorted((lba, lba + sectors(size), name) for name, (lba, size) in extents.items() if size)
+    return bad + [f"{a[2]} and {b[2]} share a sector" for a, b in zip(spans, spans[1:]) if a[1] > b[0]]
+
+
+def differences(old, new, writes, length):
+    """The sectors of `new` that are not the original with the writes laid over it."""
+    out, first = [], 0
     with open(old, "rb") as a, open(new, "rb") as b:
-        while chunk := a.read(step * SECTOR):
-            other = b.read(len(chunk))
-            if chunk != other:
-                stray += [at + i // SECTOR for i in range(0, len(chunk), SECTOR)
-                          if chunk[i:i + SECTOR] != other[i:i + SECTOR] and at + i // SECTOR not in allowed]
-            at += step
-    return stray
+        for at in range(0, length, CHUNK):
+            want = bytearray(a.read(CHUNK).ljust(min(CHUNK, length - at), b"\0"))
+            while first < len(writes) and writes[first][0] + len(writes[first][1]) <= at:
+                first += 1
+            for off, data, _ in writes[first:]:
+                if off >= at + len(want):
+                    break
+                low, high = max(off, at), min(off + len(data), at + len(want))
+                want[low - at:high - at] = data[low - off:high - off]
+            got = b.read(len(want))
+            if got != want:
+                out += [(at + i) // SECTOR for i in range(0, len(want), SECTOR) if got[i:i + SECTOR] != want[i:i + SECTOR]]
+        if b.read(1):
+            out.append(length // SECTOR)
+    return out
+
+
+def image_faults(old, new, replaced, films):
+    """What is wrong with the layout and the bytes of a built image."""
+    files, built = listing(old), listing(new)
+    if set(files) != set(built):
+        return ["the image lists other files"]
+    writes, extents, length = planned(old, files, replaced, films)
+    bad = overlaps(writes, extents)
+    bad += [f"{name}: the directory has it at sector {built[name][0]}, {built[name][1]} bytes; expected sector {lba}, "
+            f"{size} bytes" for name, (lba, size) in extents.items() if built[name][:2] != (lba, size)]
+    bad += [f"{name}: the directory selects other bytes than the build's" for name, data in replaced.items()
+            if read(new, built, name) != data]
+    if stray := differences(old, new, writes, length):
+        owners = sorted({name for name, (lba, size) in extents.items()
+                         for s in stray[:50] if lba <= s < lba + sectors(size)})
+        bad.append(f"{len(stray)} sectors are not what the build writes, first {stray[:5]} {owners}")
+    return bad
 
 
 def archive_faults(old, new, names):
@@ -63,7 +124,7 @@ def archive_faults(old, new, names):
     import gamefont
     bad = []
     fonts = set(map(brp.name_hash, gamefont.FONTS))
-    packs = {int(name, 16) for name in gfx.SAVE_ICONS.values()}
+    packs = {int(name, 16): edition for edition, name in gfx.SAVE_ICONS.items()}
     drawn = {c[1] for c in textures.copies()}
     plain = {}
     for h, stored in new.items():
@@ -74,26 +135,32 @@ def archive_faults(old, new, names):
         listed = names.get(h, "").endswith(".BXI")
         if not (h in drawn or h in fonts or h in packs or listed or kind in TEXT_KINDS):
             bad.append(f"archive entry {h:08x} ({kind}) changed: not text, font or picture")
-    for key, h, at, size, _ in textures.copies():
-        data = plain.get(h, b"")
-        if data[at:at + size] != (textures.GIM / f"{key}.gim").read_bytes():
+    bad += [f"texture {key}: the archive has no copy of it" for key in
+            sorted(set(textures.keys()) - {c[0] for c in textures.copies()})]
+    for key, h, at, size, md5 in textures.copies():
+        data = plain.get(h, b"")[at:at + size]
+        if hashlib.md5(data or brp.unpacked(new[h])[0][at:at + size]).hexdigest() == md5:
+            bad.append(f"texture {key}: the copy in entry {h:08x} at {at:#x} is the Japanese picture")
+        elif data != (textures.GIM / f"{key}.gim").read_bytes():
             bad.append(f"texture {key}: the copy in entry {h:08x} at {at:#x} is not the English picture")
-    for h in packs - set(plain):
-        bad.append(f"save icon pack {h:08x} is unchanged")
+    for h, edition in packs.items():
+        before, after = brp.unpacked(old[h])[0], plain.get(h) or brp.unpacked(new[h])[0]
+        for at, key in textures.save_icons(edition):
+            room = before.index(b"IEND", at) + 8
+            if before[at:room] == after[at:room]:
+                bad.append(f"save icon {key} is the Japanese picture")
     return bad
 
 
-def verify(edition, films):
+def verify(edition, replaced, films):
     old, new = EDITIONS[edition]["rom"], EDITIONS[edition]["out"]
+    bad = image_faults(old, new, replaced, films)
     files, built = listing(old), listing(new)
-    bad = []
     if set(files) != set(built):
-        return [f"{edition}: the image lists other files"]
-    if stray := stray_writes(old, new, files):
-        bad.append(f"{len(stray)} sectors changed outside the replaced files, first {stray[:5]}")
-    for name in PICTURES:
-        if name in files and read(old, files, name) == read(new, built, name):
-            bad.append(f"{name} is the Japanese picture")
+        return [f"{edition}: {fault}" for fault in bad]
+    for name in [EBOOT, *textures.disc_pictures(edition)]:
+        if read(old, files, name) == read(new, built, name):
+            bad.append(f"{name} is the Japanese one")
 
     def entries(image, table):
         data = read(image, table, ARCHIVE)
@@ -107,34 +174,22 @@ def verify(edition, films):
         bad += archive_faults(before, after, {int(h, 16): n for h, n in names.items()})
 
     install = ROOT / "work/verify_install.bin"
-    install.write_bytes(read(new, built, INSTALL))
+    install.write_bytes(read(new, built, build.INSTALL))
     if pgd.decrypt(install, limit=len(archive)) != archive:
         bad.append("the install data holds another archive")
     install.unlink()
-
-    voice, now = read(old, files, VOICE), read(new, built, VOICE)
-    if len(voice) != len(now):
-        bad.append("the voice archive has another size")
-    else:
-        rest = bytearray(now)
-        for off, data in films:
-            if now[off:off + len(data)] != data or voice[off:off + len(data)] == data:
-                bad.append(f"the movie at {off:#x} is not the English one")
-            rest[off:off + len(data)] = voice[off:off + len(data)]
-        if hashlib.sha1(rest).digest() != hashlib.sha1(voice).digest():
-            bad.append("the voice archive changed outside the climax movies")
     return [f"{edition}: {fault}" for fault in bad]
 
 
 def main(argv):
-    films = movies.patches()
+    names = argv or list(EDITIONS)
+    replaced, films = build.contents(names)
     bad = [f"movie {base}: {p}" for (_, old, base), (_, new) in zip(movies.movies(), films)
-           for p in movies.problems(old, new)]
-    for edition in argv or EDITIONS:
-        bad += verify(edition, films)
+           for p in movies.problems(old, new) + ["it is the Japanese one"] * (old == new)]
+    for edition in names:
+        bad += verify(edition, replaced[edition], films)
     print(*bad, sep="\n", end="\n" * bool(bad))
-    print(f"{len(argv or EDITIONS)} images, {len(textures.copies())} texture copies, {len(films)} movies, "
-          f"{len(bad)} problems")
+    print(f"{len(names)} images, {len(textures.copies())} texture copies, {len(films)} movies, {len(bad)} problems")
     return int(bool(bad))
 
 

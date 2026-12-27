@@ -297,16 +297,21 @@ def face(base):
     return whole, notes
 
 
-def animation(base):
-    """{key: English texture} of the climax animation: its one texture with the card's texts."""
+def climax(base):
+    """(key, whether it is a strip) of the climax animation's texture with the card's texts; (None, False) if none."""
     if base in BY_HAND:
-        return {}
-    textures = {key: texture(key) for key in files(base)["climax"]}
-    strip = next((key for key, im in textures.items() if im.size == (128, 512)), None)
-    key = strip or next((key for key, im in textures.items() if im.size == (512, 512)), None)
+        return None, False
+    sizes = {key: texture(key).size for key in files(base)["climax"]}
+    strip = next((key for key, size in sizes.items() if size == (128, 512)), None)
+    return strip or next((key for key, size in sizes.items() if size == (512, 512)), None), bool(strip)
+
+
+def animation(base):
+    """{key: English texture} of the climax animation."""
+    key, strip = climax(base)
     if not key:
         return {}
-    im = textures[key].rotate(90, expand=True) if strip else textures[key].copy()
+    im = texture(key).rotate(90, expand=True) if strip else texture(key).copy()
     scale, left, bottom = STRIP if strip else OTHER.get(base, WHOLE)
     letter(im, pictures()[base], scale, left, bottom - 2 * base.startswith("BN"), base not in OTHER)
     return {key: im.rotate(-90, expand=True) if strip else im}
@@ -367,6 +372,18 @@ def draw(base):
     for key, im in done.items():
         im.save(OUT / f"{key}.png")
     return len(done), notes
+
+
+def expected():
+    """The texture keys `draw` writes for all cards, from the card mappings alone: nothing is drawn."""
+    out = set(ASKEW)
+    for base in pictures():
+        found = files(base)
+        if found["L"]:
+            out.add(found["L"][0])
+            out.update(found["M"][:1])
+        out.add(climax(base)[0])
+    return out - {None}
 
 
 def check():
