@@ -10,6 +10,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase 7 review (2026-12-27):** its four Important findings are fixed: names measured at their widest and the name
   entry Latin only (D31); the image compared byte for byte with the build's own writes; the picture list comes from the
   tables, not the cache; the built files are scanned for Japanese.
+- **Second phase 7 review (2026-12-27):** fixed: every reference of the built programs must read the English of what it
+  read in the original (`leftover.ref_hits`), so a pointer into a hidden Japanese name fails the check.
 - **Next, in phase 8:** smoke both, then routes with the debug tool, contact sheets and visual-QA verdicts. The new
   pictures and movies have only been checked as files and by the smoke boot, never looked at in the game. After a text
   change: `batches.py chapters`, `qa_gate.py init`, `review.py recheck`, and `review_changes.py <commit>` reads the edits.

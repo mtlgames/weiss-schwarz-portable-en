@@ -45,7 +45,7 @@ WRAP = [  # address, old instruction, new instruction
 NAME_SLOT = (0x109C8, 0x02313021, 0x24060020)  # addu a2, s1, s1 -> li a2, 32
 # The console keyboard's input types (0x4374c turns a script's HIRAGANA, KATAKANA, ALPHABET, NUMBER, KANJI into flags;
 # 0x4502c is the default): Latin letters for every Japanese type, Latin digits for NUMBER. A name is then six of
-# fit.NAME_CHARS, at most 60 px; six kanji would be 96, and dialogue was never wrapped for that.
+# fit.NAME_CHARS, at most 72 px (six "@", D31); six kanji would be 96, and dialogue was never wrapped for that.
 KEYBOARD_CODE = [  # address, old instruction, new instruction: ori a3, a3, flags
     (0x43794, 0x34E71000, 0x34E7000C),  # hiragana -> Latin lower and upper case
     (0x437A4, 0x34E74000, 0x34E7000C),  # katakana

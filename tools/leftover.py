@@ -2,8 +2,9 @@
 
   leftover.py [weiss|schwarz ...]     the images in build/; exit 1 on an unexplained hit (check.py inserted runs it)
 
-It reads what was built, not what was extracted, so a string extraction never saw is found too. What may stay Japanese,
-each by its use:
+It reads what was built, not what was extracted, so a string extraction never saw is found too. Every reference of the
+program is also followed: it must read the English of what it read in the original. What may stay Japanese, each by its
+use:
 - program: keyword pieces and trigger marks searches compare (D13), the names battle code searches for and every card's
   hidden second name (D30), the debug messages no working game shows, name substitution codes;
 - scripts: the arguments of card name searches (D30);
@@ -16,6 +17,9 @@ from pathlib import Path
 import bin_format
 import brp
 import eboot
+import ebootw
+import extract
+import insert
 import luac
 import luatext
 import textcodec
@@ -83,14 +87,69 @@ def is_text(raw):
     return len(JAPANESE.findall(visible(raw))) > 1
 
 
-def program_hits(built, orig):
-    """[(place, string)] of a built program; `built` and `orig` are plain ELFs."""
+def string_at(elf, vaddr):
+    """The string at an address, the strings behind .bss included (Elf.cstr knows the first segment only)."""
+    start = elf.offset(vaddr)
+    return elf.data[start:elf.data.index(0, start)]
+
+
+def target(elf, ref):
+    """What a reference of the original points at in `elf`, from its words."""
+    if ref[0] == "32":
+        return elf.word(ref[1])
+    low = elf.word(ref[2]) & 0xFFFF
+    return ((elf.word(ref[1]) & 0xFFFF) << 16) + low - (low >> 15 << 16)
+
+
+def ref_hits(new, old, refs, texts):
+    """[(place, string)] of the references that don't read their intended text: the English of the string they read in the
+    original, or that string where it stays (D13 keyword table, D30 name searches). A hidden name copy is never it."""
+    find = insert.Lookup(texts)
+    strings = eboot.strings(old, refs)  # and every card's name, Latin ones too: each moves to hold its hidden copy
+    for _, fields in eboot.cards(old, refs):
+        name = fields[eboot.CARD_FIELDS.index("name")]
+        strings[name] = old.cstr(name)
+    abilities = [raw if (text := find(raw)) is None else text for raw, _ in eboot.abilities(old, refs)]
+    code = range(0x1BDE8, 0x1BE98)  # ebootw.py's ability lookup: its two address pairs are checked on their own
+    out = []
+
+    def check(place, address, want):
+        got = string_at(new, address)
+        if got != want:
+            out.append((f"eboot {place}", visible(got)))
+
+    for (lui, low), want in (((0x1BE24, 0x1BE28), eboot.RECORDS), ((0x1BE64, 0x1BE68), ebootw.TABLE)):
+        if target(new, ("hi", lui, low)) != want:
+            out.append((f"eboot code {lui:#x}", "the ability lookup reads another table"))
+    for k in range((eboot.ABILITIES[1] - ebootw.TABLE) // 4):  # the whole ability texts, then cleared pointers
+        at = ebootw.TABLE + 4 * k
+        check(f"ref {at:#x}", new.word(at), abilities[k] if k < len(abilities) else b"")
+    for old_target, found in refs.items():
+        for ref in found:
+            site = ref[-1]
+            if site in code or ref[0] == "32" and (eboot.ABILITIES[0] <= site < eboot.KEYWORDS[0]
+                                                   or ebootw.TABLE <= site < eboot.ABILITIES[1]):
+                continue  # the first pieces' pointers are dead: the patched lookup returns TABLE's
+            address = target(new, ref) + old_target - target(old, ref)  # the loader adds the segment's base
+            if old_target in strings:
+                raw = strings[old_target]
+                keyword = eboot.KEYWORDS[0] <= site < eboot.KEYWORDS[1]
+                stays = keyword or old_target in eboot.NAME_SEARCHES
+                check(f"ref {site:#x}", address, raw if stays or (text := find(raw)) is None else text)
+            elif address != old_target:  # not a Japanese string: it must not move
+                out.append((f"eboot ref {site:#x}", f"moved from {old_target:#x} to {address:#x}"))
+            elif eboot.TEXT[0] <= old_target < eboot.TEXT[1]:
+                check(f"ref {site:#x}", address, old.cstr(old_target))
+    return out
+
+
+def program_hits(built, orig, texts):
+    """[(place, string)] of a built program; `built` and `orig` are plain ELFs, `texts` {Japanese: English}."""
     old, new = eboot.Elf(orig), eboot.Elf(built)
     refs = old.refs()
 
     def at(vaddr):
-        start = new.offset(vaddr)
-        return new.data[start:new.data.index(0, start)]
+        return string_at(new, vaddr)
 
     meant = {old.word(a) for a in range(*eboot.KEYWORDS, 4)}
     meant |= {*eboot.NAME_SEARCHES, *eboot.DEBUG, eboot.TRIGGER_NONE}
@@ -122,7 +181,7 @@ def program_hits(built, orig):
     for target in new.refs():
         if not eboot.TEXT[0] <= target < eboot.TEXT[1] and target < old.size and is_text(raw := at(target)):
             found[target] = raw
-    return [(f"eboot {a:#x}", visible(raw)) for a, raw in sorted(found.items())]
+    return [(f"eboot {a:#x}", visible(raw)) for a, raw in sorted(found.items())] + ref_hits(new, old, refs, texts)
 
 
 def program(image):
@@ -146,12 +205,13 @@ def main(argv):
     names = dict(line.split("\t") for line in (ROOT / "work/names.tsv").read_text(encoding="utf-8").splitlines())
     names = {int(h, 16): n for h, n in names.items()}
     ok, used, bad = explained(), set(), []
+    texts = insert.english(extract.existing())
     for edition in editions:
         image = EDITIONS[edition]["out"]
         files = verify.listing(image)
         data = verify.read(image, files, verify.ARCHIVE)
         entries = {h: data[o:o + n] for h, o, n, _ in brp.index(verify.read(image, files, verify.INDEX))}
-        hits = archive_hits(entries, names) + program_hits(program(image), eboot.load(edition))
+        hits = archive_hits(entries, names) + program_hits(program(image), eboot.load(edition), texts)
         used |= set(hits)
         bad += [f"{edition}: {place}: {text!r}" for place, text in dict.fromkeys(hits) if (place, text) not in ok]
     bad += [f"{OK.name}: {place}: {text!r} is not in any image" for place, text in ok if (place, text) not in used]

@@ -1,4 +1,5 @@
 """tools/leftover.py must find a Japanese string left in an otherwise translated table or program."""
+import struct
 import sys
 from pathlib import Path
 
@@ -8,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import bin_format  # noqa: E402
 import eboot  # noqa: E402
+import ebootw  # noqa: E402
 import extract  # noqa: E402
 import insert  # noqa: E402
 import leftover  # noqa: E402
@@ -46,7 +48,27 @@ def test_one_card_name_left_japanese_in_the_program():
     name = next(raw for _, fields in eboot.cards(old, refs)
                 if leftover.japanese(raw := old.cstr(fields[eboot.CARD_FIELDS.index("name")])))
     texts = insert.english(extract.existing())
-    clean = leftover.program_hits(insert.executable("weiss", texts).finish(), orig)
+    clean = leftover.program_hits(insert.executable("weiss", texts).finish(), orig, texts)
     del texts[textcodec.decode(name)]
-    new = leftover.program_hits(insert.executable("weiss", texts).finish(), orig)
+    new = leftover.program_hits(insert.executable("weiss", texts).finish(), orig, texts)
     assert [text for _, text in set(new) - set(clean)] == [leftover.visible(name)]
+
+
+@needs_dumps
+@pytest.mark.parametrize("edition", sorted(EDITIONS))
+def test_a_display_pointer_into_a_hidden_name(edition):
+    """The hidden copy is for searches only (D30): an ability or a card field that reads it shows Japanese."""
+    orig, texts = eboot.load(edition), insert.english(extract.existing())
+    built = insert.executable(edition, texts).finish()
+    old, new = eboot.Elf(orig), eboot.Elf(built)
+    refs = old.refs()
+    assert leftover.ref_hits(new, old, refs, texts) == []
+    card, fields = next((at, fields) for at, fields in eboot.cards(old, refs)
+                        if old.cstr(fields[eboot.CARD_FIELDS.index("code")]) == b"NA/W12-101")
+    name = new.word(card + 4 * eboot.CARD_FIELDS.index("name"))
+    hidden = name + len(leftover.string_at(new, name)) + 1
+    for pointer in (ebootw.TABLE, card + 4 * eboot.CARD_FIELDS.index("flavor")):
+        data = bytearray(built)
+        struct.pack_into("<I", data, new.offset(pointer), hidden)
+        hits = leftover.program_hits(bytes(data), orig, texts)
+        assert (f"eboot ref {pointer:#x}", leftover.visible(leftover.string_at(new, hidden))) in hits

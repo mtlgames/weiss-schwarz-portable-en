@@ -132,7 +132,8 @@ Latin ones (D31). A save made with the Japanese game keeps its kana or kanji nam
 ## What checks the built images
 `tools/verify.py`: each image is the original with exactly the build's writes (`build.contents`), and the directory
 selects them. `tools/leftover.py`: no Japanese in the program or the archive's scripts and tables but what is meant,
-by use in the code (D13, D30) or by a row of `script/leftover_ok.tsv`.
+by use in the code (D13, D30) or by a row of `script/leftover_ok.tsv`. It also follows every reference of the program:
+each must read the English of what it read in the original, so none shows a hidden Japanese name.
 
 ## Texts the game glues together
 - Trial deck names: message 1091 in front of the deck's name (group `trial-deck`).
