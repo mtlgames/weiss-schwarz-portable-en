@@ -15,7 +15,6 @@ import gfx
 import insert
 import iso9660
 import movies
-import pgd
 import textures
 from editions import EDITIONS
 
@@ -28,11 +27,13 @@ EBOOT = "/PSP_GAME/SYSDIR/EBOOT.BIN"
 def replacements(changed):
     """{path in the image: new bytes}. The data files are the same in both editions, so this runs once.
 
-    The install data is a copy of the archive, so it gets the same content (docs/re/archive.md)."""
+    The install data, a copy of the archive, stays as it is: the game reads from it only what the build did not change
+    (docs/re/archive.md)."""
     data, header = brp.read_disc("weiss", BRP), brp.read_disc("weiss", BRH)
+    if len(data) != brp.FINAL_SIZE:
+        raise ValueError(f"__FINAL.BRP holds {len(data)} bytes, not {brp.FINAL_SIZE}")
     new_data, new_header = brp.pack(data, header, changed)
-    install = pgd.rewrite(brp.read_disc("weiss", INSTALL), data, new_data)
-    return {BRP: new_data, BRH: new_header, INSTALL: install}
+    return {BRP: new_data, BRH: new_header}
 
 
 def build(edition, files, out=None, films=()):

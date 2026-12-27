@@ -7,7 +7,7 @@
   movies. Nothing else differs, no two files share a sector, and the program the directory selects is the patched one.
 - In the archive only the text tables and their listings, scripts, fonts, save icon packs and the entries with drawn
   textures differ; every copy of every texture the label tables and card mappings name holds the English picture.
-- The install data holds the same archive.
+- The install data is the original's, and holds every archive entry the game would read from it.
 - The 15 climax movies keep their layout and decode."""
 import hashlib
 import struct
@@ -18,7 +18,6 @@ import build
 import gfx
 import iso9660
 import movies
-import pgd
 import textures
 from editions import EDITIONS, ROOT
 
@@ -178,11 +177,12 @@ def verify(edition, replaced, films):
             for h, off, size, word in brp.index(read(new, built, INDEX))
             if brp.checksum(archive[off:off + -(-size // 2048) * 2048]) != word]
 
-    install = ROOT / "work/verify_install.bin"
-    install.write_bytes(read(new, built, build.INSTALL))
-    if pgd.decrypt(install, limit=len(archive)) != archive:
-        bad.append("the install data holds another archive")
-    install.unlink()
+    # the install data is the Japanese archive, untouched (image_faults): the game reads from it every entry that
+    # starts inside it, so each of those must be the original's
+    original = read(old, files, ARCHIVE)
+    bad += [f"archive entry {h:08x} at {off:#x} differs from what the data install holds"
+            for h, off, size, _ in brp.index(read(new, built, INDEX))
+            if off < len(original) and archive[off:off + size] != original[off:off + size]]
     return [f"{edition}: {fault}" for fault in bad]
 
 

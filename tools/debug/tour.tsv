@@ -1,5 +1,6 @@
 # Routes for tools/debug/tour.py, beside those of boxshots.tsv and every scene of scenes.tsv. Words: see tour.py.
 # name	scene	vars	words
+search-popups	deckedit	-	~circle/200 ~cross/90 ~triangle/200 ~cross/90 ~circle/90 ~circle/400 select/200 (rtrigger/90)*11
 shop-list	LUA/SPOTSHOP.LUA	G:DATEID=20,G:MONEY=99999,G:CVP=999,G:FIRSTDECKID=1	circle 200 (down/12)*40 right/30 (down/12)*80
 result-practice-lost	moderesult	G:DATEID=10,G:FIRSTDECKID=1,S:BATTLERULEMODE=1,S:TOURNAMENTCOUNT=1,S:BATTLERESULT=2,S:CONVRIVALNAME111=1,S:CONVRIVALNAME112=1,S:CONVRIVALNAME113=1,S:CONVRIVALNAME121=1,S:CONVRIVALNAME122=1,S:CONVRIVALNAME123=1,S:CONVRIVALNAME211=1,S:CONVRIVALNAME212=1,S:CONVRIVALNAME213=1,S:CONVRIVALNAME221=1,S:CONVRIVALNAME222=1,S:CONVRIVALNAME223=1,S:CONVREWARDCARD11=1,S:CONVREWARDCARD12=1,S:CONVREWARDCARD13=1,S:CONVREWARDCARD21=1,S:CONVREWARDCARD22=1,S:CONVREWARDCARD23=1	60 60 circle/120
 result-tournament-won	moderesult	G:DATEID=10,G:FIRSTDECKID=1,S:BATTLERULEMODE=2,S:TOURNAMENTCOUNT=3,S:BATTLERESULT=1,S:CONVRIVALNAME111=1,S:CONVRIVALNAME112=1,S:CONVRIVALNAME113=1,S:CONVRIVALNAME121=1,S:CONVRIVALNAME122=1,S:CONVRIVALNAME123=1,S:CONVRIVALNAME211=1,S:CONVRIVALNAME212=1,S:CONVRIVALNAME213=1,S:CONVRIVALNAME221=1,S:CONVRIVALNAME222=1,S:CONVRIVALNAME223=1,S:CONVREWARDCARD11=1,S:CONVREWARDCARD12=1,S:CONVREWARDCARD13=1,S:CONVREWARDCARD21=1,S:CONVREWARDCARD22=1,S:CONVREWARDCARD23=1	60 60 circle/120
@@ -32,9 +33,9 @@ fill-profile	gallery	G:PARTNERENCOUNT=8191,G:PARTNERCLEARED=8191,G:EVENTGALLERY1
 fill-request	onegai	=	=request-line,request-answer
 fill-result	onegai-result	=	=result-line circle/60
 fill-tutorial	tutorial	=	=tutorial circle/60
-fill-cards	freefight	=	~square/400 ~square/300 =card-name,card-trait,card-ability,card-flavor|186,0,294,272 triangle/50 ~cross/40
-fill-round	freefight	=	~square/300 ~200 ~circle/200 ~square/300 ~circle/200 ~square/300 =battle-question,battle-choice down/40 circle/200 square/300
-fill-help-key	freefight	=	~square/400 ~square/300 =help-key ~cross/60 circle/60 cross/60 start/100 start/100
+fill-cards	freefight	=	~square/400 ~square/300 ~1500 =card-name,card-trait,card-ability,card-flavor|186,0,294,272 triangle/50 ~cross/40
+fill-round	freefight	=	~square/300 ~200 ~circle/200 ~square/300 ~circle/200 ~square/300 ~1500 =battle-question,battle-choice down/40 circle/200 square/300
+fill-help-key	freefight	=	~square/400 ~square/300 ~1500 =help-key ~cross/60 circle/60 cross/60 start/100 start/100
 fill-battle-request	freefight|LUA/BATTLEFIELD/BATTLEPHASE/PHASE1STAND.LUA|c=be.com function y(n) for i=1,n do c("LUA2","YIELD") end end c("ASQ","SET","INTERRUPTICON","ASQ_OPENMENU1") c("ASQ","SET","ONEGAIWINDOW","ASQ_OPEN") while true do c("FONT","CLEAR","ONEGAITEXT") c("FONT","SET","ONEGAITEXT","鹽"..c("MESSAGE","TEXT",358)) y(20) end	=	~square/900 ~1500 =battle-request 60
 fill-deck-message	deckedit	=	=deck-message circle/200 cross/100
 fill-list-question	LUA/SPOTSHOP.LUA	G:DATEID=20,G:MONEY=99999,G:CVP=999,G:FIRSTDECKID=1	~circle/200 ~right/60 ~circle/200 =list-question ~cross/100 circle/150
@@ -48,7 +49,7 @@ schoolmap-all	schoolmap	=	right right right down down down left left left left d
 fill-choice-wide	LUA/SPOTSHOP.LUA	G:DATEID=20,G:MONEY=99999,G:CVP=999,G:FIRSTDECKID=1	~circle/200 ~right/60 ~circle/200 ~circle/1200 ~cross/200 ~cross/200 ~down ~down ~circle/300 ~circle/200 ~circle/200 ~start/300 ~circle/200 ~circle/200 =list-choice-wide ~cross/100 circle/150
 roll	staffroll	=	250*60
 fill-ability	freefight|LUA/BATTLEFIELD/BATTLEPHASE/PHASE1STAND.LUA|c=be.com function y(n) for i=1,n do c("LUA2","YIELD") end end c("ASQ","SET","CARDABILITYSELECT1","ASQ_OPEN3") while true do c("FONT","CLEAR","CARDABILITYCARDPLACE1") c("FONT","SET","CARDABILITYCARDPLACE1","鸛"..c("MESSAGE","TEXT",118)) c("FONT","CLEAR","CARDABILITYCARDTEXT1") c("FONT","SET","CARDABILITYCARDTEXT1","鹽鵤 [鵲 1 of your characters] This card gets +1000 power until end of turn.") y(35) end	=	~square/900 ~1500 =ability-list,card-place 60
-fill-pause	freefight	=	~square/400 ~square/300 ~cross/60 =pause-label start/200 ~circle/150
+fill-pause	freefight	=	~square/400 ~square/300 ~1500 ~cross/60 =pause-label start/200 ~circle/150
 fill-deck-rule	deckedit	=	=deck-rule right/60 left/60
 profiles	gallery	G:PARTNERENCOUNT=8191,G:PARTNERCLEARED=8191,G:EVENTGALLERY1=8191,G:PLAYCOUNT=3,G:SHINRAI01=5	~circle/200 circle/200 down/60*12
 tutorial-pages	tutorial-list	=	(down/20)*6 circle/200 circle*30

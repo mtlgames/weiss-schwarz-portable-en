@@ -257,6 +257,7 @@ def executable(edition, texts):
     w.owner_name()
     w.keyboard()
     w.hidden_names()
+    w.install_data(brp.FINAL_SIZE)
     return w
 
 

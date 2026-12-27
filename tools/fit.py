@@ -361,13 +361,19 @@ NARROW = {"caption", "card-name", "coffin-title", "confirm-choice", "deck-name",
           "title-limit", "trade-line", "trial-deck", "wish-line"}
 
 
+# The fight's card panel shows less of a name than the lists do (the Japanese game cuts its longest names there too):
+# a name wider than this is drawn narrow as well.
+PANEL = {"card-name": 157}
+
+
 def drawn(entry, text, table):
     """The text in the letters the build draws it with: narrow only where the normal ones overflow a box."""
     here = groups(entry)
     if not here or not set(here) <= NARROW:
         return text
     slim = gamefont.narrow(text)
-    return slim if _entry_faults(entry, text, table) and not _entry_faults(entry, slim, table) else text
+    wide = any(width(text) > PANEL[g] for g in here if g in PANEL)
+    return slim if (wide or _entry_faults(entry, text, table)) and not _entry_faults(entry, slim, table) else text
 
 
 def entry_faults(entry, text, table):

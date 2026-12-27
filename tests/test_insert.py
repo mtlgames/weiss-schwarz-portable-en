@@ -116,11 +116,13 @@ def test_code_changes_only_where_meant(patched):
     changed = {at for at in range(0, eboot.TEXT[0] & ~3, 4) if old.word(at) != new.word(at)}
     meant = {at for at, _, _ in ebootw.WRAP} | {ebootw.NAME_SLOT[0]} | set(range(0x1BDE8, 0x1BE98, 4))
     meant |= {at for at, _, _ in (*ebootw.NAME_CODE, *ebootw.NAME_CALLS, *ebootw.KEYBOARD_CODE, *ebootw.OWNER_NAME)}
+    install = ebootw.install_code(brp.FINAL_SIZE)
+    meant |= {at for at, _, _ in install}
     relocated = {at for found in refs.values() for ref in found for at in ref[1:]}
-    assert not relocated & {at for at, _, _ in (*ebootw.NAME_CODE, *ebootw.OWNER_NAME)}
+    assert not relocated & {at for at, _, _ in (*ebootw.NAME_CODE, *ebootw.OWNER_NAME, *install)}
     meant |= relocated
     assert changed <= meant, sorted(map(hex, changed - meant))
-    assert all(new.word(at) == word for at, _, word in (*ebootw.WRAP, *ebootw.OWNER_NAME, ebootw.NAME_SLOT))
+    assert all(new.word(at) == word for at, _, word in (*ebootw.WRAP, *ebootw.OWNER_NAME, ebootw.NAME_SLOT, *install))
 
 
 # ---- archive

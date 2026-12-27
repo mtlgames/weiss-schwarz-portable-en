@@ -29,13 +29,12 @@ Any xdelta3 tool works (for example Delta Patcher on Windows, or xdelta3 on the 
 xdelta3 -d -B 1249771520 -s "your dump.iso" WeissSchwarzPortable_EN_v{VERSION}_Boost_Weiss.xdelta "patched.iso"
 ```
 
-`-B 1249771520` (the dump's size) is needed: without it xdelta3 stops on this image. The result is about 1.5 GB.
+`-B 1249771520` (the dump's size) is needed: without it xdelta3 stops on this image. The result is about 1.7 GB.
 
 ## Playing
 
-- **Data install:** if you ever installed the game's data (from the Japanese disc, or from an older patch), delete it
-  first (PSP menu > Game > Saved Data Utility, or `PSP/SAVEDATA/ULJS00420DAT` on the memory stick), then install again
-  from the title menu. Old install data is read instead of the disc.
+- **Data install** works, and data installed from the Japanese game can be kept: the game reads the English files from
+  the disc image and the unchanged ones from the install.
 - **Start from a cold boot,** not from a savestate made with another version: a savestate keeps the old text.
 - Saves made with the Japanese game load. A Japanese player name keeps its kana or kanji and can be cut off in places.
 - Name entry takes Latin letters, digits and signs.

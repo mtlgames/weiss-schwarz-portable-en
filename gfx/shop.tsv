@@ -63,10 +63,10 @@
 # item kinds
 10486_1FEBB4	49,20,14,90	90	shop_side	Consumables	alpha
 10486_1FEBB4	33,20,14,90	90	shop_side	Sleeves	alpha
-10486_1FEBB4	17,20,14,90	90	shop_side	Playmats	alpha
+10486_1FEBB4	17,20,14,90	90	shop_side	Play Mats	alpha
 10486_1FEBB4	1,20,14,90	90	shop_side	Deck Holders	alpha
 8447_D724C	48,22,15,86	90	shop_side	Sleeves	alpha
-8447_D724C	32,22,15,86	90	shop_side	Playmats	alpha
+8447_D724C	32,22,15,86	90	shop_side	Play Mats	alpha
 8447_D724C	17,22,15,86	90	shop_side	Skins	alpha
 8447_D724C	1,22,15,86	90	shop_side	Voice Sets	alpha
 5916_2BA98C	49,21,14,88	90	shop_side	Deck Holders	alpha
@@ -342,15 +342,18 @@
 997_259FE8	0,208,190,16	0	shop_black		alpha
 997_259FE8	1,208,187,16	0	shop_black	Other	none
 997_259FE8	0,224,62,16	0	shop_black		alpha
-997_259FE8	1,224,60,16	0	shop_black	Color	none
+997_259FE8	1,224,40,16	0	shop_black	Color	none
 997_259FE8	0,240,62,16	0	shop_black		alpha
-997_259FE8	1,240,60,16	0	shop_black	Yellow	none
+997_259FE8	1,240,27,16	0	shop_black	Yellow	none
 997_259FE8	0,256,62,16	0	shop_black		alpha
-997_259FE8	1,256,60,16	0	shop_black	Green	none
+997_259FE8	1,256,27,16	0	shop_black	Green	none
 997_259FE8	0,272,62,16	0	shop_black		alpha
-997_259FE8	1,272,60,16	0	shop_black	Red	none
+997_259FE8	1,272,30,16	0	shop_black	Red	none
 997_259FE8	0,288,62,16	0	shop_black		alpha
-997_259FE8	1,288,60,16	0	shop_black	Blue	none
+997_259FE8	1,288,30,16	0	shop_black	Blue	none
+997_259FE8	226,2,12,12	0	shop_icon	A	#000000
+997_259FE8	226,18,12,12	0	shop_icon	C	#000000
+997_259FE8	226,34,12,12	0	shop_icon	S	#000000
 997_259FE8	64,224,31,16	0	shop_black		alpha
 997_259FE8	65,224,29,16	0	shop_black	Type	none
 997_259FE8	96,224,80,16	0	shop_black		alpha
@@ -360,7 +363,7 @@
 997_259FE8	96,256,80,16	0	shop_black		alpha
 997_259FE8	97,256,78,16	0	shop_black	Soul	none
 997_259FE8	96,272,80,16	0	shop_black		alpha
-997_259FE8	97,272,78,16	0	shop_black	Ability	none
+997_259FE8	97,272,31,16	0	shop_black	Ability	none
 997_259FE8	96,288,80,16	0	shop_black		alpha
 997_259FE8	97,288,78,16	0	shop_black	None	none
 997_259FE8	96,304,80,16	0	shop_black		alpha
@@ -394,7 +397,7 @@
 997_259FE8	64,432,64,16	0	shop_black		alpha
 997_259FE8	65,432,62,16	0	shop_black	Animal	none
 997_259FE8	64,448,64,16	0	shop_black		alpha
-997_259FE8	65,448,62,16	0	shop_black	Snaggletooth	none
+997_259FE8	65,448,52,16	0	shop_black	Snaggletooth	none
 997_259FE8	64,464,64,16	0	shop_black		alpha
 997_259FE8	65,464,62,16	0	shop_black	Headband	none
 997_259FE8	64,480,64,16	0	shop_black		alpha
@@ -402,7 +405,7 @@
 997_259FE8	64,496,64,16	0	shop_black		alpha
 997_259FE8	65,496,62,16	0	shop_black	Illness	none
 997_259FE8	128,384,64,16	0	shop_black		alpha
-997_259FE8	129,384,62,16	0	shop_black	Fonic Artes	none
+997_259FE8	129,384,54,16	0	shop_black	Fonic Artes	none
 997_259FE8	128,400,64,16	0	shop_black		alpha
 997_259FE8	129,400,62,16	0	shop_black	Weapon	none
 997_259FE8	128,416,64,16	0	shop_black		alpha
@@ -418,9 +421,9 @@
 997_259FE8	128,496,64,16	0	shop_black		alpha
 997_259FE8	129,496,62,16	0	shop_black	Alchemy	none
 997_259FE8	192,480,64,16	0	shop_black		alpha
-997_259FE8	193,480,62,16	0	shop_black	Japanese Clothes	none
+997_259FE8	193,480,52,16	0	shop_black	Japanese Clothes	none
 997_259FE8	192,496,64,16	0	shop_black		alpha
-997_259FE8	193,496,62,16	0	shop_black	Shrine Maiden	none
+997_259FE8	193,496,52,16	0	shop_black	Shrine Maiden	none
 # side tabs
 5916_96F6C	0,6,16,52	90	shop_side	Deck	alpha
 997_79214	0,0,16,64	90	shop_side	Binder	alpha

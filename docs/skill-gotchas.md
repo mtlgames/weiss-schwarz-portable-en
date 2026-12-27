@@ -93,3 +93,6 @@
 - references/emulator-qa.md: tours that read the logs of other tours (a "fill" run over what is still unseen) must not run beside them: a tour deletes its log when it starts.
 - references/emulator-qa.md: a tour that keeps "new pictures" needs a mask for parts that pulse, and must count what it expected to see (climaxes asked for against seen): 11 of 12 looked complete.
 - references/platform-psp.md: PPSSPPHeadless: a climax movie started right after an animation without a movie is skipped at times, on the original disc too.
+- references/platform-psp.md: boot the game's data install on the built image. The archive index can carry a checksum
+  that only install reads check (identical files had different values, so it looked like none: it covers the sector
+  padding), and rewriting the PGD copy puts original data into the patch. Leave it and read changed files from the disc.

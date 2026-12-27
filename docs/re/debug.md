@@ -49,6 +49,9 @@ The phase 8 tours, all on the same warp:
 - `linesheets.py`: the review sheets of the lines. `tools/textcov.py`: which strings none of these has drawn yet
   (`docs/text_unshown.tsv` lists the ones nothing can show, with the reason).
 
+`tools/debug/chain.py [step]` runs all the tours below in this order, from `step` on. A fight route that shows nothing
+of its groups has been shot before the player's turn: give it more frames (`~1500`).
+
 After a change, in this order: build; `playevents.py --answer 0` and `--answer 1` (only the events that changed play
 again); `tour.py`, `calls.py`, `calls.py climax` (`--jp` only for a new route); with those finished, since it reads the logs of
 all, `playevents.py --fill`, then `linesheets.py`; then

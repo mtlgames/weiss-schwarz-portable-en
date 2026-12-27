@@ -1,6 +1,5 @@
 """Phase 3: unpack then repack with no edits gives the original bytes, and the writers that edits need are right."""
 import hashlib
-import struct
 import sys
 from pathlib import Path
 
@@ -10,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import brp
 import build
+import ebootw
 import pgd
 from editions import EDITIONS
 
@@ -55,7 +55,7 @@ def test_block_macs_match_the_disc(archive):
 
 
 def test_changed_entries_are_repacked(archive):
-    """One entry shrinks in place, one outgrows its slot and moves; every other one is untouched."""
+    """A changed entry, shrunk or grown, goes behind the original end; every original byte stays."""
     data, header = archive
     rows = brp.index(header)
     where = {h: slice(off, off + size) for h, off, size, _ in rows}
@@ -72,8 +72,9 @@ def test_changed_entries_are_repacked(archive):
             assert (new_off, new_size, new_word) == (off, size, word)
             assert new_data[off:off + size] == data[off:off + size]
         else:
+            assert new_off >= len(data) and new_off % 2048 == 0
             assert brp.unpacked(new_data[new_off:new_off + new_size])[0] == changed[h]
-    assert after[zipped][0] >= len(data) and after[zipped][0] % 2048 == 0 and len(new_data) % 2048 == 0
+    assert new_data[:len(data)] == data and len(data) == brp.FINAL_SIZE and len(new_data) % 2048 == 0
 
 
 def test_checksum_is_the_originals(archive):
@@ -83,20 +84,12 @@ def test_checksum_is_the_originals(archive):
         assert brp.checksum(data[off:off + -(-size // 2048) * 2048]) == word, f"{h:08x}"
 
 
-def test_rewritten_install_data_is_signed(archive):
-    data = archive[0]
-    install = brp.read_disc("weiss", build.INSTALL)
-    info = pgd.open_header(install[:0x90])
-    offset, size, block = info["data_offset"], info["data_size"], info["block_size"]
-    new = bytearray(data) + b"past the old end" * 200
-    new[5000:5004] = struct.pack("<I", 0x12345678)
-    out = pgd.rewrite(install, data, bytes(new))
-    assert pgd.open_header(out[:0x90]) == info  # header MACs hold
-    table = out[offset + size:]
-    assert out[0x60:0x70] == pgd.mac(table, info["vkey"])
-    for pos in (4096, len(data) - len(data) % block, len(new) - len(new) % block):
-        assert table[pos // block * 16:pos // block * 16 + 16] == pgd.mac(out[offset + pos:offset + pos + block],
-                                                                       info["vkey"])
-    stream = pgd.Stream(info["dkey"], info["vkey"])
-    plain = stream.xor(out[offset:offset + size])
-    assert plain == bytes(new).ljust(size, b"\0")
+def test_the_game_reads_changed_entries_from_the_disc():
+    """The program's test: an offset behind the original archive's end never goes to the install data."""
+    hook, *stub = ebootw.install_code(brp.FINAL_SIZE)
+    assert hook[0] == ebootw.INSTALL_HOOK and hook[2] >> 16 == 0x1000  # b
+    words = {at: new for at, _, new in stub}
+    jump = lambda at, w: at + 4 + ((w & 0xFFFF) - ((w & 0x8000) << 1)) * 4
+    assert jump(hook[0], hook[2]) == ebootw.INSTALL_CODE
+    assert jump(ebootw.INSTALL_CODE + 32, words[ebootw.INSTALL_CODE + 32]) == ebootw.INSTALL_BACK
+    assert (words[ebootw.INSTALL_CODE + 8] & 0xFFFF) << 16 | words[ebootw.INSTALL_CODE + 12] & 0xFFFF == brp.FINAL_SIZE

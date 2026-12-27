@@ -103,6 +103,34 @@ NAME_CALLS = [  # address of a jal, old target, new target
 ]
 
 
+# Data install. 0xc7ec sets up a request as for the disc (state 0x14), then turns it into one for the install data
+# (state 0x30, sw at 0xc840). The install data is the Japanese archive, left as the disc has it, so a request for an
+# entry behind its end (a changed one, brp.pack) must stay a disc request. The test sits in a function nothing
+# calls (0x6ed4); request->0x30->0x10 is the offset in the archive, -1 for a whole file.
+INSTALL_HOOK, INSTALL_BACK, INSTALL_CODE = 0xC838, 0xC840, 0x6ED4
+
+
+def install_code(limit):
+    """[(address, old instruction or None, new instruction)] for an archive whose original size is `limit`."""
+    def branch(at, to):
+        return 0x10000000 | (to - at - 4) >> 2 & 0xFFFF
+
+    stub = [
+        0x8E680030,  # lw t0, 0x30(s3)
+        0x8D080010,  # lw t0, 0x10(t0): the offset
+        0x3C090000 | limit >> 16,  # lui t1, limit
+        0x35290000 | limit & 0xFFFF,  # ori t1, t1, limit
+        0x0109402A,  # slt t0, t0, t1: 1 when the install data holds it (-1 too, as before)
+        0x34040014,  # ori a0, zero, 0x14: the disc
+        0x34090030,  # ori t1, zero, 0x30: the install data
+        0x0128200B,  # movn a0, t1, t0
+        branch(INSTALL_CODE + 32, INSTALL_BACK),
+        0,
+    ]
+    hook = (INSTALL_HOOK, 0x34040030, branch(INSTALL_HOOK, INSTALL_CODE))  # was ori a0, zero, 0x30
+    return [hook, *((INSTALL_CODE + 4 * i, None, w) for i, w in enumerate(stub))]
+
+
 class Writer:
     def __init__(self, data):
         self.elf = eboot.Elf(data)
@@ -270,6 +298,14 @@ class Writer:
     def keyboard(self):
         for at, old, new in KEYBOARD_CODE:
             self.word(at, new, "keyboard", old)
+
+    def install_data(self, limit):
+        code = install_code(limit)
+        relocated = {v for found in self.refs.values() for ref in found for v in ref[1:]} | self.jumps()
+        for at, old, new in code:
+            if at in relocated:
+                raise ValueError(f"{at:#x} is relocated")
+            self.word(at, new, "data install", old)
 
     def hidden_names(self):
         """Call with every card's name replaced by English, NUL, Japanese."""

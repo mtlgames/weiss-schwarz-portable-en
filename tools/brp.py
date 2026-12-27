@@ -14,6 +14,7 @@ import iso9660
 from editions import EDITIONS, ROOT
 
 FILES = "/PSP_GAME/USRDIR/FILES/"
+FINAL_SIZE = 289_748_992  # the original __FINAL.BRP, which the data install holds; both editions
 
 
 def _crc_table():
@@ -140,12 +141,11 @@ def stored(original, plain):
 def pack(data, brh, changes):
     """-> (BRP, BRH) bytes with {name hash: new plain content} replaced.
 
-    An entry whose content is unchanged keeps its offset, its stored bytes and its padding, so the install data and
-    the patch differ only where the text does. A changed entry stays if it fits its slot and else moves to the end;
-    its checksum is made again (docs/re/archive.md)."""
+    The original bytes all stay where they are, so an unchanged entry keeps its offset and padding, and the player's
+    untouched data install holds it. A changed entry goes behind the original end, which is how the patched game knows
+    to read it from the disc and not from the install data (ebootw.Writer.install_data); its checksum is made again
+    (docs/re/archive.md)."""
     rows = index(brh)
-    starts = sorted(off for _, off, _, _ in rows)
-    slot_end = dict(zip(starts, starts[1:] + [len(data)]))
     unknown = set(changes) - {h for h, _, _, _ in rows}
     if unknown:
         raise ValueError(f"not in the archive: {sorted(f'{h:08x}' for h in unknown)}")
@@ -155,15 +155,10 @@ def pack(data, brh, changes):
         if h not in changes or changes[h] == unpacked(old)[0]:
             continue
         new = stored(old, changes[h])
-        end = slot_end[off]
-        if len(new) <= end - off:
-            out[off:end] = new.ljust(end - off, b"\0")
-        else:
-            out[off:end] = bytes(end - off)
-            out += bytes(-len(out) % 2048)
-            off = len(out)
-            out += new.ljust(-(-len(new) // 2048) * 2048, b"\0")
-        rows[i] = (h, off, len(new), checksum(bytes(out[off:off + -(-len(new) // 2048) * 2048])))
+        out += bytes(-len(out) % 2048)
+        sectors = new.ljust(-(-len(new) // 2048) * 2048, b"\0")
+        rows[i] = (h, len(out), len(new), checksum(sectors))
+        out += sectors
     head = struct.pack("<2I", len(rows), len(rows))
     return bytes(out), head + b"".join(struct.pack(f"<{len(rows)}I", *column) for column in zip(*rows))
 

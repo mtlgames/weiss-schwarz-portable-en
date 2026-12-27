@@ -108,40 +108,6 @@ def seal(head, table, vkey):
     head[0x80:0x90] = mac(bytes(head[:0x80]), FIXED_KEY)
 
 
-def rewrite(pgd_file, old, new):
-    """-> the PGD with its plain data changed from `old` to `new`, both followed by zeros to data_size.
-
-    Only the blocks that differ are encrypted and signed again."""
-    info = open_header(pgd_file[:0x90])
-    size, block, offset = info["data_size"], info["block_size"], info["data_offset"]
-    if info["mac_type"] != 1 or size % block or len(pgd_file) != offset + size + size // block * 16:
-        raise ValueError(f"unexpected PGD layout: {info}")
-    if max(len(old), len(new)) > size:
-        raise ValueError(f"data of {len(new)} bytes does not fit the PGD's {size}")
-    out = bytearray(pgd_file)
-    stream = Stream(info["dkey"], info["vkey"])
-    step = 1 << 20
-    changed = False
-    for start in range(0, max(len(old), len(new)), step):
-        was, now = old[start:start + step], new[start:start + step]
-        if was == now:
-            continue
-        was, now = was.ljust(step, b"\0"), now.ljust(step, b"\0")
-        for i in range(0, min(step, size - start), block):
-            if was[i:i + block] != now[i:i + block]:
-                pos = start + i
-                cipher = stream.xor(now[i:i + block], pos)
-                out[offset + pos:offset + pos + block] = cipher
-                entry = offset + size + pos // block * 16
-                out[entry:entry + 16] = mac(cipher, info["vkey"])
-                changed = True
-    if changed:
-        head = out[:0x90]
-        seal(head, bytes(out[offset + size:]), info["vkey"])
-        out[:0x90] = head
-    return out
-
-
 def decrypt(path, out=None, limit=None):
     """Plain data of the file (first `limit` bytes if given), written to `out` or returned."""
     with open(path, "rb") as f:
