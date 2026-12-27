@@ -7,7 +7,7 @@ screenshots committed in docs/screenshots/, textcover, boxes, docs/polish.md and
 NDS menu title in English, README.md filled in, debug off, patch, re-apply to the clean original, patchaudit (no original data in the patch), zip (patch + README).
 Copied from the skill's assets/release.py: fill in the CONFIG section; the rest is shared.
 """
-import argparse, filecmp, glob, hashlib, os, re, shutil, subprocess, sys, tempfile, zipfile, zlib
+import argparse, filecmp, glob, hashlib, os, re, shutil, subprocess, sys, tempfile, time, zipfile, zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -153,7 +153,13 @@ def make_patch(scripts, orig, built, out):
         size = max(orig.stat().st_size, 1 << 20)
         cmd = [xdelta(), "-f", "-e", "-9", "-A=", "-B", str(size), "-W", str(min(size, 1 << 26)), "-I", "0",
                *(["-C", "16,8,4,128,16,64,128"] if size > 400 << 20 else []), "-s", str(orig), str(built), str(out)]
-    return subprocess.run(cmd, cwd=ROOT).returncode and "patch tool failed"
+    for attempt in range(5):  # a disc patch takes 2.6 GB, and xdelta dies when other work holds the memory
+        code = subprocess.run(cmd, cwd=ROOT).returncode
+        if not code:
+            return None
+        print(f"patch tool exit {code}, attempt {attempt + 1}", flush=True)
+        time.sleep(60 * (attempt + 1))
+    return "patch tool failed"
 
 
 def reapply(scripts, orig, built, patch):

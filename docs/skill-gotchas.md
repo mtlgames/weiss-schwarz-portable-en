@@ -96,3 +96,6 @@
 - references/platform-psp.md: boot the game's data install on the built image. The archive index can carry a checksum
   that only install reads check (identical files had different values, so it looked like none: it covers the sector
   padding), and rewriting the PGD copy puts original data into the patch. Leave it and read changed files from the disc.
+- references/pipeline.md §Release: on a shared Windows machine a 400 MB single `read()` fails with EINVAL and xdelta3 on a
+  disc dies silently when memory is short: read in chunks, retry the patch step.
+- assets/status.json: a release check without `--force` can't be re-run, since the release files then exist.

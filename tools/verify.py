@@ -39,7 +39,14 @@ def read(path, files, name):
     lba, size, _ = files[name]
     with open(path, "rb") as f:
         f.seek(lba * SECTOR)
-        return f.read(size)
+        data = bytearray(size)
+        view, at = memoryview(data), 0
+        while at < size:  # in pieces: one read of the whole archive fails with EINVAL when memory is short
+            got = f.readinto(view[at:at + CHUNK])
+            if not got:
+                raise EOFError(f"{name}: the image ends {size - at} bytes early")
+            at += got
+        return bytes(data)
 
 
 def sectors(size):

@@ -2,17 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started (phases 1-8 done 2026-12-27). Both ISOs build with all text, pictures, cards,
-  climax movies, save icons and disc pictures in English, and every line and screen has been looked at in the game.
+- **Phase:** 9. Release done 2026-12-28 (all phases pass). `python -X utf8 tools/release.py --version 1.0 --force` builds
+  `release/WeissSchwarzPortable_EN_v1.0.zip` (two xdelta patches and the README), verified by re-applying each to a clean
+  dump. Nothing is published: that is the owner's step. Agent playtests ran on the release candidate; every report line
+  is in `docs/bugs.md`, fixed or ruled.
 - **Phase 8 is proved by** `python -X utf8 tools/check.py played`: both images boot, `qa_gate.py check` on the verdicts in
   `work/qa/verdicts`, and `tools/textcov.py`: every string of the game was drawn, or is listed with the reason why nothing
   can show it (`docs/text_unshown.tsv`). The tours, their order and the gate: `docs/re/debug.md`.
 - **What phase 8 changed:** the clipped or broken letters found in the game (D32-D40: row breaks, name orders, letters cut
   into tiles, the owner of a deck, the starter deck's name), hearts and © that showed a star (`gamefont.SIGNS`), and the
   climax cards (names between the ornaments, no Japanese left around them, in the movies too; the copyright line stays, D41).
-- **Next, phase 9:** `tools/release.py` (from the skill's `assets/release.py`), the four page pictures in
-  `docs/screenshots/`, README, agent playtests on the release candidate, patch and zip. Never `gh release create`, never
-  change the repo's visibility: the run ends at a built and verified zip. `tools/check.py inserted` proves the build.
+- **The release check** takes about 10 minutes and needs some 5 GB of free memory; the patch step retries when another
+  process holds it. Never `gh release create`, never change the repo's visibility without the owner.
 - **After any change:** rebuild, then the tours the change touches (`docs/re/debug.md`); a new ISO makes every sheet stale,
   and a sheet with the same pixels keeps its verdict. The `skin`, `calls` and `climax` sheets are animated: their pixels
   change from run to run, so they need a review again. After a text change also `batches.py chapters`, `qa_gate.py init`,
@@ -48,6 +49,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   trades between two consoles (their menus are checked).
 - **Open bugs:** none.
 - **Waiting on the user** (nothing blocks; the agent's default is in place):
+  - **Before publishing (D43):** each patch carries about 116 MB of its own. Changed card pictures and models are gzip
+    entries, which xdelta can't copy from, so much of their original art travels inside the patch. The skill's audit
+    limit (16 MB) was raised to 128 MB. Publish as is, or ask for a patcher that unpacks the player's dump first.
   - The gold copyright line under each card keeps its Japanese names (D41), though all other lettering is English.
   - Jokes about the students' bodies were softened (D18).
   - Many readings of staff names and of the teachers Hojo and Ogoi are guesses; 襟沢 is written Erizawa (D15).
