@@ -67,13 +67,20 @@ def test_changed_entries_are_repacked(archive):
     after = {h: (off, size, word) for h, off, size, word in brp.index(new_header)}
     for h, off, size, word in rows:
         new_off, new_size, new_word = after[h]
-        assert new_word == word
+        assert new_word == brp.checksum(new_data[new_off:new_off + -(-new_size // 2048) * 2048])
         if h not in changed:
-            assert (new_off, new_size) == (off, size)
+            assert (new_off, new_size, new_word) == (off, size, word)
             assert new_data[off:off + size] == data[off:off + size]
         else:
             assert brp.unpacked(new_data[new_off:new_off + new_size])[0] == changed[h]
     assert after[zipped][0] >= len(data) and after[zipped][0] % 2048 == 0 and len(new_data) % 2048 == 0
+
+
+def test_checksum_is_the_originals(archive):
+    """The game checks every file read from the data install against the BRH's fourth word."""
+    data, header = archive
+    for h, off, size, word in brp.index(header)[::97]:
+        assert brp.checksum(data[off:off + -(-size // 2048) * 2048]) == word, f"{h:08x}"
 
 
 def test_rewritten_install_data_is_signed(archive):

@@ -11,10 +11,10 @@ Both editions: every data file is identical (only EBOOT, PARAM.SFO, UMD_DATA, IC
 ## BRH / BRP - verified (parsed; every offset and size lands inside the BRP, no overlaps)
 `BRH`: u32 n, u32 n, then four u32[n] arrays: name hash (sorted ascending), offset in the BRP (multiple of 2048),
 size, fourth word. FINAL has n = 11,396, and the files cover the whole BRP.
-- Fourth word: not a checksum of the content (67 groups of identical files all have different values; no
-  CRC/Adler/sum/MD5/SHA-1 match). Meaning unknown, but it **need not change** when a file does: verified by booting
-  a build with every gzip entry recompressed and event 535 rewritten and grown, all fourth words kept. The game read
-  the grown file from its new offset past the old end of the BRP (41,454 bytes, new text on screen).
+- Fourth word: **checksum of the entry's sectors** - verified. The name hash's CRC-32 over `size` rounded up to 2048,
+  padding included (which is why identical files differ). Loads from the disc ignore it; loads from the **data
+  install** check it (state machine, `0xce58`) and on a mismatch the game shows "The install data could not be
+  loaded" and turns the install off. `brp.pack` makes it again for every changed entry; `tools/verify.py` checks all.
 - Padding after each entry (to the next multiple of 2048, 15.6 MB in all) is random-looking filler, not zeros.
 - `brp.pack` keeps unchanged entries (offset, bytes, padding); a changed one stays if it fits its slot, else moves to
   the end. Changed gzip entries are recompressed at level 9 with the game's header (no level reproduces the original
@@ -46,4 +46,6 @@ The plain data is **`__FINAL.BRP` followed by zeros**. The BRH stays on the disc
 - MAC chain - **verified** (all 614,400 recomputed from the disc's bytes match): a 16-byte MAC per 1 KiB block of
   ciphertext in the table at data_offset + data_size; the table's MAC at header 0x60; the header MACs at 0x70 (over
   0..0x70) and 0x80 (over 0..0x80, fixed key). PPSSPP doesn't check the block MACs; a real PSP does.
-- **Not yet booted:** the data install itself with a changed archive (phase 8).
+- **Booted:** data install from the title menu, then the reboot that loads from it (phase 9, PPSSPPHeadless, same
+  frames as the original disc). Both editions install to `PSP/SAVEDATA/ULJS00420DAT`, so a player who installed data
+  from a Japanese disc or an older patch must delete that data and install again.

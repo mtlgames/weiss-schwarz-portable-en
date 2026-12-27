@@ -82,8 +82,18 @@ def names():
     return found
 
 
+_MIRROR = bytes(int(f"{i:08b}"[::-1], 2) for i in range(256))
+
+
+def checksum(sectors):
+    """The BRH's fourth word of an entry: the name hash's CRC-32 over the entry's whole 2048-byte sectors, padding
+    included. The game checks it for every file it reads from the data install (0xce58); zlib does the same CRC with
+    every byte and the result read backwards."""
+    return int(f"{zlib.crc32(sectors.translate(_MIRROR), 0xFFFFFFFF):032b}"[::-1], 2)
+
+
 def index(brh):
-    """-> [(name hash, offset, size, fourth word)] in the BRH's order."""
+    """-> [(name hash, offset, size, checksum of its sectors)] in the BRH's order."""
     n, n2 = struct.unpack_from("<2I", brh)
     if n != n2 or len(brh) != 8 + 16 * n:
         raise ValueError(f"not a BRH: n={n}/{n2}, {len(brh)} bytes")
@@ -132,7 +142,7 @@ def pack(data, brh, changes):
 
     An entry whose content is unchanged keeps its offset, its stored bytes and its padding, so the install data and
     the patch differ only where the text does. A changed entry stays if it fits its slot and else moves to the end;
-    the BRH's fourth word is kept (docs/re/archive.md)."""
+    its checksum is made again (docs/re/archive.md)."""
     rows = index(brh)
     starts = sorted(off for _, off, _, _ in rows)
     slot_end = dict(zip(starts, starts[1:] + [len(data)]))
@@ -153,7 +163,7 @@ def pack(data, brh, changes):
             out += bytes(-len(out) % 2048)
             off = len(out)
             out += new.ljust(-(-len(new) // 2048) * 2048, b"\0")
-        rows[i] = (h, off, len(new), word)
+        rows[i] = (h, off, len(new), checksum(bytes(out[off:off + -(-len(new) // 2048) * 2048])))
     head = struct.pack("<2I", len(rows), len(rows))
     return bytes(out), head + b"".join(struct.pack(f"<{len(rows)}I", *column) for column in zip(*rows))
 

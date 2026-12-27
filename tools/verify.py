@@ -173,6 +173,11 @@ def verify(edition, replaced, films):
     else:
         bad += archive_faults(before, after, {int(h, 16): n for h, n in names.items()})
 
+    # every entry, as the game checks what it reads from a data install
+    bad += [f"archive entry {h:08x} fails the game's checksum"
+            for h, off, size, word in brp.index(read(new, built, INDEX))
+            if brp.checksum(archive[off:off + -(-size // 2048) * 2048]) != word]
+
     install = ROOT / "work/verify_install.bin"
     install.write_bytes(read(new, built, build.INSTALL))
     if pgd.decrypt(install, limit=len(archive)) != archive:
