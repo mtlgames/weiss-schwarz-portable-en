@@ -50,3 +50,5 @@
   (English, NUL, Japanese) and test every search's result set against the original (weiss-schwarz-portable `ebootw.NAME_CODE`).
 - pipeline.md: an extractor that merges equal Japanese strings also merges their uses: 凛 was first seen in a dead table, so
   18 live searches were left out of the build. Key the entries by use as well.
+- platform-psp.md: PPSSPP's on-screen keyboard offers ASCII signs even when the game's input type leaves
+  `LATIN_SYMBOL` out; measure the signs too when budgeting a player's name.
