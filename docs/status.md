@@ -4,8 +4,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 9. Release done 2026-12-28 (all phases pass). `python -X utf8 tools/release.py --version 1.0 --force` builds
   `release/WeissSchwarzPortable_EN_v1.0.zip` (two xdelta patches and the README), verified by re-applying each to a clean
-  dump. Nothing is published: that is the owner's step. Agent playtests ran on the release candidate; every report line
-  is in `docs/bugs.md`, fixed or ruled.
+  dump. **Published 2026-12-28** at the owner's word: public repo, release `v1.0` with that zip
+  (https://github.com/mtlgames/weiss-schwarz-portable-en/releases/tag/v1.0). Agent playtests ran on the release
+  candidate; every report line is in `docs/bugs.md`, fixed or ruled.
+- **Cleaned after the release:** `work/` keeps only the states, translator batches and QA records. Before the next build
+  run the two preparation commands in README ("Build your own patched image").
 - **Phase 8 is proved by** `python -X utf8 tools/check.py played`: both images boot, `qa_gate.py check` on the verdicts in
   `work/qa/verdicts`, and `tools/textcov.py`: every string of the game was drawn, or is listed with the reason why nothing
   can show it (`docs/text_unshown.tsv`). The tours, their order and the gate: `docs/re/debug.md`.
@@ -49,9 +52,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   trades between two consoles (their menus are checked).
 - **Open bugs:** none.
 - **Waiting on the user** (nothing blocks; the agent's default is in place):
-  - **Before publishing (D43):** each patch carries about 116 MB of its own. Changed card pictures and models are gzip
-    entries, which xdelta can't copy from, so much of their original art travels inside the patch. The skill's audit
-    limit (16 MB) was raised to 128 MB. Publish as is, or ask for a patcher that unpacks the player's dump first.
   - The gold copyright line under each card keeps its Japanese names (D41), though all other lettering is English.
   - Jokes about the students' bodies were softened (D18).
   - Many readings of staff names and of the teachers Hojo and Ogoi are guesses; 襟沢 is written Erizawa (D15).

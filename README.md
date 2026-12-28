@@ -48,7 +48,9 @@ Known issues: the gold copyright line under each card stays in Japanese; tested 
 ## Build your own patched image
 
 Needs Python 3.12+ (with `pillow`, `numpy`, `opencv-python`, `pycryptodomex`, `pyeboot`, `capstone` and `pytest`), `ffmpeg` with libx264 on the
-PATH (for the climax movies) and your own dumps of both Japanese games.
+PATH (for the climax movies), your own dumps of both Japanese games, and a clone of
+[translate-retro-game](https://github.com/mtlgames/translate-retro-game), whose scripts the build uses: set the
+environment variable `TRANSLATE_SKILL` to its `skills/translate-retro-game` folder.
 
 ```sh
 git clone https://github.com/mtlgames/weiss-schwarz-portable-en
@@ -56,6 +58,9 @@ cd weiss-schwarz-portable-en
 # copy your dumps to:
 #   "rom/Weiss Schwarz Portable - Boost Weiss.iso"
 #   "rom/Weiss Schwarz Portable - Boost Schwarz.iso"   (the build refuses any other dump, see rom.sha1)
+# once, before the first build: unpack the game's files and list its pictures
+python -X utf8 tools/brp.py unpack
+python -X utf8 tools/skill.py gim.py scan work/unpacked --out work/gim
 python -X utf8 tools/build.py      # -> build/wsp_boost_weiss_en.iso, build/wsp_boost_schwarz_en.iso
 python -X utf8 tools/check.py      # tests + text lint
 ```
