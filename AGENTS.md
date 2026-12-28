@@ -15,7 +15,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Debug:    `python -X utf8 tools/debug/warp.py <scene|event:N>`, `tools/debug/viewer.py --text ...`, `tools/debug/regen.py` (all scenes; `docs/re/debug.md`): use these, never ask the user for saves
 - QA tours: `tools/debug/playevents.py` (every story line in the game), `tools/debug/tour.py` (menus, fights; routes in `tour.tsv`), `tools/debug/calls.py` (win, lose, level up of every skin), `tools/debug/linesheets.py`, `tools/textcov.py` (strings never drawn); order and gate in `docs/re/debug.md`
 - Release:  `python -X utf8 tools/release.py` (phase 9; patch + verify; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`
 
 ## Paths
